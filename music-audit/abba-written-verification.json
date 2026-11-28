@@ -1781,7 +1781,8 @@
         "Awards",
         "ABBA Voyage",
         "2023",
-        "Source: https://tpiawards.com/2023/winners2023/"
+        "Source: https://tpiawards.com/2023/winners2023/",
+        "Source: https://www.tpimagazine.com/tpi-awards-2023-winners-gallery/"
       ],
       "dailyEligible": true
     },
@@ -1882,7 +1883,8 @@
         "Tours",
         "Australia",
         "1977",
-        "Source: https://www.nfsa.gov.au/collection/item/abba-live-australia-tour-program"
+        "Source: https://www.nfsa.gov.au/collection/item/adelaide-ticket-abba-live-australia",
+        "Source: https://abbasite.com/articles/abba-on-stage/"
       ],
       "dailyEligible": true
     },
@@ -1908,6 +1910,329 @@
         "Dancing Queen",
         "2026",
         "Source: https://shop.abbasite.com/products/dancing-queen-10-50th-anniversary-sparkling-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Approximately how many concerts did the future ABBA perform during their three-month Swedish folkpark tour in 1973?",
+      "answers": [
+        "80",
+        "20",
+        "40",
+        "120"
+      ],
+      "correctAnswer": "80",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "1973",
+        "Source: https://abbasite.com/articles/abba-on-stage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which city did ABBA start their first international tour under the name ABBA in November 1974?",
+      "answers": [
+        "Hamburg",
+        "Copenhagen",
+        "Vienna",
+        "Oslo"
+      ],
+      "correctAnswer": "Copenhagen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "1974",
+        "Source: https://abbasite.com/articles/abba-on-stage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which country was removed from ABBA's 1974 touring itinerary because of poor ticket sales for its planned concert?",
+      "answers": [
+        "Austria",
+        "Denmark",
+        "Switzerland",
+        "West Germany"
+      ],
+      "correctAnswer": "Switzerland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "1974",
+        "Source: https://abbasite.com/articles/abba-on-stage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Australian city welcomed ABBA onto the balcony of its town hall during their 1977 tour?",
+      "answers": [
+        "Sydney",
+        "Adelaide",
+        "Perth",
+        "Melbourne"
+      ],
+      "correctAnswer": "Melbourne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Australia",
+        "1977",
+        "Source: https://abbasite.com/articles/abba-on-stage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many concerts did ABBA perform during their 1977 Australian tour?",
+      "answers": [
+        "11",
+        "7",
+        "15",
+        "21"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Australia",
+        "1977",
+        "Source: https://www.nfsa.gov.au/collection/item/adelaide-ticket-abba-live-australia"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which city did ABBA open their 1979 North American tour?",
+      "answers": [
+        "Toronto",
+        "Edmonton",
+        "Vancouver",
+        "Montreal"
+      ],
+      "correctAnswer": "Edmonton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Canada",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish singer performed his own single Not Bad At All as part of ABBA's 1979 tour?",
+      "answers": [
+        "Ted Gärdestad",
+        "Björn Skifs",
+        "Tomas Ledin",
+        "Magnus Uggla"
+      ],
+      "correctAnswer": "Tomas Ledin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Tomas Ledin",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who played additional keyboards on ABBA's 1979 tour and subsequently worked on Chess and Kristina från Duvemåla?",
+      "answers": [
+        "Lasse Wellander",
+        "Rutger Gunnarsson",
+        "Ola Brunkert",
+        "Anders Eljas"
+      ],
+      "correctAnswer": "Anders Eljas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Musicians",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What natural feature inspired the shape of ABBA's 1979 tour stage backdrops?",
+      "answers": [
+        "Icebergs",
+        "Volcanoes",
+        "Sand dunes",
+        "Waterfalls"
+      ],
+      "correctAnswer": "Icebergs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Stage design",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which US city had an ABBA concert cancelled after Agnetha experienced a distressing flight and fell ill during the 1979 tour?",
+      "answers": [
+        "Boston",
+        "Washington, DC",
+        "Chicago",
+        "Los Angeles"
+      ],
+      "correctAnswer": "Washington, DC",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "United States",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which city did ABBA conclude the European leg of their 1979 tour?",
+      "answers": [
+        "Glasgow",
+        "London",
+        "Dublin",
+        "Copenhagen"
+      ],
+      "correctAnswer": "Dublin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Ireland",
+        "1979",
+        "Source: https://abbasite.com/articles/north-american-european-tour-1979/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which director filmed the summer version of ABBA's Knowing Me, Knowing You for the television special ABBA-dabba-dooo!!?",
+      "answers": [
+        "Lasse Hallström",
+        "Owe Sandström",
+        "Rune Söderqvist",
+        "Leonard Eek"
+      ],
+      "correctAnswer": "Leonard Eek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "Television",
+        "1976",
+        "Source: https://abbasite.com/articles/knowing-me-knowing-you-three-decades-of-heartache/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Arrival single topped the charts in Mexico and South Africa as well as the UK, Ireland and West Germany?",
+      "answers": [
+        "Knowing Me, Knowing You",
+        "Dancing Queen",
+        "Money, Money, Money",
+        "Fernando"
+      ],
+      "correctAnswer": "Knowing Me, Knowing You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Mexico",
+        "South Africa",
+        "1977",
+        "Source: https://abbasite.com/articles/knowing-me-knowing-you-three-decades-of-heartache/"
       ],
       "dailyEligible": true
     }
@@ -2026,6 +2351,20 @@
         "semanticScope": "Manual comparison against ABBA live and staged questions and relevant legacy ABBA records only; full current bank remains unresolved."
       },
       "remaining": "Historical award records identified in previous review still need independent corroboration; further international chart and catalogue coverage, current bank screening, pictures and lyrics remain outstanding."
+    },
+    "tourAndAwardCorroboration": {
+      "date": "2026-11-28",
+      "added": 13,
+      "priorSeven": "All seven confirmed using VES, TPi shortlist and winner gallery, UKinbound, GLT, official ABBA shop and chart archive, NFSA and official tour history. Adelaide source improved.",
+      "scope": "Official 1974–1980 tour history, 1979 tour personnel and staging, Australian national audiovisual archive, Knowing Me Knowing You international chart and television history.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 78,
+        "exactWordingMatches": 0,
+        "semanticScope": "Relevant ABBA live and staged questions and artist-associated legacy entries manually reviewed; full current bank not checked."
+      },
+      "remaining": "Historical Swedish and German awards: secondary Golden Gramophone evidence found but differing descriptions of basis of award, no sufficiently strong original confirmation. Further international chart coverage, catalogue and full-bank screening remain incomplete."
     }
   }
 }
