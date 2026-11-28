@@ -3664,6 +3664,335 @@
         "Source: https://abbaontv.com/programmes/2004/39876"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two bands placed ahead of ABBA in Bravo's 1977 group-category Otto readers' poll?",
+      "answers": [
+        "Smokie and Bay City Rollers",
+        "Sweet and Kiss",
+        "Teens and Smokie",
+        "Adam & The Ants and Teens"
+      ],
+      "correctAnswer": "Smokie and Bay City Rollers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Bravo Otto",
+        "1977",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1977.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which band won the gold Bravo Otto in the group category in 1978, when ABBA took silver?",
+      "answers": [
+        "Sweet",
+        "Smokie",
+        "Teens",
+        "Kiss"
+      ],
+      "correctAnswer": "Smokie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Bravo Otto",
+        "1978",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1978.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which group beat ABBA to gold in the Bravo Otto group category in both 1979 and 1980?",
+      "answers": [
+        "Smokie",
+        "Kiss",
+        "Teens",
+        "Sweet"
+      ],
+      "correctAnswer": "Teens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Bravo Otto",
+        "1979",
+        "1980",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1979.php",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1980.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which band took gold in the 1981 Bravo Otto group category, when ABBA finished third?",
+      "answers": [
+        "Smokie",
+        "Teens",
+        "Kiss",
+        "Adam & The Ants"
+      ],
+      "correctAnswer": "Adam & The Ants",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Bravo Otto",
+        "1981",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1981.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which country gave the English-language Ring Ring a No. 1 single in 1973 on its BRT chart?",
+      "answers": [
+        "Belgium",
+        "France",
+        "Ireland",
+        "Norway"
+      ],
+      "correctAnswer": "Belgium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Belgium",
+        "1973",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA track from Voulez-Vous became a No. 1 single in Mexico without being released as a UK single?",
+      "answers": [
+        "Kisses of Fire",
+        "As Good as New",
+        "If It Wasn't for the Nights",
+        "The King Has Lost His Crown"
+      ],
+      "correctAnswer": "As Good as New",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Mexico",
+        "1979",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two tracks from ABBA – The Album shared a double-sided No. 1 single in Belgium in 1978?",
+      "answers": [
+        "The Name of the Game / Move On",
+        "Take a Chance on Me / Hole in Your Soul",
+        "Eagle / Thank You for the Music",
+        "I Wonder (Departure) / I'm a Marionette"
+      ],
+      "correctAnswer": "Eagle / Thank You for the Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Belgium",
+        "1978",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was ABBA's first Australian No. 1 single, before SOS and Mamma Mia?",
+      "answers": [
+        "Waterloo",
+        "Honey, Honey",
+        "Ring Ring",
+        "I Do, I Do, I Do, I Do, I Do"
+      ],
+      "correctAnswer": "I Do, I Do, I Do, I Do, I Do",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Australia",
+        "1975",
+        "Source: https://www.noise11.com/news/abba-in-australia-by-the-hits-20210830",
+        "Source: https://www.udiscovermusic.com/stories/abbas-global-conquests/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA hit was the last of their six Australian No. 1 singles during their original career?",
+      "answers": [
+        "Money, Money, Money",
+        "Knowing Me, Knowing You",
+        "Chiquitita",
+        "Take a Chance on Me"
+      ],
+      "correctAnswer": "Money, Money, Money",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Australia",
+        "1976",
+        "Source: https://www.noise11.com/news/abba-in-australia-by-the-hits-20210830",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which compilation received a Diamond album certification in Canada on 9 May 2000?",
+      "answers": [
+        "More ABBA Gold",
+        "ABBA Gold",
+        "The ABBA Collection",
+        "Greatest Hits Vol. 2"
+      ],
+      "correctAnswer": "ABBA Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Certifications",
+        "Canada",
+        "2000",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA studio album was certified double platinum in Canada on 1 August 1979?",
+      "answers": [
+        "Arrival",
+        "Waterloo",
+        "Voulez-Vous",
+        "ABBA – The Album"
+      ],
+      "correctAnswer": "Voulez-Vous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Certifications",
+        "Canada",
+        "1979",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation received Canadian platinum certification in July 2015?",
+      "answers": [
+        "Number Ones",
+        "Love Stories",
+        "More ABBA Gold",
+        "Icon"
+      ],
+      "correctAnswer": "Icon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Certifications",
+        "Canada",
+        "2015",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many No. 1 albums has ABBA achieved on the main UK Official Albums Chart as of November 2026?",
+      "answers": [
+        "Ten",
+        "Seven",
+        "Eight",
+        "Nine"
+      ],
+      "correctAnswer": "Ten",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "2026",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -3830,6 +4159,18 @@
         "exactWordingMatches": 0
       },
       "remaining": "Original German record prize and Golden Gramophone attribution still conflicting or unsubstantiated; 2005 Grammis nomination not independently established. Current full-bank duplicate/ID review and further territory and catalogue coverage remain incomplete. Do not deploy."
+    },
+    "bravoAndTerritoryReview": {
+      "date": "2026-11-28",
+      "added": 13,
+      "scope": "Bravo original archive for remaining 1977–1981 award results, Music Canada original certification database, official UK chart profile, Australian and international chart reference. NZ and Norway prior staged claims rechecked against full national chart tables.",
+      "unresolved": "German 1975 record prize and 1982 Golden Gramophone remain poorly documented: circular award list citations and conflicting secondary descriptions. Swiss official site returned 403. Current full-bank exact/semantic/ID screening outstanding; no deployment or completion claim.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 147,
+        "exactWordingMatches": 0
+      }
     }
   }
 }
