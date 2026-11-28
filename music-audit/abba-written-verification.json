@@ -643,6 +643,318 @@
         "Source: https://abbasite.com/tracks/11-abba-undeleted/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was ABBA's first single to reach the Japanese Top 20?",
+      "answers": [
+        "Dancing Queen",
+        "Waterloo",
+        "SOS",
+        "Mamma Mia"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Japanese charts",
+        "1976",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA studio album spent two weeks at No. 1 in Japan in 1979?",
+      "answers": [
+        "Arrival",
+        "Super Trouper",
+        "The Visitors",
+        "Voulez-Vous"
+      ],
+      "correctAnswer": "Voulez-Vous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Japanese charts",
+        "1979",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song did the four future members of ABBA perform at the Yamaha World Popular Song Contest in Tokyo in 1972?",
+      "answers": [
+        "Ring Ring",
+        "Merry-Go-Round",
+        "Santa Rosa",
+        "People Need Love"
+      ],
+      "correctAnswer": "Santa Rosa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Festivals",
+        "1972",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which month was designated ABBA Month in Japan in 1978?",
+      "answers": [
+        "November",
+        "July",
+        "May",
+        "September"
+      ],
+      "correctAnswer": "July",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Promotion",
+        "1978",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which arena hosted the opening concert of ABBA's 1980 Japanese tour?",
+      "answers": [
+        "Nippon Budokan",
+        "Tokyo Dome",
+        "Osaka-jō Hall",
+        "Saitama Super Arena"
+      ],
+      "correctAnswer": "Nippon Budokan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "1980",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many concerts did ABBA perform on their 1980 Japanese tour?",
+      "answers": [
+        "6",
+        "15",
+        "22",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "1980",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which label issued People Need Love in the United States before ABBA signed to Atlantic?",
+      "answers": [
+        "Columbia",
+        "Capitol",
+        "Playboy Records",
+        "Motown"
+      ],
+      "correctAnswer": "Playboy Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Record labels",
+        "1972",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of Waterloo?",
+      "answers": [
+        "12",
+        "6",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "US charts",
+        "1974",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which month was declared ABBA Month in the United States in 1978?",
+      "answers": [
+        "May",
+        "July",
+        "April",
+        "October"
+      ],
+      "correctAnswer": "May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Promotion",
+        "1978",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two singers joined ABBA in the American television special broadcast during their 1978 promotional campaign?",
+      "answers": [
+        "Diana Ross and Barry Gibb",
+        "Cher and Elton John",
+        "Linda Ronstadt and Neil Diamond",
+        "Olivia Newton-John and Andy Gibb"
+      ],
+      "correctAnswer": "Olivia Newton-John and Andy Gibb",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "1978",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song released as a North American single from The Visitors reached No. 27 on the Billboard Hot 100?",
+      "answers": [
+        "Head Over Heels",
+        "Soldiers",
+        "When All Is Said and Done",
+        "One of Us"
+      ],
+      "correctAnswer": "When All Is Said and Done",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "US charts",
+        "1982",
+        "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which single was ABBA's last chart-topper in Sweden during their original recording career?",
+      "answers": [
+        "Chiquitita",
+        "Summer Night City",
+        "Super Trouper",
+        "One of Us"
+      ],
+      "correctAnswer": "Summer Night City",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Swedish charts",
+        "1978",
+        "Source: https://abbasite.com/articles/25-years-of-summer-night-city/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Waterloo album track became a Swedish Tio i topp chart No. 1 and was later promoted as a single in Australia and New Zealand?",
+      "answers": [
+        "Hasta Mañana",
+        "Watch Out",
+        "King Kong Song",
+        "What About Livingstone"
+      ],
+      "correctAnswer": "Hasta Mañana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "International charts",
+        "1974",
+        "Source: https://abbasite.com/articles/hasta-manana-the-song-that-didnt-enter-eurovision/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -661,7 +973,14 @@
     "awardSourceRecheck": {
       "date": "2026-11-28",
       "verified": "Edison category and winner, Grammy Hall of Fame, Grammy profile totals, 2006 and 2022 Grammis awards, Eurovision jubilee, National Recording Registry, Vocal Group Hall of Fame, Rockbjörnen 2009, 1999 and 2022, royal order and sales milestone. 1977 BRIT nomination corroborated by secondary archive; original official archive not recovered.",
-      "added": 2
+      "added": 2,
+      "confirmedLinks": [
+        "https://vocalgroup.org/album_category/2002-inductee/?events=next&lang=en",
+        "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2024/",
+        "https://grammis.se/om-grammis/grammisvinnare-genom-aren/",
+        "https://www.grammy.com/awards/hall-of-fame-award/",
+        "https://www.edisons.nl/pop/edities/1978/"
+      ]
     },
     "ukSinglesRecheck": {
       "source": "https://www.45cat.com/artist/abba/uk",
@@ -674,6 +993,18 @@
       "rows": 14100,
       "exactMatches": 0,
       "scope": "All ten original source JSON archives parsed; 26 supplement questions compared before the final Happy Hawaii item, whose wording separately checked against Pack 821. Fourteen legacy rows had ABBA references; none tested the same newly added facts. Current live bank beyond original archive not screened."
+    },
+    "internationalReview": {
+      "added": 13,
+      "sources": [
+        "https://abbasite.com/articles/in-focus-abba-in-japan/",
+        "https://abbasite.com/articles/abba-in-the-united-states/",
+        "https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/",
+        "https://abbasite.com/articles/25-years-of-summer-night-city/",
+        "https://abbasite.com/articles/hasta-manana-the-song-that-didnt-enter-eurovision/"
+      ],
+      "scope": "Official artist histories US, Japan, Nordic charts and Australian/New Zealand Hasta Mañana release; not exhaustive international charts.",
+      "remaining": "Other major overseas variants and charts, historical awards and full current bank screening."
     }
   }
 }
