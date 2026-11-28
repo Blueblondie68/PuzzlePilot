@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT - NOT LIVE; no permanent IDs allocated",
+  "status": "STAGED - NOT LIVE - permanent IDs not allocated",
   "originalQuestions": [
     {
       "pack": 25,
@@ -11,9 +11,9 @@
     }
   ],
   "remaining": [
-    "Check against complete current question bank including TV, film, retired and unconnected packs; code search returned no matches and container has no GitHub network access.",
-    "Complete remaining album track, music awards and songwriter/rarity coverage; verify later catalogue and 2026 developments.",
-    "Picture assets and album-cover permissions outstanding. Do not connect or mark artist complete."
+    "Complete current TV, film, retired and later music pack duplicate check; GitHub code search returned no results and direct clone cannot resolve host.",
+    "Check every remaining draft album-track and award detail; several official album detail pages timed out. Check 2025–26 release details and catalogue completeness.",
+    "Picture assets and permissions outstanding; no live connection."
   ],
   "questions": [
     {
@@ -2737,6 +2737,678 @@
         "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which vocal trio backed Cilla Black during her Abbey Road recording of 'Alfie'?",
+      "answers": [
+        "The Beverley Sisters",
+        "The Vernons Girls",
+        "The Breakaways",
+        "The Ladybirds"
+      ],
+      "correctAnswer": "The Breakaways",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Recording sessions",
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "In which Abbey Road studio did Cilla Black record 'Alfie'?",
+      "answers": [
+        "Studio Two",
+        "Studio Three",
+        "The Penthouse",
+        "Studio One"
+      ],
+      "correctAnswer": "Studio One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Recording sessions",
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which single was the best-selling UK single by a female solo artist of the 1960s?",
+      "answers": [
+        "Anyone Who Had a Heart",
+        "You're My World",
+        "Downtown",
+        "You Don't Have to Say You Love Me"
+      ],
+      "correctAnswer": "Anyone Who Had a Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Chart records",
+        "Source: https://www.officialcharts.com/songs/cilla-black-anyone-who-had-a-heart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "At which club did Brian Epstein see Cilla Black perform shortly before signing her?",
+      "answers": [
+        "The 100 Club",
+        "The Blue Angel",
+        "The Marquee",
+        "The Flamingo"
+      ],
+      "correctAnswer": "The Blue Angel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Early career",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who took over management of Cilla Black's career after the death of her husband Bobby?",
+      "answers": [
+        "Jack Willis",
+        "Brian Epstein",
+        "Robert Willis",
+        "Ben Willis"
+      ],
+      "correctAnswer": "Robert Willis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1999",
+        "Management",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which record label released Cilla Black's single 'Heart and Soul'?",
+      "answers": [
+        "Towerbell",
+        "Pye",
+        "Decca",
+        "Columbia"
+      ],
+      "correctAnswer": "Columbia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Record labels",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song was the B-side of Cilla Black and Dusty Springfield's 1993 UK single 'Heart and Soul'?",
+      "answers": [
+        "A Dream Come True",
+        "Shy of Love",
+        "Someone",
+        "Opening Night"
+      ],
+      "correctAnswer": "A Dream Come True",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of Cilla Black's solo songs was the B-side of her 1993 UK duet with Barry Manilow?",
+      "answers": [
+        "Surround Yourself with Sorrow",
+        "Through the Years",
+        "Step Inside Love",
+        "A Fool Am I"
+      ],
+      "correctAnswer": "Through the Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song by Cilla Black was used at the close of 'Cilla - The Musical'?",
+      "answers": [
+        "Alfie Darling",
+        "Silly Boy",
+        "Through the Years",
+        "Child of Mine"
+      ],
+      "correctAnswer": "Through the Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2017",
+        "Musicals",
+        "musicals",
+        "Source: https://www.cherryred.co.uk/cilla-black-especially-for-you-revisited-classics-amp-collectibles-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which artist duetted with Cilla Black on 'That's What Friends Are For' on her album 'Through the Years'?",
+      "answers": [
+        "Tom Jones",
+        "Elton John",
+        "David Essex",
+        "Cliff Richard"
+      ],
+      "correctAnswer": "Cliff Richard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Duets",
+        "Source: https://tidal.com/album/through-the-years/54820224"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album was her last to feature new studio recordings during her lifetime?",
+      "answers": [
+        "Beginnings",
+        "Cilla's World",
+        "Through the Years",
+        "Modern Priscilla"
+      ],
+      "correctAnswer": "Beginnings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2003",
+        "Albums",
+        "Source: https://www.cherryred.co.uk/cilla-black-cilla-all-mixed-up-beginnings-revisited-2-disc-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which digital remix album celebrated Cilla Black's career in 2009?",
+      "answers": [
+        "Surprisingly Cilla",
+        "Cilla All Mixed Up",
+        "Cilla's World",
+        "Classics & Collectibles"
+      ],
+      "correctAnswer": "Cilla All Mixed Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2009",
+        "Remixes",
+        "Source: https://www.cherryred.co.uk/cilla-black-cilla-all-mixed-up-beginnings-revisited-2-disc-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which record company issued the deluxe reissue pairing 'Especially for You' with 'Classics & Collectibles'?",
+      "answers": [
+        "Pye",
+        "Island",
+        "Cherry Red",
+        "Decca"
+      ],
+      "correctAnswer": "Cherry Red",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2019",
+        "Reissues",
+        "Source: https://www.cherryred.co.uk/cilla-black-especially-for-you-revisited-classics-amp-collectibles-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which 1976 stage revue supplied two recordings for Cilla Black's 'Classics & Collectibles'?",
+      "answers": [
+        "Cilla at the Palladium",
+        "Cilla at the Savoy",
+        "Cilla at the Albert Hall",
+        "Cilla at the Palace"
+      ],
+      "correctAnswer": "Cilla at the Palace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Live performances",
+        "Source: https://www.cherryred.co.uk/cilla-black-especially-for-you-revisited-classics-amp-collectibles-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who created new mixes from the original session recordings of Cilla Black's 'Especially for You' in 2019?",
+      "answers": [
+        "Ted Carfrae",
+        "George Martin",
+        "Mike Hurst",
+        "Joe Meek"
+      ],
+      "correctAnswer": "Ted Carfrae",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2019",
+        "Remixes",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which BBC DJ's previously unaired interview was included with the 2019 reissue of 'Especially for You'?",
+      "answers": [
+        "John Peel",
+        "Peter Powell",
+        "Tony Blackburn",
+        "Ken Bruce"
+      ],
+      "correctAnswer": "Peter Powell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2019",
+        "Radio crossover",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Art Garfunkel song from the film 'Watership Down' did Cilla Black cover on 'Especially for You'?",
+      "answers": [
+        "America",
+        "Homeward Bound",
+        "Bright Eyes",
+        "The Boxer"
+      ],
+      "correctAnswer": "Bright Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Film crossover",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Bee Gees ballad was recorded by Cilla Black for her 1971 album 'Images'?",
+      "answers": [
+        "Stayin' Alive",
+        "Too Much Heaven",
+        "Tragedy",
+        "First of May"
+      ],
+      "correctAnswer": "First of May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Cover versions",
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which group originally had a hit with 'Make It with You', recorded by Cilla Black for 'Images'?",
+      "answers": [
+        "Bread",
+        "America",
+        "The Hollies",
+        "The Association"
+      ],
+      "correctAnswer": "Bread",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Cover versions",
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song did Cilla Black perform in the film 'Ferry Cross the Mersey'?",
+      "answers": [
+        "Love of the Loved",
+        "Is It Love",
+        "Alfie",
+        "Step Inside Love"
+      ],
+      "correctAnswer": "Is It Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Film crossover",
+        "Source: https://www.allmusic.com/artist/cilla-black-mn0000122023/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What BPI certification did Cilla Black's 1980 album 'Especially for You' achieve?",
+      "answers": [
+        "Platinum",
+        "Double Platinum",
+        "Silver",
+        "Gold"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Certification",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the Cilla Black song title: 'Surround Yourself with ...'.",
+      "answers": [
+        "Joy",
+        "Hope",
+        "Dreams",
+        "Sorrow"
+      ],
+      "correctAnswer": "Sorrow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Missing titles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's single 'I've Been ... Before'.",
+      "answers": [
+        "Wrong",
+        "Lost",
+        "Loved",
+        "Here"
+      ],
+      "correctAnswer": "Wrong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Missing titles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's single 'A Fool ...'.",
+      "answers": [
+        "For Love",
+        "Am I",
+        "Are You",
+        "Was I"
+      ],
+      "correctAnswer": "Am I",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Missing titles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's single 'I Only Live to ... You'.",
+      "answers": [
+        "Find",
+        "See",
+        "Love",
+        "Hold"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1967",
+        "Missing titles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's 1969 single 'If I Thought You'd Ever Change Your ...'.",
+      "answers": [
+        "Heart",
+        "Life",
+        "Plans",
+        "Mind"
+      ],
+      "correctAnswer": "Mind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Missing titles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
     }
-  ]
+  ],
+  "verification": {
+    "legacyRowsChecked": 14100,
+    "exactWordingMatches": 0,
+    "legacyCillaRelated": [
+      {
+        "pack": 25,
+        "id": "music_0578",
+        "question": "Which artist recorded Anyone Who Had a Heart in 1964?",
+        "answer": "Cilla Black"
+      },
+      {
+        "pack": 27,
+        "id": "music_0770",
+        "question": "Which artist recorded You're My World?",
+        "answer": "Cilla Black"
+      }
+    ],
+    "internalQuestionCount": 132,
+    "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
+    "lastReview": "2026-11-28"
+  }
 }
