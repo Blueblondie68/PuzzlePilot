@@ -2812,6 +2812,435 @@
         "Source: https://charts.nz/artist/abba-45"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which language version of Ring Ring topped Sweden's combined singles and albums sales chart while the English version and album occupied the next two positions?",
+      "answers": [
+        "Swedish",
+        "German",
+        "French",
+        "Spanish"
+      ],
+      "correctAnswer": "Swedish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "1973",
+        "Source: https://www.universalmusic.ca/2023/03/23/abba-ring-ring-50th-anniversary/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which early ABBA single reached No. 1 on Sweden's vote-based Tio i topp chart without entering the combined sales chart?",
+      "answers": [
+        "People Need Love",
+        "He Is Your Brother",
+        "Love Isn't Easy (But It Sure Is Hard Enough)",
+        "Ring Ring"
+      ],
+      "correctAnswer": "He Is Your Brother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "1972",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/",
+        "Source: https://en.wikipedia.org/wiki/ABBA_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which 2021 ABBA song ended the group's decades-long absence from No. 1 on Sweden's singles chart?",
+      "answers": [
+        "I Still Have Faith in You",
+        "Just a Notion",
+        "Don't Shut Me Down",
+        "When You Danced with Me"
+      ],
+      "correctAnswer": "Don't Shut Me Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "2021",
+        "Source: https://swedishcharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Voyage song besides Don't Shut Me Down and I Still Have Faith in You entered Sweden's top ten in 2021?",
+      "answers": [
+        "Just a Notion",
+        "Bumblebee",
+        "Little Things",
+        "When You Danced with Me"
+      ],
+      "correctAnswer": "When You Danced with Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "2021",
+        "Source: https://swedishcharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which festive ABBA song reached the Swedish singles top five after charting from December 1999?",
+      "answers": [
+        "Happy New Year",
+        "Little Things",
+        "I Have a Dream",
+        "The Way Old Friends Do"
+      ],
+      "correctAnswer": "Happy New Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "1999",
+        "new_year",
+        "Source: https://swedishcharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA studio album did not reach No. 1 in Norway, unlike every subsequent original studio album including Voyage?",
+      "answers": [
+        "Waterloo",
+        "Ring Ring",
+        "ABBA",
+        "The Visitors"
+      ],
+      "correctAnswer": "Ring Ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Norway",
+        "1973",
+        "Source: https://norwegiancharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA singles reached No. 1 on Norway's singles chart during the group's original career?",
+      "answers": [
+        "Fernando and Mamma Mia",
+        "SOS and Super Trouper",
+        "Waterloo and Dancing Queen",
+        "The Winner Takes It All and Chiquitita"
+      ],
+      "correctAnswer": "Waterloo and Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Norway",
+        "Source: https://norwegiancharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single spent 32 weeks on the Norwegian singles chart from its debut in 1976?",
+      "answers": [
+        "Fernando",
+        "Money, Money, Money",
+        "Mamma Mia",
+        "Dancing Queen"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Norway",
+        "1976",
+        "Source: https://norwegiancharts.com/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which 1979 ABBA single was their final No. 1 single during their original career in New Zealand?",
+      "answers": [
+        "Does Your Mother Know",
+        "Chiquitita",
+        "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "Voulez-Vous"
+      ],
+      "correctAnswer": "Chiquitita",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1979",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation reached No. 1 in New Zealand in 2007, unlike the earlier Gold compilation which peaked at No. 3?",
+      "answers": [
+        "The Definitive Collection",
+        "Love Stories",
+        "Number Ones",
+        "Icon"
+      ],
+      "correctAnswer": "Number Ones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "2007",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which studio album followed Arrival as ABBA's next No. 1 album in New Zealand?",
+      "answers": [
+        "Voulez-Vous",
+        "Super Trouper",
+        "The Visitors",
+        "ABBA – The Album"
+      ],
+      "correctAnswer": "ABBA – The Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1978",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single peaked at No. 25 in Britain but topped the Dutch National Hitparade in 1982?",
+      "answers": [
+        "Head Over Heels",
+        "Under Attack",
+        "The Day Before You Came",
+        "One of Us"
+      ],
+      "correctAnswer": "Head Over Heels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Netherlands",
+        "1982",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/",
+        "Source: https://www.officialcharts.com/artist/8604/ABBA/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single reached only No. 32 in Britain but topped the Finnish national singles chart in 1982?",
+      "answers": [
+        "Head Over Heels",
+        "The Day Before You Came",
+        "Under Attack",
+        "Thank You for the Music"
+      ],
+      "correctAnswer": "The Day Before You Came",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Finland",
+        "1982",
+        "Source: https://abbaomnibus.com/discs/number-one-singles/",
+        "Source: https://www.officialcharts.com/artist/8604/ABBA/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which group has the only album ahead of ABBA Gold on the Official Charts Company's list of Britain's best-selling albums?",
+      "answers": [
+        "The Beatles",
+        "Fleetwood Mac",
+        "Queen",
+        "Pink Floyd"
+      ],
+      "correctAnswer": "Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/8604/ABBA/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation charted on the Billboard 200 for 61 weeks from 1976 and peaked at No. 48?",
+      "answers": [
+        "Greatest Hits Vol. 2",
+        "The Singles – The First Ten Years",
+        "The Definitive Collection",
+        "Greatest Hits"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1976",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA studio album reached No. 17 on the Billboard 200 in 1980, a higher position than Arrival and Voulez-Vous?",
+      "answers": [
+        "Super Trouper",
+        "The Visitors",
+        "Waterloo",
+        "ABBA"
+      ],
+      "correctAnswer": "Super Trouper",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1980",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the peak Billboard 200 position of ABBA's first album to chart in America, Waterloo?",
+      "answers": [
+        "45",
+        "145",
+        "14",
+        "75"
+      ],
+      "correctAnswer": "145",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1974",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -2954,6 +3383,18 @@
         "previousStaged": 91,
         "exactWordingMatches": 0
       }
+    },
+    "scandinavianChartReview": {
+      "date": "2026-11-28",
+      "added": 17,
+      "scope": "Sweden, Norway and New Zealand artist chart archives opened and read; selected distinct local achievements, early combined chart and vote-based chart distinctions, Dutch and Finnish chart exceptions, additional US album results and UK record. Previous US and NZ chart questions corroborated. Dutch National Hitparade distinguished from Dutch Top 40.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 113,
+        "exactWordingMatches": 0
+      },
+      "remaining": "Further territory-specific chart and catalogue review, original historical award evidence, current full-bank semantic and ID checks; pictures and lyrics deferred. Not complete."
     }
   }
 }
