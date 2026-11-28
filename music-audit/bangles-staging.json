@@ -1,0 +1,2318 @@
+{
+  "artist": "The Bangles",
+  "proposedPack": 839,
+  "status": "STAGED — no live connection; pending current bank check, final coverage verification and image rights",
+  "originalQuestions": [
+    {
+      "pack": 18,
+      "id": "music_0144",
+      "action": "retain"
+    },
+    {
+      "pack": 21,
+      "id": "music_0217",
+      "action": "retain"
+    },
+    {
+      "pack": 21,
+      "id": "music_0218",
+      "action": "proposed retire; same artist/song fact as music_0144"
+    },
+    {
+      "pack": 23,
+      "id": "music_0434",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3878",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3879",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3880",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3881",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3882",
+      "action": "retain"
+    },
+    {
+      "pack": 144,
+      "id": "music_12470",
+      "action": "retain"
+    },
+    {
+      "pack": 157,
+      "id": "music_13745",
+      "action": "retain"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "In which city did The Bangles form?",
+      "answers": [
+        "Los Angeles",
+        "San Francisco",
+        "Seattle",
+        "Chicago"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Formation",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What name did The Bangles use when they first emerged?",
+      "answers": [
+        "The Bracelets",
+        "The Bangs",
+        "The Bangles Five",
+        "The Go-Go Girls"
+      ],
+      "correctAnswer": "The Bangs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Formation",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which two members of The Bangles are sisters?",
+      "answers": [
+        "Annette Zilinskas and Debbi Peterson",
+        "Michael Steele and Vicki Peterson",
+        "Vicki and Debbi Peterson",
+        "Susanna Hoffs and Michael Steele"
+      ],
+      "correctAnswer": "Vicki and Debbi Peterson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Band members",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which founding Bangles member was their drummer?",
+      "answers": [
+        "Vicki Peterson",
+        "Annette Zilinskas",
+        "Michael Steele",
+        "Debbi Peterson"
+      ],
+      "correctAnswer": "Debbi Peterson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Instruments",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who was the original bassist of The Bangles?",
+      "answers": [
+        "Annette Zilinskas",
+        "Michael Steele",
+        "Vicki Peterson",
+        "Susanna Hoffs"
+      ],
+      "correctAnswer": "Annette Zilinskas",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Band members",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who replaced Annette Zilinskas on bass in 1983?",
+      "answers": [
+        "Jane Wiedlin",
+        "Michael Steele",
+        "Kathy Valentine",
+        "Charlotte Caffey"
+      ],
+      "correctAnswer": "Michael Steele",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1983",
+        "Band members",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which all-female rock band had Michael Steele belonged to before joining The Bangles?",
+      "answers": [
+        "Fanny",
+        "Vixen",
+        "The Runaways",
+        "The Go-Go's"
+      ],
+      "correctAnswer": "The Runaways",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1983",
+        "Band history",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What is Michael Steele's birth name?",
+      "answers": [
+        "Susan Anne Peterson",
+        "Michelle Ann Steele",
+        "Nancy Ann Hoffs",
+        "Susan Nancy Thomas"
+      ],
+      "correctAnswer": "Susan Nancy Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1955",
+        "Band members",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Los Angeles music scene was associated with The Bangles' early career?",
+      "answers": [
+        "Paisley Underground",
+        "Madchester",
+        "New Romantic",
+        "No Wave"
+      ],
+      "correctAnswer": "Paisley Underground",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "History",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which band did Annette Zilinskas leave The Bangles to front?",
+      "answers": [
+        "The Three O'Clock",
+        "Blood on the Saddle",
+        "The Pandoras",
+        "The Dream Syndicate"
+      ],
+      "correctAnswer": "Blood on the Saddle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1983",
+        "Band history",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which record label released The Bangles' first full-length studio album?",
+      "answers": [
+        "Motown",
+        "Island",
+        "Columbia",
+        "Capitol"
+      ],
+      "correctAnswer": "Columbia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Record labels",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the title of The Bangles' first full-length studio album?",
+      "answers": [
+        "Different Light",
+        "Everything",
+        "Doll Revolution",
+        "All Over the Place"
+      ],
+      "correctAnswer": "All Over the Place",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Albums",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song opens the original All Over the Place album?",
+      "answers": [
+        "Hero Takes a Fall",
+        "James",
+        "Restless",
+        "Going Down to Liverpool"
+      ],
+      "correctAnswer": "Hero Takes a Fall",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song closes the original All Over the Place album?",
+      "answers": [
+        "Dover Beach",
+        "More Than Meets the Eye",
+        "Silent Treatment",
+        "Tell Me"
+      ],
+      "correctAnswer": "More Than Meets the Eye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who appeared as the chauffeur in the Going Down to Liverpool video?",
+      "answers": [
+        "Patrick Stewart",
+        "George Takei",
+        "Leonard Nimoy",
+        "William Shatner"
+      ],
+      "correctAnswer": "Leonard Nimoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=Zj7OJeyhq2Q"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which musician wrote Going Down to Liverpool?",
+      "answers": [
+        "Prince",
+        "Alex Chilton",
+        "Jules Shear",
+        "Kimberley Rew"
+      ],
+      "correctAnswer": "Kimberley Rew",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/28384775-f2d6-4140-a179-47c415bc7078"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which of The Bangles' 1984 UK singles had Where Were You When I Needed You on its B-side?",
+      "answers": [
+        "Hero Takes a Fall",
+        "Going Down to Liverpool",
+        "Manic Monday",
+        "Following"
+      ],
+      "correctAnswer": "Hero Takes a Fall",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the B-side of the original 1984 UK Going Down to Liverpool single?",
+      "answers": [
+        "Let It Go",
+        "Dover Beach",
+        "Not Like You",
+        "Return Post"
+      ],
+      "correctAnswer": "Dover Beach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which track backed Manic Monday on its original UK 7-inch single?",
+      "answers": [
+        "Not Like You",
+        "Bell Jar",
+        "In a Different Light",
+        "Return Post"
+      ],
+      "correctAnswer": "In a Different Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who wrote Manic Monday for The Bangles?",
+      "answers": [
+        "Rick Rubin",
+        "Billy Steinberg",
+        "Paul Simon",
+        "Prince"
+      ],
+      "correctAnswer": "Prince",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Songwriting",
+        "Source: https://www.latimes.com/archives/la-xpm-1986-01-12-ca-27080-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Under what name was Prince credited as the writer of Manic Monday?",
+      "answers": [
+        "Christopher",
+        "Jamie Starr",
+        "Alexander Nevermind",
+        "Joey Coco"
+      ],
+      "correctAnswer": "Christopher",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Songwriting",
+        "Source: https://www.latimes.com/archives/la-xpm-1986-01-12-ca-27080-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Prince film features a character sharing his Manic Monday songwriting pseudonym?",
+      "answers": [
+        "Sign o' the Times",
+        "Under the Cherry Moon",
+        "Purple Rain",
+        "Graffiti Bridge"
+      ],
+      "correctAnswer": "Under the Cherry Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Film connection",
+        "Source: https://www.latimes.com/archives/la-xpm-1986-01-12-ca-27080-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK Singles Chart peak of Manic Monday?",
+      "answers": [
+        "3",
+        "11",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/bangles-manic-monday/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which single kept Manic Monday off the UK No. 1 spot in its peak week?",
+      "answers": [
+        "A Different Corner by George Michael",
+        "When the Going Gets Tough by Billy Ocean",
+        "Kiss by Prince",
+        "Chain Reaction by Diana Ross"
+      ],
+      "correctAnswer": "Chain Reaction by Diana Ross",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "near_miss_no_1",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19860309/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "How many weeks did Manic Monday spend at No. 2 in the UK?",
+      "answers": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "One",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/bangles-manic-monday/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song by Prince blocked his own composition Manic Monday from No. 1 in the US?",
+      "answers": [
+        "When Doves Cry",
+        "Kiss",
+        "Purple Rain",
+        "Raspberry Beret"
+      ],
+      "correctAnswer": "Kiss",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "US chart near-miss",
+        "Source: https://en.wikipedia.org/wiki/Manic_Monday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who wrote If She Knew What She Wants?",
+      "answers": [
+        "Paul Simon",
+        "Elvis Costello",
+        "Jules Shear",
+        "Liam Sternberg"
+      ],
+      "correctAnswer": "Jules Shear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/28384775-f2d6-4140-a179-47c415bc7078"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song was the UK 7-inch B-side of If She Knew What She Wants?",
+      "answers": [
+        "Return Post",
+        "In a Different Light",
+        "Not Like You",
+        "Angels Don't Fall in Love"
+      ],
+      "correctAnswer": "Angels Don't Fall in Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which songwriter composed Walk Like an Egyptian?",
+      "answers": [
+        "Liam Sternberg",
+        "Prince",
+        "Kimberley Rew",
+        "Tom Kelly"
+      ],
+      "correctAnswer": "Liam Sternberg",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Walk_Like_an_Egyptian"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK chart peak of Walk Like an Egyptian in its original run?",
+      "answers": [
+        "7",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "How many consecutive weeks did Walk Like an Egyptian top the US Hot 100?",
+      "answers": [
+        "Two",
+        "Six",
+        "Four",
+        "One"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Walk_Like_an_Egyptian"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song backed Walk Like an Egyptian on its original UK 7-inch single?",
+      "answers": [
+        "Bell Jar",
+        "Dover Beach",
+        "Return Post",
+        "Not Like You"
+      ],
+      "correctAnswer": "Not Like You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which band member sang the second verse of Walk Like an Egyptian?",
+      "answers": [
+        "Michael Steele",
+        "Susanna Hoffs",
+        "Vicki Peterson",
+        "Debbi Peterson"
+      ],
+      "correctAnswer": "Michael Steele",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Vocals",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single had Return Post as its UK 7-inch B-side?",
+      "answers": [
+        "Eternal Flame",
+        "Walking Down Your Street",
+        "Manic Monday",
+        "In Your Room"
+      ],
+      "correctAnswer": "Walking Down Your Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Michael Steele composition appeared as a UK single in 1987?",
+      "answers": [
+        "Glitter Years",
+        "Complicated Girl",
+        "Following",
+        "Nickel Romeo"
+      ],
+      "correctAnswer": "Following",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Singles",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which track appeared on the UK 7-inch B-side of Following?",
+      "answers": [
+        "Bell Jar",
+        "Not Like You",
+        "Let It Go",
+        "Dover Beach"
+      ],
+      "correctAnswer": "Dover Beach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which band originally recorded September Gurls?",
+      "answers": [
+        "Big Star",
+        "The Byrds",
+        "The Hollies",
+        "The Kinks"
+      ],
+      "correctAnswer": "Big Star",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Cover versions",
+        "Source: https://www.allmusic.com/artist/bangles-p3625"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "On which Bangles studio album does September Gurls appear?",
+      "answers": [
+        "Doll Revolution",
+        "Different Light",
+        "Everything",
+        "All Over the Place"
+      ],
+      "correctAnswer": "Different Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which award did The Bangles win at the 1987 BRIT Awards?",
+      "answers": [
+        "Best International Solo Artist",
+        "Best British Album",
+        "Best International Group",
+        "Best British Group"
+      ],
+      "correctAnswer": "Best International Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1987/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "For which MTV award was Walk Like an Egyptian nominated in 1987?",
+      "answers": [
+        "Best Rap Video",
+        "Best Dance Video",
+        "Best Video from a Film",
+        "Best Group Video"
+      ],
+      "correctAnswer": "Best Group Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Awards",
+        "Source: https://www.awardsandshows.com/features/mtv-vmas-1987-480.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who originally performed A Hazy Shade of Winter?",
+      "answers": [
+        "Simon & Garfunkel",
+        "The Mamas & the Papas",
+        "The Everly Brothers",
+        "The Carpenters"
+      ],
+      "correctAnswer": "Simon & Garfunkel",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Greatest_Hits_(The_Bangles_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which film soundtrack featured The Bangles' Hazy Shade of Winter?",
+      "answers": [
+        "Some Kind of Wonderful",
+        "Less Than Zero",
+        "The Breakfast Club",
+        "Pretty in Pink"
+      ],
+      "correctAnswer": "Less Than Zero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Film music",
+        "winter",
+        "Source: https://en.wikipedia.org/wiki/Greatest_Hits_(The_Bangles_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What UK chart position did Hazy Shade of Winter reach?",
+      "answers": [
+        "1",
+        "23",
+        "11",
+        "2"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "UK charts",
+        "winter",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Tiffany single blocked Hazy Shade of Winter from No. 1 on the US Hot 100?",
+      "answers": [
+        "I Think We're Alone Now",
+        "All This Time",
+        "Radio Romance",
+        "Could've Been"
+      ],
+      "correctAnswer": "Could've Been",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "US chart near-miss",
+        "winter",
+        "Source: https://hitstory.app/chart/us/1988-02-06"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which MTV VMA category included Hazy Shade of Winter in 1988?",
+      "answers": [
+        "Best Video from a Film",
+        "Best Dance Video",
+        "Best Rap Video",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Best Video from a Film",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Awards",
+        "winter",
+        "Source: https://www.awardsandshows.com/features/mtv-vmas-1988-481.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which artist appeared on the flip side of the 1988 UK Hazy Shade of Winter single?",
+      "answers": [
+        "Pat Benatar",
+        "Joan Jett and the Blackhearts",
+        "Heart",
+        "The Go-Go's"
+      ],
+      "correctAnswer": "Joan Jett and the Blackhearts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "B-sides",
+        "winter",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which album followed Different Light?",
+      "answers": [
+        "All Over the Place",
+        "Sweetheart of the Sun",
+        "Everything",
+        "Doll Revolution"
+      ],
+      "correctAnswer": "Everything",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Albums",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song opens Everything?",
+      "answers": [
+        "Eternal Flame",
+        "Bell Jar",
+        "Watching the Sky",
+        "In Your Room"
+      ],
+      "correctAnswer": "In Your Room",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which track backed In Your Room on the original UK 7-inch single?",
+      "answers": [
+        "Bell Jar",
+        "Return Post",
+        "Dover Beach",
+        "Let It Go"
+      ],
+      "correctAnswer": "Bell Jar",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which songwriting pair co-wrote Eternal Flame with Susanna Hoffs?",
+      "answers": [
+        "Bernie Taupin and Elton John",
+        "Billy Steinberg and Tom Kelly",
+        "Stock and Aitken",
+        "Burt Bacharach and Hal David"
+      ],
+      "correctAnswer": "Billy Steinberg and Tom Kelly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "Songwriting",
+        "valentines",
+        "wedding",
+        "Source: https://www.theguardian.com/culture/2021/may/03/vocals-nude-bangles-eternal-flame-susanna-hoffs-how-we-made"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which singer's memorial at Graceland helped inspire Eternal Flame?",
+      "answers": [
+        "Buddy Holly",
+        "Roy Orbison",
+        "Elvis Presley",
+        "John Lennon"
+      ],
+      "correctAnswer": "Elvis Presley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "Song history",
+        "valentines",
+        "wedding",
+        "Source: https://www.theguardian.com/culture/2021/may/03/vocals-nude-bangles-eternal-flame-susanna-hoffs-how-we-made"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "How many weeks did Eternal Flame top the UK Singles Chart?",
+      "answers": [
+        "One",
+        "Two",
+        "Six",
+        "Four"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "UK charts",
+        "valentines",
+        "wedding",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song was on the B-side of the original UK Eternal Flame 7-inch?",
+      "answers": [
+        "What I Meant to Say",
+        "Dover Beach",
+        "Return Post",
+        "Bell Jar"
+      ],
+      "correctAnswer": "What I Meant to Say",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single reached No. 23 in the UK following Eternal Flame?",
+      "answers": [
+        "Something That You Said",
+        "Be with You",
+        "I'll Set You Free",
+        "Following"
+      ],
+      "correctAnswer": "Be with You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song backed Be with You on its original UK 7-inch single?",
+      "answers": [
+        "Return Post",
+        "Not Like You",
+        "Let It Go",
+        "Bell Jar"
+      ],
+      "correctAnswer": "Let It Go",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song was on the B-side of the original UK I'll Set You Free remix 7-inch?",
+      "answers": [
+        "Bell Jar",
+        "Dover Beach",
+        "Not Like You",
+        "Watching the Sky"
+      ],
+      "correctAnswer": "Watching the Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bangles/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "In which year did The Bangles begin their original lengthy hiatus?",
+      "answers": [
+        "1989",
+        "1987",
+        "1993",
+        "1995"
+      ],
+      "correctAnswer": "1989",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "History",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which compilation album reached No. 4 on the UK Albums Chart in 1990?",
+      "answers": [
+        "Gold",
+        "Greatest Hits",
+        "Everything",
+        "The Essential Bangles"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1990",
+        "Compilations",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which film featured the reunion-era Bangles song Get the Girl?",
+      "answers": [
+        "Austin Powers in Goldmember",
+        "Wayne's World",
+        "Austin Powers: The Spy Who Shagged Me",
+        "Austin Powers: International Man of Mystery"
+      ],
+      "correctAnswer": "Austin Powers: The Spy Who Shagged Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1999",
+        "Film music",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the title of the 2003 Bangles reunion studio album?",
+      "answers": [
+        "Sweetheart of the Sun",
+        "Everything",
+        "Watching the Sky",
+        "Doll Revolution"
+      ],
+      "correctAnswer": "Doll Revolution",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which musician wrote Tear Off Your Own Head (It's a Doll Revolution)?",
+      "answers": [
+        "Elvis Costello",
+        "Paul Weller",
+        "Nick Lowe",
+        "Jeff Lynne"
+      ],
+      "correctAnswer": "Elvis Costello",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which producer worked with The Bangles on Doll Revolution?",
+      "answers": [
+        "Glyn Johns",
+        "Brad Wood",
+        "Matthew Sweet",
+        "Rick Rubin"
+      ],
+      "correctAnswer": "Brad Wood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which single from Doll Revolution reached No. 38 in the UK?",
+      "answers": [
+        "Stealing Rosemary",
+        "Mixed Messages",
+        "Something That You Said",
+        "I Will Take Care of You"
+      ],
+      "correctAnswer": "Something That You Said",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which member of The Go-Go's co-wrote Something That You Said?",
+      "answers": [
+        "Belinda Carlisle",
+        "Gina Schock",
+        "Kathy Valentine",
+        "Charlotte Caffey"
+      ],
+      "correctAnswer": "Charlotte Caffey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which group had previously recorded Vicki Peterson's Mixed Messages and The Rain Song?",
+      "answers": [
+        "Continental Drifters",
+        "The Dream Syndicate",
+        "The Runaways",
+        "The Three O'Clock"
+      ],
+      "correctAnswer": "Continental Drifters",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Band history",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which track closes the standard Doll Revolution album?",
+      "answers": [
+        "Lost at Sea",
+        "Grateful",
+        "Between the Two",
+        "Nickel Romeo"
+      ],
+      "correctAnswer": "Grateful",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the title of The Bangles' concert DVD released in 2007?",
+      "answers": [
+        "Bangles Forever",
+        "Everything Live",
+        "Return to Bangleonia",
+        "Live in a Different Light"
+      ],
+      "correctAnswer": "Return to Bangleonia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2007",
+        "Live releases",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the title of The Bangles' 2011 studio album?",
+      "answers": [
+        "Doll Revolution",
+        "Watching the Sky",
+        "Gold",
+        "Sweetheart of the Sun"
+      ],
+      "correctAnswer": "Sweetheart of the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Albums",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who co-produced Sweetheart of the Sun with The Bangles?",
+      "answers": [
+        "Matthew Sweet",
+        "Brad Wood",
+        "Elvis Costello",
+        "David Kahne"
+      ],
+      "correctAnswer": "Matthew Sweet",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Production",
+        "Source: https://www.amoeba.com/sweetheart-of-the-sun-cd-the-bangles/albums/832217/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which band originally recorded Open My Eyes, covered by The Bangles in 2011?",
+      "answers": [
+        "The Grass Roots",
+        "Nazz",
+        "Big Star",
+        "The Byrds"
+      ],
+      "correctAnswer": "Nazz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Cover versions",
+        "Source: https://australian-charts.com/showitem.asp?cat=s&interpret=Bangles&titel=Open+My+Eyes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which British female duo recorded the version of Sweet and Tender Romance that inspired The Bangles' cover?",
+      "answers": [
+        "The Vernons Girls",
+        "The Kaye Sisters",
+        "The McKinleys",
+        "The Beverley Sisters"
+      ],
+      "correctAnswer": "The McKinleys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What is the title of the 2014 compilation of early Bangles material?",
+      "answers": [
+        "Watching the Sky",
+        "All Our Days",
+        "The Essential Bangles",
+        "Ladies and Gentlemen... The Bangles!"
+      ],
+      "correctAnswer": "Ladies and Gentlemen... The Bangles!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2014",
+        "Rarities",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which original bassist returned to perform with The Bangles in 2018?",
+      "answers": [
+        "Annette Zilinskas",
+        "Michael Steele",
+        "Amanda Hills",
+        "Kathy Valentine"
+      ],
+      "correctAnswer": "Annette Zilinskas",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2018",
+        "Reunion",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which album project brought The Bangles together with three other Paisley Underground bands?",
+      "answers": [
+        "California Dreaming",
+        "3X4",
+        "4X4",
+        "The Paisley Sessions"
+      ],
+      "correctAnswer": "3X4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2019",
+        "Collaborations",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which band took part in 3X4 alongside The Bangles, Rain Parade and The Three O'Clock?",
+      "answers": [
+        "The Runaways",
+        "The Breeders",
+        "The Dream Syndicate",
+        "The Go-Go's"
+      ],
+      "correctAnswer": "The Dream Syndicate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2019",
+        "Collaborations",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the title of the four-CD Bangles box set released by Cherry Red in 2025?",
+      "answers": [
+        "Return to Bangleonia",
+        "Eternal Light",
+        "Glitter Years",
+        "Watching the Sky"
+      ],
+      "correctAnswer": "Watching the Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2025",
+        "Compilations",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which writer supplied the band-history booklet for Watching the Sky?",
+      "answers": [
+        "John Earls",
+        "Paul Morley",
+        "Nick Kent",
+        "Simon Reynolds"
+      ],
+      "correctAnswer": "John Earls",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2025",
+        "Compilations",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: More Than Meets the ___",
+      "answers": [
+        "Road",
+        "Eye",
+        "Heart",
+        "Mind"
+      ],
+      "correctAnswer": "Eye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Silent ___",
+      "answers": [
+        "Dream",
+        "Wish",
+        "Treatment",
+        "Night"
+      ],
+      "correctAnswer": "Treatment",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Standing in the ___",
+      "answers": [
+        "Doorway",
+        "Rain",
+        "Street",
+        "Hallway"
+      ],
+      "correctAnswer": "Hallway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Angels Don't Fall in ___",
+      "answers": [
+        "Love",
+        "Line",
+        "Place",
+        "Silence"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Complicated ___",
+      "answers": [
+        "World",
+        "Girl",
+        "Dream",
+        "Love"
+      ],
+      "correctAnswer": "Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Glitter ___",
+      "answers": [
+        "Days",
+        "Dreams",
+        "Years",
+        "Stars"
+      ],
+      "correctAnswer": "Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Missing word",
+        "Source: https://www.cherryred.co.uk/the-bangles-watching-the-sky-the-bangles-box-set-4cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Stealing ___",
+      "answers": [
+        "Sunshine",
+        "Hearts",
+        "Time",
+        "Rosemary"
+      ],
+      "correctAnswer": "Rosemary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Missing word",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Nickel ___",
+      "answers": [
+        "Romeo",
+        "Jukebox",
+        "Heart",
+        "Dream"
+      ],
+      "correctAnswer": "Romeo",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Missing word",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Song for a Good ___",
+      "answers": [
+        "Heart",
+        "Son",
+        "Friend",
+        "Day"
+      ],
+      "correctAnswer": "Son",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Missing word",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Mixed ___",
+      "answers": [
+        "Signals",
+        "Emotions",
+        "Messages",
+        "Feelings"
+      ],
+      "correctAnswer": "Messages",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Missing word",
+        "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Anna Lee (Sweetheart of the ___)",
+      "answers": [
+        "Moon",
+        "Sky",
+        "Sea",
+        "Sun"
+      ],
+      "correctAnswer": "Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Missing word",
+        "Source: https://www.amoeba.com/sweetheart-of-the-sun-cd-the-bangles/albums/832217/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the Bangles song title: Sweet and Tender ___",
+      "answers": [
+        "Romance",
+        "Dreams",
+        "Love",
+        "Memories"
+      ],
+      "correctAnswer": "Romance",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2011",
+        "Missing word",
+        "Source: https://www.amoeba.com/sweetheart-of-the-sun-cd-the-bangles/albums/832217/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictures": {
+    "status": "Candidates only; no image files uploaded",
+    "albumCovers": [
+      {
+        "title": "All Over the Place",
+        "source": "https://www.thebangles.com/music_thebangles.html",
+        "question": "Which Bangles studio album is shown on this cover?",
+        "answers": [
+          "All Over the Place",
+          "Different Light",
+          "Everything",
+          "Doll Revolution"
+        ],
+        "correctAnswer": "All Over the Place",
+        "mask": "Obtain permission, verify original edition and mask title and artist name before use."
+      },
+      {
+        "title": "Different Light",
+        "source": "https://www.thebangles.com/music_thebangles.html",
+        "question": "Which Bangles studio album is shown on this cover?",
+        "answers": [
+          "Different Light",
+          "All Over the Place",
+          "Everything",
+          "Doll Revolution"
+        ],
+        "correctAnswer": "Different Light",
+        "mask": "Obtain permission, verify original edition and mask title and artist name before use."
+      },
+      {
+        "title": "Everything",
+        "source": "https://www.thebangles.com/music_thebangles.html",
+        "question": "Which Bangles studio album is shown on this cover?",
+        "answers": [
+          "Everything",
+          "All Over the Place",
+          "Different Light",
+          "Doll Revolution"
+        ],
+        "correctAnswer": "Everything",
+        "mask": "Obtain permission, verify original edition and mask title and artist name before use."
+      },
+      {
+        "title": "Doll Revolution",
+        "source": "https://www.thebangles.com/music_thebangles.html",
+        "question": "Which Bangles studio album is shown on this cover?",
+        "answers": [
+          "Doll Revolution",
+          "All Over the Place",
+          "Different Light",
+          "Everything"
+        ],
+        "correctAnswer": "Doll Revolution",
+        "mask": "Obtain permission, verify original edition and mask title and artist name before use."
+      },
+      {
+        "title": "Sweetheart of the Sun",
+        "source": "https://www.thebangles.com/music_thebangles.html",
+        "question": "Which Bangles studio album is shown on this cover?",
+        "answers": [
+          "Sweetheart of the Sun",
+          "All Over the Place",
+          "Different Light",
+          "Everything"
+        ],
+        "correctAnswer": "Sweetheart of the Sun",
+        "mask": "Obtain permission, verify original edition and mask title and artist name before use."
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Bangles_at_House_of_Blues_Anaheim,_12_November_2011_(6343560022).jpg",
+        "credit": "InSapphoWeTrust",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "caption": "Anaheim show 12 November 2011",
+        "question": "Which album were The Bangles touring to promote at the time of this concert photograph?",
+        "answers": [
+          "Sweetheart of the Sun",
+          "Doll Revolution",
+          "Everything",
+          "Different Light"
+        ],
+        "correctAnswer": "Sweetheart of the Sun"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Bangles_at_House_of_Blues_Anaheim,_12_November_2011_(6342809475).jpg",
+        "credit": "InSapphoWeTrust",
+        "license": "CC BY-SA 2.0",
+        "notes": "Vicki Peterson photo candidate; inspect actual asset and attribution before use."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Bangles_at_House_of_Blues_Anaheim,_12_November_2011_(6343560174).jpg",
+        "credit": "InSapphoWeTrust",
+        "license": "CC BY-SA 2.0",
+        "notes": "Susanna Hoffs photo candidate; inspect actual asset and attribution before use."
+      }
+    ]
+  },
+  "checks": {
+    "internal": "89 distinct prompts, four distinct options and one correct answer",
+    "originalIndex": "11 distinct original IDs, including one proposed duplicate retirement; checked seven artist index CSVs; 157 shared with Susanna Hoffs alias",
+    "bankWide": "pending current full bank including incidental mentions and fact-level cross-pack matches"
+  },
+  "outstanding": [
+    "Verify early EP and first single, full album credits and remaining track coverage, all charted single peaks and international variants, further award and tour research, 2026 group activity, final fact-level duplicate checks against live bank and staged packs, final ID allocation, artwork permissions and picture upload. Solo careers separate. No lyrics included without clearance."
+  ]
+}
