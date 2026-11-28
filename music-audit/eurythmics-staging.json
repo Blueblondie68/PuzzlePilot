@@ -1,0 +1,2410 @@
+{
+  "artist": "Eurythmics",
+  "proposedPack": 796,
+  "status": "STAGED ONLY — not live; further catalogue coverage required",
+  "originalQuestions": [
+    {
+      "pack": 4,
+      "id": "music_0023",
+      "action": "retain"
+    },
+    {
+      "pack": 22,
+      "id": "music_0320",
+      "action": "proposed retirement, same artist/song fact as music_0023"
+    },
+    {
+      "pack": 54,
+      "id": "music_3497",
+      "action": "retain"
+    },
+    {
+      "pack": 54,
+      "id": "music_3498",
+      "action": "retain"
+    },
+    {
+      "pack": 54,
+      "id": "music_3499",
+      "action": "retain"
+    },
+    {
+      "pack": 54,
+      "id": "music_3500",
+      "action": "retain"
+    },
+    {
+      "pack": 54,
+      "id": "music_3501",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3907",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3908",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3909",
+      "action": "retain"
+    },
+    {
+      "pack": 73,
+      "id": "music_5374",
+      "action": "retain"
+    },
+    {
+      "pack": 144,
+      "id": "music_12436",
+      "action": "retain"
+    },
+    {
+      "pack": 144,
+      "id": "music_12457",
+      "action": "retain"
+    },
+    {
+      "pack": 150,
+      "id": "music_13069",
+      "action": "retain"
+    },
+    {
+      "pack": 155,
+      "id": "music_13553",
+      "action": "retain"
+    },
+    {
+      "pack": 158,
+      "id": "music_13837",
+      "action": "retain"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which band did Annie Lennox and Dave Stewart belong to immediately before forming Eurythmics?",
+      "answers": [
+        "The Tourists",
+        "The Associates",
+        "The Passions",
+        "The Pretenders"
+      ],
+      "correctAnswer": "The Tourists",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1980",
+        "Formation",
+        "Source: https://www.allmusic.com/artist/eurythmics-mn0000206241"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the title of Eurythmics' debut album?",
+      "answers": [
+        "Touch",
+        "Revenge",
+        "Savage",
+        "In the Garden"
+      ],
+      "correctAnswer": "In the Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Albums",
+        "Source: https://www.eurythmics.com/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which German producer worked on In the Garden?",
+      "answers": [
+        "Trevor Horn",
+        "Martin Rushent",
+        "Conny Plank",
+        "Giorgio Moroder"
+      ],
+      "correctAnswer": "Conny Plank",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Production",
+        "Source: https://eurythmics-ultimate.com/collectors-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "In which country was much of In the Garden recorded?",
+      "answers": [
+        "Italy",
+        "Germany",
+        "France",
+        "Sweden"
+      ],
+      "correctAnswer": "Germany",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Recording",
+        "Source: https://eurythmics-ultimate.com/collectors-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song opens the original In the Garden album?",
+      "answers": [
+        "English Summer",
+        "Belinda",
+        "Caveman Head",
+        "Never Gonna Cry Again"
+      ],
+      "correctAnswer": "English Summer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track closes In the Garden?",
+      "answers": [
+        "Sing-Sing",
+        "Your Time Will Come",
+        "Belinda",
+        "Revenge"
+      ],
+      "correctAnswer": "Revenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which record label issued the original In the Garden album?",
+      "answers": [
+        "Island",
+        "Epic",
+        "RCA",
+        "Virgin"
+      ],
+      "correctAnswer": "RCA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Record labels",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was Eurythmics' debut single?",
+      "answers": [
+        "This Is the House",
+        "Never Gonna Cry Again",
+        "Belinda",
+        "The Walk"
+      ],
+      "correctAnswer": "Never Gonna Cry Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which single followed Never Gonna Cry Again?",
+      "answers": [
+        "Belinda",
+        "Love Is a Stranger",
+        "The Walk",
+        "Sweet Dreams (Are Made of This)"
+      ],
+      "correctAnswer": "Belinda",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics song was released as a single in November 1982 and became a much bigger hit on reissue in 1983?",
+      "answers": [
+        "The Walk",
+        "This Is the House",
+        "Right by Your Side",
+        "Love Is a Stranger"
+      ],
+      "correctAnswer": "Love Is a Stranger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1982",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which album includes the track This City Never Sleeps?",
+      "answers": [
+        "In the Garden",
+        "Revenge",
+        "Sweet Dreams (Are Made of This)",
+        "Touch"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song opens the Sweet Dreams (Are Made of This) album?",
+      "answers": [
+        "Wrap It Up",
+        "Love Is a Stranger",
+        "The Walk",
+        "Jennifer"
+      ],
+      "correctAnswer": "Love Is a Stranger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the original UK album chart peak of Sweet Dreams (Are Made of This)?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "15"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the original US album chart peak of Sweet Dreams (Are Made of This)?",
+      "answers": [
+        "1",
+        "3",
+        "41",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "US charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which record prevented Sweet Dreams (Are Made of This) from reaching UK No. 1?",
+      "answers": [
+        "Is There Something I Should Know? by Duran Duran",
+        "Let's Dance by David Bowie",
+        "Total Eclipse of the Heart by Bonnie Tyler",
+        "Billie Jean by Michael Jackson"
+      ],
+      "correctAnswer": "Total Eclipse of the Heart by Bonnie Tyler",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "near_miss_no_1",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19830313/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many weeks did Sweet Dreams (Are Made of This) spend at No. 2 in the UK in 1983?",
+      "answers": [
+        "Four",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "correctAnswer": "One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/eurythmics-sweet-dreams-are-made-of-this/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many weeks did the original UK chart run of Sweet Dreams (Are Made of This) last?",
+      "answers": [
+        "14",
+        "6",
+        "11",
+        "20"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/eurythmics-sweet-dreams-are-made-of-this/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What position did Sweet Dreams (Are Made of This) reach on the US Billboard Hot 100?",
+      "answers": [
+        "2",
+        "3",
+        "15",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "US charts",
+        "Source: https://www.officialcharts.com/artist/27723/Eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who designed the sleeve of the Sweet Dreams album, according to the band's official history?",
+      "answers": [
+        "Storm Thorgerson",
+        "Malcolm Garrett",
+        "Laurence Stevens",
+        "Peter Saville"
+      ],
+      "correctAnswer": "Laurence Stevens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Artwork",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album was their first UK No. 1 album?",
+      "answers": [
+        "We Too Are One",
+        "Touch",
+        "Sweet Dreams (Are Made of This)",
+        "Revenge"
+      ],
+      "correctAnswer": "Touch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27723/Eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which single from Touch reached No. 3 in the UK?",
+      "answers": [
+        "Who's That Girl?",
+        "Right by Your Side",
+        "Here Comes the Rain Again",
+        "Regrets"
+      ],
+      "correctAnswer": "Who's That Girl?",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track opens Touch?",
+      "answers": [
+        "Regrets",
+        "Right by Your Side",
+        "Cool Blue",
+        "Here Comes the Rain Again"
+      ],
+      "correctAnswer": "Here Comes the Rain Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track closes Touch?",
+      "answers": [
+        "Cool Blue",
+        "The First Cut",
+        "Paint a Rumour",
+        "Aqua"
+      ],
+      "correctAnswer": "Paint a Rumour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the title of Eurythmics' remix EP based on Touch?",
+      "answers": [
+        "Touch Remixed",
+        "Touch Dance",
+        "Touch Again",
+        "Touch Live"
+      ],
+      "correctAnswer": "Touch Dance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which novel inspired the film for which Eurythmics recorded 1984 (For the Love of Big Brother)?",
+      "answers": [
+        "Nineteen Eighty-Four",
+        "Animal Farm",
+        "Brave New World",
+        "Fahrenheit 451"
+      ],
+      "correctAnswer": "Nineteen Eighty-Four",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Film music",
+        "Source: https://eurythmics-ultimate.com/collectors-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who wrote the novel Nineteen Eighty-Four, whose film adaptation Eurythmics scored?",
+      "answers": [
+        "Aldous Huxley",
+        "H. G. Wells",
+        "Ray Bradbury",
+        "George Orwell"
+      ],
+      "correctAnswer": "George Orwell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Film music",
+        "Source: https://eurythmics-ultimate.com/collectors-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who directed the film Nineteen Eighty-Four for which Eurythmics supplied music?",
+      "answers": [
+        "Terry Gilliam",
+        "Ridley Scott",
+        "Michael Radford",
+        "Alan Parker"
+      ],
+      "correctAnswer": "Michael Radford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Film music",
+        "Source: https://eurythmics-ultimate.com/collectors-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which record label originally issued Eurythmics' 1984 soundtrack album?",
+      "answers": [
+        "Island",
+        "Virgin",
+        "RCA",
+        "Epic"
+      ],
+      "correctAnswer": "Virgin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Record labels",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed Sexcrime (Nineteen Eighty-Four) on the original UK 7-inch single?",
+      "answers": [
+        "I Did It Just the Same",
+        "Room 101",
+        "For the Love of Big Brother",
+        "Julia"
+      ],
+      "correctAnswer": "I Did It Just the Same",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics song from the 1984 soundtrack is named after a female character?",
+      "answers": [
+        "Jennifer",
+        "Belinda",
+        "Adrian",
+        "Julia"
+      ],
+      "correctAnswer": "Julia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album followed Touch in their regular studio album sequence, excluding the soundtrack?",
+      "answers": [
+        "Savage",
+        "We Too Are One",
+        "Be Yourself Tonight",
+        "Revenge"
+      ],
+      "correctAnswer": "Be Yourself Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "Albums",
+        "Source: https://www.eurythmics.com/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single became their only UK No. 1?",
+      "answers": [
+        "Who's That Girl?",
+        "There Must Be an Angel (Playing with My Heart)",
+        "Sweet Dreams (Are Made of This)",
+        "Thorn in My Side"
+      ],
+      "correctAnswer": "There Must Be an Angel (Playing with My Heart)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27723/Eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album reached No. 3 in the UK in July 1985?",
+      "answers": [
+        "Be Yourself Tonight",
+        "Touch",
+        "Revenge",
+        "Savage"
+      ],
+      "correctAnswer": "Be Yourself Tonight",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed Would I Lie to You? on the original 7-inch single?",
+      "answers": [
+        "Grown Up Girls",
+        "Precious",
+        "Heaven",
+        "Here Comes That Sinking Feeling"
+      ],
+      "correctAnswer": "Here Comes That Sinking Feeling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed There Must Be an Angel (Playing with My Heart) on its original 7-inch release?",
+      "answers": [
+        "Precious",
+        "Take Your Pain Away",
+        "Grown Up Girls",
+        "Heaven"
+      ],
+      "correctAnswer": "Grown Up Girls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which musician provided the harmonica solo on There Must Be an Angel (Playing with My Heart)?",
+      "answers": [
+        "Mark Knopfler",
+        "Stevie Wonder",
+        "Billy Joel",
+        "Bob Dylan"
+      ],
+      "correctAnswer": "Stevie Wonder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "Guest musicians",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song earned Eurythmics a Best Rock Performance Grammy nomination in 1986?",
+      "answers": [
+        "Would I Lie to You?",
+        "Missionary Man",
+        "Thorn in My Side",
+        "Sweet Dreams (Are Made of This)"
+      ],
+      "correctAnswer": "Would I Lie to You?",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Grammy category included Sisters Are Doin' It for Themselves in 1986?",
+      "answers": [
+        "Best New Artist",
+        "Best Rock Instrumental Performance",
+        "Best Music Video, Long Form",
+        "Best R&B Performance by a Duo or Group with Vocal"
+      ],
+      "correctAnswer": "Best R&B Performance by a Duo or Group with Vocal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which album received a British Album nomination at the 1986 BRIT Awards?",
+      "answers": [
+        "Touch",
+        "Savage",
+        "Be Yourself Tonight",
+        "Revenge"
+      ],
+      "correctAnswer": "Be Yourself Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which studio album followed Be Yourself Tonight?",
+      "answers": [
+        "We Too Are One",
+        "Revenge",
+        "Savage",
+        "Peace"
+      ],
+      "correctAnswer": "Revenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "Albums",
+        "Source: https://www.eurythmics.com/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song won Eurythmics their 1987 Grammy Award?",
+      "answers": [
+        "Missionary Man",
+        "Would I Lie to You?",
+        "Sweet Dreams (Are Made of This)",
+        "Thorn in My Side"
+      ],
+      "correctAnswer": "Missionary Man",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Thorn in My Side?",
+      "answers": [
+        "1",
+        "2",
+        "14",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the US Billboard Hot 100 peak of Missionary Man?",
+      "answers": [
+        "5",
+        "31",
+        "14",
+        "1"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "US charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Missionary Man?",
+      "answers": [
+        "68",
+        "31",
+        "5",
+        "14"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track was the original 7-inch B-side of When Tomorrow Comes?",
+      "answers": [
+        "Take Your Pain Away",
+        "Precious",
+        "Grown Up Girls",
+        "Heaven"
+      ],
+      "correctAnswer": "Take Your Pain Away",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which city hosted a Revenge tour concert at the Entertainment Centre in February 1987?",
+      "answers": [
+        "London",
+        "Toronto",
+        "New York",
+        "Sydney"
+      ],
+      "correctAnswer": "Sydney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Tours",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which album followed Revenge?",
+      "answers": [
+        "Peace",
+        "Touch",
+        "Savage",
+        "We Too Are One"
+      ],
+      "correctAnswer": "Savage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Albums",
+        "Source: https://www.eurythmics.com/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK album chart peak of Savage?",
+      "answers": [
+        "41",
+        "7",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "UK charts",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who designed the sleeve for Savage?",
+      "answers": [
+        "Laurence Stevens",
+        "Peter Saville",
+        "Anton Corbijn",
+        "Malcolm Garrett"
+      ],
+      "correctAnswer": "Laurence Stevens",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Artwork",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed Beethoven (I Love to Listen To) on its original UK 7-inch release?",
+      "answers": [
+        "Precious",
+        "Rich Girl",
+        "Grown Up Girls",
+        "Heaven"
+      ],
+      "correctAnswer": "Heaven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics video album received a Grammy nomination in 1990?",
+      "answers": [
+        "Peacetour",
+        "We Two Are One Too",
+        "Savage",
+        "Sweet Dreams (The Video Album)"
+      ],
+      "correctAnswer": "Savage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1990",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which album was Eurythmics' final studio album of the 1980s?",
+      "answers": [
+        "Peace",
+        "We Too Are One",
+        "Savage",
+        "Revenge"
+      ],
+      "correctAnswer": "We Too Are One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "Albums",
+        "Source: https://www.eurythmics.com/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which 1989 Eurythmics studio album topped the UK chart?",
+      "answers": [
+        "We Too Are One",
+        "Savage",
+        "Revenge",
+        "Peace"
+      ],
+      "correctAnswer": "We Too Are One",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27723/Eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song was on the B-side of Revival?",
+      "answers": [
+        "Rich Girl",
+        "Heaven",
+        "Grown Up Girls",
+        "Precious"
+      ],
+      "correctAnswer": "Precious",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song was the B-side of Don't Ask Me Why?",
+      "answers": [
+        "Heaven",
+        "Take Your Pain Away",
+        "Rich Girl",
+        "Precious"
+      ],
+      "correctAnswer": "Rich Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "B-sides",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the name of the Eurythmics video nominated for a long-form Grammy in 1991?",
+      "answers": [
+        "Sweet Dreams (The Video Album)",
+        "We Two Are One Too",
+        "Savage",
+        "Peacetour"
+      ],
+      "correctAnswer": "We Two Are One Too",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1991",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics compilation reached UK No. 1 in 1991?",
+      "answers": [
+        "Greatest Hits",
+        "Ultimate Collection",
+        "Touch Dance",
+        "Eurythmics Live 1983–1989"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1991",
+        "Compilations",
+        "Source: https://www.officialcharts.com/artist/27723/Eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the title of their 1993 live album?",
+      "answers": [
+        "Peacetour",
+        "Live in the Garden",
+        "Savage Live",
+        "Eurythmics Live 1983–1989"
+      ],
+      "correctAnswer": "Eurythmics Live 1983–1989",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1993",
+        "Live releases",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which studio album marked their return to recording together in 1999?",
+      "answers": [
+        "Touch",
+        "We Too Are One",
+        "Peace",
+        "Revenge"
+      ],
+      "correctAnswer": "Peace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1999",
+        "Albums",
+        "Source: https://annie-lennox.com/peace.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which environmental organisation benefited from the 1999 Peacetour?",
+      "answers": [
+        "The Wildlife Trusts",
+        "Greenpeace",
+        "Friends of the Earth",
+        "WWF"
+      ],
+      "correctAnswer": "Greenpeace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1999",
+        "Charity",
+        "charity",
+        "Source: https://annie-lennox.com/peace.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which human rights organisation shared the profits from Peacetour with Greenpeace?",
+      "answers": [
+        "Amnesty International",
+        "Oxfam",
+        "Save the Children",
+        "UNICEF"
+      ],
+      "correctAnswer": "Amnesty International",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1999",
+        "Charity",
+        "charity",
+        "Source: https://annie-lennox.com/peace.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the title of their 2005 compilation featuring new material?",
+      "answers": [
+        "Greatest Hits",
+        "Touch Dance",
+        "Peace",
+        "Ultimate Collection"
+      ],
+      "correctAnswer": "Ultimate Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2005",
+        "Compilations",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which new Eurythmics single appeared on Ultimate Collection in 2005?",
+      "answers": [
+        "I Saved the World Today",
+        "17 Again",
+        "I've Got a Life",
+        "Revival"
+      ],
+      "correctAnswer": "I've Got a Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2005",
+        "Singles",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which other new song was included on Ultimate Collection alongside I've Got a Life?",
+      "answers": [
+        "When Tomorrow Comes",
+        "Was It Just Another Love Affair?",
+        "Peace Is Just a Word",
+        "Don't Ask Me Why"
+      ],
+      "correctAnswer": "Was It Just Another Love Affair?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2005",
+        "Album tracks",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which band did Eurythmics pay tribute to with The Fool on the Hill in 2014?",
+      "answers": [
+        "The Beatles",
+        "The Rolling Stones",
+        "The Kinks",
+        "The Who"
+      ],
+      "correctAnswer": "The Beatles",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2014",
+        "Tributes",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "In which year were Eurythmics inducted into the Rock & Roll Hall of Fame?",
+      "answers": [
+        "2005",
+        "1999",
+        "2014",
+        "2022"
+      ],
+      "correctAnswer": "2022",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2022",
+        "Awards",
+        "Source: https://rockhall.com/inductees/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which award did Eurythmics receive at the 1999 BRIT Awards?",
+      "answers": [
+        "Best British Single",
+        "Best International Group",
+        "Outstanding Contribution to Music",
+        "Best British Breakthrough"
+      ],
+      "correctAnswer": "Outstanding Contribution to Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1999",
+        "Awards",
+        "Source: https://eurythmics-ultimate.com/2022/02/eurythmics-members-annie-lennox-and-dave-stewart-issue-a-press-release-for-their-2022-rock-roll-hall-of-fame-nomination/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "In which year were Eurythmics inducted into the UK Music Hall of Fame?",
+      "answers": [
+        "2022",
+        "2005",
+        "1999",
+        "2014"
+      ],
+      "correctAnswer": "2005",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "2005",
+        "Awards",
+        "Source: https://eurythmics-ultimate.com/2022/02/eurythmics-members-annie-lennox-and-dave-stewart-issue-a-press-release-for-their-2022-rock-roll-hall-of-fame-nomination/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which songwriting award did Annie Lennox and Dave Stewart receive at the 1984 Ivor Novello Awards?",
+      "answers": [
+        "Songwriter of the Year",
+        "Best Film Score",
+        "Best Contemporary Song",
+        "Lifetime Achievement"
+      ],
+      "correctAnswer": "Songwriter of the Year",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What MTV award did Eurythmics win for Sweet Dreams (Are Made of This) in 1984?",
+      "answers": [
+        "Best Dance Video",
+        "Best Rock Video",
+        "Best Video from a Film",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Best New Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "For which Grammy category were Eurythmics nominated in 1984?",
+      "answers": [
+        "Best Dance Recording",
+        "Record of the Year",
+        "Best New Artist",
+        "Best Rock Album"
+      ],
+      "correctAnswer": "Best New Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which video album was nominated for a Grammy in 1985?",
+      "answers": [
+        "We Two Are One Too",
+        "Sweet Dreams (The Video Album)",
+        "Savage",
+        "Peacetour"
+      ],
+      "correctAnswer": "Sweet Dreams (The Video Album)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "Awards",
+        "Source: https://www.grammy.com/artists/eurythmics/8215/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Caveman ___",
+      "answers": [
+        "Head",
+        "Heart",
+        "Song",
+        "Dream"
+      ],
+      "correctAnswer": "Head",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: English ___",
+      "answers": [
+        "Winter",
+        "Spring",
+        "Autumn",
+        "Summer"
+      ],
+      "correctAnswer": "Summer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1981",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: I Could Give You (A ___)",
+      "answers": [
+        "Heart",
+        "Chance",
+        "Mirror",
+        "Dream"
+      ],
+      "correctAnswer": "Mirror",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: This City Never ___",
+      "answers": [
+        "Rests",
+        "Sleeps",
+        "Stops",
+        "Changes"
+      ],
+      "correctAnswer": "Sleeps",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Paint a ___",
+      "answers": [
+        "Rumour",
+        "Picture",
+        "Dream",
+        "Sky"
+      ],
+      "correctAnswer": "Rumour",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: No Fear, No Hate, No Pain (No Broken ___)",
+      "answers": [
+        "Dreams",
+        "Promises",
+        "Lives",
+        "Hearts"
+      ],
+      "correctAnswer": "Hearts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1983",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: For the Love of Big ___",
+      "answers": [
+        "Father",
+        "Mother",
+        "Brother",
+        "Sister"
+      ],
+      "correctAnswer": "Brother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1984",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Conditioned ___",
+      "answers": [
+        "Love",
+        "Soul",
+        "Heart",
+        "Mind"
+      ],
+      "correctAnswer": "Soul",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Here Comes That Sinking ___",
+      "answers": [
+        "Feeling",
+        "Dream",
+        "Ship",
+        "Heart"
+      ],
+      "correctAnswer": "Feeling",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1985",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: The Last ___",
+      "answers": [
+        "Dance",
+        "Chance",
+        "Night",
+        "Time"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1986",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: I've Got a Lover (Back in ___)",
+      "answers": [
+        "London",
+        "Rome",
+        "Japan",
+        "Paris"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Wide Eyed ___",
+      "answers": [
+        "Child",
+        "Girl",
+        "Boy",
+        "Dreamer"
+      ],
+      "correctAnswer": "Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: Put the Blame on ___",
+      "answers": [
+        "Me",
+        "You",
+        "Them",
+        "Us"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1987",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: The King and Queen of ___",
+      "answers": [
+        "England",
+        "Hearts",
+        "Spain",
+        "America"
+      ],
+      "correctAnswer": "America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the Eurythmics song title: When the Day Comes ___",
+      "answers": [
+        "Up",
+        "Again",
+        "Down",
+        "Around"
+      ],
+      "correctAnswer": "Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop",
+        "Synth-pop",
+        "1989",
+        "Missing word",
+        "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictures": {
+    "status": "Candidates only; no binaries or artwork permissions",
+    "albumCovers": [
+      {
+        "title": "In the Garden",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "In the Garden",
+          "Sweet Dreams (Are Made of This)",
+          "1984 (For the Love of Big Brother)",
+          "Revenge"
+        ],
+        "correctAnswer": "In the Garden",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Sweet Dreams (Are Made of This)",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Sweet Dreams (Are Made of This)",
+          "Touch",
+          "Be Yourself Tonight",
+          "Savage"
+        ],
+        "correctAnswer": "Sweet Dreams (Are Made of This)",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Touch",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Touch",
+          "1984 (For the Love of Big Brother)",
+          "Revenge",
+          "We Too Are One"
+        ],
+        "correctAnswer": "Touch",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "1984 (For the Love of Big Brother)",
+        "source": "https://eurythmics-ultimate.com/collectors-discography/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "1984 (For the Love of Big Brother)",
+          "Be Yourself Tonight",
+          "Savage",
+          "Peace"
+        ],
+        "correctAnswer": "1984 (For the Love of Big Brother)",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Be Yourself Tonight",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Be Yourself Tonight",
+          "Revenge",
+          "We Too Are One",
+          "In the Garden"
+        ],
+        "correctAnswer": "Be Yourself Tonight",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Revenge",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Revenge",
+          "Savage",
+          "Peace",
+          "Sweet Dreams (Are Made of This)"
+        ],
+        "correctAnswer": "Revenge",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Savage",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Savage",
+          "We Too Are One",
+          "In the Garden",
+          "Touch"
+        ],
+        "correctAnswer": "Savage",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "We Too Are One",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "We Too Are One",
+          "Peace",
+          "Sweet Dreams (Are Made of This)",
+          "1984 (For the Love of Big Brother)"
+        ],
+        "correctAnswer": "We Too Are One",
+        "mask": "Verify original artwork and obtain permission before masking."
+      },
+      {
+        "title": "Peace",
+        "source": "https://www.eurythmics.com/music/",
+        "question": "Which Eurythmics album is represented by this cover?",
+        "answers": [
+          "Peace",
+          "In the Garden",
+          "Touch",
+          "Be Yourself Tonight"
+        ],
+        "correctAnswer": "Peace",
+        "mask": "Verify original artwork and obtain permission before masking."
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Eurythmics_1985.jpg",
+        "caption": "1985 publicity photo of duo",
+        "license": "US public domain according to Commons; confirm international rights",
+        "notes": "Contextual image candidate; verify actual asset and rights before use."
+      },
+      {
+        "source": "https://iconiclicensing.net/photo/gm-al-1552-4",
+        "credit": "Gered Mankowitz",
+        "notes": "1986 Paris portrait, licensing required."
+      }
+    ]
+  },
+  "checks": {
+    "pack": "796 absent on three repository branches",
+    "index": "16 unique original Eurythmics related IDs; one proposed retirement",
+    "internal": "87 unique stems and four distinct options with correct answer",
+    "bankWide": "pending current live and other staging cross-check"
+  },
+  "outstanding": [
+    "Additional singles and B-sides, later album tracklists and guest credits, international chart history and tours, cross-artist and bank-wide duplicates, final IDs, picture file downloads and rights clearance. Annie Lennox, Dave Stewart and The Tourists solo/group careers separate. No lyric excerpts."
+  ]
+}
