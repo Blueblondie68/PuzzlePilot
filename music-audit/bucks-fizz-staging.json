@@ -1,5 +1,5 @@
 {
-  "status": "Written draft; pending bank checks and remaining detailed catalogue review",
+  "status": "Written draft; pictures not sourced; final bank verification pending",
   "originalPacks": [
     3,
     33
@@ -500,31 +500,6 @@
         "1982",
         "UK charts",
         "Source: https://en.wikipedia.org/wiki/The_Land_of_Make_Believe"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Bucks Fizz",
-      "question": "Which Bucks Fizz single spent one week at UK No. 1 in April 1982?",
-      "answers": [
-        "The Land of Make Believe",
-        "Making Your Mind Up",
-        "Now Those Days Are Gone",
-        "My Camera Never Lies"
-      ],
-      "correctAnswer": "My Camera Never Lies",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Bucks Fizz",
-        "Artist: Bucks Fizz",
-        "British music",
-        "Pop",
-        "Groups",
-        "1982",
-        "UK charts",
-        "Source: https://www.officialcharts.com/artist/18903/Bucks-Fizz/"
       ],
       "dailyEligible": true
     },
@@ -1372,7 +1347,7 @@
         "British music",
         "Pop",
         "Groups",
-        "1990",
+        "1996",
         "Members",
         "Source: https://en.wikipedia.org/wiki/Bucks_Fizz"
       ],
@@ -1450,32 +1425,6 @@
         "1982",
         "Awards",
         "Source: https://en.wikipedia.org/wiki/Are_You_Ready_(Bucks_Fizz_album)"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Bucks Fizz",
-      "question": "Which song by the Proclaimers did Bucks Fizz alumni record for Comic Relief in 2007?",
-      "answers": [
-        "I'm On My Way",
-        "I'm Gonna Be (500 Miles)",
-        "Letter from America",
-        "Sunshine on Leith"
-      ],
-      "correctAnswer": "I'm Gonna Be (500 Miles)",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Bucks Fizz",
-        "Artist: Bucks Fizz",
-        "British music",
-        "Pop",
-        "Groups",
-        "2007",
-        "Charity",
-        "charity",
-        "Source: https://www.allmusic.com/artist/p16157/biography"
       ],
       "dailyEligible": true
     },
@@ -3584,6 +3533,557 @@
         "Source: https://www.classicpopmag.com/news/the-fizz-to-release-brand-new-festive-single/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which song earned Bucks Fizz a Best Song award at the 1981 World Popular Song Festival in Tokyo?",
+      "answers": [
+        "Making Your Mind Up",
+        "Another Night",
+        "One of Those Nights",
+        "Piece of the Action"
+      ],
+      "correctAnswer": "Another Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Awards",
+        "Source: https://www.nts.live/artists/247026-bucks-fizz"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Who spoke the nursery rhyme at the end of Bucks Fizz's 'The Land of Make Believe'?",
+      "answers": [
+        "Cheryl Baker",
+        "Nichola Martin",
+        "Abby Kimber",
+        "Jay Aston"
+      ],
+      "correctAnswer": "Abby Kimber",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Recording",
+        "Source: https://www.jonkutner.com/land-make-believe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which singer took the lead vocal on 'Getting Kinda Lonely' on Bucks Fizz's debut album?",
+      "answers": [
+        "Cheryl Baker",
+        "Mike Nolan",
+        "Bobby G",
+        "Jay Aston"
+      ],
+      "correctAnswer": "Jay Aston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Lead vocals",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which original member sang lead on Bucks Fizz's 'One of Those Nights'?",
+      "answers": [
+        "Bobby G",
+        "Mike Nolan",
+        "Jay Aston",
+        "Cheryl Baker"
+      ],
+      "correctAnswer": "Bobby G",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Lead vocals",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which two original Bucks Fizz members shared lead vocals on 'It's Got to Be Love'?",
+      "answers": [
+        "Cheryl Baker and Jay Aston",
+        "Mike Nolan and Cheryl Baker",
+        "Bobby G and Jay Aston",
+        "Mike Nolan and Bobby G"
+      ],
+      "correctAnswer": "Mike Nolan and Cheryl Baker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Lead vocals",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which solo recording by Bobby G was the theme to a BBC drama series?",
+      "answers": [
+        "Heart of Stone",
+        "Golden Days",
+        "Big Deal",
+        "London Town"
+      ],
+      "correctAnswer": "Big Deal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1984",
+        "Solo careers",
+        "Source: https://en.wikipedia.org/wiki/Bobby_G"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which Bucks Fizz member released the solo album Lamb or Lizard?",
+      "answers": [
+        "Cheryl Baker",
+        "Bobby G",
+        "Mike Nolan",
+        "Jay Aston"
+      ],
+      "correctAnswer": "Jay Aston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1993",
+        "Solo careers",
+        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-jay-aston/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which Bucks Fizz member released a solo album called I-Spy?",
+      "answers": [
+        "Jay Aston",
+        "Cheryl Baker",
+        "Mike Nolan",
+        "Bobby G"
+      ],
+      "correctAnswer": "Jay Aston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2016",
+        "Solo careers",
+        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-jay-aston/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which classic country duet did Mike Nolan record with Cheryl Baker on his solo album Rose of Cimarron?",
+      "answers": [
+        "You're the Reason God Made Oklahoma",
+        "Islands in the Stream",
+        "Jackson",
+        "Golden Ring"
+      ],
+      "correctAnswer": "Islands in the Stream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2016",
+        "Solo careers",
+        "Source: https://www.raffem.com/BucksFizz2008now.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "What was the UK chart peak of Bucks Fizz's 'You and Your Heart So Blue'?",
+      "answers": [
+        "15",
+        "57",
+        "43",
+        "10"
+      ],
+      "correctAnswer": "43",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1985",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/18903/Bucks-Fizz/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "What was the UK chart peak of Bucks Fizz's 'Keep Each Other Warm'?",
+      "answers": [
+        "5",
+        "15",
+        "25",
+        "45"
+      ],
+      "correctAnswer": "45",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/18903/Bucks-Fizz/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "What was the UK chart peak of Bucks Fizz's original 'Heart of Stone'?",
+      "answers": [
+        "50",
+        "8",
+        "15",
+        "34"
+      ],
+      "correctAnswer": "50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1988",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/18903/Bucks-Fizz/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which director made Bucks Fizz's music video for 'Piece of the Action'?",
+      "answers": [
+        "Steve Barron",
+        "Tim Pope",
+        "Russell Mulcahy",
+        "David Mallet"
+      ],
+      "correctAnswer": "Tim Pope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1981",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which director made the videos for both 'My Camera Never Lies' and 'Now Those Days Are Gone'?",
+      "answers": [
+        "Dieter Trattmann",
+        "Michael Geoghegan",
+        "Terry Bedford",
+        "Tim Pope"
+      ],
+      "correctAnswer": "Terry Bedford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1982",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which album was the first Bucks Fizz studio album issued on Polydor rather than RCA?",
+      "answers": [
+        "Hand Cut",
+        "I Hear Talk",
+        "Are You Ready",
+        "Writing on the Wall"
+      ],
+      "correctAnswer": "Writing on the Wall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1986",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which compilation of Bucks Fizz music videos was released on VHS in 1986?",
+      "answers": [
+        "Less Bucks More Fizz",
+        "The Bucks Fizz Story",
+        "The Lost Masters",
+        "The F-Z of Pop"
+      ],
+      "correctAnswer": "Less Bucks More Fizz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1986",
+        "Video releases",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bucks Fizz",
+      "question": "Which 1989 single followed 'Heart of Stone' but failed to chart?",
+      "answers": [
+        "I Hear Talk",
+        "You Love Love",
+        "Magical",
+        "London Town"
+      ],
+      "correctAnswer": "You Love Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bucks Fizz",
+        "Artist: Bucks Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "1989",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Bucks_Fizz_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Fizz",
+      "question": "Which The Fizz album included the singles 'Amen' and 'Up for the Fight'?",
+      "answers": [
+        "Christmas with the Fizz",
+        "Everything Under the Sun",
+        "The F-Z of Pop",
+        "Smoke & Mirrors"
+      ],
+      "correctAnswer": "The F-Z of Pop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Fizz",
+        "Artist: The Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2017",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_Fizz"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Fizz",
+      "question": "Which 2022 The Fizz album includes the singles 'This One' and 'Treasure Forever'?",
+      "answers": [
+        "Smoke & Mirrors",
+        "The F-Z of Pop",
+        "Fame and Fortune?",
+        "Everything Under the Sun"
+      ],
+      "correctAnswer": "Everything Under the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Fizz",
+        "Artist: The Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2022",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_Fizz"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Fizz",
+      "question": "Which of these was an original festive song from The Fizz's 2018 Christmas album?",
+      "answers": [
+        "So Christmas",
+        "Jingle Bells",
+        "White Christmas",
+        "Winter Wonderland"
+      ],
+      "correctAnswer": "So Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Fizz",
+        "Artist: The Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2018",
+        "Christmas songs",
+        "christmas",
+        "Source: https://retropopmagazine.com/the-fizz-announce-new-festive-single-vote-for-christmas/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Fizz",
+      "question": "What was the peak of The Fizz's Everything Under the Sun on the UK Independent Albums Chart?",
+      "answers": [
+        "29",
+        "25",
+        "1",
+        "6"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Fizz",
+        "Artist: The Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2022",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_Fizz"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Fizz",
+      "question": "Which album was named BBC Radio 2's Album of the Week during its release week in 2017?",
+      "answers": [
+        "Christmas with the Fizz",
+        "Everything Under the Sun",
+        "The F-Z of Pop",
+        "Smoke & Mirrors"
+      ],
+      "correctAnswer": "The F-Z of Pop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Fizz",
+        "Artist: The Fizz",
+        "British music",
+        "Pop",
+        "Groups",
+        "2017",
+        "Radio",
+        "Source: https://www.modalproductiongroup.com/the-fizz"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3615,5 +4115,10 @@
       "2018 trio",
       "2026 quartet"
     ]
-  }
+  },
+  "remaining": [
+    "Detailed album track and individual solo catalogue omissions may remain",
+    "1982 BRIT nomination claimed in retrospective but not listed by available awards archive: do not assert unverified category",
+    "Pictures and rights not sourced, lyric rights outstanding"
+  ]
 }
