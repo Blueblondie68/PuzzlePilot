@@ -181,7 +181,7 @@ const questions = [
         answers: ['Boney M.', 'ABBA', 'Bee Gees', 'Brotherhood of Man'],
         correctAnswer: 'ABBA',
         difficulty: 'Easy',
-        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands', 'eurovision'],
+        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands', 'eurovision', "ABBA", "Artist: ABBA", "Source: https://abbasite.com/story/"],
         dailyEligible: true
     },
 
@@ -192,20 +192,37 @@ const questions = [
         answers: ['Bee Gees', 'Boney M.', 'ABBA', 'Brotherhood of Man'],
         correctAnswer: 'ABBA',
         difficulty: 'Easy',
-        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands'],
+        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands', "ABBA", "Artist: ABBA", "Source: https://abbasite.com/story/"],
         dailyEligible: true
     },
 
     {
-        id: 'music_0284',
-        category: 'Music',
-        question: 'Which artist recorded Dancing Queen?',
-        answers: ['ABBA', 'Brotherhood of Man', 'Boney M.', 'Bee Gees'],
-        correctAnswer: 'ABBA',
-        difficulty: 'Easy',
-        tags: ['1970s', 'pop', 'disco', 'abba', 'songs', 'swedish', 'bands'],
-        dailyEligible: true
-    },
+    "id": "music_0284",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What was the original working title of Dancing Queen?",
+    "answers": [
+        "Boogaloo",
+        "Tango",
+        "Disco Queen",
+        "Dance Floor"
+    ],
+    "correctAnswer": "Boogaloo",
+    "difficulty": "Hard",
+    "tags": [
+        "1970s",
+        "1976",
+        "pop",
+        "disco",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Dancing Queen",
+        "Recording",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+    ],
+    "dailyEligible": true
+},
 
     {
         id: 'music_0285',
@@ -214,7 +231,7 @@ const questions = [
         answers: ['Boney M.', 'Bee Gees', 'Brotherhood of Man', 'ABBA'],
         correctAnswer: 'ABBA',
         difficulty: 'Easy',
-        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands'],
+        tags: ['1970s', 'pop', 'abba', 'songs', 'swedish', 'bands', "ABBA", "Artist: ABBA", "Source: https://abbasite.com/story/"],
         dailyEligible: true
     },
 

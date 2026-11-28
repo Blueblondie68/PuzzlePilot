@@ -337,6 +337,7 @@ const questions = albumFacts.map(([year, album, artist, song], index) => {
     const answers = chooseWrongAnswers(year, album, artist, wantsAlbum, index);
     answers.splice(index % 4, 0, correctAnswer);
     const tags = [...new Set([
+        ...(artist === 'ABBA' ? ['Artist: ABBA', 'Source: https://shop.abbasite.com/products/voyage-vinyl-lp'] : []),
         '2020s', 'Albums', wantsAlbum ? 'Album tracks' : 'Artists',
         'Music', 'album trivia', 'album history', String(year),
         wantsAlbum ? 'album identification' : 'artist identification',
@@ -348,6 +349,7 @@ const questions = albumFacts.map(([year, album, artist, song], index) => {
     return {
         id: 'music_' + (12801 + index),
         category: 'Music',
+        ...(artist === 'ABBA' && wantsAlbum ? { topic: 'ABBA' } : {}),
         question: wantsAlbum
             ? `Which album features "${song}" by ${artist}?`
             : `Which artist released the album "${album}"?`,

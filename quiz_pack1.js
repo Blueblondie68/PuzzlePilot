@@ -40,7 +40,7 @@ const questions = [
         answers: ["ABBA", "Boney M", "Blondie", "Bee Gees"],
         correctAnswer: "ABBA",
         difficulty: "Easy",
-        tags: ["1970s", "songs", "groups"],
+        tags: ["1970s", "songs", "groups", "ABBA", "Artist: ABBA", "Source: https://abbasite.com/articles/dancing-queen/"],
         dailyEligible: true
     },
 

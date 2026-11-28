@@ -341,6 +341,7 @@ const questions = albumFacts.map(([year, album, artist, song], index) => {
             : `Which artist released the album "${album}"?`;
 
     const tags = [...new Set([
+        ...(artist === 'ABBA' ? ['Artist: ABBA', 'Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums'] : []),
         '1970s', 'Albums', isAlbumQuestion ? 'Album tracks' : 'Artists',
         'Music', 'album trivia', 'album history', String(year),
         isAlbumQuestion ? 'album identification' : 'artist identification',
@@ -352,6 +353,7 @@ const questions = albumFacts.map(([year, album, artist, song], index) => {
     return {
         id: 'music_' + (12301 + index),
         category: 'Music',
+        ...(artist === 'ABBA' && isAlbumQuestion ? { topic: 'ABBA' } : {}),
         question,
         answers,
         correctAnswer,
