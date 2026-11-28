@@ -11,9 +11,9 @@
     }
   ],
   "remaining": [
-    "Complete current TV, film, retired and later music pack duplicate check; GitHub code search returned no results and direct clone cannot resolve host.",
-    "Check every remaining draft album-track and award detail; several official album detail pages timed out. Check 2025–26 release details and catalogue completeness.",
-    "Picture assets and permissions outstanding; no live connection."
+    "Complete current-bank duplicate verification when repository access is restored; check 16 latest additions against legacy rows too.",
+    "Complete final source verification of remaining draft claims, album catalogue gaps and 2026 release check.",
+    "Picture assets and permissions outstanding. No live connection or permanent IDs."
   ],
   "questions": [
     {
@@ -1078,7 +1078,7 @@
         "Solo artists",
         "1965",
         "Near-miss No. 1",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/songs/cilla-black-youve-lost-that-lovin-feelin/"
       ],
       "dailyEligible": true
     },
@@ -1478,7 +1478,7 @@
         "Solo artists",
         "1965",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/cilla/"
+        "Source: https://www.45cat.com/vinyl/album/pcs3063"
       ],
       "dailyEligible": true
     },
@@ -1678,7 +1678,7 @@
         "Solo artists",
         "1971",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/images/"
+        "Source: https://www.allmusic.com/album/images-mw0000840617"
       ],
       "dailyEligible": true
     },
@@ -1830,7 +1830,7 @@
         "Solo artists",
         "1974",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/in-my-life/"
+        "Source: https://en.wikipedia.org/wiki/In_My_Life_(Cilla_Black_album)"
       ],
       "dailyEligible": true
     },
@@ -1855,7 +1855,7 @@
         "Solo artists",
         "1974",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/in-my-life/"
+        "Source: https://en.wikipedia.org/wiki/In_My_Life_(Cilla_Black_album)"
       ],
       "dailyEligible": true
     },
@@ -3388,6 +3388,406 @@
         "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the original Italian title of Cilla Black's hit 'You're My World'?",
+      "answers": [
+        "Il mio mondo",
+        "Uno di vol",
+        "Non ho l'età",
+        "Volare"
+      ],
+      "correctAnswer": "Il mio mondo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Cover versions",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What position did Cilla Black's 'You're My World' reach on the US Billboard Hot 100?",
+      "answers": [
+        "52",
+        "26",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Cilla_Black_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the UK chart peak of Cilla Black's debut single 'Love of the Loved'?",
+      "answers": [
+        "15",
+        "48",
+        "35",
+        "10"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who played piano at Cilla Black's original recording session for 'Alfie'?",
+      "answers": [
+        "George Martin",
+        "Paul McCartney",
+        "Alan Price",
+        "Burt Bacharach"
+      ],
+      "correctAnswer": "Burt Bacharach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Recording sessions",
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063?search=cilla+black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Approximately how many takes of 'Alfie' did Burt Bacharach have Cilla Black record at Abbey Road?",
+      "answers": [
+        "29",
+        "5",
+        "12",
+        "17"
+      ],
+      "correctAnswer": "29",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Recording sessions",
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063?search=cilla+black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 17 in the UK in 1965?",
+      "answers": [
+        "Don't Answer Me",
+        "I've Been Wrong Before",
+        "It's for You",
+        "Alfie"
+      ],
+      "correctAnswer": "I've Been Wrong Before",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 7 in the UK in 1969?",
+      "answers": [
+        "Child of Mine",
+        "You You You",
+        "Conversations",
+        "Surround Yourself with Sorrow"
+      ],
+      "correctAnswer": "Conversations",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 20 in the UK in 1969?",
+      "answers": [
+        "Conversations",
+        "Surround Yourself with Sorrow",
+        "Step Inside Love",
+        "If I Thought You'd Ever Change Your Mind"
+      ],
+      "correctAnswer": "If I Thought You'd Ever Change Your Mind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Beatles member wrote 'I'll Still Love You (When Every Song Is Sung)', recorded by Cilla Black?",
+      "answers": [
+        "George Harrison",
+        "John Lennon",
+        "Paul McCartney",
+        "Ringo Starr"
+      ],
+      "correctAnswer": "George Harrison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Songwriters",
+        "Source: https://www.beatlesbible.com/people/george-harrison/songs/the-light-that-has-lighted-the-world/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of Paul McCartney's solo songs did Cilla Black cover on 'Images'?",
+      "answers": [
+        "That Would Be Something",
+        "Junk",
+        "Every Night",
+        "Maybe I'm Amazed"
+      ],
+      "correctAnswer": "Junk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Cover versions",
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album was a children's concept album about animals and environmental issues?",
+      "answers": [
+        "Sweet Inspiration",
+        "Through the Years",
+        "Cilla's World",
+        "Images"
+      ],
+      "correctAnswer": "Cilla's World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1990",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Cilla%27s_World"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "For which country's music market was Cilla Black's children's album 'Cilla's World' recorded?",
+      "answers": [
+        "Canada",
+        "Germany",
+        "United States",
+        "Australia"
+      ],
+      "correctAnswer": "Australia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1990",
+        "International releases",
+        "Source: https://en.wikipedia.org/wiki/Cilla%27s_World"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the title shared by Cilla Black's 1993 album, book, video and television anniversary special?",
+      "answers": [
+        "Through the Years",
+        "Beginnings",
+        "Surprisingly Cilla",
+        "Cilla's World"
+      ],
+      "correctAnswer": "Through the Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "TV crossover",
+        "Source: https://www.allmusic.com/artist/mn0000122023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which special version of the title song appeared on the B-side of Cilla Black's 1993 UK single 'Through the Years'?",
+      "answers": [
+        "Acoustic guitar version",
+        "Orchestral version",
+        "A cappella version",
+        "Live at the Cavern"
+      ],
+      "correctAnswer": "Orchestral version",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of these was the UK chart position of Cilla Black's 2018 album with the Royal Liverpool Philharmonic Orchestra?",
+      "answers": [
+        "8",
+        "52",
+        "26",
+        "1"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What BPI certification did Cilla Black's 2013 compilation 'The Very Best of Cilla Black' achieve?",
+      "answers": [
+        "Silver",
+        "Gold",
+        "Diamond",
+        "Platinum"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2015",
+        "Certification",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -3407,8 +3807,9 @@
         "answer": "Cilla Black"
       }
     ],
-    "internalQuestionCount": 132,
+    "internalQuestionCount": 148,
     "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
-    "lastReview": "2026-11-28"
+    "lastReview": "2026-11-28",
+    "notes": "Legacy check in prior commit covered 132 questions; 16 new questions checked for internal exact duplicates only. Direct repository clone fails DNS, code search returns incomplete_results:true, batched per-file calls hit Code Mode call ceiling. No bank-wide verification claim. Official Charts and selected original recordings, UK singles, album-track and later releases cross-checked."
   }
 }
