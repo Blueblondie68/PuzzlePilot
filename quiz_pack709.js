@@ -8258,5 +8258,55 @@ module.exports = [
             "Spy Films",
             "Source: https://www.tvguide.com/movies/the-man-with-the-golden-gun/2030061095/"
         ]
+    },
+    {
+        "id": "film_5774",
+        "question": "In Goldfinger, which BAFTA category recognised Ken Adam's work on the film?",
+        "answers": [
+            "British Cinematography – Colour",
+            "British Art Direction – Colour",
+            "British Costume Design – Colour",
+            "British Film Editing"
+        ],
+        "correctAnswer": "British Art Direction – Colour",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/british-art-direction-colour/"
+        ]
+    },
+    {
+        "id": "film_5775",
+        "question": "In Thunderball, which member of the production team received a BAFTA nomination for British Art Direction – Colour?",
+        "answers": [
+            "Ken Adam",
+            "Peter Murton",
+            "John Stears",
+            "Ted Moore"
+        ],
+        "correctAnswer": "Ken Adam",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Thunderball",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Thunderball",
+            "1965",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/british-art-direction-colour/"
+        ]
     }
 ];

@@ -9582,5 +9582,180 @@ module.exports = [
             "Spy Films",
             "Source: https://www.007.com/page/37/?cat=cars"
         ]
+    },
+    {
+        "id": "film_5776",
+        "question": "In Casino Royale (2006), in which BAFTA acting category was Daniel Craig nominated for his first turn as Bond?",
+        "answers": [
+            "Leading Actor",
+            "Supporting Actor",
+            "Rising Star",
+            "Cast"
+        ],
+        "correctAnswer": "Leading Actor",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5777",
+        "question": "In Casino Royale (2006), in which BAFTA category were Steve Begg and Chris Corbould nominated with John Paul Docherty and Ditch Doy?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Cinematography",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5778",
+        "question": "In Skyfall, which pair earned BAFTA nominations for their supporting performances?",
+        "answers": [
+            "Ralph Fiennes and Naomie Harris",
+            "Albert Finney and Bérénice Marlohe",
+            "Javier Bardem and Judi Dench",
+            "Ben Whishaw and Helen McCrory"
+        ],
+        "correctAnswer": "Javier Bardem and Judi Dench",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/?award-year=2013"
+        ]
+    },
+    {
+        "id": "film_5779",
+        "question": "In No Time to Die, who earned a BAFTA nomination for the film's cinematography?",
+        "answers": [
+            "Roger Deakins",
+            "Linus Sandgren",
+            "Hoyte van Hoytema",
+            "Roberto Schaefer"
+        ],
+        "correctAnswer": "Linus Sandgren",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/?award-year=2022"
+        ]
+    },
+    {
+        "id": "film_5780",
+        "question": "In Octopussy, what sporting item does Vijay use to fight off pursuers during the rickshaw chase?",
+        "answers": [
+            "A cricket bat",
+            "A tennis racquet",
+            "A hockey stick",
+            "A squash racquet"
+        ],
+        "correctAnswer": "A tennis racquet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Octopussy",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Octopussy",
+            "1983",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/13/?cat=trailers&id=tb"
+        ]
+    },
+    {
+        "id": "film_5781",
+        "question": "In Casino Royale (2006), what scale was the exterior model of the collapsing Venetian house?",
+        "answers": [
+            "One-third scale",
+            "Half scale",
+            "One-quarter scale",
+            "One-tenth scale"
+        ],
+        "correctAnswer": "One-third scale",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/the-films/casino-royale"
+        ]
+    },
+    {
+        "id": "film_5782",
+        "question": "In Spectre, after saving Lucia Sciarra at her villa, who does Bond arrange for her to turn to for safety?",
+        "answers": [
+            "Bill Tanner",
+            "Q",
+            "Eve Moneypenny",
+            "Felix Leiter"
+        ],
+        "correctAnswer": "Felix Leiter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Spectre",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Spectre",
+            "2015",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/focus-of-the-week-lucia-sciarra/"
+        ]
     }
 ];
