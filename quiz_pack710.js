@@ -6108,14 +6108,14 @@ module.exports = [
         },
         {
             "id": "film_0975",
-            "question": "Who performs Writing's on the Wall in Spectre?",
+            "question": "What was the UK Singles Chart peak of the Spectre theme Writing's on the Wall?",
             "answers": [
-                "Sam Smith",
-                "Adele",
-                "Chris Cornell",
-                "John Legend"
+                "Number one",
+                "Number two",
+                "Number three",
+                "Number four"
             ],
-            "correctAnswer": "Sam Smith",
+            "correctAnswer": "Number one",
             "difficulty": "Medium",
             "dailyEligible": true,
             "topic": "Spectre",
@@ -6128,7 +6128,7 @@ module.exports = [
                 "Action",
                 "Spy Films",
                 "Music",
-                "Source: https://www.007magazine.co.uk/factfiles/factfiles_spectre.htm"
+                "Source: https://www.officialcharts.com/chart-news/sam-smith-makes-history-with-first-ever-official-number-1-james-bond-theme-this-is-a-special-moment-i-ll-never-forget-__10891/"
             ]
         },
         {
@@ -8183,15 +8183,15 @@ module.exports = [
     },
     {
         "id": "film_1103",
-        "question": "How does Bond identify some of the Quantum members during the opera in Quantum of Solace?",
+        "question": "Which Panamanian city stood in for Haiti during the Quantum of Solace speedboat chase?",
         "answers": [
-            "He speaks on their channel and photographs people who leave their seats",
-            "He steals their names from a guest book",
-            "He follows them from a private airfield",
-            "He has M intercept the opera programme"
+            "Panama City",
+            "Colón",
+            "David",
+            "Portobelo"
         ],
-        "correctAnswer": "He speaks on their channel and photographs people who leave their seats",
-        "difficulty": "Medium",
+        "correctAnswer": "Colón",
+        "difficulty": "Hard",
         "dailyEligible": true,
         "topic": "Quantum of Solace",
         "category": "Film",
@@ -8202,8 +8202,8 @@ module.exports = [
             "2008",
             "Action",
             "Spy Films",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Quantum_of_Solace"
+            "Production",
+            "Source: https://www.007.com/page/11/?cat=missions&id=tnd"
         ]
     },
     {
@@ -9104,6 +9104,483 @@ module.exports = [
             "Eon Productions James Bond series",
             "Spy Films",
             "Source: https://www.bafta.org/awards/film/production-design/"
+        ]
+    },
+    {
+        "id": "film_5746",
+        "question": "In Octopussy, which heritage railway supplied the track for the train fight set in East Germany?",
+        "answers": [
+            "Bluebell Railway",
+            "Severn Valley Railway",
+            "Nene Valley Railway",
+            "Great Central Railway"
+        ],
+        "correctAnswer": "Nene Valley Railway",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Octopussy",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Octopussy",
+            "1983",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/octopussy-3/"
+        ]
+    },
+    {
+        "id": "film_5747",
+        "question": "In A View to a Kill, which stunt performer made May Day's parachute jump from the Eiffel Tower?",
+        "answers": [
+            "Rick Sylvester",
+            "B. J. Worth",
+            "Wayne Michaels",
+            "Jake Lombard"
+        ],
+        "correctAnswer": "B. J. Worth",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "A View to a Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: A View to a Kill",
+            "1985",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/a-view-to-a-kill/"
+        ]
+    },
+    {
+        "id": "film_5748",
+        "question": "In The Living Daylights, which desert was below the stunt performers during the cargo-net fight filmed behind a Hercules?",
+        "answers": [
+            "Sonoran Desert",
+            "Mojave Desert",
+            "Chihuahuan Desert",
+            "Black Rock Desert"
+        ],
+        "correctAnswer": "Mojave Desert",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Living Daylights",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Living Daylights",
+            "1987",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/the-living-daylights/"
+        ]
+    },
+    {
+        "id": "film_5749",
+        "question": "In Licence to Kill, near which Mexican city was the tanker chase filmed?",
+        "answers": [
+            "Mexicali",
+            "Guadalajara",
+            "Monterrey",
+            "Puebla"
+        ],
+        "correctAnswer": "Mexicali",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Licence to Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Licence to Kill",
+            "1989",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/licence-to-kill/"
+        ]
+    },
+    {
+        "id": "film_5750",
+        "question": "In GoldenEye, which Swiss dam stood in for the Russian location in the opening bungee jump?",
+        "answers": [
+            "Grande Dixence Dam",
+            "Mauvoisin Dam",
+            "Lac d'Emosson Dam",
+            "Verzasca Dam"
+        ],
+        "correctAnswer": "Verzasca Dam",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "GoldenEye",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: GoldenEye",
+            "1995",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/2/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5751",
+        "question": "In Tomorrow Never Dies, which part of London supplied the printing works used for the fight at Carver's Hamburg headquarters?",
+        "answers": [
+            "Wapping",
+            "Battersea",
+            "Rotherhithe",
+            "Deptford"
+        ],
+        "correctAnswer": "Rotherhithe",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Tomorrow Never Dies",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Tomorrow Never Dies",
+            "1997",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/escape-from-carvers-hq/"
+        ]
+    },
+    {
+        "id": "film_5752",
+        "question": "In The World Is Not Enough, which London landmark lies at the end of Bond's pursuit of the Cigar Girl along the Thames?",
+        "answers": [
+            "The Tower of London",
+            "The Royal Albert Hall",
+            "The Millennium Dome",
+            "The London Eye"
+        ],
+        "correctAnswer": "The Millennium Dome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The World Is Not Enough",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The World Is Not Enough",
+            "1999",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/51/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5753",
+        "question": "In Die Another Day, which former Olympic fencer choreographed the sword fight at Blades?",
+        "answers": [
+            "William Hobbs",
+            "Bob Anderson",
+            "Richard Ryan",
+            "Peter Diamond"
+        ],
+        "correctAnswer": "Bob Anderson",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Another Day",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Die Another Day",
+            "2002",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/die-another-day-3/"
+        ]
+    },
+    {
+        "id": "film_5754",
+        "question": "In Quantum of Solace, on the shore of which lake was the open-air opera sequence filmed?",
+        "answers": [
+            "Lake Constance",
+            "Lake Geneva",
+            "Lake Lucerne",
+            "Lake Garda"
+        ],
+        "correctAnswer": "Lake Constance",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Quantum of Solace",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Quantum of Solace",
+            "2008",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/32/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5755",
+        "question": "In No Time to Die, which Jaguar model appears in the Matera chase?",
+        "answers": [
+            "XE",
+            "XJ",
+            "F-Type",
+            "XF"
+        ],
+        "correctAnswer": "XF",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/jaguar-xf-makes-its-debut-in-no-time-to-die/"
+        ]
+    },
+    {
+        "id": "film_5756",
+        "question": "In Casino Royale (2006), which English airfield doubled for Miami International Airport?",
+        "answers": [
+            "North Weald Airfield",
+            "Elstree Aerodrome",
+            "Denham Aerodrome",
+            "Dunsfold Aerodrome"
+        ],
+        "correctAnswer": "Dunsfold Aerodrome",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.mi6-hq.com/sections/articles/interview_alexander_witt_2ndunit"
+        ]
+    },
+    {
+        "id": "film_5757",
+        "question": "In Never Say Never Again, which cinematographer photographed Sean Connery's final theatrical Bond film?",
+        "answers": [
+            "Ted Moore",
+            "Claude Renoir",
+            "Douglas Slocombe",
+            "Alan Hume"
+        ],
+        "correctAnswer": "Douglas Slocombe",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Never Say Never Again",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Never Say Never Again",
+            "1983",
+            "Action",
+            "Production",
+            "Non-Eon James Bond film",
+            "Spy Films",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58025"
+        ]
+    },
+    {
+        "id": "film_5758",
+        "question": "In Skyfall, what material formed the set partitions that complicated the fight with Patrice in Shanghai?",
+        "answers": [
+            "Polished steel",
+            "Glass",
+            "Clear vinyl",
+            "Glazed ceramic"
+        ],
+        "correctAnswer": "Glass",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/bond-v-patrice-from-skyfall/"
+        ]
+    },
+    {
+        "id": "film_5759",
+        "question": "In Spectre, which glacier was used to film the opening stretch of the Austrian aircraft pursuit?",
+        "answers": [
+            "Rettenbach Glacier",
+            "Hintertux Glacier",
+            "Pasterze Glacier",
+            "Stubai Glacier"
+        ],
+        "correctAnswer": "Rettenbach Glacier",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Spectre",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Spectre",
+            "2015",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/44/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5760",
+        "question": "In Casino Royale (2006), which screenwriter shared the film's BAFTA Adapted Screenplay nomination with Neal Purvis and Robert Wade?",
+        "answers": [
+            "Paul Haggis",
+            "John Logan",
+            "Bruce Feirstein",
+            "Jez Butterworth"
+        ],
+        "correctAnswer": "Paul Haggis",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5761",
+        "question": "In No Time to Die, who plays Valdo Obruchev, the scientist Bond and Paloma are sent to extract in Cuba?",
+        "answers": [
+            "Billy Magnussen",
+            "Rory Kinnear",
+            "Christoph Waltz",
+            "David Dencik"
+        ],
+        "correctAnswer": "David Dencik",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Cast",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Character: Valdo Obruchev",
+            "Actor: David Dencik",
+            "Source: https://www.007.com/page/5/?cat=trailers&id=tb"
+        ]
+    },
+    {
+        "id": "film_5762",
+        "question": "In No Time to Die, which Scottish estate stood in for rural Norway during the chase involving Bond's Land Cruiser?",
+        "answers": [
+            "Glenfinnan Estate",
+            "Invercauld Estate",
+            "Ardverikie Estate",
+            "Atholl Estates"
+        ],
+        "correctAnswer": "Ardverikie Estate",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/action-unit-photographer-jasin-boland/"
+        ]
+    },
+    {
+        "id": "film_5770",
+        "question": "In GoldenEye, who doubled for Bond on the opening bungee jump?",
+        "answers": [
+            "Wayne Michaels",
+            "Simon Crane",
+            "Rick Sylvester",
+            "B. J. Worth"
+        ],
+        "correctAnswer": "Wayne Michaels",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "GoldenEye",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: GoldenEye",
+            "1995",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/2/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5771",
+        "question": "In Tomorrow Never Dies, in which mountain range was the pre-title arms bazaar filmed?",
+        "answers": [
+            "The Alps",
+            "The Carpathians",
+            "The Apennines",
+            "The Pyrenees"
+        ],
+        "correctAnswer": "The Pyrenees",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Tomorrow Never Dies",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Tomorrow Never Dies",
+            "1997",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/37/?cat=cars"
         ]
     }
 ];

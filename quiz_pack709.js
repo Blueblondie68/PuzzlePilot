@@ -7627,5 +7627,636 @@ module.exports = [
             "Spy Films",
             "Source: https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
         ]
+    },
+    {
+        "id": "film_5730",
+        "question": "In Dr. No, who plays Miss Taro, who invites Bond to her home in Jamaica?",
+        "answers": [
+            "Eunice Gayson",
+            "Ursula Andress",
+            "Zena Marshall",
+            "Lois Maxwell"
+        ],
+        "correctAnswer": "Zena Marshall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Cast",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Character: Miss Taro",
+            "Actor: Zena Marshall",
+            "Source: https://www.007.com/page/5/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5731",
+        "question": "In Dr. No, what does Professor Dent shoot after entering Miss Taro's darkened room?",
+        "answers": [
+            "Bond's holster on a chair",
+            "Pillows arranged under the bedclothes",
+            "A reflection in the wardrobe mirror",
+            "A coat hanging on the door"
+        ],
+        "correctAnswer": "Pillows arranged under the bedclothes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/5/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5732",
+        "question": "In From Russia with Love, which Scottish town provided the location for the helicopter attack after Bond leaves the train?",
+        "answers": [
+            "Oban",
+            "Lochgilphead",
+            "Fort William",
+            "Inveraray"
+        ],
+        "correctAnswer": "Lochgilphead",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "From Russia with Love",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: From Russia with Love",
+            "1963",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/from-russia-with-love-helicopter-attack/"
+        ]
+    },
+    {
+        "id": "film_5733",
+        "question": "In Goldfinger, at which Miami Beach hotel does Bond intercept Jill Masterson as she helps Goldfinger cheat?",
+        "answers": [
+            "The Fontainebleau",
+            "The Eden Roc",
+            "The Delano",
+            "The Surf Club"
+        ],
+        "correctAnswer": "The Fontainebleau",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/focus-of-the-week-jill-masterson/"
+        ]
+    },
+    {
+        "id": "film_5734",
+        "question": "In Thunderball, which filmmaker, who played the Gill-Man underwater in Creature from the Black Lagoon, led the underwater unit?",
+        "answers": [
+            "John Stears",
+            "Peter Lamont",
+            "Willy Bogner",
+            "Ricou Browning"
+        ],
+        "correctAnswer": "Ricou Browning",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Thunderball",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Thunderball",
+            "1965",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/thunderball-2/"
+        ]
+    },
+    {
+        "id": "film_5735",
+        "question": "In You Only Live Twice, who helps Bond escape from Osato's gunmen at the docks?",
+        "answers": [
+            "Kissy Suzuki",
+            "Helga Brandt",
+            "Aki",
+            "Dikko Henderson"
+        ],
+        "correctAnswer": "Aki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/56/?cat=cars"
+        ]
+    },
+    {
+        "id": "film_5736",
+        "question": "In On Her Majesty's Secret Service, who doubled for George Lazenby in the stunt in which Bond moves hand over hand along a cable?",
+        "answers": [
+            "Rick Sylvester",
+            "Wayne Michaels",
+            "Richard Graydon",
+            "B. J. Worth"
+        ],
+        "correctAnswer": "Richard Graydon",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/9/?cat=missions&id=tnd"
+        ]
+    },
+    {
+        "id": "film_5737",
+        "question": "In Diamonds Are Forever, who plays Thumper, one of the women guarding Willard Whyte?",
+        "answers": [
+            "Lola Larson",
+            "Trina Parks",
+            "Jill St. John",
+            "Lana Wood"
+        ],
+        "correctAnswer": "Trina Parks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Cast",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Character: Thumper",
+            "Actor: Trina Parks",
+            "Source: https://www.007.com/diamonds-are-forever-2/"
+        ]
+    },
+    {
+        "id": "film_5738",
+        "question": "In The Spy Who Loved Me, which Canadian mountain provided the cliff for the opening ski jump?",
+        "answers": [
+            "Mount Asgard",
+            "Mount Logan",
+            "Mount Robson",
+            "Mount Columbia"
+        ],
+        "correctAnswer": "Mount Asgard",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/the-spy-who-loved-me/"
+        ]
+    },
+    {
+        "id": "film_5739",
+        "question": "In Moonraker, which Rio de Janeiro landmark was used for Bond and Jaws's cable-car fight?",
+        "answers": [
+            "Corcovado",
+            "Pedra da Gávea",
+            "Tijuca Peak",
+            "Sugarloaf Mountain"
+        ],
+        "correctAnswer": "Sugarloaf Mountain",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Moonraker",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Moonraker",
+            "1979",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/moonraker-2/"
+        ]
+    },
+    {
+        "id": "film_5740",
+        "question": "In Casino Royale (1967), who photographed the Bond spoof as director of photography?",
+        "answers": [
+            "Ted Moore",
+            "Claude Renoir",
+            "Douglas Slocombe",
+            "Jack Hildyard"
+        ],
+        "correctAnswer": "Jack Hildyard",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Production",
+            "Non-Eon James Bond film",
+            "Spy Films",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/23875"
+        ]
+    },
+    {
+        "id": "film_5741",
+        "question": "In Casino Royale (1967), who produced the spoof with Jerry Bresler?",
+        "answers": [
+            "Albert R. Broccoli",
+            "Harry Saltzman",
+            "Charles K. Feldman",
+            "Kevin McClory"
+        ],
+        "correctAnswer": "Charles K. Feldman",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Production",
+            "Non-Eon James Bond film",
+            "Spy Films",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/23875"
+        ]
+    },
+    {
+        "id": "film_5742",
+        "question": "In Live and Let Die, who performed the boat jump over Highway 39 during the Louisiana chase?",
+        "answers": [
+            "Rick Sylvester",
+            "Jerry Comeaux",
+            "Bill Hickman",
+            "Rémy Julienne"
+        ],
+        "correctAnswer": "Jerry Comeaux",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/focus-week-live-let-die-boat-chase/"
+        ]
+    },
+    {
+        "id": "film_5743",
+        "question": "In The Man with the Golden Gun, who drove the AMC Hornet for the corkscrew jump?",
+        "answers": [
+            "Loren “Bumps” Willert",
+            "Jerry Comeaux",
+            "Bill Hickman",
+            "Rémy Julienne"
+        ],
+        "correctAnswer": "Loren “Bumps” Willert",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Man with the Golden Gun",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Man with the Golden Gun",
+            "1974",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/the-man-with-the-golden-gun/"
+        ]
+    },
+    {
+        "id": "film_5744",
+        "question": "In For Your Eyes Only, what modification helped the pursuing motorcycles grip the snow in the ski chase?",
+        "answers": [
+            "Spikes fitted to the tyres",
+            "Tracks replacing the rear wheels",
+            "Skis fitted beside the front wheels",
+            "Studded chains fitted around the rear axles"
+        ],
+        "correctAnswer": "Spikes fitted to the tyres",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "For Your Eyes Only",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: For Your Eyes Only",
+            "1981",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/for-your-eyes-only-ski-chase/"
+        ]
+    },
+    {
+        "id": "film_5745",
+        "question": "In The Spy Who Loved Me, who wrote the lyrics to the Oscar-nominated Nobody Does It Better?",
+        "answers": [
+            "Marilyn Bergman",
+            "Don Black",
+            "Leslie Bricusse",
+            "Carole Bayer Sager"
+        ],
+        "correctAnswer": "Carole Bayer Sager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Music",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.oscars.org/oscars/ceremonies/1978/I"
+        ]
+    },
+    {
+        "id": "film_5763",
+        "question": "In Dr. No, which Jamaican beach was used for Honey Ryder's first appearance on Crab Key?",
+        "answers": [
+            "Doctor's Cave Beach",
+            "Laughing Waters",
+            "Frenchman's Cove",
+            "Seven Mile Beach"
+        ],
+        "correctAnswer": "Laughing Waters",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/8/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5764",
+        "question": "In From Russia with Love, where were the scenes of Rosa Klebb testing Red Grant at the SPECTRE training facility filmed?",
+        "answers": [
+            "The grounds of Elstree Studios",
+            "The gardens at Pinewood Studios",
+            "The gardens at Shepperton Studios",
+            "The grounds of Ealing Studios"
+        ],
+        "correctAnswer": "The gardens at Pinewood Studios",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "From Russia with Love",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: From Russia with Love",
+            "1963",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/rosa-klebb-tests-red-grant/"
+        ]
+    },
+    {
+        "id": "film_5765",
+        "question": "In Goldfinger, which graphic designer created the opening titles?",
+        "answers": [
+            "Robert Brownjohn",
+            "Maurice Binder",
+            "Daniel Kleinman",
+            "Saul Bass"
+        ],
+        "correctAnswer": "Robert Brownjohn",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/8/?cat=girls&id=goodnight"
+        ]
+    },
+    {
+        "id": "film_5766",
+        "question": "In Goldfinger, how does Goldfinger transport smuggled gold to his factory in Switzerland?",
+        "answers": [
+            "In the saddles of his racehorses",
+            "In the wheels of his golf trolley",
+            "In the seats of his private jet",
+            "In the body panels of his Rolls-Royce"
+        ],
+        "correctAnswer": "In the body panels of his Rolls-Royce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Storyline",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/56/?cat=cars"
+        ]
+    },
+    {
+        "id": "film_5767",
+        "question": "In On Her Majesty's Secret Service, which Portuguese beach was used for the opening scene in which Bond first encounters Tracy?",
+        "answers": [
+            "Carcavelos Beach",
+            "Praia da Rocha",
+            "Guincho Beach",
+            "Praia da Marinha"
+        ],
+        "correctAnswer": "Guincho Beach",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/37/?cat=cars"
+        ]
+    },
+    {
+        "id": "film_5768",
+        "question": "In On Her Majesty's Secret Service, how did the crew prepare the Swiss playing field used for Bond and Tracy's ice-rally escape?",
+        "answers": [
+            "They laid blocks of ice cut from a lake",
+            "They covered the field with artificial snow",
+            "They flooded the field so the water would freeze",
+            "They brought in a portable ice rink"
+        ],
+        "correctAnswer": "They flooded the field so the water would freeze",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Production",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/38/?cat=trailers&id=tb"
+        ]
+    },
+    {
+        "id": "film_5769",
+        "question": "In For Your Eyes Only, which performer appears on screen singing in the opening titles?",
+        "answers": [
+            "Rita Coolidge",
+            "Sheena Easton",
+            "Carly Simon",
+            "Gladys Knight"
+        ],
+        "correctAnswer": "Sheena Easton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "For Your Eyes Only",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: For Your Eyes Only",
+            "1981",
+            "Action",
+            "Music",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.007.com/page/2/?cat=missions&id=tnd"
+        ]
+    },
+    {
+        "id": "film_5772",
+        "question": "In The Man with the Golden Gun, who plays Lazar, the gunsmith Bond visits while tracing the golden bullet?",
+        "answers": [
+            "Soon-Taik Oh",
+            "Clifton James",
+            "Marc Lawrence",
+            "Marne Maitland"
+        ],
+        "correctAnswer": "Marne Maitland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Man with the Golden Gun",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Man with the Golden Gun",
+            "1974",
+            "Action",
+            "Cast",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Character: Lazar",
+            "Actor: Marne Maitland",
+            "Source: https://www.007.com/007-visits-the-gunsmith/"
+        ]
+    },
+    {
+        "id": "film_5773",
+        "question": "In The Man with the Golden Gun, which German cinema award did the film receive in 1977?",
+        "answers": [
+            "German Film Award",
+            "Golden Bear",
+            "Golden Screen",
+            "Bavarian Film Award"
+        ],
+        "correctAnswer": "Golden Screen",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Man with the Golden Gun",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: The Man with the Golden Gun",
+            "1974",
+            "Action",
+            "Awards",
+            "Eon Productions James Bond series",
+            "Spy Films",
+            "Source: https://www.tvguide.com/movies/the-man-with-the-golden-gun/2030061095/"
+        ]
     }
 ];
