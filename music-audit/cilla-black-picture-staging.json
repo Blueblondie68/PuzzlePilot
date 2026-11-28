@@ -1,0 +1,461 @@
+{
+  "status": "Staged questions and source manifest only; not live; no IDs or picture filenames allocated",
+  "portraitCandidates": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Engelse_zangeres_Cilla_Black_hield_persconferentie_in_Apollo_hotel_Amsterdam._Ci,_Bestanddeelnr_923-2593.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Engelse_zangeres_Cilla_Black_hield_persconferentie_in_Apollo_hotel_Amsterdam._Ci%2C_Bestanddeelnr_923-2593.jpg",
+      "credit": "Joost Evers / Anefo / Nationaal Archief",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "date": "1970-02-16",
+      "status": "Rights checked; image transfer failed; crop and inspect before release",
+      "questionPlan": "Artist recognition based on archival caption; use one clear photo, avoid duplicate identification questions."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Cilla-Black-1971-in-Finland.jpg",
+      "credit": "Unknown photographer / Yleisradio",
+      "date": "1971",
+      "license": "Public domain in Finland per source; global/UK reuse unresolved",
+      "status": "HOLD: verify territorial rights before use"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Cilla_Black.jpg",
+      "credit": "The Bright Thoughts Company Limited",
+      "license": "CC BY-SA 4.0",
+      "date": "1982-07-07",
+      "status": "HOLD: digitally AI-upscaled; prefer original photograph; attribution and share-alike required"
+    }
+  ],
+  "covers": [
+    {
+      "key": "cover-1965",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Cilla",
+        "Cilla Sings a Rainbow",
+        "Sher-oo!",
+        "Surround Yourself with Cilla"
+      ],
+      "correctAnswer": "Cilla",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1965"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1966",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Sweet Inspiration",
+        "Cilla Sings a Rainbow",
+        "Sher-oo!",
+        "Surround Yourself with Cilla"
+      ],
+      "correctAnswer": "Cilla Sings a Rainbow",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1966"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1968",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Sweet Inspiration",
+        "Images",
+        "Sher-oo!",
+        "Surround Yourself with Cilla"
+      ],
+      "correctAnswer": "Sher-oo!",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1968"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1969",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Sweet Inspiration",
+        "Images",
+        "Day by Day with Cilla",
+        "Surround Yourself with Cilla"
+      ],
+      "correctAnswer": "Surround Yourself with Cilla",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1969"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1970",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Sweet Inspiration",
+        "Images",
+        "Day by Day with Cilla",
+        "In My Life"
+      ],
+      "correctAnswer": "Sweet Inspiration",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1970"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1971",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "It Makes Me Feel Good",
+        "Images",
+        "Day by Day with Cilla",
+        "In My Life"
+      ],
+      "correctAnswer": "Images",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1971"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1973",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "It Makes Me Feel Good",
+        "Modern Priscilla",
+        "Day by Day with Cilla",
+        "In My Life"
+      ],
+      "correctAnswer": "Day by Day with Cilla",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1973"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1974",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "It Makes Me Feel Good",
+        "Modern Priscilla",
+        "Especially for You",
+        "In My Life"
+      ],
+      "correctAnswer": "In My Life",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1974"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1976",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "It Makes Me Feel Good",
+        "Modern Priscilla",
+        "Especially for You",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "It Makes Me Feel Good",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1976"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1978",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Cilla's World",
+        "Modern Priscilla",
+        "Especially for You",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Modern Priscilla",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1978"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1980",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Cilla's World",
+        "Through the Years",
+        "Especially for You",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Especially for You",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1980"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1985",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Cilla's World",
+        "Through the Years",
+        "Beginnings",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Surprisingly Cilla",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1985"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1990",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Cilla's World",
+        "Through the Years",
+        "Beginnings",
+        "Cilla with the Royal Liverpool Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Cilla's World",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1990"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-1993",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Classics & Collectibles",
+        "Through the Years",
+        "Beginnings",
+        "Cilla with the Royal Liverpool Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Through the Years",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "1993"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-2003",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Classics & Collectibles",
+        "Cilla",
+        "Beginnings",
+        "Cilla with the Royal Liverpool Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Beginnings",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "2003"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-2018",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Classics & Collectibles",
+        "Cilla",
+        "Cilla Sings a Rainbow",
+        "Cilla with the Royal Liverpool Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Cilla with the Royal Liverpool Philharmonic Orchestra",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "2018"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    },
+    {
+      "key": "cover-2019",
+      "status": "HOLD: cover reproduction and masking permission not established; image not downloaded",
+      "source": "https://www.cillablack.com/album-category/studio-albums/",
+      "question": "Which album is shown on this cover?",
+      "answers": [
+        "Classics & Collectibles",
+        "Cilla",
+        "Cilla Sings a Rainbow",
+        "Sher-oo!"
+      ],
+      "correctAnswer": "Classics & Collectibles",
+      "category": "Music",
+      "topic": "Cilla Black",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Artist: Cilla Black",
+        "Cilla Black",
+        "Albums",
+        "Picture round",
+        "2019"
+      ],
+      "imageInstructions": "Use original release artwork, obscure title and all answer-revealing text; retain recognisable artwork; reject if indistinguishable; obtain permission for public app and alteration before sourcing binary."
+    }
+  ],
+  "notes": [
+    "Official discography includes 15 lifetime studio albums plus two posthumous catalogue entries; latter two are not represented as lifetime studio albums.",
+    "Official website expressly prohibits copying without written permission; do not assume public release or cover masking is authorised.",
+    "Before going live, upload approved opaque filenames into Activity public/quiz-images, verify asset display and four distinct options, check against existing bank, obtain Render approval."
+  ]
+}
