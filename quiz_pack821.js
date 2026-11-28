@@ -3097,7 +3097,7 @@ const questions = [
       "Members",
       "Agnetha Fältskog",
       "1960s",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/people/agnetha-faltskog/"
     ],
     "dailyEligible": true
   },
@@ -3185,7 +3185,7 @@ const questions = [
     "id": "music_14210",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the first single released by the four members together in 1972?",
+    "question": "What was the first single credited to Björn & Benny, Agnetha & Anni-Frid, the four future members of ABBA?",
     "answers": [
       "Ring Ring",
       "People Need Love",
@@ -4010,7 +4010,7 @@ const questions = [
     "id": "music_14241",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which unfinished 1982 recording was never released in full during the original group's career?",
+    "question": "Which of ABBA's completed 1982 recordings remained unreleased in its entirety according to the official retrospective on those sessions?",
     "answers": [
       "Just Like That",
       "The Day Before You Came",
@@ -6703,7 +6703,7 @@ const questions = [
       "1981",
       "The Visitors",
       "Song meanings",
-      "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
     ],
     "dailyEligible": true
   },
@@ -6757,7 +6757,7 @@ const questions = [
       "1981",
       "The Visitors",
       "Song meanings",
-      "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
     ],
     "dailyEligible": true
   },
@@ -7082,7 +7082,8 @@ const questions = [
       "Fernando",
       "Singles",
       "B-sides",
-      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/",
+      "Source: https://abbasite.com/discography/"
     ],
     "dailyEligible": true
   },
@@ -7110,7 +7111,8 @@ const questions = [
       "Arrival",
       "Money, Money, Money",
       "B-sides",
-      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/",
+      "Source: https://abbasite.com/discography/"
     ],
     "dailyEligible": true
   },
@@ -7138,7 +7140,8 @@ const questions = [
       "Arrival",
       "Knowing Me, Knowing You",
       "B-sides",
-      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/",
+      "Source: https://abbasite.com/discography/"
     ],
     "dailyEligible": true
   },
