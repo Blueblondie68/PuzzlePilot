@@ -79,7 +79,8 @@
         "Awards",
         "Awards",
         "2002",
-        "Source: https://vocalgroup.org/past-inductions/"
+        "Source: https://vocalgroup.org/past-inductions/",
+        "Source: https://vocalgroup.org/inductees/"
       ],
       "dailyEligible": true
     },
@@ -179,7 +180,8 @@
         "Awards",
         "Grammy Hall of Fame",
         "2015",
-        "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+        "Source: https://www.grammy.com/news/grammy-hall-of-fame-class-of-2015/"
       ],
       "dailyEligible": true
     },
@@ -204,7 +206,8 @@
         "Awards",
         "National Recording Registry",
         "2024",
-        "Source: https://www.loc.gov/item/prn-24-034/national-recording-registry-inducts-sounds-of-abba-blondie-the-cars-the-chicks-juan-gabriel-green-day-the-notorious-b-i-g-and-lily-tomlin/2024-04-26/"
+        "Source: https://www.loc.gov/item/prn-24-034/national-recording-registry-inducts-sounds-of-abba-blondie-the-cars-the-chicks-juan-gabriel-green-day-the-notorious-b-i-g-and-lily-tomlin/2024-04-26/",
+        "Source: https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2024/"
       ],
       "dailyEligible": true
     },
@@ -1409,7 +1412,8 @@
         "Pop",
         "US charts",
         "2026",
-        "Source: https://www.billboard-japan.com/d_news/detail/157431/2"
+        "Source: https://www.billboard-japan.com/d_news/detail/157431/2",
+        "Source: https://tollbit.forbes.com/sites/hughmcintyre/2026/01/15/abbas-fan-favorite-album-finally-dances-to-no-1/"
       ],
       "dailyEligible": true
     },
@@ -1434,6 +1438,150 @@
         "International editions",
         "1976",
         "Source: https://abbaphenomenon.wordpress.com/discography/arrival/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which radio station honoured ABBA with its Golden Lion in 1974?",
+      "answers": [
+        "Radio Luxembourg",
+        "BBC Radio 1",
+        "Radio Caroline",
+        "Radio Veronica"
+      ],
+      "correctAnswer": "Radio Luxembourg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1974",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_ABBA"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish newspaper awarded ABBA its Spelmannen music prize in 1982?",
+      "answers": [
+        "Aftonbladet",
+        "Dagens Nyheter",
+        "Svenska Dagbladet",
+        "Expressen"
+      ],
+      "correctAnswer": "Expressen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1982",
+        "Source: https://www.academia.edu/1009751/_When_All_is_Said_and_Done_Swedish_ABBA_Reception_during_the_1970s_and_the_Ideology_of_Pop1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single received a Carl Alan Award in 1978, following Dancing Queen's award the previous year?",
+      "answers": [
+        "Eagle",
+        "Summer Night City",
+        "Take a Chance on Me",
+        "The Name of the Game"
+      ],
+      "correctAnswer": "Take a Chance on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1978",
+        "Source: https://abbaontv.com/programmes/1978/325"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which previously unreleased song did ABBA preview during their November 1978 Japanese television special, before it appeared on Voulez-Vous?",
+      "answers": [
+        "As Good as New",
+        "If It Wasn't for the Nights",
+        "Angeleyes",
+        "Kisses of Fire"
+      ],
+      "correctAnswer": "If It Wasn't for the Nights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "1978",
+        "Source: https://abbasite.com/articles/in-focus-abba-in-japan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA hit was promoted in Dolby Atmos in October 2026 to celebrate Arrival's 50th anniversary?",
+      "answers": [
+        "Money, Money, Money",
+        "Take a Chance on Me",
+        "Super Trouper",
+        "One of Us"
+      ],
+      "correctAnswer": "Money, Money, Money",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Reissues",
+        "2026",
+        "Source: https://abbasite.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which three ABBA tracks shared a US Billboard dance-club chart No. 1 in 1981?",
+      "answers": [
+        "Dancing Queen / Fernando / Mamma Mia",
+        "Voulez-Vous / Chiquitita / Angeleyes",
+        "SOS / Waterloo / Honey, Honey",
+        "Lay All Your Love on Me / Super Trouper / On and On and On"
+      ],
+      "correctAnswer": "Lay All Your Love on Me / Super Trouper / On and On and On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "US charts",
+        "1981",
+        "Source: https://radiox.cms.socastsrm.com/2026/01/13/abba-scores-its-first-no-1-on-billboard-dance-chart-in-half-a-century-thanks-to-gold-greatest-hits/"
       ],
       "dailyEligible": true
     }
@@ -1504,6 +1652,16 @@
       ],
       "scope": "German-language releases and TV, Spanish adaptation credits and Argentine chart, Australian Arrival variant, Japanese award archive 2002 and 2022, Bravo award archive 1974 and 1982, US 2021 and 2026 chart facts.",
       "notes": "Direct archive checks: Japan Gold Disc 2002 lists SOS/Chiquitita and SOS Best of ABBA; 2022 Voyage international album. Bravo 1974/1982 silver. Official ABBA Japan and US histories confirm previous additions on Japanese and US promotional campaigns, Tokyo tour and Waterloo US peak. Remaining current full-bank exact and semantic comparisons, other historical award records and current catalogue check."
+    },
+    "sourceRecheck3": {
+      "added": 6,
+      "confirmed": [
+        "Grammy Hall of Fame 2015, LOC Arrival, Vocal Group Hall of Fame 2002, Japan 2002 song and pop album awards, 2022 international album award, original UK Ring Ring and Mamma Mia B-sides, Japan tour and German promotional facts"
+      ],
+      "unresolved": [
+        "Original Swedish gramophone prize, German record award and Golden Gramophone award primary documentation not yet located; do not add unsourced items.",
+        "Current full-bank search returned no results even for known ABBA entries; not evidence of no duplicates. Full live bank export or enumeration still required."
+      ]
     }
   }
 }
