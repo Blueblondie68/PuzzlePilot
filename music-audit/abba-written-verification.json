@@ -155,7 +155,8 @@
         "Awards",
         "Rockbjörnen",
         "2009",
-        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/OrMJVb/rockbjornen-2022-alla-nominerade-artister"
+        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/OrMJVb/rockbjornen-2022-alla-nominerade-artister",
+        "Source: https://www.musikindustrin.se/2009/01/23/hakan_hellstrom__arets_svenska_galavinnare/"
       ],
       "dailyEligible": true
     },
@@ -340,7 +341,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which Swedish music award named ABBA Swedish group or artist of the century in 1999?",
+      "question": "Which Swedish music award named ABBA its Swedish group or artist of the century in the 1999 award results?",
       "answers": [
         "Grammis",
         "Polar Music Prize",
@@ -626,7 +627,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which song title appears in ABBA Undeleted as an outtake named after a rock star?",
+      "question": "Which of these songs is an outtake included in the 1994 ABBA Undeleted medley?",
       "answers": [
         "Rock'n Roll Band",
         "The Piper",
@@ -1003,7 +1004,8 @@
         "Pop",
         "Television",
         "1973",
-        "Source: https://abbasite.com/articles/abba-in-germany/"
+        "Source: https://abbasite.com/articles/abba-in-germany/",
+        "Source: https://www.abbaontv.com/programmes/1973/134"
       ],
       "dailyEligible": true
     },
@@ -1461,7 +1463,8 @@
         "Pop",
         "Awards",
         "1974",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_ABBA"
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_ABBA",
+        "Source: https://www.thorsven.net/Divers/abbaontv1.htm"
       ],
       "dailyEligible": true
     },
@@ -1485,7 +1488,8 @@
         "Pop",
         "Awards",
         "1982",
-        "Source: https://www.academia.edu/1009751/_When_All_is_Said_and_Done_Swedish_ABBA_Reception_during_the_1970s_and_the_Ideology_of_Pop1"
+        "Source: https://www.academia.edu/1009751/_When_All_is_Said_and_Done_Swedish_ABBA_Reception_during_the_1970s_and_the_Ideology_of_Pop1",
+        "Source: https://onlinelibrary.wiley.com/doi/10.1111/j.1524-2226.2005.00033.x"
       ],
       "dailyEligible": true
     },
@@ -1557,7 +1561,8 @@
         "Pop",
         "Reissues",
         "2026",
-        "Source: https://abbasite.com/"
+        "Source: https://abbasite.com/",
+        "Source: https://abbaphenomenon.wordpress.com/latest-releases/"
       ],
       "dailyEligible": true
     },
@@ -1582,6 +1587,151 @@
         "US charts",
         "1981",
         "Source: https://radiox.cms.socastsrm.com/2026/01/13/abba-scores-its-first-no-1-on-billboard-dance-chart-in-half-a-century-thanks-to-gold-greatest-hits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which category did ABBA receive a 1993 World Music Award?",
+      "answers": [
+        "Best-Selling Swedish Recording Artists of the Year",
+        "Best-Selling British Group of the Year",
+        "Best-Selling International New Artist",
+        "Best-Selling Scandinavian Dance Album"
+      ],
+      "correctAnswer": "Best-Selling Swedish Recording Artists of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "World Music Awards",
+        "1993",
+        "Source: https://www.abba-world.net/years/articles/billboard_05061993/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which newly introduced category was ABBA's Voyage nominated at the 2022 iHeartRadio Music Awards?",
+      "answers": [
+        "Best Cover Song",
+        "Best Music Video",
+        "Best Fan Army",
+        "Best Comeback Album"
+      ],
+      "correctAnswer": "Best Comeback Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "iHeartRadio Awards",
+        "2022",
+        "Source: https://www.iheartmedia.com/press/iheartmedia-and-fox-entertainment-announce-nominees-2022-iheartradio-music-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which medal did ABBA win in the group category of the Bravo Otto readers' awards in both 1975 and 1976?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "Bronze",
+        "Silver"
+      ],
+      "correctAnswer": "Bronze",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Bravo Otto",
+        "1975–1976",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1975.php",
+        "Source: https://bravo-archiv.de/auswahl.php?link=ottosieger1976.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA songs reached No. 1 on Billboard's Adult Contemporary chart during the group's original career?",
+      "answers": [
+        "Take a Chance on Me and Knowing Me, Knowing You",
+        "Fernando and The Winner Takes It All",
+        "Waterloo and Dancing Queen",
+        "Mamma Mia and SOS"
+      ],
+      "correctAnswer": "Fernando and The Winner Takes It All",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "US charts",
+        "1976–1980",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the peak US album chart position of ABBA – The Album, their best US album chart result before Voyage?",
+      "answers": [
+        "14",
+        "2",
+        "1",
+        "63"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "US charts",
+        "1978",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What cause benefited from sales of the 1975 West German charity album containing ABBA's folk medley?",
+      "answers": [
+        "Famine relief",
+        "Animal conservation",
+        "Disaster relief",
+        "Cancer research and treatment"
+      ],
+      "correctAnswer": "Cancer research and treatment",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "charity",
+        "1975",
+        "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/"
       ],
       "dailyEligible": true
     }
@@ -1620,8 +1770,9 @@
     },
     "legacyCheck": {
       "rows": 14100,
+      "questionsChecked": 71,
       "exactMatches": 0,
-      "scope": "All ten original source JSON archives parsed; 26 supplement questions compared before the final Happy Hawaii item, whose wording separately checked against Pack 821. Fourteen legacy rows had ABBA references; none tested the same newly added facts. Current live bank beyond original archive not screened."
+      "scope": "All ten original archives, normalized question wording; Pack 821 also checked for exact duplicate wording. Not a current full-bank or semantic comparison."
     },
     "internationalReview": {
       "added": 13,
@@ -1661,6 +1812,30 @@
       "unresolved": [
         "Original Swedish gramophone prize, German record award and Golden Gramophone award primary documentation not yet located; do not add unsourced items.",
         "Current full-bank search returned no results even for known ABBA entries; not evidence of no duplicates. Full live bank export or enumeration still required."
+      ]
+    },
+    "latestSourceReview": {
+      "date": "2026-11-28",
+      "added": 6,
+      "checked": [
+        "Japan, Germany, Spain and United States official histories",
+        "1978 Edison primary archive",
+        "2002 and 2022 Japan Gold Disc Award primary archive",
+        "1993 World Music Award contemporaneous Billboard article",
+        "2022 iHeartRadio official nomination release",
+        "1975 and 1976 Bravo archive",
+        "Original UK singles listing",
+        "2009 Rockbjörnen contemporary Swedish music industry report"
+      ],
+      "corrections": [
+        "Removed unsupported rock-star characterization of Rikky Rock 'n' Roller",
+        "Clarified Rockbjörnen award year as 1999 results, since ceremony year sometimes listed as 2000",
+        "Strengthened source for Dolby Atmos release and Spelmannen"
+      ],
+      "unresolved": [
+        "No independently corroborated records yet for older Swedish Gramophone award, Deutscher Schallplattenpreis or 1982 Golden Gramophone. Do not add on circular citations alone.",
+        "Current full bank retrieval/semantic comparison unavailable via GitHub code search; original archive and Pack 821 checked only.",
+        "Remaining written research and images/lyrics not yet complete."
       ]
     }
   }
