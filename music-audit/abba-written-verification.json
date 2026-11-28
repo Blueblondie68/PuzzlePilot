@@ -136,7 +136,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which newspaper's readers selected ABBA for the Rockbjörnen lifetime achievement award presented in January 2009?",
+      "question": "Which Swedish newspaper presents the Rockbjörnen awards, including ABBA's 2009 lifetime achievement award?",
       "answers": [
         "Expressen",
         "Dagens Nyheter",
@@ -154,7 +154,7 @@
         "Awards",
         "Rockbjörnen",
         "2009",
-        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/Mg5wdm/thank-you-for-the-rockbjornen"
+        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/OrMJVb/rockbjornen-2022-alla-nominerade-artister"
       ],
       "dailyEligible": true
     },
@@ -360,7 +360,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which competitive Rockbjörnen category did ABBA win for the first time in 2022?",
+      "question": "Which Rockbjörnen category did ABBA win in 2022?",
       "answers": [
         "Song of the Year",
         "Breakthrough of the Year",
@@ -376,7 +376,271 @@
         "Awards",
         "Rockbjörnen",
         "2022",
-        "Source: https://www.aftonbladet.se/nojesbladet/a/5GAEdO/rockbjornen-2022-alla-vinnare-pa-galan"
+        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/g6Vk0a/abba-vinner-rockbjornen-for-arets-grupp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the B-side of ABBA's original 1973 UK single Ring Ring?",
+      "answers": [
+        "Rock'n Roll Band",
+        "She's My Kind of Girl",
+        "Santa Rosa",
+        "Merry-Go-Round"
+      ],
+      "correctAnswer": "Rock'n Roll Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "B-sides",
+        "1973",
+        "Source: https://www.45cat.com/artist/abba/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the B-side of the original UK 7-inch release of Mamma Mia?",
+      "answers": [
+        "Intermezzo No. 1",
+        "Rock Me",
+        "Man in the Middle",
+        "Tropical Loveland"
+      ],
+      "correctAnswer": "Tropical Loveland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "B-sides",
+        "1975",
+        "Source: https://www.45cat.com/artist/abba/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song backed the original 1983 UK single Thank You for the Music?",
+      "answers": [
+        "I'm a Marionette",
+        "Eagle",
+        "Our Last Summer",
+        "I Wonder (Departure)"
+      ],
+      "correctAnswer": "Our Last Summer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "B-sides",
+        "1983",
+        "Source: https://www.45cat.com/artist/abba/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was paired with Angeleyes on ABBA's original 1979 UK double A-side?",
+      "answers": [
+        "Lovelight",
+        "Voulez-Vous",
+        "As Good as New",
+        "Kisses of Fire"
+      ],
+      "correctAnswer": "Voulez-Vous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Singles",
+        "1979",
+        "Source: https://www.45cat.com/artist/abba/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "On which vinyl format was Lay All Your Love on Me originally issued as a UK single in 1981?",
+      "answers": [
+        "12-inch only",
+        "7-inch only",
+        "10-inch only",
+        "7-inch and 10-inch"
+      ],
+      "correctAnswer": "12-inch only",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Singles",
+        "1981",
+        "Source: https://www.45cat.com/record/abba2621"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which music executive at Epic helped secure the initial British release of Ring Ring?",
+      "answers": [
+        "Tony Hall",
+        "John Hammond",
+        "Chris Blackwell",
+        "Paul Atkinson"
+      ],
+      "correctAnswer": "Paul Atkinson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Record labels",
+        "1973",
+        "Source: https://abbasite.com/articles/abba-in-great-britain/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which British duo had a UK top-ten hit with a cover of ABBA's Honey, Honey in 1974?",
+      "answers": [
+        "Dollar",
+        "The Carpenters",
+        "Sweet Dreams",
+        "Peters and Lee"
+      ],
+      "correctAnswer": "Sweet Dreams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Cover versions",
+        "1974",
+        "Source: https://abbasite.com/articles/abba-in-great-britain/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which country was ABBA's three-song folk medley first issued on a charity compilation in 1975?",
+      "answers": [
+        "United States",
+        "West Germany",
+        "Sweden",
+        "United Kingdom"
+      ],
+      "correctAnswer": "West Germany",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "1975",
+        "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which guitarist played on ABBA's 1975 folk medley and later toured with them in 1977?",
+      "answers": [
+        "Finn Sjöberg",
+        "Lasse Wellander",
+        "Jan Kling",
+        "Benny Andersson"
+      ],
+      "correctAnswer": "Finn Sjöberg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "1975",
+        "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which previously unreleased ABBA recording begins the ABBA Undeleted medley?",
+      "answers": [
+        "Rubber Ball Man",
+        "Burning My Bridges",
+        "Just Like That",
+        "Scaramouche"
+      ],
+      "correctAnswer": "Scaramouche",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "1994",
+        "Source: https://abbasite.com/tracks/11-abba-undeleted/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song title appears in ABBA Undeleted as an outtake named after a rock star?",
+      "answers": [
+        "Rock'n Roll Band",
+        "The Piper",
+        "Rikky Rock ’n’ Roller",
+        "Rock Me"
+      ],
+      "correctAnswer": "Rikky Rock ’n’ Roller",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "1994",
+        "Source: https://abbasite.com/tracks/11-abba-undeleted/"
       ],
       "dailyEligible": true
     }
@@ -393,11 +657,18 @@
       "Some secondary award lists report a 1992 Grammis honorary award; official Grammis honour archive instead lists 1993 for ABBA: Stikkan Andersson, Mikael B Tretow and 2022 for ABBA. Do not use ambiguous secondary date.",
       "Official Grammy profile lists 5 nominations and 0 wins; ABBA site's story refers to 4 nominations, meaning 2023 rather than lifetime."
     ],
-    "outstanding": "Complete source-by-source catalogue, awards including smaller historical awards, singles and B-side coverage, cross-bank exact/semantic checks, before marking written complete; no images or lyrics deployed.",
+    "outstanding": "Current full bank semantic and exact duplicate screening, additional international variants, source-by-source awards (not every historical poll has been authenticated) and current catalogue/event review. Keep as incomplete.",
     "awardSourceRecheck": {
       "date": "2026-11-28",
       "verified": "Edison category and winner, Grammy Hall of Fame, Grammy profile totals, 2006 and 2022 Grammis awards, Eurovision jubilee, National Recording Registry, Vocal Group Hall of Fame, Rockbjörnen 2009, 1999 and 2022, royal order and sales milestone. 1977 BRIT nomination corroborated by secondary archive; original official archive not recovered.",
       "added": 2
+    },
+    "ukSinglesRecheck": {
+      "source": "https://www.45cat.com/artist/abba/uk",
+      "scope": "Original UK commercial single pairings 1973–1983 and 1981 12-inch format; compared to anniversary box-specific questions. Ring Ring, Mamma Mia and Thank You for the Music original UK pairings added; remaining standard UK pairings already represented, including Fernando, Money Money Money, Dancing Queen and later singles.",
+      "added": 5,
+      "raritiesAdded": 6,
+      "awardCorrections": 2
     }
   }
 }
