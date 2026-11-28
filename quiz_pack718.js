@@ -1512,7 +1512,7 @@ module.exports = [
         },
         {
             "id": "film_1176",
-            "question": "Who takes the recovered antidote to Nyah near the end of in Mission: Impossible 2?",
+            "question": "Who takes the recovered antidote to Nyah near the end of Mission: Impossible 2?",
             "answers": [
                 "John McCloy",
                 "Luther Stickell",
@@ -8187,14 +8187,14 @@ module.exports = [
     },
     {
         "id": "film_5466",
-        "question": "In Mission: Impossible – Rogue Nation, what does Lane believe Ethan has retained when they meet to exchange Benji for the data?",
+        "question": "How does the IMF subdue Solomon Lane once he is trapped in the glass cell in Mission: Impossible – Rogue Nation?",
         "answers": [
-            "The information in his memory",
-            "An encrypted copy in his watch",
-            "A phone with the original files",
-            "An audio recording of the Prime Minister"
+            "They fill the cell with gas",
+            "They flood the cell with water",
+            "They fire a tranquilliser dart through a hatch",
+            "They lower the cell into a refrigerated vault"
         ],
-        "correctAnswer": "The information in his memory",
+        "correctAnswer": "They fill the cell with gas",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Mission: Impossible – Rogue Nation",
@@ -8259,14 +8259,14 @@ module.exports = [
     },
     {
         "id": "film_5469",
-        "question": "In Mission: Impossible – Dead Reckoning Part One, where does Grace leave Ethan handcuffed after their car chase in Rome?",
+        "question": "What price does Kittridge agree to pay Grace, disguised as the White Widow, for the completed key in Mission: Impossible – Dead Reckoning Part One?",
         "answers": [
-            "Inside a police station",
-            "In the boot of a Fiat",
-            "In the path of a train",
-            "On a bridge over the Tiber"
+            "$25 million",
+            "$50 million",
+            "$75 million",
+            "$100 million"
         ],
-        "correctAnswer": "In the path of a train",
+        "correctAnswer": "$100 million",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Mission: Impossible – Dead Reckoning Part One",
@@ -8278,7 +8278,7 @@ module.exports = [
             "Action",
             "Storyline",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_Dead_Reckoning_Part_One"
+            "Source: https://www.looper.com/1331533/ending-mission-impossible-dead-reckoning-explained/"
         ]
     },
     {
@@ -8639,6 +8639,78 @@ module.exports = [
             "Production",
             "Spy Films",
             "Source: https://www.guinnessworldrecords.com/world-records/777568-most-burning-parachute-jumps-by-an-individual"
+        ]
+    },
+    {
+        "id": "film_5794",
+        "question": "In Mission: Impossible – Fallout, which Saturn Award did the film win?",
+        "answers": [
+            "Best Science Fiction Film",
+            "Best Thriller Film",
+            "Best Action/Adventure Film",
+            "Best Fantasy Film"
+        ],
+        "correctAnswer": "Best Action/Adventure Film",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Awards",
+            "Spy Films",
+            "Source: https://www.saturnawards.org/The-Saturn-Awards-Past-Winners.php?action=search"
+        ]
+    },
+    {
+        "id": "film_5795",
+        "question": "In Mission: Impossible – The Final Reckoning, the Japan Academy Film Prize shortlisted the film in which category?",
+        "answers": [
+            "Animation of the Year",
+            "Foreign Film of the Year",
+            "Screenplay of the Year",
+            "Director of the Year"
+        ],
+        "correctAnswer": "Foreign Film of the Year",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Awards",
+            "Spy Films",
+            "Source: https://japan-academy-prize.jp/prizes/nominees/49"
+        ]
+    },
+    {
+        "id": "film_5796",
+        "question": "In Mission: Impossible 2, which Sydney skyscraper was used for the Biocyte Pharmaceuticals building?",
+        "answers": [
+            "Chifley Tower",
+            "Governor Phillip Tower",
+            "Australia Square",
+            "MLC Centre"
+        ],
+        "correctAnswer": "Governor Phillip Tower",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible 2",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible 2",
+            "2000",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.imdb.com/title/tt0120755/locations/?item=lc0213522"
         ]
     }
 ];
