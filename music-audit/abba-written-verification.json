@@ -204,7 +204,7 @@
         "Awards",
         "National Recording Registry",
         "2024",
-        "Source: https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2024/"
+        "Source: https://www.loc.gov/item/prn-24-034/national-recording-registry-inducts-sounds-of-abba-blondie-the-cars-the-chicks-juan-gabriel-green-day-the-notorious-b-i-g-and-lily-tomlin/2024-04-26/"
       ],
       "dailyEligible": true
     },
@@ -304,7 +304,8 @@
         "Awards",
         "Honours",
         "2024",
-        "Source: https://abbasite.com/articles/abba-will-be-receieving-the-royal-order-of-vasa/"
+        "Source: https://abbasite.com/articles/abba-will-be-receieving-the-royal-order-of-vasa/",
+        "Source: https://www.kungahuset.se/arkiv/pressmeddelanden/2024-03-21-h.m.-konungen-har-beslutat-om-ordensforlaningar-for-exceptionella-insatser"
       ],
       "dailyEligible": true
     },
@@ -332,6 +333,52 @@
         "Source: https://abbasite.com/articles/abba-receives-a-special-award-to-mark-the-groups-375-million-worldwide-record-sales/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish music award named ABBA Swedish group or artist of the century in 1999?",
+      "answers": [
+        "Grammis",
+        "Polar Music Prize",
+        "Edison Award",
+        "Rockbjörnen"
+      ],
+      "correctAnswer": "Rockbjörnen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Awards",
+        "Rockbjörnen",
+        "1999",
+        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/g6Vk0a/abba-vinner-rockbjornen-for-arets-grupp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which competitive Rockbjörnen category did ABBA win for the first time in 2022?",
+      "answers": [
+        "Song of the Year",
+        "Breakthrough of the Year",
+        "Group of the Year",
+        "Live Act of the Year"
+      ],
+      "correctAnswer": "Group of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Awards",
+        "Rockbjörnen",
+        "2022",
+        "Source: https://www.aftonbladet.se/nojesbladet/a/5GAEdO/rockbjornen-2022-alla-vinnare-pa-galan"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -346,6 +393,11 @@
       "Some secondary award lists report a 1992 Grammis honorary award; official Grammis honour archive instead lists 1993 for ABBA: Stikkan Andersson, Mikael B Tretow and 2022 for ABBA. Do not use ambiguous secondary date.",
       "Official Grammy profile lists 5 nominations and 0 wins; ABBA site's story refers to 4 nominations, meaning 2023 rather than lifetime."
     ],
-    "outstanding": "Complete source-by-source catalogue, awards including smaller historical awards, singles and B-side coverage, cross-bank exact/semantic checks, before marking written complete; no images or lyrics deployed."
+    "outstanding": "Complete source-by-source catalogue, awards including smaller historical awards, singles and B-side coverage, cross-bank exact/semantic checks, before marking written complete; no images or lyrics deployed.",
+    "awardSourceRecheck": {
+      "date": "2026-11-28",
+      "verified": "Edison category and winner, Grammy Hall of Fame, Grammy profile totals, 2006 and 2022 Grammis awards, Eurovision jubilee, National Recording Registry, Vocal Group Hall of Fame, Rockbjörnen 2009, 1999 and 2022, royal order and sales milestone. 1977 BRIT nomination corroborated by secondary archive; original official archive not recovered.",
+      "added": 2
+    }
   }
 }
