@@ -1,0 +1,351 @@
+{
+  "artist": "ABBA",
+  "targetPack": 821,
+  "status": "STAGED SUPPLEMENT — retain existing live pack; append only following final bank-wide check and safe ID allocation",
+  "base": {
+    "branch": "master",
+    "blob": "05cbeea3691e03619cb32d72cf5b10c7b8e92742",
+    "count": 353
+  },
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA album was nominated for the International Pop LP award at the first BRIT Awards ceremony?",
+      "answers": [
+        "Arrival",
+        "Waterloo",
+        "ABBA – The Album",
+        "Voulez-Vous"
+      ],
+      "correctAnswer": "Arrival",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "BRIT Awards",
+        "1977",
+        "Source: https://en.wikipedia.org/wiki/Brit_Awards_1977"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA album won the 1978 Dutch Edison Award in the middle-of-the-road vocal category?",
+      "answers": [
+        "Arrival",
+        "Super Trouper",
+        "Waterloo",
+        "ABBA – The Album"
+      ],
+      "correctAnswer": "ABBA – The Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Edison Awards",
+        "1978",
+        "Source: https://www.edisons.nl/pop/edities/1978/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which US hall of fame inducted ABBA in 2002, eight years before their Rock & Roll Hall of Fame induction?",
+      "answers": [
+        "Dance Music Hall of Fame",
+        "Country Music Hall of Fame",
+        "Vocal Group Hall of Fame",
+        "Songwriters Hall of Fame"
+      ],
+      "correctAnswer": "Vocal Group Hall of Fame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Awards",
+        "2002",
+        "Source: https://vocalgroup.org/past-inductions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA film won the 2006 Swedish Grammis for Music DVD of the Year?",
+      "answers": [
+        "ABBA: Super Troupers",
+        "ABBA – The Movie",
+        "ABBA in Concert",
+        "ABBA: The Definitive Collection"
+      ],
+      "correctAnswer": "ABBA – The Movie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammis",
+        "2006",
+        "Source: https://grammis.se/om-grammis/grammisvinnare-genom-aren/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish music prize awarded ABBA its honorary award at the 2022 ceremony?",
+      "answers": [
+        "Grammis",
+        "Polar Music Prize",
+        "Edison Award",
+        "Mercury Prize"
+      ],
+      "correctAnswer": "Grammis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammis",
+        "2022",
+        "Source: https://grammis.se/vinnare-hederspriset/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which newspaper's readers selected ABBA for the Rockbjörnen lifetime achievement award presented in January 2009?",
+      "answers": [
+        "Expressen",
+        "Dagens Nyheter",
+        "Svenska Dagbladet",
+        "Aftonbladet"
+      ],
+      "correctAnswer": "Aftonbladet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Rockbjörnen",
+        "2009",
+        "Source: https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/Mg5wdm/thank-you-for-the-rockbjornen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single was inducted into the Grammy Hall of Fame in 2015?",
+      "answers": [
+        "Mamma Mia",
+        "The Winner Takes It All",
+        "Dancing Queen",
+        "Waterloo"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammy Hall of Fame",
+        "2015",
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA album was added to the US National Recording Registry in 2024?",
+      "answers": [
+        "The Visitors",
+        "Arrival",
+        "Voyage",
+        "Super Trouper"
+      ],
+      "correctAnswer": "Arrival",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "National Recording Registry",
+        "2024",
+        "Source: https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2024/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many competitive Grammy nominations has ABBA received through November 2026, according to the Recording Academy?",
+      "answers": [
+        "Five",
+        "None",
+        "Two",
+        "Eight"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammys",
+        "2026",
+        "Source: https://www.grammy.com/artists/abba/38599/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many competitive Grammy awards had ABBA won by November 2026, excluding Grammy Hall of Fame recognition?",
+      "answers": [
+        "One",
+        "Four",
+        "Five",
+        "None"
+      ],
+      "correctAnswer": "None",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammys",
+        "2026",
+        "Source: https://www.grammy.com/artists/abba/38599/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song was voted the greatest Eurovision entry at the contest's 50th anniversary celebrations in Copenhagen?",
+      "answers": [
+        "Dancing Queen",
+        "Mamma Mia",
+        "Waterloo",
+        "Ring Ring"
+      ],
+      "correctAnswer": "Waterloo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "eurovision",
+        "2005",
+        "Source: https://www.eurovision.com/eurovision-song-contest/kyiv-2005/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which rank of the Order of Vasa was awarded to all four ABBA members in 2024?",
+      "answers": [
+        "Member, Fourth Class",
+        "Commander, First Class",
+        "Knight, Second Class",
+        "Grand Cross"
+      ],
+      "correctAnswer": "Commander, First Class",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Honours",
+        "2024",
+        "Source: https://abbasite.com/articles/abba-will-be-receieving-the-royal-order-of-vasa/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What worldwide record sales milestone was recognised by Universal Music's special award to ABBA in 2010?",
+      "answers": [
+        "375 million",
+        "100 million",
+        "200 million",
+        "500 million"
+      ],
+      "correctAnswer": "375 million",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Awards",
+        "2010",
+        "Source: https://abbasite.com/articles/abba-receives-a-special-award-to-mark-the-groups-375-million-worldwide-record-sales/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "review": {
+    "scope": "Award archive comparison and standard studio-track presence check; not complete second written audit",
+    "verifiedExisting": [
+      "All five competitive Grammy nominations checked against official Grammy artist profile",
+      "2002 Ivor Novello special international award checked against official Ivors archive",
+      "2010 Rock Hall induction, 2022 music export award, 2024 royal order, BRIT Billion already covered"
+    ],
+    "trackPresence": "All standard English/international album tracks on the nine studio albums appeared in a question or correct answer in Pack 821; does not imply every track credit or B-side verified.",
+    "correctionNotes": [
+      "Some secondary award lists report a 1992 Grammis honorary award; official Grammis honour archive instead lists 1993 for ABBA: Stikkan Andersson, Mikael B Tretow and 2022 for ABBA. Do not use ambiguous secondary date.",
+      "Official Grammy profile lists 5 nominations and 0 wins; ABBA site's story refers to 4 nominations, meaning 2023 rather than lifetime."
+    ],
+    "outstanding": "Complete source-by-source catalogue, awards including smaller historical awards, singles and B-side coverage, cross-bank exact/semantic checks, before marking written complete; no images or lyrics deployed."
+  }
+}
