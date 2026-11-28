@@ -1,0 +1,1177 @@
+{
+  "artist": "Ace",
+  "proposedPack": 835,
+  "status": "STAGED ONLY — no live loader changes, no deployment; pack number and IDs require current bank confirmation",
+  "originalQuestions": [
+    {
+      "pack": 152,
+      "id": "music_13259",
+      "question": "Who played keyboards with Ace?",
+      "answer": "Paul Carrack",
+      "action": "retain"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Where did the British band Ace form?",
+      "answers": [
+        "Sheffield",
+        "Leeds",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "correctAnswer": "Sheffield",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1972",
+        "Formation",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was Ace originally called?",
+      "answers": [
+        "Ace and the Aces",
+        "The Sheffield Dynamos",
+        "The High Numbers",
+        "Ace Flash and the Dynamos"
+      ],
+      "correctAnswer": "Ace Flash and the Dynamos",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1972",
+        "Formation",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which British live music scene helped Ace build a following?",
+      "answers": [
+        "New Romantic",
+        "Acid house",
+        "Pub rock",
+        "Two-tone ska"
+      ],
+      "correctAnswer": "Pub rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which band had Paul Carrack and Terry Comer played in before Ace?",
+      "answers": [
+        "Kokomo",
+        "Warm Dust",
+        "Brinsley Schwarz",
+        "Dr Feelgood"
+      ],
+      "correctAnswer": "Warm Dust",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1972",
+        "Band history",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace guitarist was nicknamed Bam?",
+      "answers": [
+        "Alan King",
+        "Phil Harris",
+        "Jon Woodhead",
+        "Terry Comer"
+      ],
+      "correctAnswer": "Alan King",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "Band members",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace member was nicknamed Tex?",
+      "answers": [
+        "Alan King",
+        "Fran Byrne",
+        "Phil Harris",
+        "Terry Comer"
+      ],
+      "correctAnswer": "Terry Comer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "Band members",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What instrument did Terry Comer play in Ace?",
+      "answers": [
+        "Saxophone",
+        "Trumpet",
+        "Bass guitar",
+        "Drums"
+      ],
+      "correctAnswer": "Bass guitar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "Instruments",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace member was the original lead guitarist?",
+      "answers": [
+        "Terry Comer",
+        "Phil Harris",
+        "Fran Byrne",
+        "Steve Witherington"
+      ],
+      "correctAnswer": "Phil Harris",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1972",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who was replaced on drums before Ace recorded their debut album?",
+      "answers": [
+        "Steve Witherington",
+        "Phil Harris",
+        "Alan King",
+        "Terry Comer"
+      ],
+      "correctAnswer": "Steve Witherington",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who played drums on Ace's first album?",
+      "answers": [
+        "Steve Gadd",
+        "Mick Fleetwood",
+        "Pick Withers",
+        "Fran Byrne"
+      ],
+      "correctAnswer": "Fran Byrne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which group had Fran Byrne played with before joining Ace?",
+      "answers": [
+        "The Rubettes",
+        "The Real Thing",
+        "Bees Make Honey",
+        "The Motors"
+      ],
+      "correctAnswer": "Bees Make Honey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Band history",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who replaced Phil Harris in Ace?",
+      "answers": [
+        "Graham Parker",
+        "Jon Woodhead",
+        "Andy Summers",
+        "Dave Edmunds"
+      ],
+      "correctAnswer": "Jon Woodhead",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1976",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which country did Ace relocate to during their career?",
+      "answers": [
+        "United States",
+        "Australia",
+        "Canada",
+        "France"
+      ],
+      "correctAnswer": "United States",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1976",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which singer's backing band did Carrack, Comer and Byrne join after Ace split?",
+      "answers": [
+        "Robert Palmer",
+        "Joe Cocker",
+        "Van Morrison",
+        "Frankie Miller"
+      ],
+      "correctAnswer": "Frankie Miller",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was Ace's debut single?",
+      "answers": [
+        "No Future in Your Eyes",
+        "You're All That I Need",
+        "How Long",
+        "Rock & Roll Runaway"
+      ],
+      "correctAnswer": "How Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who wrote Ace's hit How Long?",
+      "answers": [
+        "Fran Byrne",
+        "Paul Carrack",
+        "Alan King",
+        "Phil Harris"
+      ],
+      "correctAnswer": "Paul Carrack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Songwriting",
+        "Source: https://paulcarrack.net/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which band member inspired Ace's song How Long?",
+      "answers": [
+        "Terry Comer",
+        "Fran Byrne",
+        "Alan King",
+        "Phil Harris"
+      ],
+      "correctAnswer": "Terry Comer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Song history",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which act had Ace's bass player been working with, inspiring How Long?",
+      "answers": [
+        "The Spencer Davis Group",
+        "Gerry and the Pacemakers",
+        "The Alan Parsons Project",
+        "Sutherland Brothers and Quiver"
+      ],
+      "correctAnswer": "Sutherland Brothers and Quiver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Song history",
+        "Source: https://www.allmusic.com/artist/ace-mn0000588112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was the UK Singles Chart peak of Ace's How Long?",
+      "answers": [
+        "11",
+        "35",
+        "20",
+        "3"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/ace-how-long/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What position did Ace's How Long reach on the US Billboard Hot 100?",
+      "answers": [
+        "20",
+        "3",
+        "1",
+        "11"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "US charts",
+        "Source: https://paulcarrack.net/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "On which Ace studio album does How Long appear?",
+      "answers": [
+        "Five-A-Side",
+        "Time for Another",
+        "No Strings",
+        "Nightbird"
+      ],
+      "correctAnswer": "Five-A-Side",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Albums",
+        "Source: https://music.apple.com/us/album/five-a-side/1446617007"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was the title of Ace's second studio album?",
+      "answers": [
+        "No Strings",
+        "Five-A-Side",
+        "Suburban Voodoo",
+        "Time for Another"
+      ],
+      "correctAnswer": "Time for Another",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Albums",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was Ace's final studio album?",
+      "answers": [
+        "Five-A-Side",
+        "One Good Reason",
+        "No Strings",
+        "Time for Another"
+      ],
+      "correctAnswer": "No Strings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Albums",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which label originally issued Ace's three studio albums?",
+      "answers": [
+        "Chrysalis Records",
+        "Anchor Records",
+        "Stiff Records",
+        "Island Records"
+      ],
+      "correctAnswer": "Anchor Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "How many original studio albums did Ace release?",
+      "answers": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1970s",
+        "Discography",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album reached No. 11 on the US Billboard 200?",
+      "answers": [
+        "No Strings",
+        "Time for Another",
+        "How Long: The Best of Ace",
+        "Five-A-Side"
+      ],
+      "correctAnswer": "Five-A-Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which song was the original B-side of Ace's How Long?",
+      "answers": [
+        "Crazy World",
+        "I'm a Man",
+        "Sniffin' About",
+        "Tongue Tied"
+      ],
+      "correctAnswer": "Sniffin' About",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album features the song Tongue Tied?",
+      "answers": [
+        "Nightbird",
+        "Time for Another",
+        "Five-A-Side",
+        "No Strings"
+      ],
+      "correctAnswer": "Time for Another",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Album tracks",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who contributed steel guitar to Ace's Does It Hurt You?",
+      "answers": [
+        "Rusty Young",
+        "Pete Townshend",
+        "Albert Lee",
+        "Eric Clapton"
+      ],
+      "correctAnswer": "Rusty Young",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Guest musicians",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Welsh recording studio was used for Ace's Time for Another?",
+      "answers": [
+        "Sawmills Studio",
+        "AIR Studios",
+        "Trident Studios",
+        "Rockfield Studios"
+      ],
+      "correctAnswer": "Rockfield Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Recording",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who produced Ace's Time for Another?",
+      "answers": [
+        "Jeff Lynne",
+        "Glyn Johns",
+        "John Anthony",
+        "Trevor Lawrence"
+      ],
+      "correctAnswer": "John Anthony",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Production",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace song had I'm a Man as its B-side?",
+      "answers": [
+        "Found Out the Hard Way",
+        "No Future in Your Eyes",
+        "How Long",
+        "You're All That I Need"
+      ],
+      "correctAnswer": "No Future in Your Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "B-sides",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album includes Gleaming in the Gloom?",
+      "answers": [
+        "No Strings",
+        "Time for Another",
+        "Five-A-Side",
+        "Nightbird"
+      ],
+      "correctAnswer": "No Strings",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Album tracks",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who produced Ace's No Strings?",
+      "answers": [
+        "John Anthony",
+        "Tony Visconti",
+        "Gus Dudgeon",
+        "Trevor Lawrence"
+      ],
+      "correctAnswer": "Trevor Lawrence",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Production",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace song had Crazy World as its B-side?",
+      "answers": [
+        "No Future in Your Eyes",
+        "Found Out the Hard Way",
+        "You're All That I Need",
+        "How Long"
+      ],
+      "correctAnswer": "You're All That I Need",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "B-sides",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which song appeared on the B-side of Ace's Found Out the Hard Way?",
+      "answers": [
+        "I'm a Man",
+        "Why Did You Leave Me",
+        "Crazy World",
+        "Sniffin' About"
+      ],
+      "correctAnswer": "Why Did You Leave Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "B-sides",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was the final year of Ace's original career?",
+      "answers": [
+        "1977",
+        "1975",
+        "1980",
+        "1983"
+      ],
+      "correctAnswer": "1977",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace hit did Paul Carrack take back into the UK top 40 as a solo artist in 1996?",
+      "answers": [
+        "Rock & Roll Runaway",
+        "No Future in Your Eyes",
+        "You're All That I Need",
+        "How Long"
+      ],
+      "correctAnswer": "How Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1996",
+        "Solo rerecording",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: Rock & Roll ___",
+      "answers": [
+        "Highway",
+        "Dancer",
+        "Runaway",
+        "Dreamer"
+      ],
+      "correctAnswer": "Runaway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Missing word",
+        "Source: https://music.apple.com/us/album/five-a-side/1446617007"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: Time Ain't ___",
+      "answers": [
+        "Over",
+        "Long",
+        "Right",
+        "Enough"
+      ],
+      "correctAnswer": "Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Missing word",
+        "Source: https://music.apple.com/us/album/five-a-side/1446617007"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: No Future in Your ___",
+      "answers": [
+        "Eyes",
+        "Heart",
+        "Hands",
+        "Mind"
+      ],
+      "correctAnswer": "Eyes",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Missing word",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: Sail On My ___",
+      "answers": [
+        "Friend",
+        "Father",
+        "Darling",
+        "Brother"
+      ],
+      "correctAnswer": "Brother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Missing word",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: Gleaming in the ___",
+      "answers": [
+        "Rain",
+        "Sun",
+        "Gloom",
+        "Night"
+      ],
+      "correctAnswer": "Gloom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Missing word",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Complete the Ace song title: Found Out the Hard ___",
+      "answers": [
+        "Part",
+        "Way",
+        "Truth",
+        "Lesson"
+      ],
+      "correctAnswer": "Way",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Missing word",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "withinStaging": "44 unique questions, four unique options and one correct answer each",
+    "originalArtistIndex": "one existing Ace question retained; no direct equivalent in this draft",
+    "bankWide": "pending full current bank and alias/incidental mention check"
+  },
+  "pictures": {
+    "status": "Candidates only, no downloads or permission for cover reproduction",
+    "albumCovers": [
+      {
+        "title": "Five-A-Side",
+        "source": "https://music.apple.com/us/album/five-a-side/1446617007",
+        "question": "Which Ace studio album is shown on this cover?",
+        "answers": [
+          "Five-A-Side",
+          "Time for Another",
+          "No Strings",
+          "Nightbird"
+        ],
+        "correctAnswer": "Five-A-Side",
+        "mask": "Mask readable title and artist names after permission; verify original cover edition."
+      },
+      {
+        "title": "Time for Another",
+        "source": "https://music.apple.com/us/album/five-a-side/1446617007",
+        "question": "Which Ace studio album is shown on this cover?",
+        "answers": [
+          "Five-A-Side",
+          "Time for Another",
+          "No Strings",
+          "Nightbird"
+        ],
+        "correctAnswer": "Time for Another",
+        "mask": "Mask readable title and artist names after permission; verify original cover edition."
+      },
+      {
+        "title": "No Strings",
+        "source": "https://music.apple.com/us/album/five-a-side/1446617007",
+        "question": "Which Ace studio album is shown on this cover?",
+        "answers": [
+          "Five-A-Side",
+          "Time for Another",
+          "No Strings",
+          "Nightbird"
+        ],
+        "correctAnswer": "No Strings",
+        "mask": "Mask readable title and artist names after permission; verify original cover edition."
+      }
+    ],
+    "photoCandidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Paul_Carrack_1.JPG",
+        "subject": "Paul Carrack",
+        "credit": "Elwedritsch",
+        "licence": "CC BY-SA 3.0 / GFDL; verify exact attribution and bytes",
+        "notes": "Interview photograph; identify artist only after asset inspection; band group photo still required."
+      }
+    ]
+  },
+  "outstanding": [
+    "Verify complete singles and B-side catalogue against label or 45cat; original Ace album recording credits and tracklists; tour and award research; incidental mentions and current bank-wide duplicate verification; image downloads, group photo and cover rights; lyrics only where permissions allow. Solo career and other bands separate."
+  ]
+}
