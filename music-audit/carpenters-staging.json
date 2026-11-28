@@ -1,0 +1,2694 @@
+{
+  "status": "Draft; not live",
+  "originalIds": [
+    "music_1181",
+    "music_1182",
+    "music_1183",
+    "music_13428"
+  ],
+  "originalPacks": [
+    31,
+    154
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1970 UK single '(They Long to Be) Close to You'?",
+      "answers": [
+        "I Kept On Loving You",
+        "All of My Life",
+        "Saturday",
+        "For All We Know"
+      ],
+      "correctAnswer": "I Kept On Loving You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "B-sides",
+        "(They Long to Be) Close to You",
+        "I Kept On Loving You",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1970 UK single 'We've Only Just Begun'?",
+      "answers": [
+        "Maybe It's You",
+        "All of My Life",
+        "Saturday",
+        "For All We Know"
+      ],
+      "correctAnswer": "All of My Life",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "B-sides",
+        "We've Only Just Begun",
+        "All of My Life",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1971 UK single 'Rainy Days and Mondays'?",
+      "answers": [
+        "Maybe It's You",
+        "Flat Baroque",
+        "Saturday",
+        "For All We Know"
+      ],
+      "correctAnswer": "Saturday",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "B-sides",
+        "Rainy Days and Mondays",
+        "Saturday",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1971 UK single 'Superstar'?",
+      "answers": [
+        "Maybe It's You",
+        "Flat Baroque",
+        "Goodbye to Love",
+        "For All We Know"
+      ],
+      "correctAnswer": "For All We Know",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "B-sides",
+        "Superstar",
+        "For All We Know",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1972 UK single 'Hurting Each Other'?",
+      "answers": [
+        "Maybe It's You",
+        "Flat Baroque",
+        "Goodbye to Love",
+        "Druscilla Penny"
+      ],
+      "correctAnswer": "Maybe It's You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "B-sides",
+        "Hurting Each Other",
+        "Maybe It's You",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1972 UK single 'It's Going to Take Some Time'?",
+      "answers": [
+        "Road Ode",
+        "Flat Baroque",
+        "Goodbye to Love",
+        "Druscilla Penny"
+      ],
+      "correctAnswer": "Flat Baroque",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "B-sides",
+        "It's Going to Take Some Time",
+        "Flat Baroque",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1972 UK single 'I Won't Last a Day Without You'?",
+      "answers": [
+        "Road Ode",
+        "Your Wonderful Parade",
+        "Goodbye to Love",
+        "Druscilla Penny"
+      ],
+      "correctAnswer": "Goodbye to Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "B-sides",
+        "I Won't Last a Day Without You",
+        "Goodbye to Love",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1973 UK single 'Sing'?",
+      "answers": [
+        "Road Ode",
+        "Your Wonderful Parade",
+        "Mr. Guder",
+        "Druscilla Penny"
+      ],
+      "correctAnswer": "Druscilla Penny",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "B-sides",
+        "Sing",
+        "Druscilla Penny",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1973 UK single 'Yesterday Once More'?",
+      "answers": [
+        "Road Ode",
+        "Your Wonderful Parade",
+        "Mr. Guder",
+        "This Masquerade"
+      ],
+      "correctAnswer": "Road Ode",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "B-sides",
+        "Yesterday Once More",
+        "Road Ode",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1973 UK single 'Top of the World'?",
+      "answers": [
+        "Merry Christmas Darling",
+        "Your Wonderful Parade",
+        "Mr. Guder",
+        "This Masquerade"
+      ],
+      "correctAnswer": "Your Wonderful Parade",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "B-sides",
+        "Top of the World",
+        "Your Wonderful Parade",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1974 UK single 'Jambalaya (On the Bayou)'?",
+      "answers": [
+        "Merry Christmas Darling",
+        "Happy",
+        "Mr. Guder",
+        "This Masquerade"
+      ],
+      "correctAnswer": "Mr. Guder",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "B-sides",
+        "Jambalaya (On the Bayou)",
+        "Mr. Guder",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1974 UK single 'Please Mr. Postman'?",
+      "answers": [
+        "Merry Christmas Darling",
+        "Happy",
+        "Love Me for What I Am",
+        "This Masquerade"
+      ],
+      "correctAnswer": "This Masquerade",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "B-sides",
+        "Please Mr. Postman",
+        "This Masquerade",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1974 UK single 'Santa Claus Is Coming to Town'?",
+      "answers": [
+        "Merry Christmas Darling",
+        "Happy",
+        "Love Me for What I Am",
+        "(I'm Caught Between) Goodbye and I Love You"
+      ],
+      "correctAnswer": "Merry Christmas Darling",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "B-sides",
+        "Santa Claus Is Coming to Town",
+        "Merry Christmas Darling",
+        "christmas",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1975 UK single 'Only Yesterday'?",
+      "answers": [
+        "Sandy",
+        "Happy",
+        "Love Me for What I Am",
+        "(I'm Caught Between) Goodbye and I Love You"
+      ],
+      "correctAnswer": "Happy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "B-sides",
+        "Only Yesterday",
+        "Happy",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1975 UK single 'Solitaire'?",
+      "answers": [
+        "Sandy",
+        "I Have You",
+        "Love Me for What I Am",
+        "(I'm Caught Between) Goodbye and I Love You"
+      ],
+      "correctAnswer": "Love Me for What I Am",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "B-sides",
+        "Solitaire",
+        "Love Me for What I Am",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1976 UK single 'There's a Kind of Hush (All Over the World)'?",
+      "answers": [
+        "Sandy",
+        "I Have You",
+        "Can't Smile Without You",
+        "(I'm Caught Between) Goodbye and I Love You"
+      ],
+      "correctAnswer": "(I'm Caught Between) Goodbye and I Love You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "B-sides",
+        "There's a Kind of Hush (All Over the World)",
+        "(I'm Caught Between) Goodbye and I Love You",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1976 UK single 'I Need to Be in Love'?",
+      "answers": [
+        "Sandy",
+        "I Have You",
+        "Can't Smile Without You",
+        "Because We Are in Love (Wedding Song)"
+      ],
+      "correctAnswer": "Sandy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "B-sides",
+        "I Need to Be in Love",
+        "Sandy",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1977 UK single 'All You Get from Love Is a Love Song'?",
+      "answers": [
+        "I Kept On Loving You",
+        "I Have You",
+        "Can't Smile Without You",
+        "Because We Are in Love (Wedding Song)"
+      ],
+      "correctAnswer": "I Have You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "B-sides",
+        "All You Get from Love Is a Love Song",
+        "I Have You",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1977 UK single 'Calling Occupants of Interplanetary Craft'?",
+      "answers": [
+        "I Kept On Loving You",
+        "All of My Life",
+        "Can't Smile Without You",
+        "Because We Are in Love (Wedding Song)"
+      ],
+      "correctAnswer": "Can't Smile Without You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "B-sides",
+        "Calling Occupants of Interplanetary Craft",
+        "Can't Smile Without You",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was on the B-side of Carpenters' 1981 UK single 'Touch Me When We're Dancing'?",
+      "answers": [
+        "I Kept On Loving You",
+        "All of My Life",
+        "Saturday",
+        "Because We Are in Love (Wedding Song)"
+      ],
+      "correctAnswer": "Because We Are in Love (Wedding Song)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "B-sides",
+        "Touch Me When We're Dancing",
+        "Because We Are in Love (Wedding Song)",
+        "wedding",
+        "Source: https://www.45cat.com/artist/carpenters/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "In which American city were both members of Carpenters born?",
+      "answers": [
+        "New Haven",
+        "Boston",
+        "Hartford",
+        "Providence"
+      ],
+      "correctAnswer": "New Haven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1950",
+        "Early life",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which US state was the birthplace of Karen and Richard Carpenter?",
+      "answers": [
+        "New York",
+        "Connecticut",
+        "California",
+        "Massachusetts"
+      ],
+      "correctAnswer": "Connecticut",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1950",
+        "Early life",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the relationship between the two members of Carpenters?",
+      "answers": [
+        "Cousins",
+        "Father and daughter",
+        "Brother and sister",
+        "Husband and wife"
+      ],
+      "correctAnswer": "Brother and sister",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Members",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which member of Carpenters was the older sibling?",
+      "answers": [
+        "Karen",
+        "They were twins",
+        "Neither was related",
+        "Richard"
+      ],
+      "correctAnswer": "Richard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Members",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "To which Californian city did the Carpenter family move in 1963?",
+      "answers": [
+        "Downey",
+        "Pasadena",
+        "Burbank",
+        "Anaheim"
+      ],
+      "correctAnswer": "Downey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1963",
+        "Early life",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the name of the jazz-oriented group Richard Carpenter formed with Karen before their pop career?",
+      "answers": [
+        "The Association",
+        "Richard Carpenter Trio",
+        "The Wrecking Crew",
+        "The New Christy Minstrels"
+      ],
+      "correctAnswer": "Richard Carpenter Trio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1965",
+        "Early career",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which group did Karen and Richard Carpenter form after their jazz trio and before signing to A&M?",
+      "answers": [
+        "The Fifth Dimension",
+        "The Mamas & the Papas",
+        "Spectrum",
+        "The Sandpipers"
+      ],
+      "correctAnswer": "Spectrum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1967",
+        "Early career",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which record label signed Carpenters in 1969?",
+      "answers": [
+        "Motown",
+        "Capitol",
+        "Atlantic",
+        "A&M"
+      ],
+      "correctAnswer": "A&M",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Record labels",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which trumpeter and label co-founder signed Carpenters to their recording contract?",
+      "answers": [
+        "Herb Alpert",
+        "Chuck Mangione",
+        "Miles Davis",
+        "Louis Armstrong"
+      ],
+      "correctAnswer": "Herb Alpert",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Record labels",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the original title of Carpenters' debut album?",
+      "answers": [
+        "Horizon",
+        "Offering",
+        "Ticket to Ride",
+        "Close to You"
+      ],
+      "correctAnswer": "Offering",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Under which title was Carpenters' debut album Offering later reissued?",
+      "answers": [
+        "Now & Then",
+        "Passage",
+        "Ticket to Ride",
+        "A Song for You"
+      ],
+      "correctAnswer": "Ticket to Ride",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Reissues",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Beatles song gave Carpenters their first Billboard Hot 100 entry?",
+      "answers": [
+        "Help!",
+        "Yesterday",
+        "Let It Be",
+        "Ticket to Ride"
+      ],
+      "correctAnswer": "Ticket to Ride",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1969",
+        "Cover versions",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which songwriting duo wrote Carpenters' hit '(They Long to Be) Close to You'?",
+      "answers": [
+        "Burt Bacharach and Hal David",
+        "Paul Williams and Roger Nichols",
+        "Richard Carpenter and John Bettis",
+        "Barry Mann and Cynthia Weil"
+      ],
+      "correctAnswer": "Burt Bacharach and Hal David",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Songwriters",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "How many weeks did Carpenters' '(They Long to Be) Close to You' spend at No. 1 on the Billboard Hot 100?",
+      "answers": [
+        "6",
+        "4",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "US charts",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the UK chart peak of Carpenters' '(They Long to Be) Close to You'?",
+      "answers": [
+        "2",
+        "12",
+        "6",
+        "1"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which bass player recorded early Carpenters demos in his garage studio?",
+      "answers": [
+        "Carol Kaye",
+        "James Jamerson",
+        "Leland Sklar",
+        "Joe Osborn"
+      ],
+      "correctAnswer": "Joe Osborn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1968",
+        "Recording",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Who produced Carpenters' album Close to You?",
+      "answers": [
+        "Jack Daugherty",
+        "Phil Ramone",
+        "George Martin",
+        "Herb Alpert"
+      ],
+      "correctAnswer": "Jack Daugherty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Production",
+        "Source: https://www.richardandkarencarpenter.com/Album_CloseToYou.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Beatles song did Carpenters cover on their album Close to You?",
+      "answers": [
+        "Hey Jude",
+        "Help!",
+        "Penny Lane",
+        "Something"
+      ],
+      "correctAnswer": "Help!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Cover versions",
+        "Source: https://www.richardandkarencarpenter.com/Album_CloseToYou.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album featured 'Mr. Guder' and 'Crescent Noon'?",
+      "answers": [
+        "Passage",
+        "Made in America",
+        "Close to You",
+        "Horizon"
+      ],
+      "correctAnswer": "Close to You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Album tracks",
+        "Source: https://www.richardandkarencarpenter.com/Album_CloseToYou.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which other drummer was credited alongside Karen Carpenter on Close to You?",
+      "answers": [
+        "Jim Gordon",
+        "Ringo Starr",
+        "Jeff Porcaro",
+        "Hal Blaine"
+      ],
+      "correctAnswer": "Hal Blaine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Session musicians",
+        "Source: https://www.richardandkarencarpenter.com/Album_CloseToYou.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the title of Carpenters' third studio album, often called the tan album?",
+      "answers": [
+        "Carpenters",
+        "Horizon",
+        "A Song for You",
+        "Now & Then"
+      ],
+      "correctAnswer": "Carpenters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album was released immediately after the self-titled 1971 album?",
+      "answers": [
+        "Passage",
+        "A Song for You",
+        "Now & Then",
+        "Horizon"
+      ],
+      "correctAnswer": "A Song for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters studio album was released between A Song for You and Horizon?",
+      "answers": [
+        "A Kind of Hush",
+        "Made in America",
+        "Now & Then",
+        "Passage"
+      ],
+      "correctAnswer": "Now & Then",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters studio album followed Horizon?",
+      "answers": [
+        "Passage",
+        "Christmas Portrait",
+        "Made in America",
+        "A Kind of Hush"
+      ],
+      "correctAnswer": "A Kind of Hush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the title of Carpenters' experimental studio album released in 1977?",
+      "answers": [
+        "Passage",
+        "Horizon",
+        "A Kind of Hush",
+        "Voice of the Heart"
+      ],
+      "correctAnswer": "Passage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Albums",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was Carpenters' last studio album released during Karen's lifetime?",
+      "answers": [
+        "Passage",
+        "Made in America",
+        "Voice of the Heart",
+        "Lovelines"
+      ],
+      "correctAnswer": "Made in America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "Albums",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album of previously recorded material was released in October 1983?",
+      "answers": [
+        "Horizon",
+        "Now & Then",
+        "Voice of the Heart",
+        "Lovelines"
+      ],
+      "correctAnswer": "Voice of the Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1983",
+        "Posthumous releases",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album of previously unreleased recordings appeared in 1989?",
+      "answers": [
+        "Passage",
+        "Offering",
+        "Voice of the Heart",
+        "Lovelines"
+      ],
+      "correctAnswer": "Lovelines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1989",
+        "Posthumous releases",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which group originally recorded 'Calling Occupants of Interplanetary Craft' before Carpenters covered it?",
+      "answers": [
+        "Klaatu",
+        "ELO",
+        "10cc",
+        "Supertramp"
+      ],
+      "correctAnswer": "Klaatu",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Cover versions",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which country singer co-wrote Carpenters' 'Sweet, Sweet Smile'?",
+      "answers": [
+        "Emmylou Harris",
+        "Juice Newton",
+        "Dolly Parton",
+        "Crystal Gayle"
+      ],
+      "correctAnswer": "Juice Newton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Songwriters",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters song reached the US country singles top 10?",
+      "answers": [
+        "Rainy Days and Mondays",
+        "Sing",
+        "Sweet, Sweet Smile",
+        "Superstar"
+      ],
+      "correctAnswer": "Sweet, Sweet Smile",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1978",
+        "Country crossover",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was Carpenters' final Billboard Hot 100 top-20 single?",
+      "answers": [
+        "I Need to Be in Love",
+        "Only Yesterday",
+        "Calling Occupants of Interplanetary Craft",
+        "Touch Me When We're Dancing"
+      ],
+      "correctAnswer": "Touch Me When We're Dancing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "US charts",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "How many Billboard Hot 100 No. 1 singles did Carpenters have?",
+      "answers": [
+        "3",
+        "0",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "US charts",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "How many Billboard adult contemporary chart No. 1 singles did Carpenters have?",
+      "answers": [
+        "10",
+        "15",
+        "3",
+        "7"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "US charts",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the highest position ever reached by a Carpenters single on the official UK chart?",
+      "answers": [
+        "3",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters compilation became their first UK No. 1 album?",
+      "answers": [
+        "Horizon",
+        "Gold",
+        "Yesterday Once More",
+        "The Singles: 1969–1973"
+      ],
+      "correctAnswer": "The Singles: 1969–1973",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/14139/carpenters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song kept 'Please Mr. Postman' by Carpenters from reaching UK No. 1?",
+      "answers": [
+        "January",
+        "Sugar Candy Kisses",
+        "Angie Baby",
+        "Goodbye My Love"
+      ],
+      "correctAnswer": "January",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "Near-miss No. 1",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19750209/750140/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which band recorded 'January', which held Carpenters off the UK top spot in February 1975?",
+      "answers": [
+        "The Rubettes",
+        "Pilot",
+        "Sweet",
+        "Mud"
+      ],
+      "correctAnswer": "Pilot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "Near-miss No. 1",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19750209/750140/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which two recordings kept Carpenters' 'Yesterday Once More' off the UK No. 1 spot?",
+      "answers": [
+        "Tie a Yellow Ribbon and Cum On Feel the Noize",
+        "Daydreamer and The Twelfth of Never",
+        "I'm the Leader of the Gang (I Am) and Young Love",
+        "See My Baby Jive and Block Buster!"
+      ],
+      "correctAnswer": "I'm the Leader of the Gang (I Am) and Young Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Near-miss No. 1",
+        "Source: https://www.ndfletcher.org.uk/uk-music-charts-trivia/uk-chart-2-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which award did Carpenters win at the 1971 Grammys for their emergence as a recording act?",
+      "answers": [
+        "Album of the Year",
+        "Record of the Year",
+        "Best Country Duo",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Best New Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Awards",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters recording won the 1971 Grammy for Best Contemporary Vocal Performance by a Duo, Group or Chorus?",
+      "answers": [
+        "(They Long to Be) Close to You",
+        "Superstar",
+        "Sing",
+        "Top of the World"
+      ],
+      "correctAnswer": "(They Long to Be) Close to You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Awards",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which album won Carpenters the 1972 Grammy for Best Pop Vocal Performance by a Duo or Group?",
+      "answers": [
+        "Now & Then",
+        "Carpenters",
+        "Close to You",
+        "A Song for You"
+      ],
+      "correctAnswer": "Carpenters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Awards",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which two Carpenters studio albums received Grammy Album of the Year nominations?",
+      "answers": [
+        "Now & Then and A Song for You",
+        "Made in America and Voice of the Heart",
+        "Close to You and Carpenters",
+        "Horizon and Passage"
+      ],
+      "correctAnswer": "Close to You and Carpenters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters single received a Grammy nomination for Best Pop Vocal Performance by a Duo, Group or Chorus at the 1974 awards?",
+      "answers": [
+        "Top of the World",
+        "Yesterday Once More",
+        "Jambalaya (On the Bayou)",
+        "Sing"
+      ],
+      "correctAnswer": "Sing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which American television network broadcast Carpenters' Very First TV Special and commissioned further specials?",
+      "answers": [
+        "ABC",
+        "NBC",
+        "CBS",
+        "PBS"
+      ],
+      "correctAnswer": "ABC",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "TV crossover",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Who produced Karen Carpenter's solo album recorded during the duo's hiatus?",
+      "answers": [
+        "Quincy Jones",
+        "Phil Ramone",
+        "Jack Daugherty",
+        "Herb Alpert"
+      ],
+      "correctAnswer": "Phil Ramone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1979",
+        "Solo careers",
+        "Source: https://www.richardandkarencarpenter.com/Album_KarenCarpenter.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "In which year was Karen Carpenter's completed solo album first released?",
+      "answers": [
+        "1983",
+        "1989",
+        "1996",
+        "1979"
+      ],
+      "correctAnswer": "1996",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1996",
+        "Solo careers",
+        "Source: https://www.richardandkarencarpenter.com/Album_KarenCarpenter.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which producer's collaborator Rod Temperton contributed songs to Karen Carpenter's solo album?",
+      "answers": [
+        "George Martin",
+        "Richard Perry",
+        "Tony Visconti",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Phil Ramone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1979",
+        "Solo careers",
+        "Source: https://www.richardandkarencarpenter.com/Album_KarenCarpenter.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which orchestra accompanied the original Carpenters recordings on a new 2018 album?",
+      "answers": [
+        "Royal Philharmonic Orchestra",
+        "London Symphony Orchestra",
+        "BBC Concert Orchestra",
+        "Hallé Orchestra"
+      ],
+      "correctAnswer": "Royal Philharmonic Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2018",
+        "Posthumous releases",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "At which London recording studio did Richard Carpenter conduct the orchestra for the 2018 Carpenters project?",
+      "answers": [
+        "Trident Studios",
+        "Abbey Road",
+        "Olympic Studios",
+        "AIR Studios"
+      ],
+      "correctAnswer": "Abbey Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2018",
+        "Recording",
+        "Source: https://www.carpentersofficial.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album was remixed for 5.1 surround sound and released on SACD in 2005?",
+      "answers": [
+        "Now & Then",
+        "Christmas Portrait",
+        "The Singles 1969–1981",
+        "Horizon"
+      ],
+      "correctAnswer": "The Singles 1969–1981",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2005",
+        "Reissues",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the title of Richard Carpenter's 1998 album celebrating his musical roles?",
+      "answers": [
+        "Time",
+        "Piano Songbook",
+        "A Song for You",
+        "Pianist, Arranger, Composer, Conductor"
+      ],
+      "correctAnswer": "Pianist, Arranger, Composer, Conductor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1998",
+        "Solo careers",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album was first released in the United States in 2002 and contained archive material?",
+      "answers": [
+        "As Time Goes By",
+        "Lovelines",
+        "Voice of the Heart",
+        "Passage"
+      ],
+      "correctAnswer": "As Time Goes By",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2002",
+        "Rarities",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters compilation celebrated the duo's 35th anniversary in 2004?",
+      "answers": [
+        "Yesterday Once More",
+        "Carpenters Gold",
+        "The Essential Collection",
+        "Interpretations"
+      ],
+      "correctAnswer": "Carpenters Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2004",
+        "Compilations",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the title of Carpenters' first Christmas studio album?",
+      "answers": [
+        "An Old-Fashioned Christmas",
+        "Christmas Collection",
+        "Christmas Portrait",
+        "Christmas Once More"
+      ],
+      "correctAnswer": "Christmas Portrait",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1978",
+        "Christmas albums",
+        "christmas",
+        "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the name of the 2024 Carpenters Christmas compilation curated by Richard?",
+      "answers": [
+        "Christmas Portrait",
+        "Christmas with the Carpenters",
+        "Christmas Memories",
+        "Christmas Once More"
+      ],
+      "correctAnswer": "Christmas Once More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2024",
+        "Christmas albums",
+        "christmas",
+        "Source: https://shop.carpentersofficial.com/products/christmas-once-more-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "How many recordings are included on Carpenters' 2024 Christmas Once More collection?",
+      "answers": [
+        "16",
+        "10",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2024",
+        "Christmas albums",
+        "christmas",
+        "Source: https://shop.carpentersofficial.com/products/christmas-once-more-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: '(They Long to Be) Close to ...'.",
+      "answers": [
+        "Love",
+        "You",
+        "Me",
+        "Home"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'We've Only Just ...'.",
+      "answers": [
+        "Met",
+        "Arrived",
+        "Begun",
+        "Finished"
+      ],
+      "correctAnswer": "Begun",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Rainy Days and ...'.",
+      "answers": [
+        "Sundays",
+        "Tuesdays",
+        "Fridays",
+        "Mondays"
+      ],
+      "correctAnswer": "Mondays",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'For All We ...'.",
+      "answers": [
+        "Know",
+        "Have",
+        "Need",
+        "See"
+      ],
+      "correctAnswer": "Know",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Hurting Each ...'.",
+      "answers": [
+        "Heart",
+        "Other",
+        "Day",
+        "Time"
+      ],
+      "correctAnswer": "Other",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'It's Going to Take Some ...'.",
+      "answers": [
+        "Love",
+        "Money",
+        "Time",
+        "Courage"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Goodbye to ...'.",
+      "answers": [
+        "You",
+        "Home",
+        "Yesterday",
+        "Love"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'I Won't Last a Day Without ...'.",
+      "answers": [
+        "You",
+        "Love",
+        "Hope",
+        "Music"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Yesterday Once ...'.",
+      "answers": [
+        "Remembered",
+        "More",
+        "Again",
+        "Gone"
+      ],
+      "correctAnswer": "More",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Top of the ...'.",
+      "answers": [
+        "Sky",
+        "Tree",
+        "World",
+        "Hill"
+      ],
+      "correctAnswer": "World",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Jambalaya (On the ...)'.",
+      "answers": [
+        "River",
+        "Road",
+        "Prairie",
+        "Bayou"
+      ],
+      "correctAnswer": "Bayou",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Please Mr. ...'.",
+      "answers": [
+        "Postman",
+        "Policeman",
+        "President",
+        "Teacher"
+      ],
+      "correctAnswer": "Postman",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1974",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Only ...'.",
+      "answers": [
+        "Today",
+        "Yesterday",
+        "Tomorrow",
+        "Tonight"
+      ],
+      "correctAnswer": "Yesterday",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'There's a Kind of ... (All Over the World)'.",
+      "answers": [
+        "Peace",
+        "Magic",
+        "Hush",
+        "Love"
+      ],
+      "correctAnswer": "Hush",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'I Need to Be in ...'.",
+      "answers": [
+        "Heaven",
+        "Paris",
+        "Harmony",
+        "Love"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'All You Get from Love Is a Love ...'.",
+      "answers": [
+        "Song",
+        "Letter",
+        "Story",
+        "Dream"
+      ],
+      "correctAnswer": "Song",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Calling Occupants of Interplanetary ...'.",
+      "answers": [
+        "Flight",
+        "Craft",
+        "Ships",
+        "Space"
+      ],
+      "correctAnswer": "Craft",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Can't Smile Without ...'.",
+      "answers": [
+        "Hope",
+        "Music",
+        "You",
+        "Love"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Sweet, Sweet ...'.",
+      "answers": [
+        "Love",
+        "Dream",
+        "Song",
+        "Smile"
+      ],
+      "correctAnswer": "Smile",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Touch Me When We're ...'.",
+      "answers": [
+        "Dancing",
+        "Singing",
+        "Walking",
+        "Sleeping"
+      ],
+      "correctAnswer": "Dancing",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Merry Christmas ...'.",
+      "answers": [
+        "Baby",
+        "Darling",
+        "Sweetheart",
+        "Everyone"
+      ],
+      "correctAnswer": "Darling",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "Missing words",
+        "Missing titles",
+        "christmas",
+        "Source: https://shop.carpentersofficial.com/products/christmas-once-more-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'A Song for ...'.",
+      "answers": [
+        "Love",
+        "Tomorrow",
+        "You",
+        "Me"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Made in ...'.",
+      "answers": [
+        "England",
+        "Japan",
+        "Heaven",
+        "America"
+      ],
+      "correctAnswer": "America",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Voice of the ...'.",
+      "answers": [
+        "Heart",
+        "Soul",
+        "World",
+        "Night"
+      ],
+      "correctAnswer": "Heart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1983",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'As Time Goes ...'.",
+      "answers": [
+        "Round",
+        "By",
+        "On",
+        "Back"
+      ],
+      "correctAnswer": "By",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2002",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete this Carpenters title: 'Christmas Once ...'.",
+      "answers": [
+        "Before",
+        "Together",
+        "More",
+        "Again"
+      ],
+      "correctAnswer": "More",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2024",
+        "Missing words",
+        "Missing titles",
+        "christmas",
+        "Source: https://shop.carpentersofficial.com/products/christmas-once-more-cd"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "picturePlan": {
+    "status": "Not downloaded; permissions pending",
+    "groupAndMemberPhotos": [
+      "Carpenters",
+      "Karen Carpenter",
+      "Richard Carpenter"
+    ],
+    "covers": [
+      "Offering",
+      "Ticket to Ride",
+      "Close to You",
+      "Carpenters",
+      "A Song for You",
+      "Now & Then",
+      "Horizon",
+      "A Kind of Hush",
+      "Passage",
+      "Christmas Portrait",
+      "Made in America",
+      "Voice of the Heart",
+      "An Old-Fashioned Christmas",
+      "Lovelines",
+      "As Time Goes By",
+      "Christmas Once More"
+    ]
+  },
+  "remaining": [
+    "Album-by-album track, producer and songwriter check; solo catalogue and notable crossovers",
+    "Verify all wording against snapshot and subsequent packs",
+    "Prepare actual licensed pictures and lyric clearance"
+  ]
+}
