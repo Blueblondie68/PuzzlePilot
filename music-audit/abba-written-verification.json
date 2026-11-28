@@ -3972,31 +3972,6 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "How many No. 1 albums has ABBA achieved on the main UK Official Albums Chart as of November 2026?",
-      "answers": [
-        "Ten",
-        "Seven",
-        "Eight",
-        "Nine"
-      ],
-      "correctAnswer": "Ten",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "ABBA",
-        "Artist: ABBA",
-        "Swedish music",
-        "Pop",
-        "Charts",
-        "UK",
-        "2026",
-        "Source: https://www.officialcharts.com/artist/8604/abba/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "ABBA",
       "question": "Which ABBA track's full-length version was previously available only in mono before a stereo mix was included on the Super Trouper deluxe edition?",
       "answers": [
         "On and On and On",
@@ -4417,6 +4392,539 @@
         "Source: https://abbasite.com/articles/abba-releases-new-music-game-abba-lyrics-challenge/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA hit began life under the working title Boogaloo?",
+      "answers": [
+        "Dancing Queen",
+        "Mamma Mia",
+        "Super Trouper",
+        "Take a Chance on Me"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1975",
+        "Dancing Queen",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which George McCrae disco hit influenced the rhythm of Dancing Queen?",
+      "answers": [
+        "I Can't Leave You Alone",
+        "Rock Your Baby",
+        "It's Been So Long",
+        "I Get Lifted"
+      ],
+      "correctAnswer": "Rock Your Baby",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1975",
+        "Dancing Queen",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Dr. John album influenced the drum sound of Dancing Queen?",
+      "answers": [
+        "Gris-Gris",
+        "In the Right Place",
+        "Gumbo",
+        "Desitively Bonnaroo"
+      ],
+      "correctAnswer": "Gumbo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1975",
+        "Dancing Queen",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At whose pre-wedding gala did ABBA perform Dancing Queen at the Royal Swedish Opera in June 1976?",
+      "answers": [
+        "Charles and Diana",
+        "Harald and Sonja",
+        "Constantine and Anne-Marie",
+        "Carl XVI Gustaf and Silvia Sommerlath"
+      ],
+      "correctAnswer": "Carl XVI Gustaf and Silvia Sommerlath",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Live appearances",
+        "wedding",
+        "1976",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which Stockholm nightclub was the Dancing Queen promotional film shot?",
+      "answers": [
+        "Alexandra's",
+        "Café Opera",
+        "Berns",
+        "Nalen"
+      ],
+      "correctAnswer": "Alexandra's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1976",
+        "Source: https://abbasite.com/articles/dancing-queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single began with a recording under the working title Billy Boy?",
+      "answers": [
+        "Knowing Me, Knowing You",
+        "Take a Chance on Me",
+        "Does Your Mother Know",
+        "The Name of the Game"
+      ],
+      "correctAnswer": "Take a Chance on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1977",
+        "Source: https://abbasite.com/articles/take-a-chance-on-me-abbas-farewell-to-innocence/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What activity was Björn doing when he devised the title Take a Chance on Me?",
+      "answers": [
+        "Sailing",
+        "Cycling",
+        "Jogging",
+        "Playing tennis"
+      ],
+      "correctAnswer": "Jogging",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Songwriting",
+        "1977",
+        "Source: https://abbasite.com/articles/take-a-chance-on-me-abbas-farewell-to-innocence/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who played drums on the second backing-track recording of Take a Chance on Me?",
+      "answers": [
+        "Ola Brunkert",
+        "Per Lindvall",
+        "Malando Gassama",
+        "Roger Palm"
+      ],
+      "correctAnswer": "Roger Palm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Musicians",
+        "1977",
+        "Source: https://abbasite.com/articles/take-a-chance-on-me-abbas-farewell-to-innocence/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song had the provisional titles Ring It In and Number One, Number One?",
+      "answers": [
+        "Knowing Me, Knowing You",
+        "Money, Money, Money",
+        "Mamma Mia",
+        "The Name of the Game"
+      ],
+      "correctAnswer": "Knowing Me, Knowing You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1976",
+        "Source: https://abbasite.com/articles/knowing-me-knowing-you-three-decades-of-heartache/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which percussionist played on the original backing track of Knowing Me, Knowing You?",
+      "answers": [
+        "Roger Palm",
+        "Malando Gassama",
+        "Per Lindvall",
+        "Ola Brunkert"
+      ],
+      "correctAnswer": "Malando Gassama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Musicians",
+        "1976",
+        "Source: https://abbasite.com/articles/knowing-me-knowing-you-three-decades-of-heartache/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which Swedish coastal town was the promotional video for The Winner Takes It All filmed?",
+      "answers": [
+        "Visby",
+        "Ystad",
+        "Marstrand",
+        "Varberg"
+      ],
+      "correctAnswer": "Marstrand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1980",
+        "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA video features the Årsta bridge in Stockholm?",
+      "answers": [
+        "Head Over Heels",
+        "Fernando",
+        "Under Attack",
+        "The Day Before You Came"
+      ],
+      "correctAnswer": "The Day Before You Came",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1982",
+        "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA promotional film was shot in their own Polar Music Studios?",
+      "answers": [
+        "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "SOS",
+        "Waterloo",
+        "Super Trouper"
+      ],
+      "correctAnswer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1979",
+        "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song's video features Stockholm's Djurgården island?",
+      "answers": [
+        "I Have a Dream",
+        "Bang-A-Boomerang",
+        "Chiquitita",
+        "Money, Money, Money"
+      ],
+      "correctAnswer": "Bang-A-Boomerang",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1975",
+        "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which of his ABBA promotional films did director Lasse Hallström identify as his favourite?",
+      "answers": [
+        "Fernando",
+        "Dancing Queen",
+        "Money, Money, Money",
+        "Waterloo"
+      ],
+      "correctAnswer": "Money, Money, Money",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "1976",
+        "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was ABBA's final completed recording at Polar Music Studios during their original recording career?",
+      "answers": [
+        "Under Attack",
+        "Just Like That",
+        "Cassandra",
+        "The Day Before You Came"
+      ],
+      "correctAnswer": "The Day Before You Came",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1982",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which programme hosted ABBA's final Swedish television performance of their original career?",
+      "answers": [
+        "Nöjesmaskinen",
+        "ABBA-dabba-dooo!!",
+        "Dick Cavett Meets ABBA",
+        "Melodifestivalen"
+      ],
+      "correctAnswer": "Nöjesmaskinen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "1982",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two songs did ABBA perform via satellite on their final public television appearance of their original career in December 1982?",
+      "answers": [
+        "The Day Before You Came and Cassandra",
+        "Under Attack and I Have a Dream",
+        "Waterloo and Dancing Queen",
+        "One of Us and Head Over Heels"
+      ],
+      "correctAnswer": "Under Attack and I Have a Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "1982",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the previous use of the building that housed the original Polar Studios?",
+      "answers": [
+        "A theatre",
+        "A school",
+        "A cinema",
+        "A railway station"
+      ],
+      "correctAnswer": "A cinema",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording studios",
+        "1978",
+        "Source: https://harrisonaudio.com/explore/media/20th-anniversary-of-the-closing-of-stockholms-legendary-polar-studios"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Led Zeppelin studio album was recorded at ABBA's Polar Studios?",
+      "answers": [
+        "Presence",
+        "Physical Graffiti",
+        "Houses of the Holy",
+        "In Through the Out Door"
+      ],
+      "correctAnswer": "In Through the Out Door",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording studios",
+        "1978",
+        "1979",
+        "Source: https://www.ledzeppelin.com/event/november-15-1978"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Genesis studio album was recorded at Polar Studios in Stockholm?",
+      "answers": [
+        "Duke",
+        "Abacab",
+        "Wind & Wuthering",
+        "Invisible Touch"
+      ],
+      "correctAnswer": "Duke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording studios",
+        "1980",
+        "Source: https://harrisonaudio.com/explore/media/20th-anniversary-of-the-closing-of-stockholms-legendary-polar-studios"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which Stockholm recording studio was the backing track for Mamma Mia recorded?",
+      "answers": [
+        "Polar Music Studios",
+        "Metronome Studio",
+        "Glen Studio",
+        "Marcus Music Studio"
+      ],
+      "correctAnswer": "Metronome Studio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording history",
+        "1975",
+        "Source: https://abbasite.com/articles/mamma-mia-the-song-that-saved-abba/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -4607,6 +5115,19 @@
         "exactWordingMatches": 0
       },
       "remaining": "German award claims only reproduced by secondary lists; neither independently substantiated. Further catalogue and international chart coverage and current full-bank duplicate check remain outstanding. No final completion or deployment."
+    },
+    "recordingAndVideoReview": {
+      "date": "2026-11-28",
+      "added": 22,
+      "removed": 1,
+      "scope": "Directly read official ABBA articles on Dancing Queen, Take a Chance on Me, Knowing Me Knowing You, videos, final 1982 sessions/TV appearance; checked Polar Studios company historical article and Led Zeppelin official archive. Removed staged question duplicating live Voyage tenth UK number-one album fact. Existing Australian chart duration and ten UK number-one albums corroborated by chart sources.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 177,
+        "exactWordingMatches": 0
+      },
+      "remaining": "1975 German record prize and 1982 Golden Gramophone still lack reliable independent evidence of exact award details, despite renewed targeted research. Full current bank comparison unavailable. Verify prior source links and remaining catalogue gaps before completion; no deployment."
     }
   }
 }
