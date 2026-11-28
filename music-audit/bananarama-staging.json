@@ -1,0 +1,3242 @@
+{
+  "artist": "Bananarama",
+  "proposedPack": 792,
+  "status": "STAGED — no live changes; remaining verification and final IDs pending",
+  "originalQuestions": [
+    {
+      "pack": 23,
+      "id": "music_0435",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3960",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3961",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3962",
+      "action": "retain"
+    },
+    {
+      "pack": 58,
+      "id": "music_3963",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4222",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4223",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4224",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4225",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4226",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4227",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4228",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4229",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4230",
+      "action": "retain"
+    },
+    {
+      "pack": 61,
+      "id": "music_4231",
+      "action": "retain"
+    }
+  ],
+  "relatedOriginalQuestions": [
+    {
+      "pack": 159,
+      "id": "music_13941",
+      "action": "retain for Shakespears Sister separate audit"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which city did Bananarama form?",
+      "answers": [
+        "London",
+        "Bristol",
+        "Manchester",
+        "Liverpool"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Formation",
+        "Source: https://en.wikipedia.org/wiki/Bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which two Bananarama members were childhood friends?",
+      "answers": [
+        "Keren Woodward and Siobhan Fahey",
+        "Sara Dallin and Keren Woodward",
+        "Siobhan Fahey and Jacquie O'Sullivan",
+        "Sara Dallin and Jacquie O'Sullivan"
+      ],
+      "correctAnswer": "Sara Dallin and Keren Woodward",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Band members",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which singer completed Bananarama's founding trio alongside Sara Dallin and Keren Woodward?",
+      "answers": [
+        "Marcella Detroit",
+        "Kim Wilde",
+        "Siobhan Fahey",
+        "Jacquie O'Sullivan"
+      ],
+      "correctAnswer": "Siobhan Fahey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/Bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What subject was Sara Dallin studying when she met Siobhan Fahey?",
+      "answers": [
+        "Fine art",
+        "Drama",
+        "Music production",
+        "Journalism"
+      ],
+      "correctAnswer": "Journalism",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Band members",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which broadcaster employed Keren Woodward before Bananarama became successful?",
+      "answers": [
+        "BBC",
+        "ITV",
+        "Channel 4",
+        "Radio Luxembourg"
+      ],
+      "correctAnswer": "BBC",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Band history",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which former Sex Pistols members formed The Professionals, for whom Sara and Keren sang backing vocals?",
+      "answers": [
+        "Steve Jones and Glen Matlock",
+        "Paul Cook and Steve Jones",
+        "Johnny Rotten and Sid Vicious",
+        "Glen Matlock and Johnny Rotten"
+      ],
+      "correctAnswer": "Paul Cook and Steve Jones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Band history",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which band's former rehearsal space was beneath Bananarama's early home in Denmark Street?",
+      "answers": [
+        "The Damned",
+        "The Jam",
+        "Sex Pistols",
+        "The Clash"
+      ],
+      "correctAnswer": "Sex Pistols",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Formation",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Roxy Music song helped inspire the name Bananarama?",
+      "answers": [
+        "Virginia Plain",
+        "Street Life",
+        "Love Is the Drug",
+        "Pyjamarama"
+      ],
+      "correctAnswer": "Pyjamarama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1980",
+        "Formation",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which artist originally recorded the version of Aie a Mwana that Bananarama covered?",
+      "answers": [
+        "Black Blood",
+        "Osibisa",
+        "Boney M.",
+        "Ottawan"
+      ],
+      "correctAnswer": "Black Blood",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1981",
+        "Cover versions",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which language did Bananarama sing their debut single Aie a Mwana?",
+      "answers": [
+        "Portuguese",
+        "Swahili",
+        "Zulu",
+        "French"
+      ],
+      "correctAnswer": "Swahili",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1981",
+        "Singles",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Radio 1 DJ played Bananarama's early demo and helped bring it to Terry Hall's attention?",
+      "answers": [
+        "Simon Bates",
+        "Steve Wright",
+        "John Peel",
+        "Tony Blackburn"
+      ],
+      "correctAnswer": "John Peel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1981",
+        "Band history",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "With which group did Bananarama record It Ain't What You Do (It's the Way That You Do It)?",
+      "answers": [
+        "The Specials",
+        "Madness",
+        "The Selecter",
+        "Fun Boy Three"
+      ],
+      "correctAnswer": "Fun Boy Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "Collaborations",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the title of Bananarama's first studio album?",
+      "answers": [
+        "Deep Sea Skiving",
+        "Bananarama",
+        "True Confessions",
+        "Wow!"
+      ],
+      "correctAnswer": "Deep Sea Skiving",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which production partnership worked on Bananarama's first three albums?",
+      "answers": [
+        "Lange and Adams",
+        "Jolley and Swain",
+        "Climie and Fisher",
+        "Stock and Waterman"
+      ],
+      "correctAnswer": "Jolley and Swain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song was the first track on Deep Sea Skiving?",
+      "answers": [
+        "Boy Trouble",
+        "Doctor Love",
+        "Shy Boy",
+        "Cheers Then"
+      ],
+      "correctAnswer": "Shy Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song closed the original Deep Sea Skiving album?",
+      "answers": [
+        "Hey Young London",
+        "Doctor Love",
+        "What a Shambles",
+        "Wish You Were Here"
+      ],
+      "correctAnswer": "Wish You Were Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Singles Chart peak of Shy Boy?",
+      "answers": [
+        "4",
+        "2",
+        "8",
+        "15"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which early Bananarama single reached No. 45 in the UK?",
+      "answers": [
+        "Cruel Summer",
+        "Cheers Then",
+        "Shy Boy",
+        "Really Saying Something"
+      ],
+      "correctAnswer": "Cheers Then",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Albums Chart peak of Deep Sea Skiving?",
+      "answers": [
+        "16",
+        "26",
+        "7",
+        "1"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Sex Pistols song did Bananarama cover for the film Party Party?",
+      "answers": [
+        "Pretty Vacant",
+        "Holidays in the Sun",
+        "Anarchy in the U.K.",
+        "No Feelings"
+      ],
+      "correctAnswer": "No Feelings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which film helped Cruel Summer become a US hit?",
+      "answers": [
+        "The Karate Kid",
+        "Footloose",
+        "Dirty Dancing",
+        "Flashdance"
+      ],
+      "correctAnswer": "The Karate Kid",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Film music",
+        "summer",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which US city was the original Cruel Summer music video filmed?",
+      "answers": [
+        "Miami",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correctAnswer": "New York",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Music videos",
+        "summer",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the original UK Singles Chart peak of Cruel Summer?",
+      "answers": [
+        "19",
+        "1",
+        "8",
+        "3"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "UK charts",
+        "summer",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama album includes King of the Jungle?",
+      "answers": [
+        "Bananarama",
+        "Deep Sea Skiving",
+        "True Confessions",
+        "Wow!"
+      ],
+      "correctAnswer": "Bananarama",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song ends the original UK tracklist of the self-titled Bananarama album?",
+      "answers": [
+        "Rough Justice",
+        "Through a Child's Eyes",
+        "State I'm In",
+        "Dream Baby"
+      ],
+      "correctAnswer": "Through a Child's Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which original Bananarama member sang on Band Aid in 1984 but not Band Aid II in 1989?",
+      "answers": [
+        "Keren Woodward",
+        "Jacquie O'Sullivan",
+        "Siobhan Fahey",
+        "Sara Dallin"
+      ],
+      "correctAnswer": "Siobhan Fahey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Charity",
+        "charity",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/Bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which member joined Sara and Keren for Band Aid II in 1989?",
+      "answers": [
+        "Siobhan Fahey",
+        "Marcella Detroit",
+        "Kathy Burke",
+        "Jacquie O'Sullivan"
+      ],
+      "correctAnswer": "Jacquie O'Sullivan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Charity",
+        "charity",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/Bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama soundtrack single reached No. 70 on the US Billboard Hot 100 in 1984?",
+      "answers": [
+        "The Wild Life",
+        "Cruel Summer",
+        "No Feelings",
+        "Rough Justice"
+      ],
+      "correctAnswer": "The Wild Life",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Bananarama_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which band originally recorded Venus before Bananarama's version?",
+      "answers": [
+        "The Shangri-Las",
+        "Shocking Blue",
+        "The Supremes",
+        "The Ronettes"
+      ],
+      "correctAnswer": "Shocking Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Cover versions",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which production trio worked on Bananarama's recording of Venus?",
+      "answers": [
+        "Holland Dozier Holland",
+        "Jimmy Jam Terry Lewis and Babyface",
+        "Stock Aitken Waterman",
+        "Jolley Swain and Anderson"
+      ],
+      "correctAnswer": "Stock Aitken Waterman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Production",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama single reached No. 1 on the US Billboard Hot 100?",
+      "answers": [
+        "Cruel Summer",
+        "I Heard a Rumour",
+        "Love in the First Degree",
+        "Venus"
+      ],
+      "correctAnswer": "Venus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "US charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Singles Chart peak of Bananarama's version of Venus?",
+      "answers": [
+        "8",
+        "1",
+        "3",
+        "14"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "On which studio album was Venus first released by Bananarama?",
+      "answers": [
+        "Pop Life",
+        "True Confessions",
+        "Wow!",
+        "Bananarama"
+      ],
+      "correctAnswer": "True Confessions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song appears last on the original True Confessions tracklist?",
+      "answers": [
+        "Promised Land",
+        "Do Not Disturb",
+        "Hooked on Love",
+        "More Than Physical"
+      ],
+      "correctAnswer": "Hooked on Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama album includes Some Girls?",
+      "answers": [
+        "True Confessions",
+        "Pop Life",
+        "Please Yourself",
+        "Wow!"
+      ],
+      "correctAnswer": "Wow!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the US Billboard Hot 100 peak of I Heard a Rumour?",
+      "answers": [
+        "4",
+        "1",
+        "14",
+        "20"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "US charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Singles Chart peak of Love in the First Degree?",
+      "answers": [
+        "14",
+        "3",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama song was nominated for British Single at the 1988 BRIT Awards?",
+      "answers": [
+        "Cruel Summer",
+        "Shy Boy",
+        "Love in the First Degree",
+        "Venus"
+      ],
+      "correctAnswer": "Love in the First Degree",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "Awards",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama single earned a BRIT Award nomination for its music video?",
+      "answers": [
+        "Shy Boy",
+        "Cheers Then",
+        "Venus",
+        "Nathan Jones"
+      ],
+      "correctAnswer": "Nathan Jones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Awards",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Who replaced Siobhan Fahey when she left Bananarama?",
+      "answers": [
+        "Jacquie O'Sullivan",
+        "Marcella Detroit",
+        "Kathy Burke",
+        "Kim Appleby"
+      ],
+      "correctAnswer": "Jacquie O'Sullivan",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "Band members",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which year did Bananarama's original trio first split?",
+      "answers": [
+        "1995",
+        "1988",
+        "1986",
+        "1991"
+      ],
+      "correctAnswer": "1988",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "Band history",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which act did Siobhan Fahey form after leaving Bananarama?",
+      "answers": [
+        "The Reynolds Girls",
+        "Transvision Vamp",
+        "Shakespears Sister",
+        "Mel and Kim"
+      ],
+      "correctAnswer": "Shakespears Sister",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "Band history",
+        "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama single with Lananeeneenoonoo was recorded for Comic Relief?",
+      "answers": [
+        "Venus",
+        "Cruel Summer",
+        "Do They Know It's Christmas?",
+        "Help!"
+      ],
+      "correctAnswer": "Help!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Charity",
+        "charity",
+        "novelty",
+        "Source: https://www.stockaitkenwaterman.co.uk/bananarama-help"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which comedy partnership appeared with Bananarama on the Comic Relief recording Help!?",
+      "answers": [
+        "French and Saunders",
+        "Cannon and Ball",
+        "Hale and Pace",
+        "Smith and Jones"
+      ],
+      "correctAnswer": "French and Saunders",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Charity",
+        "charity",
+        "novelty",
+        "Source: https://www.stockaitkenwaterman.co.uk/bananarama-help"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which actress joined French and Saunders in Lananeeneenoonoo?",
+      "answers": [
+        "Julie Walters",
+        "Kathy Burke",
+        "Joanna Lumley",
+        "Victoria Wood"
+      ],
+      "correctAnswer": "Kathy Burke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Charity",
+        "charity",
+        "novelty",
+        "Source: https://www.stockaitkenwaterman.co.uk/bananarama-help"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Singles Chart peak of the Comic Relief version of Help!?",
+      "answers": [
+        "5",
+        "10",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "UK charts",
+        "charity",
+        "Source: https://en.wikipedia.org/wiki/Bananarama_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which compilation was reissued in 1989 to include Help!?",
+      "answers": [
+        "Glorious",
+        "The Very Best of Bananarama",
+        "The Twelve Inches of Bananarama",
+        "The Greatest Hits Collection"
+      ],
+      "correctAnswer": "The Greatest Hits Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1989",
+        "Compilations",
+        "Source: https://www.stockaitkenwaterman.co.uk/bananarama-help"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which album features Jacquie O'Sullivan alongside Sara Dallin and Keren Woodward?",
+      "answers": [
+        "Pop Life",
+        "Please Yourself",
+        "Ultra Violet",
+        "Exotica"
+      ],
+      "correctAnswer": "Pop Life",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which producer worked on Bananarama's Pop Life album?",
+      "answers": [
+        "Pascal Caubet",
+        "Youth",
+        "Ian Masterson",
+        "Gary Miller"
+      ],
+      "correctAnswer": "Youth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song opens Pop Life?",
+      "answers": [
+        "Megalomaniac",
+        "Long Train Running",
+        "Preacher Man",
+        "Only Your Love"
+      ],
+      "correctAnswer": "Preacher Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Pop Life single reached No. 20 in the UK?",
+      "answers": [
+        "Only Your Love",
+        "Long Train Running",
+        "Tripping on Your Love",
+        "Preacher Man"
+      ],
+      "correctAnswer": "Preacher Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1990",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Bananarama_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which album was Bananarama's first studio album as a duo?",
+      "answers": [
+        "Please Yourself",
+        "Pop Life",
+        "Exotica",
+        "Drama"
+      ],
+      "correctAnswer": "Please Yourself",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1993",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which former Stock Aitken Waterman members produced Please Yourself?",
+      "answers": [
+        "Pete Waterman and Tony Swain",
+        "Mike Stock and Pete Waterman",
+        "Matt Aitken and Pete Waterman",
+        "Mike Stock and Matt Aitken"
+      ],
+      "correctAnswer": "Mike Stock and Pete Waterman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1993",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama album features Last Thing on My Mind?",
+      "answers": [
+        "Pop Life",
+        "Viva",
+        "Please Yourself",
+        "Wow!"
+      ],
+      "correctAnswer": "Please Yourself",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1993",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama studio album was released in Japan under the title I Found Love?",
+      "answers": [
+        "Exotica",
+        "Viva",
+        "Drama",
+        "Ultra Violet"
+      ],
+      "correctAnswer": "Ultra Violet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1995",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Who produced Ultra Violet?",
+      "answers": [
+        "Gary Miller",
+        "Ian Masterson",
+        "Pascal Caubet",
+        "Youth"
+      ],
+      "correctAnswer": "Gary Miller",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1995",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama album opens with Every Shade of Blue?",
+      "answers": [
+        "Drama",
+        "Ultra Violet",
+        "Please Yourself",
+        "Viva"
+      ],
+      "correctAnswer": "Ultra Violet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1995",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama studio album was originally released by the French label M6 Interactions?",
+      "answers": [
+        "Drama",
+        "Ultra Violet",
+        "Exotica",
+        "Viva"
+      ],
+      "correctAnswer": "Exotica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2001",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/bananaramas-mn0000785101"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which producer worked on Exotica?",
+      "answers": [
+        "Gary Miller",
+        "Tony Swain",
+        "Ian Masterson",
+        "Pascal Caubet"
+      ],
+      "correctAnswer": "Pascal Caubet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2001",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which George Michael song did Bananarama cover on Exotica?",
+      "answers": [
+        "Careless Whisper",
+        "Faith",
+        "Freedom! '90",
+        "Father Figure"
+      ],
+      "correctAnswer": "Careless Whisper",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2001",
+        "Cover versions",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which studio album features the song Move in My Direction?",
+      "answers": [
+        "In Stereo",
+        "Drama",
+        "Viva",
+        "Exotica"
+      ],
+      "correctAnswer": "Drama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2005",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which city was Bananarama's Drama written and recorded with Murlyn?",
+      "answers": [
+        "Copenhagen",
+        "Helsinki",
+        "Stockholm",
+        "Oslo"
+      ],
+      "correctAnswer": "Stockholm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2005",
+        "Recording",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the UK Singles Chart peak of Move in My Direction?",
+      "answers": [
+        "2",
+        "26",
+        "44",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2005",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Bananarama_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which studio album contains Love Comes?",
+      "answers": [
+        "Viva",
+        "In Stereo",
+        "Drama",
+        "Masquerade"
+      ],
+      "correctAnswer": "Viva",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2009",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which producer worked on Viva, In Stereo and Masquerade?",
+      "answers": [
+        "Tony Swain",
+        "Ian Masterson",
+        "Youth",
+        "Gary Miller"
+      ],
+      "correctAnswer": "Ian Masterson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2009",
+        "Production",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which ITV comedy featured an appearance by Bananarama in 2012?",
+      "answers": [
+        "Vicious",
+        "The Other One",
+        "Benidorm",
+        "The Job Lot"
+      ],
+      "correctAnswer": "Benidorm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2012",
+        "Television",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the title of Bananarama's four-track digital EP released in 2012?",
+      "answers": [
+        "Live in Stereo",
+        "Masquerade",
+        "Glorious",
+        "Now or Never"
+      ],
+      "correctAnswer": "Now or Never",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2012",
+        "EPs",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which breast cancer awareness initiative was supported by Bananarama's 2012 Hard Rock Cafe shows?",
+      "answers": [
+        "Pinktober",
+        "Red Nose Day",
+        "Sport Relief",
+        "Children in Need"
+      ],
+      "correctAnswer": "Pinktober",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2012",
+        "Charity",
+        "charity",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "In which year did Siobhan Fahey return for Bananarama's original-line-up reunion tour?",
+      "answers": [
+        "2022",
+        "2017",
+        "2009",
+        "2012"
+      ],
+      "correctAnswer": "2017",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2017",
+        "Tours",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was Bananarama's eleventh studio album?",
+      "answers": [
+        "Masquerade",
+        "Drama",
+        "In Stereo",
+        "Viva"
+      ],
+      "correctAnswer": "In Stereo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2019",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which album features Stuff Like That?",
+      "answers": [
+        "Masquerade",
+        "Viva",
+        "Exotica",
+        "In Stereo"
+      ],
+      "correctAnswer": "In Stereo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2019",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the title of Bananarama's live album from their 2019 intimate UK tour?",
+      "answers": [
+        "Live in Stereo",
+        "Glorious: Live in London",
+        "Live at the London Palladium",
+        "The Original Line Up Tour"
+      ],
+      "correctAnswer": "Live in Stereo",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2019",
+        "Live albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What is the title of Sara Dallin and Keren Woodward's joint autobiography?",
+      "answers": [
+        "Love in the First Degree",
+        "Really Saying Something",
+        "Cruel Summer",
+        "Venus"
+      ],
+      "correctAnswer": "Really Saying Something",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2020",
+        "Books",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama studio album grew out of an EP project during the pandemic lockdowns?",
+      "answers": [
+        "Drama",
+        "Viva",
+        "Masquerade",
+        "In Stereo"
+      ],
+      "correctAnswer": "Masquerade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Who co-wrote Favourite, from Bananarama's Masquerade, with Oscar Scheller?",
+      "answers": [
+        "Siobhan Fahey",
+        "Keren Woodward",
+        "Jacquie O'Sullivan",
+        "Alice Dallin-Walker"
+      ],
+      "correctAnswer": "Alice Dallin-Walker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Songwriting",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which member of Bananarama is Alice Dallin-Walker's mother?",
+      "answers": [
+        "Sara Dallin",
+        "Keren Woodward",
+        "Siobhan Fahey",
+        "Jacquie O'Sullivan"
+      ],
+      "correctAnswer": "Sara Dallin",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Band members",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which expanded edition of Masquerade was issued in 2023?",
+      "answers": [
+        "The Complete Edition",
+        "The Unmasked Edition",
+        "The Unplugged Edition",
+        "The Remix Collection"
+      ],
+      "correctAnswer": "The Unmasked Edition",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2023",
+        "Reissues",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the name of the 2023 remix of Cruel Summer marking its 40th anniversary?",
+      "answers": [
+        "Summer Nights Mix",
+        "Sunrise Mix",
+        "3AM Mix",
+        "Midnight Mix"
+      ],
+      "correctAnswer": "3AM Mix",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2023",
+        "Remixes",
+        "summer",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Who remixed Venus in 2023 as part of Bananarama's 40th-anniversary celebrations?",
+      "answers": [
+        "Fatboy Slim",
+        "Calvin Harris",
+        "David Guetta",
+        "Boys Noize"
+      ],
+      "correctAnswer": "Boys Noize",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2023",
+        "Remixes",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the title of Bananarama's career retrospective released in March 2024?",
+      "answers": [
+        "Glorious: The Ultimate Collection",
+        "The Greatest Hits Collection",
+        "The Very Best of Bananarama",
+        "The Original Line Up Tour"
+      ],
+      "correctAnswer": "Glorious: The Ultimate Collection",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2024",
+        "Compilations",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "How many tracks did Sara and Keren select for the standard Glorious career retrospective?",
+      "answers": [
+        "50",
+        "40",
+        "20",
+        "30"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2024",
+        "Compilations",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which London venue hosted Bananarama's three Glorious celebration shows in April 2024?",
+      "answers": [
+        "Wembley Arena",
+        "O2 Arena",
+        "London Palladium",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "London Palladium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2024",
+        "Tours",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What is the title of the live album released by Bananarama in May 2025?",
+      "answers": [
+        "Live in Stereo",
+        "Live at the Royal Albert Hall",
+        "Original Line Up Live",
+        "Glorious: Live in London"
+      ],
+      "correctAnswer": "Glorious: Live in London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2025",
+        "Live albums",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama studio album received a 40th-anniversary reissue in August 2026?",
+      "answers": [
+        "True Confessions",
+        "Wow!",
+        "Bananarama",
+        "Deep Sea Skiving"
+      ],
+      "correctAnswer": "True Confessions",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Reissues",
+        "Source: https://www.officialcharts.com/chart-news/bananarama-true-confessions-40th-anniversary-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which UK Albums Chart position did the 2026 True Confessions reissue reach?",
+      "answers": [
+        "26",
+        "6",
+        "7",
+        "16"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "UK charts",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Who created the 2026 Burning Flame remix of Venus?",
+      "answers": [
+        "Luke Mornay",
+        "Boys Noize",
+        "Richard X",
+        "Ian Masterson"
+      ],
+      "correctAnswer": "Richard X",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Remixes",
+        "Source: https://store.londonrecords.co.uk/product/bananarama-true-confessions-40th-anniversary-3cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song received Luke Mornay's Jet Set remix for the 2026 True Confessions reissue?",
+      "answers": [
+        "Venus",
+        "Do Not Disturb",
+        "A Trick of the Night",
+        "More Than Physical"
+      ],
+      "correctAnswer": "More Than Physical",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Remixes",
+        "Source: https://store.londonrecords.co.uk/product/bananarama-true-confessions-40th-anniversary-3cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What title did Bananarama announce for their planned summer 2027 tour?",
+      "answers": [
+        "Too Hot to Handle",
+        "Cruel Summer Forever",
+        "Glorious Again",
+        "In Stereo Live"
+      ],
+      "correctAnswer": "Too Hot to Handle",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Tours",
+        "Source: https://ww2.bananarama.co.uk/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama seasonal single was released in 2010?",
+      "answers": [
+        "December Will Be Magic Again",
+        "Baby It's Christmas",
+        "Christmas Wrapping",
+        "Santa Baby"
+      ],
+      "correctAnswer": "Baby It's Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2010",
+        "Singles",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/Bananarama_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Cheers Then?",
+      "answers": [
+        "White Train",
+        "Mr. Sleaze",
+        "Girl About Town",
+        "Live Now"
+      ],
+      "correctAnswer": "Girl About Town",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Na Na Hey Hey Kiss Him Goodbye?",
+      "answers": [
+        "State I'm In",
+        "Scarlett",
+        "Ecstasy",
+        "Tell Tale Signs"
+      ],
+      "correctAnswer": "Tell Tale Signs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Cruel Summer?",
+      "answers": [
+        "Summer Dub",
+        "Ghost",
+        "Clean Cut Boy (Partysize)",
+        "Bad for Me"
+      ],
+      "correctAnswer": "Summer Dub",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Robert De Niro's Waiting?",
+      "answers": [
+        "Strike It Rich",
+        "Push!",
+        "White Train",
+        "Mr. Sleaze"
+      ],
+      "correctAnswer": "Push!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Rough Justice?",
+      "answers": [
+        "Ecstasy",
+        "Once in a Lifetime",
+        "Live Now",
+        "Scarlett"
+      ],
+      "correctAnswer": "Live Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Hot Line to Heaven?",
+      "answers": [
+        "Clean Cut Boy (Partysize)",
+        "Bad for Me",
+        "Girl About Town",
+        "State I'm In"
+      ],
+      "correctAnswer": "State I'm In",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Do Not Disturb?",
+      "answers": [
+        "Ghost",
+        "Mr. Sleaze",
+        "Strike It Rich",
+        "Tell Tale Signs"
+      ],
+      "correctAnswer": "Ghost",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1985",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Venus?",
+      "answers": [
+        "Summer Dub",
+        "White Train",
+        "Ecstasy",
+        "Once in a Lifetime"
+      ],
+      "correctAnswer": "White Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single More Than Physical?",
+      "answers": [
+        "Girl About Town",
+        "Push!",
+        "Scarlett",
+        "Bad for Me"
+      ],
+      "correctAnswer": "Scarlett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single I Heard a Rumour?",
+      "answers": [
+        "Strike It Rich",
+        "Tell Tale Signs",
+        "Live Now",
+        "Clean Cut Boy (Partysize)"
+      ],
+      "correctAnswer": "Clean Cut Boy (Partysize)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Love in the First Degree?",
+      "answers": [
+        "Mr. Sleaze",
+        "Once in a Lifetime",
+        "Summer Dub",
+        "State I'm In"
+      ],
+      "correctAnswer": "Mr. Sleaze",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single I Can't Help It?",
+      "answers": [
+        "Ghost",
+        "Ecstasy",
+        "Girl About Town",
+        "Push!"
+      ],
+      "correctAnswer": "Ecstasy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single I Want You Back?",
+      "answers": [
+        "Live Now",
+        "White Train",
+        "Bad for Me",
+        "Tell Tale Signs"
+      ],
+      "correctAnswer": "Bad for Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Love, Truth and Honesty?",
+      "answers": [
+        "Summer Dub",
+        "State I'm In",
+        "Scarlett",
+        "Strike It Rich"
+      ],
+      "correctAnswer": "Strike It Rich",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "What was the B-side of Bananarama's original UK 7-inch single Nathan Jones?",
+      "answers": [
+        "Once in a Lifetime",
+        "Push!",
+        "Ghost",
+        "Clean Cut Boy (Partysize)"
+      ],
+      "correctAnswer": "Once in a Lifetime",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/bananarama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: What a ___",
+      "answers": [
+        "Night",
+        "Shambles",
+        "Mess",
+        "Surprise"
+      ],
+      "correctAnswer": "Shambles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Hey Young ___",
+      "answers": [
+        "Girl",
+        "Man",
+        "London",
+        "Paris"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: King of the ___",
+      "answers": [
+        "World",
+        "Night",
+        "City",
+        "Jungle"
+      ],
+      "correctAnswer": "Jungle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Hot Line to ___",
+      "answers": [
+        "Heaven",
+        "Love",
+        "Home",
+        "Hell"
+      ],
+      "correctAnswer": "Heaven",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1984",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Dance with a ___",
+      "answers": [
+        "Star",
+        "Stranger",
+        "Friend",
+        "Fool"
+      ],
+      "correctAnswer": "Stranger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: A Cut Above the ___",
+      "answers": [
+        "Best",
+        "Line",
+        "Rest",
+        "World"
+      ],
+      "correctAnswer": "Rest",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1986",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Strike It ___",
+      "answers": [
+        "Lucky",
+        "Right",
+        "Hard",
+        "Rich"
+      ],
+      "correctAnswer": "Rich",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Once in a ___",
+      "answers": [
+        "Lifetime",
+        "Dream",
+        "Day",
+        "Night"
+      ],
+      "correctAnswer": "Lifetime",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Tripping on Your ___",
+      "answers": [
+        "Mind",
+        "Love",
+        "Heart",
+        "Dream"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Only Time Will ___",
+      "answers": [
+        "Change",
+        "Last",
+        "Tell",
+        "Heal"
+      ],
+      "correctAnswer": "Tell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1993",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Every Shade of ___",
+      "answers": [
+        "Red",
+        "Grey",
+        "Green",
+        "Blue"
+      ],
+      "correctAnswer": "Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1995",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Got a Thing for ___",
+      "answers": [
+        "You",
+        "Love",
+        "Life",
+        "Music"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2001",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Rules of ___",
+      "answers": [
+        "Engagement",
+        "Attraction",
+        "Love",
+        "Life"
+      ],
+      "correctAnswer": "Attraction",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2005",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Don't Step on My ___",
+      "answers": [
+        "Toes",
+        "Dreams",
+        "Groove",
+        "Heart"
+      ],
+      "correctAnswer": "Groove",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2005",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Dum Dum ___",
+      "answers": [
+        "Girl",
+        "Beat",
+        "Baby",
+        "Boy"
+      ],
+      "correctAnswer": "Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2009",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Stuff Like ___",
+      "answers": [
+        "That",
+        "This",
+        "Love",
+        "Us"
+      ],
+      "correctAnswer": "That",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2019",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Velvet ___",
+      "answers": [
+        "Roses",
+        "Lies",
+        "Dreams",
+        "Nights"
+      ],
+      "correctAnswer": "Lies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Complete the Bananarama song title: Waiting for the Sun to ___",
+      "answers": [
+        "Set",
+        "Appear",
+        "Shine",
+        "Rise"
+      ],
+      "correctAnswer": "Shine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Missing word",
+        "Source: https://ww2.bananarama.co.uk/music/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictures": {
+    "status": "Two group photo source licences checked; album artwork permissions and binary downloads pending",
+    "albumCovers": [
+      {
+        "title": "Deep Sea Skiving",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Deep Sea Skiving",
+          "Bananarama",
+          "Pop Life",
+          "Exotica"
+        ],
+        "correctAnswer": "Deep Sea Skiving",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Bananarama",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Bananarama",
+          "True Confessions",
+          "Please Yourself",
+          "Drama"
+        ],
+        "correctAnswer": "Bananarama",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "True Confessions",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "True Confessions",
+          "Wow!",
+          "Ultra Violet",
+          "Viva"
+        ],
+        "correctAnswer": "True Confessions",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Wow!",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Wow!",
+          "Pop Life",
+          "Exotica",
+          "In Stereo"
+        ],
+        "correctAnswer": "Wow!",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Pop Life",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Pop Life",
+          "Please Yourself",
+          "Drama",
+          "Masquerade"
+        ],
+        "correctAnswer": "Pop Life",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Please Yourself",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Please Yourself",
+          "Ultra Violet",
+          "Viva",
+          "Deep Sea Skiving"
+        ],
+        "correctAnswer": "Please Yourself",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Ultra Violet",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Ultra Violet",
+          "Exotica",
+          "In Stereo",
+          "Bananarama"
+        ],
+        "correctAnswer": "Ultra Violet",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Exotica",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Exotica",
+          "Drama",
+          "Masquerade",
+          "True Confessions"
+        ],
+        "correctAnswer": "Exotica",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Drama",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Drama",
+          "Viva",
+          "Deep Sea Skiving",
+          "Wow!"
+        ],
+        "correctAnswer": "Drama",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Viva",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Viva",
+          "In Stereo",
+          "Bananarama",
+          "Pop Life"
+        ],
+        "correctAnswer": "Viva",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "In Stereo",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "In Stereo",
+          "Masquerade",
+          "True Confessions",
+          "Please Yourself"
+        ],
+        "correctAnswer": "In Stereo",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      },
+      {
+        "title": "Masquerade",
+        "source": "https://ww2.bananarama.co.uk/music/",
+        "question": "Which Bananarama studio album is represented by this cover?",
+        "answers": [
+          "Masquerade",
+          "Deep Sea Skiving",
+          "Wow!",
+          "Ultra Violet"
+        ],
+        "correctAnswer": "Masquerade",
+        "mask": "Verify original edition, obtain artwork permission, mask title and artist name."
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:BanaRamaAmpthill290618-22_(43639837391).jpg",
+        "credit": "Raph_PH",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": "Ampthill concert, 29 June 2018",
+        "question": "Which tour reunited Bananarama's founding trio in 2017–18?",
+        "answers": [
+          "The Original Line Up Tour",
+          "In Stereo Tour",
+          "Too Hot to Handle Tour",
+          "Glorious Tour"
+        ],
+        "correctAnswer": "The Original Line Up Tour"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Bananarama.jpg",
+        "credit": "Maciej Zgadzaj",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "notes": "Duo group photograph; metadata date differs from caption date, do not ask date. Contextual question on first duo album possible; avoid repeated facts."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Bananarama_Sara_Dallin.jpg",
+        "credit": "Maciej Zgadzaj; derivative crop by Banej",
+        "license": "CC BY 2.0",
+        "notes": "Photo candidate for non-identification contextual question; verify attribution."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Bananarama_Keren_Woodward.jpg",
+        "credit": "Maciej Zgadzaj; derivative crop by Banej",
+        "license": "CC BY 2.0",
+        "notes": "Photo candidate for non-identification contextual question; verify attribution."
+      }
+    ]
+  },
+  "checks": {
+    "pack": "792 absent from all three branches",
+    "originalIndex": "15 original artist records across packs 23, 58 and 61; separate Shakespears Sister question in 159",
+    "internal": "122 distinct stems, four distinct answers and one correct answer each; source references attached",
+    "bankWide": "Pending full current bank semantic duplicate and cross-artist checks"
+  },
+  "outstanding": [
+    "Remaining single B-sides and international editions, deeper album track/credit verification, tours and awards; compare Band Aid, Comic Relief, cover versions and film questions with current bank; verify chart near-misses only if genuinely memorable (UK highest peak No. 3, no invented No. 2); final IDs, picture question uniqueness, album artwork rights and downloads; no lyrics without permission."
+  ]
+}
