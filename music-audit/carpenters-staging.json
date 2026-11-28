@@ -1,5 +1,5 @@
 {
-  "status": "Written draft expanded; pending final verification",
+  "status": "Written draft; no live connection",
   "originalIds": [
     "music_1181",
     "music_1182",
@@ -3571,6 +3571,406 @@
         "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which guitarist played the distinctive fuzz guitar solo on Carpenters' 'Goodbye to Love'?",
+      "answers": [
+        "Louie Shelton",
+        "Glen Campbell",
+        "Larry Carlton",
+        "Tony Peluso"
+      ],
+      "correctAnswer": "Tony Peluso",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1972",
+        "Session musicians",
+        "Source: https://www.richardandkarencarpenter.com/SN_GoodbyeToLove.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Who provided the radio disc jockey voice on Carpenters' Now & Then album?",
+      "answers": [
+        "Tony Peluso",
+        "Richard Carpenter",
+        "Herb Alpert",
+        "Joe Osborn"
+      ],
+      "correctAnswer": "Tony Peluso",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Album concept",
+        "Source: https://www.richardandkarencarpenter.com/Album_NowAndThen.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters song bookends the oldies medley on the second side of Now & Then?",
+      "answers": [
+        "Jambalaya (On the Bayou)",
+        "Yesterday Once More",
+        "Sing",
+        "This Masquerade"
+      ],
+      "correctAnswer": "Yesterday Once More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Album concept",
+        "Source: https://www.richardandkarencarpenter.com/SN_YesterdayOnceMore.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which children's television programme was the original home of the song 'Sing', later recorded by Carpenters?",
+      "answers": [
+        "The Electric Company",
+        "Play School",
+        "Sesame Street",
+        "The Muppet Show"
+      ],
+      "correctAnswer": "Sesame Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "TV crossover",
+        "Source: https://richardandkarencarpenter.com/SN_Sing.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which film introduced the song 'For All We Know', later a hit for Carpenters?",
+      "answers": [
+        "Love Story",
+        "The Way We Were",
+        "The Goodbye Girl",
+        "Lovers and Other Strangers"
+      ],
+      "correctAnswer": "Lovers and Other Strangers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Film crossover",
+        "Source: https://richardandkarencarpenter.com/SN_ForAllWeKnow.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which singer had a country hit with 'Top of the World' before Carpenters issued their own recording as a US single?",
+      "answers": [
+        "Lynn Anderson",
+        "Dolly Parton",
+        "Crystal Gayle",
+        "Anne Murray"
+      ],
+      "correctAnswer": "Lynn Anderson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "Cover versions",
+        "Source: https://richardandkarencarpenter.com/SN_TopOfTheWorld.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Motown group first took 'Please Mr. Postman' to No. 1 in the US before Carpenters covered it?",
+      "answers": [
+        "The Velvelettes",
+        "The Marvelettes",
+        "The Supremes",
+        "The Vandellas"
+      ],
+      "correctAnswer": "The Marvelettes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1961",
+        "Cover versions",
+        "Source: https://www.richardandkarencarpenter.com/SN_PleaseMrPostman.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which singer-songwriter composed the music for 'Solitaire', recorded by Carpenters?",
+      "answers": [
+        "Paul Williams",
+        "Leon Russell",
+        "Neil Sedaka",
+        "Barry Manilow"
+      ],
+      "correctAnswer": "Neil Sedaka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "Songwriters",
+        "Source: https://richardandkarencarpenter.com/SN_Solitare.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which songwriter co-wrote 'Superstar' with Leon Russell?",
+      "answers": [
+        "Carole King",
+        "Carly Simon",
+        "Joni Mitchell",
+        "Bonnie Bramlett"
+      ],
+      "correctAnswer": "Bonnie Bramlett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Songwriters",
+        "Source: https://richardandkarencarpenter.com/SN_Superstar.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters recording did Richard describe as Karen's favourite of their songs?",
+      "answers": [
+        "I Need to Be in Love",
+        "Goodbye to Love",
+        "Superstar",
+        "Close to You"
+      ],
+      "correctAnswer": "I Need to Be in Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "Recording history",
+        "Source: https://www.richardandkarencarpenter.com/SN_INeedToBeInLove.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which songwriter joined Richard Carpenter and John Bettis in writing 'I Need to Be in Love'?",
+      "answers": [
+        "Roger Nichols",
+        "Albert Hammond",
+        "Neil Sedaka",
+        "Paul Williams"
+      ],
+      "correctAnswer": "Albert Hammond",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1976",
+        "Songwriters",
+        "Source: https://www.richardandkarencarpenter.com/SN_INeedToBeInLove.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song was Karen Carpenter's final recording in April 1982?",
+      "answers": [
+        "Only Yesterday",
+        "I Need to Be in Love",
+        "Now",
+        "You're Enough"
+      ],
+      "correctAnswer": "Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1982",
+        "Recording history",
+        "Source: https://www.onamrecords.com/group-ensemble/carpenters/146489/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which label signed Karen Carpenter as a solo artist in 1966?",
+      "answers": [
+        "A&M",
+        "Motown",
+        "Columbia",
+        "Magic Lamp"
+      ],
+      "correctAnswer": "Magic Lamp",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1966",
+        "Solo careers",
+        "Source: https://www.richardandkarencarpenter.com/Album_gold_35th_anniversary.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which country was chosen for the first-ever vinyl edition of Karen Carpenter's solo album, announced in 2026?",
+      "answers": [
+        "Japan",
+        "United Kingdom",
+        "Canada",
+        "Germany"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2026",
+        "Solo reissues",
+        "Source: https://www.universal-music.co.jp/carpenters/news/2026-09-10/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which anniversary of Karen Carpenter's solo album was marked by the Japanese reissue announced in 2026?",
+      "answers": [
+        "40th",
+        "30th",
+        "20th",
+        "25th"
+      ],
+      "correctAnswer": "30th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2026",
+        "Solo reissues",
+        "Source: https://www.universal-music.co.jp/carpenters/news/2026-10-28/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Who supplied a previously unpublished photo for the 2026 Japanese reissue of Karen Carpenter's solo album?",
+      "answers": [
+        "Herb Alpert",
+        "John Bettis",
+        "Richard Carpenter",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Richard Carpenter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2026",
+        "Solo reissues",
+        "Source: https://www.universal-music.co.jp/carpenters/news/2026-10-28/"
+      ],
+      "dailyEligible": true
     }
   ],
   "picturePlan": {
@@ -3597,9 +3997,188 @@
       "Lovelines",
       "As Time Goes By",
       "Christmas Once More"
-    ]
+    ],
+    "questions": [
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Offering",
+        "answers": [
+          "Offering",
+          "Ticket to Ride",
+          "Close to You",
+          "Carpenters"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Ticket to Ride",
+        "answers": [
+          "Ticket to Ride",
+          "Close to You",
+          "Carpenters",
+          "A Song for You"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Close to You",
+        "answers": [
+          "Close to You",
+          "Carpenters",
+          "A Song for You",
+          "Now & Then"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Carpenters",
+        "answers": [
+          "Carpenters",
+          "A Song for You",
+          "Now & Then",
+          "Horizon"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "A Song for You",
+        "answers": [
+          "A Song for You",
+          "Now & Then",
+          "Horizon",
+          "A Kind of Hush"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Now & Then",
+        "answers": [
+          "Now & Then",
+          "Horizon",
+          "A Kind of Hush",
+          "Passage"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Horizon",
+        "answers": [
+          "Horizon",
+          "A Kind of Hush",
+          "Passage",
+          "Christmas Portrait"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "A Kind of Hush",
+        "answers": [
+          "A Kind of Hush",
+          "Passage",
+          "Christmas Portrait",
+          "Made in America"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Passage",
+        "answers": [
+          "Passage",
+          "Christmas Portrait",
+          "Made in America",
+          "Voice of the Heart"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Christmas Portrait",
+        "answers": [
+          "Christmas Portrait",
+          "Made in America",
+          "Voice of the Heart",
+          "An Old-Fashioned Christmas"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Made in America",
+        "answers": [
+          "Made in America",
+          "Voice of the Heart",
+          "An Old-Fashioned Christmas",
+          "Lovelines"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Voice of the Heart",
+        "answers": [
+          "Voice of the Heart",
+          "An Old-Fashioned Christmas",
+          "Lovelines",
+          "As Time Goes By"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "An Old-Fashioned Christmas",
+        "answers": [
+          "An Old-Fashioned Christmas",
+          "Lovelines",
+          "As Time Goes By",
+          "Christmas Once More"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Lovelines",
+        "answers": [
+          "Lovelines",
+          "As Time Goes By",
+          "Christmas Once More",
+          "Offering"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "As Time Goes By",
+        "answers": [
+          "As Time Goes By",
+          "Christmas Once More",
+          "Offering",
+          "Ticket to Ride"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      },
+      {
+        "question": "Which Carpenters album cover is shown?",
+        "correctAnswer": "Christmas Once More",
+        "answers": [
+          "Christmas Once More",
+          "Offering",
+          "Ticket to Ride",
+          "Close to You"
+        ],
+        "status": "HOLD – rights and actual image unverified"
+      }
+    ],
+    "sourceCatalogue": "https://richardandkarencarpenter.com/recordings_rev.htm"
   },
   "remaining": [
-    "Full duplicate check; review additional catalogue credits and notable songs not yet represented; picture rights/downloads; lyrics"
+    "Check added questions against snapshot and Packs 823/825; finish any unverified or unrepresented significant catalogue and solo details; source and license picture files, lyric clearance."
   ]
 }
