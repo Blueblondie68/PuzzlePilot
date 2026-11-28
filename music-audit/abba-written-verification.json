@@ -3241,6 +3241,429 @@
         "Source: https://www.chartvault.fm/artist/1/abba"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA studio albums received the Swedish Gramophone Prize (Svenska grammofonpriset)?",
+      "answers": [
+        "Voulez-Vous and Super Trouper",
+        "Arrival and ABBA – The Album",
+        "Ring Ring and Waterloo",
+        "ABBA – The Album and The Visitors"
+      ],
+      "correctAnswer": "Voulez-Vous and Super Trouper",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Sweden",
+        "1979",
+        "1981",
+        "Source: https://www.svd.se/a/1kb1RX/abba-en-fyllefest-for-barbiedockor"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which American entertainment union gave ABBA its Georgie Award for best vocal group of 1980?",
+      "answers": [
+        "American Federation of Musicians",
+        "American Guild of Variety Artists",
+        "Recording Academy",
+        "Screen Actors Guild"
+      ],
+      "correctAnswer": "American Guild of Variety Artists",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "United States",
+        "1980",
+        "1981",
+        "Source: https://www.abbaontv.com/programmes/1981/420"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA manager collected the Georgie Award on the group's behalf alongside John Spalding?",
+      "answers": [
+        "Görel Hanser",
+        "Michael B. Tretow",
+        "Stig Anderson",
+        "Rune Söderqvist"
+      ],
+      "correctAnswer": "Stig Anderson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "United States",
+        "1981",
+        "Source: https://www.abbaontv.com/programmes/1981/420"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish sound engineer was named alongside ABBA and Stikkan Andersson on the Grammis honorary award list for 1993?",
+      "answers": [
+        "Bernard Löhr",
+        "Anders Eljas",
+        "Lasse Wellander",
+        "Michael B. Tretow"
+      ],
+      "correctAnswer": "Michael B. Tretow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Grammis",
+        "1993",
+        "Source: https://grammis.se/vinnare-hederspriset/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which American rock band was the only group ranked ahead of ABBA in Bravo's cumulative group-category Otto awards points table covering 1966–2005?",
+      "answers": [
+        "Bon Jovi",
+        "Aerosmith",
+        "Kiss",
+        "Guns N' Roses"
+      ],
+      "correctAnswer": "Bon Jovi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Bravo Otto",
+        "2005",
+        "Source: https://www.bravo-archiv.de/auswahl.php?link=h-o-f-gruppen.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single and album title earned the group gold and diamond record awards at a Stockholm ceremony in 1973?",
+      "answers": [
+        "Waterloo",
+        "Ring Ring",
+        "People Need Love",
+        "He Is Your Brother"
+      ],
+      "correctAnswer": "Ring Ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1973",
+        "Source: https://abbasite.com/today/today-222/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA member accepted the commemorative plaque for Voyage reaching 2.5 million worldwide sales in 2022?",
+      "answers": [
+        "Björn Ulvaeus",
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Anni-Frid Lyngstad"
+      ],
+      "correctAnswer": "Benny Andersson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Voyage",
+        "2022",
+        "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In how many countries did Voyage go straight to No. 1 on its release, according to ABBA's official anniversary announcement?",
+      "answers": [
+        "8",
+        "12",
+        "25",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Voyage",
+        "2021",
+        "2022",
+        "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was recorded for Polar Music executive Görel Hanser's 30th birthday?",
+      "answers": [
+        "Sång till Görel",
+        "Hovas vittne",
+        "Tivedshambo",
+        "Santa Rosa"
+      ],
+      "correctAnswer": "Sång till Görel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "birthday",
+        "1979",
+        "Source: https://abbasite.com/articles/hovas-witness-stig-anderson-at-50/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA rarity was privately pressed on 200 red vinyl copies for Stig Anderson's 50th birthday?",
+      "answers": [
+        "Sång till Görel",
+        "Hovas vittne",
+        "Dream World",
+        "Just Like That"
+      ],
+      "correctAnswer": "Hovas vittne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "birthday",
+        "1981",
+        "Source: https://abbasite.com/articles/hovas-witness-stig-anderson-at-50/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which instrumental recording appeared on the B-side of the privately issued Hovas vittne single?",
+      "answers": [
+        "Intermezzo No. 1",
+        "Arrival",
+        "Tivedshambo",
+        "The Visitors"
+      ],
+      "correctAnswer": "Tivedshambo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "1981",
+        "Source: https://abbasite.com/articles/hovas-witness-stig-anderson-at-50/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish director made the puppet-based ABBA short film Our Last Video Ever?",
+      "answers": [
+        "Lasse Hallström",
+        "Leonard Eek",
+        "Ingmar Bergman",
+        "Calle Åstrand"
+      ],
+      "correctAnswer": "Calle Åstrand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "eurovision",
+        "2004",
+        "Source: https://abbasite.com/articles/our-last-video-ever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which company created the puppets for ABBA's Our Last Video Ever?",
+      "answers": [
+        "Jim Henson's Creature Shop",
+        "Aardman Animations",
+        "Industrial Light & Magic",
+        "Wētā Workshop"
+      ],
+      "correctAnswer": "Jim Henson's Creature Shop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "2004",
+        "Source: https://abbasite.com/articles/our-last-video-ever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which British comedian played the record company executive in ABBA's Our Last Video Ever?",
+      "answers": [
+        "Adrian Edmondson",
+        "Rik Mayall",
+        "Nigel Planer",
+        "Rowan Atkinson"
+      ],
+      "correctAnswer": "Rik Mayall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "2004",
+        "Source: https://abbasite.com/articles/our-last-video-ever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Eurovision event hosted the premiere of Our Last Video Ever in 2004?",
+      "answers": [
+        "The grand final",
+        "The Swedish national final",
+        "The semi-final",
+        "The winner's press conference"
+      ],
+      "correctAnswer": "The semi-final",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Music videos",
+        "eurovision",
+        "2004",
+        "Source: https://abbasite.com/articles/our-last-video-ever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which karaoke video game series released an ABBA edition in 2008 for PlayStation 2 and PlayStation 3?",
+      "answers": [
+        "Rock Band",
+        "Guitar Hero",
+        "Just Dance",
+        "SingStar"
+      ],
+      "correctAnswer": "SingStar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Video games",
+        "2008",
+        "Source: https://abbasite.com/articles/september-2008-singstar-abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who presented the Universal Music award to Benny, Björn and Frida after the fifth anniversary performance of Mamma Mia! in 2004?",
+      "answers": [
+        "Pete Waterman",
+        "Simon Cowell",
+        "Louis Walsh",
+        "David Foster"
+      ],
+      "correctAnswer": "Pete Waterman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "musicals",
+        "2004",
+        "Source: https://abbaontv.com/programmes/2004/39876"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -3395,6 +3818,18 @@
         "exactWordingMatches": 0
       },
       "remaining": "Further territory-specific chart and catalogue review, original historical award evidence, current full-bank semantic and ID checks; pictures and lyrics deferred. Not complete."
+    },
+    "historicalAwardsAndRarities": {
+      "date": "2026-11-28",
+      "added": 17,
+      "scope": "Independent Swedish newspaper Svenska Dagbladet confirms both Swedish Gramophone Prize albums. AGVA award supported by broadcast archive; Grammis official archive identifies 1993, not 1992. Bravo cumulative standings confirmed; official ABBA historical archive and interviews used for record awards, anniversary plaque, rare private singles, puppet video and SingStar.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 130,
+        "exactWordingMatches": 0
+      },
+      "remaining": "Original German record prize and Golden Gramophone attribution still conflicting or unsubstantiated; 2005 Grammis nomination not independently established. Current full-bank duplicate/ID review and further territory and catalogue coverage remain incomplete. Do not deploy."
     }
   }
 }
