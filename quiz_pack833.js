@@ -1833,6 +1833,34 @@ const questions = [
       "Source: https://theartofnoiseonline.com/New-Releases-011-Adventures-In-Modern-Recording.php"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_15255",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which honour did The Buggles receive at the 2016 Progressive Music Awards?",
+    "answers": [
+      "The Visionary Award",
+      "The Outer Limits Award",
+      "The Guiding Light Award",
+      "The Vanguard Award"
+    ],
+    "correctAnswer": "The Outer Limits Award",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "2016",
+      "Awards",
+      "Source: https://www.loudersound.com/features/prog-awards-2016-the-winners-in-full"
+    ],
+    "dailyEligible": true
   }
 ];
 const ids = new Set();
