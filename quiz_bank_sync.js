@@ -13,6 +13,7 @@ const { createHash } = require('node:crypto');
 const { getQuestionBank } = require('./quiz_bank');
 
 const BATCH_SIZE = 100;
+const COMPARE_BATCH_SIZE = 2000;
 const BANK_SYNC_LOCK = 74629102;
 const MINIMUM_SAFE_RETENTION = 0.9;
 
@@ -60,6 +61,26 @@ function prepareQuestions() {
     return prepared;
 }
 
+// Compute identical fingerprints on both sides without returning every row.
+// Hex-encoded UTF-8 IDs sort identically in JavaScript and PostgreSQL C collation.
+function bankFingerprint(prepared) {
+    const rows = prepared.map(item => [Buffer.from(item.id, 'utf8').toString('hex'), item.hash]);
+    rows.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+    return createHash('sha256').update(rows.map(row => row.join(':')).join('\n')).digest('hex');
+}
+
+async function readBankFingerprint(client) {
+    const result = await client.query(`
+        SELECT COUNT(*)::integer AS total,
+            encode(sha256(convert_to(COALESCE(string_agg(
+                encode(convert_to(question_id, 'UTF8'), 'hex') || ':' || content_hash,
+                chr(10) ORDER BY encode(convert_to(question_id, 'UTF8'), 'hex') COLLATE "C"
+            ), ''), 'UTF8')), 'hex') AS fingerprint
+        FROM quiz_activity_questions
+    `);
+    return { total: Number(result.rows[0]?.total), fingerprint: result.rows[0]?.fingerprint };
+}
+
 async function syncQuizBankToDatabase(client) {
     if (!client || typeof client.query !== 'function') {
         throw new Error('Activity bank sync requires a database client.');
@@ -67,6 +88,7 @@ async function syncQuizBankToDatabase(client) {
 
     // Validate the entire source before starting a database transaction.
     const prepared = prepareQuestions();
+    const expectedFingerprint = bankFingerprint(prepared);
     let began = false;
 
     try {
@@ -85,28 +107,37 @@ async function syncQuizBankToDatabase(client) {
             )
         `);
 
-        const existingResult = await client.query(`
-            SELECT question_id, content_hash
-            FROM quiz_activity_questions
-        `);
+        const existing = await readBankFingerprint(client);
+        if (!Number.isSafeInteger(existing.total) || existing.total < 0 || !/^[a-f0-9]{64}$/.test(existing.fingerprint || '')) {
+            throw new Error('Activity bank sync could not verify existing bank fingerprint.');
+        }
 
-        const existing = new Map(existingResult.rows.map(row => [
-            row.question_id,
-            row.content_hash
-        ]));
-
-        // Never accidentally empty a previously populated bank because
-        // a deployment loaded far fewer quiz packs than expected.
-        if (
-            existing.size > 0 &&
-            prepared.length < Math.floor(existing.size * MINIMUM_SAFE_RETENTION)
-        ) {
+        // Keep the existing protection against unexpected mass removal.
+        if (existing.total > 0 && prepared.length < Math.floor(existing.total * MINIMUM_SAFE_RETENTION)) {
             throw new Error('Activity bank sync refused an unexpected large bank reduction.');
         }
 
-        const changed = prepared.filter(item => existing.get(item.id) !== item.hash);
+        if (existing.total === prepared.length && existing.fingerprint === expectedFingerprint) {
+            await client.query('COMMIT');
+            began = false;
+            return { sourceQuestions: prepared.length, insertedOrUpdated: 0, removed: 0 };
+        }
 
-        // Send only new or changed questions, not all 32,000+ on each deploy.
+        // Compare compact manifests inside PostgreSQL. Only mismatched IDs
+        // travel back to Render, and only changed question bodies are uploaded.
+        const changed = [];
+        for (let start = 0; start < prepared.length; start += COMPARE_BATCH_SIZE) {
+            const batch = prepared.slice(start, start + COMPARE_BATCH_SIZE);
+            const result = await client.query(`
+                SELECT incoming.question_id
+                FROM unnest($1::text[], $2::text[]) AS incoming(question_id, content_hash)
+                LEFT JOIN quiz_activity_questions AS stored USING (question_id)
+                WHERE stored.content_hash IS DISTINCT FROM incoming.content_hash
+            `, [batch.map(item => item.id), batch.map(item => item.hash)]);
+            const mismatches = new Set(result.rows.map(row => row.question_id));
+            changed.push(...batch.filter(item => mismatches.has(item.id)));
+        }
+
         for (let start = 0; start < changed.length; start += BATCH_SIZE) {
             const batch = changed.slice(start, start + BATCH_SIZE);
             const values = [];
@@ -140,24 +171,17 @@ async function syncQuizBankToDatabase(client) {
             `, values);
         }
 
-        // Retired pack questions must not be drawn by the Activity.
-        // Use one array parameter rather than thousands of SQL placeholders.
-        const removed = existing.size - prepared.filter(item => existing.has(item.id)).length;
-        if (removed > 0) {
-            await client.query(`
-                DELETE FROM quiz_activity_questions
-                WHERE NOT (question_id = ANY($1::text[]))
-            `, [prepared.map(item => item.id)]);
-        }
+        // Retire only questions absent from the complete validated source.
+        // The deletion stays inside this transaction, with the final check below.
+        const deletion = await client.query(`
+            DELETE FROM quiz_activity_questions
+            WHERE NOT (question_id = ANY($1::text[]))
+        `, [prepared.map(item => item.id)]);
+        const removed = deletion.rowCount;
 
-        const countResult = await client.query(`
-            SELECT COUNT(*)::integer AS total
-            FROM quiz_activity_questions
-        `);
-        const storedCount = Number(countResult.rows[0]?.total);
-
-        if (storedCount !== prepared.length) {
-            throw new Error('Activity bank sync count check failed; transaction will be rolled back.');
+        const stored = await readBankFingerprint(client);
+        if (stored.total !== prepared.length || stored.fingerprint !== expectedFingerprint) {
+            throw new Error('Activity bank sync fingerprint check failed; transaction will be rolled back.');
         }
 
         await client.query('COMMIT');
