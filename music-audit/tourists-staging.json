@@ -1,0 +1,1168 @@
+{
+  "artist": "The Tourists",
+  "proposedPack": 798,
+  "status": "STAGED ONLY — no live changes; final bank-wide checks and image permissions outstanding",
+  "originalQuestions": [],
+  "relatedOriginalQuestions": [
+    {
+      "pack": 27,
+      "id": "music_0768",
+      "action": "retain; clarify original Dusty Springfield version in wording if necessary"
+    }
+  ],
+  "relatedStagedQuestions": [
+    {
+      "pack": 796,
+      "question": "Which band did Annie Lennox and Dave Stewart belong to immediately before forming Eurythmics?",
+      "action": "retain in Eurythmics; not repeated here"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the name of the group that preceded The Tourists, featuring Annie Lennox, Dave Stewart and Peet Coombes?",
+      "answers": [
+        "The Catch",
+        "The Passions",
+        "The Associates",
+        "The Motors"
+      ],
+      "correctAnswer": "The Catch",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1977",
+        "Formation",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-the-catch/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the A-side of the only commercially released single by The Catch?",
+      "answers": [
+        "Blind Among the Flowers",
+        "Wrecked",
+        "Circular Fever",
+        "Borderline"
+      ],
+      "correctAnswer": "Borderline",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1977",
+        "Singles",
+        "Source: https://eurythmics-ultimate.com/discography/borderline-single-the-catch/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track backed Borderline on the single by The Catch?",
+      "answers": [
+        "Golden Lamp",
+        "Circular Fever",
+        "Black Blood",
+        "Strange Sky"
+      ],
+      "correctAnswer": "Black Blood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1977",
+        "B-sides",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-the-catch/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who was The Tourists' principal songwriter?",
+      "answers": [
+        "Annie Lennox",
+        "Peet Coombes",
+        "Jim Toomey",
+        "Eddie Chin"
+      ],
+      "correctAnswer": "Peet Coombes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Songwriting",
+        "Source: https://www.allmusic.com/artist/tourists-mn0000921200"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who played bass guitar in The Tourists?",
+      "answers": [
+        "Eddie Chin",
+        "Peet Coombes",
+        "Jim Toomey",
+        "Dave Stewart"
+      ],
+      "correctAnswer": "Eddie Chin",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who was the drummer in The Tourists?",
+      "answers": [
+        "Eddie Chin",
+        "Peet Coombes",
+        "Dave Stewart",
+        "Jim Toomey"
+      ],
+      "correctAnswer": "Jim Toomey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Band members",
+        "Source: https://www.austinmacauley.com/news/ultimate-eurythmics-interviews-jim-toomey-we-were-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was Jim Toomey's nickname during his time in The Tourists?",
+      "answers": [
+        "Ace",
+        "Tex",
+        "Do It",
+        "Sparky"
+      ],
+      "correctAnswer": "Do It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "How many musicians made up The Tourists' established line-up?",
+      "answers": [
+        "Four",
+        "Five",
+        "Two",
+        "Three"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the title of The Tourists' debut single?",
+      "answers": [
+        "Blind Among the Flowers",
+        "The Loneliest Man in the World",
+        "I Only Want to Be with You",
+        "Don't Say I Told You So"
+      ],
+      "correctAnswer": "Blind Among the Flowers",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Singles",
+        "Source: https://eurythmics-ultimate.com/discography/blind-among-the-flowers-single-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who produced The Tourists' debut single?",
+      "answers": [
+        "Tom Allom",
+        "Trevor Horn",
+        "Martin Rushent",
+        "Conny Plank"
+      ],
+      "correctAnswer": "Conny Plank",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Production",
+        "Source: https://eurythmics-ultimate.com/discography/blind-among-the-flowers-single-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "In which German city was Blind Among the Flowers recorded?",
+      "answers": [
+        "Hamburg",
+        "Munich",
+        "Cologne",
+        "Berlin"
+      ],
+      "correctAnswer": "Cologne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Recording",
+        "Source: https://eurythmics-ultimate.com/discography/blind-among-the-flowers-single-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Singles Chart peak of Blind Among the Flowers?",
+      "answers": [
+        "40",
+        "52",
+        "4",
+        "32"
+      ],
+      "correctAnswer": "52",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Singles Chart peak of The Loneliest Man in the World?",
+      "answers": [
+        "32",
+        "8",
+        "40",
+        "52"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which singer originally recorded The Tourists' 1979 hit I Only Want to Be with You?",
+      "answers": [
+        "Cilla Black",
+        "Sandie Shaw",
+        "Petula Clark",
+        "Dusty Springfield"
+      ],
+      "correctAnswer": "Dusty Springfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Singles Chart peak of The Tourists' I Only Want to Be with You?",
+      "answers": [
+        "8",
+        "32",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Singles Chart peak of So Good to Be Back Home Again?",
+      "answers": [
+        "40",
+        "8",
+        "4",
+        "32"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which single from Luminous Basement reached No. 40 in the UK?",
+      "answers": [
+        "Don't Say I Told You So",
+        "From the Middle Room",
+        "Let's Take a Walk",
+        "Walls and Foundations"
+      ],
+      "correctAnswer": "Don't Say I Told You So",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which label issued The Tourists' first UK studio album?",
+      "answers": [
+        "RCA",
+        "Stiff",
+        "Island",
+        "Logo"
+      ],
+      "correctAnswer": "Logo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Record labels",
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song closes the original UK edition of The Tourists' self-titled album?",
+      "answers": [
+        "Save Me",
+        "Can't Stop Laughing",
+        "Just Like You",
+        "Deadly Kiss"
+      ],
+      "correctAnswer": "Just Like You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Album tracks",
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Albums Chart peak of The Tourists' self-titled debut?",
+      "answers": [
+        "4",
+        "72",
+        "23",
+        "75"
+      ],
+      "correctAnswer": "72",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the title of The Tourists' second studio album?",
+      "answers": [
+        "Reality Effect",
+        "Luminous Basement",
+        "Should Have Been Greatest Hits",
+        "In the Garden"
+      ],
+      "correctAnswer": "Reality Effect",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Albums",
+        "Source: https://eurythmics-ultimate.com/discography/reality-effect-album-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Albums Chart peak of Reality Effect?",
+      "answers": [
+        "4",
+        "72",
+        "75",
+        "23"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which label issued the original UK edition of Luminous Basement?",
+      "answers": [
+        "Stiff",
+        "Virgin",
+        "RCA",
+        "Logo"
+      ],
+      "correctAnswer": "RCA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the UK Albums Chart peak of Luminous Basement?",
+      "answers": [
+        "40",
+        "75",
+        "23",
+        "72"
+      ],
+      "correctAnswer": "75",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which producer worked alongside Dave Stewart on Luminous Basement?",
+      "answers": [
+        "Tom Allom",
+        "Conny Plank",
+        "Martin Rushent",
+        "Bill Price"
+      ],
+      "correctAnswer": "Tom Allom",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "On which Caribbean island was Luminous Basement recorded?",
+      "answers": [
+        "Jamaica",
+        "Barbados",
+        "Saint Lucia",
+        "Montserrat"
+      ],
+      "correctAnswer": "Montserrat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Recording",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song opens Luminous Basement?",
+      "answers": [
+        "Talk to Me",
+        "Angels and Demons",
+        "Walls and Foundations",
+        "Week Days"
+      ],
+      "correctAnswer": "Walls and Foundations",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who wrote One Step Nearer the Edge on Luminous Basement?",
+      "answers": [
+        "Dave Stewart",
+        "Annie Lennox",
+        "Peet Coombes",
+        "Jim Toomey"
+      ],
+      "correctAnswer": "Annie Lennox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who wrote Let's Take a Walk on Luminous Basement?",
+      "answers": [
+        "Dave Stewart",
+        "Annie Lennox",
+        "Jim Toomey",
+        "Eddie Chin"
+      ],
+      "correctAnswer": "Dave Stewart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the A-side of the bonus single included with the original UK Luminous Basement LP?",
+      "answers": [
+        "Borderline",
+        "Strange Sky",
+        "Circular Fever",
+        "From the Middle Room"
+      ],
+      "correctAnswer": "From the Middle Room",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track backed that Luminous Basement bonus single?",
+      "answers": [
+        "Wrecked",
+        "The Golden Lamp",
+        "Into the Future",
+        "Summers Night"
+      ],
+      "correctAnswer": "Into the Future",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Rarities",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song was the B-side of the original UK 7-inch Blind Among the Flowers?",
+      "answers": [
+        "Strange Sky",
+        "He Who Laughs Last",
+        "Circular Fever",
+        "Summers Night"
+      ],
+      "correctAnswer": "He Who Laughs Last",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track backed The Loneliest Man in the World on its UK single?",
+      "answers": [
+        "Don't Get Left Behind",
+        "He Who Laughs Last",
+        "Strange Sky",
+        "Circular Fever"
+      ],
+      "correctAnswer": "Don't Get Left Behind",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song appeared on the reverse of The Tourists' original UK I Only Want to Be with You single?",
+      "answers": [
+        "Strange Sky",
+        "Circular Fever",
+        "Into the Future",
+        "Summers Night"
+      ],
+      "correctAnswer": "Summers Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the B-side of the standard UK 7-inch So Good to Be Back Home Again?",
+      "answers": [
+        "Strange Sky",
+        "Don't Get Left Behind",
+        "Circular Fever",
+        "Summers Night"
+      ],
+      "correctAnswer": "Circular Fever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song backed Don't Say I Told You So on the original UK single?",
+      "answers": [
+        "Into the Future",
+        "Strange Sky",
+        "Circular Fever",
+        "Summers Night"
+      ],
+      "correctAnswer": "Strange Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which band did The Tourists support on the 1979 Manifesto tour?",
+      "answers": [
+        "Roxy Music",
+        "Blondie",
+        "The Police",
+        "The Jam"
+      ],
+      "correctAnswer": "Roxy Music",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the name of the band formed by Peet Coombes and Eddie Chin after The Tourists split?",
+      "answers": [
+        "The Catch",
+        "The Passions",
+        "The Professionals",
+        "Acid Drops"
+      ],
+      "correctAnswer": "Acid Drops",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the title of The Tourists' 1984 retrospective compilation?",
+      "answers": [
+        "Luminous Basement",
+        "Ultimate Collection",
+        "Should Have Been Greatest Hits",
+        "Reality Effect"
+      ],
+      "correctAnswer": "Should Have Been Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1984",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the title of Jim Toomey's 2018 book about his time with The Tourists?",
+      "answers": [
+        "Life on the Road",
+        "We Were Tourists",
+        "Sweet Dreams",
+        "The Reality Effect"
+      ],
+      "correctAnswer": "We Were Tourists",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "2018",
+        "Books",
+        "Source: https://www.austinmacauley.com/news/ultimate-eurythmics-interviews-jim-toomey-we-were-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who wrote the foreword to Jim Toomey's memoir We Were Tourists?",
+      "answers": [
+        "Dave Stewart",
+        "Annie Lennox",
+        "Eddie Chin",
+        "Conny Plank"
+      ],
+      "correctAnswer": "Dave Stewart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "2018",
+        "Books",
+        "Source: https://eurythmics-ultimate.com/2018/02/we-were-tourists-jim-toomeys-upcoming-autobiography-will-be-released-on-monday-5th-march/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Complete The Tourists' song title: Useless Duration of ___",
+      "answers": [
+        "Love",
+        "Life",
+        "Dreams",
+        "Time"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Missing word",
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Complete The Tourists' song title: Another English ___",
+      "answers": [
+        "Summer",
+        "Town",
+        "Day",
+        "Night"
+      ],
+      "correctAnswer": "Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Missing word",
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Complete The Tourists' song title: Deadly ___",
+      "answers": [
+        "Love",
+        "Kiss",
+        "Night",
+        "Dream"
+      ],
+      "correctAnswer": "Kiss",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Missing word",
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Complete The Tourists' song title: Round Round ___",
+      "answers": [
+        "Blues",
+        "Town",
+        "World",
+        "Again"
+      ],
+      "correctAnswer": "Blues",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Missing word",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictures": {
+    "status": "Artwork and photograph candidates only; no licence or binary acquired",
+    "albumCovers": [
+      {
+        "title": "The Tourists",
+        "source": "https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/",
+        "question": "Which studio album by The Tourists is shown on this cover?",
+        "answers": [
+          "The Tourists",
+          "Reality Effect",
+          "Luminous Basement",
+          "In the Garden"
+        ],
+        "correctAnswer": "The Tourists",
+        "mask": "Obtain artwork rights and mask artist and title before use."
+      },
+      {
+        "title": "Reality Effect",
+        "source": "https://eurythmics-ultimate.com/discography/reality-effect-album-the-tourists/",
+        "question": "Which studio album by The Tourists is shown on this cover?",
+        "answers": [
+          "The Tourists",
+          "Reality Effect",
+          "Luminous Basement",
+          "In the Garden"
+        ],
+        "correctAnswer": "Reality Effect",
+        "mask": "Obtain artwork rights and mask artist and title before use."
+      },
+      {
+        "title": "Luminous Basement",
+        "source": "https://eurythmics-ultimate.com/records/7786-the-tourists-luminous-basement-the-uk-lp-rcalp-5001/",
+        "question": "Which studio album by The Tourists is shown on this cover?",
+        "answers": [
+          "The Tourists",
+          "Reality Effect",
+          "Luminous Basement",
+          "In the Garden"
+        ],
+        "correctAnswer": "Luminous Basement",
+        "mask": "Obtain artwork rights and mask artist and title before use."
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://www.gettyimages.co.uk/detail/news-photo/the-tourists-british-pop-group-pose-for-a-group-portrait-in-news-photo/123259998?slot=45",
+        "caption": "Group portrait, Kensington Gardens, April 1979",
+        "notes": "Getty licensing needed."
+      },
+      {
+        "source": "https://www.gettyimages.co.uk/detail/news-photo/the-tourists-featuring-lead-singer-annie-lennox-and-dave-news-photo/2171036222",
+        "credit": "Vic Crawshaw/Mirrorpix",
+        "caption": "Heathrow Airport, 2 April 1980",
+        "notes": "Getty licensing needed; possible contextual tour question after confirming rights."
+      }
+    ]
+  },
+  "checks": {
+    "pack": "798 absent on all three repository branches",
+    "index": "no direct artist question in seven original index CSVs; Dusty Springfield cross-reference",
+    "internal": "45 distinct stems, 4 distinct options, one correct answer each; all five UK singles and three UK albums charted covered",
+    "bankWide": "pending current bank and full fact-level cross-check"
+  },
+  "outstanding": [
+    "Reality Effect track listing UK and US variants, additional credits and overseas charts, additional tour/award checks; check current bank and final IDs; secure photo and artwork licences and download assets; no lyric excerpts included."
+  ]
+}
