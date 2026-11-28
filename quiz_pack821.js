@@ -2768,8 +2768,8 @@ const questions = [
       "Eurovision",
       "1973",
       "Ring Ring",
-      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/",
-      "eurovision"
+      "eurovision",
+      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
     ],
     "dailyEligible": true
   },
@@ -7529,7 +7529,8 @@ const questions = [
       "2026",
       "valentines",
       "Singles",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/story/",
+      "Source: https://shop.abbasite.com/products/lay-all-your-love-on-me-my-love-my-life-picture-disc-valentine-s-10-vinyl"
     ],
     "dailyEligible": true
   },
@@ -7913,7 +7914,7 @@ const questions = [
       "1978",
       "US charts",
       "Singles",
-      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      "Source: https://abbasite.com/story/"
     ],
     "dailyEligible": true
   },
@@ -8545,6 +8546,1340 @@ const questions = [
       "Voulez-Vous",
       "Missing word",
       "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14405",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which year did Benny Andersson and Björn Ulvaeus first meet?",
+    "answers": [
+      "1964",
+      "1968",
+      "1966",
+      "1970"
+    ],
+    "correctAnswer": "1966",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1966",
+      "Formation",
+      "Songwriters",
+      "Source: https://abbasite.com/today/abba-the-story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14406",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which Swedish city did the four future ABBA members open their cabaret show Festfolk?",
+    "answers": [
+      "Stockholm",
+      "Gothenburg",
+      "Malmö",
+      "Uppsala"
+    ],
+    "correctAnswer": "Gothenburg",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1970",
+      "Festfolk",
+      "Formation",
+      "Live performances",
+      "Source: https://abbasite.com/today/today-301/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14407",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which Stockholm suburb did the two ABBA couples live as neighbours in the early 1970s?",
+    "answers": [
+      "Vallentuna",
+      "Solna",
+      "Täby",
+      "Sundbyberg"
+    ],
+    "correctAnswer": "Vallentuna",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1970s",
+      "Formation",
+      "Sweden",
+      "Source: https://abbasite.com/today/today-52/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14408",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What was the Swedish working title of the song that became Ring Ring?",
+    "answers": [
+      "Felicidad",
+      "Kålsupare",
+      "Vårsang",
+      "Klocklåt"
+    ],
+    "correctAnswer": "Klocklåt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Ring Ring",
+      "Recording",
+      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14409",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which member sang his only solo lead vocal on an ABBA studio album on Suzy-Hang-Around?",
+    "answers": [
+      "Björn Ulvaeus",
+      "Agnetha Fältskog",
+      "Benny Andersson",
+      "Anni-Frid Lyngstad"
+    ],
+    "correctAnswer": "Benny Andersson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Waterloo",
+      "Vocals",
+      "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14410",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song competing to become ABBA's 1974 Eurovision entry originally had the title Who's Gonna Love You?",
+    "answers": [
+      "Honey, Honey",
+      "Hasta Mañana",
+      "Waterloo",
+      "Watch Out"
+    ],
+    "correctAnswer": "Hasta Mañana",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Waterloo",
+      "Recording",
+      "eurovision",
+      "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14411",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which country came second to ABBA at Eurovision in 1974 with Gigliola Cinquetti's Sì?",
+    "answers": [
+      "Italy",
+      "Spain",
+      "United Kingdom",
+      "Netherlands"
+    ],
+    "correctAnswer": "Italy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Waterloo",
+      "eurovision",
+      "Source: https://www.eurovision.com/eurovision-song-contest/brighton-1974/brighton-1974-final/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14412",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which European language other than English and Swedish was Ring Ring recorded in for a contemporary single release?",
+    "answers": [
+      "French",
+      "Italian",
+      "Dutch",
+      "German"
+    ],
+    "correctAnswer": "German",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Ring Ring",
+      "Foreign-language recordings",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14413",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who played guitar on the original Honey, Honey recording alongside Björn?",
+    "answers": [
+      "Lasse Wellander",
+      "George Terry",
+      "Janne Schaffer",
+      "Anders Glenmark"
+    ],
+    "correctAnswer": "Janne Schaffer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Honey, Honey",
+      "Guitar",
+      "Session musicians",
+      "Source: https://abbasite.com/articles/in-focus-honey-honey-a-blueprint-for-pop-excitement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14414",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was initially recorded in E major and sped up so its released recording was in F major?",
+    "answers": [
+      "Waterloo",
+      "Honey, Honey",
+      "SOS",
+      "Mamma Mia"
+    ],
+    "correctAnswer": "Honey, Honey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Waterloo",
+      "Recording",
+      "Source: https://abbasite.com/articles/in-focus-honey-honey-a-blueprint-for-pop-excitement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14415",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which hit returned ABBA to the UK Top Ten after their chart difficulties following Waterloo?",
+    "answers": [
+      "SOS",
+      "Honey, Honey",
+      "Ring Ring",
+      "So Long"
+    ],
+    "correctAnswer": "SOS",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "UK Singles Chart",
+      "Singles",
+      "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14416",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which country was Mamma Mia first issued as a single?",
+    "answers": [
+      "Sweden",
+      "United Kingdom",
+      "Germany",
+      "Australia"
+    ],
+    "correctAnswer": "Australia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Mamma Mia",
+      "Singles",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14417",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which singer took the lead on Knowing Me, Knowing You?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Björn Ulvaeus",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Vocals",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14418",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA album had its 50th anniversary in October 2026?",
+    "answers": [
+      "Waterloo",
+      "Arrival",
+      "ABBA – The Album",
+      "Voulez-Vous"
+    ],
+    "correctAnswer": "Arrival",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2026",
+      "1976",
+      "Arrival",
+      "Anniversary",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14419",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Swedish television special featured performances of eight songs from Arrival and was later included on its deluxe edition DVD?",
+    "answers": [
+      "ABBA-dabba-dooo!!",
+      "Dick Cavett Meets ABBA",
+      "ABBA in Japan",
+      "ABBA in Concert"
+    ],
+    "correctAnswer": "ABBA-dabba-dooo!!",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Television",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14420",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was considered for the lead single from ABBA – The Album before The Name of the Game was chosen?",
+    "answers": [
+      "Eagle",
+      "Move On",
+      "One Man, One Woman",
+      "Hole in Your Soul"
+    ],
+    "correctAnswer": "Hole in Your Soul",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1977",
+      "ABBA – The Album",
+      "Singles",
+      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14421",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "At which recording studio in Solna did ABBA record most of ABBA – The Album?",
+    "answers": [
+      "Metronome Studio",
+      "Glen Studio",
+      "Marcus Music Studio",
+      "Polar Music Studios"
+    ],
+    "correctAnswer": "Marcus Music Studio",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1977",
+      "ABBA – The Album",
+      "Recording",
+      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14422",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which American record label arranged for Benny and Björn to use a house in the Bahamas while writing songs for Voulez-Vous?",
+    "answers": [
+      "Motown",
+      "Atlantic Records",
+      "Capitol Records",
+      "Arista Records"
+    ],
+    "correctAnswer": "Atlantic Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Record labels",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14423",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "At which Miami studio did ABBA record the backing track of Voulez-Vous?",
+    "answers": [
+      "Criteria Studios",
+      "Electric Lady Studios",
+      "Sun Studio",
+      "Muscle Shoals Sound Studio"
+    ],
+    "correctAnswer": "Criteria Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Recording",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14424",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Stockholm nightclub supplied the setting for the photograph on the Voulez-Vous album cover?",
+    "answers": [
+      "Café Opera",
+      "Bern's",
+      "Nalen",
+      "Alexandra's"
+    ],
+    "correctAnswer": "Alexandra's",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Album artwork",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14425",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which school supplied the children's choir on ABBA's I Have a Dream?",
+    "answers": [
+      "Stockholm Music School",
+      "Adolf Fredrik's Music School",
+      "International School of Stockholm",
+      "Royal Swedish Academy of Music"
+    ],
+    "correctAnswer": "International School of Stockholm",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "I Have a Dream",
+      "Recording",
+      "Choirs",
+      "charity",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14426",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which hit evolved from the song initially called Kålsupare and later In the Arms of Rosalita?",
+    "answers": [
+      "I Have a Dream",
+      "Chiquitita",
+      "Fernando",
+      "Andante, Andante"
+    ],
+    "correctAnswer": "Chiquitita",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Recording",
+      "Source: https://abbasite.com/articles/the-chiquitita-story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14427",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was recorded in Spanish as Estoy Soñando?",
+    "answers": [
+      "I Have a Dream",
+      "The Winner Takes It All",
+      "Move On",
+      "Fernando"
+    ],
+    "correctAnswer": "I Have a Dream",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Spanish recordings",
+      "Singles",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14428",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What is the Spanish title of ABBA's Knowing Me, Knowing You?",
+    "answers": [
+      "Gracias por la música",
+      "No hay a quien culpar",
+      "Estoy soñando",
+      "Conociéndome, Conociéndote"
+    ],
+    "correctAnswer": "Conociéndome, Conociéndote",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Spanish recordings",
+      "Arrival",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14429",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What was the title of the follow-up compilation to ABBA Oro that first made the remaining five Spanish tracks available on CD?",
+    "answers": [
+      "Todo ABBA",
+      "ABBA Live",
+      "Más Oro",
+      "More ABBA Gold"
+    ],
+    "correctAnswer": "Más Oro",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1990s",
+      "Spanish recordings",
+      "Compilations",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14430",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song describes a person's conflicting sides of their personality?",
+    "answers": [
+      "The Piper",
+      "Me and I",
+      "Our Last Summer",
+      "The Way Old Friends Do"
+    ],
+    "correctAnswer": "Me and I",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14431",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Where had ABBA originally planned to take the circus-themed cover photograph for Super Trouper?",
+    "answers": [
+      "Piccadilly Circus",
+      "Trafalgar Square",
+      "Leicester Square",
+      "Covent Garden"
+    ],
+    "correctAnswer": "Piccadilly Circus",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Album artwork",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14432",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song tells of a fashionable woman who exhausts her husband with shopping and parties?",
+    "answers": [
+      "Money, Money, Money",
+      "The Visitors",
+      "One of Us",
+      "Head Over Heels"
+    ],
+    "correctAnswer": "Head Over Heels",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14433",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA track addresses Cold War fears of military destruction?",
+    "answers": [
+      "Cassandra",
+      "The Piper",
+      "Soldiers",
+      "The Day Before You Came"
+    ],
+    "correctAnswer": "Soldiers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14434",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who took the lead vocal on the title track of The Visitors?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson",
+      "Björn Ulvaeus"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Vocals",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14435",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA drummer played on Soldiers and the title track of The Visitors and returned for the 1982 sessions?",
+    "answers": [
+      "Per Lindvall",
+      "Ola Brunkert",
+      "Roger Palm",
+      "Åke Sundqvist"
+    ],
+    "correctAnswer": "Per Lindvall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "1982",
+      "The Visitors",
+      "Session musicians",
+      "Drums",
+      "Source: https://abbasite.com/people/per-lindvall/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14436",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which German television programme hosted the group's performances of The Day Before You Came, Cassandra and Under Attack in November 1982?",
+    "answers": [
+      "Musikladen",
+      "Disco",
+      "Wetten, dass..?",
+      "Show Express"
+    ],
+    "correctAnswer": "Show Express",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1982",
+      "Television",
+      "Live appearances",
+      "Source: https://abbasite.com/articles/abba-in-germany/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14437",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which pair directed the videos for The Day Before You Came and Under Attack?",
+    "answers": [
+      "Lasse Hallström and Rune Söderqvist",
+      "Benny Andersson and Björn Ulvaeus",
+      "Kjell Sundvall and Kjell-Åke Andersson",
+      "Bo Widerberg and Roy Andersson"
+    ],
+    "correctAnswer": "Kjell Sundvall and Kjell-Åke Andersson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1982",
+      "Music videos",
+      "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14438",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which compilation released in 1979 coincided with ABBA's autumn tour and the single Gimme! Gimme! Gimme!?",
+    "answers": [
+      "ABBA Gold",
+      "Greatest Hits Vol. 2",
+      "The Singles – The First Ten Years",
+      "More ABBA Gold"
+    ],
+    "correctAnswer": "Greatest Hits Vol. 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Compilations",
+      "Tours",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14439",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which two cities outside London did ABBA visit during their 1979 British tour?",
+    "answers": [
+      "Stafford and Glasgow",
+      "Manchester and Liverpool",
+      "Birmingham and Edinburgh",
+      "Leeds and Cardiff"
+    ],
+    "correctAnswer": "Stafford and Glasgow",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "UK tour",
+      "Live performances",
+      "Source: https://abbasite.com/articles/abba-in-great-britain/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14440",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which city did the touring interactive ABBAWORLD exhibition open in 2010?",
+    "answers": [
+      "Stockholm",
+      "Sydney",
+      "New York",
+      "London"
+    ],
+    "correctAnswer": "London",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2010",
+      "Exhibitions",
+      "ABBAWORLD",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14441",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which composer received the Ivor Novello Special International Award with Björn Ulvaeus in 2002?",
+    "answers": [
+      "Tim Rice",
+      "Stig Anderson",
+      "Benny Andersson",
+      "Andrew Lloyd Webber"
+    ],
+    "correctAnswer": "Benny Andersson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2002",
+      "Awards",
+      "Ivor Novello",
+      "Songwriting",
+      "Source: https://www.theguardian.com/world/2002/may/24/arts.artsnews"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14442",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who conceived and produced the stage musical Mamma Mia! based on ABBA's music?",
+    "answers": [
+      "Catherine Johnson",
+      "Judy Craymer",
+      "Phyllida Lloyd",
+      "Cameron Mackintosh"
+    ],
+    "correctAnswer": "Judy Craymer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1999",
+      "Mamma Mia!",
+      "musicals",
+      "Source: https://abbasite.com/articles/mamma-mia-the-movie-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14443",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who wrote the book of the stage musical Mamma Mia! using ABBA's songs?",
+    "answers": [
+      "Catherine Johnson",
+      "Judy Craymer",
+      "Phyllida Lloyd",
+      "Tim Rice"
+    ],
+    "correctAnswer": "Catherine Johnson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1999",
+      "Mamma Mia!",
+      "musicals",
+      "Source: https://abbasite.com/articles/mamma-mia-the-movie-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14444",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA release became their tenth UK number-one album?",
+    "answers": [
+      "ABBA Gold",
+      "More ABBA Gold",
+      "Live at Wembley Arena",
+      "Voyage"
+    ],
+    "correctAnswer": "Voyage",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "UK Albums Chart",
+      "Source: https://www.officialcharts.com/chart-news/abba-soar-to-tenth-number-1-on-the-official-albums-chart-with-voyage-we-are-absolutely-over-the-moon__34427/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14445",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song on Voyage incorporated a recording begun in 1978?",
+    "answers": [
+      "Don't Shut Me Down",
+      "Bumble Bee",
+      "Just a Notion",
+      "No Doubt About It"
+    ],
+    "correctAnswer": "Just a Notion",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1978",
+      "2021",
+      "Voyage",
+      "Recording",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14446",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who is credited as producer of ABBA's album Voyage?",
+    "answers": [
+      "Björn Ulvaeus",
+      "Benny Andersson",
+      "Michael B. Tretow",
+      "Bernard Löhr"
+    ],
+    "correctAnswer": "Benny Andersson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "Production",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14447",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which sound engineer mixed Voyage with Benny Andersson?",
+    "answers": [
+      "Bernard Löhr",
+      "Michael B. Tretow",
+      "Björn Engelmann",
+      "Miles Showell"
+    ],
+    "correctAnswer": "Bernard Löhr",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "Recording",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14448",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which orchestra performed on the album Voyage under Göran Arnberg?",
+    "answers": [
+      "London Symphony Orchestra",
+      "Royal Stockholm Philharmonic Orchestra",
+      "Gothenburg Symphony Orchestra",
+      "Stockholm Concert Orchestra"
+    ],
+    "correctAnswer": "Stockholm Concert Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "Orchestration",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14449",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which original ABBA session drummer played drums and percussion on Voyage?",
+    "answers": [
+      "Ola Brunkert",
+      "Roger Palm",
+      "Per Lindvall",
+      "Åke Sundqvist"
+    ],
+    "correctAnswer": "Per Lindvall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "Session musicians",
+      "Drums",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14450",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which company created the digital ABBA images credited on the Voyage album?",
+    "answers": [
+      "Weta Digital",
+      "Industrial Light & Magic",
+      "Framestore",
+      "Pixar"
+    ],
+    "correctAnswer": "Industrial Light & Magic",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Voyage",
+      "Digital production",
+      "Source: https://abbaomnibus.com/discs/voyage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14451",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What achievement earned ABBA a BRIT Billion award in 2023?",
+    "answers": [
+      "One billion career UK music streams",
+      "One billion worldwide album sales",
+      "One billion YouTube views in a year",
+      "One billion UK vinyl sales"
+    ],
+    "correctAnswer": "One billion career UK music streams",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2023",
+      "Awards",
+      "Streaming",
+      "BRIT Billion",
+      "Source: https://www.brits.co.uk/news/2023/first-recipients-of-the-brit-billion-award-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14452",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which four songs were added to the ABBA Voyage setlist for its third anniversary in 2025?",
+    "answers": [
+      "Waterloo, Fernando, SOS and Chiquitita",
+      "Eagle, Ring Ring, Honey, Honey and One of Us",
+      "The Visitors, Soldiers, Cassandra and Under Attack",
+      "The Name of the Game, Super Trouper, Money, Money, Money and Take a Chance on Me"
+    ],
+    "correctAnswer": "The Name of the Game, Super Trouper, Money, Money, Money and Take a Chance on Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2025",
+      "ABBA Voyage",
+      "Live performances",
+      "Source: https://www.officialcharts.com/chart-news/abba-voyage-setlist-full-list-of-songs-performed-at-abbas-hologram-show__36410/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14453",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song became the anthem of the 2025 French television series Star Academy?",
+    "answers": [
+      "Dancing Queen",
+      "Waterloo",
+      "Voulez-Vous",
+      "Mamma Mia"
+    ],
+    "correctAnswer": "Voulez-Vous",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2025",
+      "TV crossover",
+      "Star Academy",
+      "Source: https://abbasite.com/story/"
     ],
     "dailyEligible": true
   }
