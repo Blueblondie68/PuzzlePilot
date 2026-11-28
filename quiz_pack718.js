@@ -8331,15 +8331,15 @@ module.exports = [
     },
     {
         "id": "film_5472",
-        "question": "In Mission: Impossible – The Final Reckoning, who plays President Erika Sloane?",
+        "question": "Who was the production designer on Mission: Impossible – The Final Reckoning?",
         "answers": [
-            "Angela Bassett",
-            "Hannah Waddingham",
-            "Janet McTeer",
-            "Kristin Scott Thomas"
+            "Peter Wenham",
+            "Gary Freeman",
+            "Scott Chambliss",
+            "Jim Bissell"
         ],
-        "correctAnswer": "Angela Bassett",
-        "difficulty": "Medium",
+        "correctAnswer": "Gary Freeman",
+        "difficulty": "Hard",
         "dailyEligible": true,
         "topic": "Mission: Impossible – The Final Reckoning",
         "category": "Film",
@@ -8348,11 +8348,9 @@ module.exports = [
             "Film: Mission: Impossible – The Final Reckoning",
             "2025",
             "Action",
-            "Cast",
+            "Production",
             "Spy Films",
-            "Character: Erika Sloane",
-            "Actor: Angela Bassett",
-            "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+            "Source: https://www.rottentomatoes.com/m/mission_impossible_the_final_reckoning/cast-and-crew"
         ]
     },
     {
@@ -8377,6 +8375,270 @@ module.exports = [
             "Awards",
             "Spy Films",
             "Source: https://locationmanagers.org/winners-12th-annual-lmgi-awards/"
+        ]
+    },
+    {
+        "id": "film_5783",
+        "question": "In Mission: Impossible, which Czech studio was used for the Prague production?",
+        "answers": [
+            "Babelsberg Studio",
+            "Korda Studios",
+            "Barrandov Studios",
+            "Nu Boyana Film Studios"
+        ],
+        "correctAnswer": "Barrandov Studios",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible",
+            "1996",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://filmcommission.gov.cz/en/film/mission-impossible/"
+        ]
+    },
+    {
+        "id": "film_5784",
+        "question": "In Mission: Impossible – Fallout, which military transport aircraft was used to film the HALO jump in Abu Dhabi?",
+        "answers": [
+            "C-130 Hercules",
+            "A400M Atlas",
+            "C-17 Globemaster III",
+            "C-5 Galaxy"
+        ],
+        "correctAnswer": "C-17 Globemaster III",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.twofour54.com/en/filmography/mission-impossible-fallout/"
+        ]
+    },
+    {
+        "id": "film_5785",
+        "question": "In Mission: Impossible – Dead Reckoning Part One, which Derbyshire village is next to the quarry used for the locomotive crash stunt?",
+        "answers": [
+            "Castleton",
+            "Stoney Middleton",
+            "Edale",
+            "Hathersage"
+        ],
+        "correctAnswer": "Stoney Middleton",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Dead Reckoning Part One",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Dead Reckoning Part One",
+            "2023",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.itv.com/news/calendar/2023-07-12/cruise-cant-wait-for-fans-to-see-stunt-filmed-in-uk-village"
+        ]
+    },
+    {
+        "id": "film_5786",
+        "question": "In Mission: Impossible III, which historic town in Zhejiang hosted filming for the canal scenes?",
+        "answers": [
+            "Xitang",
+            "Wuzhen",
+            "Nanxun",
+            "Shaoxing"
+        ],
+        "correctAnswer": "Xitang",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible III",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible III",
+            "2006",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.imdb.com/title/tt0317919/locations/?item=lc0213535"
+        ]
+    },
+    {
+        "id": "film_5787",
+        "question": "In Mission: Impossible – Ghost Protocol, which Canadian city doubled for Mumbai in the street chase leading to the automated car park?",
+        "answers": [
+            "Toronto",
+            "Montréal",
+            "Calgary",
+            "Vancouver"
+        ],
+        "correctAnswer": "Vancouver",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Ghost Protocol",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Ghost Protocol",
+            "2011",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://movie-locations.com/movies/m/Mission-Impossible-Ghost-Protocol.php"
+        ]
+    },
+    {
+        "id": "film_5788",
+        "question": "In Mission: Impossible – Rogue Nation, which large-format digital camera system was used to capture the underwater sequence?",
+        "answers": [
+            "Sony Venice",
+            "RED Monstro",
+            "Panavision DXL2",
+            "ARRI Alexa 65"
+        ],
+        "correctAnswer": "ARRI Alexa 65",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://mande.net/btl/crafts/visual-fx/mission-impossible-rogue-nation-taps-alexa-65-for-underwater-scenes"
+        ]
+    },
+    {
+        "id": "film_5789",
+        "question": "In Mission: Impossible – Ghost Protocol, which visual effects company worked on both the Burj Khalifa climb and the Dubai sandstorm chase?",
+        "answers": [
+            "Wētā FX",
+            "Framestore",
+            "Industrial Light & Magic",
+            "Digital Domain"
+        ],
+        "correctAnswer": "Industrial Light & Magic",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Ghost Protocol",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Ghost Protocol",
+            "2011",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.ilm.com/vfx/mission-impossible-ghost-protocol/"
+        ]
+    },
+    {
+        "id": "film_5790",
+        "question": "In Mission: Impossible – Rogue Nation, outside which London landmark was Ethan's encounter with Solomon Lane's henchmen filmed?",
+        "answers": [
+            "Hampton Court Palace",
+            "The Tower of London",
+            "Kensington Palace",
+            "Somerset House"
+        ],
+        "correctAnswer": "The Tower of London",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://filmlondon.org.uk/latest/the-making-of-mission-impossible-shot-in-london"
+        ]
+    },
+    {
+        "id": "film_5791",
+        "question": "In Mission: Impossible – Fallout, which London cathedral did Tom Cruise scale for the film?",
+        "answers": [
+            "St Paul's Cathedral",
+            "Westminster Cathedral",
+            "Southwark Cathedral",
+            "Westminster Abbey"
+        ],
+        "correctAnswer": "St Paul's Cathedral",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://filmlondon.org.uk/resource/st-pauls-cathedral"
+        ]
+    },
+    {
+        "id": "film_5792",
+        "question": "In Mission: Impossible – Dead Reckoning Part One, which Norwegian mountain was used for the motorcycle cliff jump?",
+        "answers": [
+            "Helsetkopen",
+            "Galdhøpiggen",
+            "Gaustatoppen",
+            "Store Skagastølstind"
+        ],
+        "correctAnswer": "Helsetkopen",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Dead Reckoning Part One",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Dead Reckoning Part One",
+            "2023",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.visitnorway.com/places-to-go/discover-norway-through-10-films/"
+        ]
+    },
+    {
+        "id": "film_5793",
+        "question": "In Mission: Impossible – The Final Reckoning, how many burning-parachute jumps did Tom Cruise complete during filming, setting a Guinness World Records title?",
+        "answers": [
+            "8",
+            "12",
+            "20",
+            "16"
+        ],
+        "correctAnswer": "16",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Production",
+            "Spy Films",
+            "Source: https://www.guinnessworldrecords.com/world-records/777568-most-burning-parachute-jumps-by-an-individual"
         ]
     }
 ];
