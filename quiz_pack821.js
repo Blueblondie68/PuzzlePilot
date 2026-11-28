@@ -7613,6 +7613,119 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/8604/abba/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_14371",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song is sampled in Madonna's 2005 single Hung Up?",
+    "answers": [
+      "Voulez-Vous",
+      "Lay All Your Love on Me",
+      "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "Summer Night City"
+    ],
+    "correctAnswer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "2005",
+      "Madonna",
+      "Sampling",
+      "Dance music",
+      "Source: https://abbasite.com/articles/abba-gold-at-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14372",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "For how many consecutive weeks did Fernando top the Australian singles chart?",
+    "answers": [
+      "6",
+      "8",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Fernando",
+      "Australian charts",
+      "Singles",
+      "Source: https://abbasite.com/articles/abba-gold-at-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14373",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What piece of stage equipment gave ABBA's seventh studio album its title, Super Trouper?",
+    "answers": [
+      "A follow spotlight",
+      "A revolving stage",
+      "A smoke machine",
+      "A mixing desk"
+    ],
+    "correctAnswer": "A follow spotlight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Album titles",
+      "Stage equipment",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14374",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA tribute EP spent five weeks at number one on the UK Singles Chart in 1992?",
+    "answers": [
+      "The Innocents",
+      "Abba-esque",
+      "Crackers International",
+      "The Two Ring Circus"
+    ],
+    "correctAnswer": "Abba-esque",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1992",
+      "Erasure",
+      "Cover versions",
+      "UK Singles Chart",
+      "Source: https://www.officialcharts.com/songs/erasure-abba-esque-ep/"
+    ],
+    "dailyEligible": true
   }
 ];
 const ids = new Set();
