@@ -3400,31 +3400,6 @@
     {
       "category": "Music",
       "topic": "Carpenters",
-      "question": "Which film supplied the title of Carpenters' recording 'Bless the Beasts and Children'?",
-      "answers": [
-        "Bless the Beasts and Children",
-        "Love Story",
-        "The Way We Were",
-        "The Muppet Movie"
-      ],
-      "correctAnswer": "Bless the Beasts and Children",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Carpenters",
-        "Artist: Carpenters",
-        "American music",
-        "Pop",
-        "Duos",
-        "1971",
-        "Film crossover",
-        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Carpenters",
       "question": "Which US single was backed by 'Crystal Lullaby'?",
       "answers": [
         "Superstar",
@@ -3969,6 +3944,385 @@
         "2026",
         "Solo reissues",
         "Source: https://www.universal-music.co.jp/carpenters/news/2026-10-28/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters song gave them their second Billboard Hot 100 No. 1?",
+      "answers": [
+        "Superstar",
+        "Sing",
+        "Top of the World",
+        "Yesterday Once More"
+      ],
+      "correctAnswer": "Top of the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters single gave them their third Billboard Hot 100 No. 1?",
+      "answers": [
+        "Only Yesterday",
+        "Solitaire",
+        "Goodbye to Love",
+        "Please Mr. Postman"
+      ],
+      "correctAnswer": "Please Mr. Postman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the UK chart peak of Carpenters' 'Top of the World'?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the UK chart peak of Carpenters' 'Only Yesterday'?",
+      "answers": [
+        "18",
+        "7",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1975",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters single reached No. 9 in the UK in 1977?",
+      "answers": [
+        "I Need to Be in Love",
+        "All You Get from Love Is a Love Song",
+        "Calling Occupants of Interplanetary Craft",
+        "Sweet, Sweet Smile"
+      ],
+      "correctAnswer": "Calling Occupants of Interplanetary Craft",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1977",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "What was the Billboard Hot 100 peak of Carpenters' 'We've Only Just Begun'?",
+      "answers": [
+        "1",
+        "6",
+        "12",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1970",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/We%27ve_Only_Just_Begun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters album reached UK No. 2 in 1973?",
+      "answers": [
+        "Now & Then",
+        "Horizon",
+        "A Kind of Hush",
+        "Close to You"
+      ],
+      "correctAnswer": "Now & Then",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1973",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters recording received a Record of the Year nomination at the 1971 Grammy Awards?",
+      "answers": [
+        "Goodbye to Love",
+        "(They Long to Be) Close to You",
+        "Superstar",
+        "Sing"
+      ],
+      "correctAnswer": "(They Long to Be) Close to You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Award nominations",
+        "Source: https://www.grammy.com/artists/carpenters/8349/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which TV special featured Carpenters' performance of 'Little Girl Blue', subsequently released on Lovelines?",
+      "answers": [
+        "Christmas Portrait",
+        "Carpenters at Christmas",
+        "Space Encounters",
+        "Music, Music, Music"
+      ],
+      "correctAnswer": "Space Encounters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1978",
+        "TV crossover",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which song by Carpenters provided the theme for a 1971 film and later appeared on A Song for You?",
+      "answers": [
+        "For All We Know",
+        "The Rainbow Connection",
+        "Sing",
+        "Bless the Beasts and Children"
+      ],
+      "correctAnswer": "Bless the Beasts and Children",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1971",
+        "Film crossover",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters song was originally written for The Muppet Movie and appears on As Time Goes By?",
+      "answers": [
+        "The Rainbow Connection",
+        "Sing",
+        "One Fine Day",
+        "Help!"
+      ],
+      "correctAnswer": "The Rainbow Connection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "2001",
+        "Film crossover",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters Christmas album contains their recording of 'Ave Maria'?",
+      "answers": [
+        "Lovelines",
+        "Christmas Portrait",
+        "An Old-Fashioned Christmas",
+        "Voice of the Heart"
+      ],
+      "correctAnswer": "Christmas Portrait",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1978",
+        "Christmas albums",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Which Carpenters Christmas album contains their version of '(There's No Place Like) Home for the Holidays'?",
+      "answers": [
+        "Now & Then",
+        "Made in America",
+        "An Old-Fashioned Christmas",
+        "Christmas Portrait"
+      ],
+      "correctAnswer": "An Old-Fashioned Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1984",
+        "Christmas albums",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the Carpenters single title: 'Those Good Old ...'.",
+      "answers": [
+        "Days",
+        "Friends",
+        "Times",
+        "Dreams"
+      ],
+      "correctAnswer": "Dreams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1981",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the Carpenters title: 'Make Believe It's Your First ...'.",
+      "answers": [
+        "Time",
+        "Love",
+        "Dance",
+        "Day"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "Duos",
+        "1983",
+        "Missing words",
+        "Missing titles",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
       ],
       "dailyEligible": true
     }
