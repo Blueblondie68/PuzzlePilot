@@ -4817,6 +4817,131 @@
         "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which category did Cilla Black win in the NME readers' polls for 1971 and 1972?",
+      "answers": [
+        "British Female Singer",
+        "World Female Singer",
+        "British Vocal Group",
+        "British New Disc Singer"
+      ],
+      "correctAnswer": "British Female Singer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "NME Awards",
+        "1971–1972",
+        "Source: https://www.nme.com/nme-awards/awards-history/1972-606209"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which music newspaper's 1972 readers' poll voted Cilla Black the top female singer in Britain?",
+      "answers": [
+        "Record Mirror",
+        "Sounds",
+        "Melody Maker",
+        "Disc and Music Echo"
+      ],
+      "correctAnswer": "Disc and Music Echo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "Disc Music Poll",
+        "1972",
+        "Source: https://www.worldradiohistory.com/UK/Disc/1972/Disc-1972-02-12-S-OCR.pdf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Liverpool university awarded Cilla Black an honorary fellowship in 2000?",
+      "answers": [
+        "Liverpool Hope University",
+        "Edge Hill University",
+        "Liverpool John Moores University",
+        "University of Liverpool"
+      ],
+      "correctAnswer": "Liverpool John Moores University",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "Honours",
+        "2000",
+        "Source: https://www.ljmu.ac.uk/about-us/news/articles/2015/8/3/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which personal presenting award did Cilla Black win at the 1996 British Comedy Awards?",
+      "answers": [
+        "Best TV Comedy Personality",
+        "Best ITV Entertainment Presenter",
+        "Best BBC1 Entertainment Presenter",
+        "Best Female Comedy Performer"
+      ],
+      "correctAnswer": "Best ITV Entertainment Presenter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "British Comedy Awards",
+        "1996",
+        "Source: https://www.britishcomedyawards.com/past-winners/1996.aspx"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which special honour did Cilla Black receive at the 1996 British Comedy Awards?",
+      "answers": [
+        "Lifetime Achievement for Entertainment",
+        "Lifetime Achievement for Comedy",
+        "Best Comedy Film",
+        "Writers' Guild Award"
+      ],
+      "correctAnswer": "Lifetime Achievement for Entertainment",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "British Comedy Awards",
+        "1996",
+        "Source: https://www.britishcomedyawards.com/past-winners/1996.aspx"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -4836,7 +4961,7 @@
         "answer": "Cilla Black"
       }
     ],
-    "internalQuestionCount": 187,
+    "internalQuestionCount": 192,
     "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
     "lastReview": "2026-11-28",
     "notes": "171 pre-edit draft entries checked against all 81,965 questions in uploaded snapshot; 0 exact normalized wording hits. Final edits and additions require final check. Source corrections and expanded coverage recorded.",
@@ -4845,6 +4970,23 @@
       "added": 23,
       "sourceCheck": "Titles checked against UK single catalogue and official hits compilation. Lyrics-only questions require verified public-domain text or permission for intended app use; none added here.",
       "status": "Staged, pending full-bank comparison and final audit."
+    },
+    "awardReview": {
+      "date": "2026-11-28",
+      "added": 5,
+      "existingConfirmed": [
+        "1997 OBE confirmed by Liverpool John Moores University; 2014 BAFTA Special Award confirmed by BAFTA."
+      ],
+      "crossSubject": "Blind Date won BAFTA's Lew Grade Award in 1995, confirmed by official 1995 results. Cilla's website says 1997, which is incorrect. Check existing Blind Date TV pack before adding; do not duplicate programme award.",
+      "sources": [
+        "https://www.bafta.org/awards/television/?award-year=1995",
+        "https://www.bafta.org/stories/cilla-black-bafta-special-award-in-2014/",
+        "https://www.ljmu.ac.uk/about-us/news/articles/2015/8/3/cilla-black",
+        "https://www.britishcomedyawards.com/past-winners/1996.aspx",
+        "https://www.nme.com/nme-awards/awards-history/1971-606211",
+        "https://www.nme.com/nme-awards/awards-history/1972-606209"
+      ],
+      "remaining": "Current bank-wide cross-subject duplication and further catalogue/awards verification not complete."
     }
   }
 }
