@@ -2661,6 +2661,409 @@
         "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which act performed 'When the Kissing Stops' in the 1983 UK Eurovision selection before Brotherhood of Man released their version?",
+      "answers": [
+        "Prima Donna",
+        "Rubic",
+        "Sweet Dreams",
+        "Co-Co"
+      ],
+      "correctAnswer": "Rubic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1983",
+        "Eurovision",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which singer returned to Brotherhood of Man in place of Barry Upton when they reformed in the 1980s?",
+      "answers": [
+        "Tony Burrows",
+        "John Goodison",
+        "Lee Sheriden",
+        "Roger Greenaway"
+      ],
+      "correctAnswer": "Lee Sheriden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1986",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which Brotherhood of Man single was cancelled in 1972 when David Cassidy released a song of the same title?",
+      "answers": [
+        "Lady",
+        "This Boy",
+        "Follow Me",
+        "Rock Me Baby"
+      ],
+      "correctAnswer": "Rock Me Baby",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1972",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which early Brotherhood of Man compilation included previously unreleased recordings and appeared on Decca in 1973?",
+      "answers": [
+        "The World of the Brotherhood of Man",
+        "Twenty Greatest",
+        "Gold",
+        "United We Stand"
+      ],
+      "correctAnswer": "The World of the Brotherhood of Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1973",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which Brotherhood of Man member co-wrote the song 'Let's Love Together'?",
+      "answers": [
+        "Barry Upton",
+        "Sandra Stevens",
+        "Nicky Stevens",
+        "Tony Burrows"
+      ],
+      "correctAnswer": "Sandra Stevens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1976",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which Brotherhood of Man song was released in Spanish as 'Tus Besos Son Para Mi'?",
+      "answers": [
+        "Figaro",
+        "United We Stand",
+        "Save Your Kisses for Me",
+        "Angelo"
+      ],
+      "correctAnswer": "Save Your Kisses for Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1991",
+        "International releases",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which Brotherhood of Man recording received a UK platinum certification among their three original chart-topping singles?",
+      "answers": [
+        "Angelo",
+        "Figaro",
+        "Oh Boy",
+        "Save Your Kisses for Me"
+      ],
+      "correctAnswer": "Save Your Kisses for Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1976",
+        "Certification",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Happy Ever After'?",
+      "answers": [
+        "We Can Make It",
+        "Maybe the Morning",
+        "Love's Bound to Get Ya",
+        "How Can You Love"
+      ],
+      "correctAnswer": "We Can Make It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1973",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Our World of Love'?",
+      "answers": [
+        "Closer Closer",
+        "Maybe the Morning",
+        "Love's Bound to Get Ya",
+        "How Can You Love"
+      ],
+      "correctAnswer": "Maybe the Morning",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1973",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'When Love Catches Up on You'?",
+      "answers": [
+        "Closer Closer",
+        "Better to Have Loved",
+        "Love's Bound to Get Ya",
+        "How Can You Love"
+      ],
+      "correctAnswer": "Love's Bound to Get Ya",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1974",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Lady'?",
+      "answers": [
+        "Closer Closer",
+        "Better to Have Loved",
+        "For You",
+        "How Can You Love"
+      ],
+      "correctAnswer": "How Can You Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1974",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Oh Boy (The Mood I'm In)'?",
+      "answers": [
+        "Closer Closer",
+        "Better to Have Loved",
+        "For You",
+        "Hi Ho (Together We Go)"
+      ],
+      "correctAnswer": "Closer Closer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1977",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Goodbye Goodbye'?",
+      "answers": [
+        "Catch Me Catch Me if You Can",
+        "Better to Have Loved",
+        "For You",
+        "Hi Ho (Together We Go)"
+      ],
+      "correctAnswer": "Better to Have Loved",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1979",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Papa Louis'?",
+      "answers": [
+        "Catch Me Catch Me if You Can",
+        "We Can Make It",
+        "For You",
+        "Hi Ho (Together We Go)"
+      ],
+      "correctAnswer": "For You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1979",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Taxi'?",
+      "answers": [
+        "Catch Me Catch Me if You Can",
+        "We Can Make It",
+        "Maybe the Morning",
+        "Hi Ho (Together We Go)"
+      ],
+      "correctAnswer": "Hi Ho (Together We Go)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1979",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Which song was on the B-side of Brotherhood of Man's UK single 'Will You Love Me Tomorrow'?",
+      "answers": [
+        "Catch Me Catch Me if You Can",
+        "We Can Make It",
+        "Maybe the Morning",
+        "Love's Bound to Get Ya"
+      ],
+      "correctAnswer": "Catch Me Catch Me if You Can",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "British music",
+        "Pop",
+        "Groups",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "1980",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
+      ],
+      "dailyEligible": true
     }
   ],
   "originalPacks": [],
@@ -2692,6 +3095,233 @@
       "Early line-up",
       "Eurovision quartet",
       "Barry Upton era"
+    ],
+    "questions": [
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "United We Stand",
+        "answers": [
+          "United We Stand",
+          "We're the Brotherhood of Man",
+          "Good Things Happening",
+          "Love and Kisses from Brotherhood of Man"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "We're the Brotherhood of Man",
+        "answers": [
+          "We're the Brotherhood of Man",
+          "Good Things Happening",
+          "Love and Kisses from Brotherhood of Man",
+          "Oh Boy!"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Good Things Happening",
+        "answers": [
+          "Good Things Happening",
+          "Love and Kisses from Brotherhood of Man",
+          "Oh Boy!",
+          "Midnight Express"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Love and Kisses from Brotherhood of Man",
+        "answers": [
+          "Love and Kisses from Brotherhood of Man",
+          "Oh Boy!",
+          "Midnight Express",
+          "Images"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Oh Boy!",
+        "answers": [
+          "Oh Boy!",
+          "Midnight Express",
+          "Images",
+          "B for Brotherhood"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Midnight Express",
+        "answers": [
+          "Midnight Express",
+          "Images",
+          "B for Brotherhood",
+          "Higher Than High"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Images",
+        "answers": [
+          "Images",
+          "B for Brotherhood",
+          "Higher Than High",
+          "Singing a Song"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "B for Brotherhood",
+        "answers": [
+          "B for Brotherhood",
+          "Higher Than High",
+          "Singing a Song",
+          "Good Fortune"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Higher Than High",
+        "answers": [
+          "Higher Than High",
+          "Singing a Song",
+          "Good Fortune",
+          "Sing 20 Number One Hits"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Singing a Song",
+        "answers": [
+          "Singing a Song",
+          "Good Fortune",
+          "Sing 20 Number One Hits",
+          "20 Disco Greats"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Good Fortune",
+        "answers": [
+          "Good Fortune",
+          "Sing 20 Number One Hits",
+          "20 Disco Greats",
+          "20 Love Songs"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Sing 20 Number One Hits",
+        "answers": [
+          "Sing 20 Number One Hits",
+          "20 Disco Greats",
+          "20 Love Songs",
+          "Lightning Flash"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "20 Disco Greats",
+        "answers": [
+          "20 Disco Greats",
+          "20 Love Songs",
+          "Lightning Flash",
+          "The Butterfly Children"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "20 Love Songs",
+        "answers": [
+          "20 Love Songs",
+          "Lightning Flash",
+          "The Butterfly Children",
+          "Greenhouse"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Lightning Flash",
+        "answers": [
+          "Lightning Flash",
+          "The Butterfly Children",
+          "Greenhouse",
+          "The Seventies Story"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "The Butterfly Children",
+        "answers": [
+          "The Butterfly Children",
+          "Greenhouse",
+          "The Seventies Story",
+          "Twenty Greatest"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Greenhouse",
+        "answers": [
+          "Greenhouse",
+          "The Seventies Story",
+          "Twenty Greatest",
+          "Gold"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "The Seventies Story",
+        "answers": [
+          "The Seventies Story",
+          "Twenty Greatest",
+          "Gold",
+          "United We Stand"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Twenty Greatest",
+        "answers": [
+          "Twenty Greatest",
+          "Gold",
+          "United We Stand",
+          "We're the Brotherhood of Man"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      },
+      {
+        "question": "Which Brotherhood of Man album cover is shown?",
+        "correctAnswer": "Gold",
+        "answers": [
+          "Gold",
+          "United We Stand",
+          "We're the Brotherhood of Man",
+          "Good Things Happening"
+        ],
+        "status": "HOLD: actual artwork and rights unverified"
+      }
     ]
-  }
+  },
+  "remaining": [
+    "Picture sourcing and rights",
+    "Lyric permissions",
+    "Individual album tracks and solo catalogue not exhaustively verified"
+  ]
 }
