@@ -1,5 +1,5 @@
 {
-  "status": "STAGED – final bank comparison and catalogue completion pending",
+  "status": "STAGED – final duplicate check pending; pictures and lyrics separate",
   "originalMusicPacks": [
     30,
     105
@@ -2222,6 +2222,422 @@
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Liberty_X"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "What was the UK chart peak of Liberty X's debut single 'Thinking It Over'?",
+      "answers": [
+        "5",
+        "1",
+        "10",
+        "14"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2001",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/12147/liberty-x/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "What was the UK chart peak of Liberty X's 'Song 4 Lovers'?",
+      "answers": [
+        "27",
+        "5",
+        "2",
+        "13"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2005",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/12147/liberty-x/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "What was the UK chart peak of Liberty X's charity single 'A Night to Remember'?",
+      "answers": [
+        "12",
+        "20",
+        "6",
+        "1"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2005",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/12147/liberty-x/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which production duo worked on Liberty X's debut single 'Thinking It Over'?",
+      "answers": [
+        "Stock and Aitken",
+        "The Neptunes",
+        "The Chemical Brothers",
+        "The Wideboys"
+      ],
+      "correctAnswer": "The Wideboys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2001",
+        "Producers",
+        "Source: https://en.wikipedia.org/wiki/Thinking_It_Over_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which production team produced Liberty X's 'Just a Little'?",
+      "answers": [
+        "The BigPockets",
+        "The Wideboys",
+        "Stargate",
+        "Xenomania"
+      ],
+      "correctAnswer": "The BigPockets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2002",
+        "Producers",
+        "Source: https://en.wikipedia.org/wiki/Thinking_It_Over_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X album featured 'Wanting Me Tonight'?",
+      "answers": [
+        "The Big Reunion",
+        "Thinking It Over",
+        "Being Somebody",
+        "X"
+      ],
+      "correctAnswer": "Thinking It Over",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2002",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Thinking_It_Over_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X album featured 'The Poet'?",
+      "answers": [
+        "X",
+        "Super Hits",
+        "Being Somebody",
+        "Thinking It Over"
+      ],
+      "correctAnswer": "Being Somebody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2003",
+        "Album tracks",
+        "Source: https://www.rte.ie/entertainment/music-reviews/2003/1205/448993-libertyx/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which certification did Liberty X's album 'Being Somebody' receive in the UK?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "Diamond"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2003",
+        "Certification",
+        "Source: https://en.wikipedia.org/wiki/Being_Somebody"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which UK certification did Liberty X's debut album 'Thinking It Over' achieve by March 2003?",
+      "answers": [
+        "Triple platinum",
+        "Double platinum",
+        "Silver",
+        "Gold"
+      ],
+      "correctAnswer": "Double platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2003",
+        "Certification",
+        "Source: https://bestsellingalbums.org/album/26825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X album was reissued in a gold slipcase with a bonus disc of remixes and music videos?",
+      "answers": [
+        "X",
+        "Super Hits",
+        "Thinking It Over",
+        "Being Somebody"
+      ],
+      "correctAnswer": "Thinking It Over",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2002",
+        "Reissues",
+        "Source: https://en.wikipedia.org/wiki/Thinking_It_Over_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X member took on production duties for three tracks on the group's second album 'Being Somebody'?",
+      "answers": [
+        "Kevin Simm",
+        "Kelli Young",
+        "Jessica Taylor",
+        "Tony Lundon"
+      ],
+      "correctAnswer": "Tony Lundon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2003",
+        "Producers",
+        "Source: https://en.wikipedia.org/wiki/Being_Somebody"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which cover song featured on the 'Xtra' edition of Liberty X's album 'X' alongside 'A Night to Remember'?",
+      "answers": [
+        "Everybody Dance",
+        "Fresh",
+        "Celebration",
+        "Ain't Nobody"
+      ],
+      "correctAnswer": "Everybody Dance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2005",
+        "Reissues",
+        "Source: https://en.wikipedia.org/wiki/X_(Liberty_X_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X album opens with its title track, co-written by four members of the group and Johnny Douglas?",
+      "answers": [
+        "Super Hits",
+        "X",
+        "Being Somebody",
+        "Thinking It Over"
+      ],
+      "correctAnswer": "X",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2005",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/X_(Liberty_X_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X member finished third on Dancing on Ice in 2009?",
+      "answers": [
+        "Kelli Young",
+        "Tony Lundon",
+        "Jessica Taylor",
+        "Michelle Heaton"
+      ],
+      "correctAnswer": "Jessica Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2009",
+        "TV crossover",
+        "Source: https://en.wikipedia.org/wiki/Jessica_Taylor"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which Liberty X member was a contestant on Celebrity Big Brother in 2009?",
+      "answers": [
+        "Kelli Young",
+        "Jessica Taylor",
+        "Kevin Simm",
+        "Michelle Heaton"
+      ],
+      "correctAnswer": "Michelle Heaton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2009",
+        "TV crossover",
+        "Source: https://www.digitalspy.com/music/a780166/liberty-x-turn-15-take-a-look-at-what-the-popstars-runner-ups-did-next/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Liberty X",
+      "question": "Which former Wet Wet Wet lead singer did Liberty X's Kevin Simm succeed?",
+      "answers": [
+        "Marti Pellow",
+        "Tony Hadley",
+        "Mick Hucknall",
+        "Paul Young"
+      ],
+      "correctAnswer": "Marti Pellow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Liberty X",
+        "Artist: Liberty X",
+        "British music",
+        "Irish music",
+        "Pop",
+        "Groups",
+        "2018",
+        "Band members",
+        "Source: https://archive.news.stv.tv/entertainment/1431271-liberty-x-singer-replaces-marti-pellow-in-wet-wet-wet.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "picturePlan": {
@@ -2240,5 +2656,10 @@
       "X"
     ],
     "instructions": "Verify licences and captions, use actual masked album art only with appropriate rights, hold separately until upload works."
+  },
+  "verification": {
+    "initialDraftComparedAgainst": 81965,
+    "initialExactHits": 0,
+    "remaining": "Check latest additions against archive and Pack 823; picture licences, binary downloads and lyric permissions outstanding."
   }
 }
