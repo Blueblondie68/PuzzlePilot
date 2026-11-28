@@ -1578,7 +1578,8 @@
         "Solo artists",
         "1969",
         "Missing titles",
-        "Source: https://www.cillablack.com/album-category/studio-albums/"
+        "Source: https://www.cillablack.com/album-category/studio-albums/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -1603,7 +1604,8 @@
         "Solo artists",
         "1970",
         "Missing titles",
-        "Source: https://www.cillablack.com/album-category/studio-albums/"
+        "Source: https://www.cillablack.com/album-category/studio-albums/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -2258,7 +2260,8 @@
         "Solo artists",
         "1990",
         "Missing titles",
-        "Source: https://www.cillablack.com/album-category/studio-albums/"
+        "Source: https://www.cillablack.com/album-category/studio-albums/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3285,7 +3288,8 @@
         "Solo artists",
         "1969",
         "Missing titles",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3310,7 +3314,8 @@
         "Solo artists",
         "1965",
         "Missing titles",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3335,7 +3340,8 @@
         "Solo artists",
         "1966",
         "Missing titles",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3360,7 +3366,8 @@
         "Solo artists",
         "1967",
         "Missing titles",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3385,7 +3392,8 @@
         "Solo artists",
         "1969",
         "Missing titles",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/",
+        "Missing words"
       ],
       "dailyEligible": true
     },
@@ -3788,6 +3796,627 @@
         "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Love of the ...'.",
+      "answers": [
+        "Loved",
+        "Lost",
+        "Lonely",
+        "Living"
+      ],
+      "correctAnswer": "Loved",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Missing titles",
+        "Missing words",
+        "Love of the Loved",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Anyone Who Had a ...'.",
+      "answers": [
+        "Choice",
+        "Heart",
+        "Dream",
+        "Secret"
+      ],
+      "correctAnswer": "Heart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Missing titles",
+        "Missing words",
+        "Anyone Who Had a Heart",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'You're My ...'.",
+      "answers": [
+        "Dream",
+        "Destiny",
+        "World",
+        "Life"
+      ],
+      "correctAnswer": "World",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Missing titles",
+        "Missing words",
+        "You're My World",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'You've Lost That Lovin' ...'.",
+      "answers": [
+        "Touch",
+        "Smile",
+        "Look",
+        "Feelin'"
+      ],
+      "correctAnswer": "Feelin'",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Missing titles",
+        "Missing words",
+        "You've Lost That Lovin' Feelin'",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Love's Just a ... Heart'.",
+      "answers": [
+        "Broken",
+        "Lonely",
+        "Heavy",
+        "Restless"
+      ],
+      "correctAnswer": "Broken",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Missing titles",
+        "Missing words",
+        "Love's Just a Broken Heart",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Don't ... Me'.",
+      "answers": [
+        "Follow",
+        "Answer",
+        "Leave",
+        "Forget"
+      ],
+      "correctAnswer": "Answer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Missing titles",
+        "Missing words",
+        "Don't Answer Me",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Sing a ...'.",
+      "answers": [
+        "Love Song",
+        "Melody",
+        "Rainbow",
+        "Lullaby"
+      ],
+      "correctAnswer": "Rainbow",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Missing titles",
+        "Missing words",
+        "Sing a Rainbow",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Step ... Love'.",
+      "answers": [
+        "Into",
+        "Beyond",
+        "Towards",
+        "Inside"
+      ],
+      "correctAnswer": "Inside",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Missing titles",
+        "Missing words",
+        "Step Inside Love",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Where Is ...?'.",
+      "answers": [
+        "Tomorrow",
+        "Yesterday",
+        "Home",
+        "Heaven"
+      ],
+      "correctAnswer": "Tomorrow",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Missing titles",
+        "Missing words",
+        "Where Is Tomorrow?",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Work Is a Four Letter ...'.",
+      "answers": [
+        "Code",
+        "Word",
+        "Name",
+        "Sign"
+      ],
+      "correctAnswer": "Word",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Missing titles",
+        "Missing words",
+        "Work Is a Four Letter Word",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Liverpool ...'.",
+      "answers": [
+        "Sunset",
+        "Nights",
+        "Lullaby",
+        "Memories"
+      ],
+      "correctAnswer": "Lullaby",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Missing titles",
+        "Missing words",
+        "Liverpool Lullaby",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Child of ...'.",
+      "answers": [
+        "Love",
+        "Hope",
+        "Yours",
+        "Mine"
+      ],
+      "correctAnswer": "Mine",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1970",
+        "Missing titles",
+        "Missing words",
+        "Child of Mine",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Something Tells Me (Something's Gonna Happen ...)'.",
+      "answers": [
+        "Tonight",
+        "Tomorrow",
+        "Today",
+        "Again"
+      ],
+      "correctAnswer": "Tonight",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Missing titles",
+        "Missing words",
+        "Something Tells Me (Something's Gonna Happen Tonight)",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'The World I ... for You'.",
+      "answers": [
+        "Make",
+        "Wish",
+        "Dream",
+        "Want"
+      ],
+      "correctAnswer": "Wish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1972",
+        "Missing titles",
+        "Missing words",
+        "The World I Wish for You",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Baby We Can't Go ...'.",
+      "answers": [
+        "Home",
+        "On",
+        "Wrong",
+        "Back"
+      ],
+      "correctAnswer": "Wrong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Missing titles",
+        "Missing words",
+        "Baby We Can't Go Wrong",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'I'll Have to Say I Love You in a ...'.",
+      "answers": [
+        "Letter",
+        "Dream",
+        "Poem",
+        "Song"
+      ],
+      "correctAnswer": "Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Missing titles",
+        "Missing words",
+        "I'll Have to Say I Love You in a Song",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'He Was a ...'.",
+      "answers": [
+        "Writer",
+        "Singer",
+        "Dancer",
+        "Sailor"
+      ],
+      "correctAnswer": "Writer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Missing titles",
+        "Missing words",
+        "He Was a Writer",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'I'll Take a ...'.",
+      "answers": [
+        "Rumba",
+        "Tango",
+        "Waltz",
+        "Chance"
+      ],
+      "correctAnswer": "Tango",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1975",
+        "Missing titles",
+        "Missing words",
+        "I'll Take a Tango",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Little Things Mean a ...'.",
+      "answers": [
+        "World",
+        "Life",
+        "Lot",
+        "Thing"
+      ],
+      "correctAnswer": "Lot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Missing titles",
+        "Missing words",
+        "Little Things Mean a Lot",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Easy in Your ...'.",
+      "answers": [
+        "Arms",
+        "Presence",
+        "World",
+        "Company"
+      ],
+      "correctAnswer": "Company",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Missing titles",
+        "Missing words",
+        "Easy in Your Company",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Put Your Heart Where Your ... Is'.",
+      "answers": [
+        "Love",
+        "Home",
+        "Hope",
+        "Dream"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1985",
+        "Missing titles",
+        "Missing words",
+        "Put Your Heart Where Your Love Is",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Through the ...'.",
+      "answers": [
+        "Storm",
+        "Years",
+        "Night",
+        "Rain"
+      ],
+      "correctAnswer": "Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Missing titles",
+        "Missing words",
+        "Through the Years",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of this Cilla Black recording: 'Heart and ...'.",
+      "answers": [
+        "Hope",
+        "Dreams",
+        "Soul",
+        "Mind"
+      ],
+      "correctAnswer": "Soul",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Missing titles",
+        "Missing words",
+        "Heart and Soul",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -3807,9 +4436,15 @@
         "answer": "Cilla Black"
       }
     ],
-    "internalQuestionCount": 148,
+    "internalQuestionCount": 171,
     "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
     "lastReview": "2026-11-28",
-    "notes": "Legacy check in prior commit covered 132 questions; 16 new questions checked for internal exact duplicates only. Direct repository clone fails DNS, code search returns incomplete_results:true, batched per-file calls hit Code Mode call ceiling. No bank-wide verification claim. Official Charts and selected original recordings, UK singles, album-track and later releases cross-checked."
+    "notes": "Legacy check in prior commit covered 132 questions; 16 new questions checked for internal exact duplicates only. Direct repository clone fails DNS, code search returns incomplete_results:true, batched per-file calls hit Code Mode call ceiling. No bank-wide verification claim. Official Charts and selected original recordings, UK singles, album-track and later releases cross-checked. 23 new missing-title entries require final full-bank comparison.",
+    "missingWordRound": {
+      "count": 31,
+      "added": 23,
+      "sourceCheck": "Titles checked against UK single catalogue and official hits compilation. Lyrics-only questions require verified public-domain text or permission for intended app use; none added here.",
+      "status": "Staged, pending full-bank comparison and final audit."
+    }
   }
 }
