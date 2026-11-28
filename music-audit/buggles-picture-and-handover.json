@@ -1,0 +1,95 @@
+{
+  "artist": "The Buggles",
+  "alias": "Buggles",
+  "pack": 833,
+  "writtenQuestions": 66,
+  "reservedIDs": [
+    "music_15190",
+    "music_15255"
+  ],
+  "status": "HELD — no deployment or live loader changes; Render approval pending",
+  "existingQuestions": [
+    {
+      "pack": 18,
+      "id": "music_0140",
+      "action": "retain"
+    },
+    {
+      "pack": 24,
+      "id": "music_0467",
+      "action": "proposed retirement: same artist/song fact as music_0140; do not retire until approved and connected"
+    },
+    {
+      "pack": 152,
+      "id": "music_13240",
+      "action": "retain"
+    }
+  ],
+  "checks": {
+    "snapshot": 81965,
+    "additionalPacks": [
+      823,
+      825,
+      827,
+      829,
+      831
+    ],
+    "additionalQuestions": 736,
+    "normalisedWordingMatches": 0
+  },
+  "pictures": {
+    "status": "Source candidates and picture questions staged; image binaries not downloaded; artwork rights not cleared",
+    "albumCovers": [
+      {
+        "title": "The Age of Plastic",
+        "source": "https://geoffdownes.com/discography/",
+        "question": "Which Buggles studio album is represented by this cover?",
+        "correctAnswer": "The Age of Plastic",
+        "answers": [
+          "The Age of Plastic",
+          "Adventures in Modern Recording",
+          "English Garden",
+          "Drama"
+        ],
+        "mask": "Mask all readable title and artist text if permission obtained."
+      },
+      {
+        "title": "Adventures in Modern Recording",
+        "source": "https://geoffdownes.com/discography/",
+        "question": "Which Buggles studio album is represented by this cover?",
+        "correctAnswer": "Adventures in Modern Recording",
+        "answers": [
+          "The Age of Plastic",
+          "Adventures in Modern Recording",
+          "The Golden Age of Wireless",
+          "English Garden"
+        ],
+        "mask": "Mask all readable title and artist text if permission obtained."
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Buggles_-_Video_killed_the_radio_star.jpg",
+        "caption": "1980 Ràdio Barcelona appearance, according to source caption",
+        "credit": "Rouserouse",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "notes": "Attribution and share-alike obligations; preserve source caption; use for contextual illustration rather than facial identification."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:TrevorHornBuggles1980.png",
+        "license": "CC BY-SA 4.0",
+        "notes": "Cropped derivative of above source; verify full attribution and image bytes before use."
+      }
+    ],
+    "remaining": [
+      "Find separate suitably licensed Geoff Downes photo",
+      "Obtain artwork permissions and mask titles",
+      "Download and inspect image files; upload only when binary route works",
+      "Lyrics only where permission permits"
+    ]
+  },
+  "remainingWritten": [
+    "Verify any unconfirmed award nominations and international chart detail; solo careers and Yes catalogue are separate audits."
+  ]
+}
