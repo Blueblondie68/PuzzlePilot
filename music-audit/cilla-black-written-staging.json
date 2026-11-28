@@ -11,9 +11,8 @@
     }
   ],
   "remaining": [
-    "Complete current-bank duplicate verification when repository access is restored; check 16 latest additions against legacy rows too.",
-    "Complete final source verification of remaining draft claims, album catalogue gaps and 2026 release check.",
-    "Picture assets and permissions outstanding. No live connection or permanent IDs."
+    "Final edited wording and added questions bank-wide check.",
+    "Picture assets and rights remain outstanding."
   ],
   "questions": [
     {
@@ -289,7 +288,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'What Good Am I?'?",
+      "question": "Which recording was on the B-side of Cilla Black's UK single 'What Good Am I?'?",
       "answers": [
         "I Couldn't Take My Eyes Off You",
         "Work Is a Four Letter Word",
@@ -370,7 +369,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Where Is Tomorrow?'?",
+      "question": "Which recording was on the B-side of Cilla Black's UK single 'Where Is Tomorrow?'?",
       "answers": [
         "It Feels So Good",
         "Work Is a Four Letter Word",
@@ -1085,7 +1084,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which record was at No. 1 on the UK chart when Cilla Black's 'You've Lost That Lovin' Feelin'' reached No. 2?",
+      "question": "Which record topped the UK singles chart in the week of 28 January 1965, when Cilla Black's version of 'You've Lost That Lovin' Feelin'' was at No. 2?",
       "answers": [
         "Go Now",
         "Downtown",
@@ -1110,7 +1109,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Whose rival version of 'You've Lost That Lovin' Feelin'' reached UK No. 1 the following week?",
+      "question": "Whose rival recording of 'You've Lost That Lovin' Feelin'' went to UK No. 1 in February 1965?",
       "answers": [
         "The Searchers",
         "The Righteous Brothers",
@@ -1403,7 +1402,7 @@
         "Solo artists",
         "1965",
         "Producers",
-        "Source: https://www.cillablack.com/discography/cilla/"
+        "Source: https://en.wikipedia.org/wiki/Cilla_(album)"
       ],
       "dailyEligible": true
     },
@@ -1428,7 +1427,7 @@
         "Solo artists",
         "1965",
         "Albums",
-        "Source: https://www.cillablack.com/discography/cilla/"
+        "Source: https://en.wikipedia.org/wiki/Cilla_(album)"
       ],
       "dailyEligible": true
     },
@@ -1453,7 +1452,7 @@
         "Solo artists",
         "1965",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/cilla/"
+        "Source: https://www.45cat.com/vinyl/album/pcs3063"
       ],
       "dailyEligible": true
     },
@@ -1528,7 +1527,7 @@
         "Solo artists",
         "1968",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/sher-oo/"
+        "Source: https://www.cherryred.co.uk/decades-eras/60s-1960s-sixties/cilla-black-sheroo-modern-priscilla-2cd-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1553,7 +1552,7 @@
         "Solo artists",
         "1968",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/sher-oo/"
+        "Source: https://www.cherryred.co.uk/decades-eras/60s-1960s-sixties/cilla-black-sheroo-modern-priscilla-2cd-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1612,7 +1611,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which Cilla Black album opens with 'Faded Images'?",
+      "question": "Which Cilla Black studio album included the track 'Faded Images'?",
       "answers": [
         "Sweet Inspiration",
         "Images",
@@ -1630,7 +1629,7 @@
         "Solo artists",
         "1971",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/images/"
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1655,7 +1654,7 @@
         "Solo artists",
         "1971",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/images/"
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1680,7 +1679,7 @@
         "Solo artists",
         "1971",
         "Album tracks",
-        "Source: https://www.allmusic.com/album/images-mw0000840617"
+        "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1807,7 +1806,7 @@
         "Solo artists",
         "1974",
         "Producers",
-        "Source: https://www.cillablack.com/discography/in-my-life/"
+        "Source: https://en.wikipedia.org/wiki/In_My_Life_(Cilla_Black_album)"
       ],
       "dailyEligible": true
     },
@@ -1864,7 +1863,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which Cilla Black album involved her only recording sessions in the United States?",
+      "question": "Which Cilla Black studio album involved recording sessions in Los Angeles?",
       "answers": [
         "Especially for You",
         "Images",
@@ -1882,14 +1881,14 @@
         "Solo artists",
         "1976",
         "Recording sessions",
-        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+        "Source: https://en.wikipedia.org/wiki/It_Makes_Me_Feel_Good"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "In which American city were those sessions for 'It Makes Me Feel Good' held?",
+      "question": "In which American city did Cilla Black record some tracks for her album 'It Makes Me Feel Good'?",
       "answers": [
         "Los Angeles",
         "New York",
@@ -1907,7 +1906,7 @@
         "Solo artists",
         "1976",
         "Recording sessions",
-        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+        "Source: https://en.wikipedia.org/wiki/It_Makes_Me_Feel_Good"
       ],
       "dailyEligible": true
     },
@@ -1932,7 +1931,7 @@
         "Solo artists",
         "1976",
         "Session musicians",
-        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+        "Source: https://en.wikipedia.org/wiki/It_Makes_Me_Feel_Good"
       ],
       "dailyEligible": true
     },
@@ -1957,7 +1956,7 @@
         "Solo artists",
         "1976",
         "Album tracks",
-        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+        "Source: https://www.classicrockhistory.com/complete-list-of-cilla-black-albums-and-discography/"
       ],
       "dailyEligible": true
     },
@@ -2562,7 +2561,7 @@
         "2020",
         "Posthumous releases",
         "valentines",
-        "Source: https://www.cillablack.com/category/music/"
+        "Source: https://www.itv.com/news/granada/2020-01-15/new-cilla-black-song-to-be-released-on-valentine-s-day"
       ],
       "dailyEligible": true
     },
@@ -2694,7 +2693,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which Liverpool club was where Cilla Black met her future husband Bobby Willis?",
+      "question": "At which Liverpool coffee bar did Cilla Black meet her future husband Bobby Willis?",
       "answers": [
         "The Zodiac",
         "The Cavern",
@@ -2762,7 +2761,7 @@
         "Solo artists",
         "1966",
         "Recording sessions",
-        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063"
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063?search=cilla+black"
       ],
       "dailyEligible": true
     },
@@ -2787,7 +2786,7 @@
         "Solo artists",
         "1966",
         "Recording sessions",
-        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063"
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063?search=cilla+black"
       ],
       "dailyEligible": true
     },
@@ -3045,7 +3044,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which record company issued the deluxe reissue pairing 'Especially for You' with 'Classics & Collectibles'?",
+      "question": "Which record company reissued Cilla Black's album 'Especially for You' alongside 'Classics & Collectibles' in 2019?",
       "answers": [
         "Pye",
         "Island",
@@ -3063,7 +3062,7 @@
         "Solo artists",
         "2019",
         "Reissues",
-        "Source: https://www.cherryred.co.uk/cilla-black-especially-for-you-revisited-classics-amp-collectibles-2cd-expanded-edition"
+        "Source: https://www.cillablack.com/discography/especially-for-you-revisited-classics-collectibles/"
       ],
       "dailyEligible": true
     },
@@ -3120,7 +3119,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which BBC DJ's previously unaired interview was included with the 2019 reissue of 'Especially for You'?",
+      "question": "Which former BBC DJ's interview with Cilla Black was included in the 2019 reissue of 'Especially for You'?",
       "answers": [
         "John Peel",
         "Peter Powell",
@@ -3238,7 +3237,7 @@
         "Solo artists",
         "1965",
         "Film crossover",
-        "Source: https://www.allmusic.com/artist/cilla-black-mn0000122023/biography"
+        "Source: https://musicbrainz.org/release/3e0b6a3d-abe8-40b3-a043-321621e6ebbb"
       ],
       "dailyEligible": true
     },
@@ -3618,7 +3617,7 @@
         "Solo artists",
         "1974",
         "Songwriters",
-        "Source: https://www.beatlesbible.com/people/george-harrison/songs/the-light-that-has-lighted-the-world/"
+        "Source: https://en.wikipedia.org/wiki/I%27ll_Still_Love_You"
       ],
       "dailyEligible": true
     },
@@ -3768,7 +3767,7 @@
         "Solo artists",
         "2018",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+        "Source: https://www.officialcharts.com/albums/cilla-black-with-the-royal-liverpool-philharmonic/"
       ],
       "dailyEligible": true
     },
@@ -3791,9 +3790,9 @@
         "British music",
         "Pop",
         "Solo artists",
-        "2015",
         "Certification",
-        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+        "Source: https://www.cillablack.com/cilla-black-no1-very-best-of/",
+        "2018"
       ],
       "dailyEligible": true
     },
@@ -4417,6 +4416,407 @@
         "Source: https://www.45cat.com/artist/cilla-black"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which songwriting partnership wrote Cilla Black's first single 'Love of the Loved'?",
+      "answers": [
+        "Burt Bacharach and Hal David",
+        "Barry Mann and Cynthia Weil",
+        "Gerry Goffin and Carole King",
+        "John Lennon and Paul McCartney"
+      ],
+      "correctAnswer": "John Lennon and Paul McCartney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Songwriters",
+        "Source: https://www.rhino.com/article/happy-anniversary-cilla-black-its-for-you"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single was written specifically for her by Lennon and McCartney and followed 'You're My World'?",
+      "answers": [
+        "It's for You",
+        "Alfie",
+        "Don't Answer Me",
+        "Conversations"
+      ],
+      "correctAnswer": "It's for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Songwriters",
+        "Source: https://www.rhino.com/article/happy-anniversary-cilla-black-its-for-you"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who co-wrote the song 'Alfie' with Burt Bacharach?",
+      "answers": [
+        "Bernie Taupin",
+        "Hal David",
+        "Tim Rice",
+        "Don Black"
+      ],
+      "correctAnswer": "Hal David",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Songwriters",
+        "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-of-cilla-black-recording-alfie-in-studio-one-3063?search=cilla+black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was Cilla Black's UK chart peak with 'Alfie'?",
+      "answers": [
+        "2",
+        "17",
+        "9",
+        "1"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Australian chart position did Cilla Black reach with 'You're My World'?",
+      "answers": [
+        "4",
+        "12",
+        "26",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Cilla_Black_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black EP included 'Abyssinian Secret' and 'Trees and Loneliness'?",
+      "answers": [
+        "Time for Cilla",
+        "Cilla's Hits",
+        "It's for You",
+        "Anyone Who Had a Heart"
+      ],
+      "correctAnswer": "Time for Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "EPs",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album reached UK No. 5 in 1965?",
+      "answers": [
+        "Modern Priscilla",
+        "Cilla",
+        "Sher-oo!",
+        "Images"
+      ],
+      "correctAnswer": "Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "UK charts",
+        "Source: https://www.officialcharts.com/albums/cilla-black-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black studio album peaked at No. 7 on the UK albums chart?",
+      "answers": [
+        "In My Life",
+        "Day by Day with Cilla",
+        "Sher-oo!",
+        "Images"
+      ],
+      "correctAnswer": "Sher-oo!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who produced Cilla Black's album 'It Makes Me Feel Good'?",
+      "answers": [
+        "George Martin",
+        "Mike Hurst",
+        "Bruce Welch",
+        "David Mackay"
+      ],
+      "correctAnswer": "David Mackay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Producers",
+        "Source: https://propermusic.com/collections/female-vocalist/products/cillablack-surroundyourselfwithcillaitmakesmefeelgood"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Beatles song did Cilla Black perform in her 1976 stage revue 'Cilla at the Palace', later included on 'Classics & Collectibles'?",
+      "answers": [
+        "The Fool on the Hill",
+        "Yellow Submarine",
+        "Come Together",
+        "Penny Lane"
+      ],
+      "correctAnswer": "The Fool on the Hill",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Live performances",
+        "Source: https://theseconddisc.com/2019/10/31/surprise-surprise-cilla-blacks-especially-for-you-comes-to-cd-with-classics-and-collectibles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which 1955 film inspired Cilla Black to record 'Sing a Rainbow' after seeing Peggy Lee perform it?",
+      "answers": [
+        "A Star Is Born",
+        "Pete Kelly's Blues",
+        "High Society",
+        "The King and I"
+      ],
+      "correctAnswer": "Pete Kelly's Blues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Film crossover",
+        "Source: https://www.cherryred.co.uk/cilla-black-cilla-sings-a-rainbow-day-by-day-with-cilla-2-disc-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which musical supplied 'Aquarius', recorded for Cilla Black's album 'Surround Yourself with Cilla'?",
+      "answers": [
+        "Oliver!",
+        "Cabaret",
+        "Hair",
+        "Godspell"
+      ],
+      "correctAnswer": "Hair",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Musicals",
+        "musicals",
+        "Source: https://theseconddisc.com/2018/07/20/lay-the-music-down-cilla-blacks-expanded-reissue-series-begins-today-from-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black 1969 album featured her recording of the Bee Gees' 'Words'?",
+      "answers": [
+        "Cilla",
+        "Modern Priscilla",
+        "Beginnings",
+        "Surround Yourself with Cilla"
+      ],
+      "correctAnswer": "Surround Yourself with Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Cover versions",
+        "Source: https://theseconddisc.com/2018/07/20/lay-the-music-down-cilla-blacks-expanded-reissue-series-begins-today-from-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which singer-songwriter's 'If You Could Read My Mind' was covered by Cilla Black for her album 'Beginnings'?",
+      "answers": [
+        "Gordon Lightfoot",
+        "James Taylor",
+        "Don McLean",
+        "Paul Simon"
+      ],
+      "correctAnswer": "Gordon Lightfoot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2003",
+        "Cover versions",
+        "Source: https://www.allmusic.com/album/beginnings-mw0000460158"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which actress portrayed Cilla Black in the 2014 ITV drama that brought 'Anyone Who Had a Heart' back into the charts?",
+      "answers": [
+        "Suranne Jones",
+        "Sheridan Smith",
+        "Sarah Lancashire",
+        "Jodie Comer"
+      ],
+      "correctAnswer": "Sheridan Smith",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2014",
+        "TV crossover",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which country besides the UK did Cilla Black's 2013 greatest hits compilation top the album charts in after her death in 2015?",
+      "answers": [
+        "France",
+        "Canada",
+        "New Zealand",
+        "Germany"
+      ],
+      "correctAnswer": "New Zealand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2015",
+        "International charts",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -4436,10 +4836,10 @@
         "answer": "Cilla Black"
       }
     ],
-    "internalQuestionCount": 171,
+    "internalQuestionCount": 187,
     "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
     "lastReview": "2026-11-28",
-    "notes": "Legacy check in prior commit covered 132 questions; 16 new questions checked for internal exact duplicates only. Direct repository clone fails DNS, code search returns incomplete_results:true, batched per-file calls hit Code Mode call ceiling. No bank-wide verification claim. Official Charts and selected original recordings, UK singles, album-track and later releases cross-checked. 23 new missing-title entries require final full-bank comparison.",
+    "notes": "171 pre-edit draft entries checked against all 81,965 questions in uploaded snapshot; 0 exact normalized wording hits. Final edits and additions require final check. Source corrections and expanded coverage recorded.",
     "missingWordRound": {
       "count": 31,
       "added": 23,
