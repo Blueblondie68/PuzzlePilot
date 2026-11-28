@@ -1063,7 +1063,8 @@ const questions = [
       "Chiquitita",
       "Lovers (Live a Little Longer)",
       "Charity",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "charity"
     ],
     "dailyEligible": true
   },
@@ -1181,7 +1182,8 @@ const questions = [
       "Me and I",
       "Happy New Year",
       "New Year",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "new_year"
     ],
     "dailyEligible": true
   },
@@ -1479,7 +1481,9 @@ const questions = [
       "Just a Notion",
       "Christmas",
       "Charity",
-      "Source: https://shop.abbasite.com/products/voyage-vinyl-lp"
+      "Source: https://shop.abbasite.com/products/voyage-vinyl-lp",
+      "christmas",
+      "charity"
     ],
     "dailyEligible": true
   },
@@ -1598,7 +1602,8 @@ const questions = [
       "1974",
       "1970s",
       "Eurovision",
-      "Source: https://www.officialcharts.com/artist/8604/abba/"
+      "Source: https://www.officialcharts.com/artist/8604/abba/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -1693,7 +1698,7 @@ const questions = [
     "id": "music_14158",
     "category": "Music",
     "topic": "ABBA",
-    "question": "How many weeks did ABBA's \"Mamma Mia\" spend at number one in the UK in 1975?",
+    "question": "How many weeks did ABBA’s \"Mamma Mia\" spend at number one during its original UK chart run?",
     "answers": [
       "1",
       "2",
@@ -1714,7 +1719,8 @@ const questions = [
       "Mamma Mia",
       "1975",
       "1970s",
-      "Source: https://www.officialcharts.com/artist/8604/abba/"
+      "Source: https://www.officialcharts.com/artist/8604/abba/",
+      "1976"
     ],
     "dailyEligible": true
   },
@@ -1947,7 +1953,8 @@ const questions = [
       "1979",
       "1970s",
       "Charity",
-      "Source: https://www.officialcharts.com/artist/8604/abba/"
+      "Source: https://www.officialcharts.com/artist/8604/abba/",
+      "charity"
     ],
     "dailyEligible": true
   },
@@ -2471,7 +2478,9 @@ const questions = [
       "2020s",
       "Christmas",
       "Charity",
-      "Source: https://www.officialcharts.com/artist/8604/abba/"
+      "Source: https://www.officialcharts.com/artist/8604/abba/",
+      "christmas",
+      "charity"
     ],
     "dailyEligible": true
   },
@@ -2479,14 +2488,14 @@ const questions = [
     "id": "music_14185",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which band kept Chiquitita from the UK number-one spot in February 1979?",
+    "question": "Which ABBA single became their first UK top-ten hit after their four-decade recording hiatus?",
     "answers": [
-      "Blondie",
-      "Bee Gees",
-      "Queen",
-      "Village People"
+      "Don't Shut Me Down",
+      "I Still Have Faith in You",
+      "Just a Notion",
+      "Little Things"
     ],
-    "correctAnswer": "Blondie",
+    "correctAnswer": "Don't Shut Me Down",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -2495,11 +2504,10 @@ const questions = [
       "Swedish music",
       "Pop",
       "Groups",
-      "Chiquitita",
+      "2021",
       "UK Singles Chart",
-      "1979",
-      "Near misses",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19790211/7501/"
+      "Voyage",
+      "Source: https://www.officialcharts.com/artist/8604/abba/"
     ],
     "dailyEligible": true
   },
@@ -2584,7 +2592,8 @@ const questions = [
       "1979",
       "Christmas",
       "Near misses",
-      "Source: https://www.officialcharts.com/charts/singles-chart/19791230/7501/"
+      "Source: https://www.officialcharts.com/charts/singles-chart/19791230/7501/",
+      "christmas"
     ],
     "dailyEligible": true
   },
@@ -2692,7 +2701,8 @@ const questions = [
       "Groups",
       "Eurovision",
       "1974",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2718,7 +2728,8 @@ const questions = [
       "Groups",
       "Eurovision",
       "Sweden",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/story/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2745,7 +2756,8 @@ const questions = [
       "Eurovision",
       "1973",
       "Ring Ring",
-      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2771,7 +2783,8 @@ const questions = [
       "Groups",
       "Eurovision",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2798,7 +2811,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2825,7 +2839,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2852,7 +2867,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2879,7 +2895,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2906,7 +2923,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/"
+      "Source: https://www.eurovision.com/stories/waterloo-at-50-revisiting-abbas-charge-to-eurovision-victory-in-1974/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -2933,7 +2951,8 @@ const questions = [
       "Eurovision",
       "1974",
       "Waterloo",
-      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+      "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/",
+      "eurovision"
     ],
     "dailyEligible": true
   },
@@ -3092,7 +3111,8 @@ const questions = [
       "Groups",
       "Members",
       "Weddings",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/story/",
+      "wedding"
     ],
     "dailyEligible": true
   },
@@ -3118,7 +3138,8 @@ const questions = [
       "Groups",
       "Members",
       "Weddings",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/story/",
+      "wedding"
     ],
     "dailyEligible": true
   },
@@ -3618,7 +3639,8 @@ const questions = [
       "Musicals",
       "Touring",
       "1977",
-      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/"
+      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/",
+      "musicals"
     ],
     "dailyEligible": true
   },
@@ -3645,7 +3667,8 @@ const questions = [
       "Musicals",
       "ABBA – The Album",
       "Rarities",
-      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/"
+      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/",
+      "musicals"
     ],
     "dailyEligible": true
   },
@@ -3699,7 +3722,8 @@ const questions = [
       "Recording",
       "Musicals",
       "ABBA – The Album",
-      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/"
+      "Source: https://abbasite.com/articles/abba-the-album-pushing-boundaries/",
+      "musicals"
     ],
     "dailyEligible": true
   },
@@ -3806,7 +3830,8 @@ const questions = [
       "New Year",
       "Happy New Year",
       "Vocals",
-      "Source: https://abbasite.com/articles/happy-new-year-felicidad/"
+      "Source: https://abbasite.com/articles/happy-new-year-felicidad/",
+      "new_year"
     ],
     "dailyEligible": true
   },
@@ -3832,7 +3857,8 @@ const questions = [
       "Groups",
       "New Year",
       "Spanish recordings",
-      "Source: https://abbasite.com/articles/happy-new-year-felicidad/"
+      "Source: https://abbasite.com/articles/happy-new-year-felicidad/",
+      "new_year"
     ],
     "dailyEligible": true
   },
@@ -4439,7 +4465,9 @@ const questions = [
       "Christmas",
       "Chiquitita",
       "Little Things",
-      "Source: https://abbasite.com/tracks/little-things/"
+      "Source: https://abbasite.com/tracks/little-things/",
+      "charity",
+      "christmas"
     ],
     "dailyEligible": true
   },
@@ -4467,7 +4495,8 @@ const questions = [
       "Singles",
       "Voyage",
       "2021",
-      "Source: https://abbasite.com/tracks/little-things/"
+      "Source: https://abbasite.com/tracks/little-things/",
+      "christmas"
     ],
     "dailyEligible": true
   },
@@ -4494,7 +4523,8 @@ const questions = [
       "Musicals",
       "Mamma Mia!",
       "1999",
-      "Source: https://abbasite.com/story/"
+      "Source: https://abbasite.com/story/",
+      "musicals"
     ],
     "dailyEligible": true
   },
@@ -4923,7 +4953,7 @@ const questions = [
       "B-sides",
       "He Is Your Brother",
       "Santa Rosa",
-      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring-50th-anniversary"
+      "Source: https://shopus.abbasite.com/products/ring-ring-50th-anniversary-5x-7-singles-boxset-color-vinyl-limited-edition"
     ],
     "dailyEligible": true
   },
@@ -4951,7 +4981,7 @@ const questions = [
       "B-sides",
       "People Need Love",
       "Merry-Go-Round",
-      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring-50th-anniversary"
+      "Source: https://shopus.abbasite.com/products/ring-ring-50th-anniversary-5x-7-singles-boxset-color-vinyl-limited-edition"
     ],
     "dailyEligible": true
   },
@@ -4979,7 +5009,7 @@ const questions = [
       "B-sides",
       "Ring Ring (English version)",
       "She's My Kind of Girl",
-      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring-50th-anniversary"
+      "Source: https://shopus.abbasite.com/products/ring-ring-50th-anniversary-5x-7-singles-boxset-color-vinyl-limited-edition"
     ],
     "dailyEligible": true
   },
@@ -5007,7 +5037,7 @@ const questions = [
       "B-sides",
       "Ring Ring (Swedish version)",
       "Åh, vilka tider",
-      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring-50th-anniversary"
+      "Source: https://shopus.abbasite.com/products/ring-ring-50th-anniversary-5x-7-singles-boxset-color-vinyl-limited-edition"
     ],
     "dailyEligible": true
   },
@@ -5035,7 +5065,7 @@ const questions = [
       "B-sides",
       "Love Isn't Easy (But It Sure Is Hard Enough)",
       "I Am Just a Girl",
-      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring-50th-anniversary"
+      "Source: https://shopus.abbasite.com/products/ring-ring-50th-anniversary-5x-7-singles-boxset-color-vinyl-limited-edition"
     ],
     "dailyEligible": true
   },
@@ -5896,6 +5926,1123 @@ const questions = [
       "Gimme! Gimme! Gimme! (A Man After Midnight)",
       "Singles",
       "Source: https://www.officialcharts.com/artist/8604/abba/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14311",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"So Long\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Rock Me",
+      "Man in the Middle",
+      "I've Been Waiting for You",
+      "Intermezzo No. 1"
+    ],
+    "correctAnswer": "I've Been Waiting for You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1975",
+      "So Long",
+      "I've Been Waiting for You",
+      "Source: https://shopus.abbasite.com/products/abba-4x7-colour-singles-boxset"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14312",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Mamma Mia\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Rock Me",
+      "Man in the Middle",
+      "I've Been Waiting for You",
+      "Intermezzo No. 1"
+    ],
+    "correctAnswer": "Intermezzo No. 1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1975",
+      "Mamma Mia",
+      "Intermezzo No. 1",
+      "Source: https://shopus.abbasite.com/products/abba-4x7-colour-singles-boxset"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14313",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"I Do, I Do, I Do, I Do, I Do\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Rock Me",
+      "Intermezzo No. 1",
+      "Man in the Middle",
+      "I've Been Waiting for You"
+    ],
+    "correctAnswer": "Rock Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1975",
+      "I Do, I Do, I Do, I Do, I Do",
+      "Rock Me",
+      "Source: https://shopus.abbasite.com/products/abba-4x7-colour-singles-boxset"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14314",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"SOS\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Rock Me",
+      "Man in the Middle",
+      "Intermezzo No. 1",
+      "I've Been Waiting for You"
+    ],
+    "correctAnswer": "Man in the Middle",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1975",
+      "SOS",
+      "Man in the Middle",
+      "Source: https://shopus.abbasite.com/products/abba-4x7-colour-singles-boxset"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14315",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"The Name of the Game\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "I'm a Marionette",
+      "Thank You for the Music",
+      "I Wonder (Departure)",
+      "Move On"
+    ],
+    "correctAnswer": "I Wonder (Departure)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1977",
+      "The Name of the Game",
+      "I Wonder (Departure)",
+      "Source: https://abbasite.com/articles/40th-anniversary-of-abba-the-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14316",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Take a Chance on Me\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "I Wonder (Departure)",
+      "Thank You for the Music",
+      "Eagle",
+      "I'm a Marionette"
+    ],
+    "correctAnswer": "I'm a Marionette",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1977",
+      "Take a Chance on Me",
+      "I'm a Marionette",
+      "Source: https://abbasite.com/articles/40th-anniversary-of-abba-the-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14317",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Eagle\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Thank You for the Music",
+      "I'm a Marionette",
+      "I Wonder (Departure)",
+      "Move On"
+    ],
+    "correctAnswer": "Thank You for the Music",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1977",
+      "Eagle",
+      "Thank You for the Music",
+      "Source: https://abbasite.com/articles/40th-anniversary-of-abba-the-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14318",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Chiquitita\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Kisses of Fire",
+      "Lovelight",
+      "Angeleyes",
+      "The King Has Lost His Crown"
+    ],
+    "correctAnswer": "Lovelight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1979",
+      "Chiquitita",
+      "Lovelight",
+      "Source: https://abbasite.com/articles/voulez-vous-reissue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14319",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Does Your Mother Know\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Lovelight",
+      "Angeleyes",
+      "Kisses of Fire",
+      "The King Has Lost His Crown"
+    ],
+    "correctAnswer": "Kisses of Fire",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1979",
+      "Does Your Mother Know",
+      "Kisses of Fire",
+      "Source: https://abbasite.com/articles/voulez-vous-reissue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14320",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Gimme! Gimme! Gimme! (A Man After Midnight)\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Kisses of Fire",
+      "Lovelight",
+      "Angeleyes",
+      "The King Has Lost His Crown"
+    ],
+    "correctAnswer": "The King Has Lost His Crown",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1979",
+      "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "The King Has Lost His Crown",
+      "Source: https://abbasite.com/articles/voulez-vous-reissue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14321",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"I Have a Dream\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Take a Chance on Me",
+      "Lovelight",
+      "Kisses of Fire",
+      "Angeleyes"
+    ],
+    "correctAnswer": "Take a Chance on Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1979",
+      "I Have a Dream",
+      "Take a Chance on Me",
+      "Source: https://abbasite.com/articles/voulez-vous-reissue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14322",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Voulez-Vous (extended dance remix)\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Kisses of Fire",
+      "If It Wasn't for the Nights",
+      "Lovelight",
+      "The King Has Lost His Crown"
+    ],
+    "correctAnswer": "If It Wasn't for the Nights",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1979",
+      "Voulez-Vous (extended dance remix)",
+      "If It Wasn't for the Nights",
+      "Source: https://abbasite.com/articles/voulez-vous-reissue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14323",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"The Winner Takes It All\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "The Piper",
+      "On and On and On",
+      "Elaine",
+      "Me and I"
+    ],
+    "correctAnswer": "Elaine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1980",
+      "The Winner Takes It All",
+      "Elaine",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14324",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Super Trouper\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "Elaine",
+      "On and On and On",
+      "Our Last Summer",
+      "The Piper"
+    ],
+    "correctAnswer": "The Piper",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1980",
+      "Super Trouper",
+      "The Piper",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14325",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which B-side accompanies \"Lay All Your Love on Me\" in the official ABBA anniversary singles collection?",
+    "answers": [
+      "On and On and On",
+      "Elaine",
+      "The Piper",
+      "Me and I"
+    ],
+    "correctAnswer": "On and On and On",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "B-sides",
+      "Singles",
+      "1980",
+      "Lay All Your Love on Me",
+      "On and On and On",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14326",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song was the B-side of the original Dancing Queen single?",
+    "answers": [
+      "Tiger",
+      "That's Me",
+      "Dum Dum Diddle",
+      "My Love, My Life"
+    ],
+    "correctAnswer": "That's Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "B-sides",
+      "Dancing Queen",
+      "Source: https://abbasite.com/articles/dancing-queen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14327",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which instrument gives the introduction to Mamma Mia its distinctive percussive sound?",
+    "answers": [
+      "Vibraphone",
+      "Accordion",
+      "Marimba",
+      "Harp"
+    ],
+    "correctAnswer": "Marimba",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Mamma Mia",
+      "Recording",
+      "Instruments",
+      "Source: https://abbasite.com/articles/mamma-mia-the-song-that-saved-abba/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14328",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which hit had the provisional recording title Turn Me On?",
+    "answers": [
+      "Mamma Mia",
+      "Fernando",
+      "Knowing Me, Knowing You",
+      "SOS"
+    ],
+    "correctAnswer": "SOS",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Recording",
+      "Working titles",
+      "Source: https://abbasite.com/articles/in-focus-in-the-studio-how-the-abba-songs-were-born/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14329",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which hit was originally given the working title The Story of My Life?",
+    "answers": [
+      "The Winner Takes It All",
+      "One of Us",
+      "The Day Before You Came",
+      "When All Is Said and Done"
+    ],
+    "correctAnswer": "The Winner Takes It All",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Recording",
+      "Working titles",
+      "Source: https://abbasite.com/articles/in-focus-in-the-studio-how-the-abba-songs-were-born/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14330",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which member of ABBA recorded Fernando in Swedish for a solo album before the group's English version?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson",
+      "Björn Ulvaeus"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "1976",
+      "Fernando",
+      "Solo recordings",
+      "Source: https://abbasite.com/articles/the-frida-solo-albums/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14331",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "On which solo album did the original Swedish-language Fernando appear?",
+    "answers": [
+      "Something's Going On",
+      "Shine",
+      "Frida ensam",
+      "Wrap Your Arms Around Me"
+    ],
+    "correctAnswer": "Frida ensam",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Fernando",
+      "Frida",
+      "Albums",
+      "Source: https://abbasite.com/articles/the-frida-solo-albums/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14332",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which member sang the lead vocal on Does Your Mother Know?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson",
+      "Björn Ulvaeus"
+    ],
+    "correctAnswer": "Björn Ulvaeus",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Does Your Mother Know",
+      "Vocals",
+      "Source: https://abbasite.com/articles/does-your-mother-know-the-anatomy-of-a-hit-single/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14333",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who sang lead on The Winner Takes It All?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Anni-Frid Lyngstad",
+      "Björn Ulvaeus",
+      "Benny Andersson"
+    ],
+    "correctAnswer": "Agnetha Fältskog",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "The Winner Takes It All",
+      "Vocals",
+      "Source: https://abbasite.com/articles/the-winner-takes-it-all-the-story-of-a-masterpiece/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14334",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which singer took the lead on the recording of Put On Your White Sombrero?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson",
+      "Björn Ulvaeus"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Rarities",
+      "Super Trouper",
+      "Vocals",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14335",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which previously unreleased song from the Super Trouper sessions features a Mexican musical influence?",
+    "answers": [
+      "Dream World",
+      "I Am the City",
+      "Put On Your White Sombrero",
+      "Just Like That"
+    ],
+    "correctAnswer": "Put On Your White Sombrero",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Rarities",
+      "Super Trouper",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14336",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "At which international organisation's New York headquarters did ABBA introduce Chiquitita at a benefit concert?",
+    "answers": [
+      "UNESCO",
+      "World Bank",
+      "International Monetary Fund",
+      "United Nations"
+    ],
+    "correctAnswer": "United Nations",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Charity",
+      "Chiquitita",
+      "Live performances",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/",
+      "charity"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14337",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was inspired by Björn's feelings about his daughter Linda growing up?",
+    "answers": [
+      "Slipping Through My Fingers",
+      "My Love, My Life",
+      "The Way Old Friends Do",
+      "Like an Angel Passing Through My Room"
+    ],
+    "correctAnswer": "Slipping Through My Fingers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14338",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song tells a fictional story involving a lonely man's response to a personal advertisement?",
+    "answers": [
+      "One of Us",
+      "Two for the Price of One",
+      "Head Over Heels",
+      "Soldiers"
+    ],
+    "correctAnswer": "Two for the Price of One",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14339",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song reflected the separation of Benny and Frida?",
+    "answers": [
+      "SOS",
+      "Waterloo",
+      "When All Is Said and Done",
+      "The Name of the Game"
+    ],
+    "correctAnswer": "When All Is Said and Done",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Song meanings",
+      "Source: https://abbasite.com/articles/when-all-is-said-and-done-the-lost-hit-single/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14340",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which ABBA song does a person try to reconstruct their ordinary routine before meeting someone who changed their life?",
+    "answers": [
+      "Our Last Summer",
+      "The Name of the Game",
+      "One of Us",
+      "The Day Before You Came"
+    ],
+    "correctAnswer": "The Day Before You Came",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1982",
+      "Song meanings",
+      "Lyrics",
+      "Source: https://abbasite.com/tracks/5-the-day-before-you-came/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14341",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song offers reassurance to a distressed friend?",
+    "answers": [
+      "Chiquitita",
+      "Money, Money, Money",
+      "SOS",
+      "Eagle"
+    ],
+    "correctAnswer": "Chiquitita",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Song meanings",
+      "Lyrics",
+      "Source: https://abbasite.com/tracks/19-chiquitita/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14342",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song uses the image of a past war remembered by old comrades?",
+    "answers": [
+      "Waterloo",
+      "Fernando",
+      "Soldiers",
+      "Eagle"
+    ],
+    "correctAnswer": "Fernando",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Song meanings",
+      "Lyrics",
+      "Source: https://abbasite.com/tracks/fernando/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14343",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which track features a live recording from the 1979 Wembley concerts on Super Trouper?",
+    "answers": [
+      "The Piper",
+      "Andante, Andante",
+      "The Way Old Friends Do",
+      "Our Last Summer"
+    ],
+    "correctAnswer": "The Way Old Friends Do",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "1980",
+      "Super Trouper",
+      "Live recordings",
+      "Source: https://abbasite.com/articles/abbas-super-trouper-reissue-including-remastering-out-october-30th/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14344",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which unreleased third-album session recording was subsequently completed and issued as a B-side?",
+    "answers": [
+      "Terra del Fuego",
+      "Rikky Rock'n'Roller",
+      "Get on the Carousel",
+      "Crazy World"
+    ],
+    "correctAnswer": "Crazy World",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Rarities",
+      "Recording",
+      "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14345",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who photographed the covers of both The Visitors and Super Trouper?",
+    "answers": [
+      "Lasse Larsson",
+      "Rune Söderqvist",
+      "Lasse Hallström",
+      "Stig Anderson"
+    ],
+    "correctAnswer": "Lasse Larsson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "1981",
+      "Album artwork",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14346",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which director made the promotional films for Mamma Mia, SOS, Bang-A-Boomerang and I Do, I Do, I Do, I Do, I Do?",
+    "answers": [
+      "Ingmar Bergman",
+      "Lasse Hallström",
+      "Rune Söderqvist",
+      "Michael B. Tretow"
+    ],
+    "correctAnswer": "Lasse Hallström",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Music videos",
+      "Source: https://abbasite.com/articles/how-the-abba-videos-were-made/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14347",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which DVD collection gathered ABBA's restored original promotional clips?",
+    "answers": [
+      "ABBA Live",
+      "The Singles – The First Ten Years",
+      "The Essential Collection",
+      "ABBA Oro"
+    ],
+    "correctAnswer": "The Essential Collection",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "Music videos",
+      "DVD",
+      "Compilations",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14348",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "In which 2022 BRIT Awards category were ABBA nominated?",
+    "answers": [
+      "British Group",
+      "International Song of the Year",
+      "British Album of the Year",
+      "International Group of the Year"
+    ],
+    "correctAnswer": "International Group of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2022",
+      "Awards",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2022/2022-international-group-of-the-year-nominees-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14349",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which honour from the Swedish government recognised ABBA's worldwide success with Voyage?",
+    "answers": [
+      "Music Export Award",
+      "Polar Music Prize",
+      "Nordic Council Music Prize",
+      "Swedish Film Award"
+    ],
+    "correctAnswer": "Music Export Award",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Awards",
+      "Voyage",
+      "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14350",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which award did the Lovie Awards give ABBA in 2021?",
+    "answers": [
+      "Best Music Video",
+      "Special Lifetime Achievement Award",
+      "Best New Artist",
+      "Song of the Year"
+    ],
+    "correctAnswer": "Special Lifetime Achievement Award",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2021",
+      "Awards",
+      "ABBA Voyage",
+      "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
     ],
     "dailyEligible": true
   }
