@@ -2235,6 +2235,583 @@
         "Source: https://abbasite.com/articles/knowing-me-knowing-you-three-decades-of-heartache/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA singles both reached No. 15 on the Billboard Hot 100?",
+      "answers": [
+        "SOS and I Do, I Do, I Do, I Do, I Do",
+        "Fernando and Mamma Mia",
+        "Chiquitita and Angeleyes",
+        "Waterloo and Honey, Honey"
+      ],
+      "correctAnswer": "SOS and I Do, I Do, I Do, I Do, I Do",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1975",
+        "1976",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Honey, Honey?",
+      "answers": [
+        "11",
+        "27",
+        "6",
+        "42"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1974",
+        "Honey, Honey",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Mamma Mia?",
+      "answers": [
+        "2",
+        "12",
+        "32",
+        "22"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1976",
+        "Mamma Mia",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Fernando?",
+      "answers": [
+        "3",
+        "23",
+        "33",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1976",
+        "Fernando",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Knowing Me, Knowing You?",
+      "answers": [
+        "14",
+        "4",
+        "7",
+        "24"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1977",
+        "Knowing Me, Knowing You",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://www.chartvault.fm/song/12148/knowing-me-knowing-you-abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Money, Money, Money?",
+      "answers": [
+        "6",
+        "56",
+        "16",
+        "36"
+      ],
+      "correctAnswer": "56",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1977",
+        "Money, Money, Money",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's The Name of the Game?",
+      "answers": [
+        "2",
+        "22",
+        "12",
+        "32"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1978",
+        "The Name of the Game",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Does Your Mother Know?",
+      "answers": [
+        "4",
+        "9",
+        "29",
+        "19"
+      ],
+      "correctAnswer": "19",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1979",
+        "Does Your Mother Know",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA tracks from Voulez-Vous charted separately on the US Hot 100 at Nos. 80 and 64, despite being a double A-side in Britain?",
+      "answers": [
+        "Voulez-Vous and Angeleyes",
+        "Chiquitita and Lovelight",
+        "Does Your Mother Know and Kisses of Fire",
+        "I Have a Dream and As Good as New"
+      ],
+      "correctAnswer": "Voulez-Vous and Angeleyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1979",
+        "Voulez-Vous",
+        "Angeleyes",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Chiquitita?",
+      "answers": [
+        "2",
+        "29",
+        "9",
+        "19"
+      ],
+      "correctAnswer": "29",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1979",
+        "1980",
+        "Chiquitita",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's The Winner Takes It All?",
+      "answers": [
+        "1",
+        "18",
+        "8",
+        "28"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1981",
+        "The Winner Takes It All",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the US Billboard Hot 100 peak of ABBA's Super Trouper?",
+      "answers": [
+        "5",
+        "15",
+        "25",
+        "45"
+      ],
+      "correctAnswer": "45",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1981",
+        "Super Trouper",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Super Trouper album track reached No. 90 on the US Billboard Hot 100 in 1981?",
+      "answers": [
+        "On and On and On",
+        "The Piper",
+        "Our Last Summer",
+        "Happy New Year"
+      ],
+      "correctAnswer": "On and On and On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1981",
+        "Super Trouper",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which title track was ABBA's last single to appear on the US Billboard Hot 100 during their original recording career?",
+      "answers": [
+        "Super Trouper",
+        "The Visitors",
+        "Voulez-Vous",
+        "Waterloo"
+      ],
+      "correctAnswer": "The Visitors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1982",
+        "The Visitors",
+        "Source: https://www.chartvault.fm/artist/1/abba",
+        "Source: https://hitstory.app/artist/abba?a=ABBA&t=NUMBER+ONES"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which UK No. 3 hit by ABBA reached the US Billboard Adult Contemporary chart at No. 33 in 1983 but missed the Hot 100?",
+      "answers": [
+        "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "Angeleyes",
+        "One of Us",
+        "Money, Money, Money"
+      ],
+      "correctAnswer": "One of Us",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "United States",
+        "1983",
+        "One of Us",
+        "Source: https://www.chartvault.fm/artist/1/abba"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which early ABBA single was credited in the United States to Björn and Benny (with Svenska Flicka)?",
+      "answers": [
+        "He Is Your Brother",
+        "Ring Ring",
+        "Waterloo",
+        "People Need Love"
+      ],
+      "correctAnswer": "People Need Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Singles",
+        "United States",
+        "1972",
+        "Source: https://abbasite.com/articles/abba-in-the-united-states/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single was their first No. 1 in the New Zealand singles chart archive?",
+      "answers": [
+        "I Do, I Do, I Do, I Do, I Do",
+        "SOS",
+        "Mamma Mia",
+        "Fernando"
+      ],
+      "correctAnswer": "I Do, I Do, I Do, I Do, I Do",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1975",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song originally issued as the B-side of I Do, I Do, I Do, I Do, I Do became a No. 2 single in New Zealand?",
+      "answers": [
+        "Intermezzo No. 1",
+        "Rock Me",
+        "Hey, Hey Helen",
+        "Man in the Middle"
+      ],
+      "correctAnswer": "Rock Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1976",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which early ABBA ballad reached No. 8 in New Zealand as a single in 1977?",
+      "answers": [
+        "My Love, My Life",
+        "Disillusion",
+        "I've Been Waiting for You",
+        "I Am Just a Girl"
+      ],
+      "correctAnswer": "I've Been Waiting for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1977",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song reached No. 9 in New Zealand after originally appearing on Waterloo?",
+      "answers": [
+        "Dance (While the Music Still Goes On)",
+        "Watch Out",
+        "Gonna Sing You My Lovesong",
+        "Hasta Mañana"
+      ],
+      "correctAnswer": "Hasta Mañana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1976",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA singles topped the New Zealand chart in 1976: Fernando and Dancing Queen, plus which third hit?",
+      "answers": [
+        "Money, Money, Money",
+        "Mamma Mia",
+        "Ring Ring",
+        "Rock Me"
+      ],
+      "correctAnswer": "Money, Money, Money",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "New Zealand",
+        "1976",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA album spent 77 weeks in the New Zealand chart after debuting in February 1976?",
+      "answers": [
+        "Arrival",
+        "The Best Of",
+        "ABBA",
+        "Waterloo"
+      ],
+      "correctAnswer": "The Best Of",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Albums",
+        "Charts",
+        "New Zealand",
+        "1976",
+        "Source: https://charts.nz/artist/abba-45"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -2365,6 +2942,18 @@
         "semanticScope": "Relevant ABBA live and staged questions and artist-associated legacy entries manually reviewed; full current bank not checked."
       },
       "remaining": "Historical Swedish and German awards: secondary Golden Gramophone evidence found but differing descriptions of basis of award, no sufficiently strong original confirmation. Further international chart coverage, catalogue and full-bank screening remain incomplete."
+    },
+    "USandNZchartReview": {
+      "date": "2026-11-28",
+      "added": 22,
+      "scope": "All original US Billboard Hot 100 entries reviewed against ChartVault and Hitstory, with known previously covered entries retained. The Visitors last Hot 100 entry; One of Us was Adult Contemporary only. New Zealand archived singles and albums checked; noteworthy local variants included.",
+      "limitations": "Direct Billboard site returned HTTP 402; relied on two chart-history archives and official ABBA histories. New Zealand questions cover notable distinct chart facts; other territories and awards need further review. Full current bank remains unscreened.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 91,
+        "exactWordingMatches": 0
+      }
     }
   }
 }
