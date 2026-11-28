@@ -7726,6 +7726,827 @@ const questions = [
       "Source: https://www.officialcharts.com/songs/erasure-abba-esque-ep/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_14375",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What provisional title did Stig Anderson consider before settling on Waterloo?",
+    "answers": [
+      "Honey, Honey",
+      "Honey Pie",
+      "Ring Ring",
+      "Rock'n Roll Band"
+    ],
+    "correctAnswer": "Honey Pie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Waterloo",
+      "Recording",
+      "eurovision",
+      "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14376",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "On which island in the Stockholm archipelago was Benny and Björn's songwriting cabin where Honey, Honey was written?",
+    "answers": [
+      "Viggsö",
+      "Vaxholm",
+      "Gotland",
+      "Öland"
+    ],
+    "correctAnswer": "Viggsö",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Songwriting",
+      "Honey, Honey",
+      "Source: https://abbasite.com/articles/in-focus-honey-honey-a-blueprint-for-pop-excitement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14377",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA single did the UK record company choose as the follow-up to Waterloo instead of Honey, Honey?",
+    "answers": [
+      "So Long",
+      "Hasta Mañana",
+      "SOS",
+      "Ring Ring"
+    ],
+    "correctAnswer": "Ring Ring",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Singles",
+      "UK music",
+      "Source: https://abbasite.com/articles/in-focus-honey-honey-a-blueprint-for-pop-excitement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14378",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which drummer played on the backing track for Honey, Honey?",
+    "answers": [
+      "Per Lindvall",
+      "Roger Palm",
+      "Ola Brunkert",
+      "Åke Sundqvist"
+    ],
+    "correctAnswer": "Ola Brunkert",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1973",
+      "Session musicians",
+      "Honey, Honey",
+      "Drums",
+      "Source: https://abbasite.com/articles/in-focus-honey-honey-a-blueprint-for-pop-excitement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14379",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Australian ABBA number one remained at the top for ten weeks on its original single release?",
+    "answers": [
+      "SOS",
+      "Mamma Mia",
+      "Dancing Queen",
+      "Money, Money, Money"
+    ],
+    "correctAnswer": "Mamma Mia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Australian charts",
+      "Singles",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14380",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "How many UK number-one singles did ABBA achieve between 1974 and 1980?",
+    "answers": [
+      "9",
+      "6",
+      "7",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1970s",
+      "UK Singles Chart",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14381",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song reached number three in the US in 1978, making it their second-biggest American singles chart hit at the time?",
+    "answers": [
+      "The Name of the Game",
+      "Knowing Me, Knowing You",
+      "Summer Night City",
+      "Take a Chance on Me"
+    ],
+    "correctAnswer": "Take a Chance on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1978",
+      "US charts",
+      "Singles",
+      "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14382",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What was the early title of Money, Money, Money during the Arrival sessions?",
+    "answers": [
+      "Miss Fortune",
+      "Working Girl",
+      "Gypsy Girl",
+      "Golden Girl"
+    ],
+    "correctAnswer": "Gypsy Girl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Recording",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14383",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA ballad was first recorded under the title Monsieur, Monsieur?",
+    "answers": [
+      "Knowing Me, Knowing You",
+      "My Love, My Life",
+      "Chiquitita",
+      "I Have a Dream"
+    ],
+    "correctAnswer": "My Love, My Life",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Recording",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14384",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which 10cc hit influenced the backing vocal arrangement of ABBA's My Love, My Life?",
+    "answers": [
+      "I'm Not in Love",
+      "The Things We Do for Love",
+      "Rubber Bullets",
+      "Dreadlock Holiday"
+    ],
+    "correctAnswer": "I'm Not in Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "10cc",
+      "Recording",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14385",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What was the early title of the wordless closing track on Arrival?",
+    "answers": [
+      "Ode to Freedom",
+      "Stockholm Serenade",
+      "Swedish Rhapsody",
+      "Ode to Dalecarlia"
+    ],
+    "correctAnswer": "Ode to Dalecarlia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Instrumental",
+      "Recording",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14386",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Caribbean island did Benny and Björn visit to write material for Super Trouper?",
+    "answers": [
+      "Jamaica",
+      "Aruba",
+      "Barbados",
+      "Trinidad"
+    ],
+    "correctAnswer": "Barbados",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Songwriting",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14387",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Stephen King novel inspired the subject matter of ABBA's The Piper?",
+    "answers": [
+      "Carrie",
+      "The Stand",
+      "The Shining",
+      "Salem's Lot"
+    ],
+    "correctAnswer": "The Stand",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "The Piper",
+      "Stephen King",
+      "Literature crossover",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14388",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which British comedian did Benny and Björn approach about writing a musical set on New Year's Eve?",
+    "answers": [
+      "John Cleese",
+      "Michael Palin",
+      "Eric Idle",
+      "Terry Jones"
+    ],
+    "correctAnswer": "John Cleese",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Happy New Year",
+      "new_year",
+      "musicals",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14389",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which television host featured ABBA's final live performance of their original era in a Swedish studio?",
+    "answers": [
+      "Johnny Carson",
+      "David Frost",
+      "Michael Parkinson",
+      "Dick Cavett"
+    ],
+    "correctAnswer": "Dick Cavett",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "Television",
+      "Live performances",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14390",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which unreleased Super Trouper-era country-style song was excerpted in the ABBA Undeleted medley?",
+    "answers": [
+      "Dream World",
+      "Just Like That",
+      "Burning My Bridges",
+      "Get on the Carousel"
+    ],
+    "correctAnswer": "Burning My Bridges",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Rarities",
+      "ABBA Undeleted",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14391",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA track from Super Trouper drew on a youthful romance Björn remembered from Paris?",
+    "answers": [
+      "The Piper",
+      "Our Last Summer",
+      "Andante, Andante",
+      "Happy New Year"
+    ],
+    "correctAnswer": "Our Last Summer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "summer",
+      "Songwriting",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14392",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which member sang the lead on the single Super Trouper?",
+    "answers": [
+      "Anni-Frid Lyngstad",
+      "Agnetha Fältskog",
+      "Benny Andersson",
+      "Björn Ulvaeus"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Vocals",
+      "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14393",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which musical resulted from Benny and Björn's collaboration with Tim Rice following The Visitors?",
+    "answers": [
+      "Kristina från Duvemåla",
+      "Mamma Mia!",
+      "Evita",
+      "Chess"
+    ],
+    "correctAnswer": "Chess",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "musicals",
+      "Tim Rice",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14394",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was written about dissidents in the Soviet Union?",
+    "answers": [
+      "Soldiers",
+      "Cassandra",
+      "The Visitors",
+      "Under Attack"
+    ],
+    "correctAnswer": "The Visitors",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "The Visitors",
+      "Cold War",
+      "Song meaning",
+      "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14395",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What is the Spanish title of ABBA's When All Is Said and Done?",
+    "answers": [
+      "Se me está escapando",
+      "No hay a quien culpar",
+      "Felicidad",
+      "Conociéndome, Conociéndote"
+    ],
+    "correctAnswer": "No hay a quien culpar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "Spanish recordings",
+      "The Visitors",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14396",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song did ABBA record in Spanish under the title Se me está escapando?",
+    "answers": [
+      "Slipping Through My Fingers",
+      "I Let the Music Speak",
+      "One of Us",
+      "The Winner Takes It All"
+    ],
+    "correctAnswer": "Slipping Through My Fingers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "Spanish recordings",
+      "The Visitors",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14397",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "What is the title of the ABBA compilation devoted to Spanish recordings that was expanded to 15 tracks in 1999?",
+    "answers": [
+      "ABBA Gold",
+      "More ABBA Gold",
+      "ABBA Live",
+      "ABBA Oro"
+    ],
+    "correctAnswer": "ABBA Oro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1999",
+      "Spanish recordings",
+      "Compilations",
+      "Source: https://abbasite.com/articles/abba-en-espanol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14398",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which original ABBA song is celebrated on the limited black sparkling vinyl single issued in August 2026?",
+    "answers": [
+      "Fernando",
+      "Waterloo",
+      "Dancing Queen",
+      "Mamma Mia"
+    ],
+    "correctAnswer": "Dancing Queen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2026",
+      "1976",
+      "Dancing Queen",
+      "Anniversary release",
+      "Source: https://shop.abbasite.com/products/dancing-queen-10-50th-anniversary-sparkling-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14399",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: The Winner Takes It ___",
+    "answers": [
+      "Away",
+      "All",
+      "Home",
+      "Back"
+    ],
+    "correctAnswer": "All",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Missing word",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14400",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: Lay All Your Love on ___",
+    "answers": [
+      "Me",
+      "You",
+      "Us",
+      "Him"
+    ],
+    "correctAnswer": "Me",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1980",
+      "Super Trouper",
+      "Missing word",
+      "valentines",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14401",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: Does Your Mother ___",
+    "answers": [
+      "Care",
+      "Mind",
+      "Agree",
+      "Know"
+    ],
+    "correctAnswer": "Know",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Missing word",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14402",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: The Name of the ___",
+    "answers": [
+      "Song",
+      "Girl",
+      "Game",
+      "Night"
+    ],
+    "correctAnswer": "Game",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1977",
+      "ABBA – The Album",
+      "Missing word",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14403",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: Thank You for the ___",
+    "answers": [
+      "Memory",
+      "Music",
+      "Dance",
+      "Love"
+    ],
+    "correctAnswer": "Music",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1977",
+      "ABBA – The Album",
+      "Missing word",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14404",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Complete the ABBA song title: I Have a ___",
+    "answers": [
+      "Dream",
+      "Wish",
+      "Secret",
+      "Hope"
+    ],
+    "correctAnswer": "Dream",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "Voulez-Vous",
+      "Missing word",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
   }
 ];
 const ids = new Set();
