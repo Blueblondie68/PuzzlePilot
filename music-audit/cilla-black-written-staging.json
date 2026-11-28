@@ -4821,7 +4821,7 @@
     {
       "category": "Music",
       "topic": "Cilla Black",
-      "question": "Which category did Cilla Black win in the NME readers' polls for 1971 and 1972?",
+      "question": "Which category did Cilla Black win in the NME awards listings for 1970, 1971 and 1972?",
       "answers": [
         "British Female Singer",
         "World Female Singer",
@@ -4838,33 +4838,10 @@
         "Pop",
         "Awards",
         "NME Awards",
-        "1971–1972",
-        "Source: https://www.nme.com/nme-awards/awards-history/1972-606209"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Cilla Black",
-      "question": "Which music newspaper's 1972 readers' poll voted Cilla Black the top female singer in Britain?",
-      "answers": [
-        "Record Mirror",
-        "Sounds",
-        "Melody Maker",
-        "Disc and Music Echo"
-      ],
-      "correctAnswer": "Disc and Music Echo",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Cilla Black",
-        "Artist: Cilla Black",
-        "British music",
-        "Pop",
-        "Awards",
-        "Disc Music Poll",
-        "1972",
-        "Source: https://www.worldradiohistory.com/UK/Disc/1972/Disc-1972-02-12-S-OCR.pdf"
+        "1970–1972",
+        "Source: https://www.nme.com/nme-awards/awards-history/1972-606209",
+        "Source: https://www.nme.com/awards-history/1970-606213",
+        "Source: https://www.nme.com/nme-awards/awards-history/1971-606211"
       ],
       "dailyEligible": true
     },
@@ -4942,6 +4919,75 @@
         "Source: https://www.britishcomedyawards.com/past-winners/1996.aspx"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which award did Cilla Black win at the 1997 British Comedy Awards?",
+      "answers": [
+        "Best TV Comedy Newcomer",
+        "Best ITV TV Personality",
+        "Best BBC1 TV Personality",
+        "Best TV Comedy Actress"
+      ],
+      "correctAnswer": "Best ITV TV Personality",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "Awards",
+        "British Comedy Awards",
+        "1997",
+        "Source: https://www.britishcomedyawards.com/past-winners/1997.aspx"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which organisation presented Cilla Black with its inaugural Legends Award in 2014?",
+      "answers": [
+        "Royal Television Society",
+        "BAFTA",
+        "British Comedy Academy",
+        "British Phonographic Industry"
+      ],
+      "correctAnswer": "Royal Television Society",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "Awards",
+        "Royal Television Society",
+        "2014",
+        "Source: https://rts.org.uk/article/rts-legends%C2%A0cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which organisation's awards ceremony recognised Cilla Black with the Working Title Films Lifetime Achievement award in 2004?",
+      "answers": [
+        "British Academy of Film and Television Arts",
+        "Royal Television Society",
+        "National Television Awards",
+        "Women in Film and Television"
+      ],
+      "correctAnswer": "Women in Film and Television",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "Awards",
+        "Women in Film and Television",
+        "2004",
+        "Source: https://www.irishexaminer.com/lifestyle/arid-30178780.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -4961,7 +5007,7 @@
         "answer": "Cilla Black"
       }
     ],
-    "internalQuestionCount": 192,
+    "internalQuestionCount": 194,
     "sourceChecks": "UK 7-inch single pairings crosschecked against 45cat; selected chart, album, biography, reissue and recording details checked against Official Charts, estate, Cherry Red and Abbey Road sources.",
     "lastReview": "2026-11-28",
     "notes": "171 pre-edit draft entries checked against all 81,965 questions in uploaded snapshot; 0 exact normalized wording hits. Final edits and additions require final check. Source corrections and expanded coverage recorded.",
@@ -4986,7 +5032,34 @@
         "https://www.nme.com/nme-awards/awards-history/1971-606211",
         "https://www.nme.com/nme-awards/awards-history/1972-606209"
       ],
-      "remaining": "Current bank-wide cross-subject duplication and further catalogue/awards verification not complete."
-    }
+      "remaining": "Current bank-wide cross-subject duplication and further catalogue/awards verification not complete.",
+      "rechecked": "Official 1996 and 1997 British Comedy Awards archives, NME award listings 1970–72, LJMU fellowship and OBE, BAFTA Special Award, RTS Legends. Disc poll question withheld for original issue confirmation; 2004 lifetime achievement contemporaneous press."
+    },
+    "heldQuestion": {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which music newspaper's 1972 readers' poll voted Cilla Black the top female singer in Britain?",
+      "answers": [
+        "Record Mirror",
+        "Sounds",
+        "Melody Maker",
+        "Disc and Music Echo"
+      ],
+      "correctAnswer": "Disc and Music Echo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Awards",
+        "Disc Music Poll",
+        "1972",
+        "Source: https://www.worldradiohistory.com/UK/Disc/1972/Disc-1972-02-12-S-OCR.pdf"
+      ],
+      "dailyEligible": true
+    },
+    "heldQuestionReason": "Search excerpt does not establish Britain category winner unambiguously; withheld pending inspection of original issue."
   }
 }
