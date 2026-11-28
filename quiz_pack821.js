@@ -33,7 +33,7 @@ const questions = [
     "id": "music_14102",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which original ABBA studio album contains both \"Another Town, Another Train\" and \"Disillusion\"?",
+    "question": "Which ABBA studio album in its international English-language edition contains both \"Another Town, Another Train\" and \"Disillusion\"?",
     "answers": [
       "ABBA (1975)",
       "Ring Ring",
@@ -55,7 +55,9 @@ const questions = [
       "1970s",
       "Another Town, Another Train",
       "Disillusion",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -63,7 +65,7 @@ const questions = [
     "id": "music_14103",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which original ABBA studio album contains both \"People Need Love\" and \"I Saw It in the Mirror\"?",
+    "question": "Which ABBA studio album in its international English-language edition contains both \"People Need Love\" and \"I Saw It in the Mirror\"?",
     "answers": [
       "ABBA – The Album",
       "Super Trouper",
@@ -85,7 +87,9 @@ const questions = [
       "1970s",
       "People Need Love",
       "I Saw It in the Mirror",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -93,7 +97,7 @@ const questions = [
     "id": "music_14104",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which original ABBA studio album contains both \"Nina, Pretty Ballerina\" and \"Love Isn't Easy (But It Sure Is Hard Enough)\"?",
+    "question": "Which ABBA studio album in its international English-language edition contains both \"Nina, Pretty Ballerina\" and \"Love Isn't Easy (But It Sure Is Hard Enough)\"?",
     "answers": [
       "Super Trouper",
       "Voyage",
@@ -115,7 +119,9 @@ const questions = [
       "1970s",
       "Nina, Pretty Ballerina",
       "Love Isn't Easy (But It Sure Is Hard Enough)",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -123,7 +129,7 @@ const questions = [
     "id": "music_14105",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which original ABBA studio album contains both \"Me and Bobby and Bobby's Brother\" and \"He Is Your Brother\"?",
+    "question": "Which ABBA studio album in its international English-language edition contains both \"Me and Bobby and Bobby's Brother\" and \"He Is Your Brother\"?",
     "answers": [
       "Ring Ring",
       "Voyage",
@@ -145,7 +151,9 @@ const questions = [
       "1970s",
       "Me and Bobby and Bobby's Brother",
       "He Is Your Brother",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -153,7 +161,7 @@ const questions = [
     "id": "music_14106",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which original ABBA studio album contains both \"She's My Kind of Girl\" and \"I Am Just a Girl\"?",
+    "question": "Which ABBA studio album in its international English-language edition contains both \"She's My Kind of Girl\" and \"I Am Just a Girl\"?",
     "answers": [
       "ABBA (1975)",
       "Ring Ring",
@@ -175,7 +183,9 @@ const questions = [
       "1970s",
       "She's My Kind of Girl",
       "I Am Just a Girl",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -183,7 +193,7 @@ const questions = [
     "id": "music_14107",
     "category": "Music",
     "topic": "ABBA",
-    "question": "Which of these songs appears on ABBA's album Ring Ring?",
+    "question": "Which of these songs appears on the international English-language edition of Ring Ring?",
     "answers": [
       "Sitting in the Palmtree",
       "Dancing Queen",
@@ -204,7 +214,9 @@ const questions = [
       "1973",
       "1970s",
       "Rock'n Roll Band",
-      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums"
+      "Source: https://shopde.abbasite.com/en/products/abba-abba-the-albums",
+      "International edition",
+      "Source: https://shopde.abbasite.com/en/products/abba-ring-ring"
     ],
     "dailyEligible": true
   },
@@ -1611,7 +1623,7 @@ const questions = [
     "id": "music_14155",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Ring Ring\" in 1974?",
+    "question": "What was the UK singles chart peak of ABBA's \"Ring Ring\" on the original 1974 chart run?",
     "answers": [
       "31",
       "33",
@@ -1640,7 +1652,7 @@ const questions = [
     "id": "music_14156",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"I Do, I Do, I Do, I Do, I Do\" in 1975?",
+    "question": "What was the UK singles chart peak of ABBA's \"I Do, I Do, I Do, I Do, I Do\" on the original 1975 chart run?",
     "answers": [
       "37",
       "39",
@@ -1669,7 +1681,7 @@ const questions = [
     "id": "music_14157",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"SOS\" in 1975?",
+    "question": "What was the UK singles chart peak of ABBA's \"SOS\" on the original 1975 chart run?",
     "answers": [
       "6",
       "5",
@@ -1786,7 +1798,7 @@ const questions = [
     "id": "music_14161",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Money, Money, Money\" in 1976?",
+    "question": "What was the UK singles chart peak of ABBA's \"Money, Money, Money\" on the original 1976 chart run?",
     "answers": [
       "3",
       "2",
@@ -1902,7 +1914,7 @@ const questions = [
     "id": "music_14165",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Summer Night City\" in 1978?",
+    "question": "What was the UK singles chart peak of ABBA's \"Summer Night City\" on the original 1978 chart run?",
     "answers": [
       "5",
       "4",
@@ -1931,7 +1943,7 @@ const questions = [
     "id": "music_14166",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Chiquitita\" in 1979?",
+    "question": "What was the UK singles chart peak of ABBA's \"Chiquitita\" on the original 1979 chart run?",
     "answers": [
       "1",
       "2",
@@ -1962,7 +1974,7 @@ const questions = [
     "id": "music_14167",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Does Your Mother Know\" in 1979?",
+    "question": "What was the UK singles chart peak of ABBA's \"Does Your Mother Know\" on the original 1979 chart run?",
     "answers": [
       "3",
       "5",
@@ -1991,7 +2003,7 @@ const questions = [
     "id": "music_14168",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Angeleyes / Voulez-Vous\" in 1979?",
+    "question": "What was the UK singles chart peak of ABBA's \"Angeleyes / Voulez-Vous\" on the original 1979 chart run?",
     "answers": [
       "2",
       "4",
@@ -2020,7 +2032,7 @@ const questions = [
     "id": "music_14169",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Gimme! Gimme! Gimme! (A Man After Midnight)\" in 1979?",
+    "question": "What was the UK singles chart peak of ABBA's \"Gimme! Gimme! Gimme! (A Man After Midnight)\" on the original 1979 chart run?",
     "answers": [
       "3",
       "2",
@@ -2049,7 +2061,7 @@ const questions = [
     "id": "music_14170",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"I Have a Dream\" in 1979?",
+    "question": "What was the UK Singles Chart peak of \"I Have a Dream\" on its original 1979–80 chart run?",
     "answers": [
       "1",
       "2",
@@ -2136,7 +2148,7 @@ const questions = [
     "id": "music_14173",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Lay All Your Love on Me\" in 1981?",
+    "question": "What was the UK singles chart peak of ABBA's \"Lay All Your Love on Me\" on the original 1981 chart run?",
     "answers": [
       "7",
       "6",
@@ -2165,7 +2177,7 @@ const questions = [
     "id": "music_14174",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"One of Us\" in 1981?",
+    "question": "What was the UK singles chart peak of ABBA's \"One of Us\" on the original 1981 chart run?",
     "answers": [
       "2",
       "3",
@@ -2194,7 +2206,7 @@ const questions = [
     "id": "music_14175",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Head Over Heels\" in 1982?",
+    "question": "What was the UK singles chart peak of ABBA's \"Head Over Heels\" on the original 1982 chart run?",
     "answers": [
       "24",
       "26",
@@ -2223,7 +2235,7 @@ const questions = [
     "id": "music_14176",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"The Day Before You Came\" in 1982?",
+    "question": "What was the UK singles chart peak of ABBA's \"The Day Before You Came\" on the original 1982 chart run?",
     "answers": [
       "31",
       "33",
@@ -2252,7 +2264,7 @@ const questions = [
     "id": "music_14177",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Under Attack\" in 1982?",
+    "question": "What was the UK singles chart peak of ABBA's \"Under Attack\" on the original 1982 chart run?",
     "answers": [
       "26",
       "25",
@@ -2281,7 +2293,7 @@ const questions = [
     "id": "music_14178",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Thank You for the Music\" in 1983?",
+    "question": "What was the UK singles chart peak of ABBA's \"Thank You for the Music\" on the original 1983 chart run?",
     "answers": [
       "32",
       "33",
@@ -2310,7 +2322,7 @@ const questions = [
     "id": "music_14179",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Dancing Queen\" in 1992?",
+    "question": "What was the UK Singles Chart peak of the 1992 reissue of \"Dancing Queen\"?",
     "answers": [
       "15",
       "17",
@@ -2339,7 +2351,7 @@ const questions = [
     "id": "music_14180",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Don't Shut Me Down\" in 2021?",
+    "question": "What was the UK singles chart peak of ABBA's \"Don't Shut Me Down\" on the original 2021 chart run?",
     "answers": [
       "8",
       "10",
@@ -2368,7 +2380,7 @@ const questions = [
     "id": "music_14181",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"I Still Have Faith in You\" in 2021?",
+    "question": "What was the UK singles chart peak of ABBA's \"I Still Have Faith in You\" on the original 2021 chart run?",
     "answers": [
       "14",
       "13",
@@ -2397,7 +2409,7 @@ const questions = [
     "id": "music_14182",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Just a Notion\" in 2021?",
+    "question": "What was the UK singles chart peak of ABBA's \"Just a Notion\" on the original 2021 chart run?",
     "answers": [
       "58",
       "59",
@@ -2426,7 +2438,7 @@ const questions = [
     "id": "music_14183",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"When You Danced with Me\" in 2021?",
+    "question": "What was the UK singles chart peak of ABBA's \"When You Danced with Me\" on the original 2021 chart run?",
     "answers": [
       "66",
       "68",
@@ -2455,7 +2467,7 @@ const questions = [
     "id": "music_14184",
     "category": "Music",
     "topic": "ABBA",
-    "question": "What was the UK singles chart peak of ABBA's \"Little Things\" in 2021?",
+    "question": "What was the UK singles chart peak of ABBA's \"Little Things\" on the original 2021 chart run?",
     "answers": [
       "60",
       "62",
@@ -7043,6 +7055,559 @@ const questions = [
       "Awards",
       "ABBA Voyage",
       "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14351",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which track accompanied Fernando on the original Polar single and the Arrival anniversary singles set?",
+    "answers": [
+      "Tropical Loveland",
+      "That's Me",
+      "Hey, Hey Helen",
+      "Crazy World"
+    ],
+    "correctAnswer": "Hey, Hey Helen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Fernando",
+      "Singles",
+      "B-sides",
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14352",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which track was paired with Money, Money, Money in the Arrival anniversary singles set?",
+    "answers": [
+      "Happy Hawaii",
+      "That's Me",
+      "Hey, Hey Helen",
+      "Crazy World"
+    ],
+    "correctAnswer": "Crazy World",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Money, Money, Money",
+      "B-sides",
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14353",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which non-album song accompanied Knowing Me, Knowing You on its single release?",
+    "answers": [
+      "Happy Hawaii",
+      "Crazy World",
+      "Santa Rosa",
+      "Lovelight"
+    ],
+    "correctAnswer": "Happy Hawaii",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1977",
+      "Arrival",
+      "Knowing Me, Knowing You",
+      "B-sides",
+      "Source: https://abbaomnibus.com/discs/arrival-the-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14354",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which Arrival song developed from an earlier recording called Happy Hawaii?",
+    "answers": [
+      "Tiger",
+      "Why Did It Have to Be Me",
+      "Dum Dum Diddle",
+      "That's Me"
+    ],
+    "correctAnswer": "Why Did It Have to Be Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Happy Hawaii",
+      "Recording history",
+      "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14355",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which member took the lead vocal on Money, Money, Money?",
+    "answers": [
+      "Agnetha Fältskog",
+      "Björn Ulvaeus",
+      "Anni-Frid Lyngstad",
+      "Benny Andersson"
+    ],
+    "correctAnswer": "Anni-Frid Lyngstad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Money, Money, Money",
+      "Vocals",
+      "Source: https://abbaomnibus.com/discs/arrival/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14356",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who played the electric guitar part on Money, Money, Money?",
+    "answers": [
+      "Lasse Wellander",
+      "Rutger Gunnarsson",
+      "Ola Brunkert",
+      "Anders Glenmark"
+    ],
+    "correctAnswer": "Anders Glenmark",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Money, Money, Money",
+      "Session musicians",
+      "Source: https://abbaomnibus.com/discs/arrival/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14357",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which wind instrument does Lasse Carlsson play on Why Did It Have to Be Me?",
+    "answers": [
+      "Saxophone",
+      "Trumpet",
+      "Trombone",
+      "Clarinet"
+    ],
+    "correctAnswer": "Saxophone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Session musicians",
+      "Instruments",
+      "Source: https://abbaomnibus.com/discs/arrival/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14358",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who arranged the strings on the instrumental title track of Arrival?",
+    "answers": [
+      "Rutger Gunnarsson",
+      "Anders Dahl",
+      "Michael B. Tretow",
+      "Rune Söderqvist"
+    ],
+    "correctAnswer": "Anders Dahl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "String arrangement",
+      "Source: https://abbaomnibus.com/discs/arrival/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14359",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who photographed the cover of ABBA's Arrival album?",
+    "answers": [
+      "Lasse Larsson",
+      "Rune Söderqvist",
+      "Ola Lager",
+      "Hans Arnold"
+    ],
+    "correctAnswer": "Ola Lager",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Arrival",
+      "Album artwork",
+      "Source: https://abbaomnibus.com/discs/arrival/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14360",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who devised the ABBA logo featuring the reversed letter B?",
+    "answers": [
+      "Stig Anderson",
+      "Ola Lager",
+      "Hans Arnold",
+      "Rune Söderqvist"
+    ],
+    "correctAnswer": "Rune Söderqvist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "Logo",
+      "Design",
+      "Source: https://abbasite.com/people/rune-soderqvist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14361",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which bass guitarist dressed as Napoleon for the cover of Waterloo?",
+    "answers": [
+      "Mike Watson",
+      "Rutger Gunnarsson",
+      "Lasse Wellander",
+      "Ola Brunkert"
+    ],
+    "correctAnswer": "Mike Watson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1974",
+      "Waterloo",
+      "Album artwork",
+      "Session musicians",
+      "Source: https://abbasite.com/people/mike-watson/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14362",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Who painted the unusual artwork used on the original Swedish Greatest Hits sleeve?",
+    "answers": [
+      "Rune Söderqvist",
+      "Hans Arnold",
+      "Ola Lager",
+      "Julius Kronberg"
+    ],
+    "correctAnswer": "Hans Arnold",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1975",
+      "Greatest Hits",
+      "Album artwork",
+      "Source: https://abbasite.com/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14363",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which song's development is documented in the demo medley From a Twinkling Star to a Passing Angel?",
+    "answers": [
+      "Soldiers",
+      "One of Us",
+      "Like an Angel Passing Through My Room",
+      "The Visitors"
+    ],
+    "correctAnswer": "Like an Angel Passing Through My Room",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1981",
+      "2012",
+      "The Visitors",
+      "Demos",
+      "Rarities",
+      "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-more-details-about-the-track-listing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14364",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which British television programme featured ABBA's November 1982 London appearance included on The Visitors deluxe DVD?",
+    "answers": [
+      "Top of the Pops",
+      "The Old Grey Whistle Test",
+      "The Tube",
+      "The Late Late Breakfast Show"
+    ],
+    "correctAnswer": "The Late Late Breakfast Show",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1982",
+      "The Visitors",
+      "TV",
+      "Archive performances",
+      "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-released-in-april/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14365",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which unreleased-era track appears as a bonus recording on the 2010 deluxe edition of Voulez-Vous?",
+    "answers": [
+      "Dream World",
+      "Cassandra",
+      "You Owe Me One",
+      "Should I Laugh or Cry"
+    ],
+    "correctAnswer": "Dream World",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1979",
+      "2010",
+      "Voulez-Vous",
+      "Rarities",
+      "Source: https://abbasite.com/articles/voulez-vous-deluxe-edition-track-listing-and-release-date-revealed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14366",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA song was used prominently in the second episode of the fifth season of Stranger Things?",
+    "answers": [
+      "Waterloo",
+      "Fernando",
+      "SOS",
+      "Dancing Queen"
+    ],
+    "correctAnswer": "Fernando",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2025",
+      "TV",
+      "Stranger Things",
+      "Soundtracks",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14367",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which recording was issued alongside Lay All Your Love on Me on the 2026 Valentine's vinyl release?",
+    "answers": [
+      "Our Last Summer",
+      "Andante, Andante",
+      "My Love, My Life",
+      "The Way Old Friends Do"
+    ],
+    "correctAnswer": "My Love, My Life",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2026",
+      "valentines",
+      "Singles",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14368",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which hit reached one billion views on YouTube in the summer of 2025?",
+    "answers": [
+      "Waterloo",
+      "Fernando",
+      "SOS",
+      "Dancing Queen"
+    ],
+    "correctAnswer": "Dancing Queen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2025",
+      "Music videos",
+      "YouTube",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14369",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which single reached one billion Spotify streams in the summer of 2025?",
+    "answers": [
+      "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "Waterloo",
+      "Fernando",
+      "SOS"
+    ],
+    "correctAnswer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "2025",
+      "Streaming",
+      "Spotify",
+      "Source: https://abbasite.com/story/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_14370",
+    "category": "Music",
+    "topic": "ABBA",
+    "question": "Which ABBA studio album spent ten weeks at number one on the UK Albums Chart?",
+    "answers": [
+      "The Visitors",
+      "Arrival",
+      "Voulez-Vous",
+      "Super Trouper"
+    ],
+    "correctAnswer": "Arrival",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABBA",
+      "Artist: ABBA",
+      "Swedish music",
+      "Pop",
+      "Groups",
+      "1976",
+      "UK Albums Chart",
+      "Albums",
+      "Source: https://www.officialcharts.com/artist/8604/abba/"
     ],
     "dailyEligible": true
   }
