@@ -1734,6 +1734,182 @@
         "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which category did ABBA Voyage win at the 2023 Visual Effects Society Awards?",
+      "answers": [
+        "Outstanding Visual Effects in a Special Venue Project",
+        "Outstanding Visual Effects in a Photoreal Feature",
+        "Outstanding Animated Character in a Commercial",
+        "Outstanding Visual Effects in a Photoreal Episode"
+      ],
+      "correctAnswer": "Outstanding Visual Effects in a Special Venue Project",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "ABBA Voyage",
+        "2023",
+        "Source: https://vesglobal.org/press-releases/visual-effects-society-announces-winners-of-the-21st-annual-ves-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which category included ABBA Voyage on the shortlist at the 2023 TPi Awards?",
+      "answers": [
+        "Favourite Staging Company",
+        "Live Production of the Year",
+        "Favourite Video Rental Company",
+        "Favourite Freight Company"
+      ],
+      "correctAnswer": "Live Production of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "ABBA Voyage",
+        "2023",
+        "Source: https://tpiawards.com/2023/winners2023/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which category did ABBA Voyage win at the 2024 UKinbound Awards for Excellence?",
+      "answers": [
+        "Tour Operator of the Year",
+        "Destination of the Year",
+        "Individual Attraction of the Year",
+        "Accommodation Provider of the Year"
+      ],
+      "correctAnswer": "Individual Attraction of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "ABBA Voyage",
+        "2024",
+        "Source: https://www.ukinbound.org/uki-news/successes-of-inbound-tourism-industry-celebrated-at-ukinbounds-awards-for-excellence-2024/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which award did ABBA Voyage win at the 2026 Group Leisure & Travel Awards?",
+      "answers": [
+        "Best Guided Tour",
+        "Best UK Destination",
+        "Best International Destination",
+        "Best Event or Live Experience"
+      ],
+      "correctAnswer": "Best Event or Live Experience",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "ABBA Voyage",
+        "2026",
+        "Source: https://www.groupleisureandtravel.com/glt-awards/glt-awards-2026-the-results-in-full/86084.article"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many weeks did Dancing Queen spend at No. 1 on the Australian singles chart in 1976?",
+      "answers": [
+        "Eight",
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Australia",
+        "Dancing Queen",
+        "1976",
+        "Source: https://abbasite.com/today/today-246/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which Australian city did ABBA perform a single concert on 8 March 1977 that sold 20,000 tickets?",
+      "answers": [
+        "Perth",
+        "Adelaide",
+        "Melbourne",
+        "Brisbane"
+      ],
+      "correctAnswer": "Adelaide",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Tours",
+        "Australia",
+        "1977",
+        "Source: https://www.nfsa.gov.au/collection/item/abba-live-australia-tour-program"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which studios was the 2026 50th-anniversary vinyl reissue of Dancing Queen remastered?",
+      "answers": [
+        "Polar Studios",
+        "AIR Studios",
+        "Abbey Road Studios",
+        "Sunset Sound"
+      ],
+      "correctAnswer": "Abbey Road Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Reissues",
+        "Dancing Queen",
+        "2026",
+        "Source: https://shop.abbasite.com/products/dancing-queen-10-50th-anniversary-sparkling-vinyl"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -1837,6 +2013,19 @@
         "Current full bank retrieval/semantic comparison unavailable via GitHub code search; original archive and Pack 821 checked only.",
         "Remaining written research and images/lyrics not yet complete."
       ]
+    },
+    "voyageAndAustraliaReview": {
+      "date": "2026-11-28",
+      "added": 7,
+      "scope": "Verified production awards and nomination, Australian chart and tour details, current anniversary reissue. TPi nominee, not winner; existing Swedish government award, BRIT Billion, anniversary song and TV tie-ins already covered in live pack. No unsupported older awards added.",
+      "checks": {
+        "legacyRows": 14100,
+        "livePackQuestions": 353,
+        "previousStaged": 71,
+        "exactWordingMatches": 0,
+        "semanticScope": "Manual comparison against ABBA live and staged questions and relevant legacy ABBA records only; full current bank remains unresolved."
+      },
+      "remaining": "Historical award records identified in previous review still need independent corroboration; further international chart and catalogue coverage, current bank screening, pictures and lyrics remain outstanding."
     }
   }
 }
