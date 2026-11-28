@@ -496,7 +496,7 @@
         "Pop",
         "Singles",
         "1981",
-        "Source: https://www.45cat.com/record/abba2621"
+        "Source: https://abbaomnibus.com/songs/lay-all-your-love-on-me-2/"
       ],
       "dailyEligible": true
     },
@@ -665,10 +665,15 @@
     },
     "ukSinglesRecheck": {
       "source": "https://www.45cat.com/artist/abba/uk",
-      "scope": "Original UK commercial single pairings 1973–1983 and 1981 12-inch format; compared to anniversary box-specific questions. Ring Ring, Mamma Mia and Thank You for the Music original UK pairings added; remaining standard UK pairings already represented, including Fernando, Money Money Money, Dancing Queen and later singles.",
+      "scope": "Original UK 7-inch pairings checked against 45cat listing; 1981 12-inch-only format separately corroborated by ABBA Omnibus. Anniversary-box questions retained when they test the same pairings rather than duplicated; original variant pairings covered separately.",
       "added": 5,
       "raritiesAdded": 6,
       "awardCorrections": 2
+    },
+    "legacyCheck": {
+      "rows": 14100,
+      "exactMatches": 0,
+      "scope": "All ten original source JSON archives parsed; 26 supplement questions compared before the final Happy Hawaii item, whose wording separately checked against Pack 821. Fourteen legacy rows had ABBA references; none tested the same newly added facts. Current live bank beyond original archive not screened."
     }
   }
 }
