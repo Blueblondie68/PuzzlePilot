@@ -1,0 +1,2742 @@
+{
+  "status": "DRAFT - NOT LIVE; no permanent IDs allocated",
+  "originalQuestions": [
+    {
+      "pack": 25,
+      "id": "music_0578"
+    },
+    {
+      "pack": 27,
+      "id": "music_0770"
+    }
+  ],
+  "remaining": [
+    "Check against complete current question bank including TV, film, retired and unconnected packs; code search returned no matches and container has no GitHub network access.",
+    "Complete remaining album track, music awards and songwriter/rarity coverage; verify later catalogue and 2026 developments.",
+    "Picture assets and album-cover permissions outstanding. Do not connect or mark artist complete."
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Love of the Loved'?",
+      "answers": [
+        "Shy of Love",
+        "Just for You",
+        "Suffer Now I Must",
+        "He Won't Ask Me"
+      ],
+      "correctAnswer": "Shy of Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "B-sides",
+        "Love of the Loved",
+        "Shy of Love",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Anyone Who Had a Heart'?",
+      "answers": [
+        "Is It Love?",
+        "Just for You",
+        "Suffer Now I Must",
+        "He Won't Ask Me"
+      ],
+      "correctAnswer": "Just for You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "B-sides",
+        "Anyone Who Had a Heart",
+        "Just for You",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'You're My World'?",
+      "answers": [
+        "Is It Love?",
+        "I Don't Want to Know",
+        "Suffer Now I Must",
+        "He Won't Ask Me"
+      ],
+      "correctAnswer": "Suffer Now I Must",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "B-sides",
+        "You're My World",
+        "Suffer Now I Must",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'It's for You'?",
+      "answers": [
+        "Is It Love?",
+        "I Don't Want to Know",
+        "Yesterday",
+        "He Won't Ask Me"
+      ],
+      "correctAnswer": "He Won't Ask Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "B-sides",
+        "It's for You",
+        "He Won't Ask Me",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'You've Lost That Lovin' Feelin''?",
+      "answers": [
+        "Is It Love?",
+        "I Don't Want to Know",
+        "Yesterday",
+        "Night Time Is Here"
+      ],
+      "correctAnswer": "Is It Love?",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "B-sides",
+        "You've Lost That Lovin' Feelin'",
+        "Is It Love?",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'I've Been Wrong Before'?",
+      "answers": [
+        "The Right One Is Left",
+        "I Don't Want to Know",
+        "Yesterday",
+        "Night Time Is Here"
+      ],
+      "correctAnswer": "I Don't Want to Know",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "B-sides",
+        "I've Been Wrong Before",
+        "I Don't Want to Know",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Love's Just a Broken Heart'?",
+      "answers": [
+        "The Right One Is Left",
+        "For No One",
+        "Yesterday",
+        "Night Time Is Here"
+      ],
+      "correctAnswer": "Yesterday",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "B-sides",
+        "Love's Just a Broken Heart",
+        "Yesterday",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Alfie'?",
+      "answers": [
+        "The Right One Is Left",
+        "For No One",
+        "Over My Head",
+        "Night Time Is Here"
+      ],
+      "correctAnswer": "Night Time Is Here",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "B-sides",
+        "Alfie",
+        "Night Time Is Here",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Don't Answer Me'?",
+      "answers": [
+        "The Right One Is Left",
+        "For No One",
+        "Over My Head",
+        "From Now On"
+      ],
+      "correctAnswer": "The Right One Is Left",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "B-sides",
+        "Don't Answer Me",
+        "The Right One Is Left",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'A Fool Am I'?",
+      "answers": [
+        "I Couldn't Take My Eyes Off You",
+        "For No One",
+        "Over My Head",
+        "From Now On"
+      ],
+      "correctAnswer": "For No One",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "B-sides",
+        "A Fool Am I",
+        "For No One",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'What Good Am I?'?",
+      "answers": [
+        "I Couldn't Take My Eyes Off You",
+        "Work Is a Four Letter Word",
+        "Over My Head",
+        "From Now On"
+      ],
+      "correctAnswer": "Over My Head",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1967",
+        "B-sides",
+        "What Good Am I?",
+        "Over My Head",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'I Only Live to Love You'?",
+      "answers": [
+        "I Couldn't Take My Eyes Off You",
+        "Work Is a Four Letter Word",
+        "London Bridge",
+        "From Now On"
+      ],
+      "correctAnswer": "From Now On",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1967",
+        "B-sides",
+        "I Only Live to Love You",
+        "From Now On",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Step Inside Love'?",
+      "answers": [
+        "I Couldn't Take My Eyes Off You",
+        "Work Is a Four Letter Word",
+        "London Bridge",
+        "Liverpool Lullaby"
+      ],
+      "correctAnswer": "I Couldn't Take My Eyes Off You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "B-sides",
+        "Step Inside Love",
+        "I Couldn't Take My Eyes Off You",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Where Is Tomorrow?'?",
+      "answers": [
+        "It Feels So Good",
+        "Work Is a Four Letter Word",
+        "London Bridge",
+        "Liverpool Lullaby"
+      ],
+      "correctAnswer": "Work Is a Four Letter Word",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "B-sides",
+        "Where Is Tomorrow?",
+        "Work Is a Four Letter Word",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Surround Yourself with Sorrow'?",
+      "answers": [
+        "It Feels So Good",
+        "That's Why I Love You",
+        "London Bridge",
+        "Liverpool Lullaby"
+      ],
+      "correctAnswer": "London Bridge",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "B-sides",
+        "Surround Yourself with Sorrow",
+        "London Bridge",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Conversations'?",
+      "answers": [
+        "It Feels So Good",
+        "That's Why I Love You",
+        "La La La Lu",
+        "Liverpool Lullaby"
+      ],
+      "correctAnswer": "Liverpool Lullaby",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "B-sides",
+        "Conversations",
+        "Liverpool Lullaby",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'If I Thought You'd Ever Change Your Mind'?",
+      "answers": [
+        "It Feels So Good",
+        "That's Why I Love You",
+        "La La La Lu",
+        "Down in the City"
+      ],
+      "correctAnswer": "It Feels So Good",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "B-sides",
+        "If I Thought You'd Ever Change Your Mind",
+        "It Feels So Good",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Child of Mine'?",
+      "answers": [
+        "Silly Wasn't I?",
+        "That's Why I Love You",
+        "La La La Lu",
+        "Down in the City"
+      ],
+      "correctAnswer": "That's Why I Love You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1970",
+        "B-sides",
+        "Child of Mine",
+        "That's Why I Love You",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Something Tells Me (Something's Gonna Happen Tonight)'?",
+      "answers": [
+        "Silly Wasn't I?",
+        "Someone",
+        "La La La Lu",
+        "Down in the City"
+      ],
+      "correctAnswer": "La La La Lu",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "B-sides",
+        "Something Tells Me (Something's Gonna Happen Tonight)",
+        "La La La Lu",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'The World I Wish for You'?",
+      "answers": [
+        "Silly Wasn't I?",
+        "Someone",
+        "Never Run Out (of You)",
+        "Down in the City"
+      ],
+      "correctAnswer": "Down in the City",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1972",
+        "B-sides",
+        "The World I Wish for You",
+        "Down in the City",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'You You You'?",
+      "answers": [
+        "Silly Wasn't I?",
+        "Someone",
+        "Never Run Out (of You)",
+        "Anything That You Might Say"
+      ],
+      "correctAnswer": "Silly Wasn't I?",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1972",
+        "B-sides",
+        "You You You",
+        "Silly Wasn't I?",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Baby We Can't Go Wrong'?",
+      "answers": [
+        "Little Bit of Understanding",
+        "Someone",
+        "Never Run Out (of You)",
+        "Anything That You Might Say"
+      ],
+      "correctAnswer": "Someone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "B-sides",
+        "Baby We Can't Go Wrong",
+        "Someone",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'I'll Have to Say I Love You in a Song'?",
+      "answers": [
+        "Little Bit of Understanding",
+        "To Know Him Is to Love Him",
+        "Never Run Out (of You)",
+        "Anything That You Might Say"
+      ],
+      "correctAnswer": "Never Run Out (of You)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "B-sides",
+        "I'll Have to Say I Love You in a Song",
+        "Never Run Out (of You)",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'He Was a Writer'?",
+      "answers": [
+        "Little Bit of Understanding",
+        "To Know Him Is to Love Him",
+        "It's Now",
+        "Anything That You Might Say"
+      ],
+      "correctAnswer": "Anything That You Might Say",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "B-sides",
+        "He Was a Writer",
+        "Anything That You Might Say",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Alfie Darling'?",
+      "answers": [
+        "Little Bit of Understanding",
+        "To Know Him Is to Love Him",
+        "It's Now",
+        "I Believe (When I Fall in Love It Will Be Forever)"
+      ],
+      "correctAnswer": "Little Bit of Understanding",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1975",
+        "B-sides",
+        "Alfie Darling",
+        "Little Bit of Understanding",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'I'll Take a Tango'?",
+      "answers": [
+        "Keep Your Mind on Love",
+        "To Know Him Is to Love Him",
+        "It's Now",
+        "I Believe (When I Fall in Love It Will Be Forever)"
+      ],
+      "correctAnswer": "To Know Him Is to Love Him",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1975",
+        "B-sides",
+        "I'll Take a Tango",
+        "To Know Him Is to Love Him",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Little Things Mean a Lot'?",
+      "answers": [
+        "Keep Your Mind on Love",
+        "I Couldn't Make My Mind Up",
+        "It's Now",
+        "I Believe (When I Fall in Love It Will Be Forever)"
+      ],
+      "correctAnswer": "It's Now",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "B-sides",
+        "Little Things Mean a Lot",
+        "It's Now",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Easy in Your Company'?",
+      "answers": [
+        "Keep Your Mind on Love",
+        "I Couldn't Make My Mind Up",
+        "Opening Night",
+        "I Believe (When I Fall in Love It Will Be Forever)"
+      ],
+      "correctAnswer": "I Believe (When I Fall in Love It Will Be Forever)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "B-sides",
+        "Easy in Your Company",
+        "I Believe (When I Fall in Love It Will Be Forever)",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'I Wanted to Call It Off'?",
+      "answers": [
+        "Keep Your Mind on Love",
+        "I Couldn't Make My Mind Up",
+        "Opening Night",
+        "You've Lost That Lovin' Feelin'"
+      ],
+      "correctAnswer": "Keep Your Mind on Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1977",
+        "B-sides",
+        "I Wanted to Call It Off",
+        "Keep Your Mind on Love",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Silly Boy'?",
+      "answers": [
+        "Put Your Heart Where Your Love Is",
+        "I Couldn't Make My Mind Up",
+        "Opening Night",
+        "You've Lost That Lovin' Feelin'"
+      ],
+      "correctAnswer": "I Couldn't Make My Mind Up",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1978",
+        "B-sides",
+        "Silly Boy",
+        "I Couldn't Make My Mind Up",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'The Other Woman'?",
+      "answers": [
+        "Put Your Heart Where Your Love Is",
+        "Shy of Love",
+        "Opening Night",
+        "You've Lost That Lovin' Feelin'"
+      ],
+      "correctAnswer": "Opening Night",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1978",
+        "B-sides",
+        "The Other Woman",
+        "Opening Night",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'There's a Need in Me'?",
+      "answers": [
+        "Put Your Heart Where Your Love Is",
+        "Shy of Love",
+        "Just for You",
+        "You've Lost That Lovin' Feelin'"
+      ],
+      "correctAnswer": "You've Lost That Lovin' Feelin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1985",
+        "B-sides",
+        "There's a Need in Me",
+        "You've Lost That Lovin' Feelin'",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song appeared on the B-side of Cilla Black's original UK single 'Surprise Surprise'?",
+      "answers": [
+        "Put Your Heart Where Your Love Is",
+        "Shy of Love",
+        "Just for You",
+        "Suffer Now I Must"
+      ],
+      "correctAnswer": "Put Your Heart Where Your Love Is",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1985",
+        "B-sides",
+        "Surprise Surprise",
+        "Put Your Heart Where Your Love Is",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was Cilla Black's first UK chart single?",
+      "answers": [
+        "Alfie",
+        "Love of the Loved",
+        "It's for You",
+        "You're My World"
+      ],
+      "correctAnswer": "Love of the Loved",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which singer had recorded 'Anyone Who Had a Heart' before Cilla Black's UK hit?",
+      "answers": [
+        "Dusty Springfield",
+        "Shirley Bassey",
+        "Dionne Warwick",
+        "Petula Clark"
+      ],
+      "correctAnswer": "Dionne Warwick",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Cover versions",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which songwriting partnership composed 'Anyone Who Had a Heart'?",
+      "answers": [
+        "Gerry Goffin and Carole King",
+        "Barry Mann and Cynthia Weil",
+        "Ellie Greenwich and Jeff Barry",
+        "Burt Bacharach and Hal David"
+      ],
+      "correctAnswer": "Burt Bacharach and Hal David",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Songwriters",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "From which language was the song 'You're My World' adapted into English?",
+      "answers": [
+        "Italian",
+        "French",
+        "Spanish",
+        "German"
+      ],
+      "correctAnswer": "Italian",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "Cover versions",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "How many weeks did Cilla Black's 'Anyone Who Had a Heart' spend at No. 1 in the UK in 1964?",
+      "answers": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "How many weeks did Cilla Black's 'You're My World' spend at No. 1 in the UK?",
+      "answers": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the UK chart peak of Cilla Black's version of 'You've Lost That Lovin' Feelin''?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Near-miss No. 1",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which record was at No. 1 on the UK chart when Cilla Black's 'You've Lost That Lovin' Feelin'' reached No. 2?",
+      "answers": [
+        "Go Now",
+        "Downtown",
+        "The Last Time",
+        "I Feel Fine"
+      ],
+      "correctAnswer": "Go Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Near-miss No. 1",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19650128/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Whose rival version of 'You've Lost That Lovin' Feelin'' reached UK No. 1 the following week?",
+      "answers": [
+        "The Searchers",
+        "The Righteous Brothers",
+        "The Walker Brothers",
+        "The Everly Brothers"
+      ],
+      "correctAnswer": "The Righteous Brothers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Cover versions",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19650204/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached UK No. 7 in 1964?",
+      "answers": [
+        "Don't Answer Me",
+        "What Good Am I?",
+        "It's for You",
+        "Love of the Loved"
+      ],
+      "correctAnswer": "It's for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1964",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of these Cilla Black singles reached No. 5 in the UK in 1966?",
+      "answers": [
+        "A Fool Am I",
+        "Where Is Tomorrow?",
+        "What Good Am I?",
+        "Love's Just a Broken Heart"
+      ],
+      "correctAnswer": "Love's Just a Broken Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the UK chart peak of Cilla Black's 'Don't Answer Me'?",
+      "answers": [
+        "6",
+        "2",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of these Cilla Black singles reached No. 13 in the UK?",
+      "answers": [
+        "You're My World",
+        "A Fool Am I",
+        "Step Inside Love",
+        "Conversations"
+      ],
+      "correctAnswer": "A Fool Am I",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 8 in the UK in 1968?",
+      "answers": [
+        "Child of Mine",
+        "A Fool Am I",
+        "Step Inside Love",
+        "Where Is Tomorrow?"
+      ],
+      "correctAnswer": "Step Inside Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which of these Cilla Black singles reached No. 3 in the UK in 1969?",
+      "answers": [
+        "Where Is Tomorrow?",
+        "What Good Am I?",
+        "Child of Mine",
+        "Surround Yourself with Sorrow"
+      ],
+      "correctAnswer": "Surround Yourself with Sorrow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 3 in the UK in 1971?",
+      "answers": [
+        "Something Tells Me (Something's Gonna Happen Tonight)",
+        "The World I Wish for You",
+        "Baby We Can't Go Wrong",
+        "You You You"
+      ],
+      "correctAnswer": "Something Tells Me (Something's Gonna Happen Tonight)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black single reached No. 36 in the UK in 1974?",
+      "answers": [
+        "Alfie Darling",
+        "Baby We Can't Go Wrong",
+        "Child of Mine",
+        "He Was a Writer"
+      ],
+      "correctAnswer": "Baby We Can't Go Wrong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which label first signed Cilla Black as a recording artist?",
+      "answers": [
+        "Pye",
+        "Columbia",
+        "Parlophone",
+        "Decca"
+      ],
+      "correctAnswer": "Parlophone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Record labels",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who managed Cilla Black when she signed her first recording contract?",
+      "answers": [
+        "Andrew Loog Oldham",
+        "Larry Parnes",
+        "Don Arden",
+        "Brian Epstein"
+      ],
+      "correctAnswer": "Brian Epstein",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Management",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who produced Cilla Black's debut album?",
+      "answers": [
+        "George Martin",
+        "Joe Meek",
+        "Mickie Most",
+        "Tony Hatch"
+      ],
+      "correctAnswer": "George Martin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Producers",
+        "Source: https://www.cillablack.com/discography/cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was Cilla Black's debut studio album called?",
+      "answers": [
+        "Images",
+        "Cilla",
+        "Cilla Sings a Rainbow",
+        "Sher-oo!"
+      ],
+      "correctAnswer": "Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Albums",
+        "Source: https://www.cillablack.com/discography/cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album included her recording of 'Dancing in the Street'?",
+      "answers": [
+        "Modern Priscilla",
+        "Especially for You",
+        "Cilla",
+        "Images"
+      ],
+      "correctAnswer": "Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album contained 'Ol' Man River'?",
+      "answers": [
+        "Sweet Inspiration",
+        "In My Life",
+        "Cilla's World",
+        "Cilla"
+      ],
+      "correctAnswer": "Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1965",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album reached UK No. 4 in 1966?",
+      "answers": [
+        "Cilla Sings a Rainbow",
+        "Cilla",
+        "Sher-oo!",
+        "Images"
+      ],
+      "correctAnswer": "Cilla Sings a Rainbow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which album included Cilla Black's recording of 'What the World Needs Now Is Love'?",
+      "answers": [
+        "Modern Priscilla",
+        "Sher-oo!",
+        "Cilla",
+        "Images"
+      ],
+      "correctAnswer": "Sher-oo!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/sher-oo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album featured 'Misty Roses'?",
+      "answers": [
+        "Especially for You",
+        "Day by Day with Cilla",
+        "Sher-oo!",
+        "In My Life"
+      ],
+      "correctAnswer": "Sher-oo!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/sher-oo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's 1969 album: 'Surround Yourself with ...'.",
+      "answers": [
+        "Love",
+        "Music",
+        "Sorrow",
+        "Cilla"
+      ],
+      "correctAnswer": "Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1969",
+        "Missing titles",
+        "Source: https://www.cillablack.com/album-category/studio-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete Cilla Black's 1970 album title: 'Sweet ...'.",
+      "answers": [
+        "Inspiration",
+        "Memories",
+        "Dreams",
+        "Music"
+      ],
+      "correctAnswer": "Inspiration",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1970",
+        "Missing titles",
+        "Source: https://www.cillablack.com/album-category/studio-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album opens with 'Faded Images'?",
+      "answers": [
+        "Sweet Inspiration",
+        "Images",
+        "Cilla",
+        "In My Life"
+      ],
+      "correctAnswer": "Images",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album contains her version of 'Your Song'?",
+      "answers": [
+        "Cilla Sings a Rainbow",
+        "Surprisingly Cilla",
+        "Images",
+        "Modern Priscilla"
+      ],
+      "correctAnswer": "Images",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "On which Cilla Black album did she record 'Bridge Over Troubled Water'?",
+      "answers": [
+        "Cilla",
+        "Sher-oo!",
+        "In My Life",
+        "Images"
+      ],
+      "correctAnswer": "Images",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1971",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which was the last Cilla Black album produced by George Martin?",
+      "answers": [
+        "Day by Day with Cilla",
+        "Images",
+        "In My Life",
+        "Sweet Inspiration"
+      ],
+      "correctAnswer": "Day by Day with Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1973",
+        "Producers",
+        "Source: https://www.cillablack.com/discography/day-by-day-with-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "From which musical is the title track of 'Day by Day with Cilla' taken?",
+      "answers": [
+        "Joseph and the Amazing Technicolor Dreamcoat",
+        "Godspell",
+        "Hair",
+        "Oliver!"
+      ],
+      "correctAnswer": "Godspell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1973",
+        "Musicals",
+        "musicals",
+        "Source: https://www.cillablack.com/discography/day-by-day-with-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which musical supplied 'I Don't Know How to Love Him', recorded by Cilla Black for 'Day by Day with Cilla'?",
+      "answers": [
+        "Cats",
+        "Chess",
+        "Jesus Christ Superstar",
+        "Evita"
+      ],
+      "correctAnswer": "Jesus Christ Superstar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1973",
+        "Musicals",
+        "musicals",
+        "Source: https://www.cillablack.com/discography/day-by-day-with-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album includes 'The Long and Winding Road'?",
+      "answers": [
+        "Modern Priscilla",
+        "Especially for You",
+        "Cilla",
+        "Day by Day with Cilla"
+      ],
+      "correctAnswer": "Day by Day with Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1973",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/day-by-day-with-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who produced Cilla Black's 1974 album 'In My Life'?",
+      "answers": [
+        "David Mackay",
+        "George Martin",
+        "Mike Hurst",
+        "Bruce Welch"
+      ],
+      "correctAnswer": "David Mackay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Producers",
+        "Source: https://www.cillablack.com/discography/in-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which album featured Cilla Black's recording of 'Everything I Own'?",
+      "answers": [
+        "Modern Priscilla",
+        "In My Life",
+        "Images",
+        "Cilla"
+      ],
+      "correctAnswer": "In My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/in-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which album featured Cilla Black's version of 'The Air That I Breathe'?",
+      "answers": [
+        "Sweet Inspiration",
+        "Surprisingly Cilla",
+        "In My Life",
+        "Sher-oo!"
+      ],
+      "correctAnswer": "In My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1974",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/in-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album involved her only recording sessions in the United States?",
+      "answers": [
+        "Especially for You",
+        "Images",
+        "Cilla's World",
+        "It Makes Me Feel Good"
+      ],
+      "correctAnswer": "It Makes Me Feel Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Recording sessions",
+        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "In which American city were those sessions for 'It Makes Me Feel Good' held?",
+      "answers": [
+        "Los Angeles",
+        "New York",
+        "Nashville",
+        "Chicago"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Recording sessions",
+        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which bassist played on Cilla Black's album 'It Makes Me Feel Good'?",
+      "answers": [
+        "Andy Fraser",
+        "Herbie Flowers",
+        "John Entwistle",
+        "Jack Bruce"
+      ],
+      "correctAnswer": "Herbie Flowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Session musicians",
+        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album includes 'San Diego Serenade'?",
+      "answers": [
+        "In My Life",
+        "Modern Priscilla",
+        "It Makes Me Feel Good",
+        "Images"
+      ],
+      "correctAnswer": "It Makes Me Feel Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1976",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/it-makes-me-feel-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who produced Cilla Black's album 'Modern Priscilla'?",
+      "answers": [
+        "Bruce Welch",
+        "George Martin",
+        "David Mackay",
+        "Mike Hurst"
+      ],
+      "correctAnswer": "Mike Hurst",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1978",
+        "Producers",
+        "Source: https://www.cillablack.com/discography/2661/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album includes 'Me and the Elephant'?",
+      "answers": [
+        "Modern Priscilla",
+        "Images",
+        "Cilla's World",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Modern Priscilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1978",
+        "Album tracks",
+        "Source: https://www.cillablack.com/discography/2661/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album was her first after leaving EMI?",
+      "answers": [
+        "Cilla's World",
+        "Especially for You",
+        "Modern Priscilla",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Especially for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Record labels",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who produced Cilla Black's 'Especially for You'?",
+      "answers": [
+        "Mike Hurst",
+        "Tony Hatch",
+        "Bruce Welch",
+        "George Martin"
+      ],
+      "correctAnswer": "Bruce Welch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Producers",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which ABBA song did Cilla Black cover on 'Especially for You'?",
+      "answers": [
+        "Waterloo",
+        "Fernando",
+        "Mamma Mia",
+        "Knowing Me, Knowing You"
+      ],
+      "correctAnswer": "Knowing Me, Knowing You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Cover versions",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Bee Gees song appeared on Cilla Black's 'Especially for You'?",
+      "answers": [
+        "How Deep Is Your Love",
+        "Night Fever",
+        "Tragedy",
+        "Massachusetts"
+      ],
+      "correctAnswer": "How Deep Is Your Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Cover versions",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which musical supplied 'Don't Cry for Me Argentina' on Cilla Black's 'Especially for You'?",
+      "answers": [
+        "Godspell",
+        "Evita",
+        "Chess",
+        "Cats"
+      ],
+      "correctAnswer": "Evita",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Musicals",
+        "musicals",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Christmas song appeared on Cilla Black's 'Especially for You'?",
+      "answers": [
+        "Mistletoe and Wine",
+        "A Winter's Tale",
+        "When a Child Is Born",
+        "Mary's Boy Child"
+      ],
+      "correctAnswer": "When a Child Is Born",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1980",
+        "Christmas songs",
+        "christmas",
+        "Source: https://www.cillablack.com/discography/especially-for-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black album was inspired by the success of 'Surprise Surprise'?",
+      "answers": [
+        "Cilla's World",
+        "Beginnings",
+        "Through the Years",
+        "Surprisingly Cilla"
+      ],
+      "correctAnswer": "Surprisingly Cilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1985",
+        "TV crossover",
+        "Source: https://www.cillablack.com/discography/surprisingly-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Why was the planned 2003 CD reissue of 'Surprisingly Cilla' abandoned?",
+      "answers": [
+        "The master tapes were missing",
+        "The producer withdrew permission",
+        "The original label went bankrupt",
+        "The track list could not be established"
+      ],
+      "correctAnswer": "The master tapes were missing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2003",
+        "Rarities",
+        "Source: https://www.cillablack.com/discography/surprisingly-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which song from the musical Chess did Cilla Black record on 'Surprisingly Cilla'?",
+      "answers": [
+        "Nobody's Side",
+        "I Know Him So Well",
+        "One Night in Bangkok",
+        "Anthem"
+      ],
+      "correctAnswer": "I Know Him So Well",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1985",
+        "Musicals",
+        "musicals",
+        "Source: https://www.cillablack.com/discography/surprisingly-cilla/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Complete the title of Cilla Black's 1990 album: 'Cilla's ...'.",
+      "answers": [
+        "Story",
+        "Songs",
+        "World",
+        "Dreams"
+      ],
+      "correctAnswer": "World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1990",
+        "Missing titles",
+        "Source: https://www.cillablack.com/album-category/studio-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which singer partnered Cilla Black on 'Heart and Soul'?",
+      "answers": [
+        "Lulu",
+        "Sandie Shaw",
+        "Petula Clark",
+        "Dusty Springfield"
+      ],
+      "correctAnswer": "Dusty Springfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Duets",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "With which American singer did Cilla Black record 'You'll Never Walk Alone'?",
+      "answers": [
+        "Barry Manilow",
+        "Neil Diamond",
+        "Lionel Richie",
+        "Michael Bolton"
+      ],
+      "correctAnswer": "Barry Manilow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1993",
+        "Duets",
+        "Source: https://www.45cat.com/artist/cilla-black"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the title of Cilla Black's 2003 album combining old hits and new recordings?",
+      "answers": [
+        "Images",
+        "Beginnings",
+        "Cilla's World",
+        "Through the Years"
+      ],
+      "correctAnswer": "Beginnings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2003",
+        "Albums",
+        "Source: https://www.cillablack.com/album-category/studio-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Cilla Black compilation became her first UK No. 1 album after her death?",
+      "answers": [
+        "Completely Cilla",
+        "Cilla's World",
+        "The Very Best of Cilla Black",
+        "Beginnings"
+      ],
+      "correctAnswer": "The Very Best of Cilla Black",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2015",
+        "UK charts",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which career anniversary was celebrated by the original 2013 release of 'The Very Best of Cilla Black'?",
+      "answers": [
+        "25th",
+        "40th",
+        "60th",
+        "50th"
+      ],
+      "correctAnswer": "50th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2013",
+        "Compilations",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which hotel hosted the 1966 concert included on the bonus DVD of 'The Very Best of Cilla Black'?",
+      "answers": [
+        "The Savoy",
+        "The Ritz",
+        "Claridge's",
+        "The Dorchester"
+      ],
+      "correctAnswer": "The Savoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1966",
+        "Live performances",
+        "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which orchestra supplied new arrangements for a posthumous Cilla Black album in 2018?",
+      "answers": [
+        "Hallé Orchestra",
+        "Royal Liverpool Philharmonic Orchestra",
+        "London Symphony Orchestra",
+        "BBC Concert Orchestra"
+      ],
+      "correctAnswer": "Royal Liverpool Philharmonic Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "Posthumous releases",
+        "Source: https://www.cillablack.com/discography/cilla-with-the-royal-liverpool-philharmonic-orchestra/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who duetted with Cilla Black on 'Anyone Who Had a Heart' for her 2018 orchestral album?",
+      "answers": [
+        "Alexandra Burke",
+        "Adele",
+        "Rebecca Ferguson",
+        "Leona Lewis"
+      ],
+      "correctAnswer": "Rebecca Ferguson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "Duets",
+        "Source: https://www.cillablack.com/discography/cilla-with-the-royal-liverpool-philharmonic-orchestra/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who supplied the new duet vocal on 'You're My World' for Cilla Black's 2018 orchestral album?",
+      "answers": [
+        "Tom Jones",
+        "Barry Manilow",
+        "Michael Ball",
+        "Cliff Richard"
+      ],
+      "correctAnswer": "Cliff Richard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "Duets",
+        "Source: https://www.cillablack.com/discography/cilla-with-the-royal-liverpool-philharmonic-orchestra/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who duetted with Cilla Black on 'Alfie' for the 2018 orchestral album?",
+      "answers": [
+        "Sheridan Smith",
+        "Katherine Jenkins",
+        "Rebecca Ferguson",
+        "Elaine Paige"
+      ],
+      "correctAnswer": "Sheridan Smith",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "Duets",
+        "Source: https://www.cillablack.com/discography/cilla-with-the-royal-liverpool-philharmonic-orchestra/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which previously unreleased recording appeared on Cilla Black's 2018 orchestral album?",
+      "answers": [
+        "Memory",
+        "Have I Told You Lately",
+        "Love Me Tender",
+        "The Way We Were"
+      ],
+      "correctAnswer": "Have I Told You Lately",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2018",
+        "Rarities",
+        "Source: https://www.cillablack.com/discography/cilla-with-the-royal-liverpool-philharmonic-orchestra/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What was the title of the lost Cilla Black love song released on Valentine's Day in 2020?",
+      "answers": [
+        "You're the One",
+        "You're So Vain",
+        "You're Sensational",
+        "You're My World"
+      ],
+      "correctAnswer": "You're Sensational",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2020",
+        "Posthumous releases",
+        "valentines",
+        "Source: https://www.cillablack.com/category/music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who narrated the 2023 BBC Radio 2 documentary 'Cilla Black at the BBC'?",
+      "answers": [
+        "Tom Jones",
+        "Paul McCartney",
+        "Michael Ball",
+        "Cliff Richard"
+      ],
+      "correctAnswer": "Cliff Richard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2023",
+        "Radio crossover",
+        "Source: https://www.cillablack.com/robert-willis-announces-new-bbc-radio-2-documentary-about-his-mother-cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What honour did Cilla Black receive for services to entertainment in the 1997 New Year Honours?",
+      "answers": [
+        "OBE",
+        "MBE",
+        "CBE",
+        "Damehood"
+      ],
+      "correctAnswer": "OBE",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1997",
+        "Honours",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "What award did BAFTA present to Cilla Black in 2014 in recognition of her television career?",
+      "answers": [
+        "Best Supporting Actress",
+        "Special Award",
+        "Best Actress",
+        "Best Comedy Performance"
+      ],
+      "correctAnswer": "Special Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "2014",
+        "Awards",
+        "Source: https://www.bafta.org/media-centre/press-releases/cilla-black-to-receive-bafta-special-award/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Liverpool music newspaper accidentally changed Priscilla White's surname to Black?",
+      "answers": [
+        "Melody Maker",
+        "Record Mirror",
+        "Mersey Beat",
+        "NME"
+      ],
+      "correctAnswer": "Mersey Beat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1960",
+        "Early career",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "At which Liverpool club did Cilla Black work in the cloakroom?",
+      "answers": [
+        "The Blue Angel",
+        "The Iron Door",
+        "The Jacaranda",
+        "The Cavern"
+      ],
+      "correctAnswer": "The Cavern",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1963",
+        "Early career",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Which Liverpool club was where Cilla Black met her future husband Bobby Willis?",
+      "answers": [
+        "The Zodiac",
+        "The Cavern",
+        "The Blue Angel",
+        "The Iron Door"
+      ],
+      "correctAnswer": "The Zodiac",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1960",
+        "Early career",
+        "Source: https://www.cillablack.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Who wrote Cilla Black's television theme song 'Step Inside Love'?",
+      "answers": [
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "correctAnswer": "Paul McCartney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Pop",
+        "Solo artists",
+        "1968",
+        "Songwriters",
+        "Source: https://www.officialcharts.com/artist/10866/cilla-black/"
+      ],
+      "dailyEligible": true
+    }
+  ]
+}
