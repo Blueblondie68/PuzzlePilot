@@ -3993,6 +3993,430 @@
         "Source: https://www.officialcharts.com/artist/8604/abba/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA track's full-length version was previously available only in mono before a stereo mix was included on the Super Trouper deluxe edition?",
+      "answers": [
+        "On and On and On",
+        "The Piper",
+        "Me and I",
+        "Our Last Summer"
+      ],
+      "correctAnswer": "On and On and On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Reissues",
+        "Super Trouper",
+        "2011",
+        "Source: https://abbasite.com/articles/super-trouper-deluxe-edition-the-track-list-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the title of the documentary about the making of Super Trouper included on the album's deluxe DVD?",
+      "answers": [
+        "Thank You for the Music",
+        "Words and Music",
+        "ABBA In Concert",
+        "ABBA In Japan"
+      ],
+      "correctAnswer": "Words and Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Documentaries",
+        "Super Trouper",
+        "2011",
+        "Source: https://abbasite.com/articles/super-trouper-deluxe-edition-the-track-list-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which German television programme supplied the performances of Super Trouper, The Winner Takes It All and On and On and On on the Super Trouper deluxe DVD?",
+      "answers": [
+        "Musikladen",
+        "Disco",
+        "Show Express",
+        "Beat-Club"
+      ],
+      "correctAnswer": "Show Express",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "Super Trouper",
+        "2011",
+        "Source: https://abbasite.com/articles/super-trouper-deluxe-edition-the-track-list-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA member supplied the vocals for the earliest demo featured in From a Twinkling Star to a Passing Angel?",
+      "answers": [
+        "Benny Andersson",
+        "Agnetha Fältskog",
+        "Anni-Frid Lyngstad",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Björn Ulvaeus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "The Visitors",
+        "1981",
+        "2012",
+        "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-more-details-about-the-track-listing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What alternate title was used for one demo of Like an Angel Passing Through My Room?",
+      "answers": [
+        "Another Morning Without You",
+        "Another Town, Another Train",
+        "Just Like That",
+        "Dream World"
+      ],
+      "correctAnswer": "Another Morning Without You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "The Visitors",
+        "1981",
+        "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-more-details-about-the-track-listing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which countries originally received the One of Us single with a count-in at the beginning of its B-side Should I Laugh or Cry?",
+      "answers": [
+        "Sweden and Norway",
+        "United Kingdom and South Africa",
+        "Australia and New Zealand",
+        "Canada and United States"
+      ],
+      "correctAnswer": "United Kingdom and South Africa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Singles",
+        "The Visitors",
+        "1981",
+        "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-more-details-about-the-track-listing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two tracks from The Visitors were previewed on Dick Cavett Meets ABBA and included as performances on the deluxe edition DVD?",
+      "answers": [
+        "Soldiers and Head Over Heels",
+        "One of Us and The Visitors",
+        "Two for the Price of One and Slipping Through My Fingers",
+        "I Let the Music Speak and Like an Angel Passing Through My Room"
+      ],
+      "correctAnswer": "Two for the Price of One and Slipping Through My Fingers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "The Visitors",
+        "1981",
+        "2012",
+        "Source: https://abbasite.com/articles/the-visitors-deluxe-edition-more-details-about-the-track-listing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA television special reportedly attracted higher Australian viewing figures than the moon landing?",
+      "answers": [
+        "ABBA In Concert",
+        "ABBA In Japan",
+        "ABBA-dabba-dooo!!",
+        "The Best of ABBA"
+      ],
+      "correctAnswer": "The Best of ABBA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "Australia",
+        "1976",
+        "Source: https://abbasite.com/articles/deluxe-edition-of-the-abba-album-released-in-november/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "On which BBC television programme did ABBA perform SOS in 1975, as included on their 1975 album's deluxe edition DVD?",
+      "answers": [
+        "Seaside Special",
+        "Blue Peter",
+        "The Old Grey Whistle Test",
+        "The Two Ronnies"
+      ],
+      "correctAnswer": "Seaside Special",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "BBC",
+        "1975",
+        "Source: https://abbasite.com/articles/deluxe-edition-of-the-abba-album-released-in-november/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which British comedian's 1978 Christmas television show included ABBA performing If It Wasn't for the Nights?",
+      "answers": [
+        "Benny Hill",
+        "Mike Yarwood",
+        "Dick Emery",
+        "Dave Allen"
+      ],
+      "correctAnswer": "Mike Yarwood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "christmas",
+        "1978",
+        "Source: https://abbasite.com/articles/voulez-vous-deluxe-edition-track-listing-and-release-date-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "On which Saturday morning BBC programme did Benny and Björn appear in an interview included on the Voulez-Vous deluxe edition DVD?",
+      "answers": [
+        "Tiswas",
+        "Going Live!",
+        "Multi-Coloured Swap Shop",
+        "Saturday Superstore"
+      ],
+      "correctAnswer": "Multi-Coloured Swap Shop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "BBC",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-deluxe-edition-track-listing-and-release-date-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Nintendo console was the original exclusive platform for the 2011 game ABBA You Can Dance?",
+      "answers": [
+        "GameCube",
+        "Nintendo 64",
+        "Nintendo DS",
+        "Wii"
+      ],
+      "correctAnswer": "Wii",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Video games",
+        "2011",
+        "Source: https://abbasite.com/articles/abba-you-can-dance-video-game/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which video game company developed ABBA You Can Dance?",
+      "answers": [
+        "Ubisoft",
+        "Harmonix",
+        "Electronic Arts",
+        "Konami"
+      ],
+      "correctAnswer": "Ubisoft",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Video games",
+        "2011",
+        "Source: https://abbasite.com/articles/abba-you-can-dance-video-game/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the title of the bonus LP in ABBA's original Vinyl Collection box set?",
+      "answers": [
+        "ABBA Gold",
+        "ABBA Tracks",
+        "More ABBA Gold",
+        "ABBA Undeleted"
+      ],
+      "correctAnswer": "ABBA Tracks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Reissues",
+        "Vinyl",
+        "2010",
+        "Source: https://abbasite.com/articles/abba-the-vinyl-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many discs were in the 2022 CD studio album box set that added Voyage and a bonus disc?",
+      "answers": [
+        "Eight",
+        "Nine",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswer": "Ten",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Reissues",
+        "Voyage",
+        "2022",
+        "Source: https://shop.abbasite.com/products/studio-albums-deluxe-10cd-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA-themed dining and theatrical production opened at London's O2 in September 2019?",
+      "answers": [
+        "ABBA Voyage",
+        "ABBAWORLD",
+        "The Girl with the Golden Hair",
+        "Mamma Mia! The Party"
+      ],
+      "correctAnswer": "Mamma Mia! The Party",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "musicals",
+        "London",
+        "2019",
+        "Source: https://abbasite.com/story/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which smartphone game launched in December 2011 invited users to fill gaps in ABBA song lyrics?",
+      "answers": [
+        "ABBA Lyrics Challenge",
+        "ABBA You Can Dance",
+        "SingStar ABBA",
+        "ABBA Music Quiz"
+      ],
+      "correctAnswer": "ABBA Lyrics Challenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Video games",
+        "2011",
+        "Source: https://abbasite.com/articles/abba-releases-new-music-game-abba-lyrics-challenge/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -4171,6 +4595,18 @@
         "previousStaged": 147,
         "exactWordingMatches": 0
       }
+    },
+    "deluxeAndRelatedMediaReview": {
+      "date": "2026-11-28",
+      "added": 17,
+      "scope": "Official ABBA deluxe track listings for Super Trouper, The Visitors, Voulez-Vous and 1975 ABBA album; official video game announcements and 2010/2022 box-set information. Original UK chart profile confirms ten No. 1 albums. Official story through 2026 reviewed; future December releases excluded.",
+      "checks": {
+        "legacyRows": 14100,
+        "liveQuestions": 353,
+        "previousStaged": 160,
+        "exactWordingMatches": 0
+      },
+      "remaining": "German award claims only reproduced by secondary lists; neither independently substantiated. Further catalogue and international chart coverage and current full-bank duplicate check remain outstanding. No final completion or deployment."
     }
   }
 }
