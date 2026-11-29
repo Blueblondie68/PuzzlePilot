@@ -5337,6 +5337,359 @@
         "Source: https://www.officialcharts.com/artist/8604/abba/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which British-based pop group inspired the call-and-response vocal arrangement of ABBA's early single People Need Love?",
+      "answers": [
+        "Blue Mink",
+        "The New Seekers",
+        "Brotherhood of Man",
+        "The Tremeloes"
+      ],
+      "correctAnswer": "Blue Mink",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "Recording",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which Stockholm studio did the four future ABBA members record People Need Love?",
+      "answers": [
+        "Glen Studio",
+        "Metronome Studio",
+        "Polar Music Studios",
+        "Marcus Music Studio"
+      ],
+      "correctAnswer": "Metronome Studio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "Recording",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Björn and Benny single became an unexpected Japanese hit in 1972, encouraging the future ABBA members to record more English-language pop?",
+      "answers": [
+        "Santa Rosa",
+        "Love Has Its Ways",
+        "She's My Kind of Girl",
+        "Merry-Go-Round"
+      ],
+      "correctAnswer": "She's My Kind of Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Early career",
+        "Japan",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What position did People Need Love reach on Sweden's combined singles and albums sales chart in 1972?",
+      "answers": [
+        "3",
+        "9",
+        "28",
+        "17"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "Sweden",
+        "People Need Love",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which film project supplied the original melody for ABBA's I Am Just a Girl?",
+      "answers": [
+        "Ture Sventon – Private Investigator",
+        "The Emigrants",
+        "The New Land",
+        "The Man on the Roof"
+      ],
+      "correctAnswer": "Ture Sventon – Private Investigator",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Film",
+        "Songwriting",
+        "1972",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Whose production style inspired Michael B. Tretow to double the instrumental backing track on Ring Ring?",
+      "answers": [
+        "George Martin",
+        "Phil Spector",
+        "Giorgio Moroder",
+        "Quincy Jones"
+      ],
+      "correctAnswer": "Phil Spector",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Recording",
+        "1973",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was the first completely new backing track completed specifically for the future ABBA's debut album?",
+      "answers": [
+        "Ring Ring",
+        "Disillusion",
+        "He Is Your Brother",
+        "Nina, Pretty Ballerina"
+      ],
+      "correctAnswer": "He Is Your Brother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Recording",
+        "1972",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which unreleased song from the sessions for ABBA's third album shares its title with a region at the southern tip of South America?",
+      "answers": [
+        "Hasta Mañana",
+        "Happy Hawaii",
+        "Santa Rosa",
+        "Terra del Fuego"
+      ],
+      "correctAnswer": "Terra del Fuego",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Rarities",
+        "ABBA (1975)",
+        "1974",
+        "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song was first recorded as Baby with Agnetha singing lead, before being reworked with Björn as lead vocalist?",
+      "answers": [
+        "Rock Me",
+        "Man in the Middle",
+        "So Long",
+        "Watch Out"
+      ],
+      "correctAnswer": "Rock Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA (1975)",
+        "Recording",
+        "Vocals",
+        "1974",
+        "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Stockholm hotel provided the setting for the sleeve photographs of ABBA's self-titled third album?",
+      "answers": [
+        "Grand Hôtel",
+        "Castle Hotel",
+        "Hotel Diplomat",
+        "Hotel Rival"
+      ],
+      "correctAnswer": "Castle Hotel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA (1975)",
+        "Album artwork",
+        "1975",
+        "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single issued in late 1974 failed to enter the UK singles chart?",
+      "answers": [
+        "Ring Ring",
+        "SOS",
+        "So Long",
+        "Mamma Mia"
+      ],
+      "correctAnswer": "So Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "1974",
+        "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which track on Arrival deals with the fear and menace of city life?",
+      "answers": [
+        "Dum Dum Diddle",
+        "My Love, My Life",
+        "That's Me",
+        "Tiger"
+      ],
+      "correctAnswer": "Tiger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Arrival",
+        "Song themes",
+        "1976",
+        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two songs did ABBA perform live in the television studio for the Swedish special ABBA-dabba-dooo!!?",
+      "answers": [
+        "Dum Dum Diddle and Why Did It Have to Be Me",
+        "Dancing Queen and Money, Money, Money",
+        "Tiger and That's Me",
+        "Knowing Me, Knowing You and My Love, My Life"
+      ],
+      "correctAnswer": "Dum Dum Diddle and Why Did It Have to Be Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Arrival",
+        "Television",
+        "1976",
+        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which Stockholm studio did ABBA record the new material for their album Voyage?",
+      "answers": [
+        "Polar Music Studios",
+        "Riksmixningsverket",
+        "Glen Studio",
+        "Metronome Studio"
+      ],
+      "correctAnswer": "Riksmixningsverket",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voyage",
+        "Recording",
+        "2021",
+        "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -5569,6 +5922,11 @@
       "added": 17,
       "awardEvidence": "BMI official releases and historical trade journal archived text support additions. Archive screenshot requests failed with HTTP 403; do not imply visual inspection. Remaining German award claims still held: 1975 Deutscher Schallplattenpreis, and precise 1982 Golden Gramophone basis not established. Golden Wasp secondary reports cross-reference; no primary Swedish press archive found.",
       "outstanding": "Further targeted catalogue/territory checks and final fact-level comparison against all staged content. Pictures/lyrics/deployment as separately agreed; no completion claim."
+    },
+    "earlyRecordingReview": {
+      "date": "2026-11-29",
+      "added": 14,
+      "scope": "Official artist histories for People Need Love, Ring Ring, ABBA (1975), Arrival and Voyage; specific early recordings, studio, artwork, chart and television facts. Compared manually with 353 live and 214 staged questions, recovered 81,965-question snapshot via targeted artist/track search, and targeted search of newer master packs 823–831 and unconnected 833. Prior 214 staged exact wording check across 15 other artist files passed. New 14 questions still require cross-staging and whole-bank exact checks; no deployment or completion claim."
     }
   }
 }
