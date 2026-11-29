@@ -3205,6 +3205,126 @@
         "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/stewart-david-1952-eurythmics-manu-guiot-dave-stewart"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Mick Jagger solo album features production by Dave Stewart and was released in 1987?",
+      "answers": [
+        "She's the Boss",
+        "Primitive Cool",
+        "Wandering Spirit",
+        "Goddess in the Doorway"
+      ],
+      "correctAnswer": "Primitive Cool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1987",
+        "Production credits",
+        "Source: https://www.allmusic.com/album/primitive-cool-mw0000651314"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which pop duo's debut album Alisha Rules the World was produced by Dave Stewart?",
+      "answers": [
+        "Alisha's Attic",
+        "Shakespears Sister",
+        "Bananarama",
+        "Mel and Kim"
+      ],
+      "correctAnswer": "Alisha's Attic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1996",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/alisha-rules-the-world-alishas-attic/0073145340272"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Bob Dylan song had an official music video directed by Dave Stewart in 1993?",
+      "answers": [
+        "Not Dark Yet",
+        "Things Have Changed",
+        "Blood in My Eyes",
+        "Series of Dreams"
+      ],
+      "correctAnswer": "Blood in My Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1993",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=nz542iQchN4"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Tom Petty and the Heartbreakers album included three tracks co-written by Dave Stewart?",
+      "answers": [
+        "Hard Promises",
+        "Long After Dark",
+        "Let Me Up (I've Had Enough)",
+        "Southern Accents"
+      ],
+      "correctAnswer": "Southern Accents",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1985",
+        "Production credits",
+        "Source: https://musicbrainz.org/release/6f7b2def-8218-469b-ab7d-c0d225ee504b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Marianne Faithfull album from 2002 includes production by Dave Stewart?",
+      "answers": [
+        "Before the Poison",
+        "Kissin' Time",
+        "Broken English",
+        "Strange Weather"
+      ],
+      "correctAnswer": "Kissin' Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2002",
+        "Production credits",
+        "Source: https://mariannefaithfull.com/music/kissin-time/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3255,7 +3375,7 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "133 distinct normalized stems; four distinct choices and correct answer present on every item; permanent IDs pending.",
+    "internal": "138 distinct normalized stems; four distinct choices and correct answer present on every item; permanent IDs pending.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -3296,6 +3416,11 @@
       "date": "2026-11-29",
       "added": 4,
       "verification": "World Soundtrack Awards official winners, Songwriters Hall of Fame biographical confirmation (no precise year established for Clive Davis award), University of Sunderland official honorary awards record and Hipgnosis regulatory announcement corroborated by Encyclopedia.com for Critics Choice win. BMI 2003 original press release rechecked. Other ASCAP/BMI career awards confirmed in aggregate but no reliable itemised list found; do not invent dates or award titles. Four new stems directly compared with 81,965 exported records in 804 ZIP modules and 34 newer/held source files, zero exact matches. Prior checks remain recorded. Reconfirmed Lily Was Here CD companion tracks and 2006 Las Vegas Film Critics award; album credit cross-check for Heart of Stone and Jealousy. Missing lyric retained."
+    },
+    "productionFollowUp": {
+      "date": "2026-11-29",
+      "added": 5,
+      "verification": "Checked AllMusic, Qobuz, Bob Dylan official music video, MusicBrainz track credits, Marianne Faithfull official discography. Loaded all 81,965 archived questions and checked five exact normalized stems and relevant title keywords; no matching facts found. Checked related five staging JSONs and three numbered held packs for title keywords, no matches. Other newer and held packs still require final refreshed check. All five have four distinct answers; existing questions including the missing lyric preserved. Further older sources and obscure credits remain unresolved."
     }
   },
   "outstanding": [
