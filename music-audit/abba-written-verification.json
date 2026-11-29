@@ -4396,31 +4396,6 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which ABBA hit began life under the working title Boogaloo?",
-      "answers": [
-        "Dancing Queen",
-        "Mamma Mia",
-        "Super Trouper",
-        "Take a Chance on Me"
-      ],
-      "correctAnswer": "Dancing Queen",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "ABBA",
-        "Artist: ABBA",
-        "Swedish music",
-        "Pop",
-        "Recording history",
-        "1975",
-        "Dancing Queen",
-        "Source: https://abbasite.com/articles/dancing-queen/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "ABBA",
       "question": "Which George McCrae disco hit influenced the rhythm of Dancing Queen?",
       "answers": [
         "I Can't Leave You Alone",
@@ -4925,6 +4900,443 @@
         "Source: https://abbasite.com/articles/mamma-mia-the-song-that-saved-abba/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which music trade publication named ABBA Sweden's Star of the Year for both 1974 and 1975?",
+      "answers": [
+        "Music Week",
+        "Billboard",
+        "NME",
+        "Record Mirror"
+      ],
+      "correctAnswer": "Music Week",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1974",
+        "1975",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-04-17.pdf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation was named the best-selling album in Music Week's 1976 awards?",
+      "answers": [
+        "Greatest Hits Vol. 2",
+        "Greatest Hits",
+        "The Singles – The First Ten Years",
+        "ABBA Gold"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "1976",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1977/Music-Week-1977-02-19.pdf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA songs earned BMI songwriting awards for 1977, as reported by BMI in 1978?",
+      "answers": [
+        "Waterloo and Honey, Honey",
+        "Fernando and Mamma Mia",
+        "Knowing Me, Knowing You and Dancing Queen",
+        "Money, Money, Money and SOS"
+      ],
+      "correctAnswer": "Knowing Me, Knowing You and Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "BMI",
+        "1977",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/BMI-Magazine/70s/BMI-Music-World-1978-2.pdf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA hit was recognised with BMI's six-million-performance award in 2022?",
+      "answers": [
+        "Waterloo",
+        "The Winner Takes It All",
+        "Mamma Mia",
+        "Dancing Queen"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "BMI",
+        "2022",
+        "Source: https://www.bmi.com/press-release/release-ellie-goulding-honoured-with-the-bmi-presidents-award-at-the-2022-b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA single earned a BMI award for its American radio airplay in 1975?",
+      "answers": [
+        "SOS",
+        "Waterloo",
+        "Fernando",
+        "Ring Ring"
+      ],
+      "correctAnswer": "SOS",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "BMI",
+        "1975",
+        "Source: https://www.udiscovermusic.com/artist/ABBA/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish newspaper awarded ABBA the Golden Wasp for their 1976 television special?",
+      "answers": [
+        "Aftonbladet",
+        "Expressen",
+        "Dagens Nyheter",
+        "Svenska Dagbladet"
+      ],
+      "correctAnswer": "Expressen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Awards",
+        "Television",
+        "1977",
+        "Source: https://raffem.com/TheAlbum%2B78.htm",
+        "Source: https://abbaannual1977.blogspot.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the highest position reached by Waterloo on the main UK Albums Chart?",
+      "answers": [
+        "8",
+        "18",
+        "28",
+        "38"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1974",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the main UK Albums Chart peak of ABBA's self-titled 1975 album?",
+      "answers": [
+        "3",
+        "23",
+        "33",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1975",
+        "1976",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation spent eleven weeks at No. 1 on the main UK Albums Chart in 1976?",
+      "answers": [
+        "Greatest Hits",
+        "Greatest Hits Vol. 2",
+        "ABBA Gold",
+        "More ABBA Gold"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1976",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many weeks did ABBA – The Album spend at No. 1 on the main UK Albums Chart?",
+      "answers": [
+        "Three",
+        "Seven",
+        "Five",
+        "Nine"
+      ],
+      "correctAnswer": "Seven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1978",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA albums each spent four weeks at No. 1 on the main UK Albums Chart after their releases in 1979?",
+      "answers": [
+        "Arrival and Greatest Hits",
+        "Super Trouper and The Visitors",
+        "Voulez-Vous and Greatest Hits Vol. 2",
+        "The Singles – The First Ten Years and ABBA Gold"
+      ],
+      "correctAnswer": "Voulez-Vous and Greatest Hits Vol. 2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1979",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many weeks did the album Super Trouper spend at No. 1 on the main UK Albums Chart?",
+      "answers": [
+        "Three",
+        "Five",
+        "Seven",
+        "Nine"
+      ],
+      "correctAnswer": "Nine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1980",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA studio album spent three weeks at No. 1 on the main UK Albums Chart from December 1981?",
+      "answers": [
+        "The Visitors",
+        "Super Trouper",
+        "Arrival",
+        "Voulez-Vous"
+      ],
+      "correctAnswer": "The Visitors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1981",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation was their last UK No. 1 album of the 1980s?",
+      "answers": [
+        "Thank You for the Music",
+        "The Singles – The First Ten Years",
+        "Absolute ABBA",
+        "Greatest Hits Vol. 2"
+      ],
+      "correctAnswer": "The Singles – The First Ten Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1982",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the main UK Albums Chart peak of More ABBA Gold?",
+      "answers": [
+        "1",
+        "3",
+        "13",
+        "23"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "1993",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two ABBA compilations released in 2006 both peaked at No. 15 on the main UK Albums Chart?",
+      "answers": [
+        "Gold and More Gold",
+        "Love Stories and The Definitive Collection",
+        "The Albums and The Essential Collection",
+        "18 Hits and Number Ones"
+      ],
+      "correctAnswer": "18 Hits and Number Ones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "2006",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the main UK Albums Chart peak of ABBA's Live at Wembley Arena?",
+      "answers": [
+        "30",
+        "10",
+        "20",
+        "40"
+      ],
+      "correctAnswer": "30",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Albums",
+        "2014",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -5128,6 +5540,35 @@
         "exactWordingMatches": 0
       },
       "remaining": "1975 German record prize and 1982 Golden Gramophone still lack reliable independent evidence of exact award details, despite renewed targeted research. Full current bank comparison unavailable. Verify prior source links and remaining catalogue gaps before completion; no deployment."
+    },
+    "fullSnapshotAndNewerPacksCheck": {
+      "date": "2026-11-29",
+      "snapshot": "6bc508f68aafa1dc6f083b6df035e99d926af0c4 (user-uploaded PuzzlePilot-master.zip, loaded with quiz_bank.js)",
+      "snapshotQuestions": 81965,
+      "snapshotPacks": 804,
+      "masterHead": "0a0924b98587ff35a2417f7ded952a48c51194d8",
+      "newLivePacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "newLiveQuestions": 736,
+      "connectedTotal": 82701,
+      "unconnectedBugglesPack833": 66,
+      "otherStagedWrittenQuestions": 1427,
+      "priorStagedChecked": 198,
+      "exactWordingMatches": 0,
+      "duplicateFactRemoved": {
+        "staged": "Which ABBA hit began life under the working title Boogaloo?",
+        "existingID": "music_0284",
+        "existing": "What was the original working title of Dancing Queen?"
+      },
+      "note": "Original index had stale content for music_0284; actual current snapshot takes precedence. Reviewed ABBA-related current bank records and related track answers; distinct Cilla Black cover question retained. Compared 198 prior staged normalized wording hashes to snapshot, newer packs and 15 other artist staging files. All 17 additions screened against actual snapshot, newer live packs, Pack 833, Cilla staging and existing ABBA staging. Other staging files need recheck for new additions; no full-bank exhaustive semantic guarantee.",
+      "added": 17,
+      "awardEvidence": "BMI official releases and historical trade journal archived text support additions. Archive screenshot requests failed with HTTP 403; do not imply visual inspection. Remaining German award claims still held: 1975 Deutscher Schallplattenpreis, and precise 1982 Golden Gramophone basis not established. Golden Wasp secondary reports cross-reference; no primary Swedish press archive found.",
+      "outstanding": "Further targeted catalogue/territory checks and final fact-level comparison against all staged content. Pictures/lyrics/deployment as separately agreed; no completion claim."
     }
   }
 }
