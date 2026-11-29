@@ -1,7 +1,7 @@
 {
   "artist": "The Tourists",
   "proposedPack": 798,
-  "status": "STAGED ONLY — no live changes; final bank-wide checks and image permissions outstanding",
+  "status": "STAGED — expanded written audit; no live changes",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1097,6 +1097,581 @@
         "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which record label issued The Catch's single 'Borderline'?",
+      "answers": [
+        "Logo",
+        "RCA",
+        "Epic",
+        "Virgin"
+      ],
+      "correctAnswer": "Logo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1977",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which photographer is credited on The Tourists' debut LP?",
+      "answers": [
+        "Peter Ashworth",
+        "Neil Kirk",
+        "Brian Aris",
+        "Herb Ritts"
+      ],
+      "correctAnswer": "Neil Kirk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which engineer is credited specifically on 'Ain't No Room' from The Tourists' debut album?",
+      "answers": [
+        "John Punter",
+        "Dick Plant",
+        "Dave Hutchins",
+        "Tom Allom"
+      ],
+      "correctAnswer": "Dave Hutchins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who produced The Tourists' second studio album, Reality Effect?",
+      "answers": [
+        "Conny Plank",
+        "Dave Stewart",
+        "John Punter",
+        "Tom Allom"
+      ],
+      "correctAnswer": "Tom Allom",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track opens both the UK and US editions of Reality Effect?",
+      "answers": [
+        "It Doesn't Have to Be This Way",
+        "Nothing to Do",
+        "I Only Want to Be with You",
+        "Circular Fever"
+      ],
+      "correctAnswer": "It Doesn't Have to Be This Way",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song closes the US edition of Reality Effect, having originally appeared on the debut album?",
+      "answers": [
+        "Summer's Night",
+        "Fool's Paradise",
+        "Something in the Air Tonight",
+        "Circular Fever"
+      ],
+      "correctAnswer": "Fool's Paradise",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Album variants",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which American record label issued the US edition of Reality Effect?",
+      "answers": [
+        "Logo",
+        "Island",
+        "Epic",
+        "Chrysalis"
+      ],
+      "correctAnswer": "Epic",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Who arranged strings and contributed trumpet on Reality Effect?",
+      "answers": [
+        "Michael Kamen",
+        "John Punter",
+        "Conny Plank",
+        "Graham Preskett"
+      ],
+      "correctAnswer": "Graham Preskett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "How many weeks did Reality Effect spend on the UK Albums Chart?",
+      "answers": [
+        "16",
+        "1",
+        "8",
+        "23"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/17717/tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What position did The Tourists' version of 'I Only Want to Be with You' reach on the US Billboard Hot 100?",
+      "answers": [
+        "4",
+        "83",
+        "6",
+        "50"
+      ],
+      "correctAnswer": "83",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "US charts",
+        "Source: https://www.chartreign.com/song/72071?chart=uk-singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the Australian chart peak of The Tourists' version of 'I Only Want to Be with You'?",
+      "answers": [
+        "4",
+        "13",
+        "6",
+        "83"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which UK record-industry certification did The Tourists' 'I Only Want to Be with You' achieve?",
+      "answers": [
+        "Silver",
+        "Platinum",
+        "Double platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which musical instrument besides piano and organ did Annie Lennox play on Reality Effect?",
+      "answers": [
+        "Harpsichord",
+        "Trumpet",
+        "Bass guitar",
+        "Violin"
+      ],
+      "correctAnswer": "Harpsichord",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which Tourists album features 'Angels and Demons' and 'Time Drags So Slow'?",
+      "answers": [
+        "Reality Effect",
+        "Luminous Basement",
+        "The Tourists",
+        "Should Have Been Greatest Hits"
+      ],
+      "correctAnswer": "Luminous Basement",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track closes the standard Luminous Basement album, excluding the bonus single?",
+      "answers": [
+        "Time Drags So Slow",
+        "Let's Take a Walk",
+        "I'm Going to Change My Mind",
+        "Into the Future"
+      ],
+      "correctAnswer": "I'm Going to Change My Mind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which engineer nicknamed Baron worked on Luminous Basement?",
+      "answers": [
+        "Andy Lunn",
+        "Dave Hutchins",
+        "Bill Gill",
+        "John Punter"
+      ],
+      "correctAnswer": "John Punter",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which song did The Tourists perform on their first documented Top of the Pops appearance in June 1979?",
+      "answers": [
+        "Blind Among the Flowers",
+        "The Loneliest Man in the World",
+        "I Only Want to Be with You",
+        "So Good to Be Back Home Again"
+      ],
+      "correctAnswer": "Blind Among the Flowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "TV crossover",
+        "Source: https://totparchive.co.uk/artist.php?name=the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the name of The Tourists' February 1980 UK tour?",
+      "answers": [
+        "Manifesto Tour",
+        "Last Laugh Tour",
+        "Reality Tour",
+        "Luminous Tour"
+      ],
+      "correctAnswer": "Last Laugh Tour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Tours",
+        "Source: https://eurythmics-ultimate.com/tour-programmes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which Scottish rock festival featured The Tourists in June 1980?",
+      "answers": [
+        "T in the Park",
+        "Edinburgh Festival",
+        "Loch Lomond Festival",
+        "Belladrum"
+      ],
+      "correctAnswer": "Loch Lomond Festival",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Live performances",
+        "Source: https://www.setlist.fm/festival/1980/loch-lomond-festival-1980-7bd69674.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which band is listed as the support act in The Tourists' Last Laugh Tour programme?",
+      "answers": [
+        "The Barracudas",
+        "The Catch",
+        "Acid Drops",
+        "The Solos"
+      ],
+      "correctAnswer": "The Solos",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Tours",
+        "Source: https://uk.rarevinyl.com/products/the-tourists-last-laugh-tour-feb-1980-uk-tour-programme-tour-programme-147208"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "In which year did The Tourists disband?",
+      "answers": [
+        "1980",
+        "1978",
+        "1979",
+        "1983"
+      ],
+      "correctAnswer": "1980",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1980",
+        "Band history",
+        "Source: https://www.allmusic.com/artist/tourists-mn0000921200"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which Tourists member died in 2023?",
+      "answers": [
+        "Jim Toomey",
+        "Eddie Chin",
+        "Annie Lennox",
+        "Dave Stewart"
+      ],
+      "correctAnswer": "Eddie Chin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "2023",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which Tourists song is credited to both Peet Coombes and Dave Stewart on Reality Effect?",
+      "answers": [
+        "Nothing to Do",
+        "Everywhere You Look",
+        "Circular Fever",
+        "Summer's Night"
+      ],
+      "correctAnswer": "Circular Fever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Pop rock",
+        "1979",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1160,9 +1735,10 @@
     "pack": "798 absent on all three repository branches",
     "index": "no direct artist question in seven original index CSVs; Dusty Springfield cross-reference",
     "internal": "45 distinct stems, 4 distinct options, one correct answer each; all five UK singles and three UK albums charted covered",
-    "bankWide": "pending current bank and full fact-level cross-check"
+    "bankWide": "pending current bank and full fact-level cross-check",
+    "research": "Consulted Official Charts, AllMusic biography, UK/US album track lists and personnel, Top of the Pops archive, tour programmes and contemporary certification references. No verified band-specific competitive award surfaced; UK gold certification included. Conflicting reports on precise breakup location omitted. Previous draft source links retained; not every legacy reference reopened."
   },
   "outstanding": [
-    "Reality Effect track listing UK and US variants, additional credits and overseas charts, additional tour/award checks; check current bank and final IDs; secure photo and artwork licences and download assets; no lyric excerpts included."
+    "Full archive and held-pack exact wording/ID checks; pictures and permissions; permitted lyrics; final deployment checks."
   ]
 }
