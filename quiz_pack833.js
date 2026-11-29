@@ -1041,7 +1041,7 @@ const questions = [
     "category": "Music",
     "topic": "The Buggles",
     "artist": "The Buggles",
-    "question": "Which band recorded the single 'Back of My Hand', produced by The Buggles?",
+    "question": "Which band recorded 'Back of My Hand', which The Buggles remixed for its single release?",
     "answers": [
       "The Motors",
       "The Jags",
@@ -1060,7 +1060,7 @@ const questions = [
       "Duos",
       "1979",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
+      "Source: https://www.45cat.com/record/wip6501"
     ],
     "dailyEligible": true
   },
@@ -1859,6 +1859,175 @@ const questions = [
       "2016",
       "Awards",
       "Source: https://www.loudersound.com/features/prog-awards-2016-the-winners-in-full"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15256",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which category at the 1980 Ivor Novello Awards included a nomination for 'Video Killed the Radio Star'?",
+    "answers": [
+      "Best Pop Song",
+      "Best Film Song",
+      "International Hit of the Year",
+      "Best Selling A-Side"
+    ],
+    "correctAnswer": "Best Pop Song",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1980",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s%29)",
+      "Source: https://www.roundhillmusic.com/news/round-hill-administration-deal-video-killed-the-radio-star"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15257",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "What was the US Billboard Hot 100 peak of The Buggles' 'Video Killed the Radio Star'?",
+    "answers": [
+      "1",
+      "40",
+      "6",
+      "16"
+    ],
+    "correctAnswer": "40",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1979",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/5416/the-buggles"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15258",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "In which of these countries did 'Video Killed the Radio Star' reach No. 1 on the national singles chart?",
+    "answers": [
+      "United States",
+      "Germany",
+      "Australia",
+      "New Zealand"
+    ],
+    "correctAnswer": "Australia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1979",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Video_Killed_the_Radio_Star"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15259",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which single from Adventures in Modern Recording reached No. 17 on the Dutch Single Top 100?",
+    "answers": [
+      "Beatnik",
+      "On TV",
+      "I Am a Camera",
+      "Lenny"
+    ],
+    "correctAnswer": "Lenny",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1982",
+      "International charts",
+      "Source: https://dutchcharts.nl/showperson.asp?name=Trevor+Horn"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15260",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which singer recorded 'Baby Blue', co-written by Trevor Horn, Geoff Downes and Bruce Woolley?",
+    "answers": [
+      "Dusty Springfield",
+      "Tina Charles",
+      "Petula Clark",
+      "Elkie Brooks"
+    ],
+    "correctAnswer": "Dusty Springfield",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1979",
+      "Songwriters",
+      "Source: https://www.45cat.com/record/dusty4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15261",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which track was the final original single released from Adventures in Modern Recording in 1982?",
+    "answers": [
+      "Lenny",
+      "Beatnik",
+      "I Am a Camera",
+      "On TV"
+    ],
+    "correctAnswer": "Beatnik",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1982",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
     ],
     "dailyEligible": true
   }
