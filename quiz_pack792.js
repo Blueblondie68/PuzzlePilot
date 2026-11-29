@@ -454,14 +454,14 @@ const questions = [
     "id": "music_15742",
     "category": "Music",
     "topic": "Bananarama",
-    "question": "What was the UK Albums Chart peak of Deep Sea Skiving?",
+    "question": "Which Bananarama debut album spent three weeks in the UK album chart top ten in 1983?",
     "answers": [
-      "16",
-      "26",
-      "7",
-      "1"
+      "Deep Sea Skiving",
+      "True Confessions",
+      "Wow!",
+      "Bananarama"
     ],
-    "correctAnswer": "7",
+    "correctAnswer": "Deep Sea Skiving",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -471,7 +471,7 @@ const questions = [
       "Pop",
       "1983",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+      "Source: https://www.officialcharts.com/albums/bananarama-deep-sea-skiving/"
     ],
     "dailyEligible": true
   },
@@ -4969,6 +4969,481 @@ const questions = [
       "2026",
       "Rarities",
       "Source: https://retropopmagazine.com/bananarama-true-confessions-40th-anniversary-digital-exclusive-material/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15922",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Who played saxophone on the Jolley and Swain-produced tracks of True Confessions?",
+    "answers": [
+      "Keith Thomas",
+      "Gary Hughes",
+      "Andy Stennett",
+      "Ian Curnow"
+    ],
+    "correctAnswer": "Keith Thomas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1986",
+      "Session musicians",
+      "Source: https://newikis.com/en/True_Confessions_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15923",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Who is credited with the tattoo designs for the sleeve of True Confessions?",
+    "answers": [
+      "Peter Ashworth",
+      "Dennis Cockell",
+      "Martin Brading",
+      "Peter Barrett"
+    ],
+    "correctAnswer": "Dennis Cockell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1986",
+      "Artwork",
+      "Source: https://newikis.com/en/True_Confessions_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15924",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which engineer recorded Bananarama's True Confessions album?",
+    "answers": [
+      "Jay Newland",
+      "Tony Swain",
+      "Richard Lengyel",
+      "Gary Langan"
+    ],
+    "correctAnswer": "Richard Lengyel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1986",
+      "Production",
+      "Source: https://newikis.com/en/True_Confessions_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15925",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Who took the photographs for Bananarama's self-titled 1984 album?",
+    "answers": [
+      "Herb Ritts",
+      "Kate Garner",
+      "Martin Brading",
+      "Peter Ashworth"
+    ],
+    "correctAnswer": "Peter Ashworth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1984",
+      "Artwork",
+      "Source: https://en.wikipedia.org/wiki/Bananarama_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15926",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which musician arranged the strings and horns on 'Is She Good to You?' and 'Give It All Up for Love'?",
+    "answers": [
+      "Paul Riser",
+      "Gary Miller",
+      "Mike Stock",
+      "Ian Masterson"
+    ],
+    "correctAnswer": "Paul Riser",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1993",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Please_Yourself"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15927",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which jazz trumpeter played alongside Jon Faddis on two tracks of Please Yourself?",
+    "answers": [
+      "Miles Davis",
+      "Randy Brecker",
+      "Wynton Marsalis",
+      "Hugh Masekela"
+    ],
+    "correctAnswer": "Randy Brecker",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1993",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Please_Yourself"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15928",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which photographer worked on the sleeve of Ultra Violet?",
+    "answers": [
+      "Herb Ritts",
+      "Peter Ashworth",
+      "Kate Garner",
+      "Martin Brading"
+    ],
+    "correctAnswer": "Kate Garner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1995",
+      "Artwork",
+      "Source: https://en.wikipedia.org/wiki/Ultra_Violet_(Bananarama_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15929",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which Japanese musician co-wrote Bananarama's 'I Found Love'?",
+    "answers": [
+      "Ryuichi Sakamoto",
+      "Haruomi Hosono",
+      "Yukihiro Takahashi",
+      "Tetsuya Komuro"
+    ],
+    "correctAnswer": "Tetsuya Komuro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1995",
+      "Songwriters",
+      "Source: https://en.wikipedia.org/wiki/Ultra_Violet_(Bananarama_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15930",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which Bananarama album reached No. 21 on Billboard's Top Electronic Albums chart in 2006?",
+    "answers": [
+      "Drama",
+      "Viva",
+      "Exotica",
+      "Ultra Violet"
+    ],
+    "correctAnswer": "Drama",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "2006",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/Drama_(Bananarama_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15931",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which UK chart position did 'Long Train Running' reach for Bananarama?",
+    "answers": [
+      "20",
+      "30",
+      "27",
+      "76"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1991",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15932",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which Bananarama single reached No. 24 in the UK in August 1992?",
+    "answers": [
+      "Last Thing on My Mind",
+      "Tripping on Your Love",
+      "Movin' On",
+      "Only Your Love"
+    ],
+    "correctAnswer": "Movin' On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1992",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15933",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which Bananarama single reached No. 24 in the UK in March 1993?",
+    "answers": [
+      "Last Thing on My Mind",
+      "Movin' On",
+      "Only Your Love",
+      "More, More, More"
+    ],
+    "correctAnswer": "More, More, More",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1993",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15934",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "What UK Singles Chart peak did 'Look on the Floor (Hypnotic Tango)' achieve?",
+    "answers": [
+      "26",
+      "14",
+      "2",
+      "44"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "2005",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15935",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "What was the UK Singles Chart peak of Bananarama's 'Love Comes'?",
+    "answers": [
+      "14",
+      "44",
+      "26",
+      "71"
+    ],
+    "correctAnswer": "44",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "2009",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15936",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which Bananarama compilation reached No. 3 on the UK Albums Chart in 1988?",
+    "answers": [
+      "Glorious: The Ultimate Collection",
+      "The Very Best of Bananarama",
+      "The Greatest Hits Collection",
+      "30 Years of Bananarama"
+    ],
+    "correctAnswer": "The Greatest Hits Collection",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1988",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15937",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which album originally peaked at No. 46 in the UK before its 40th-anniversary reissue reached No. 6?",
+    "answers": [
+      "Wow!",
+      "Deep Sea Skiving",
+      "Pop Life",
+      "True Confessions"
+    ],
+    "correctAnswer": "True Confessions",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "2026",
+      "UK charts",
+      "Source: https://www.musicweek.com/talent/read/it-took-40-years-but-this-bananarama-record-just-became-their-highest-charting-studio-album-ever/094909"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15938",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which UK music magazine's 1989 Poll Winners Party nominated Bananarama for Best Group?",
+    "answers": [
+      "Smash Hits",
+      "NME",
+      "Record Mirror",
+      "Melody Maker"
+    ],
+    "correctAnswer": "Smash Hits",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1989",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Bananarama#Awards_and_nominations"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15939",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Besides Top Hot 100 Song, in which two singles categories was 'Venus' nominated at the 1986 Billboard Music Awards?",
+    "answers": [
+      "Top Country Single and Top R&B Single",
+      "Top Dance Club Play Single and Top Dance Sales Single",
+      "Top Rock Single and Top Adult Contemporary Single",
+      "Top Rap Single and Top Latin Single"
+    ],
+    "correctAnswer": "Top Dance Club Play Single and Top Dance Sales Single",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "1986",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Bananarama#Awards_and_nominations"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15940",
+    "category": "Music",
+    "topic": "Bananarama",
+    "question": "Which 2025 Bananarama concert release topped the UK Official Music Video Chart?",
+    "answers": [
+      "Live in Stereo",
+      "Live at the London Eventim Hammersmith Apollo",
+      "Glorious: Live in London",
+      "Drama Remixes Volume One"
+    ],
+    "correctAnswer": "Glorious: Live in London",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Bananarama",
+      "Artist: Bananarama",
+      "British music",
+      "Pop",
+      "2025",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/30294/bananarama/"
     ],
     "dailyEligible": true
   }
