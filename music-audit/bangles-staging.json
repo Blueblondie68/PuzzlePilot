@@ -1,7 +1,7 @@
 {
   "artist": "The Bangles",
   "proposedPack": 839,
-  "status": "STAGED — expanded written audit; not connected or deployed",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [
     {
       "pack": 18,
@@ -3078,7 +3078,7 @@
   "checks": {
     "internal": "121 distinct normalized prompts, four distinct choices and one correct answer",
     "originalIndex": "11 distinct original IDs, including one proposed duplicate retirement; checked seven artist index CSVs; 157 shared with Susanna Hoffs alias",
-    "bankWide": "pending current full bank including incidental mentions and fact-level cross-pack matches",
+    "bankWide": "Loaded 81,965 archive questions; no normalized question hash matches; largest snapshot music ID music_14453. 957 newer and held questions checked for exact wording and ID overlap, none. Recheck master head and unnumbered staging at deployment. Legacy overlap and ambiguous Eternal Flame versions flagged separately.",
     "research": "Added early EP, original single, production, chart gaps, award nominations and winners, 2025 biography. Official She Rocks award title Icon Award (not Lifetime Achievement Award). 2026 coverage found solo Hoffs releases, separate artist audit."
   },
   "outstanding": [
@@ -3090,5 +3090,9 @@
       "id": "music_7442",
       "action": "Retain and clarify wording to 2001 Atomic Kitten version; clarify original music_0434 to 1989 version. Hold until deployment."
     }
+  ],
+  "reservedIDs": [
+    "music_15411",
+    "music_15531"
   ]
 }
