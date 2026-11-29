@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "STAGED ONLY; no deployment; final verification pending",
+  "status": "STAGED — expanded and corrected written questions; no live changes",
   "originalQuestions": [
     {
       "pack": 21,
@@ -660,14 +660,14 @@
     {
       "category": "Music",
       "topic": "Shakespears Sister",
-      "question": "Which album earned Shakespears Sister an Ivor Novello Award in 1993?",
+      "question": "Which Ivor Novello songwriting award did Shakespears Sister win in 1993?",
       "answers": [
-        "Songs from the Red Room",
-        "Hormonally Yours",
-        "Sacred Heart",
-        "#3"
+        "Best Contemporary Song",
+        "Outstanding Contemporary Song Collection",
+        "Best Selling Song",
+        "International Hit of the Year"
       ],
-      "correctAnswer": "Hormonally Yours",
+      "correctAnswer": "Outstanding Contemporary Song Collection",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -676,7 +676,7 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://londonrecords.co.uk/artists/shakespears-sister/"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
       ],
       "dailyEligible": true
     },
@@ -686,11 +686,11 @@
       "question": "What was the original UK chart peak of Goodbye Cruel World?",
       "answers": [
         "32",
-        "7",
+        "59",
         "14",
-        "54"
+        "71"
       ],
-      "correctAnswer": "32",
+      "correctAnswer": "59",
       "difficulty": "Easy",
       "tags": [
         "Music",
@@ -699,7 +699,7 @@
         "Pop rock",
         "1991",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/25568/shakespears-sister/"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
       ],
       "dailyEligible": true
     },
@@ -1212,7 +1212,7 @@
     {
       "category": "Music",
       "topic": "Shakespears Sister",
-      "question": "What was the title of their 2019 reunion tour?",
+      "question": "What was the name of Shakespears Sister's 2019 UK reunion tour?",
       "answers": [
         "Black Sky",
         "Ride Again",
@@ -1645,6 +1645,822 @@
         "Source: https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What was the UK chart peak of the 1992 remix of 'Goodbye Cruel World'?",
+      "answers": [
+        "32",
+        "59",
+        "7",
+        "14"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which record label released Sacred Heart in the UK?",
+      "answers": [
+        "Virgin",
+        "FFRR",
+        "Island",
+        "Epic"
+      ],
+      "correctAnswer": "FFRR",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which producer worked on most of Sacred Heart with Shakespears Sister?",
+      "answers": [
+        "Alan Moulder",
+        "Nick Launay",
+        "Richard Feldman",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "Richard Feldman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which producer joined Richard Feldman and Shakespears Sister in the production credits of 'You're History'?",
+      "answers": [
+        "Alan Moulder",
+        "Trevor Horn",
+        "Stephen Lipson",
+        "Jimmy Iovine"
+      ],
+      "correctAnswer": "Jimmy Iovine",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which song opens Sacred Heart?",
+      "answers": [
+        "Heroine",
+        "Run Silent",
+        "Dirty Mind",
+        "Red Rocket"
+      ],
+      "correctAnswer": "Heroine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Bob Marley song did Shakespears Sister cover on Sacred Heart?",
+      "answers": [
+        "Is This Love",
+        "Could You Be Loved",
+        "Jamming",
+        "Three Little Birds"
+      ],
+      "correctAnswer": "Could You Be Loved",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which film used the title track of Sacred Heart?",
+      "answers": [
+        "The Witches",
+        "Sister Act",
+        "Nuns on the Run",
+        "Ghost"
+      ],
+      "correctAnswer": "Nuns on the Run",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1990",
+        "Film crossover",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which UK certification did Sacred Heart receive?",
+      "answers": [
+        "Silver",
+        "Double platinum",
+        "Diamond",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which producer is credited on both 'Goodbye Cruel World' and 'Stay'?",
+      "answers": [
+        "Chris Thomas",
+        "Richard Feldman",
+        "Nick Launay",
+        "Jimmy Iovine"
+      ],
+      "correctAnswer": "Chris Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which engineer produced most of Hormonally Yours with the duo?",
+      "answers": [
+        "Steve Ferrera",
+        "Alan Moulder",
+        "Dave Stewart",
+        "Nick Launay"
+      ],
+      "correctAnswer": "Alan Moulder",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which musician played drums and percussion on Hormonally Yours?",
+      "answers": [
+        "Mick Cozzi",
+        "Jonathan Perkins",
+        "Steve Ferrera",
+        "Patrick Seymour"
+      ],
+      "correctAnswer": "Steve Ferrera",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which photographer is credited on Hormonally Yours?",
+      "answers": [
+        "Herb Ritts",
+        "Anton Corbijn",
+        "Peter Ashworth",
+        "Jean-Baptiste Mondino"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Under what pseudonym was Dave Stewart credited as a songwriter on 'Stay'?",
+      "answers": [
+        "Jean Guiot",
+        "Christopher",
+        "Bernard Webb",
+        "Apollo C. Vermouth"
+      ],
+      "correctAnswer": "Jean Guiot",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which UK certification did Hormonally Yours achieve?",
+      "answers": [
+        "Silver",
+        "Double platinum",
+        "Gold",
+        "Triple platinum"
+      ],
+      "correctAnswer": "Double platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Certifications",
+        "Source: https://londonrecords.co.uk/artists/shakespears-sister/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which unreleased track was included alongside the demos 'Out to Groove' and 'The End' on the 30th-anniversary Hormonally Yours edition?",
+      "answers": [
+        "Red Rocket",
+        "Bitter Pill",
+        "Cat Worship",
+        "Ned"
+      ],
+      "correctAnswer": "Cat Worship",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2022",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Hormonally_Yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which category did Shakespears Sister enter at the 1990 BRIT Awards as nominees?",
+      "answers": [
+        "British Album of the Year",
+        "British Video of the Year",
+        "British Single of the Year",
+        "British Breakthrough Act"
+      ],
+      "correctAnswer": "British Breakthrough Act",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1990",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister song was nominated for British Video at the 1992 BRIT Awards?",
+      "answers": [
+        "Goodbye Cruel World",
+        "You're History",
+        "Run Silent",
+        "Dirty Mind"
+      ],
+      "correctAnswer": "Goodbye Cruel World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which category included Hormonally Yours at the 1993 BRIT Awards?",
+      "answers": [
+        "British Single of the Year",
+        "British Album of the Year",
+        "British Video of the Year",
+        "British Breakthrough Act"
+      ],
+      "correctAnswer": "British Album of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Besides its video win, which category did 'Stay' receive a nomination in at the 1993 BRIT Awards?",
+      "answers": [
+        "British Album of the Year",
+        "British Breakthrough Act",
+        "British Single of the Year",
+        "British Female Solo Artist"
+      ],
+      "correctAnswer": "British Single of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Ivor Novello award was 'Stay' nominated for in addition to Most Performed Work, Best Selling Song and International Hit of the Year?",
+      "answers": [
+        "Best Film Score",
+        "Best Television Theme",
+        "Best Musical",
+        "Best Contemporary Song"
+      ],
+      "correctAnswer": "Best Contemporary Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister single was nominated for the MTV Europe International Viewer's Choice award in 1993?",
+      "answers": [
+        "Hello (Turn Your Radio On)",
+        "Stay",
+        "I Can Drive",
+        "Run Silent"
+      ],
+      "correctAnswer": "Hello (Turn Your Radio On)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which award did Shakespears Sister win at the German RSH Gold Awards in 1993?",
+      "answers": [
+        "Best Album",
+        "Best Duo",
+        "Best New Artist",
+        "Best Video"
+      ],
+      "correctAnswer": "Best Duo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which category did the duo receive a nomination for at the 1989 Smash Hits Poll Winners Party?",
+      "answers": [
+        "Best Album",
+        "Best Dressed Group",
+        "Most Promising New Group",
+        "Best Solo Singer"
+      ],
+      "correctAnswer": "Most Promising New Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1989",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which track was issued on the reverse of the UK 1990 single version of 'Dirty Mind'?",
+      "answers": [
+        "Red Rocket",
+        "Run Silent",
+        "Electric Moon",
+        "The original version of Dirty Mind"
+      ],
+      "correctAnswer": "The original version of Dirty Mind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1990",
+        "B-sides",
+        "Source: https://www.45cat.com/record/fdj128uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which single first released under Siobhan Fahey's name reached No. 95 in the UK in 2005?",
+      "answers": [
+        "Pulsatron",
+        "Bitter Pill",
+        "Bad Blood",
+        "It's a Trip"
+      ],
+      "correctAnswer": "Pulsatron",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2005",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which producer worked with Siobhan Fahey on Songs from the Red Room?",
+      "answers": [
+        "Alan Moulder",
+        "Stephen Gallifent",
+        "Richard Feldman",
+        "Nick Launay"
+      ],
+      "correctAnswer": "Stephen Gallifent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2009",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Songs_from_the_Red_Room"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which member of The Specials duetted with Siobhan Fahey on 'Was It Worth It?'?",
+      "answers": [
+        "Neville Staple",
+        "Jerry Dammers",
+        "Terry Hall",
+        "Lynval Golding"
+      ],
+      "correctAnswer": "Terry Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2009",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Songs_from_the_Red_Room"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which guitarist co-wrote 'It's a Trip' with Fahey and Stephen Gallifent?",
+      "answers": [
+        "Steve Jones",
+        "John McGeoch",
+        "Billy Duffy",
+        "Marco Pirroni"
+      ],
+      "correctAnswer": "Marco Pirroni",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2010",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Songs_from_the_Red_Room"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which EP included the previously unreleased track 'Ned'?",
+      "answers": [
+        "The Red Room Sessions",
+        "Ride Again",
+        "My 16th Apology",
+        "Singles Party"
+      ],
+      "correctAnswer": "The Red Room Sessions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2011",
+        "EP tracks",
+        "Source: https://en.wikipedia.org/wiki/Songs_from_the_Red_Room"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which 2012 release collects acoustic material and other rarities?",
+      "answers": [
+        "Sacred Heart",
+        "Cosmic Dancer",
+        "Hormonally Yours",
+        "Singles Party"
+      ],
+      "correctAnswer": "Cosmic Dancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2012",
+        "Compilations",
+        "Source: https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which producer worked with Shakespears Sister on their 2019 reunion EP?",
+      "answers": [
+        "Alan Moulder",
+        "Chris Thomas",
+        "Nick Launay",
+        "Richard Feldman"
+      ],
+      "correctAnswer": "Nick Launay",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2019",
+        "Production",
+        "Source: https://www.banquetrecords.com/shakespears-sister/ride-again/LMS551319"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which song opens Ride Again?",
+      "answers": [
+        "When She Finds You",
+        "Dangerous Game",
+        "All the Queen's Horses",
+        "Time to Say Goodbye"
+      ],
+      "correctAnswer": "Time to Say Goodbye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2019",
+        "EP tracks",
+        "Source: https://shakespearssister.bandcamp.com/album/ride-again"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which 2020 box set brought together expanded editions of the original two London Records albums?",
+      "answers": [
+        "Our History",
+        "Singles Party",
+        "Cosmic Dancer",
+        "Long Live the Queens!"
+      ],
+      "correctAnswer": "Our History",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "2020",
+        "Box sets",
+        "Source: https://superdeluxeedition.com/news/shakespears-sister-our-history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Under which name did French and Saunders parody Shakespears Sister's 'Stay'?",
+      "answers": [
+        "Lananeeneenoonoo",
+        "Dickens Daughter",
+        "The Wurzels",
+        "The Fat Slags"
+      ],
+      "correctAnswer": "Dickens Daughter",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "Pop rock",
+        "1992",
+        "TV crossover",
+        "Source: https://www.officialcharts.com/chart-news/shakespears-sister-s-stay-turns-20-official-charts-flashback__4380/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1722,7 +2538,8 @@
     "pack": "794 absent from all three branches",
     "index": "six unique legacy IDs across 21, 86, 92, 159",
     "internal": "70 distinct stems; 4 distinct answers and one correct answer per stem",
-    "bankWide": "pending full live and staging cross-check including Bananarama and Eurythmics"
+    "bankWide": "pending full live and staging cross-check including Bananarama and Eurythmics",
+    "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified."
   },
   "outstanding": [
     "Remaining early and later single release variants and album track/production credits, additional awards and tour dates; verify current activity through November 2026; bank-wide fact-level duplicates and final IDs; image permissions, independent licensed Marcella Detroit photograph and duo photo, downloads; lyric items only with permission."
