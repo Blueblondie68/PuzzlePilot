@@ -2,10 +2,10 @@
   "artist": "The Buggles",
   "alias": "Buggles",
   "pack": 833,
-  "writtenQuestions": 78,
+  "writtenQuestions": 84,
   "reservedIDs": [
     "music_15190",
-    "music_15267"
+    "music_15273"
   ],
   "status": "HELD — no deployment or live loader changes; Render not requested",
   "existingQuestions": [
@@ -37,18 +37,21 @@
     "additionalQuestions": 736,
     "normalisedWordingMatches": 0,
     "latestPass": {
-      "priorSnapshotCheck": "Original 66-question check recorded in prior handover",
-      "legacyIndex": "14,100 legacy questions screened for Buggles and related artist/song mentions",
-      "recentPacks": [
+      "snapshotQuestions": 81965,
+      "snapshotPacks": 804,
+      "additionalPacks": [
         823,
         825,
         827,
         829,
         831
       ],
-      "newQuestions": 12,
-      "packInternalValidation": "78 unique IDs and normalised prompts, four distinct choices, one correct answer, artist and source tags",
-      "fullCurrentBankRescan": "Not independently repeated; required before deployment"
+      "additionalQuestions": 736,
+      "exactNormalisedWordingMatches": 0,
+      "idOverlaps": 0,
+      "packInternalValidation": "84 unique IDs and normalised prompts; four distinct choices, correct answer present; artist and source tags",
+      "existingFactDuplicate": "music_0467 duplicates music_0140; retirement held",
+      "otherUnconnectedStaging": "Not exhaustively re-screened in this pass; recheck branch staging IDs at deployment"
     }
   },
   "pictures": {
@@ -113,6 +116,6 @@
     ]
   },
   "remainingWritten": [
-    "Written audit expanded with 1980 Ivor Novello nomination, 2016 Outer Limits award verified, international charts and certifications, session credits and catalogue. Full current-bank duplicate verification remains required before deployment; solo careers and Yes catalogue separate."
+    "Verified identified award, catalogue, chart, production and live history gaps; solo careers and Yes catalogue separate. Recheck concurrent staging and current live head before deployment."
   ]
 }
