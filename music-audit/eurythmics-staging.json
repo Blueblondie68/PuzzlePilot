@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 232 written questions staged; integration pending",
+  "status": "HELD — 238 written questions staged; integration pending",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5827,6 +5827,143 @@
         "Source: https://eurythmicsvideovisionaries.com/eurythmics-video-compilation-dvds-2/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics studio album received its first vinyl release in 2018?",
+      "answers": [
+        "Savage",
+        "Revenge",
+        "Peace",
+        "We Too Are One"
+      ],
+      "correctAnswer": "Peace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2018",
+        "Reissues",
+        "Source: https://sony.mediaroom.com/2017-11-21-In-An-Extraordinary-Event-Eight-Eurythmics-Albums-Will-Be-Released-On-Vinyl-In-2018"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which DJ created the Eurythmix video retrospective announced in 2017?",
+      "answers": [
+        "DJ Shadow",
+        "DJ Earworm",
+        "Fatboy Slim",
+        "Jellybean Benitez"
+      ],
+      "correctAnswer": "DJ Earworm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2017",
+        "Remixes",
+        "Source: https://sony.mediaroom.com/2017-11-21-In-An-Extraordinary-Event-Eight-Eurythmics-Albums-Will-Be-Released-On-Vinyl-In-2018"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song earned Eurythmics repeated ASCAP awards for its radio performance?",
+      "answers": [
+        "Missionary Man",
+        "Love Is a Stranger",
+        "Sweet Dreams (Are Made of This)",
+        "Thorn in My Side"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Awards",
+        "Source: https://sony.mediaroom.com/2017-11-21-In-An-Extraordinary-Event-Eight-Eurythmics-Albums-Will-Be-Released-On-Vinyl-In-2018"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who directed Eurythmics' Would I Lie to You? music video?",
+      "answers": [
+        "Sophie Muller",
+        "Mary Lambert",
+        "Willy Smax",
+        "Duncan Gibbins"
+      ],
+      "correctAnswer": "Mary Lambert",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which actor played Annie Lennox's boyfriend in the video for Would I Lie to You?",
+      "answers": [
+        "Steven Bauer",
+        "Michael Biehn",
+        "Eric Roberts",
+        "James Remar"
+      ],
+      "correctAnswer": "Steven Bauer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song did Eurythmics perform at their Grammy Awards stage debut in 1984?",
+      "answers": [
+        "Who's That Girl?",
+        "Right by Your Side",
+        "Love Is a Stranger",
+        "Sweet Dreams (Are Made of This)"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1984",
+        "Live performances",
+        "Source: https://www.grammy.com/artists/annie-lennox/10037/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5967,7 +6104,7 @@
   "checks": {
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
-    "internal": "197 unique IDs and normalized prompts; four distinct choices, correct answer and artist tag; one additional public-domain question staged without permanent ID.",
+    "internal": "238 distinct normalized staged prompts, four distinct answer options and correct answer present; supplements lack permanent IDs.",
     "bankWide": "Existing 175-question check recorded in previous pass. This pass: all 22 new exact stems compared to the 81,965-question saved archive with no matches; all 197 IDs checked against the archive, no overlap. All 197 questions compared against 1,606 newer and held records for exact normalized wording and ID overlap; no matches. Legacy music_0320 retirement held. Fact-level duplication and latest master require recheck before deployment.",
     "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down. Rechecked Sweet Dreams original UK chart run against Official Charts: exactly one week at No. 2 (19 March 1983), corrected previous answer. Added 22 questions on 1985–2010 awards, later releases, tour history, chart peaks and seasonal recording, sourced to consulted pages. Some obscure international variants and minor credits remain unverified.",
     "publicDomainLyrics": {
@@ -5996,6 +6133,11 @@
       "date": "2026-11-29",
       "added": 7,
       "verification": "Opened Official Charts main singles and album listings and checked the peaks against existing coverage; specialist Eurythmics Video Visionaries videography and home video listings, corroborated by the discography and contemporary Music Week search excerpt, supported seven new video questions. Executed 804 archived quiz pack modules (81,965 records), checked all seven normalized stems with zero matches and examined 17 relevant archive records. Reviewed artist staging and numbered files for Eurythmics, Annie Lennox, Dave Stewart and The Tourists for director names; related Annie Lennox solo video references are not Eurythmics director facts. All 232 staged questions pass structural validation. No refreshed full-branch semantic check; no new permanent IDs."
+    },
+    "labelAndVideoFollowUp": {
+      "date": "2026-11-29",
+      "added": 6,
+      "verification": "Sony/Legacy original press release confirms first Peace vinyl release, retrospective DJ and repeat ASCAP recognition; specialist videography confirms director and actor; Recording Academy Annie Lennox biography confirms 1984 Grammy performance. Rechecked 1990 Savage Grammy nomination and chart peaks for Touch Dance, 1984, Revenge, Live 1983–1989, Ultimate Collection and both 1991 singles. Executed all 804 archive pack modules: 81,965 exported records, zero module failures and zero exact normalized stem matches for six additions. Reviewed 17 archive records matching Eurythmics, Eurythmix or new names. All 238 staged stems distinct with four options and correct answer. No refreshed cross-branch check performed for these six; further obscure catalogue and prior-source verification remains."
     }
   },
   "outstanding": [
