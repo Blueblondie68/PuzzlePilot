@@ -5391,7 +5391,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which Björn and Benny single became an unexpected Japanese hit in 1972, encouraging the future ABBA members to record more English-language pop?",
+      "question": "Which Björn and Benny single unexpectedly became a hit in Japan in 1972, encouraging the duo to return to straightforward pop music?",
       "answers": [
         "Santa Rosa",
         "Love Has Its Ways",
@@ -5461,7 +5461,7 @@
         "Film",
         "Songwriting",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5486,14 +5486,14 @@
         "Ring Ring",
         "Recording",
         "1973",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which song was the first completely new backing track completed specifically for the future ABBA's debut album?",
+      "question": "Which song's backing track, completed in October 1972, was the first completely new recording specifically intended for ABBA's debut album?",
       "answers": [
         "Ring Ring",
         "Disillusion",
@@ -5511,7 +5511,7 @@
         "Ring Ring",
         "Recording",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5662,7 +5662,8 @@
         "Arrival",
         "Television",
         "1976",
-        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/",
+        "Source: https://www.carlmagnuspalm.com/abba/studio-albums/arrival-deluxe-edition-liner-notes-part-2"
       ],
       "dailyEligible": true
     },
@@ -5926,7 +5927,7 @@
     "earlyRecordingReview": {
       "date": "2026-11-29",
       "added": 14,
-      "scope": "Official artist histories for People Need Love, Ring Ring, ABBA (1975), Arrival and Voyage; specific early recordings, studio, artwork, chart and television facts. Compared manually with 353 live and 214 staged questions, recovered 81,965-question snapshot via targeted artist/track search, and targeted search of newer master packs 823–831 and unconnected 833. Prior 214 staged exact wording check across 15 other artist files passed. New 14 questions still require cross-staging and whole-bank exact checks; no deployment or completion claim."
+      "scope": "All fourteen facts directly checked against the official People Need Love, Ring Ring, third album, Arrival and Voyage articles; corrected Ring Ring source URL and refined two questions. Targeted fact screening against 81,965 connected snapshot questions by relevant question and answer terms, with 283 matches inspected (including 24 non-ABBA-topic records); manually checked against the live ABBA pack and previous staged ABBA questions. No duplicates identified for the fourteen facts. Exact wording comparison of 228 staged questions against 1,427 questions across all 15 other artist staging files and 802 question strings from five newer live packs plus unconnected Pack 833 returned no matches before two minor wording refinements. Prior 214 exact wording snapshot check is retained. Whole-bank exact comparison of the latest fourteen and comprehensive semantic review of all earlier additions remain outstanding. No deployment or completion claim."
     }
   }
 }
