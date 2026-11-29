@@ -1,7 +1,7 @@
 {
   "artist": "4 Non Blondes",
   "proposedPack": 837,
-  "status": "STAGED — expanded written audit, not deployed",
+  "status": "HELD — not connected or deployed",
   "originalQuestions": [
     {
       "pack": 77,
@@ -1712,6 +1712,11 @@
   "checks": {
     "internal": "69 unique normalized questions with four options and one correct answer",
     "originalIndex": "one existing artist question retained; no identical prompt",
-    "research": "Verified 2026 award outcome, UK return, future album announcement, B-sides, album and recording credits; Billboard 200 peak verified from chart history."
-  }
+    "research": "Verified 2026 award outcome, UK return, future album announcement, B-sides, album and recording credits; Billboard 200 peak verified from chart history.",
+    "bankWide": "81,965 entries in 804 archive packs loaded without errors; zero exact normalized wording hash collisions, largest snapshot music ID music_14453. 888 additional master and held questions checked for exact wording and ID overlap, none. One legacy hit identification question retained. Recheck current master and other staging files before deployment."
+  },
+  "reservedIDs": [
+    "music_15342",
+    "music_15410"
+  ]
 }
