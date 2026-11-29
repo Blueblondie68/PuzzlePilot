@@ -7,7 +7,7 @@
     "Two Tons of Fun"
   ],
   "proposedPack": 790,
-  "status": "HELD — expanded written audit, not connected or deployed",
+  "status": "HELD — written audit expanded; not connected or deployed",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1049,7 +1049,7 @@
     {
       "category": "Music",
       "topic": "The Weather Girls",
-      "question": "Which Weather Girls album from 1999 collected disco covers?",
+      "question": "Which Weather Girls album, first issued in Germany in 1998, collected disco and soul covers?",
       "answers": [
         "Think Big!",
         "Totally Wild",
@@ -1065,9 +1065,9 @@
         "American music",
         "Disco",
         "Dance",
-        "1999",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+        "1998",
+        "Source: https://www.qobuz.com/no-en/album/puttin-on-the-hits-the-weather-girls/0639842504263"
       ],
       "dailyEligible": true
     },
@@ -1767,9 +1767,9 @@
         "American music",
         "Disco",
         "Dance",
-        "1993",
         "International charts",
-        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+        "1994",
+        "Source: https://de.wikipedia.org/wiki/The_Weather_Girls"
       ],
       "dailyEligible": true
     },
@@ -2277,7 +2277,7 @@
     {
       "category": "Music",
       "topic": "The Weather Girls",
-      "question": "Which Weather Girls album features covers of Creedence Clearwater Revival's 'Down on the Corner' and Neil Sedaka's 'Laughter in the Rain'?",
+      "question": "Which Weather Girls studio album contains a cover of Creedence Clearwater Revival's 'Down on the Corner'?",
       "answers": [
         "Success",
         "The Weather Girls",
@@ -2295,7 +2295,7 @@
         "Dance",
         "1985",
         "Album tracks",
-        "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+        "Source: https://www.qobuz.com/fr-fr/album/big-girls-dont-cry-the-weather-girls/l4nauijzrswoa"
       ],
       "dailyEligible": true
     },
@@ -2321,6 +2321,432 @@
         "1984",
         "Remixes",
         "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which singer is credited as a keyboard player on the Two Tons recording collection Get the Feeling?",
+      "answers": [
+        "Sylvester",
+        "Paul Shaffer",
+        "Paul Jabara",
+        "Jimmy Somerville"
+      ],
+      "correctAnswer": "Sylvester",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1980s",
+        "Recording credits",
+        "Source: https://www.qobuz.com/dk-en/album/get-the-feeling-two-tons-of-fun/0002521896662"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which pair produced the original 1985 Weather Girls album Big Girls Don't Cry?",
+      "answers": [
+        "Paul Jabara and Bob Esty",
+        "Hank Medress and Jeff Kent",
+        "Stock and Aitken",
+        "Full Force and Reggie Lucas"
+      ],
+      "correctAnswer": "Hank Medress and Jeff Kent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1985",
+        "Production",
+        "Source: https://www.qobuz.com/fr-fr/album/big-girls-dont-cry-the-weather-girls/l4nauijzrswoa"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Who wrote the Weather Girls song 'Well-A-Wiggy'?",
+      "answers": [
+        "Liam Sternberg",
+        "Paul Jabara",
+        "Jesse Winchester",
+        "Jeff Kent"
+      ],
+      "correctAnswer": "Jesse Winchester",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1985",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Big_Girls_Don%27t_Cry_%28The_Weather_Girls_album%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "What position did Double Tons of Fun reach on the German Albums Chart?",
+      "answers": [
+        "45",
+        "75",
+        "89",
+        "79"
+      ],
+      "correctAnswer": "79",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1994",
+        "International charts",
+        "Source: https://de.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "What was the German singles chart peak of the 1993 remix of 'It's Raining Men'?",
+      "answers": [
+        "45",
+        "2",
+        "75",
+        "80"
+      ],
+      "correctAnswer": "45",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "International charts",
+        "Source: https://de.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single from Think Big! reached No. 89 in Germany?",
+      "answers": [
+        "Boogie Nights",
+        "The Sound of Sex (Ooh Gitchie O-La-La-Ay)",
+        "Oh, What a Night",
+        "I Just Want You"
+      ],
+      "correctAnswer": "The Sound of Sex (Ooh Gitchie O-La-La-Ay)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1996",
+        "International charts",
+        "Source: https://de.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Sly and the Family Stone hit appears on Double Tons of Fun?",
+      "answers": [
+        "Family Affair",
+        "Everyday People",
+        "I Want to Take You Higher",
+        "Dance to the Music"
+      ],
+      "correctAnswer": "I Want to Take You Higher",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "Cover versions",
+        "Source: https://www.qobuz.com/fr-fr/album/double-tons-of-fun-the-weather-girls/0745099401863"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which producer worked with Tantris on the 1993 version of 'It's Raining Men'?",
+      "answers": [
+        "Tony Catania",
+        "Reggie Lucas",
+        "Harvey Fuqua",
+        "Thorsten Brötzmann"
+      ],
+      "correctAnswer": "Thorsten Brötzmann",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "Production",
+        "Source: https://www.qobuz.com/fr-fr/album/double-tons-of-fun-the-weather-girls/0745099401863"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which former Temptations singer featured on the Weather Girls' recording of 'Don't Look Any Further'?",
+      "answers": [
+        "Dennis Edwards",
+        "David Ruffin",
+        "Eddie Kendricks",
+        "Otis Williams"
+      ],
+      "correctAnswer": "Dennis Edwards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1998",
+        "Collaborations",
+        "Source: https://www.qobuz.com/no-en/album/puttin-on-the-hits-the-weather-girls/0639842504263"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which pair produced the Weather Girls' covers of 'I'm So Excited' and 'We Are Family'?",
+      "answers": [
+        "Hank Medress and Jeff Kent",
+        "Junior Deros and Ray Frederico",
+        "Paul Jabara and Bob Esty",
+        "Tantris and Thorsten Brötzmann"
+      ],
+      "correctAnswer": "Junior Deros and Ray Frederico",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1998",
+        "Production",
+        "Source: https://www.qobuz.com/no-en/album/puttin-on-the-hits-the-weather-girls/0639842504263"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Christmas track appears on Puttin' On the Hits (The Ultimate Hitparty)?",
+      "answers": [
+        "Christmas Wrapping",
+        "Dear Santa (Bring Me a Man This Christmas)",
+        "Sing Merry Christmas",
+        "Santa Baby"
+      ],
+      "correctAnswer": "Sing Merry Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1998",
+        "Album tracks",
+        "christmas",
+        "Source: https://www.qobuz.com/no-en/album/puttin-on-the-hits-the-weather-girls/0639842504263"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls album includes covers of 'Muscles' and 'Don't Leave Me This Way'?",
+      "answers": [
+        "Think Big!",
+        "Success",
+        "Double Tons of Fun",
+        "Totally Wild!"
+      ],
+      "correctAnswer": "Totally Wild!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2004",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/totally-wild-mw0000704044"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which vocalist is credited in addition to the Weather Girls on Totally Wild!?",
+      "answers": [
+        "Sabrynaah Pope",
+        "Jeanie Tracy",
+        "Terri B!",
+        "Dawn Tallman"
+      ],
+      "correctAnswer": "Sabrynaah Pope",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2004",
+        "Session singers",
+        "Source: https://www.allmusic.com/album/totally-wild-mw0000704044"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which song from The Woman I Am received a remix by Ralph Falcon?",
+      "answers": [
+        "Human Love",
+        "Love Will Lift You Up",
+        "Brand New Day",
+        "Reach"
+      ],
+      "correctAnswer": "Love Will Lift You Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2009",
+        "Remixes",
+        "Source: https://musicatlas.ai/map/the-weather-girls/album/the-woman-i-am"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which title on The Woman I Am also appears in an Urban Remix on the same album?",
+      "answers": [
+        "Human Love",
+        "Reach",
+        "Just Us",
+        "Brand New Day"
+      ],
+      "correctAnswer": "Just Us",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2009",
+        "Remixes",
+        "Source: https://musicatlas.ai/map/the-weather-girls/album/the-woman-i-am"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which song did The Weather Girls release with Norwood and Terri B! in 2019?",
+      "answers": [
+        "Stand Up",
+        "We Need Love",
+        "Delusions",
+        "Cheek to Cheek"
+      ],
+      "correctAnswer": "Cheek to Cheek",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2019",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/cheek-to-cheek-mixes/1484153756"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which label issued the Weather Girls' 2026 single 'Spell On Me'?",
+      "answers": [
+        "Soul Side Productions",
+        "EastWest",
+        "Honey",
+        "Columbia"
+      ],
+      "correctAnswer": "Soul Side Productions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2026",
+        "Record labels",
+        "Source: https://music.apple.com/us/album/spell-on-me-single/6769671073"
       ],
       "dailyEligible": true
     }
@@ -2483,15 +2909,15 @@
   "checks": {
     "pack": "790 absent from all three repository branches; reclaimed spare film allocation",
     "index": "All seven original index CSVs searched for Weather Girls, Two Tons, Martha Wash, Izora and Raining Men; only related Geri Halliwell item surfaced",
-    "internal": "92 unique IDs and normalized prompts; four distinct choices, correct answer present, artist and source tags",
-    "bankWide": "Actual archive index of 81,965 questions checked via normalized wording hash, zero matches; max archived music ID 14453. 1161 newer/held records directly checked for exact normalized wording and ID overlap; zero matches. Geri Halliwell music_7521 requires 2001 cover clarification; do not retire. Pack absent on all three branches before creation.",
-    "research": "Official Charts, Grammy, official website, label reissues, AllMusic and MusicBrainz later albums, Apple Music 2026 catalogue reviewed. Some later release variants and album session credits still require confirmation. Original Columbia-era alternate mixes and release variants reviewed using the 2023 expanded collection; later discography detail remains incomplete where sources are unavailable."
+    "internal": "109 unique IDs and normalized prompts, four distinct options, correct answer and artist tag",
+    "bankWide": "81,965 saved archive questions screened for normalized wording hashes and reserved IDs; no matches. 1,161 newer master and held questions directly compared for IDs and normalized wording; no matches. Geri Halliwell music_7521 requires 2001 cover clarification. Recheck current master and all other staging before connection.",
+    "research": "Verified original Columbia and Two Tons credits, German chart and EastWest catalogues, 1998 Puttin' on the Hits original edition, later remix releases, 2019 Cheek to Cheek collaboration and May 2026 single label. Confirmed Grammy nomination on official Grammy site. Detailed personnel for some independent releases not available in the consulted credits; avoid speculative questions."
   },
   "outstanding": [
-    "Later independent releases and detailed session personnel/variants not exhaustively verified; picture clearance and upload; permitted lyrics; current-head check before deployment."
+    "Picture permissions and actual asset download/upload; missing lyrics where permission permits; final current-head verification. Some independent-release personnel credits unavailable in consulted sources."
   ],
   "reservedIDs": [
     "music_15615",
-    "music_15706"
+    "music_15723"
   ]
 }
