@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 217 written questions staged; integration pending",
+  "status": "HELD — 225 written questions staged; integration pending",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5479,7 +5479,191 @@
         "British music",
         "2022",
         "Live performances",
-        "Source: https://www.nme.com/news/music/eurythmics-reunion-perform-rock-roll-hall-of-fame-induction-ceremony-3343812"
+        "Source: https://www.songhall.org/shof-gala/2022-annual-induction-and-awards-ceremony"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "On which BBC music programme did Eurythmics make their first television appearance in 1981?",
+      "answers": [
+        "Top of the Pops",
+        "The Old Grey Whistle Test",
+        "The Tube",
+        "Later... with Jools Holland"
+      ],
+      "correctAnswer": "The Old Grey Whistle Test",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1981",
+        "Television",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which photographer took the cover photograph for Eurythmics' Sweet Dreams album?",
+      "answers": [
+        "Peter Ashworth",
+        "Lewis Ziolek",
+        "Jeff Katz",
+        "Gered Mankowitz"
+      ],
+      "correctAnswer": "Lewis Ziolek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1983",
+        "Artwork",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which recording engineer worked on Eurythmics' Savage alongside Fred Defaye and Mani Guiot?",
+      "answers": [
+        "John Punter",
+        "Hugh Padgham",
+        "Alan Moulder",
+        "Steve Lillywhite"
+      ],
+      "correctAnswer": "Alan Moulder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1987",
+        "Recording credits",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which French photographer is credited on Eurythmics' We Too Are One album?",
+      "answers": [
+        "Jean-Baptiste Mondino",
+        "Patrick Demarchelier",
+        "Guy Bourdin",
+        "Jeanloup Sieff"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1989",
+        "Artwork",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "In which German city did Eurythmics begin their 1999 Peacetour?",
+      "answers": [
+        "Berlin",
+        "Hamburg",
+        "Cologne",
+        "Munich"
+      ],
+      "correctAnswer": "Cologne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1999",
+        "Tours",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which New York theatre hosted Eurythmics' reunion at Sting's 2019 benefit concert?",
+      "answers": [
+        "Apollo Theater",
+        "Beacon Theatre",
+        "Radio City Music Hall",
+        "United Palace"
+      ],
+      "correctAnswer": "Beacon Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2019",
+        "Live performances",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many weeks did Eurythmics' Greatest Hits spend at No. 1 in New Zealand?",
+      "answers": [
+        "Two",
+        "Four",
+        "Eight",
+        "Twelve"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1991",
+        "International charts",
+        "Source: https://charts.nz/album/eurythmics/greatest-hits-1194"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single spent three consecutive weeks at No. 1 on the US Hot Dance Music/Club Play chart in 2005?",
+      "answers": [
+        "17 Again",
+        "I've Got a Life",
+        "I Saved the World Today",
+        "Was It Just Another Love Affair?"
+      ],
+      "correctAnswer": "I've Got a Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "International charts",
+        "Source: https://www.eurythmics.com/history/"
       ],
       "dailyEligible": true
     }
@@ -5641,6 +5825,11 @@
       "date": "2026-11-29",
       "added": 9,
       "research": "Reopened Recording Academy list and matched all seven entries to existing questions; verified 2005 Boxed track listings, Apple Music track metadata, Rock Hall and Annie Lennox official websites, and contemporary reunion reporting. Confirmed original 1984 soundtrack peak and Miracle of Love against specific Official Charts records. Archive: executed 804 modules exporting 81,965 records, zero exact normalized stem matches for nine additions. Reviewed 17 Eurythmics/Satellite of Love keyword hits, no same fact for additions. All 217 staged stems distinct, four unique options and correct answer present. Latest master and other held packs not rechecked in this pass."
+    },
+    "historyFollowUp": {
+      "date": "2026-11-29",
+      "added": 8,
+      "verification": "Opened official band chronology and New Zealand chart archive; used Official Charts individual records to confirm Love Is a Stranger peak 6 and 1984 peak 23 despite inconsistencies in band chronology. Strengthened ceremony performance citation using the Songwriters Hall of Fame itself. Executed all 804 archived pack modules in Node (81,965 records, zero failures); compared eight normalized new question stems with all archived stems, zero matches. Reviewed 17 archive keyword hits. All 225 staged questions validated for distinct normalized wording and four distinct choices with correct answer. Other held and latest live packs not screened in this pass; obscure international variants and older sources remain outstanding."
     }
   },
   "outstanding": [
