@@ -1,7 +1,7 @@
 {
   "artist": "Annie Lennox",
   "proposedPack": 800,
-  "status": "STAGED ONLY — no master changes or deployment; final research and bank checks pending",
+  "status": "STAGED — expanded written draft; not live",
   "originalQuestions": [
     {
       "pack": 10,
@@ -1593,7 +1593,8 @@
         "Pop",
         "2020",
         "Reissues",
-        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+        "christmas"
       ],
       "dailyEligible": true
     },
@@ -2275,6 +2276,1155 @@
         "Source: https://music.apple.com/us/album/songs-of-mass-destruction/1302133880"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What is Annie Lennox's given first name, according to the Recording Academy biography?",
+      "answers": [
+        "Ann",
+        "Anne",
+        "Anna",
+        "Annette"
+      ],
+      "correctAnswer": "Ann",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "Biography",
+        "Source: https://www.grammy.com/artists/annie-lennox/10037/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK chart peak of Annie Lennox's duet with Al Green, 'Put a Little Love in Your Heart'?",
+      "answers": [
+        "9",
+        "28",
+        "5",
+        "39"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1988",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which 1992 Annie Lennox single reached No. 23 in the UK?",
+      "answers": [
+        "Cold",
+        "Why",
+        "Precious",
+        "Walking on Broken Glass"
+      ],
+      "correctAnswer": "Precious",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What UK chart peak did Annie Lennox's 'Cold' achieve?",
+      "answers": [
+        "23",
+        "8",
+        "5",
+        "26"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK chart peak of the double A-side 'Little Bird / Love Song for a Vampire'?",
+      "answers": [
+        "3",
+        "2",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK chart peak of Annie Lennox's version of 'A Whiter Shade of Pale'?",
+      "answers": [
+        "2",
+        "16",
+        "31",
+        "44"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK chart peak of Annie Lennox's version of 'Waiting in Vain'?",
+      "answers": [
+        "16",
+        "44",
+        "31",
+        "58"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK chart peak of 'Something So Right' by Annie Lennox featuring Paul Simon?",
+      "answers": [
+        "16",
+        "31",
+        "39",
+        "44"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox single reached No. 39 in the UK in 2009?",
+      "answers": [
+        "Shining Light",
+        "Dark Road",
+        "Universal Child",
+        "Pattern of My Life"
+      ],
+      "correctAnswer": "Shining Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2009",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What UK chart peak did Annie Lennox's version of 'I Put a Spell on You' achieve in 2015?",
+      "answers": [
+        "49",
+        "63",
+        "39",
+        "88"
+      ],
+      "correctAnswer": "63",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2015",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "How many weeks did Diva spend at No. 1 on the UK Albums Chart?",
+      "answers": [
+        "One",
+        "Four",
+        "Two",
+        "Ten"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox studio album reached No. 1 in both the UK and Canada in 1995?",
+      "answers": [
+        "Diva",
+        "Bare",
+        "Nostalgia",
+        "Medusa"
+      ],
+      "correctAnswer": "Medusa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the US Billboard 200 peak of Bare?",
+      "answers": [
+        "4",
+        "3",
+        "11",
+        "23"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK Albums Chart peak of Songs of Mass Destruction?",
+      "answers": [
+        "3",
+        "7",
+        "9",
+        "16"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What UK Albums Chart peak did The Annie Lennox Collection achieve?",
+      "answers": [
+        "1",
+        "7",
+        "2",
+        "16"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2009",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK Albums Chart peak of A Christmas Cornucopia?",
+      "answers": [
+        "7",
+        "9",
+        "35",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "UK charts",
+        "christmas",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the UK Albums Chart peak of Nostalgia?",
+      "answers": [
+        "9",
+        "3",
+        "7",
+        "16"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which solo album achieved four-times-platinum certification in the UK?",
+      "answers": [
+        "Medusa",
+        "Diva",
+        "Bare",
+        "Nostalgia"
+      ],
+      "correctAnswer": "Diva",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which 1995 Annie Lennox album was nominated for Best Pop Album at the 1996 Grammys?",
+      "answers": [
+        "Diva",
+        "Bare",
+        "Medusa",
+        "Nostalgia"
+      ],
+      "correctAnswer": "Medusa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1996",
+        "Awards",
+        "Source: https://www.grammy.com/artists/annie-lennox/10037/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "In addition to Album of the Year, which vocal performance category earned Diva a 1993 Grammy nomination?",
+      "answers": [
+        "Best Female Rock Vocal Performance",
+        "Best Female R&B Vocal Performance",
+        "Best Traditional Pop Vocal Album",
+        "Best Pop Vocal Performance, Female"
+      ],
+      "correctAnswer": "Best Pop Vocal Performance, Female",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Awards",
+        "Source: https://www.grammy.com/artists/annie-lennox/10037/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox album won British Album of the Year at the 1993 BRIT Awards?",
+      "answers": [
+        "Diva",
+        "Medusa",
+        "Bare",
+        "Songs of Mass Destruction"
+      ],
+      "correctAnswer": "Diva",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "How many times has Annie Lennox won the British Female Solo Artist award at the BRITs?",
+      "answers": [
+        "Three",
+        "Six",
+        "Four",
+        "Eight"
+      ],
+      "correctAnswer": "Six",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "Awards",
+        "Source: https://www.ram.ac.uk/profile/annie-lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox video was nominated for British Video of the Year at the 1993 BRIT Awards?",
+      "answers": [
+        "Cold",
+        "Little Bird",
+        "Walking on Broken Glass",
+        "Precious"
+      ],
+      "correctAnswer": "Walking on Broken Glass",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox composition won the 1993 Ivor Novello award for Best Song Musically and Lyrically?",
+      "answers": [
+        "Precious",
+        "Little Bird",
+        "Cold",
+        "Why"
+      ],
+      "correctAnswer": "Why",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox song was nominated for Most Performed Work at the 1994 Ivor Novello Awards?",
+      "answers": [
+        "Little Bird",
+        "Precious",
+        "Cold",
+        "Walking on Broken Glass"
+      ],
+      "correctAnswer": "Little Bird",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1994",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox composition earned a 1998 Ivor Novello nomination for Best Original Song for a Film or Broadcast?",
+      "answers": [
+        "Love Song for a Vampire",
+        "Step by Step",
+        "Into the West",
+        "Why"
+      ],
+      "correctAnswer": "Step by Step",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1998",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which professional body made Annie Lennox its first female Fellow in 2015?",
+      "answers": [
+        "The Royal Academy of Arts",
+        "The Recording Academy",
+        "The British Academy of Songwriters, Composers and Authors",
+        "The British Film Institute"
+      ],
+      "correctAnswer": "The British Academy of Songwriters, Composers and Authors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2015",
+        "Honours",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox song won the 2004 Golden Globe for Best Original Song?",
+      "answers": [
+        "Love Song for a Vampire",
+        "Requiem for a Private War",
+        "Universal Child",
+        "Into the West"
+      ],
+      "correctAnswer": "Into the West",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2004",
+        "Awards",
+        "Source: https://goldenglobes.com/person/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox composition was nominated for Best Original Song at the 2019 Golden Globes?",
+      "answers": [
+        "Requiem for a Private War",
+        "Into the West",
+        "Love Song for a Vampire",
+        "Universal Child"
+      ],
+      "correctAnswer": "Requiem for a Private War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2019",
+        "Awards",
+        "Source: https://goldenglobes.com/person/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox and Al Green video was nominated for Best Video from a Film at the 1989 MTV awards?",
+      "answers": [
+        "Why",
+        "Put a Little Love in Your Heart",
+        "Walking on Broken Glass",
+        "Love Song for a Vampire"
+      ],
+      "correctAnswer": "Put a Little Love in Your Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1989",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox cover received an MTV Best Female Video nomination in 1995?",
+      "answers": [
+        "Waiting in Vain",
+        "A Whiter Shade of Pale",
+        "No More 'I Love You's'",
+        "Something So Right"
+      ],
+      "correctAnswer": "No More 'I Love You's'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which American daytime talk show featured the Annie Lennox performance nominated for an Emmy in 2016?",
+      "answers": [
+        "The View",
+        "Today",
+        "The Ellen DeGeneres Show",
+        "The Talk"
+      ],
+      "correctAnswer": "The Talk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2016",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Billboard honour did Annie Lennox receive in 2002?",
+      "answers": [
+        "Century Award",
+        "Icon Award",
+        "Millennium Award",
+        "Woman of the Year"
+      ],
+      "correctAnswer": "Century Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2002",
+        "Honours",
+        "Source: https://www.songhall.org/profiles/annie-lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which UK music industry award recognised Annie Lennox's music and charitable work in 2013?",
+      "answers": [
+        "Mercury Prize",
+        "Music Industry Trusts Award",
+        "MOBO Lifetime Achievement Award",
+        "Classic BRIT Award"
+      ],
+      "correctAnswer": "Music Industry Trusts Award",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2013",
+        "Honours",
+        "Source: https://www.officialcharts.com/chart-news/annie-lennox-to-receive-top-music-industry-award__3164/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What is the title of the otherwise unreleased song fragment featured on the Diva video album?",
+      "answers": [
+        "Primitive",
+        "Precious",
+        "Remember",
+        "Cold"
+      ],
+      "correctAnswer": "Remember",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Video releases",
+        "Source: https://en.wikipedia.org/wiki/Diva_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which band originally recorded 'Heaven', included on some editions of Medusa?",
+      "answers": [
+        "The Clash",
+        "The Blue Nile",
+        "The Lover Speaks",
+        "The Psychedelic Furs"
+      ],
+      "correctAnswer": "The Psychedelic Furs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Joni Mitchell composition did Annie Lennox record as a Medusa-era B-side?",
+      "answers": [
+        "Ladies of the Canyon",
+        "Both Sides Now",
+        "Big Yellow Taxi",
+        "River"
+      ],
+      "correctAnswer": "Ladies of the Canyon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Blondie song did Annie Lennox cover as a Medusa-era B-side?",
+      "answers": [
+        "Heart of Glass",
+        "(I'm Always Touched by Your) Presence, Dear",
+        "Dreaming",
+        "Sunday Girl"
+      ],
+      "correctAnswer": "(I'm Always Touched by Your) Presence, Dear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which 1995 New York concert accompanied the special edition of Medusa?",
+      "answers": [
+        "Live at Carnegie Hall",
+        "Live at Madison Square Garden",
+        "Live in Central Park",
+        "Live at Radio City Music Hall"
+      ],
+      "correctAnswer": "Live in Central Park",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Live releases",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which producer worked on Bare after previously producing Diva?",
+      "answers": [
+        "Glen Ballard",
+        "Mike Stevens",
+        "Trevor Horn",
+        "Stephen Lipson"
+      ],
+      "correctAnswer": "Stephen Lipson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which keyboard player contributed a solo to 'The Hurting Time' on Bare?",
+      "answers": [
+        "Peter-John Vettese",
+        "Ian Masterson",
+        "Patrick Seymour",
+        "Benmont Tench"
+      ],
+      "correctAnswer": "Peter-John Vettese",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which conductor and arranger arranged the orchestra on 'A Thousand Beautiful Things'?",
+      "answers": [
+        "Michael Kamen",
+        "David Sinclair Whitaker",
+        "Howard Shore",
+        "John Barry"
+      ],
+      "correctAnswer": "David Sinclair Whitaker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which singer did Annie Lennox tour with on the 2004 Sacred Love Tour?",
+      "answers": [
+        "Peter Gabriel",
+        "David Bowie",
+        "Sting",
+        "Elton John"
+      ],
+      "correctAnswer": "Sting",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2004",
+        "Tours",
+        "Source: https://eurythmics-ultimate.com/gigography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the name of Annie Lennox's 2007 tour supporting Songs of Mass Destruction?",
+      "answers": [
+        "Sacred Love Tour",
+        "Peacetour",
+        "Nostalgia Tour",
+        "Annie Lennox Sings"
+      ],
+      "correctAnswer": "Annie Lennox Sings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Tours",
+        "Source: https://eurythmics-ultimate.com/gigography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which 2025 charity release revisited Annie Lennox's first solo hit following the Together for Palestine concert?",
+      "answers": [
+        "Why? – For Gaza",
+        "Sing",
+        "Universal Child",
+        "Shining Light"
+      ],
+      "correctAnswer": "Why? – For Gaza",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2025",
+        "Charity",
+        "charity",
+        "Source: https://www.annielennox.com/annie-lennox-why-for-gaza-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which colour was the first commercial vinyl edition of Bare released in 2026?",
+      "answers": [
+        "Red",
+        "White",
+        "Blue",
+        "Green"
+      ],
+      "correctAnswer": "White",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2026",
+        "Reissues",
+        "Source: https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2387,9 +3537,10 @@
     "pack": "800 absent on all three repository branches",
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
     "internal": "89 distinct prompts, four distinct options and one correct answer; source links attached",
-    "bankWide": "Not checked against entire current bank or all staged facts"
+    "bankWide": "Not checked against entire current bank or all staged facts",
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks."
   },
   "outstanding": [
-    "Full UK and overseas single and album chart history, remaining B-side variants, track credits and rarities, BRIT/Ivor/Golden Globe awards and tours; check Outlander and other soundtrack cross-artist facts; check future announced 1 Dec 2026 humanitarian award after event; final live-bank semantic duplicate check, IDs, picture asset and licence verification; no copyrighted lyric excerpts."
+    "Verify remaining original draft facts, album credits and single variants; current and archive duplicate check; pictures/rights; permitted lyrics; deployment."
   ]
 }
