@@ -1,7 +1,7 @@
 {
   "artist": "The Tourists",
   "proposedPack": 798,
-  "status": "HELD — expanded written audit, not connected or deployed",
+  "status": "HELD — Pack 798 contains 67 numbered written questions; six supplementary verified questions staged for integration",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1648,6 +1648,150 @@
         "Source: https://en.wikipedia.org/wiki/Reality_Effect"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "How many weeks did The Tourists' I Only Want to Be with You spend on the UK Singles Chart?",
+      "answers": [
+        "5",
+        "7",
+        "14",
+        "21"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Chart history",
+        "Source: https://www.officialcharts.com/songs/tourists-i-only-want-to-be-with-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which songwriting partnership wrote The Tourists' hit I Only Want to Be with You?",
+      "answers": [
+        "Mike Hawker and Ivor Raymonde",
+        "Burt Bacharach and Hal David",
+        "Barry Mann and Cynthia Weil",
+        "Gerry Goffin and Carole King"
+      ],
+      "correctAnswer": "Mike Hawker and Ivor Raymonde",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which colour of vinyl was used for the distinctive promotional From the Middle Room single included with some copies of Luminous Basement?",
+      "answers": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "Purple"
+      ],
+      "correctAnswer": "Yellow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Rarities",
+        "Source: https://eurythmics-ultimate.com/2010/09/record-of-the-week-the-tourists-from-the-middle-room/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which two members wrote The Tourists' From the Middle Room?",
+      "answers": [
+        "Annie Lennox and Dave Stewart",
+        "Eddie Chin and Jim Toomey",
+        "Peet Coombes and Eddie Chin",
+        "Jim Toomey and Dave Stewart"
+      ],
+      "correctAnswer": "Annie Lennox and Dave Stewart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Songwriters",
+        "Source: https://eurythmics-ultimate.com/discography/from-the-middle-room-single-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "What was the name of The Tourists' final British album tour in 1980?",
+      "answers": [
+        "Manifesto Tour",
+        "Luminous Tour of Great Britain",
+        "Last Laugh Tour",
+        "Touch Tour"
+      ],
+      "correctAnswer": "Luminous Tour of Great Britain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Tours",
+        "Source: https://eurythmics-ultimate.com/tour-programmes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which studio complex hosted The Tourists' Luminous Basement recording sessions?",
+      "answers": [
+        "Abbey Road Studios",
+        "Trident Studios",
+        "AIR Studios",
+        "Olympic Studios"
+      ],
+      "correctAnswer": "AIR Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Recording",
+        "Source: https://www.shugarecords.com/products/thetouristsluminousbasement-vglprecord1980rcaaustraliaimportvinyl-newwave"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1712,7 +1856,13 @@
     "index": "no direct artist question in seven original index CSVs; Dusty Springfield cross-reference",
     "internal": "67 unique IDs and normalized prompts, four distinct choices, correct answer, artist and source tags",
     "bankWide": "68 candidate normalized hashes compared with actual 81,965-record archive index; zero matches; largest archived music ID 14453. 1803 newer master and held questions directly compared for exact wording and ID overlap; zero matches. Removed Dusty Springfield original-performer question in favour of legacy music_0768 (clarify original version before deployment). Artist reference review not an exhaustive fact-level cross-subject check. Pack absent from all three branches before creation.",
-    "research": "Consulted Official Charts, AllMusic biography, UK/US album track lists and personnel, Top of the Pops archive, tour programmes and contemporary certification references. No verified band-specific competitive award surfaced; UK gold certification included. Conflicting reports on precise breakup location omitted. Previous draft source links retained; not every legacy reference reopened."
+    "research": "Consulted Official Charts, AllMusic biography, UK/US album track lists and personnel, Top of the Pops archive, tour programmes and contemporary certification references. No verified band-specific competitive award surfaced; UK gold certification included. Conflicting reports on precise breakup location omitted. Previous draft source links retained; not every legacy reference reopened.",
+    "followUp": {
+      "date": "2026-11-29",
+      "added": 6,
+      "archive": "Loaded all 804 ZIP modules, 81,965 records, compared six normalized new stems with zero matches. Artist/title keyword search found legacy Dusty Springfield original-performer item only; distinct facts. Compared six stems with 67 existing Pack 798 questions. Other held and current packs require final refreshed checks.",
+      "research": "Official Charts, album credits, specialist discography, tour programmes. Gold certification corroborated by 1980 Cash Box contemporary report; no band-specific competitive award found. All six are supplementary staged entries without IDs; numbered pack remains at 67 pending integration. Existing picture and copyright checks remain open."
+    }
   },
   "outstanding": [
     "Picture permissions and actual asset upload; permitted missing lyrics; recheck current master and all staging at deployment. Some old draft source links were not independently reopened."
