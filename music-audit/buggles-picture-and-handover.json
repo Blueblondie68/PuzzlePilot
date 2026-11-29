@@ -2,12 +2,12 @@
   "artist": "The Buggles",
   "alias": "Buggles",
   "pack": 833,
-  "writtenQuestions": 66,
+  "writtenQuestions": 78,
   "reservedIDs": [
     "music_15190",
-    "music_15255"
+    "music_15267"
   ],
-  "status": "HELD — no deployment or live loader changes; Render approval pending",
+  "status": "HELD — no deployment or live loader changes; Render not requested",
   "existingQuestions": [
     {
       "pack": 18,
@@ -35,7 +35,21 @@
       831
     ],
     "additionalQuestions": 736,
-    "normalisedWordingMatches": 0
+    "normalisedWordingMatches": 0,
+    "latestPass": {
+      "priorSnapshotCheck": "Original 66-question check recorded in prior handover",
+      "legacyIndex": "14,100 legacy questions screened for Buggles and related artist/song mentions",
+      "recentPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "newQuestions": 12,
+      "packInternalValidation": "78 unique IDs and normalised prompts, four distinct choices, one correct answer, artist and source tags",
+      "fullCurrentBankRescan": "Not independently repeated; required before deployment"
+    }
   },
   "pictures": {
     "status": "Source candidates and picture questions staged; image binaries not downloaded; artwork rights not cleared",
@@ -80,16 +94,25 @@
         "source": "https://commons.wikimedia.org/wiki/File:TrevorHornBuggles1980.png",
         "license": "CC BY-SA 4.0",
         "notes": "Cropped derivative of above source; verify full attribution and image bytes before use."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:GeoffDownes2014.png",
+        "caption": "2014 interview",
+        "credit": "René Wiborg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "dimensions": "392 × 440",
+        "sha1": "305a3eef1f8f42c475487954188c43204de1fcba",
+        "notes": "Source and licence verified; image not downloaded or uploaded."
       }
     ],
     "remaining": [
-      "Find separate suitably licensed Geoff Downes photo",
       "Obtain artwork permissions and mask titles",
       "Download and inspect image files; upload only when binary route works",
       "Lyrics only where permission permits"
     ]
   },
   "remainingWritten": [
-    "Verify any unconfirmed award nominations and international chart detail; solo careers and Yes catalogue are separate audits."
+    "Written audit expanded with 1980 Ivor Novello nomination, 2016 Outer Limits award verified, international charts and certifications, session credits and catalogue. Full current-bank duplicate verification remains required before deployment; solo careers and Yes catalogue separate."
   ]
 }
