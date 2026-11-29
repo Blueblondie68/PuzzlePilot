@@ -472,6 +472,33 @@
         "Source: https://balladindex.org/Ballads/Jek019.html"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Complete the words of Psalm 137 (1901 American Standard Version) used in Rivers of Babylon, also recorded by Brotherhood of Man: 'When we remembered ___'.",
+      "answers": [
+        "Zion",
+        "Jericho",
+        "Bethlehem",
+        "Nazareth"
+      ],
+      "correctAnswer": "Zion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "British music",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Rivers of Babylon",
+        "Psalm 137",
+        "Source: https://www.qobuz.com/gb-en/album/sing-20-number-one-hits-brotherhood-of-man/sxeytjdnekeec",
+        "Source: https://www.biblegateway.com/passage/?search=Psalm+137&version=ASV",
+        "Source: https://artandtheology.org/2019/10/01/rivers-of-babylon-artful-devotion/"
+      ],
+      "dailyEligible": true
     }
   ],
   "originalPacks": [],
@@ -746,8 +773,8 @@
     "total": 140,
     "publicDomainLyrics": {
       "date": "2026-11-29",
-      "added": 1,
-      "scope": "Qobuz label-supplied credits list Brown Girl in the Ring as traditional; the 1922 Folk-games of Jamaica version reproduced by Mama Lisa documents the specific fragment. Question explicitly tests traditional words, not later arrangement. Searched all 81965 archived question/answer pairs for title and fragment and checked five later connected packs plus ten other held packs for title/fragment; no matches. All remaining staging-only supplements require final comparison and permanent IDs before deployment. Do not reuse the same fragment for Boney M."
+      "added": 2,
+      "scope": "Qobuz label-supplied credits list Brown Girl in the Ring as traditional; the 1922 Folk-games of Jamaica version reproduced by Mama Lisa documents the specific fragment. Question explicitly tests traditional words, not later arrangement. Searched all 81965 archived question/answer pairs for title and fragment and checked five later connected packs plus ten other held packs for title/fragment; no matches. All remaining staging-only supplements require final comparison and permanent IDs before deployment. Do not reuse the same fragment for Boney M. Second item: Rivers of Babylon appears on Sing 20 Number One Hits (Qobuz); the public-domain ASV Psalm 137:1 contains the exact four-word fragment. No modern adaptations quoted. Searched all 851 JS/JSON/CSV/TS archive files, 18 audit JSONs and five subsequent master packs for title/fragment/psalm reference; archive contains an incidental title in Pack 143's album hints, not this tested fact. Other files no matching fragment or psalm reference. Reserve this fragment across artists; permanent IDs and final integration checks pending."
     }
   }
 }
