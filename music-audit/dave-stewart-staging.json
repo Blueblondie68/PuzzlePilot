@@ -1,7 +1,7 @@
 {
   "artist": "Dave Stewart (David A. Stewart, Eurythmics)",
   "proposedPack": 802,
-  "status": "HELD — substantial written audit staged; final specific awards/source verification, picture assets and deployment outstanding",
+  "status": "HELD — major written career coverage and specific award follow-up staged; not live",
   "originalQuestions": [
     {
       "pack": 150,
@@ -3109,6 +3109,102 @@
         "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which award did Dave Stewart and Mick Jagger win for Old Habits Die Hard at the 2005 World Soundtrack Awards?",
+      "correctAnswer": "Best Original Song",
+      "answers": [
+        "Best Original Song",
+        "Best Original Soundtrack",
+        "Discovery of the Year",
+        "Public Choice Award"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "2005",
+        "Source: https://www.worldsoundtrackawards.com/awards/winners-and-nominees"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which music industry executive gives his name to the Legend in Songwriting Award received by Dave Stewart?",
+      "correctAnswer": "Clive Davis",
+      "answers": [
+        "Ahmet Ertegun",
+        "David Geffen",
+        "Berry Gordy",
+        "Clive Davis"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "Source: https://www.songhall.org/profiles/dave-stewart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which university awarded Dave Stewart an honorary fellowship in 1992?",
+      "correctAnswer": "University of Sunderland",
+      "answers": [
+        "Durham University",
+        "University of York",
+        "University of Sunderland",
+        "Newcastle University"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "1992",
+        "Source: https://alumni.sunderland.ac.uk/Get-Together/Bygones/Celebrating-25-years-as-university/Honorary-Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which award did Dave Stewart and Mick Jagger win for Old Habits Die Hard at the 2005 Critics' Choice Awards?",
+      "correctAnswer": "Best Song",
+      "answers": [
+        "Best Picture",
+        "Best Song",
+        "Best Composer",
+        "Best Score"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "2005",
+        "Source: https://www.lse.co.uk/rns/SONG/acquisition-of-music-catalogue-hywsti784g5t8hj.html",
+        "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/stewart-david-1952-eurythmics-manu-guiot-dave-stewart"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3159,7 +3255,7 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "129 distinct normalized stems; four distinct choices and correct answer present for all; no permanent IDs assigned.",
+    "internal": "133 distinct normalized stems; four distinct choices and correct answer present on every item; permanent IDs pending.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -3195,10 +3291,15 @@
       "other": "All 129 normalized stems checked against source text of five newer master packs, eleven numbered held packs and eighteen unnumbered held artist JSONs; zero exact matches. All 129 distinct normalized stems, four unique options and correct answer present.",
       "research": "Reopened Official Charts David A Stewart, Old Habits Die Hard and Heart of Stone, 1989 UK CD Lily Was Here retailer and MusicBrainz metadata, Qobuz and AllMusic Greetings from the Gutter credits, Blackbird Diaries original press release, artist interview in MusicRadar, 2026 release announcement, BMI award record, Céline Dion official credits and Las Vegas Film Critics Society official winners. Major solo career and representative production coverage staged. No claim every prior source independently reopened or every semantic duplicate eliminated. Further award leads: Critics Choice, Clive Davis Legend in Songwriting Award, other ASCAP/BMI awards need specific source verification; do not treat this as complete audit.",
       "packs": "150 and proposed 802; related No Doubt fact in 160 not credited to Dave in question; separate artist/group packs not included."
+    },
+    "awardClosure": {
+      "date": "2026-11-29",
+      "added": 4,
+      "verification": "World Soundtrack Awards official winners, Songwriters Hall of Fame biographical confirmation (no precise year established for Clive Davis award), University of Sunderland official honorary awards record and Hipgnosis regulatory announcement corroborated by Encyclopedia.com for Critics Choice win. BMI 2003 original press release rechecked. Other ASCAP/BMI career awards confirmed in aggregate but no reliable itemised list found; do not invent dates or award titles. Four new stems directly compared with 81,965 exported records in 804 ZIP modules and 34 newer/held source files, zero exact matches. Prior checks remain recorded. Reconfirmed Lily Was Here CD companion tracks and 2006 Las Vegas Film Critics award; album credit cross-check for Heart of Stone and Jealousy. Missing lyric retained."
     }
   },
   "outstanding": [
-    "Verify specific outstanding award leads (Critics Choice, Clive Davis, other ASCAP/BMI distinctions) and remaining unreopened older sources before declaring written audit complete. Representative rather than exhaustive production catalogue; distinct band entries separate.",
-    "Final current-head semantic comparison, permanent IDs, picture rights/assets and integration. Ongoing artist."
+    "Final source and semantic verification: not every older source independently re-opened; less documented promotional releases/production credits and unitemised ASCAP/BMI awards remain selectively covered. Separate bands excluded.",
+    "Picture rights and actual assets, permanent IDs, refreshed branch comparison and integration. Ongoing artist."
   ]
 }
