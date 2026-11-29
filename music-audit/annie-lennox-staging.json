@@ -1,7 +1,7 @@
 {
   "artist": "Annie Lennox",
   "proposedPack": 800,
-  "status": "STAGED — expanded written draft; not live",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [
     {
       "pack": 10,
@@ -3789,11 +3789,15 @@
   "checks": {
     "pack": "800 absent on all three repository branches",
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
-    "internal": "89 distinct prompts, four distinct options and one correct answer; source links attached",
-    "bankWide": "Not checked against entire current bank or all staged facts",
+    "internal": "145 unique IDs and normalized prompts, four distinct answers, correct answer, source and artist tags",
+    "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete.",
     "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification."
   },
   "outstanding": [
-    "Verify remaining original draft facts, album credits and single variants; current and archive duplicate check; pictures/rights; permitted lyrics; deployment."
+    "Remaining original draft facts, international single variants, recording credits and full awards verification; full fact-level duplicate checks; picture rights and upload; permitted missing lyrics; deployment. 1 December 2026 humanitarian award is future as at audit date."
+  ],
+  "reservedIDs": [
+    "music_16324",
+    "music_16468"
   ]
 }
