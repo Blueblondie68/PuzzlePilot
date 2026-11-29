@@ -1,7 +1,7 @@
 {
   "artist": "The Tourists",
   "proposedPack": 798,
-  "status": "STAGED — expanded written audit; no live changes",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -327,30 +327,6 @@
         "1979",
         "UK charts",
         "Source: https://www.officialcharts.com/artist/17717/tourists/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "The Tourists",
-      "question": "Which singer originally recorded The Tourists' 1979 hit I Only Want to Be with You?",
-      "answers": [
-        "Cilla Black",
-        "Sandie Shaw",
-        "Petula Clark",
-        "Dusty Springfield"
-      ],
-      "correctAnswer": "Dusty Springfield",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "The Tourists",
-        "Artist: The Tourists",
-        "British music",
-        "New wave",
-        "1979",
-        "Cover versions",
-        "Source: https://en.wikipedia.org/wiki/The_Tourists"
       ],
       "dailyEligible": true
     },
@@ -1734,11 +1710,15 @@
   "checks": {
     "pack": "798 absent on all three repository branches",
     "index": "no direct artist question in seven original index CSVs; Dusty Springfield cross-reference",
-    "internal": "45 distinct stems, 4 distinct options, one correct answer each; all five UK singles and three UK albums charted covered",
-    "bankWide": "pending current bank and full fact-level cross-check",
+    "internal": "67 unique IDs and normalized prompts, four distinct choices, correct answer, artist and source tags",
+    "bankWide": "68 candidate normalized hashes compared with actual 81,965-record archive index; zero matches; largest archived music ID 14453. 1803 newer master and held questions directly compared for exact wording and ID overlap; zero matches. Removed Dusty Springfield original-performer question in favour of legacy music_0768 (clarify original version before deployment). Artist reference review not an exhaustive fact-level cross-subject check. Pack absent from all three branches before creation.",
     "research": "Consulted Official Charts, AllMusic biography, UK/US album track lists and personnel, Top of the Pops archive, tour programmes and contemporary certification references. No verified band-specific competitive award surfaced; UK gold certification included. Conflicting reports on precise breakup location omitted. Previous draft source links retained; not every legacy reference reopened."
   },
   "outstanding": [
-    "Full archive and held-pack exact wording/ID checks; pictures and permissions; permitted lyrics; final deployment checks."
+    "Picture permissions and actual asset upload; permitted missing lyrics; recheck current master and all staging at deployment. Some old draft source links were not independently reopened."
+  ],
+  "reservedIDs": [
+    "music_16257",
+    "music_16323"
   ]
 }
