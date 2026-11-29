@@ -813,7 +813,7 @@
         "Pop",
         "1995",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
+        "Source: https://www.officialcharts.com/songs/annie-lennox-no-more-i-love-yous/"
       ],
       "dailyEligible": true
     },
@@ -3429,7 +3429,7 @@
     {
       "category": "Music",
       "topic": "Annie Lennox",
-      "question": "Which James Bond film previously used the headdress worn by Annie Lennox on the Diva album cover?",
+      "question": "Which James Bond film provided the headdress worn by Annie Lennox on the cover of Diva?",
       "answers": [
         "Octopussy",
         "A View to a Kill",
@@ -3700,7 +3700,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+        "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -3725,7 +3725,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+        "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -3750,7 +3750,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+        "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -4078,7 +4078,7 @@
         "Pop",
         "2014",
         "Recording credits",
-        "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+        "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -4103,7 +4103,7 @@
         "Pop",
         "2014",
         "Recording credits",
-        "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+        "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -4555,7 +4555,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+        "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -4580,7 +4580,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+        "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
       ],
       "dailyEligible": true
     },
@@ -4755,7 +4755,7 @@
         "Pop",
         "2009",
         "Collaborations",
-        "Source: https://annie-lennox.com/collection.htm"
+        "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
       ],
       "dailyEligible": true
     },
@@ -4780,7 +4780,7 @@
         "Pop",
         "2009",
         "Cover versions",
-        "Source: https://annie-lennox.com/collection.htm"
+        "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
       ],
       "dailyEligible": true
     },
@@ -4813,14 +4813,14 @@
     {
       "category": "Music",
       "topic": "Annie Lennox",
-      "question": "Which issue does Annie Lennox connect with the Nativity in her interpretation of Lullay Lullay?",
+      "question": "Which issue did Annie Lennox say came to mind when interpreting the Coventry Carol for A Christmas Cornucopia?",
       "answers": [
+        "Child soldiers",
         "Ocean pollution",
         "Homelessness in London",
-        "Deforestation",
-        "Child soldiers in Africa"
+        "Deforestation"
       ],
-      "correctAnswer": "Child soldiers in Africa",
+      "correctAnswer": "Child soldiers",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -4832,7 +4832,7 @@
         "2010",
         "Song meanings",
         "christmas",
-        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+        "Source: https://www.looktothestars.org/news/5372-annie-lennox-releases-christmas-album-for-charity"
       ],
       "dailyEligible": true
     },
@@ -4907,7 +4907,7 @@
         "Pop",
         "2019",
         "Exhibitions",
-        "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
+        "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
       ],
       "dailyEligible": true
     },
@@ -5236,6 +5236,321 @@
         "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which photographer took the photographs for Annie Lennox's Medusa album artwork?",
+      "answers": [
+        "Bettina Rheims",
+        "Annie Leibovitz",
+        "Herb Ritts",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "Bettina Rheims",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Artwork",
+        "Source: https://eurythmics-ultimate.com/annie-lennoxs-album-medusa-has-just-turned-30-join-us-in-our-celebration-where-we-explore-a-legacy-of-sound-imagery-and-success/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Who designed the sleeve of Annie Lennox's Medusa?",
+      "answers": [
+        "Peter Saville",
+        "Laurence Stevens",
+        "Storm Thorgerson",
+        "Malcolm Garrett"
+      ],
+      "correctAnswer": "Laurence Stevens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which organisation appointed Annie Lennox an international Goodwill Ambassador in 2010?",
+      "answers": [
+        "UNESCO",
+        "UNICEF",
+        "UNAIDS",
+        "World Food Programme"
+      ],
+      "correctAnswer": "UNAIDS",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Humanitarian work",
+        "Source: https://www.unaids.org/en/resources/presscentre/featurestories/2010/may/20100602annielennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which music academy made Annie Lennox a Fellow in 1997?",
+      "answers": [
+        "Royal College of Music",
+        "Royal Northern College of Music",
+        "Guildhall School of Music and Drama",
+        "Royal Academy of Music"
+      ],
+      "correctAnswer": "Royal Academy of Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1997",
+        "Honours",
+        "Source: https://www.ram.ac.uk/profile/annie-lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which song by the Sugarcubes did Annie Lennox cover for the compilation Ain't Nuthin' But a She Thing?",
+      "answers": [
+        "Mama",
+        "Birthday",
+        "Hit",
+        "Regina"
+      ],
+      "correctAnswer": "Mama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which online retailer exclusively premiered the video for Annie Lennox's Dark Road in August 2007?",
+      "answers": [
+        "iTunes",
+        "Amazon",
+        "Play.com",
+        "Napster"
+      ],
+      "correctAnswer": "Amazon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Music videos",
+        "Source: https://press.aboutamazon.com/2007/8/amazon-com-and-arista-records-premiere-exclusive-worldwide-release-of-new-annie-lennox-music-video-on-amazon-com"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which additional song on the US Barnes & Noble edition of Songs of Mass Destruction was an acoustic version of the album's lead single?",
+      "answers": [
+        "Sing",
+        "Womankind",
+        "Dark Road",
+        "Lost"
+      ],
+      "correctAnswer": "Dark Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "International releases",
+        "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox album features the songs Ghosts in My Machine and Through the Glass Darkly?",
+      "answers": [
+        "Bare",
+        "Diva",
+        "Medusa",
+        "Songs of Mass Destruction"
+      ],
+      "correctAnswer": "Songs of Mass Destruction",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox album includes the tracks Erased and Honestly?",
+      "answers": [
+        "Bare",
+        "Medusa",
+        "Nostalgia",
+        "Diva"
+      ],
+      "correctAnswer": "Bare",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Complete the traditional carol recorded by Annie Lennox: 'O tidings of comfort and ___'.",
+      "answers": [
+        "peace",
+        "joy",
+        "hope",
+        "love"
+      ],
+      "correctAnswer": "joy",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Missing lyrics",
+        "christmas",
+        "A Christmas Cornucopia",
+        "God Rest Ye Merry Gentlemen",
+        "Public domain lyrics",
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+        "Source: https://hymnary.org/hymn/HPAG1933/131"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Complete the public-domain carol In the Bleak Midwinter, recorded by Annie Lennox: 'Frosty wind made ___'.",
+      "answers": [
+        "snow",
+        "ice",
+        "moan",
+        "rain"
+      ],
+      "correctAnswer": "moan",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Missing lyrics",
+        "christmas",
+        "A Christmas Cornucopia",
+        "In the Bleak Midwinter",
+        "Public domain lyrics",
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+        "Source: https://www.hymnary.org/text/in_the_bleak_midwinter"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Complete the traditional carol Angels from the Realms of Glory, recorded by Annie Lennox: 'Wing your flight o'er all the ___'.",
+      "answers": [
+        "world",
+        "sky",
+        "land",
+        "earth"
+      ],
+      "correctAnswer": "earth",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Missing lyrics",
+        "christmas",
+        "A Christmas Cornucopia",
+        "Angels from the Realms of Glory",
+        "Public domain lyrics",
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+        "Source: https://hymnary.org/hymn/HOoS1926/26"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5347,15 +5662,15 @@
   "checks": {
     "pack": "800 absent on all three repository branches",
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
-    "internal": "207 unique IDs and normalized prompts, four distinct answers, correct answer, source and artist tags; checked against ten other held packs.",
-    "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete. The 34 questions added in commit 09ac0061 were checked for ID and normalized wording against Pack 800 and the other ten held packs, but a refreshed live-bank-wide check was not performed. The 28 added in 4923b9a were checked against other held packs and Pack 800; refreshed live bank checks remain outstanding.",
-    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references."
+    "internal": "219 unique IDs and normalized stems; four distinct answers and correct answer; checked against 14,100 original music rows.",
+    "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete. The 34 questions added in commit 09ac0061 were checked for ID and normalized wording against Pack 800 and the other ten held packs, but a refreshed live-bank-wide check was not performed. The 28 added in 4923b9a were checked against other held packs and Pack 800; refreshed live bank checks remain outstanding. All 219 current questions checked against all 14,100 original indexed music records with zero exact wording or ID collisions. This is not a refreshed full live-bank check.",
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references. Further source verification using official artist site, Official Charts, Blue Note, UNAIDS, Royal Academy of Music, original credits, and public-domain hymn texts. 12 additions (including three traditional carol missing-word questions); 19 existing entries reviewed and source/wording refinements applied."
   },
   "outstanding": [
-    "Remaining track/release/award completeness and primary verification, refreshed live-bank ID and wording checks and fact-level duplicate review; picture rights and upload; permitted missing lyrics; deployment."
+    "Complete full live-bank duplicate scan, remaining fact-level checks and outstanding award/release sources; confirm picture reproduction rights, upload and test; consider further copyright-permitted missing lyrics; deployment."
   ],
   "reservedIDs": [
     "music_16324",
-    "music_16530"
+    "music_16542"
   ]
 }
