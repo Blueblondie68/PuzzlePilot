@@ -1,7 +1,7 @@
 {
   "artist": "ABBA",
   "targetPack": 821,
-  "status": "STAGED SUPPLEMENT — retain existing live pack; append only following final bank-wide check and safe ID allocation",
+  "status": "WRITTEN COVERAGE CLOSED — staged supplement, not live; pictures, permitted missing lyrics and safe deployment remain deferred. Correct concrete verified defects if identified.",
   "base": {
     "branch": "master",
     "blob": "05cbeea3691e03619cb32d72cf5b10c7b8e92742",
@@ -8191,6 +8191,20 @@
       "source": "https://abbaomnibus.com/songs/musicians/",
       "added": 33,
       "scope": "Read the musician-to-track reference and compared its 55 named contributors with the 353 live and 283 staged ABBA questions. Added credits for previously unrepresented contributors, with associated personnel grouped where the question tests a shared session. Corrected the 18 Hits/Number Ones wording to first UK chart appearance rather than original release date. Exact normalized fingerprint comparison of these 33 new stems and revised chart stem against the loaded 81,965-question snapshot returned no candidates. Compared against 1,427 other artists' staged questions before commit and 1155 question strings in Pack 821 and subsequent packs, zero exact matches. Credit evidence uses the linked musician reference; not every session sheet or every credit pairing is independently verified. No live edits."
+    },
+    "coverageScopeDecision": {
+      "date": "2026-11-29",
+      "standard": "User clarified that comprehensive coverage means a substantial, varied and challenging quiz for fans, covering the applicable career and catalogue categories, not every possible question or every obscure fact. Do not reopen content research merely because more international release variants or individual credits exist.",
+      "writtenCoverage": "Sufficient breadth and depth for the clarified scope; stop routine expansion.",
+      "liveQuestions": 353,
+      "stagedQuestions": 316,
+      "validation": "Latest combined 669-question check found no normalized exact prompt duplicates, invalid answer sets or missing source tags. Prior candidate-based fact checks remain documented; this does not certify every source or prove zero semantic duplicates.",
+      "deferred": [
+        "Pictures",
+        "Copyright-permitted missing lyrics",
+        "Safe deployment and associated final integration checks"
+      ],
+      "next": "Cilla Black is next for written coverage audit. Correct any concrete error discovered; do not start a new general ABBA research pass."
     }
   }
 }
