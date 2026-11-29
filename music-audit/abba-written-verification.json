@@ -6154,6 +6154,480 @@
         "Source: https://www.britishmusicexperience.com/abbavoyage"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What working title was given to the first song recorded for Voulez-Vous, excerpts of which later appeared in ABBA Undeleted?",
+      "answers": [
+        "Dr. Claus von Hamlet",
+        "Burning My Bridges",
+        "Scaramouche",
+        "Dream World"
+      ],
+      "correctAnswer": "Dr. Claus von Hamlet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "Rarities",
+        "1978",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which track had ABBA originally intended to donate to UNICEF before choosing Chiquitita?",
+      "answers": [
+        "I Have a Dream",
+        "If It Wasn't for the Nights",
+        "Lovelight",
+        "As Good as New"
+      ],
+      "correctAnswer": "If It Wasn't for the Nights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "charity",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which British broadcaster helped the Bee Gees organise the 1979 UNICEF concert at which ABBA introduced Chiquitita?",
+      "answers": [
+        "Michael Parkinson",
+        "Terry Wogan",
+        "David Frost",
+        "Noel Edmonds"
+      ],
+      "correctAnswer": "David Frost",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Chiquitita",
+        "charity",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which guitarist joined members of Foxy to record the backing track of Voulez-Vous in Miami?",
+      "answers": [
+        "Steve Cropper",
+        "Larry Carlton",
+        "Nile Rodgers",
+        "George Terry"
+      ],
+      "correctAnswer": "George Terry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "Guitar",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who played piano on the Miami backing-track session for Voulez-Vous?",
+      "answers": [
+        "Paul Harris",
+        "Billy Preston",
+        "Nicky Hopkins",
+        "Ray Manzarek"
+      ],
+      "correctAnswer": "Paul Harris",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "Piano",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which country did ABBA record a television special in February 1979 showcasing five tracks from their forthcoming album?",
+      "answers": [
+        "Austria",
+        "Switzerland",
+        "Belgium",
+        "France"
+      ],
+      "correctAnswer": "Switzerland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "Television",
+        "1979",
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was the first of the material written in Barbados to be recorded for Super Trouper?",
+      "answers": [
+        "Happy New Year",
+        "The Piper",
+        "Andante, Andante",
+        "Elaine"
+      ],
+      "correctAnswer": "Andante, Andante",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Super Trouper",
+        "Recording",
+        "1980",
+        "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which member of ABBA sang lead on Andante, Andante?",
+      "answers": [
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Björn Ulvaeus",
+        "Anni-Frid Lyngstad"
+      ],
+      "correctAnswer": "Anni-Frid Lyngstad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Super Trouper",
+        "Vocals",
+        "1980",
+        "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who sang the lead vocal on Lay All Your Love on Me?",
+      "answers": [
+        "Agnetha Fältskog",
+        "Anni-Frid Lyngstad",
+        "Benny Andersson",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Agnetha Fältskog",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Super Trouper",
+        "Vocals",
+        "1980",
+        "Source: https://abbasite.com/articles/the-making-of-super-trouper/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which percussionist worked on the opening recording session for The Visitors alongside Ola Brunkert, Lasse Wellander and Rutger Gunnarsson?",
+      "answers": [
+        "Roger Palm",
+        "Åke Sundqvist",
+        "Per Lindvall",
+        "Malando Gassama"
+      ],
+      "correctAnswer": "Åke Sundqvist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Personnel",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "In which Stockholm park was Julius Kronberg's studio, where ABBA photographed the cover of The Visitors?",
+      "answers": [
+        "Humlegården",
+        "Kungsträdgården",
+        "Skansen",
+        "Tantolunden"
+      ],
+      "correctAnswer": "Skansen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Artwork",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA singer provided the sole vocal on Like an Angel Passing Through My Room?",
+      "answers": [
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Björn Ulvaeus",
+        "Anni-Frid Lyngstad"
+      ],
+      "correctAnswer": "Anni-Frid Lyngstad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Vocals",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which track was mixed in the final session for The Visitors in November 1981?",
+      "answers": [
+        "Soldiers",
+        "Head Over Heels",
+        "One of Us",
+        "The Visitors"
+      ],
+      "correctAnswer": "Soldiers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Recording",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who sang lead on Slipping Through My Fingers?",
+      "answers": [
+        "Anni-Frid Lyngstad",
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Agnetha Fältskog",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Vocals",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who sang lead on When All Is Said and Done?",
+      "answers": [
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Anni-Frid Lyngstad",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Anni-Frid Lyngstad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Vocals",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who sang lead on One of Us?",
+      "answers": [
+        "Anni-Frid Lyngstad",
+        "Benny Andersson",
+        "Björn Ulvaeus",
+        "Agnetha Fältskog"
+      ],
+      "correctAnswer": "Agnetha Fältskog",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Vocals",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the title of the documentary made by a Dutch television crew interviewing ABBA during their final 1982 promotional campaign?",
+      "answers": [
+        "The Story of ABBA",
+        "ABBA in Concert",
+        "The Winner Takes It All",
+        "Words and Music"
+      ],
+      "correctAnswer": "The Story of ABBA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Documentary",
+        "Television",
+        "1982",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which photographer conducted a photo session with ABBA on the day of their final 1982 television appearance?",
+      "answers": [
+        "Ola Lager",
+        "Anders Hanser",
+        "Lasse Larsson",
+        "Rune Söderqvist"
+      ],
+      "correctAnswer": "Anders Hanser",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Photography",
+        "1982",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Norwegian television show supplied three 1975 performances included as bonuses on ABBA's Number Ones DVD?",
+      "answers": [
+        "Show Express",
+        "Nöjesmaskinen",
+        "Hei Sveis!",
+        "Disco"
+      ],
+      "correctAnswer": "Hei Sveis!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Television",
+        "Number Ones",
+        "1975",
+        "Source: https://abbasite.com/articles/abba-for-the-last-time/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -6410,6 +6884,11 @@
       "date": "2026-11-29",
       "scope": "Compared 246 staged ABBA stems with all 1,427 written entries in 15 other staging files; zero normalized exact matches and no internal exact matches. Cross-artist name/credit matches reviewed, Cilla cover question retained as distinct. Reopened original official Ring Ring, Waterloo, Arrival, People Need Love, third album and German history articles, plus Voyage production supplier credits; corrected official Ring Ring URL to verified -2/ path and replaced ILM citation with actual production credit list. Independently loaded the user ZIP with quiz_bank.js (81,965 questions, 804 connected packs); reviewed 13 non-ABBA-topic artist/member-name matches and 81 selected title matches, no equivalent staged fact identified in those candidate groups. Not an exhaustive semantic comparison or full catalogue sign-off. Pictures, permitted lyrics and deployment remain deferred.",
       "changedSourceLinks": 10
+    },
+    "lateAlbumHistoryVerification": {
+      "date": "2026-11-29",
+      "added": 19,
+      "scope": "Read official artist essays on Voulez-Vous, Super Trouper, The Visitors and the final 1982 sessions. Compared new claims with previous staged list and actual snapshot candidate matches; distinct track vocal, recording, promotional and personnel facts. Normalized exact stems screened against 1155 question strings from Pack 821, subsequent five live packs, and staged 833; no matches. Full exact snapshot and cross-stage check for these new entries still to do; full written sign-off not claimed."
     }
   }
 }
