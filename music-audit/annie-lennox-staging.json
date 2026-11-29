@@ -3678,6 +3678,861 @@
         "Source: https://www.annielennox.com/new-track-streets-london-now/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which bass guitarist from Living Colour played on Annie Lennox's Diva?",
+      "answers": [
+        "Doug Wimbish",
+        "John Taylor",
+        "Tony Levin",
+        "Guy Pratt"
+      ],
+      "correctAnswer": "Doug Wimbish",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Recording credits",
+        "Source: https://www.allmusic.com/album/diva-mw0000073559"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Who programmed drums on Annie Lennox's Diva?",
+      "answers": [
+        "Steve Ferrone",
+        "Steve Jansen",
+        "Phil Collins",
+        "Omar Hakim"
+      ],
+      "correctAnswer": "Steve Jansen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Recording credits",
+        "Source: https://www.allmusic.com/album/diva-mw0000073559"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which percussionist appears in the credits of Annie Lennox's Diva?",
+      "answers": [
+        "Ray Cooper",
+        "Martin Ditcham",
+        "Luís Jardim",
+        "Paulinho da Costa"
+      ],
+      "correctAnswer": "Luís Jardim",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Recording credits",
+        "Source: https://www.allmusic.com/album/diva-mw0000073559"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which former Art of Noise member arranged orchestral, brass and string parts for Medusa?",
+      "answers": [
+        "Kate St John",
+        "Jocelyn Pook",
+        "Rachel Portman",
+        "Anne Dudley"
+      ],
+      "correctAnswer": "Anne Dudley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which instrument did Pandit Dinesh contribute to Medusa?",
+      "answers": [
+        "Tablas",
+        "Harmonica",
+        "Accordion",
+        "Trumpet"
+      ],
+      "correctAnswer": "Tablas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which instrument did James McNally play on Medusa?",
+      "answers": [
+        "Cello",
+        "Accordion",
+        "Trombone",
+        "Saxophone"
+      ],
+      "correctAnswer": "Accordion",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which producer joined Annie Lennox and Stephen Lipson in producing A Thousand Beautiful Things?",
+      "answers": [
+        "Trevor Horn",
+        "Hugh Padgham",
+        "Andy Wright",
+        "Steve Lillywhite"
+      ],
+      "correctAnswer": "Andy Wright",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which album produced the three US dance-chart No. 1 hits Pavement Cracks, Wonderful and A Thousand Beautiful Things?",
+      "answers": [
+        "Diva",
+        "Medusa",
+        "Nostalgia",
+        "Bare"
+      ],
+      "correctAnswer": "Bare",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003–2004",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox track from Bare received a limited US CD single release?",
+      "answers": [
+        "Wonderful",
+        "Erased",
+        "Twisted",
+        "Honestly"
+      ],
+      "correctAnswer": "Wonderful",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2004",
+        "International releases",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox song was a US radio-only single from Bare?",
+      "answers": [
+        "Bitter Pill",
+        "A Thousand Beautiful Things",
+        "Loneliness",
+        "The Hurting Time"
+      ],
+      "correctAnswer": "A Thousand Beautiful Things",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2004",
+        "International releases",
+        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which extra original song appeared on the US Barnes & Noble edition of Songs of Mass Destruction?",
+      "answers": [
+        "Step by Step",
+        "Primitive",
+        "Don't Take Me Down",
+        "Universal Child"
+      ],
+      "correctAnswer": "Don't Take Me Down",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "International releases",
+        "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "How many other female artists or acts joined Annie Lennox on the charity recording Sing?",
+      "answers": [
+        "12",
+        "16",
+        "30",
+        "23"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Charity",
+        "charity",
+        "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox single first appeared on her Myspace page before its release?",
+      "answers": [
+        "Dark Road",
+        "Shining Light",
+        "Wonderful",
+        "Universal Child"
+      ],
+      "correctAnswer": "Dark Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which choir recorded with Annie Lennox in South Africa for A Christmas Cornucopia?",
+      "answers": [
+        "Soweto Gospel Choir",
+        "African Children's Choir",
+        "London Community Gospel Choir",
+        "Harlem Gospel Choir"
+      ],
+      "correctAnswer": "African Children's Choir",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Recording credits",
+        "christmas",
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "In which country did Annie Lennox record choir contributions for A Christmas Cornucopia?",
+      "answers": [
+        "Kenya",
+        "Canada",
+        "South Africa",
+        "Ireland"
+      ],
+      "correctAnswer": "South Africa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Recording credits",
+        "christmas",
+        "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Who played trumpet on Annie Lennox's Nostalgia?",
+      "answers": [
+        "Guy Barker",
+        "Tom Harrell",
+        "Wynton Marsalis",
+        "Simon Finch"
+      ],
+      "correctAnswer": "Simon Finch",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "Recording credits",
+        "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which string instrument did Ivan Hussey play on Nostalgia?",
+      "answers": [
+        "Cello",
+        "Double bass",
+        "Viola",
+        "Harp"
+      ],
+      "correctAnswer": "Cello",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "Recording credits",
+        "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which composer wrote the music for Georgia on My Mind, recorded by Annie Lennox on Nostalgia?",
+      "answers": [
+        "Cole Porter",
+        "Hoagy Carmichael",
+        "Irving Berlin",
+        "Jerome Kern"
+      ],
+      "correctAnswer": "Hoagy Carmichael",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "Songwriters",
+        "Source: https://www.bluenote.com/artist/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Duke Ellington composition appears on Annie Lennox's Nostalgia?",
+      "answers": [
+        "Take the 'A' Train",
+        "Satin Doll",
+        "Mood Indigo",
+        "Sophisticated Lady"
+      ],
+      "correctAnswer": "Mood Indigo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "Album tracks",
+        "Source: https://www.bluenote.com/artist/annie-lennox/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Los Angeles theatre hosted the concert recorded for An Evening of Nostalgia?",
+      "answers": [
+        "Dolby Theatre",
+        "Greek Theatre",
+        "Hollywood Bowl",
+        "Orpheum Theatre"
+      ],
+      "correctAnswer": "Orpheum Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2015",
+        "Live recordings",
+        "Source: https://www.allmusic.com/artist/annie-lennoxs-mn0000585249"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "What was the US Billboard Hot 100 peak of Walking on Broken Glass?",
+      "answers": [
+        "14",
+        "8",
+        "34",
+        "49"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "In which country did Walking on Broken Glass reach No. 1 on the RPM singles chart?",
+      "answers": [
+        "Australia",
+        "Canada",
+        "Ireland",
+        "New Zealand"
+      ],
+      "correctAnswer": "Canada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox single reached No. 1 on Billboard's US Dance Club Songs chart in 1993?",
+      "answers": [
+        "Precious",
+        "Cold",
+        "Little Bird",
+        "Why"
+      ],
+      "correctAnswer": "Little Bird",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Little_Bird_(Annie_Lennox_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox video featured lookalikes recreating her earlier music-video personas?",
+      "answers": [
+        "Why",
+        "Cold",
+        "Precious",
+        "Little Bird"
+      ],
+      "correctAnswer": "Little Bird",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Little_Bird_(Annie_Lennox_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which charity compilation included Annie Lennox's version of Ev'ry Time We Say Goodbye?",
+      "answers": [
+        "Red Hot + Blue",
+        "The Concert for Bangladesh",
+        "No Nukes",
+        "The Secret Policeman's Ball"
+      ],
+      "correctAnswer": "Red Hot + Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1990",
+        "Charity",
+        "charity",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which film's soundtrack featured Annie Lennox's recording of Mama?",
+      "answers": [
+        "The Saint",
+        "The Avengers",
+        "Mission: Impossible",
+        "The World Is Not Enough"
+      ],
+      "correctAnswer": "The Avengers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1998",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Shakespeare-inspired compilation featured Annie Lennox's Live with Me and Be My Love?",
+      "answers": [
+        "Red Hot + Blue",
+        "Carnival!",
+        "When Love Speaks",
+        "Ain't Nuthin' But a She Thing"
+      ],
+      "correctAnswer": "When Love Speaks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2002",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "With which reggae musician did Annie Lennox record Love Comes?",
+      "answers": [
+        "Toots Hibbert",
+        "Maxi Priest",
+        "Bunny Wailer",
+        "Jimmy Cliff"
+      ],
+      "correctAnswer": "Jimmy Cliff",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2002",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Tibetan singer collaborated with Annie Lennox on Fade Away?",
+      "answers": [
+        "Yungchen Lhamo",
+        "Sa Dingding",
+        "Yat-Kha",
+        "Sainkho Namtchylak"
+      ],
+      "correctAnswer": "Yungchen Lhamo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2006",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox recording appeared on the Diana, Princess of Wales tribute album?",
+      "answers": [
+        "Why",
+        "Angel",
+        "Cold",
+        "Precious"
+      ],
+      "correctAnswer": "Angel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1997",
+        "Charity",
+        "charity",
+        "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which American music award bestowed its Award of Merit on Annie Lennox in 2008?",
+      "answers": [
+        "Country Music Association Awards",
+        "MTV Movie Awards",
+        "American Music Awards",
+        "Soul Train Music Awards"
+      ],
+      "correctAnswer": "American Music Awards",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2008",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which German music award named Annie Lennox Best International Female in 1993?",
+      "answers": [
+        "Bambi",
+        "Goldene Kamera",
+        "Comet",
+        "ECHO"
+      ],
+      "correctAnswer": "ECHO",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1993",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which honour did Annie Lennox receive at the 2009 World Summit of Nobel Peace Laureates?",
+      "answers": [
+        "Woman of Peace Award",
+        "Polar Music Prize",
+        "Freedom of the City of London",
+        "Order of Merit"
+      ],
+      "correctAnswer": "Woman of Peace Award",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2009",
+        "Humanitarian awards",
+        "Source: https://ivorsacademy.com/fellows/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Annie Lennox single earned a Billboard Music Video Awards nomination for Best Pop/Rock Female Video in 1992?",
+      "answers": [
+        "Cold",
+        "Why",
+        "Precious",
+        "Little Bird"
+      ],
+      "correctAnswer": "Why",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3789,15 +4644,15 @@
   "checks": {
     "pack": "800 absent on all three repository branches",
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
-    "internal": "145 unique IDs and normalized prompts, four distinct answers, correct answer, source and artist tags",
-    "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete.",
-    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification."
+    "internal": "179 unique IDs and normalized prompts, four distinct answers, correct answer, source and artist tags; checked against ten other held packs.",
+    "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete. The 34 questions added in commit 09ac0061 were checked for ID and normalized wording against Pack 800 and the other ten held packs, but a refreshed live-bank-wide check was not performed.",
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit."
   },
   "outstanding": [
-    "Remaining original draft facts, international single variants, recording credits and full awards verification; full fact-level duplicate checks; picture rights and upload; permitted missing lyrics; deployment. 1 December 2026 humanitarian award is future as at audit date."
+    "Complete remaining album/track, release variant and award verification; refresh live-bank ID and wording checks and full fact-level duplicate checks; picture rights and upload; permitted missing lyrics; deployment. 1 December 2026 humanitarian award remains future as at audit date."
   ],
   "reservedIDs": [
     "music_16324",
-    "music_16468"
+    "music_16502"
   ]
 }
