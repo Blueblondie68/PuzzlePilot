@@ -2460,6 +2460,363 @@
         "Source: https://backstageaxxess.com/2026/10/dave-stewart-releases-new-album-launches-interactive-app/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the UK Albums Chart peak of Dave Stewart's soundtrack album Lily Was Here?",
+      "answers": [
+        "35",
+        "6",
+        "20",
+        "57"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "UK charts",
+        "1990",
+        "Source: https://www.officialcharts.com/albums/david-a-stewart-featuring-candy-dulfer-lily-was-here/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many weeks did Lily Was Here spend in the UK singles top ten?",
+      "answers": [
+        "Two",
+        "Six",
+        "Eight",
+        "Four"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "UK charts",
+        "1990",
+        "Source: https://www.officialcharts.com/artist/38707/david-a-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who directed the Dutch film Lily Was Here, scored by Dave Stewart?",
+      "answers": [
+        "Dick Maas",
+        "Mike van Diem",
+        "Ben Verbong",
+        "Paul Verhoeven"
+      ],
+      "correctAnswer": "Ben Verbong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Film music",
+        "1989",
+        "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Eurythmics song was given a different arrangement on Dave Stewart's Lily Was Here soundtrack?",
+      "answers": [
+        "Who's That Girl?",
+        "Here Comes the Rain Again",
+        "Sweet Dreams (Are Made of This)",
+        "Love Is a Stranger"
+      ],
+      "correctAnswer": "Here Comes the Rain Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Film music",
+        "Source: https://musiconcd.eu/product/dave-stewart-ost-lily-was-here/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Jon Bon Jovi solo album did Dave Stewart co-produce in 1997?",
+      "answers": [
+        "Destination Anywhere",
+        "Blaze of Glory",
+        "The Power Station Years",
+        "Burning Bridges"
+      ],
+      "correctAnswer": "Destination Anywhere",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Production",
+        "1997",
+        "Source: https://www.allmusic.com/artist/dave-stewart-mn0000575695/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Sinéad O'Connor single from Faith and Courage was co-written by Dave Stewart?",
+      "answers": [
+        "No Man's Woman",
+        "Troy",
+        "The Emperor's New Clothes",
+        "Jealous"
+      ],
+      "correctAnswer": "Jealous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Songwriting",
+        "2000",
+        "Source: https://www.hifinews.com/content/dave-stewart-career-snapshots"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Bryan Ferry album includes Goddess of Love, co-written with Dave Stewart?",
+      "answers": [
+        "Avonmore",
+        "Boys and Girls",
+        "Frantic",
+        "Olympia"
+      ],
+      "correctAnswer": "Frantic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Songwriting",
+        "2002",
+        "Source: https://www.bryanferry.com/collections/frantic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which 1986 Daryl Hall solo album did Dave Stewart help produce?",
+      "answers": [
+        "Can't Stop Dreaming",
+        "Three Hearts in the Happy Ending Machine",
+        "Sacred Songs",
+        "Soul Alone"
+      ],
+      "correctAnswer": "Three Hearts in the Happy Ending Machine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Production",
+        "1986",
+        "Source: https://www.allmusic.com/album/mw0000194048"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Ringo Starr album from 2008 credits Dave Stewart with re-production?",
+      "answers": [
+        "Liverpool 8",
+        "Choose Love",
+        "Ringo Rama",
+        "Postcards from Paradise"
+      ],
+      "correctAnswer": "Liverpool 8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Production",
+        "2008",
+        "Source: https://www.qobuz.com/se-en/album/liverpool-8-ringo-starr/5099951738853"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Blackbird Diaries song did Dave Stewart co-write with Bob Dylan?",
+      "answers": [
+        "Magic in the Blues",
+        "All Messed Up",
+        "Beast Called Fame",
+        "Worth the Waiting For"
+      ],
+      "correctAnswer": "Worth the Waiting For",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Songwriting",
+        "2011",
+        "Source: https://eurythmics-ultimate.com/2011/03/new-dave-stewart-interview-dave-stewarts-wild-ride/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which record label did Dave Stewart establish in the late 1980s?",
+      "answers": [
+        "Factory Records",
+        "Mute Records",
+        "Anxious Records",
+        "Stiff Records"
+      ],
+      "correctAnswer": "Anxious Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Anxious_Records"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which 2015 honour did the Music Producers Guild present to Dave Stewart?",
+      "answers": [
+        "Recording Engineer of the Year",
+        "Outstanding Contribution to UK Music",
+        "Producer of the Year",
+        "Breakthrough Producer of the Year"
+      ],
+      "correctAnswer": "Outstanding Contribution to UK Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "2015",
+        "Source: https://www.mixonline.com/the-wire/music-producers-guild-announces-its-2015-award-winners-423676"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who won the 1992 British Producer BRIT for which Dave Stewart was nominated?",
+      "answers": [
+        "Trevor Horn",
+        "Youth",
+        "Johnny Marr",
+        "Mark Knopfler"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "1992",
+        "Source: https://en.wikipedia.org/wiki/Brit_Award_for_British_Producer_of_the_Year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which charity foundation issued the compilation Music That Changes the World, featuring Dave Stewart?",
+      "answers": [
+        "Elton John AIDS Foundation",
+        "Nelson Mandela Foundation",
+        "Prince's Trust",
+        "David Lynch Foundation"
+      ],
+      "correctAnswer": "David Lynch Foundation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "charity",
+        "Source: https://eurythmics-ultimate.com/discography/dave-stewart-charity-philanthropy-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which unusual recording setting did Dave Stewart use for his Lucky Numbers album?",
+      "answers": [
+        "A train across Canada",
+        "A theatre in London",
+        "A boat in the South Pacific",
+        "A castle in Scotland"
+      ],
+      "correctAnswer": "A boat in the South Pacific",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Recording",
+        "2013",
+        "Source: https://www.diversevinyl.com/product/lucky-numbers/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2510,7 +2867,7 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "102 written questions staged; new additions have distinct options and correct answer present; permanent IDs pending.",
+    "internal": "117 written questions staged; additions have distinct options and correct answer present; permanent IDs pending.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -2524,10 +2881,17 @@
       "added": 24,
       "archive": "Loaded 804 ZIP modules exporting 81,965 records. All 24 new normalized stems compared with zero exact matches. Relevant artist/title keywords and existing A Good Heart question inspected; tested different fact. Five newer and 11 numbered held pack source texts compared for exact normalized stems with no matches. Prior 78 questions and unnumbered held staging need full normalized and fact-level comparison.",
       "research": "Reviewed 45cat UK CD single pairings, Ultimate Eurythmics singles catalogue, official chart week, publisher, Dutch public broadcaster, IBDB, official musical website and 2026 announcements. Ghost received production nominations, not a personal Tony score nomination. No notable UK solo No.2 near miss identified in main singles list. Further catalogue credits, direct award records and remaining single variants still require review."
+    },
+    "fourthPass": {
+      "date": "2026-11-29",
+      "added": 15,
+      "archive": "Executed 804 archived quiz pack modules, 81965 records; compared all 15 new normalized stems, zero exact matches. Searched related titles and inspected matching legacy records; existing Here Comes the Rain Again performer question is not the soundtrack arrangement fact.",
+      "other": "Compared 15 normalized stems to five newer master packs and 11 numbered held packs and existing Pack 802 entries; zero exact matches. Still need all-stage fact-level check.",
+      "sources": "Official Charts, AllMusic, Bryan Ferry official site, label reissue, Qobuz credits, Stewart interview and award reporting. 1992 BRIT nomination also reported by Billboard December 14 1991 and winner by Music Week March 7 1992. Golden Globes official entry confirms one nomination/one win; shared Eurythmics and Shakespears Sister awards remain in respective artist audits. No claim of complete catalogue verification."
     }
   },
   "outstanding": [
-    "Written audit still open: check remaining solo singles (charity/promotional and soundtrack variants), production credits and award nominations; independently check earlier entries; decide separate group coverage.",
-    "Final archive and current branch duplicate checks, permanent IDs, actual picture assets/rights and deployment. Ongoing artist."
+    "Remaining written review: verify earlier prompts independently (especially obscure singles/credits), complete relevant solo catalogue and additional production credits; distinct group coverage separate.",
+    "Full archive and all staging comparison, permanent IDs, actual picture assets/rights and deployment. Ongoing artist."
   ]
 }
