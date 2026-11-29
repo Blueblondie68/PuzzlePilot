@@ -1041,7 +1041,7 @@ const questions = [
     "category": "Music",
     "topic": "The Buggles",
     "artist": "The Buggles",
-    "question": "Which band recorded 'Back of My Hand', which The Buggles remixed for its single release?",
+    "question": "Which band recorded 'Back of My Hand', which received additional production from The Buggles?",
     "answers": [
       "The Motors",
       "The Jags",
@@ -1060,7 +1060,7 @@ const questions = [
       "Duos",
       "1979",
       "Production",
-      "Source: https://www.45cat.com/record/wip6501"
+      "Source: https://en.wikipedia.org/wiki/Back_of_My_Hand_(The_Jags_song)"
     ],
     "dailyEligible": true
   },
@@ -1886,8 +1886,7 @@ const questions = [
       "Duos",
       "1980",
       "Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s%29)",
-      "Source: https://www.roundhillmusic.com/news/round-hill-administration-deal-video-killed-the-radio-star"
+      "Source: https://musicforstowaways.wordpress.com/2018/11/01/ivor-novello-awards-the-1980s/"
     ],
     "dailyEligible": true
   },
@@ -1915,7 +1914,7 @@ const questions = [
       "Duos",
       "1979",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/5416/the-buggles"
+      "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
     ],
     "dailyEligible": true
   },
@@ -1971,7 +1970,7 @@ const questions = [
       "Duos",
       "1982",
       "International charts",
-      "Source: https://dutchcharts.nl/showperson.asp?name=Trevor+Horn"
+      "Source: https://dutchcharts.nl/showperson.asp?name=Geoff+Downes"
     ],
     "dailyEligible": true
   },
@@ -1999,7 +1998,7 @@ const questions = [
       "Duos",
       "1979",
       "Songwriters",
-      "Source: https://www.45cat.com/record/dusty4"
+      "Source: https://musicbrainz.org/release/3690e9d6-9d42-43e0-80bb-3b20c8f153d8"
     ],
     "dailyEligible": true
   },
@@ -2028,6 +2027,174 @@ const questions = [
       "1982",
       "Singles",
       "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15262",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which recording engineer mixed The Buggles' first album at Sarm East Studios?",
+    "answers": [
+      "Gary Langan",
+      "Hugh Padgham",
+      "Alan Parsons",
+      "Steve Lillywhite"
+    ],
+    "correctAnswer": "Gary Langan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1980",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15263",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which member of Landscape played drums on The Age of Plastic?",
+    "answers": [
+      "Phil Collins",
+      "Richard James Burgess",
+      "Roger Taylor",
+      "Stewart Copeland"
+    ],
+    "correctAnswer": "Richard James Burgess",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1980",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15264",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which band provided backing for Trevor Horn's performance of 'Lenny' on the Dutch show TopPop in 1982?",
+    "answers": [
+      "Japan",
+      "The Human League",
+      "ABC",
+      "Ultravox"
+    ],
+    "correctAnswer": "ABC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1982",
+      "TV crossover",
+      "Source: https://en.wikipedia.org/wiki/Adventures_in_Modern_Recording"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15265",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which Buggles single from their second album was certified gold in Canada?",
+    "answers": [
+      "Lenny",
+      "Beatnik",
+      "I Am a Camera",
+      "On TV"
+    ],
+    "correctAnswer": "On TV",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1982",
+      "Certifications",
+      "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15266",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which German electronic group inspired Trevor Horn's approach to The Age of Plastic?",
+    "answers": [
+      "Kraftwerk",
+      "Can",
+      "Tangerine Dream",
+      "Neu!"
+    ],
+    "correctAnswer": "Kraftwerk",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1980",
+      "Influences",
+      "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15267",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which song from Bruce Woolley and the Camera Club's English Garden, besides 'Video Killed the Radio Star', was also recorded by The Buggles?",
+    "answers": [
+      "Elstree",
+      "Clean, Clean",
+      "Island",
+      "Kid Dynamo"
+    ],
+    "correctAnswer": "Clean, Clean",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1979",
+      "Original recordings",
+      "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
     ],
     "dailyEligible": true
   }
