@@ -1,7 +1,7 @@
 {
   "artist": "The Bangles",
   "proposedPack": 839,
-  "status": "STAGED — no live connection; pending current bank check, final coverage verification and image rights",
+  "status": "STAGED — expanded written audit; not connected or deployed",
   "originalQuestions": [
     {
       "pack": 18,
@@ -999,7 +999,7 @@
     {
       "category": "Music",
       "topic": "The Bangles",
-      "question": "For which MTV award was Walk Like an Egyptian nominated in 1987?",
+      "question": "Which MTV VMA category in 1987 recognised 'Walk Like an Egyptian' as a performance by a group?",
       "answers": [
         "Best Rap Video",
         "Best Dance Video",
@@ -2206,6 +2206,774 @@
         "Source: https://www.amoeba.com/sweetheart-of-the-sun-cd-the-bangles/albums/832217/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was The Bangles' debut single, released under the name The Bangs?",
+      "answers": [
+        "Getting Out of Hand",
+        "The Real World",
+        "Hero Takes a Fall",
+        "Mary Street"
+      ],
+      "correctAnswer": "Getting Out of Hand",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Getting_Out_of_Hand"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which song backed The Bangs' debut single 'Getting Out of Hand'?",
+      "answers": [
+        "Mary Street",
+        "Call on Me",
+        "I'm in Line",
+        "Want You"
+      ],
+      "correctAnswer": "Call on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "B-sides",
+        "Source: https://theseconddisc.com/2025/07/07/bangles-box-set-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the name of the band's own label that issued 'Getting Out of Hand'?",
+      "answers": [
+        "Faulty Products",
+        "Columbia",
+        "DownKiddie",
+        "Liberty"
+      ],
+      "correctAnswer": "DownKiddie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1981",
+        "Record labels",
+        "Source: https://en.wikipedia.org/wiki/Getting_Out_of_Hand"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who produced The Bangles' self-titled debut EP?",
+      "answers": [
+        "David Kahne",
+        "Brad Wood",
+        "Davitt Sigerson",
+        "Craig Leon"
+      ],
+      "correctAnswer": "Craig Leon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1982",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Bangles_%28EP%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which track opens The Bangles' self-titled debut EP?",
+      "answers": [
+        "The Real World",
+        "Mary Street",
+        "Want You",
+        "I'm in Line"
+      ],
+      "correctAnswer": "The Real World",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1982",
+        "EP tracks",
+        "Source: https://theseconddisc.com/2025/07/07/bangles-box-set-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which New Zealand band recorded the 1966 version of 'How Is the Air Up There?', later covered on The Bangles' debut EP?",
+      "answers": [
+        "Split Enz",
+        "The La De Da's",
+        "The Chills",
+        "The Clean"
+      ],
+      "correctAnswer": "The La De Da's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1982",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Bangles_%28EP%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who produced The Bangles' first two full-length studio albums?",
+      "answers": [
+        "Craig Leon",
+        "Davitt Sigerson",
+        "David Kahne",
+        "Matthew Sweet"
+      ],
+      "correctAnswer": "David Kahne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "Production",
+        "Source: https://www.classicrockhistory.com/complete-list-of-the-bangles-albums-and-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who produced The Bangles' album Everything?",
+      "answers": [
+        "David Kahne",
+        "Brad Wood",
+        "Craig Leon",
+        "Davitt Sigerson"
+      ],
+      "correctAnswer": "Davitt Sigerson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Production",
+        "Source: https://www.classicrockhistory.com/complete-list-of-the-bangles-albums-and-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles studio album reached No. 2 on the Billboard 200?",
+      "answers": [
+        "Different Light",
+        "Everything",
+        "All Over the Place",
+        "Doll Revolution"
+      ],
+      "correctAnswer": "Different Light",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "US charts",
+        "Source: https://www.classicrockhistory.com/complete-list-of-the-bangles-albums-and-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK album chart peak of Different Light by The Bangles?",
+      "answers": [
+        "2",
+        "3",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK chart peak of The Bangles' Everything album?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK album chart peak of The Bangles' Doll Revolution?",
+      "answers": [
+        "38",
+        "15",
+        "5",
+        "62"
+      ],
+      "correctAnswer": "62",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK Singles Chart peak of The Bangles' 'If She Knew What She Wants'?",
+      "answers": [
+        "31",
+        "16",
+        "23",
+        "55"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1986",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single reached No. 16 in the UK in its original chart run?",
+      "answers": [
+        "Following",
+        "Walking Down Your Street",
+        "In Your Room",
+        "If She Knew What She Wants"
+      ],
+      "correctAnswer": "Walking Down Your Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single reached No. 55 in the UK in 1987?",
+      "answers": [
+        "Manic Monday",
+        "Walking Down Your Street",
+        "Following",
+        "Hazy Shade of Winter"
+      ],
+      "correctAnswer": "Following",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "What was the UK Singles Chart peak of The Bangles' 'In Your Room'?",
+      "answers": [
+        "5",
+        "11",
+        "23",
+        "35"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single reached No. 74 in the UK in 1989?",
+      "answers": [
+        "I'll Set You Free",
+        "Be with You",
+        "Eternal Flame",
+        "In Your Room"
+      ],
+      "correctAnswer": "I'll Set You Free",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which single followed 'Something That You Said' into the UK chart in 2003?",
+      "answers": [
+        "Light My Way",
+        "I Will Take Care of You",
+        "I'll Never Be Through with You",
+        "Anna Lee (Sweetheart of the Sun)"
+      ],
+      "correctAnswer": "I Will Take Care of You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2003",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/22369/bangles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles single was issued digitally in 2006?",
+      "answers": [
+        "The Real World",
+        "Walking Down Your Street",
+        "Light My Way",
+        "In Your Room"
+      ],
+      "correctAnswer": "Light My Way",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2006",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles album closes with 'Crash and Burn'?",
+      "answers": [
+        "Different Light",
+        "All Over the Place",
+        "Doll Revolution",
+        "Everything"
+      ],
+      "correctAnswer": "Everything",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Album tracks",
+        "Source: https://theseconddisc.com/2025/07/07/bangles-box-set-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles album featured the tracks 'James' and 'Tell Me'?",
+      "answers": [
+        "All Over the Place",
+        "Everything",
+        "Different Light",
+        "Sweetheart of the Sun"
+      ],
+      "correctAnswer": "All Over the Place",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Album tracks",
+        "Source: https://theseconddisc.com/2025/07/07/bangles-box-set-cherry-red/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who directed The Bangles' music video for 'Eternal Flame'?",
+      "answers": [
+        "Gary Weis",
+        "Tim Pope",
+        "Jim Shea",
+        "Tamra Davis"
+      ],
+      "correctAnswer": "Tim Pope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1989",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who directed the Bangles video for 'Going Down to Liverpool'?",
+      "answers": [
+        "Tim Pope",
+        "Leslie Libman",
+        "Tamar Hoffs",
+        "Marty Callner"
+      ],
+      "correctAnswer": "Tamar Hoffs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1984",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Besides Best Group Video, which MTV VMA category included a nomination for 'Walk Like an Egyptian' in 1987?",
+      "answers": [
+        "Best Editing",
+        "Best Art Direction",
+        "Best Special Effects",
+        "Best Choreography"
+      ],
+      "correctAnswer": "Best Choreography",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1987_MTV_Video_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which award did 'Walk Like an Egyptian' win at the 1987 American Video Awards?",
+      "answers": [
+        "Best Group Performance",
+        "Best Female Performance",
+        "Best Director",
+        "Best Editing"
+      ],
+      "correctAnswer": "Best Group Performance",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1987",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/American_Video_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "For which category were The Bangles nominated at the 1988 Nickelodeon Kids' Choice Awards?",
+      "answers": [
+        "Favorite Female Singer",
+        "Favorite Music Group",
+        "Favorite Movie",
+        "Favorite TV Show"
+      ],
+      "correctAnswer": "Favorite Music Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which category included The Bangles at the 1988 Pollstar Concert Industry Awards?",
+      "answers": [
+        "Best New Touring Artist",
+        "Most Creative Stage Production",
+        "Next Major Arena Headliner",
+        "Tour of the Year"
+      ],
+      "correctAnswer": "Next Major Arena Headliner",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1988",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which Bangles hit won a Most Performed Song honour at the 1990 ASCAP Pop Music Awards?",
+      "answers": [
+        "Manic Monday",
+        "Walk Like an Egyptian",
+        "Following",
+        "Eternal Flame"
+      ],
+      "correctAnswer": "Eternal Flame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "1990",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/The_Bangles#Awards_and_nominations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Which honour did The Bangles receive at the 2015 She Rocks Awards, according to the award organiser's official list?",
+      "answers": [
+        "Icon Award",
+        "Legend Award",
+        "Inspire Award",
+        "Endurance Award"
+      ],
+      "correctAnswer": "Icon Award",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2015",
+        "Awards",
+        "Source: https://sherocksawards.com/past-honorees/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Who wrote Eternal Flame, the authorised biography of The Bangles published in 2025?",
+      "answers": [
+        "Lucy O'Brien",
+        "Jennifer Otter Bickerdike",
+        "Vivien Goldman",
+        "Gillian G. Gaar"
+      ],
+      "correctAnswer": "Jennifer Otter Bickerdike",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2025",
+        "Books",
+        "Source: https://www.hachette.co.uk/titles/jennifer-otter-bickerdike-2/eternal-flame/9780306837906/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Where was the performance on the Bangles' Return to Bangleonia DVD filmed?",
+      "answers": [
+        "The Roxy Theatre",
+        "The Troubadour",
+        "Hollywood House of Blues",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": "Hollywood House of Blues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2000",
+        "Live performances",
+        "Source: https://www.thebangles.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "In which year did Michael Steele retire from The Bangles?",
+      "answers": [
+        "1989",
+        "2000",
+        "2011",
+        "2005"
+      ],
+      "correctAnswer": "2005",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Pop rock",
+        "2005",
+        "Members",
+        "Source: https://www.thebangles.com/about_thebangles.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2308,11 +3076,19 @@
     ]
   },
   "checks": {
-    "internal": "89 distinct prompts, four distinct options and one correct answer",
+    "internal": "121 distinct normalized prompts, four distinct choices and one correct answer",
     "originalIndex": "11 distinct original IDs, including one proposed duplicate retirement; checked seven artist index CSVs; 157 shared with Susanna Hoffs alias",
-    "bankWide": "pending current full bank including incidental mentions and fact-level cross-pack matches"
+    "bankWide": "pending current full bank including incidental mentions and fact-level cross-pack matches",
+    "research": "Added early EP, original single, production, chart gaps, award nominations and winners, 2025 biography. Official She Rocks award title Icon Award (not Lifetime Achievement Award). 2026 coverage found solo Hoffs releases, separate artist audit."
   },
   "outstanding": [
-    "Verify early EP and first single, full album credits and remaining track coverage, all charted single peaks and international variants, further award and tour research, 2026 group activity, final fact-level duplicate checks against live bank and staged packs, final ID allocation, artwork permissions and picture upload. Solo careers separate. No lyrics included without clearance."
+    "Check full current bank and staging, picture rights and upload, permitted missing lyrics; remaining detailed track/session credits and tours not exhaustively verified. Solo careers separate."
+  ],
+  "relatedOriginalQuestions": [
+    {
+      "pack": 93,
+      "id": "music_7442",
+      "action": "Retain and clarify wording to 2001 Atomic Kitten version; clarify original music_0434 to 1989 version. Hold until deployment."
+    }
   ]
 }
