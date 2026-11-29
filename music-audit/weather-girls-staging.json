@@ -7,7 +7,7 @@
     "Two Tons of Fun"
   ],
   "proposedPack": 790,
-  "status": "STAGED — expanded written audit pending final screening",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -2483,11 +2483,15 @@
   "checks": {
     "pack": "790 absent from all three repository branches; reclaimed spare film allocation",
     "index": "All seven original index CSVs searched for Weather Girls, Two Tons, Martha Wash, Izora and Raining Men; only related Geri Halliwell item surfaced",
-    "internal": "56 unique stems; 4 distinct options and one correct answer each",
-    "bankWide": "Not yet verified against entire current live bank or all staged facts",
+    "internal": "92 unique IDs and normalized prompts; four distinct choices, correct answer present, artist and source tags",
+    "bankWide": "Actual archive index of 81,965 questions checked via normalized wording hash, zero matches; max archived music ID 14453. 1161 newer/held records directly checked for exact normalized wording and ID overlap; zero matches. Geri Halliwell music_7521 requires 2001 cover clarification; do not retire. Pack absent on all three branches before creation.",
     "research": "Official Charts, Grammy, official website, label reissues, AllMusic and MusicBrainz later albums, Apple Music 2026 catalogue reviewed. Some later release variants and album session credits still require confirmation. Original Columbia-era alternate mixes and release variants reviewed using the 2023 expanded collection; later discography detail remains incomplete where sources are unavailable."
   },
   "outstanding": [
-    "Complete remaining single variants and detailed later recording credits; actual archive and current ID checks; picture clearance and upload; permitted lyrics."
+    "Later independent releases and detailed session personnel/variants not exhaustively verified; picture clearance and upload; permitted lyrics; current-head check before deployment."
+  ],
+  "reservedIDs": [
+    "music_15615",
+    "music_15706"
   ]
 }
