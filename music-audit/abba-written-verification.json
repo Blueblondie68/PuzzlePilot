@@ -5289,7 +5289,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which two ABBA compilations released in 2006 both peaked at No. 15 on the main UK Albums Chart?",
+      "question": "Which two ABBA compilations first charted in the UK in 2006 both peaked at No. 15 on the main UK Albums Chart?",
       "answers": [
         "Gold and More Gold",
         "Love Stories and The Definitive Collection",
@@ -7084,6 +7084,801 @@
         "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which drummer played on ABBA's original 1978 recording of Just a Notion and The King Has Lost His Crown?",
+      "answers": [
+        "Rolf Alex",
+        "Ola Brunkert",
+        "Roger Palm",
+        "Per Lindvall"
+      ],
+      "correctAnswer": "Rolf Alex",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Just a Notion",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which saxophonist played on the 1974 remix of Ring Ring and on Man in the Middle?",
+      "answers": [
+        "Janne Kling",
+        "Ulf Andersson",
+        "Christer Eklund",
+        "Lars Karlsson"
+      ],
+      "correctAnswer": "Ulf Andersson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Ring Ring",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which additional guitarist is credited on Dancing Queen alongside Janne Schaffer and Anders Glenmark?",
+      "answers": [
+        "Finn Sjöberg",
+        "Mats Ronander",
+        "Michael Arkelew",
+        "Lasse Jonsson"
+      ],
+      "correctAnswer": "Michael Arkelew",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Dancing Queen",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which drummer and bassist played on ABBA's 1972 single He Is Your Brother?",
+      "answers": [
+        "Roger Palm and Mike Watson",
+        "Per Lindvall and Rutger Gunnarsson",
+        "Rolf Alex and Mats Englund",
+        "Jan Bandel and Stefan Brolund"
+      ],
+      "correctAnswer": "Jan Bandel and Stefan Brolund",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "He Is Your Brother",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which woodwind musician played saxophone on the 2021 version of Just a Notion and flute on Little Things?",
+      "answers": [
+        "Jan Bengtson",
+        "Janne Kling",
+        "Christer Eklund",
+        "Ulf Andersson"
+      ],
+      "correctAnswer": "Jan Bengtson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voyage",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which musician played harp on the final track of ABBA's Voyage album, Ode to Freedom?",
+      "answers": [
+        "Gloria Lundell",
+        "Margareta Bengtson",
+        "Pär Grebacken",
+        "Göran Arnberg"
+      ],
+      "correctAnswer": "Margareta Bengtson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voyage",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which American keyboardist, also known as Rabbit, played on ABBA's Dance (While the Music Still Goes On)?",
+      "answers": [
+        "Paul Harris",
+        "Anders Eljas",
+        "John Bundrick",
+        "Benny Andersson"
+      ],
+      "correctAnswer": "John Bundrick",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Waterloo",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which trombonist is credited on Gimme! Gimme! Gimme! (A Man After Midnight)?",
+      "answers": [
+        "Walter Borland",
+        "Nils Landgren",
+        "Björn Borg",
+        "Christer Danielsson"
+      ],
+      "correctAnswer": "Christer Danielsson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Gimme! Gimme! Gimme!",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which saxophonist played on ABBA's original Eurovision-winning recording of Waterloo?",
+      "answers": [
+        "Christer Eklund",
+        "Ulf Andersson",
+        "Johan Stengård",
+        "Janne Kling"
+      ],
+      "correctAnswer": "Christer Eklund",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Waterloo",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which bassist played on I Can Be That Woman from ABBA's Voyage?",
+      "answers": [
+        "Mike Watson",
+        "Mats Englund",
+        "Stefan Brolund",
+        "Rutger Gunnarsson"
+      ],
+      "correctAnswer": "Mats Englund",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voyage",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which keyboardist performed with Anders Eljas on ABBA's 1977 European and Australian tour?",
+      "answers": [
+        "Paul Harris",
+        "John Bundrick",
+        "Wojciech Ernest",
+        "Göran Arnberg"
+      ],
+      "correctAnswer": "Wojciech Ernest",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Tour 1977",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two members of the Miami disco group Foxy played drums and bass on the original backing track of Voulez-Vous?",
+      "answers": [
+        "Roger Palm and Mike Watson",
+        "Ola Brunkert and Rutger Gunnarsson",
+        "Per Lindvall and Mats Englund",
+        "Joe Galdo and Arnold Paseiro"
+      ],
+      "correctAnswer": "Joe Galdo and Arnold Paseiro",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voulez-Vous",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which musician played guitar in Foxy and on the Miami session for Voulez-Vous?",
+      "answers": [
+        "Ish Ledesma",
+        "George Terry",
+        "Mats Ronander",
+        "Janne Schaffer"
+      ],
+      "correctAnswer": "Ish Ledesma",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voulez-Vous",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which musician played trumpet on ABBA's So Long and owned the house containing Glen Studio?",
+      "answers": [
+        "Anders Glenmark",
+        "Bruno Glenmark",
+        "Gunnar Gunrup",
+        "Björn Borg"
+      ],
+      "correctAnswer": "Bruno Glenmark",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "So Long",
+        "Source: https://abbaomnibus.com/songs/musicians/",
+        "Source: https://abbasite.com/articles/the-making-of-the-abba-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which musician played flute on Bumblebee and clarinet and flute on Little Things?",
+      "answers": [
+        "Jan Bengtson",
+        "Janne Kling",
+        "Pär Grebacken",
+        "Lars O. Carlsson"
+      ],
+      "correctAnswer": "Pär Grebacken",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voyage",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which baritone saxophonist is credited on ABBA's He Is Your Brother?",
+      "answers": [
+        "Christer Eklund",
+        "Lars Karlsson",
+        "Ulf Andersson",
+        "Håkan Jansson"
+      ],
+      "correctAnswer": "Håkan Jansson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "He Is Your Brother",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which drummer played on the Swedish-language B-side Åh, vilka tider?",
+      "answers": [
+        "Kjell Jeppsson",
+        "Roger Palm",
+        "Rolf Alex",
+        "Jan Bandel"
+      ],
+      "correctAnswer": "Kjell Jeppsson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Åh, vilka tider",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which guitarist is credited on four Voyage tracks including Keep an Eye on Dan and When You Danced with Me?",
+      "answers": [
+        "Finn Sjöberg",
+        "Lasse Jonsson",
+        "Mats Ronander",
+        "Janne Lindgren"
+      ],
+      "correctAnswer": "Lasse Jonsson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voyage",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish musician arranged strings and horns on Intermezzo No. 1 and Crazy World?",
+      "answers": [
+        "Anders Eljas",
+        "Anders Dahl",
+        "Björn J:son Lindh",
+        "Göran Arnberg"
+      ],
+      "correctAnswer": "Björn J:son Lindh",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "ABBA (1975)",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which woodwind player is credited on both Fernando and The Piper?",
+      "answers": [
+        "Ulf Andersson",
+        "Lars Karlsson",
+        "Johan Stengård",
+        "Janne Kling"
+      ],
+      "correctAnswer": "Janne Kling",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Fernando",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which trombonist played on the title track of ABBA's Voulez-Vous?",
+      "answers": [
+        "Nils Landgren",
+        "Walter Borland",
+        "Christer Danielsson",
+        "Gunnar Gunrup"
+      ],
+      "correctAnswer": "Nils Landgren",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voulez-Vous",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which guitarist played on Happy Hawaii, the B-side of Knowing Me, Knowing You?",
+      "answers": [
+        "Mats Ronander",
+        "Janne Lindgren",
+        "Lasse Jonsson",
+        "George Terry"
+      ],
+      "correctAnswer": "Janne Lindgren",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Happy Hawaii",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which harpist played on I Wonder (Departure) from ABBA – The Album?",
+      "answers": [
+        "Margareta Bengtson",
+        "Pär Grebacken",
+        "Gloria Lundell",
+        "Janne Kling"
+      ],
+      "correctAnswer": "Gloria Lundell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "I Wonder (Departure)",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Icelandic saxophonist is credited on Voulez-Vous, Gimme! Gimme! Gimme! and On and On and On?",
+      "answers": [
+        "Christer Eklund",
+        "Lars Karlsson",
+        "Ulf Andersson",
+        "Halldor Pálsson"
+      ],
+      "correctAnswer": "Halldor Pálsson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voulez-Vous",
+        "Source: https://abbaomnibus.com/songs/musicians/",
+        "Source: https://abbaomnibus.com/discs/voulez-vous/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which saxophonist, famous for his performance on Gerry Rafferty's Baker Street, played on ABBA's unreleased Just Like That?",
+      "answers": [
+        "Raphael Ravenscroft",
+        "Johan Stengård",
+        "Janne Kling",
+        "Håkan Jansson"
+      ],
+      "correctAnswer": "Raphael Ravenscroft",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Just Like That",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which guitarist toured with ABBA in North America, Europe and Japan in 1979–80?",
+      "answers": [
+        "Lasse Jonsson",
+        "Mats Ronander",
+        "Janne Lindgren",
+        "Ish Ledesma"
+      ],
+      "correctAnswer": "Mats Ronander",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Tour 1979–80",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which instrument did Mats Rosén play on ABBA's Move On?",
+      "answers": [
+        "Flute",
+        "Trombone",
+        "Steel guitar",
+        "Mandolin"
+      ],
+      "correctAnswer": "Steel guitar",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Move On",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which bassist and percussionist played on Dance (While the Music Still Goes On)?",
+      "answers": [
+        "Mike Watson",
+        "Mats Englund",
+        "Stefan Brolund",
+        "Per Sahlberg"
+      ],
+      "correctAnswer": "Per Sahlberg",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Waterloo",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What instrument is Johan Stengard credited with playing on Voulez-Vous?",
+      "answers": [
+        "Saxophone",
+        "Trombone",
+        "Trumpet",
+        "Bass guitar"
+      ],
+      "correctAnswer": "Saxophone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "Voulez-Vous",
+        "Source: https://abbaomnibus.com/songs/musicians/",
+        "Source: https://abbaomnibus.com/discs/voulez-vous/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two musicians played trumpet on Two for the Price of One from The Visitors?",
+      "answers": [
+        "Nils Landgren and Walter Borland",
+        "Björn Borg and Gunnar Gunrup",
+        "Bosse Persson and Torbjörn Kvist",
+        "Ulf Andersson and Janne Kling"
+      ],
+      "correctAnswer": "Björn Borg and Gunnar Gunrup",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "The Visitors",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two musicians played tuba on Two for the Price of One?",
+      "answers": [
+        "Björn Borg and Gunnar Gunrup",
+        "Lars Karlsson and Walter Borland",
+        "Torbjörn Kvist and Bosse Persson",
+        "Nils Landgren and Christer Danielsson"
+      ],
+      "correctAnswer": "Torbjörn Kvist and Bosse Persson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "The Visitors",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which brass instrument did Walter Borland play on Two for the Price of One?",
+      "answers": [
+        "Tuba",
+        "Trumpet",
+        "French horn",
+        "Trombone"
+      ],
+      "correctAnswer": "Trombone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "The Visitors",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which instruments did Rutger Gunnarsson, Björn Ulvaeus and Lasse Wellander play under the collective credit The Three Boys on One of Us?",
+      "answers": [
+        "Mandolins",
+        "Banjos",
+        "Ukuleles",
+        "Violins"
+      ],
+      "correctAnswer": "Mandolins",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Recording credits",
+        "One of Us",
+        "Source: https://abbaomnibus.com/songs/musicians/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -7098,7 +7893,7 @@
       "Some secondary award lists report a 1992 Grammis honorary award; official Grammis honour archive instead lists 1993 for ABBA: Stikkan Andersson, Mikael B Tretow and 2022 for ABBA. Do not use ambiguous secondary date.",
       "Official Grammy profile lists 5 nominations and 0 wins; ABBA site's story refers to 4 nominations, meaning 2023 rather than lifetime."
     ],
-    "outstanding": "See currentWrittenCheckpoint: specific remaining written verification, pictures and permitted lyrics, and separately deferred deployment.",
+    "outstanding": "See currentWrittenCheckpoint.",
     "awardSourceRecheck": {
       "date": "2026-11-28",
       "verified": "Edison category and winner, Grammy Hall of Fame, Grammy profile totals, 2006 and 2022 Grammis awards, Eurovision jubilee, National Recording Registry, Vocal Group Hall of Fame, Rockbjörnen 2009, 1999 and 2022, royal order and sales milestone. 1977 BRIT nomination corroborated by secondary archive; original official archive not recovered.",
@@ -7370,23 +8165,32 @@
     },
     "currentWrittenCheckpoint": {
       "date": "2026-11-29",
-      "status": "Written review substantially expanded; not a final completion sign-off",
+      "status": "Written coverage expanded; deployment withheld",
       "coverage": [
-        "Nine standard studio album track lists represented; catalogue variants and unique live/rarity omissions addressed using ABBA Omnibus collection reference.",
-        "Original UK singles and B-sides previously checked; UK compilation chart coverage expanded using Official Charts.",
-        "Early career, group members, session personnel, recording history, tours, Eurovision, media and Voyage represented.",
-        "Verified awards and nominations retained; unsupported German historical award claims excluded rather than treated as facts.",
-        "Missing-word titles present; pictures and permitted lyrics separately deferred."
+        "All nine studio albums represented, standard album tracks, singles/B-sides, variants, live tracks and charted compilations reviewed in prior passes.",
+        "Primary artist histories and official UK chart records consulted.",
+        "Recording personnel systematically compared with the linked 55-name reference; newly represented contributors added.",
+        "Awards and nominations previously researched; unsupported claims excluded."
       ],
       "specificRemaining": [
-        "Systematic track-by-track individual recording credits and original international release/chart variants have not been exhaustively reconciled against a definitive catalogue.",
-        "Final semantic bank-wide check remains candidate-based rather than comprehensive."
+        "International catalogue/chart coverage and full semantic uniqueness cannot be certified solely from candidate searches and available references; do not imply exhaustive independent verification."
       ],
-      "deployment": "No master or loader changes; no final permanent IDs allocated; no Render request. Do not mark fully complete on the spreadsheet."
+      "deferred": [
+        "Pictures",
+        "Copyright-permitted missing lyrics",
+        "Deployment"
+      ],
+      "deployment": "Staging only; no permanent IDs, live bank or spreadsheet changes."
     },
     "sourceReview29Nov": {
       "scope": "Directly consulted official Ring Ring, Waterloo, People Need Love, Voulez-Vous, Chiquitita, Super Trouper, The Visitors and final 1982 appearance histories, and the Official Charts main albums list. Confirmed 2024 compilation peak 17 (physical albums chart peak 18 is separate), 1983/1988/1998/2001 compilation peaks, Gold eight weeks at No. 1, Waterloo studio and costume designer, early Ring Ring recording credits, Voulez-Vous Miami musician credits, Visitors final mixing session, Dutch documentary and final photo session. Clarified wording of the pre-Chiquitita planned single and attached the direct primary source for both UNICEF questions. No new questions; no whole-bank duplicate recheck for revised stem or complete written sign-off claimed.",
       "date": "2026-11-29"
+    },
+    "recordingCreditsChecklist": {
+      "date": "2026-11-29",
+      "source": "https://abbaomnibus.com/songs/musicians/",
+      "added": 33,
+      "scope": "Read the musician-to-track reference and compared its 55 named contributors with the 353 live and 283 staged ABBA questions. Added credits for previously unrepresented contributors, with associated personnel grouped where the question tests a shared session. Corrected the 18 Hits/Number Ones wording to first UK chart appearance rather than original release date. Exact normalized fingerprint comparison of these 33 new stems and revised chart stem against the loaded 81,965-question snapshot returned no candidates. Compared against 1,427 other artists' staged questions before commit and 1155 question strings in Pack 821 and subsequent packs, zero exact matches. Credit evidence uses the linked musician reference; not every session sheet or every credit pairing is independently verified. No live edits."
     }
   }
 }
