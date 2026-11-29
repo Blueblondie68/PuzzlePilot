@@ -807,7 +807,7 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
+      "Source: https://www.officialcharts.com/songs/annie-lennox-no-more-i-love-yous/"
     ],
     "dailyEligible": true
   },
@@ -3528,7 +3528,7 @@ const questions = [
     "id": "music_16459",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which James Bond film previously used the headdress worn by Annie Lennox on the Diva album cover?",
+    "question": "Which James Bond film provided the headdress worn by Annie Lennox on the cover of Diva?",
     "answers": [
       "Octopussy",
       "A View to a Kill",
@@ -3809,7 +3809,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -3835,7 +3835,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -3861,7 +3861,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -4202,7 +4202,7 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -4228,7 +4228,7 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
+      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -4698,7 +4698,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -4724,7 +4724,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
     ],
     "dailyEligible": true
   },
@@ -4906,7 +4906,7 @@ const questions = [
       "Pop",
       "2009",
       "Collaborations",
-      "Source: https://annie-lennox.com/collection.htm"
+      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
     ],
     "dailyEligible": true
   },
@@ -4932,7 +4932,7 @@ const questions = [
       "Pop",
       "2009",
       "Cover versions",
-      "Source: https://annie-lennox.com/collection.htm"
+      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
     ],
     "dailyEligible": true
   },
@@ -4967,14 +4967,14 @@ const questions = [
     "id": "music_16514",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which issue does Annie Lennox connect with the Nativity in her interpretation of Lullay Lullay?",
+    "question": "Which issue did Annie Lennox say came to mind when interpreting the Coventry Carol for A Christmas Cornucopia?",
     "answers": [
+      "Child soldiers",
       "Ocean pollution",
       "Homelessness in London",
-      "Deforestation",
-      "Child soldiers in Africa"
+      "Deforestation"
     ],
-    "correctAnswer": "Child soldiers in Africa",
+    "correctAnswer": "Child soldiers",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -4986,7 +4986,7 @@ const questions = [
       "2010",
       "Song meanings",
       "christmas",
-      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+      "Source: https://www.looktothestars.org/news/5372-annie-lennox-releases-christmas-album-for-charity"
     ],
     "dailyEligible": true
   },
@@ -5064,7 +5064,7 @@ const questions = [
       "Pop",
       "2019",
       "Exhibitions",
-      "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
+      "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
     ],
     "dailyEligible": true
   },
@@ -5404,6 +5404,333 @@ const questions = [
       "2016",
       "Awards",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16531",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which photographer took the photographs for Annie Lennox's Medusa album artwork?",
+    "answers": [
+      "Bettina Rheims",
+      "Annie Leibovitz",
+      "Herb Ritts",
+      "Anton Corbijn"
+    ],
+    "correctAnswer": "Bettina Rheims",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1995",
+      "Artwork",
+      "Source: https://eurythmics-ultimate.com/annie-lennoxs-album-medusa-has-just-turned-30-join-us-in-our-celebration-where-we-explore-a-legacy-of-sound-imagery-and-success/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16532",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Who designed the sleeve of Annie Lennox's Medusa?",
+    "answers": [
+      "Peter Saville",
+      "Laurence Stevens",
+      "Storm Thorgerson",
+      "Malcolm Garrett"
+    ],
+    "correctAnswer": "Laurence Stevens",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1995",
+      "Artwork",
+      "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16533",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which organisation appointed Annie Lennox an international Goodwill Ambassador in 2010?",
+    "answers": [
+      "UNESCO",
+      "UNICEF",
+      "UNAIDS",
+      "World Food Programme"
+    ],
+    "correctAnswer": "UNAIDS",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Humanitarian work",
+      "Source: https://www.unaids.org/en/resources/presscentre/featurestories/2010/may/20100602annielennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16534",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which music academy made Annie Lennox a Fellow in 1997?",
+    "answers": [
+      "Royal College of Music",
+      "Royal Northern College of Music",
+      "Guildhall School of Music and Drama",
+      "Royal Academy of Music"
+    ],
+    "correctAnswer": "Royal Academy of Music",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1997",
+      "Honours",
+      "Source: https://www.ram.ac.uk/profile/annie-lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16535",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which song by the Sugarcubes did Annie Lennox cover for the compilation Ain't Nuthin' But a She Thing?",
+    "answers": [
+      "Mama",
+      "Birthday",
+      "Hit",
+      "Regina"
+    ],
+    "correctAnswer": "Mama",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1995",
+      "Cover versions",
+      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16536",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which online retailer exclusively premiered the video for Annie Lennox's Dark Road in August 2007?",
+    "answers": [
+      "iTunes",
+      "Amazon",
+      "Play.com",
+      "Napster"
+    ],
+    "correctAnswer": "Amazon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2007",
+      "Music videos",
+      "Source: https://press.aboutamazon.com/2007/8/amazon-com-and-arista-records-premiere-exclusive-worldwide-release-of-new-annie-lennox-music-video-on-amazon-com"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16537",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which additional song on the US Barnes & Noble edition of Songs of Mass Destruction was an acoustic version of the album's lead single?",
+    "answers": [
+      "Sing",
+      "Womankind",
+      "Dark Road",
+      "Lost"
+    ],
+    "correctAnswer": "Dark Road",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2007",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16538",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox album features the songs Ghosts in My Machine and Through the Glass Darkly?",
+    "answers": [
+      "Bare",
+      "Diva",
+      "Medusa",
+      "Songs of Mass Destruction"
+    ],
+    "correctAnswer": "Songs of Mass Destruction",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2007",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16539",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox album includes the tracks Erased and Honestly?",
+    "answers": [
+      "Bare",
+      "Medusa",
+      "Nostalgia",
+      "Diva"
+    ],
+    "correctAnswer": "Bare",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2003",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16540",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional carol recorded by Annie Lennox: 'O tidings of comfort and ___'.",
+    "answers": [
+      "peace",
+      "joy",
+      "hope",
+      "love"
+    ],
+    "correctAnswer": "joy",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "God Rest Ye Merry Gentlemen",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://hymnary.org/hymn/HPAG1933/131"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16541",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the public-domain carol In the Bleak Midwinter, recorded by Annie Lennox: 'Frosty wind made ___'.",
+    "answers": [
+      "snow",
+      "ice",
+      "moan",
+      "rain"
+    ],
+    "correctAnswer": "moan",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "In the Bleak Midwinter",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://www.hymnary.org/text/in_the_bleak_midwinter"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16542",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional carol Angels from the Realms of Glory, recorded by Annie Lennox: 'Wing your flight o'er all the ___'.",
+    "answers": [
+      "world",
+      "sky",
+      "land",
+      "earth"
+    ],
+    "correctAnswer": "earth",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Angels from the Realms of Glory",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://hymnary.org/hymn/HOoS1926/26"
     ],
     "dailyEligible": true
   }
