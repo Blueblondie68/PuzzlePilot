@@ -6183,12 +6183,12 @@
     }
   ],
   "pictures": {
-    "status": "Cover questions staged; image binaries not downloaded or uploaded; cover rights pending",
+    "status": "Six album-cover prompts and three contextual photo prompts staged. All three Commons file-page captions and CC BY-SA licenses verified. No binary assets uploaded, no runtime tests. Album covers await permission and masking. Photo attribution must be visible in the final quiz; check relevant personality rights for public use.",
     "albumCovers": [
       {
         "title": "Diva",
         "source": "https://musicchartsarchive.com/albums/annie-lennox/diva",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Which Annie Lennox album does this masked sleeve belong to?",
         "answers": [
           "Diva",
           "Medusa",
@@ -6196,12 +6196,13 @@
           "Songs of Mass Destruction"
         ],
         "correctAnswer": "Diva",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       },
       {
         "title": "Medusa",
         "source": "https://www.legacyrecordings.com/releases/medusa/",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Identify the Annie Lennox studio album from this artwork.",
         "answers": [
           "Medusa",
           "Bare",
@@ -6209,12 +6210,13 @@
           "A Christmas Cornucopia"
         ],
         "correctAnswer": "Medusa",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       },
       {
         "title": "Bare",
         "source": "https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Which of Annie Lennox's solo albums has this cover design?",
         "answers": [
           "Bare",
           "Songs of Mass Destruction",
@@ -6222,12 +6224,13 @@
           "Nostalgia"
         ],
         "correctAnswer": "Bare",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       },
       {
         "title": "Songs of Mass Destruction",
         "source": "https://music.apple.com/us/album/songs-of-mass-destruction/1302133880",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Name the Annie Lennox album represented by this sleeve.",
         "answers": [
           "Songs of Mass Destruction",
           "A Christmas Cornucopia",
@@ -6235,12 +6238,13 @@
           "Diva"
         ],
         "correctAnswer": "Songs of Mass Destruction",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       },
       {
         "title": "A Christmas Cornucopia",
         "source": "https://music.apple.com/us/album/a-christmas-cornucopia-10th-anniversary-edition/1532215136",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Which Annie Lennox release is pictured in this cover-art question?",
         "answers": [
           "A Christmas Cornucopia",
           "Nostalgia",
@@ -6248,12 +6252,13 @@
           "Medusa"
         ],
         "correctAnswer": "A Christmas Cornucopia",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       },
       {
         "title": "Nostalgia",
         "source": "https://www.annielennox.com/annie-lennox-confirms-release-new-album-nostalgia/",
-        "question": "Which Annie Lennox studio album is represented by this cover?",
+        "question": "Which solo studio album by Annie Lennox uses the artwork shown here?",
         "answers": [
           "Nostalgia",
           "Diva",
@@ -6261,7 +6266,8 @@
           "Bare"
         ],
         "correctAnswer": "Nostalgia",
-        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text"
+        "mask": "Confirm original edition, secure reproduction permission and mask artist and title text",
+        "assetStatus": "HOLD: permission, correct edition, masking and test required"
       }
     ],
     "photos": [
@@ -6270,21 +6276,56 @@
         "credit": "Britt Berger",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "notes": "2008 laureate photograph; attribution and share-alike apply. Use for contextual rather than facial-identification question."
+        "notes": "2008 laureate photograph; attribution and share-alike apply. Use for contextual rather than facial-identification question.",
+        "question": "Annie Lennox is pictured at an awards event in December 2008. Which honour was she receiving in Germany?",
+        "answers": [
+          "German Sustainability Award",
+          "ECHO Lifetime Achievement Award",
+          "Bambi Award for Music",
+          "Golden Camera Award"
+        ],
+        "correctAnswer": "German Sustainability Award",
+        "eventSource": "https://www.presseportal.de/en/pm/70289/1300212",
+        "captionVerified": true,
+        "assetStatus": "Licensed source checked; original image not uploaded",
+        "attribution": "Photo: Britt Berger, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Annie_Lennox_DNP.jpg; https://creativecommons.org/licenses/by-sa/3.0/"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Annie_lennox_nemahziz.jpg",
         "credit": "nemahziz",
         "license": "CC BY-SA 2.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "notes": "Sting and Annie Lennox concert photograph. Contextual question candidate; inspect asset and validate caption before use."
+        "notes": "Sting and Annie Lennox concert photograph. Contextual question candidate; inspect asset and validate caption before use.",
+        "question": "This concert photograph is from Annie Lennox's touring partnership with Sting. Which song did the pair perform together during Sting's set in 2004?",
+        "answers": [
+          "We'll Be Together",
+          "Fields of Gold",
+          "Englishman in New York",
+          "Shape of My Heart"
+        ],
+        "correctAnswer": "We'll Be Together",
+        "eventSource": "https://sting.com/blogs/sacred-love-2003-05/124",
+        "captionVerified": true,
+        "assetStatus": "Licensed source checked; original image not uploaded",
+        "attribution": "Photo: nemahziz, CC BY-SA 2.0; https://commons.wikimedia.org/wiki/File:Annie_lennox_nemahziz.jpg; https://creativecommons.org/licenses/by-sa/2.0/"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Annie_Lennox_SING_campaign,_Vienna_2010_b.jpg",
-        "credit": "Tsui",
+        "credit": "Manfred Werner (Tsui)",
         "license": "CC BY-SA 3.0",
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "notes": "SING campaign photograph, Vienna 2010; use for contextual question and avoid overlap with written questions."
+        "notes": "SING campaign photograph, Vienna 2010; use for contextual question and avoid overlap with written questions.",
+        "question": "In which European capital was this 2010 SING campaign performance at the International AIDS Conference photographed?",
+        "answers": [
+          "Vienna",
+          "Berlin",
+          "Brussels",
+          "Amsterdam"
+        ],
+        "correctAnswer": "Vienna",
+        "captionVerified": true,
+        "assetStatus": "Licensed source checked; original image not uploaded",
+        "attribution": "Photo: Manfred Werner (Tsui), CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Annie_Lennox_SING_campaign,_Vienna_2010_b.jpg; https://creativecommons.org/licenses/by-sa/3.0/"
       }
     ]
   },
@@ -6293,10 +6334,10 @@
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
     "internal": "242 unique IDs and normalized stems; four distinct answers and correct answer. No conflicts with ten held packs. Previous 239 checked against original indexed music questions.",
     "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete. The 34 questions added in commit 09ac0061 were checked for ID and normalized wording against Pack 800 and the other ten held packs, but a refreshed live-bank-wide check was not performed. The 28 added in 4923b9a were checked against other held packs and Pack 800; refreshed live bank checks remain outstanding. All 219 current questions checked against all 14,100 original indexed music records with zero exact wording or ID collisions. This is not a refreshed full live-bank check. All 239 entries checked against original 14,100 music records and ten other held packs with no exact stem or ID conflicts. Full current live-bank check remains outstanding. Replacement prompts (London 2012 and 46664) checked against all 14,100 indexed music questions and ten held packs; no Annie Lennox-related overlap found.",
-    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references. Further source verification using official artist site, Official Charts, Blue Note, UNAIDS, Royal Academy of Music, original credits, and public-domain hymn texts. 12 additions (including three traditional carol missing-word questions); 19 existing entries reviewed and source/wording refinements applied. Verified official Christmas reissue announcement, liner credits, published hymn texts and solo discography and awards lists. Replaced unsubstantiated Hungarian award claim with documented ECHO nomination. Added 20 questions including five public-domain carol questions, eight lyric questions in total. Independently retrieved Recording Academy, Official Charts dated charts, Royal Academy of Music, Hungarian Fonogram winners, artist and label releases, MusicBrainz credits, and discography references. Verified the 1993 Hungarian album award and reinstated it as a separate entry. Distinguished October UK National Album Day from November US vinyl release, clarified Totally Diva reissue, and strengthened sources. Three new entries. Remaining minor award categories backed by published secondary lists rather than independently checked primary archives. Independently browsed MusicBrainz, artist release notes, Official Charts near-miss article, Royal Academy of Music, compilation listings and published awards table with references. Updated 53 entries; replaced unverified Full Steam director with documented filming location and clarified Angel solo re-recording. Minor awards corroborated by published referenced awards table; some original archives not accessible. No additional questions in this pass. Rechecked published sources for original recording credits, Billboard/MTV/Pollstar awards listings, charity recordings, chart history, museum exhibition and vinyl. Replaced two overlapping prompts about the 2026 vinyl and ECHO award with independently sourced Olympic and 46664 concert questions; corrected the V&A source and eight other references. Pack count unchanged."
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references. Further source verification using official artist site, Official Charts, Blue Note, UNAIDS, Royal Academy of Music, original credits, and public-domain hymn texts. 12 additions (including three traditional carol missing-word questions); 19 existing entries reviewed and source/wording refinements applied. Verified official Christmas reissue announcement, liner credits, published hymn texts and solo discography and awards lists. Replaced unsubstantiated Hungarian award claim with documented ECHO nomination. Added 20 questions including five public-domain carol questions, eight lyric questions in total. Independently retrieved Recording Academy, Official Charts dated charts, Royal Academy of Music, Hungarian Fonogram winners, artist and label releases, MusicBrainz credits, and discography references. Verified the 1993 Hungarian album award and reinstated it as a separate entry. Distinguished October UK National Album Day from November US vinyl release, clarified Totally Diva reissue, and strengthened sources. Three new entries. Remaining minor award categories backed by published secondary lists rather than independently checked primary archives. Independently browsed MusicBrainz, artist release notes, Official Charts near-miss article, Royal Academy of Music, compilation listings and published awards table with references. Updated 53 entries; replaced unverified Full Steam director with documented filming location and clarified Angel solo re-recording. Minor awards corroborated by published referenced awards table; some original archives not accessible. No additional questions in this pass. Rechecked published sources for original recording credits, Billboard/MTV/Pollstar awards listings, charity recordings, chart history, museum exhibition and vinyl. Replaced two overlapping prompts about the 2026 vinyl and ECHO award with independently sourced Olympic and 46664 concert questions; corrected the V&A source and eight other references. Pack count unchanged. Actual source-page checks: MusicBrainz Diva credits, Medusa liner notes, Qobuz Bare credits, Nostalgia personnel, official Christmas reissue announcement, Royal Academy of Music, Official Charts 1995 near-miss, official V&A exhibition page and referenced awards table. Verified three Wikimedia Commons photo file captions and licenses, and drafted contextual photo questions. No new written entries."
   },
   "outstanding": [
-    "Full current live-bank exact and semantic duplicate scan still outstanding; picture rights, actual assets and testing; deployment. Minor awards use cited secondary records where primary archives are unavailable."
+    "Full current live-bank exact and semantic duplicate scan; photo binaries, attribution display and testing; album cover reproduction rights and masking; deployment."
   ],
   "reservedIDs": [
     "music_16324",
