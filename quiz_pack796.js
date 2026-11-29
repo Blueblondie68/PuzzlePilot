@@ -401,7 +401,7 @@ const questions = [
       "Three",
       "Four"
     ],
-    "correctAnswer": "Two",
+    "correctAnswer": "One",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -4550,6 +4550,582 @@ const questions = [
       "2020",
       "Honours",
       "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16235",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Christmas standard did Eurythmics record for the 1987 charity compilation A Very Special Christmas?",
+    "answers": [
+      "Winter Wonderland",
+      "Santa Baby",
+      "Let It Snow! Let It Snow! Let It Snow!",
+      "White Christmas"
+    ],
+    "correctAnswer": "Winter Wonderland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1987",
+      "Seasonal recordings",
+      "christmas",
+      "winter",
+      "charity",
+      "Source: https://interscope.com/products/a-very-special-christmas-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16236",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which song backed the original UK single 'It's Alright (Baby's Coming Back)'?",
+    "answers": [
+      "Adrian",
+      "Conditioned Soul",
+      "Grown Up Girls",
+      "Precious"
+    ],
+    "correctAnswer": "Conditioned Soul",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1985",
+      "B-sides",
+      "Source: https://www.45cat.com/artist/eurythmics/uk"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16237",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which track accompanied 'I Saved the World Today' on its original single?",
+    "answers": [
+      "Rich Girl",
+      "Precious",
+      "Lifted",
+      "See No Evil"
+    ],
+    "correctAnswer": "Lifted",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1999",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/I_Saved_the_World_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16238",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which British newspaper distributed the promotional enhanced CD 'Peace Is Just a Word' in 2000?",
+    "answers": [
+      "The Daily Telegraph",
+      "The Guardian",
+      "Daily Mirror",
+      "The Sunday Times"
+    ],
+    "correctAnswer": "The Sunday Times",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "2000",
+      "Promotional releases",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=275358"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16239",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the name of the 2005 box set containing expanded remasters of Eurythmics' eight regular studio albums?",
+    "answers": [
+      "Boxed",
+      "Ultimate Collection",
+      "Touch Dance",
+      "Peace"
+    ],
+    "correctAnswer": "Boxed",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "2005",
+      "Box sets",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16240",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which London nightclub hosted the concert recorded for Sweet Dreams – The Video Album?",
+    "answers": [
+      "The Marquee",
+      "Heaven",
+      "The Batcave",
+      "The Blitz"
+    ],
+    "correctAnswer": "Heaven",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1983",
+      "Concert videos",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16241",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which documentary film by Amos Gitai follows Eurythmics on the Japanese leg of their Revenge tour?",
+    "answers": [
+      "Let It Be",
+      "Stop Making Sense",
+      "Brand New Day",
+      "Rattle and Hum"
+    ],
+    "correctAnswer": "Brand New Day",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1987",
+      "Concert films",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16242",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the name of the world tour supporting We Too Are One?",
+    "answers": [
+      "Touch Tour",
+      "Revenge Tour",
+      "Peace Tour",
+      "Revival Tour"
+    ],
+    "correctAnswer": "Revival Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1989",
+      "Tours",
+      "Source: https://eurythmics-ultimate.com/tour-programmes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16243",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which singer's Rainforest Foundation benefit concert featured a Eurythmics reunion in New York in December 2019?",
+    "answers": [
+      "Sting",
+      "Bono",
+      "Peter Gabriel",
+      "Bob Geldof"
+    ],
+    "correctAnswer": "Sting",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "2019",
+      "Charity concerts",
+      "charity",
+      "Source: https://www.eurythmics.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16244",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Eurythmics single was nominated for Top Hot 100 Song at the 1983 Billboard Music Awards?",
+    "answers": [
+      "Love Is a Stranger",
+      "Sweet Dreams (Are Made of This)",
+      "Who's That Girl?",
+      "Right by Your Side"
+    ],
+    "correctAnswer": "Sweet Dreams (Are Made of This)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1983",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics#Awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16245",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Eurythmics album received nominations for Top Billboard 200 Album and Top Compact Disk at the 1985 Billboard Music Awards?",
+    "answers": [
+      "Touch",
+      "Revenge",
+      "Be Yourself Tonight",
+      "Savage"
+    ],
+    "correctAnswer": "Be Yourself Tonight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1985",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Be_Yourself_Tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16246",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Eurythmics song was nominated for Top Dance Play Single at the 1985 Billboard Music Awards?",
+    "answers": [
+      "Julia",
+      "Would I Lie to You?",
+      "Love Is a Stranger",
+      "Sexcrime (Nineteen Eighty-Four)"
+    ],
+    "correctAnswer": "Sexcrime (Nineteen Eighty-Four)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1985",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics#Awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16247",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which group won Favorite Pop/Rock Band/Duo/Group Video Artist at the 1986 American Music Awards, ahead of Eurythmics?",
+    "answers": [
+      "Wham!",
+      "Duran Duran",
+      "Culture Club",
+      "INXS"
+    ],
+    "correctAnswer": "Wham!",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1986",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/American_Music_Awards_of_1986"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16248",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Eurythmics video earned five MTV VMA nominations in 1985, including Best Stage Performance and Best Choreography?",
+    "answers": [
+      "Sweet Dreams (Are Made of This)",
+      "Would I Lie to You?",
+      "Missionary Man",
+      "There Must Be an Angel"
+    ],
+    "correctAnswer": "Would I Lie to You?",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1985",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics#Awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16249",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which Eurythmics song's 1999 performance with Stevie Wonder was nominated for the BRITs Performance of 30 Years award in 2010?",
+    "answers": [
+      "Sweet Dreams (Are Made of This)",
+      "Sisters Are Doin' It for Themselves",
+      "There Must Be an Angel (Playing with My Heart)",
+      "Here Comes the Rain Again"
+    ],
+    "correctAnswer": "There Must Be an Angel (Playing with My Heart)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "2010",
+      "Awards",
+      "Source: https://www.officialcharts.com/chart-news/brit-awards-2010-the-full-list-of-winners-and-nominees__18123/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16250",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which UK music industry honour did Eurythmics receive in 2000 at the annual Nordoff Robbins awards luncheon?",
+    "answers": [
+      "Mercury Prize",
+      "Polar Music Prize",
+      "BASCA Fellowship",
+      "Silver Clef Award"
+    ],
+    "correctAnswer": "Silver Clef Award",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "2000",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Silver_Clef_Award"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16251",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the UK Singles Chart peak of 'When Tomorrow Comes'?",
+    "answers": [
+      "30",
+      "5",
+      "23",
+      "31"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1986",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16252",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the UK Singles Chart peak of 'I Need a Man'?",
+    "answers": [
+      "16",
+      "26",
+      "25",
+      "41"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1988",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16253",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the UK Singles Chart peak of 'Revival'?",
+    "answers": [
+      "23",
+      "29",
+      "26",
+      "41"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1989",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16254",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the UK Singles Chart peak of 'Don't Ask Me Why'?",
+    "answers": [
+      "23",
+      "26",
+      "29",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1989",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16255",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "What was the US Billboard Hot 100 peak of 'Here Comes the Rain Again'?",
+    "answers": [
+      "4",
+      "1",
+      "8",
+      "14"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1984",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16256",
+    "category": "Music",
+    "topic": "Eurythmics",
+    "question": "Which country awarded Revenge a five-times-platinum certification?",
+    "answers": [
+      "United Kingdom",
+      "New Zealand",
+      "Germany",
+      "United States"
+    ],
+    "correctAnswer": "New Zealand",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Eurythmics",
+      "Artist: Eurythmics",
+      "British music",
+      "Pop rock",
+      "Synth-pop",
+      "1986",
+      "Certifications",
+      "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
     ],
     "dailyEligible": true
   }
