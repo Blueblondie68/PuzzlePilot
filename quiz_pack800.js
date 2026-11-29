@@ -207,8 +207,7 @@ const questions = [
       "Pop",
       "1992",
       "Production",
-      "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -2152,14 +2151,14 @@ const questions = [
     "id": "music_16406",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which Annie Lennox album was issued on white vinyl for the UK's National Album Day in October 2026?",
+    "question": "Which solo hit did Annie Lennox perform at the closing ceremony of the London 2012 Olympic Games?",
     "answers": [
-      "Diva",
-      "Nostalgia",
-      "Bare",
-      "Medusa"
+      "Why",
+      "Little Bird",
+      "Cold",
+      "Walking on Broken Glass"
     ],
-    "correctAnswer": "Bare",
+    "correctAnswer": "Little Bird",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -2168,10 +2167,10 @@ const questions = [
       "British music",
       "Scottish music",
       "Pop",
-      "2026",
-      "Reissues",
-      "Source: https://recordstore.co.uk/collections/new-on-store/products/bare-white-vinyl-lp-nad26",
-      "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
+      "2012",
+      "Live performances",
+      "sport",
+      "Source: https://www.annielennox.com/annie-lennox-performs-at-the-2012-olympic-closing-ceremony/"
     ],
     "dailyEligible": true
   },
@@ -3526,7 +3525,7 @@ const questions = [
       "Pop",
       "2026",
       "Reissues",
-      "Source: https://recordstoreday.com/UPC/199584619118",
+      "Source: https://recordstore.co.uk/collections/gifts-30-under/products/bare-white-vinyl-lp-nad26",
       "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
     ],
     "dailyEligible": true
@@ -3972,7 +3971,7 @@ const questions = [
       "Pop",
       "2003",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+      "Source: https://www.qobuz.com/gb-en/album/bare-annie-lennox/0828765240529"
     ],
     "dailyEligible": true
   },
@@ -4472,7 +4471,7 @@ const questions = [
       "Pop",
       "1998",
       "Film music",
-      "Source: https://eurythmics-ultimate.com/100-beautiful-songs-annie-lennox-song-list-and-listening-2/"
+      "Source: https://www.moviemusic.com/soundtrack/M00141/avengers/"
     ],
     "dailyEligible": true
   },
@@ -4708,7 +4707,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
+      "Source: https://www.allmusic.com/album/diva-mw0000073559"
     ],
     "dailyEligible": true
   },
@@ -5239,14 +5238,14 @@ const questions = [
     "id": "music_16524",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "At which music awards was Annie Lennox nominated for Best International Female in 1996, three years after winning it?",
+    "question": "Which charity concert celebrating Nelson Mandela's 90th birthday featured Annie Lennox in London's Hyde Park?",
     "answers": [
-      "ECHO Awards",
-      "BRIT Awards",
-      "Juno Awards",
-      "ARIA Awards"
+      "Live Aid",
+      "46664",
+      "Concert for Diana",
+      "Live Earth"
     ],
-    "correctAnswer": "ECHO Awards",
+    "correctAnswer": "46664",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -5255,9 +5254,10 @@ const questions = [
       "British music",
       "Scottish music",
       "Pop",
-      "1996",
-      "Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      "2008",
+      "Live performances",
+      "charity",
+      "Source: https://www.nelsonmandela.org/news/entry/46664-concert-a-huge-success"
     ],
     "dailyEligible": true
   },
@@ -5544,8 +5544,7 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
-      "Source: https://www.allmusic.com/song/mama-mt0003266960",
-      "Source: https://www.covermesongs.com/2020/09/in-the-spotlight-annie-lennox.html"
+      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
     ],
     "dailyEligible": true
   },
@@ -6066,7 +6065,7 @@ const questions = [
       "Pop",
       "2011",
       "Exhibitions",
-      "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
+      "Source: https://www.annielennox.com/the-house-of-annie-lennox-exhibition-at-the-va-museum-london/"
     ],
     "dailyEligible": true
   },
@@ -6356,7 +6355,8 @@ const questions = [
       "Pop",
       "2017",
       "Honours",
-      "Source: https://www.ram.ac.uk/profile/annie-lennox"
+      "Source: https://www.ram.ac.uk/profile/annie-lennox",
+      "Source: https://www.annielennox.com/royal-academy-music-awards-annie-lennox-honorary-doctorate-university-london/"
     ],
     "dailyEligible": true
   },
