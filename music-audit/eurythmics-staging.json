@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "STAGED — expanded written audit, not connected",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [
     {
       "pack": 4,
@@ -4602,11 +4602,15 @@
   "checks": {
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
-    "internal": "87 unique stems and four distinct options with correct answer",
-    "bankWide": "pending current live and other staging cross-check",
+    "internal": "175 unique IDs and normalized prompts, four distinct choices with correct answer and source and artist tags",
+    "bankWide": "81,965 archive questions compared using normalized wording hashes; zero matches; largest archived music ID 14453. 1606 newer master and held questions directly compared for exact wording and ID overlap; zero matches. Legacy music_0320 proposed retirement, preserve music_0023. Fact-level review focused on artist references, not exhaustive across all subjects. Pack absent from three branches before creation.",
     "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down."
   },
   "outstanding": [
-    "Picture rights and actual assets; permitted missing lyrics; final deployment-time checks; remaining minor international variants, recording credits and award records not exhaustively verified."
+    "Remaining minor international variants, recording credits and award records not exhaustively verified; picture permissions and actual asset upload; permitted missing lyrics; current-head and all staging checks at deployment."
+  ],
+  "reservedIDs": [
+    "music_16060",
+    "music_16234"
   ]
 }
