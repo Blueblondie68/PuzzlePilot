@@ -997,6 +997,896 @@
         "Source: https://www.songhall.org/profiles/dave-stewart"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which former Massive Attack vocalist shares the songwriting credit on Dave Stewart's Heart of Stone?",
+      "answers": [
+        "Shara Nelson",
+        "Tracey Thorn",
+        "Elizabeth Fraser",
+        "Neneh Cherry"
+      ],
+      "correctAnswer": "Shara Nelson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/greetings-from-the-gutter-mw0000627787"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which P-Funk bassist shares a writing credit on Dave Stewart's Jealousy?",
+      "answers": [
+        "Larry Graham",
+        "Verdine White",
+        "Marcus Miller",
+        "Bootsy Collins"
+      ],
+      "correctAnswer": "Bootsy Collins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/greetings-from-the-gutter-mw0000627787"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who contributed violin to Dave Stewart's Kinky Sweetheart?",
+      "answers": [
+        "Sharon Corr",
+        "Nigel Kennedy",
+        "Laurie Anderson",
+        "Vanessa-Mae"
+      ],
+      "correctAnswer": "Laurie Anderson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Recording credits",
+        "Source: https://www.allmusic.com/album/greetings-from-the-gutter-mw0000627787"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which saxophonist played on Dave Stewart's Damien Save Me?",
+      "answers": [
+        "Courtney Pine",
+        "Lenny Pickett",
+        "Candy Dulfer",
+        "Kenny G"
+      ],
+      "correctAnswer": "Lenny Pickett",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Recording credits",
+        "Source: https://www.allmusic.com/album/greetings-from-the-gutter-mw0000627787"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which romantic celebration is named in a track on Dave Stewart's Greetings from the Gutter?",
+      "answers": [
+        "St Valentine's Day",
+        "New Year's Eve",
+        "Christmas Day",
+        "May Day"
+      ],
+      "correctAnswer": "St Valentine's Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "valentines",
+        "Source: https://www.allmusic.com/album/greetings-from-the-gutter-mw0000627787"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track opens Dave Stewart's 1998 SlyFi album?",
+      "answers": [
+        "My Place",
+        "Leaving This Earth",
+        "Stars on Sunday",
+        "Happy to Be Here"
+      ],
+      "correctAnswer": "Happy to Be Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1998",
+        "Albums",
+        "Source: https://musicbrainz.org/release/c5c46caa-f907-4fea-a3df-c101690f46cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Complete the Dave Stewart song title from SlyFi: Jack of All ___.",
+      "answers": [
+        "Hearts",
+        "Spades",
+        "Trades",
+        "Seasons"
+      ],
+      "correctAnswer": "Trades",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1998",
+        "Missing song title",
+        "Source: https://musicbrainz.org/release/c5c46caa-f907-4fea-a3df-c101690f46cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which label is listed on the 1998 European CD edition of Dave Stewart's SlyFi alongside N2K Encoded Music?",
+      "answers": [
+        "Surfdog Records",
+        "Edel Records",
+        "Anxious Records",
+        "Island Records"
+      ],
+      "correctAnswer": "Edel Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1998",
+        "Record labels",
+        "Source: https://musicbrainz.org/release/c5c46caa-f907-4fea-a3df-c101690f46cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who co-produced Dave Stewart's The Blackbird Diaries with him?",
+      "answers": [
+        "Mike Bradford",
+        "Glen Ballard",
+        "Jimmy Iovine",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Mike Bradford",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Production",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which singer duetted with Dave Stewart on Cheaper Than Free?",
+      "answers": [
+        "Joss Stone",
+        "Alison Krauss",
+        "Diane Birch",
+        "Stevie Nicks"
+      ],
+      "correctAnswer": "Stevie Nicks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Duets",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which singer appears on Dave Stewart's Bulletproof Vest?",
+      "answers": [
+        "Martina McBride",
+        "Karen Elson",
+        "Colbie Caillat",
+        "Sheryl Crow"
+      ],
+      "correctAnswer": "Colbie Caillat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Duets",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which duo appears on both One Way Ticket to the Moon and Country Wine on Dave Stewart's The Blackbird Diaries?",
+      "answers": [
+        "The Veronicas",
+        "The Secret Sisters",
+        "First Aid Kit",
+        "The Pierces"
+      ],
+      "correctAnswer": "The Secret Sisters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Duets",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Blackbird Diaries track features Martina McBride?",
+      "answers": [
+        "All Messed Up",
+        "Stevie Baby",
+        "Magic in the Blues",
+        "So Long Ago"
+      ],
+      "correctAnswer": "All Messed Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Duets",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which musician played pedal steel guitar on Dave Stewart's The Blackbird Diaries?",
+      "answers": [
+        "Tom Bukovac",
+        "Michael Rhodes",
+        "Chad Cromwell",
+        "Dan Dugmore"
+      ],
+      "correctAnswer": "Dan Dugmore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Instruments",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who recorded and mixed Dave Stewart's The Blackbird Diaries at his Nashville studio?",
+      "answers": [
+        "Dave Cobb",
+        "T Bone Burnett",
+        "John McBride",
+        "Mike Rojas"
+      ],
+      "correctAnswer": "John McBride",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Production",
+        "Source: https://propermusic.com/products/davestewart-theblackbirddiaries"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the name of the orchestra accompanying Dave Stewart on his 2008 Songbook album?",
+      "answers": [
+        "London Symphony Orchestra",
+        "Rock Fabulous Orchestra",
+        "Electric Light Orchestra",
+        "Trans-Siberian Orchestra"
+      ],
+      "correctAnswer": "Rock Fabulous Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2008",
+        "Albums",
+        "Source: https://www.allmusic.com/album/the-dave-stewart-songbook-vol-1-mw0000792103"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many tracks appear on the 2008 Dave Stewart Songbook Vol. 1 digital album?",
+      "answers": [
+        "21",
+        "12",
+        "16",
+        "30"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2008",
+        "Albums",
+        "Source: https://music.apple.com/us/album/the-dave-stewart-songbook-vol-1/1866755954"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which 2017 collection draws on Dave Stewart's three successive Nashville studio albums?",
+      "answers": [
+        "Dave Does Dylan",
+        "Cocktail Christmas",
+        "Deep Blues",
+        "Nashville Sessions: The Duets, Vol. 1"
+      ],
+      "correctAnswer": "Nashville Sessions: The Duets, Vol. 1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2017",
+        "Compilations",
+        "Source: https://www.jbhifi.com.au/products/cd-stewart-dave-ft-nicks-krauss-nashville-sessions-the-duets-vol-1-cd?variant=31250000609426"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart duet with Joss Stone was originally a bonus track on her LP1 album?",
+      "answers": [
+        "Nashville Snow",
+        "Drowning in the Blues",
+        "Picnic for Two",
+        "Cheaper Than Free"
+      ],
+      "correctAnswer": "Picnic for Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Duets",
+        "Source: https://www.jbhifi.com.au/products/cd-stewart-dave-ft-nicks-krauss-nashville-sessions-the-duets-vol-1-cd?variant=31250000609426"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "In which English city does the teenage protagonist of Dave Stewart's Ebony McQueen story begin his journey?",
+      "answers": [
+        "Bristol",
+        "Sunderland",
+        "Liverpool",
+        "Leeds"
+      ],
+      "correctAnswer": "Sunderland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Concept albums",
+        "Source: https://baystreetrecords.store/products/dave-stewart-ebony-mcqueen-limited-edition-triple-album-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What musical tradition does the fictional title character of Dave Stewart's Ebony McQueen personify?",
+      "answers": [
+        "The blues",
+        "Reggae",
+        "Disco",
+        "Punk"
+      ],
+      "correctAnswer": "The blues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Concept albums",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Dave-Stewart-Releases-Ebony-McQueen-Album-and-Box-Set-20220520"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which orchestra contributed to Dave Stewart's Ebony McQueen project?",
+      "answers": [
+        "London Philharmonic Orchestra",
+        "Royal Scottish National Orchestra",
+        "Vienna Philharmonic",
+        "Budapest Scoring Orchestra"
+      ],
+      "correctAnswer": "Budapest Scoring Orchestra",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Recording credits",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Dave-Stewart-Releases-Ebony-McQueen-Album-and-Box-Set-20220520"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many LPs make up the original Ebony McQueen vinyl box set by Dave Stewart?",
+      "answers": [
+        "Four",
+        "Five",
+        "Three",
+        "Two"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Releases",
+        "Source: https://baystreetrecords.store/products/dave-stewart-ebony-mcqueen-limited-edition-triple-album-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What is the opening track of Dave Stewart's Ebony McQueen?",
+      "answers": [
+        "Unhappy Town",
+        "Quaalude Prelude",
+        "Ebony McQueen",
+        "Walking on Blue"
+      ],
+      "correctAnswer": "Quaalude Prelude",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Albums",
+        "Source: https://baystreetrecords.store/products/dave-stewart-ebony-mcqueen-limited-edition-triple-album-box-set"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many songs are on Dave Stewart's 2025 Dave Does Dylan collection?",
+      "answers": [
+        "14",
+        "10",
+        "18",
+        "24"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2025",
+        "Cover versions",
+        "Source: https://milestonecollective.com/headlines/dave-stewarts-dave-does-dylan-out-today-now-streaming-everywhere/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which label released Dave Does Dylan digitally in 2025?",
+      "answers": [
+        "Stax Records",
+        "Chess Records",
+        "Tamla Motown",
+        "Surfdog Records"
+      ],
+      "correctAnswer": "Surfdog Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2025",
+        "Record labels",
+        "Source: https://milestonecollective.com/headlines/dave-stewarts-dave-does-dylan-out-today-now-streaming-everywhere/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Robert Altman film did Dave Stewart compose music for, reuniting with Candy Dulfer?",
+      "answers": [
+        "Short Cuts",
+        "The Player",
+        "Cookie's Fortune",
+        "Gosford Park"
+      ],
+      "correctAnswer": "Cookie's Fortune",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1999",
+        "Film music",
+        "Source: https://www.allmusic.com/album/cookies-fortune-mw0000666539"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which documentary soundtrack produced by Dave Stewart explores the roots of American blues music?",
+      "answers": [
+        "The Blues Brothers",
+        "Deep Blues",
+        "The Last Waltz",
+        "Rattle and Hum"
+      ],
+      "correctAnswer": "Deep Blues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1992",
+        "Film music",
+        "Source: https://eurythmics-ultimate.com/discography/deep-blues-album-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Stevie Nicks album from 2011 was produced in collaboration with Dave Stewart?",
+      "answers": [
+        "In Your Dreams",
+        "Trouble in Shangri-La",
+        "Street Angel",
+        "The Other Side of the Mirror"
+      ],
+      "correctAnswer": "In Your Dreams",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Production",
+        "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Joss Stone album featured Dave Stewart as guitarist, co-writer and co-producer in 2011?",
+      "answers": [
+        "Mind Body & Soul",
+        "Introducing Joss Stone",
+        "Colour Me Free!",
+        "LP1"
+      ],
+      "correctAnswer": "LP1",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Production",
+        "Source: https://www.allmusic.com/album/lp1-mw0002150340"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Daryl Hall solo album, released in June 2024, reunited him creatively with Dave Stewart?",
+      "answers": [
+        "Can't Stop Dreaming",
+        "Laughing Down Crying",
+        "D",
+        "Soul Alone"
+      ],
+      "correctAnswer": "D",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2024",
+        "Production",
+        "Source: https://eurythmics-ultimate.com/discography/d-album-dave-stewart-and-daryl-hall/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which songwriting collaborator worked with Dave Stewart on the music for the stage adaptation of Ghost?",
+      "answers": [
+        "Tim Rice",
+        "Glen Ballard",
+        "Andrew Lloyd Webber",
+        "Stephen Schwartz"
+      ],
+      "correctAnswer": "Glen Ballard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "musicals",
+        "Source: https://www.songhall.org/news/songwriters-hall-of-fame-announces-2020-inductees"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which singer co-wrote the stage musical The Time Traveller's Wife with Dave Stewart?",
+      "answers": [
+        "Joss Stone",
+        "Stevie Nicks",
+        "Annie Lennox",
+        "Sheryl Crow"
+      ],
+      "correctAnswer": "Joss Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2023",
+        "musicals",
+        "Source: https://surfdog.com/artists/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which milestone did Dave Stewart's Eurythmics Songbook tour celebrate in 2023?",
+      "answers": [
+        "25 years of Peace",
+        "30 years of Revenge",
+        "50 years of The Tourists",
+        "40 years of Sweet Dreams"
+      ],
+      "correctAnswer": "40 years of Sweet Dreams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2023",
+        "Live performances",
+        "Source: https://www.icmp.ac.uk/news/alumna-julia-lamb-tours-eurythmics-dave-stewart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was distinctive about the touring musicians accompanying Dave Stewart on his Sweet Dreams anniversary tour in 2023?",
+      "answers": [
+        "A brass band only",
+        "A choir without instruments",
+        "An all-female band",
+        "A string quartet only"
+      ],
+      "correctAnswer": "An all-female band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2023",
+        "Live performances",
+        "Source: https://www.icmp.ac.uk/news/alumna-julia-lamb-tours-eurythmics-dave-stewart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which year, besides 1986 and 1987, saw Dave Stewart win the BRIT for Best British Producer?",
+      "answers": [
+        "1996",
+        "1990",
+        "1992",
+        "1994"
+      ],
+      "correctAnswer": "1990",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1990",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1990/",
+        "Source: https://www.brits.co.uk/history/the-brits-1986/",
+        "Source: https://www.brits.co.uk/history/the-brits-1987/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which rock opera project featured Dave Stewart, Greta Scarano and Mokadelic?",
+      "answers": [
+        "Who to Love",
+        "Ebony McQueen",
+        "Ghost",
+        "Lucky Numbers"
+      ],
+      "correctAnswer": "Who to Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2023",
+        "Film music",
+        "Source: https://whotolove.com/team-1"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1016,11 +1906,18 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "41 unique normalized stems, four distinct choices, correct answer present, source tags. Permanent IDs not assigned.",
-    "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording."
+    "internal": "78 entries, distinct normalized stems and valid four-option sets in new addition; permanent IDs not assigned.",
+    "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
+    "secondPass": {
+      "date": "2026-11-29",
+      "added": 37,
+      "archive": "Loaded 81,965 records from 804 ZIP pack modules. Searched title, artist, collaboration and award keywords in question and correct-answer fields; inspected hits. Heart of Stone Cher question and No Doubt/Lady Saw question test different facts. Exact comparison of every new prompt against all archived normalized prompts not run; pending.",
+      "other": "All new stems compared to normalized source text of five newer master and eleven numbered held packs; no exact substring matches. Additional artist staging JSONs and final fact-level checks pending.",
+      "sources": "AllMusic credits; Proper Music tracklist; original label box set and release announcement; MusicBrainz release; official BRIT awards; Songwriters Hall of Fame; ICMP and artist interview. Distinguish original awards from shared Eurythmics honours. This pass does not establish exhaustive solo singles and production credits."
+    }
   },
   "outstanding": [
-    "Complete solo singles/B-sides, early releases and album track credits; further production/songwriting, soundtracks, awards and nominations, later live projects, notable near-misses and artist-specific picture research. Spiritual Cowboys, Vegas, SuperHeavy and Platinum Weird separate group coverage if agreed; no repeat Eurythmics/Tourists facts.",
-    "Pictures and rights, final current-bank verification, permanent IDs and deployment; ongoing artist."
+    "Remaining: full solo singles/B-sides catalogue, other solo and soundtrack releases, broader production/songwriting and award-nomination coverage, live projects and pictures; verify chart near-misses where notable. Separate group audits for Spiritual Cowboys, Vegas, SuperHeavy and Platinum Weird if agreed.",
+    "Full archive exact and fact-level checks, latest staging review, permanent IDs, picture rights and integration; ongoing artist."
   ]
 }
