@@ -7096,7 +7096,7 @@
       "Some secondary award lists report a 1992 Grammis honorary award; official Grammis honour archive instead lists 1993 for ABBA: Stikkan Andersson, Mikael B Tretow and 2022 for ABBA. Do not use ambiguous secondary date.",
       "Official Grammy profile lists 5 nominations and 0 wins; ABBA site's story refers to 4 nominations, meaning 2023 rather than lifetime."
     ],
-    "outstanding": "Current full bank semantic and exact duplicate screening, additional international variants, source-by-source awards (not every historical poll has been authenticated) and current catalogue/event review. Keep as incomplete.",
+    "outstanding": "See currentWrittenCheckpoint: specific remaining written verification, pictures and permitted lyrics, and separately deferred deployment.",
     "awardSourceRecheck": {
       "date": "2026-11-28",
       "verified": "Edison category and winner, Grammy Hall of Fame, Grammy profile totals, 2006 and 2022 Grammis awards, Eurovision jubilee, National Recording Registry, Vocal Group Hall of Fame, Rockbjörnen 2009, 1999 and 2022, royal order and sales milestone. 1977 BRIT nomination corroborated by secondary archive; original official archive not recovered.",
@@ -7351,7 +7351,36 @@
       "scope": "Compared published collection of unique recordings, foreign-language versions and alternate mixes with existing written coverage; added omitted key variants and live tracks, plus missing UK charted compilations and a lead vocal. All nine studio albums and international standard album tracks already represented. Rechecked latest 19 entries against the official Voulez-Vous, Super Trouper, The Visitors and final 1982 sessions articles; all supported. No additional speculative historical awards included. Earlier 265 staged prompts: 265 unique normalized fingerprints, zero matches against all 81,965 loaded bank entries and all exported arrays in the ZIP. All 265 also compared against 1,427 questions in 15 other staging files; zero exact matches. Candidate comparison against Pack 821 and within staging (17 pairs selected using common significant tokens and same correct answer or high similarity) found no same tested fact; 131 non-ABBA-topic snapshot title/name candidates inspected, with unrelated homonyms and distinct covers/TV references distinguished. These are targeted semantic checks, not proof of exhaustive semantic uniqueness. All 283 stems screened against 1155 live/newer/unconnected question strings: zero exact matches. Latest additions still need snapshot and cross-stage screening. Further international chart and track-level credit coverage cannot yet be certified exhaustive.",
       "priorSnapshotCount": 81965,
       "priorStagedExactMatches": 0,
-      "newerCount": 1155
+      "newerCount": 1155,
+      "finalChecks": {
+        "date": "2026-11-29",
+        "writtenSupplement": 283,
+        "existingLive": 353,
+        "snapshotConnectedQuestions": 81965,
+        "stagedSnapshotNormalizedFingerprintMatches": 0,
+        "otherArtistsStagedQuestions": 1427,
+        "crossStagingExactMatches": 0,
+        "liveAndNewerAndUnconnectedExactMatches": 0,
+        "internalExactMatches": 0,
+        "latest18SemanticCandidateCheck": "No equivalent among the targeted snapshot and cross-stage candidates; no qualifying high-similarity pair with live Pack 821 or earlier supplement. Manual review of the latest questions against earlier coverage.",
+        "scope": "All 283 staged prompts now screened against the snapshot, newer live packs, unconnected Pack 833 and fifteen other written staging files. All pass four-distinct-options and correct-answer checks. Targeted fact comparison is not an exhaustive proof of semantic uniqueness."
+      }
+    },
+    "currentWrittenCheckpoint": {
+      "date": "2026-11-29",
+      "status": "Written review substantially expanded; not a final completion sign-off",
+      "coverage": [
+        "Nine standard studio album track lists represented; catalogue variants and unique live/rarity omissions addressed using ABBA Omnibus collection reference.",
+        "Original UK singles and B-sides previously checked; UK compilation chart coverage expanded using Official Charts.",
+        "Early career, group members, session personnel, recording history, tours, Eurovision, media and Voyage represented.",
+        "Verified awards and nominations retained; unsupported German historical award claims excluded rather than treated as facts.",
+        "Missing-word titles present; pictures and permitted lyrics separately deferred."
+      ],
+      "specificRemaining": [
+        "Systematic track-by-track individual recording credits and original international release/chart variants have not been exhaustively reconciled against a definitive catalogue.",
+        "Final semantic bank-wide check remains candidate-based rather than comprehensive."
+      ],
+      "deployment": "No master or loader changes; no final permanent IDs allocated; no Render request. Do not mark fully complete on the spreadsheet."
     }
   }
 }
