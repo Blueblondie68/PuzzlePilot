@@ -6,7 +6,7 @@
     "Althia and Donna"
   ],
   "proposedPack": 788,
-  "status": "STAGED — written additions verified, awaiting bank screening",
+  "status": "HELD — written audit; not connected or deployed",
   "originalQuestions": [],
   "questions": [
     {
@@ -1380,15 +1380,19 @@
     ]
   },
   "checks": {
-    "internal": "35 distinct prompts; four distinct options and exactly one correct answer",
+    "internal": "56 unique IDs and normalized prompts, four distinct answers, one correct answer, artist and source tags",
     "index": "No matching artist aliases or hit title found in seven legacy artist CSVs; index not exhaustive for incidental references",
     "pack": "quiz_pack788.js not found on master, music-audit-index or neon-transfer-optimisation; previous film allocation spare",
     "stagedMatches": [],
     "removed": [],
-    "bankWide": "Current bank-wide exact and semantic duplicates still need verification",
+    "bankWide": "81,965 archive questions screened, zero normalized wording hash matches; largest archived music ID music_14453. 1,105 newer master and held questions screened for wording and latest music ID (music_15558), zero overlaps. No artist/title references in archive; three related Brotherhood of Man questions reviewed, distinct facts. Pack 788 absent from all three branches before creation. Recheck current head and other staging at deployment.",
     "research": "Original album and UK singles variants, international charts, 2025 UK and 2026 NZ certifications, recording personnel and reissue checked. No confirmed competitive award found in searches; certifications included."
   },
   "outstanding": [
-    "Archive/current branch duplicate check; picture permissions and uploads; permitted missing lyrics; final deployment verification."
+    "Picture permissions, actual image download and upload; missing lyrics only where permitted; final deployment checks."
+  ],
+  "reservedIDs": [
+    "music_15559",
+    "music_15614"
   ]
 }
