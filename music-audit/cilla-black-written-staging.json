@@ -12,7 +12,7 @@
   ],
   "remaining": [
     "Picture assets and rights",
-    "Copyright-permitted missing lyrics",
+    "Copyright-permitted missing lyrics: one staged, additional leads only if verified",
     "Safe deployment and permanent IDs, including proposed retirement of music_14525"
   ],
   "questions": [
@@ -499,6 +499,35 @@
         "Source: https://www.cillablack.com/artists/the-one-and-only-cilla-black-2013/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Cilla Black",
+      "question": "Cilla Black recalled singing the 1919 music-hall song Don't Dilly Dally on the Way at family gatherings. Complete its chorus: 'I walked behind with me old cock ___'.",
+      "answers": [
+        "linnet",
+        "sparrow",
+        "robin",
+        "canary"
+      ],
+      "correctAnswer": "linnet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Cilla Black",
+        "Artist: Cilla Black",
+        "British music",
+        "Music hall",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "animals",
+        "Don't Dilly Dally on the Way",
+        "Source: https://research.gold.ac.uk/37461/1/MUS_thesis_SaywoodL_2024.pdf",
+        "Source: https://www.traditionalmusic.co.uk/folk-song-lyrics/Dont_Dilly_Dally(My_Old_Man).htm",
+        "Source: https://www.musiconthursdays.org/2-june-2022-music-on-thursdays-buck-brass-quartet-queens-platinum-jubilee-concert.html",
+        "Source: https://folksongandmusichall.com/index.php/fred-w-leigh/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": {
@@ -585,6 +614,11 @@
           "reason": "Inverse wording of same recording-location fact"
         }
       ]
+    },
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 1,
+      "scope": "Saywood's 2024 Goldsmiths thesis p38 quotes Black's autobiography What's It All About? (2004), p6, on singing this song as her family turn. Not claimed to be a commercial recording. Historic 1919 chorus confirmed by Traditional Music Library. Authors Charles Collins (d.1923), Fred W Leigh (d.1924), original composition and words outside ordinary UK/US terms. Archive ZIP: actually scanned 851 JS/JSON/CSV/TS files; checked 18 held artist JSON files and five newer master packs for title variants and lyric fragment; zero hits. Final deployment checks and permanent IDs pending. Do not reuse fragment for Marie Lloyd or another performer. PDF parsed text inspected; page screenshot fetch failed. Direct autobiography page not independently inspected."
     }
   },
   "targetPack": 823,
