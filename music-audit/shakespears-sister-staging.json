@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — 119 numbered and five supplementary written questions; not live",
+  "status": "HELD — 119 numbered and eight supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 21,
@@ -2849,7 +2849,7 @@
     {
       "category": "Music",
       "topic": "Shakespears Sister",
-      "question": "How many weeks did Shakespears Sister's Hormonally Yours spend on the UK Albums Chart during its original chart run?",
+      "question": "How many weeks in total did the original release of Shakespears Sister's Hormonally Yours spend on the UK Albums Chart in 1992 and 1993?",
       "answers": [
         "23",
         "35",
@@ -2865,7 +2865,7 @@
         "British music",
         "1992",
         "UK Charts",
-        "Source: https://www.officialcharts.com/artist/25568/shakespears-sister/"
+        "Source: https://www.officialcharts.com/albums/shakespears-sister-hormonally-yours/"
       ],
       "dailyEligible": true
     },
@@ -2935,6 +2935,75 @@
         "2022",
         "Music videos",
         "Source: https://shakespearssister.bandcamp.com/album/hormonally-yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which electronic music group created the Dub Extravaganza Part 2 remix of Shakespears Sister's Black Sky?",
+      "answers": [
+        "The Chemical Brothers",
+        "Underworld",
+        "Orbital",
+        "Leftfield"
+      ],
+      "correctAnswer": "Underworld",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "Remixes",
+        "Source: https://www.recordstoreday.co.uk/release/shakespears-sister-black-sky"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister song was reissued on glow-in-the-dark vinyl for Record Store Day 2025?",
+      "answers": [
+        "Stay",
+        "Black Sky",
+        "You're History",
+        "I Don't Care"
+      ],
+      "correctAnswer": "Black Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2025",
+        "Reissues",
+        "Source: https://www.recordstoreday.co.uk/release/shakespears-sister-black-sky"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "In which Scandinavian country did Shakespears Sister's Stay reach No. 1 in 1992?",
+      "answers": [
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Finland"
+      ],
+      "correctAnswer": "Sweden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "International charts",
+        "Source: https://swedishcharts.com/song/shakespears-sister/stay-2412"
       ],
       "dailyEligible": true
     }
@@ -3020,6 +3089,12 @@
       "date": "2026-11-29",
       "added": 5,
       "verification": "Opened Official Charts artist history and historical chart records, official label Bandcamp anniversary DVD tracklisting; NME interview search excerpt confirms BRIT award presenter (full interview returned HTTP 403). Executed 804 archived quiz pack modules in Node: 81,965 records, no failures, zero exact normalized matches for five new stems. Reviewed six archive keyword hits, no same fact. All 124 staged stems distinct, four unique options and correct answer. New supplements without IDs. Ivors Academy 1993 archive returned no award records in retrieved page; independent verification of all nomination categories remains open. No refreshed cross-branch check."
+    },
+    "releaseReview": {
+      "date": "2026-11-29",
+      "added": 3,
+      "corrected": 1,
+      "verification": "Official Charts album record shows 55 total weeks across two runs of 33 and 22 weeks; clarified question. Official Charts 2022 reissue peak 37 confirmed. Record Store Day official 2025 Black Sky release page confirms Underworld remix and glow-in-the-dark vinyl; Swedish chart archive confirms Stay reached number one. London Records confirms 1993 songwriting award and double platinum; independent historical nomination listing supports four Ivor nominations, but original award-organiser records not fully verified. Executed all 804 archived pack modules: 81,965 records, zero failures; exact normalized checks for three additions and revised question found no matches. Relevant archive records inspected. All 127 staged stems and options validated. Current branch-wide checks and permanent IDs remain outstanding."
     }
   },
   "outstanding": [
