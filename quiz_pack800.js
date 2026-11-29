@@ -3809,7 +3809,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -3835,7 +3835,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -3861,7 +3861,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -4698,7 +4698,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -4724,7 +4724,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/2012/04/diva-20th-anniversary-extras-annie-lennoxs-diva-album-credits/"
+      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
   },
@@ -4967,14 +4967,14 @@ const questions = [
     "id": "music_16514",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which issue did Annie Lennox say came to mind when interpreting the Coventry Carol for A Christmas Cornucopia?",
+    "question": "Which issue did Annie Lennox link to the Nativity in her interpretation of the Coventry Carol?",
     "answers": [
-      "Child soldiers",
+      "Child soldiers in Africa",
       "Ocean pollution",
       "Homelessness in London",
       "Deforestation"
     ],
-    "correctAnswer": "Child soldiers",
+    "correctAnswer": "Child soldiers in Africa",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -4986,7 +4986,7 @@ const questions = [
       "2010",
       "Song meanings",
       "christmas",
-      "Source: https://www.looktothestars.org/news/5372-annie-lennox-releases-christmas-album-for-charity"
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
   },
@@ -5229,14 +5229,14 @@ const questions = [
     "id": "music_16524",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which Annie Lennox album won Best Foreign Album at the 1993 Hungarian Music Awards?",
+    "question": "At which music awards was Annie Lennox nominated for Best International Female in 1996, three years after winning it?",
     "answers": [
-      "Medusa",
-      "Diva",
-      "Bare",
-      "Nostalgia"
+      "ECHO Awards",
+      "BRIT Awards",
+      "Juno Awards",
+      "ARIA Awards"
     ],
-    "correctAnswer": "Diva",
+    "correctAnswer": "ECHO Awards",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -5245,7 +5245,7 @@ const questions = [
       "British music",
       "Scottish music",
       "Pop",
-      "1993",
+      "1996",
       "Awards",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
@@ -5731,6 +5731,568 @@ const questions = [
       "Public domain lyrics",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/hymn/HOoS1926/26"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16543",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional lyrics of The First Noel, recorded by Annie Lennox: 'Was to certain poor ___'.",
+    "answers": [
+      "shepherds",
+      "travellers",
+      "farmers",
+      "fishermen"
+    ],
+    "correctAnswer": "shepherds",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "The First Noel",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://hymnary.org/hymn/H1955/156"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16544",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional lyrics of The Holly and the Ivy, recorded by Annie Lennox: 'The holly bears the ___'.",
+    "answers": [
+      "fruit",
+      "crown",
+      "leaf",
+      "flower"
+    ],
+    "correctAnswer": "crown",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "The Holly and the Ivy",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://hymnary.org/text/the_holly_and_the_ivy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16545",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional lyrics of O Little Town of Bethlehem, recorded by Annie Lennox: 'The silent ___ go by'.",
+    "answers": [
+      "clouds",
+      "years",
+      "stars",
+      "winds"
+    ],
+    "correctAnswer": "stars",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "O Little Town of Bethlehem",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://hymnary.org/text/o_little_town_of_bethlehem"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16546",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional English lyrics of Silent Night, recorded by Annie Lennox: 'Round yon virgin mother and ___'.",
+    "answers": [
+      "son",
+      "king",
+      "lord",
+      "child"
+    ],
+    "correctAnswer": "child",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Silent Night",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://www.hymnary.org/hymn/CHCS1898/305"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16547",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Complete the traditional Coventry Carol, recorded as Lullay Lullay by Annie Lennox: 'Thou little tiny ___'.",
+    "answers": [
+      "child",
+      "star",
+      "king",
+      "lamb"
+    ],
+    "correctAnswer": "child",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Missing lyrics",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Coventry Carol",
+      "Public domain lyrics",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
+      "Source: https://www.hymnary.org/text/lullay_thou_little_tiny_child"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16548",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Who wrote the words of See Amid the Winter's Snow, recorded by Annie Lennox?",
+    "answers": [
+      "Charles Wesley",
+      "Edward Caswall",
+      "Isaac Watts",
+      "John Newton"
+    ],
+    "correctAnswer": "Edward Caswall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Songwriters",
+      "christmas",
+      "A Christmas Cornucopia",
+      "See Amid the Winter's Snow",
+      "Source: https://hymnary.org/text/see_amid_the_winters_snow"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16549",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Who wrote the words of O Little Town of Bethlehem, recorded by Annie Lennox?",
+    "answers": [
+      "John Mason Neale",
+      "Edward Caswall",
+      "Phillips Brooks",
+      "Christina Rossetti"
+    ],
+    "correctAnswer": "Phillips Brooks",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Songwriters",
+      "christmas",
+      "A Christmas Cornucopia",
+      "O Little Town of Bethlehem",
+      "Source: https://hymnary.org/text/o_little_town_of_bethlehem"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16550",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which film studios hosted the orchestral recording sessions for A Christmas Cornucopia?",
+    "answers": [
+      "Shepperton Studios",
+      "Elstree Studios",
+      "Ealing Studios",
+      "Pinewood Studios"
+    ],
+    "correctAnswer": "Pinewood Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Recording credits",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16551",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "How many musicians were in the orchestra used for A Christmas Cornucopia?",
+    "answers": [
+      "30",
+      "12",
+      "50",
+      "80"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Recording credits",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16552",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which organisation receives proceeds from Annie Lennox's original Christmas song Universal Child?",
+    "answers": [
+      "The Prince's Trust",
+      "The Annie Lennox Foundation",
+      "Comic Relief",
+      "Save the Children"
+    ],
+    "correctAnswer": "The Annie Lennox Foundation",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Charity",
+      "christmas",
+      "A Christmas Cornucopia",
+      "charity",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16553",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which museum in London hosted The House of Annie Lennox exhibition in 2011?",
+    "answers": [
+      "National Portrait Gallery",
+      "Tate Modern",
+      "Victoria and Albert Museum",
+      "British Museum"
+    ],
+    "correctAnswer": "Victoria and Albert Museum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2011",
+      "Exhibitions",
+      "Source: https://www.annielennox.com/the-house-of-annie-lennox-exhibition-at-the-va-museum-london/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16554",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox solo album was released on Island and Decca after her departure from RCA?",
+    "answers": [
+      "Bare",
+      "Medusa",
+      "Songs of Mass Destruction",
+      "A Christmas Cornucopia"
+    ],
+    "correctAnswer": "A Christmas Cornucopia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "Record labels",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16555",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "What was the UK Singles Chart peak of Annie Lennox's Universal Child?",
+    "answers": [
+      "88",
+      "39",
+      "16",
+      "58"
+    ],
+    "correctAnswer": "88",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2010",
+      "UK charts",
+      "christmas",
+      "A Christmas Cornucopia",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16556",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "What was the title of Annie Lennox's companion video album to Diva?",
+    "answers": [
+      "Simply Diva",
+      "Totally Diva",
+      "Diva Live",
+      "Diva Unplugged"
+    ],
+    "correctAnswer": "Totally Diva",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1992",
+      "Video albums",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16557",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Who co-directed the video for No More 'I Love You's' with Annie Lennox?",
+    "answers": [
+      "Sophie Muller",
+      "Phil Griffin",
+      "Joe Dyer",
+      "Andy Morahan"
+    ],
+    "correctAnswer": "Joe Dyer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1995",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16558",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Who directed the video for Shining Light by Annie Lennox?",
+    "answers": [
+      "Joe Dyer",
+      "Sophie Muller",
+      "Ed Lachman",
+      "Phil Griffin"
+    ],
+    "correctAnswer": "Phil Griffin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2009",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16559",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which director made the music video for Annie Lennox and David Gray's Full Steam?",
+    "answers": [
+      "Andy Morahan",
+      "David Fincher",
+      "Michel Gondry",
+      "Anton Corbijn"
+    ],
+    "correctAnswer": "Andy Morahan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2009",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16560",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which award category brought Annie Lennox a BRIT nomination in 2004?",
+    "answers": [
+      "British Breakthrough Act",
+      "British Female Solo Artist",
+      "British Single of the Year",
+      "British Video of the Year"
+    ],
+    "correctAnswer": "British Female Solo Artist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2004",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16561",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox single earned a 1993 Ivor Novello nomination for International Hit of the Year?",
+    "answers": [
+      "Precious",
+      "Cold",
+      "Why",
+      "Little Bird"
+    ],
+    "correctAnswer": "Why",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1993",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16562",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which award category at the British LGBT Awards recognised Annie Lennox with nominations in both 2017 and 2018?",
+    "answers": [
+      "Best Music Artist",
+      "Broadcaster of the Year",
+      "Lifetime Achievement",
+      "Celebrity Ally"
+    ],
+    "correctAnswer": "Celebrity Ally",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2017–2018",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
   }
