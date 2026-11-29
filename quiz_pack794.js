@@ -1221,7 +1221,7 @@ const questions = [
       "Pop rock",
       "2019",
       "Tours",
-      "Source: https://news.sky.com/story/shakespears-sister-confirm-reunion-26-years-after-fall-out-with-new-music-and-a-uk-tour-11710488"
+      "Source: https://www.officialcharts.com/chart-news/shakespears-sister-announce-first-music-and-live-shows-in-26-years-with-new-single-all-the-queens-horses-and-ride-again-tour__26249/"
     ],
     "dailyEligible": true
   },
@@ -1245,7 +1245,7 @@ const questions = [
       "Pop rock",
       "2019",
       "Tours",
-      "Source: https://news.sky.com/story/shakespears-sister-confirm-reunion-26-years-after-fall-out-with-new-music-and-a-uk-tour-11710488"
+      "Source: https://www.officialcharts.com/chart-news/shakespears-sister-announce-first-music-and-live-shows-in-26-years-with-new-single-all-the-queens-horses-and-ride-again-tour__26249/"
     ],
     "dailyEligible": true
   },
@@ -1365,7 +1365,7 @@ const questions = [
       "Pop rock",
       "2019",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/25568/shakespears-sister/"
+      "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
     ],
     "dailyEligible": true
   },
@@ -1413,7 +1413,7 @@ const questions = [
       "Pop rock",
       "2026",
       "Reissues",
-      "Source: https://shakespearssister.bandcamp.com/album/stay"
+      "Source: https://store.londonrecords.co.uk/product/stay-lp-vinyl"
     ],
     "dailyEligible": true
   },
@@ -1437,7 +1437,7 @@ const questions = [
       "Pop rock",
       "2026",
       "Remixes",
-      "Source: https://shakespearssister.bandcamp.com/album/stay"
+      "Source: https://store.londonrecords.co.uk/product/stay-lp-vinyl"
     ],
     "dailyEligible": true
   },
@@ -1778,7 +1778,7 @@ const questions = [
       "Pop rock",
       "1989",
       "Album tracks",
-      "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+      "Source: https://shakespearssister.bandcamp.com/album/sacred-heart"
     ],
     "dailyEligible": true
   },
@@ -2504,6 +2504,406 @@ const questions = [
       "1992",
       "TV crossover",
       "Source: https://www.officialcharts.com/chart-news/shakespears-sister-s-stay-turns-20-official-charts-flashback__4380/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16044",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "What was the B-side of Shakespears Sister's original UK 7-inch single 'Run Silent'?",
+    "answers": [
+      "Mr Wrong",
+      "Red Rocket",
+      "Electric Moon",
+      "Primitive Love"
+    ],
+    "correctAnswer": "Mr Wrong",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1989",
+      "B-sides",
+      "Source: https://www.45cat.com/label/ffrr"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16045",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which producer and DJ created the Revolution Remix of Shakespears Sister's 'Run Silent'?",
+    "answers": [
+      "Paul Oakenfold",
+      "William Orbit",
+      "Andrew Weatherall",
+      "Fatboy Slim"
+    ],
+    "correctAnswer": "William Orbit",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1989",
+      "Remixes",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=20802"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16046",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which guitarist played the guitar solo on Shakespears Sister's 'You're History'?",
+    "answers": [
+      "Mick Cozzi",
+      "Steve Stevens",
+      "Stevie Salas",
+      "Billy Duffy"
+    ],
+    "correctAnswer": "Stevie Salas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1989",
+      "Session musicians",
+      "Source: https://www.groovespin.com/album/shakespears-sister-sacred-heart-56977"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16047",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which band originally recorded 'Hot Love', covered live on Shakespears Sister's 'My 16th Apology' CD single?",
+    "answers": [
+      "Slade",
+      "Sweet",
+      "Roxy Music",
+      "T. Rex"
+    ],
+    "correctAnswer": "T. Rex",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1993",
+      "Cover versions",
+      "Source: https://eil.com/shop/artistList.asp?artistname=shakespear%27s-sister"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16048",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which Shakespears Sister track appeared in a Black Widow Mix on the 2022 expanded release?",
+    "answers": [
+      "Black Sky",
+      "Catwoman",
+      "Stay",
+      "Dirty Mind"
+    ],
+    "correctAnswer": "Black Sky",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2022",
+      "Remixes",
+      "Source: https://shakespearssister.bandcamp.com/album/black-sky-remastered-expanded"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16049",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which Shakespears Sister single was reissued on red vinyl for Record Store Day 2020 with remixes by Catz N Dogz and Brothers In Rhythm?",
+    "answers": [
+      "Stay",
+      "You're History",
+      "I Don't Care",
+      "Run Silent"
+    ],
+    "correctAnswer": "You're History",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2020",
+      "Reissues",
+      "Source: https://shakespearssister.bandcamp.com/album/sacred-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16050",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "At which desert location did Shakespears Sister write the new material for the Ride Again EP?",
+    "answers": [
+      "Palm Springs",
+      "Death Valley",
+      "Joshua Tree",
+      "Las Vegas"
+    ],
+    "correctAnswer": "Joshua Tree",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2019",
+      "Recording history",
+      "Source: https://hmv.com/store/music/vinyl/ride-again"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16051",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which track was included on Singles Party as the other new recording alongside 'All the Queen’s Horses'?",
+    "answers": [
+      "Dangerous Game",
+      "Time to Say Goodbye",
+      "Mr Wrong",
+      "C U Next Tuesday"
+    ],
+    "correctAnswer": "C U Next Tuesday",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2019",
+      "Album tracks",
+      "Source: https://superdeluxeedition.com/news/shakespears-sister-singles-party/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16052",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "In which city did Shakespears Sister begin their 2019 Ride Again UK tour?",
+    "answers": [
+      "Nottingham",
+      "Oxford",
+      "Liverpool",
+      "Brighton"
+    ],
+    "correctAnswer": "Nottingham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2019",
+      "Tours",
+      "Source: https://www.officialcharts.com/chart-news/shakespears-sister-announce-first-music-and-live-shows-in-26-years-with-new-single-all-the-queens-horses-and-ride-again-tour__26249/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16053",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which city's Dome Concert Hall hosted the final date of the 2019 Ride Again tour?",
+    "answers": [
+      "Bath",
+      "Brighton",
+      "Southend",
+      "Birmingham"
+    ],
+    "correctAnswer": "Brighton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2019",
+      "Tours",
+      "Source: https://www.officialcharts.com/chart-news/shakespears-sister-announce-first-music-and-live-shows-in-26-years-with-new-single-all-the-queens-horses-and-ride-again-tour__26249/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16054",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which BBC television chat show featured the reunited Shakespears Sister in May 2019?",
+    "answers": [
+      "The Jonathan Ross Show",
+      "Later... with Jools Holland",
+      "The Graham Norton Show",
+      "The One Show"
+    ],
+    "correctAnswer": "The Graham Norton Show",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2019",
+      "TV crossover",
+      "Source: https://www.officialcharts.com/chart-news/shakespears-sister-announce-first-music-and-live-shows-in-26-years-with-new-single-all-the-queens-horses-and-ride-again-tour__26249/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16055",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which 2005 compilation collected Shakespears Sister B-sides and rarities?",
+    "answers": [
+      "Singles Party",
+      "Our History",
+      "Remixes",
+      "Long Live the Queens!"
+    ],
+    "correctAnswer": "Long Live the Queens!",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2005",
+      "Compilations",
+      "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16056",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which BRIT Award were Shakespears Sister nominated for in 1993 as a group, rather than for an individual recording?",
+    "answers": [
+      "British Group",
+      "British Breakthrough Act",
+      "International Group",
+      "British Producer"
+    ],
+    "correctAnswer": "British Group",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1993",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16057",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which Shakespears Sister single received the 1992 MTV Europe International Viewer's Choice nomination?",
+    "answers": [
+      "You're History",
+      "Stay",
+      "I Don't Care",
+      "Run Silent"
+    ],
+    "correctAnswer": "Stay",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1992",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16058",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "In which category was the Shakespears Sister campaign by London Records shortlisted at the 2020 Music Week Awards?",
+    "answers": [
+      "Artist Marketing Campaign",
+      "Independent Record Company",
+      "Catalogue Marketing Campaign",
+      "A&R Award"
+    ],
+    "correctAnswer": "Catalogue Marketing Campaign",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "2020",
+      "Awards",
+      "Source: https://www.musicweek.com/media/read/music-week-awards-2020-finalists-revealed/078842"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16059",
+    "category": "Music",
+    "topic": "Shakespears Sister",
+    "question": "Which single from Hormonally Yours reached No. 9 in Switzerland?",
+    "answers": [
+      "Stay",
+      "I Don't Care",
+      "My 16th Apology",
+      "Hello (Turn Your Radio On)"
+    ],
+    "correctAnswer": "Hello (Turn Your Radio On)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Shakespears Sister",
+      "Artist: Shakespears Sister",
+      "British music",
+      "Pop rock",
+      "1992",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
     ],
     "dailyEligible": true
   }
