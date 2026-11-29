@@ -5691,6 +5691,469 @@
         "Source: https://abbasite.com/articles/abba-celebrate-25-million-copies-of-voyage-worldwide/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What peak did People Need Love achieve on Sweden's radio chart Tio i topp in 1972?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "17"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "Sweden",
+        "Charts",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which US trade magazine's chart listed People Need Love at No. 114 in 1972?",
+      "answers": [
+        "Billboard",
+        "Cash Box",
+        "Record Mirror",
+        "Music Week"
+      ],
+      "correctAnswer": "Cash Box",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "USA",
+        "Charts",
+        "1972",
+        "Source: https://abbasite.com/articles/people-need-love-the-first-abba-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish actor originally performed the song that ABBA adapted into I Am Just a Girl?",
+      "answers": [
+        "Max von Sydow",
+        "Erland Josephson",
+        "Jarl Kulle",
+        "Gösta Ekman"
+      ],
+      "correctAnswer": "Jarl Kulle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Recording",
+        "1972",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which writer's book Out of His Head inspired Michael B. Tretow's recording experiments on Ring Ring?",
+      "answers": [
+        "Simon Frith",
+        "Ian MacDonald",
+        "Nick Kent",
+        "Richard Williams"
+      ],
+      "correctAnswer": "Richard Williams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Recording",
+        "1973",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the title of the Japan-only Björn and Benny single whose B-side was subsequently reworked for ABBA's Ring Ring album as Rock'n Roll Band?",
+      "answers": [
+        "Love Has Its Ways",
+        "Santa Rosa",
+        "People Need Love",
+        "Merry-Go-Round"
+      ],
+      "correctAnswer": "Love Has Its Ways",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "B-sides",
+        "Japan",
+        "1972",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song was the first track written and recorded for ABBA's second studio album?",
+      "answers": [
+        "Honey, Honey",
+        "Dance (While the Music Still Goes On)",
+        "Waterloo",
+        "King Kong Song"
+      ],
+      "correctAnswer": "Dance (While the Music Still Goes On)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Recording",
+        "1973",
+        "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA member took the lead vocal on Gonna Sing You My Lovesong?",
+      "answers": [
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Anni-Frid Lyngstad",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Anni-Frid Lyngstad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Vocals",
+        "1973",
+        "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "At which Stockholm recording studio was the original Waterloo single recorded?",
+      "answers": [
+        "Glen Studio",
+        "Polar Studios",
+        "Marcus Music Studio",
+        "Metronome Studio"
+      ],
+      "correctAnswer": "Metronome Studio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Recording",
+        "1973",
+        "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Where was Stig Anderson holidaying when he wrote the lyrics to Hasta Mañana?",
+      "answers": [
+        "Canary Islands",
+        "Balearic Islands",
+        "Madeira",
+        "Greek islands"
+      ],
+      "correctAnswer": "Canary Islands",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Hasta Mañana",
+        "Songwriting",
+        "1973",
+        "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who designed ABBA's costumes for their winning Eurovision performance in Brighton?",
+      "answers": [
+        "Owe Sandström",
+        "Inger Svenneke",
+        "Lars Wigenius",
+        "Rune Söderqvist"
+      ],
+      "correctAnswer": "Inger Svenneke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Eurovision",
+        "Costumes",
+        "1974",
+        "eurovision",
+        "Source: https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which record label released People Need Love in West Germany?",
+      "answers": [
+        "Atlantic",
+        "Epic",
+        "Polydor",
+        "RCA"
+      ],
+      "correctAnswer": "Polydor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "Germany",
+        "Record labels",
+        "1972",
+        "Source: https://abbasite.com/articles/abba-in-germany/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which West German television programme featured ABBA's first appearance outside the Nordic countries in early 1973?",
+      "answers": [
+        "Show Express",
+        "Musikladen",
+        "ZDF-Hitparade",
+        "Disco"
+      ],
+      "correctAnswer": "Disco",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "People Need Love",
+        "Germany",
+        "Television",
+        "1973",
+        "Source: https://abbasite.com/articles/abba-in-germany/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which German music magazine helped Frida reunite with her father Alfred Haase in 1977?",
+      "answers": [
+        "Bravo",
+        "Pop Rocky",
+        "Musikexpress",
+        "Sounds"
+      ],
+      "correctAnswer": "Bravo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Frida",
+        "Biography",
+        "Germany",
+        "1977",
+        "Source: https://abbasite.com/articles/abba-in-germany/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who directed the ABBA Voyage concert production?",
+      "answers": [
+        "Lasse Hallström",
+        "Baillie Walsh",
+        "Johan Renck",
+        "David Mallet"
+      ],
+      "correctAnswer": "Baillie Walsh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Voyage",
+        "Concert",
+        "Production",
+        "2022",
+        "Source: https://www.ilm.com/vfx/abba-voyage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who choreographed ABBA Voyage?",
+      "answers": [
+        "Matthew Bourne",
+        "Arlene Phillips",
+        "Wayne McGregor",
+        "Gillian Lynne"
+      ],
+      "correctAnswer": "Wayne McGregor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Voyage",
+        "Concert",
+        "Production",
+        "2022",
+        "Source: https://www.ilm.com/vfx/abba-voyage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two producers are credited for the ABBA Voyage concert?",
+      "answers": [
+        "Judy Craymer and Catherine Johnson",
+        "Johan Renck and Martin Lowe",
+        "Ben Morris and Josh Barwick",
+        "Svana Gisla and Ludvig Andersson"
+      ],
+      "correctAnswer": "Svana Gisla and Ludvig Andersson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Voyage",
+        "Concert",
+        "Production",
+        "2022",
+        "Source: https://www.ilm.com/vfx/abba-voyage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Who was the musical director of the original ABBA Voyage concert production?",
+      "answers": [
+        "Martin Lowe",
+        "Anders Eljas",
+        "Göran Arnberg",
+        "Rutger Gunnarsson"
+      ],
+      "correctAnswer": "Martin Lowe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Voyage",
+        "Concert",
+        "Production",
+        "2022",
+        "Source: https://auditoria.systems/project/abba-voyage/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which costume designer created outfits for the digital performers in ABBA Voyage?",
+      "answers": [
+        "Inger Svenneke",
+        "B Åkerlund",
+        "Owe Sandström",
+        "Vivienne Westwood"
+      ],
+      "correctAnswer": "B Åkerlund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Voyage",
+        "Concert",
+        "Costumes",
+        "2022",
+        "Source: https://www.sohohouse.com/house-notes/issue-006/film-and-entertainment/abba-voyage"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -5928,6 +6391,11 @@
       "date": "2026-11-29",
       "added": 14,
       "scope": "All fourteen facts directly checked against the official People Need Love, Ring Ring, third album, Arrival and Voyage articles; corrected Ring Ring source URL and refined two questions. Targeted fact screening against 81,965 connected snapshot questions by relevant question and answer terms, with 283 matches inspected (including 24 non-ABBA-topic records); manually checked against the live ABBA pack and previous staged ABBA questions. No duplicates identified for the fourteen facts. Exact wording comparison of 228 staged questions against 1,427 questions across all 15 other artist staging files and 802 question strings from five newer live packs plus unconnected Pack 833 returned no matches before two minor wording refinements. Prior 214 exact wording snapshot check is retained. Whole-bank exact comparison of the latest fourteen and comprehensive semantic review of all earlier additions remain outstanding. No deployment or completion claim."
+    },
+    "recordingAndVoyageCreditsRecheck": {
+      "date": "2026-11-29",
+      "added": 18,
+      "scope": "Direct official ABBA article verification of early recordings, early singles charts, Waterloo recording and costume history, German release and television history; ILM, production supplier and interview credits for Voyage. Re-read latest fourteen claims against the official articles, including direct confirmation of the No. 17 Swedish combined chart peak and the separate No. 3 Tio i topp peak. Recovered actual 81,965-question snapshot and reviewed artist/title matches across subjects (199 non-ABBA-topic title matches, most unrelated) and targeted credit/name matches. Compared with live Pack 821 and previous staged supplement. No identified equivalent fact in those matches; added questions need final all-stage and newer-pack check. Two historical German award claims remain unsubstantiated after targeted search; do not add them. No completion or deployment."
     }
   }
 }
