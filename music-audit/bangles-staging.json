@@ -3624,6 +3624,34 @@
         "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bangles",
+      "question": "Complete the original words of The Star-Spangled Banner, performed by The Bangles at Dodger Stadium in 2009: 'O say can you see, by the dawn's early ___'.",
+      "answers": [
+        "light",
+        "glow",
+        "sun",
+        "ray"
+      ],
+      "correctAnswer": "light",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "The Bangles",
+        "Artist: The Bangles",
+        "American music",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "sport",
+        "National anthem",
+        "2009",
+        "Source: https://www.setlist.fm/stats/songs/the-bangles-bd6b522.html?songid=bfea57e",
+        "Source: https://amhistory.si.edu/StarSpangledbanner/the-lyrics.aspx",
+        "Source: https://www.concertarchives.org/bands/the-bangles?year=2009"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3729,7 +3757,12 @@
     "internal": "148 unique IDs and normalized prompts, four distinct options, correct answer and artist tag",
     "originalIndex": "11 distinct original IDs, including one proposed duplicate retirement; checked seven artist index CSVs; 157 shared with Susanna Hoffs alias",
     "bankWide": "Fresh Node archive load: 804 pack files, 81,965 questions, zero load failures; zero normalized wording hash matches or reserved ID overlaps; 957 newer master and held questions directly checked for IDs and normalized text, zero overlaps. Fact review of legacy Bangles references: retain 10, hold retirement of music_0218 and clarify Eternal Flame versions music_0434 and music_7442. Recheck master head and all other staged IDs before connection.",
-    "research": "Reviewed five original studio albums, early EP, original singles and later releases, UK chart history, awards and nominations, touring history, studio personnel and 2025 releases. Corrected She Rocks award title to official Icon Award. No confirmed 2026 group releases in reviewed sources; solo careers separate."
+    "research": "Reviewed five original studio albums, early EP, original singles and later releases, UK chart history, awards and nominations, touring history, studio personnel and 2025 releases. Corrected She Rocks award title to official Icon Award. No confirmed 2026 group releases in reviewed sources; solo careers separate.",
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 1,
+      "scope": "Original 1814 Francis Scott Key text confirmed by Smithsonian. Setlist.fm lists performance on June 8 2009 at Dodger Stadium; Concert Archives lists same event, but independent primary performance evidence not yet obtained. Hold this prompt for primary source confirmation before deployment. Searched 851 JS/JSON/CSV/TS files in uploaded master ZIP, five newer master packs and all 18 artist staging/verification/handover JSONs for title and common first-verse fragments; zero matches. Permanent ID and final fact-level duplicate check pending. Do not repeat this lyric fragment for other performers."
+    }
   },
   "outstanding": [
     "Pictures: permission and actual asset verification/upload still outstanding. Missing lyrics: only use if cleared. Recheck current master and staged ID collisions before deployment."
