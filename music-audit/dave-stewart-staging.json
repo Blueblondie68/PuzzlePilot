@@ -1887,10 +1887,583 @@
         "Source: https://whotolove.com/team-1"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "In which English city was musician Dave Stewart of Eurythmics born?",
+      "answers": [
+        "Sunderland",
+        "Newcastle upon Tyne",
+        "Durham",
+        "Carlisle"
+      ],
+      "correctAnswer": "Sunderland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Biography",
+        "Source: https://www.allmusic.com/artist/dave-stewart-mn0000575695/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which early folk-rock band did Dave Stewart join before The Tourists?",
+      "answers": [
+        "Lindisfarne",
+        "Steeleye Span",
+        "Fairport Convention",
+        "Longdancer"
+      ],
+      "correctAnswer": "Longdancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Early career",
+        "Source: https://virginradio.co.uk/music/71985/eurythmics-dave-stewart-on-his-start-in-music-meeting-annie-lennox-and-supporting-elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which record company signed Dave Stewart's early band Longdancer?",
+      "answers": [
+        "Harvest Records",
+        "Charisma Records",
+        "Rocket Records",
+        "Island Records"
+      ],
+      "correctAnswer": "Rocket Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Early career",
+        "Source: https://virginradio.co.uk/music/71985/eurythmics-dave-stewart-on-his-start-in-music-meeting-annie-lennox-and-supporting-elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who wrote the foreword to Dave Stewart's 2016 memoir?",
+      "answers": [
+        "Bob Dylan",
+        "Mick Jagger",
+        "Tom Petty",
+        "Elton John"
+      ],
+      "correctAnswer": "Mick Jagger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Books",
+        "2016",
+        "Source: https://www.penguinrandomhouse.com/books/319078/sweet-dreams-are-made-of-this-by-dave-stewart-with-a-foreword-by-mick-jagger/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What is the subtitle of Dave Stewart's memoir Sweet Dreams Are Made of This?",
+      "answers": [
+        "A Life in Music",
+        "My Life in Rock",
+        "The Sound of a Generation",
+        "Songs and Stories"
+      ],
+      "correctAnswer": "A Life in Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Books",
+        "2016",
+        "Source: https://www.penguinrandomhouse.com/books/319078/sweet-dreams-are-made-of-this-by-dave-stewart-with-a-foreword-by-mick-jagger/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which country gave Lily Was Here by Dave Stewart and Candy Dulfer a No. 1 hit in 1989?",
+      "answers": [
+        "United Kingdom",
+        "Germany",
+        "United States",
+        "Netherlands"
+      ],
+      "correctAnswer": "Netherlands",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Charts",
+        "1989",
+        "Source: https://www.nporadio2.nl/nieuws/npo-radio-2/42c6949d-181d-4dfa-8e9e-42cb7316cbda/candy-dulfer-over-haar-nummer-een-hit-lily-was-here"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track accompanied Lily Was Here on its original UK CD single alongside a remix?",
+      "answers": [
+        "Cool Nights",
+        "New York Hustle",
+        "Lily Robs the Bank",
+        "Jute City"
+      ],
+      "correctAnswer": "Lily Robs the Bank",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "B-sides",
+        "1989",
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which BBC Scotland drama featured Dave Stewart's title music in 1991?",
+      "answers": [
+        "Takin' Over the Asylum",
+        "Jute City",
+        "Taggart",
+        "Hamish Macbeth"
+      ],
+      "correctAnswer": "Jute City",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Television music",
+        "1991",
+        "Source: https://eurythmics-ultimate.com/discography/jute-city-single-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track accompanied Heart of Stone on its 1994 UK CD single alongside Cool Nights?",
+      "answers": [
+        "Peace in Wartime",
+        "Tragedy Street",
+        "Kinky Sweetheart",
+        "Chelsea Lovers"
+      ],
+      "correctAnswer": "Peace in Wartime",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "B-sides",
+        "1994",
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track appeared alongside Blind Leading the Blind on the UK CD single of Dave Stewart's Jealousy?",
+      "answers": [
+        "Cool Nights",
+        "Peace in Wartime",
+        "Kinky Sweetheart",
+        "Tragedy Street"
+      ],
+      "correctAnswer": "Tragedy Street",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "B-sides",
+        "1995",
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which album track accompanied Dave Stewart's Secret on its 1995 UK CD single?",
+      "answers": [
+        "Chelsea Lovers",
+        "Damien Save Me",
+        "Kinky Sweetheart",
+        "Heart of Stone"
+      ],
+      "correctAnswer": "Kinky Sweetheart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "B-sides",
+        "1995",
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which solo single by Dave Stewart reached No. 89 in the UK in 1995?",
+      "answers": [
+        "Happy to Be Here",
+        "Secret",
+        "Jealousy",
+        "Heart of Stone"
+      ],
+      "correctAnswer": "Secret",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "UK charts",
+        "1995",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951105/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which sporting tournament used Dave Stewart's All Over the World as its official song in 1999?",
+      "answers": [
+        "Cricket World Cup",
+        "Rugby World Cup",
+        "UEFA European Championship",
+        "Wimbledon"
+      ],
+      "correctAnswer": "Cricket World Cup",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "sport",
+        "1999",
+        "Source: https://imworld.rediff.com/worldcup99/news/2503them.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which film title song did Dave Stewart co-write with Daryl Hall and Mick Jagger in 1986?",
+      "answers": [
+        "Absolute Beginners",
+        "Top Gun",
+        "Labyrinth",
+        "Ruthless People"
+      ],
+      "correctAnswer": "Ruthless People",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Film music",
+        "1986",
+        "Source: https://www.creem.com/archive/article/1986/12/02/are-mick-jagger-daryl-hall-and-dave-stewart-ruthless-people"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track accompanied Old Habits Die Hard on its original UK two-track CD single?",
+      "answers": [
+        "Tragedy Street",
+        "Jack the Lad",
+        "New York Hustle",
+        "Cool Nights"
+      ],
+      "correctAnswer": "New York Hustle",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "B-sides",
+        "2004",
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which two singers performed the Dave Stewart co-written Alfie soundtrack song Lonely Without You (This Christmas)?",
+      "answers": [
+        "Dave Stewart and Annie Lennox",
+        "Mick Jagger and Joss Stone",
+        "Mick Jagger and Sheryl Crow",
+        "Tom Petty and Stevie Nicks"
+      ],
+      "correctAnswer": "Mick Jagger and Joss Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "christmas",
+        "2004",
+        "Source: https://www.mickjagger.com/collections/alfie-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which charity campaign was the subject of Dave Stewart's 2010 single with Joss Stone?",
+      "answers": [
+        "Stand Up to Cancer",
+        "Comic Relief",
+        "Children in Need",
+        "Sport Relief"
+      ],
+      "correctAnswer": "Stand Up to Cancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "charity",
+        "2010",
+        "Source: https://eurythmics-ultimate.com/discography/dave-stewart-solo-singles-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which 1985 Feargal Sharkey hit was produced by Dave Stewart and written by Maria McKee?",
+      "answers": [
+        "You Little Thief",
+        "Never Never",
+        "Listen to Your Father",
+        "A Good Heart"
+      ],
+      "correctAnswer": "A Good Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Production",
+        "1985",
+        "Source: https://music.apple.com/us/song/1610606904"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which screenwriter shared lyric credits with Dave Stewart and Glen Ballard on Ghost the Musical?",
+      "answers": [
+        "John Logan",
+        "Alan Menken",
+        "Bruce Joel Rubin",
+        "Richard Curtis"
+      ],
+      "correctAnswer": "Bruce Joel Rubin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "musicals",
+        "2012",
+        "Source: https://www.ibdb.com/broadway-production/ghost-the-musical-490920"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which major British theatre awards nominated Ghost the Musical for Best New Musical?",
+      "answers": [
+        "Obie Awards",
+        "Olivier Awards",
+        "Tony Awards",
+        "Drama Desk Awards"
+      ],
+      "correctAnswer": "Olivier Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "musicals",
+        "Awards",
+        "Source: https://www.ghostthemusical.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which music-related venture did Dave Stewart launch with Dominic Joseph and Rich Britton in 2026?",
+      "answers": [
+        "RARE Entity",
+        "Anxious Records",
+        "Surfdog Records",
+        "The Hospital Club"
+      ],
+      "correctAnswer": "RARE Entity",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Business",
+        "2026",
+        "Source: https://www.prnewswire.co.uk/news-releases/dave-stewart-forms-rare-entity-to-create-breakthrough-ip-and-build-ventures-that-move-culture-into-new-territory-302656409.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many tracks appear on Dave Stewart's 2026 solo album The Way It Was Back Then?",
+      "answers": [
+        "8",
+        "12",
+        "14",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Albums",
+        "2026",
+        "Source: https://backstageaxxess.com/2026/10/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which director was attached to the film adaptation of Dave Stewart's Ebony McQueen project?",
+      "answers": [
+        "Stephen Daldry",
+        "Ken Loach",
+        "Shekhar Kapur",
+        "Danny Boyle"
+      ],
+      "correctAnswer": "Shekhar Kapur",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Film music",
+        "2026",
+        "Source: https://www.productionlist.com/production/ebony-mcqueen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which track was the second song on Dave Stewart's The Way It Was Back Then album?",
+      "answers": [
+        "Thin Ice",
+        "Your Wishes",
+        "Black Cat",
+        "Oh Jesse"
+      ],
+      "correctAnswer": "Your Wishes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Albums",
+        "2026",
+        "Source: https://backstageaxxess.com/2026/10/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
-    "status": "Planning only; cover rights and photo verification pending",
+    "status": "Two photo source leads with Commons licence statements verified; no binary upload or artwork clearance. Contextual picture questions only, no face-identification prompts.",
     "albumCoverCandidates": [
       "Greetings from the Gutter",
       "SlyFi",
@@ -1901,12 +2474,43 @@
       "Dave Does Dylan",
       "The Way It Was Back Then"
     ],
-    "photoCandidate": "https://commons.wikimedia.org/wiki/Category:Dave_Stewart_(musician)"
+    "photoCandidate": "https://commons.wikimedia.org/wiki/Category:David_A._Stewart",
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:David_A._Stewart_Rock_am_Ring_1987.jpg",
+        "license": "CC BY-SA 2.0 DE",
+        "caption": "Rock am Ring, Germany, 1987",
+        "question": "At which German festival was this 1987 Eurythmics performance photographed?",
+        "answers": [
+          "Rock am Ring",
+          "Wacken Open Air",
+          "Hurricane Festival",
+          "Melt Festival"
+        ],
+        "correctAnswer": "Rock am Ring",
+        "status": "Confirm attribution, inspect binary, and check related Eurythmics questions before deployment"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Dave_Stewart%E2%80%99s_Eurythmics_-_2024334_223631_2024-11-29_Night_of_the_Proms_-_Sven_-_1D_X_MK_II_-_0247_-_AK8I8612_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Sven Mandel",
+        "caption": "Night of the Proms, Mannheim, 29 November 2024",
+        "question": "Which concert series featured Dave Stewart's Eurythmics at Mannheim's SAP Arena in November 2024?",
+        "answers": [
+          "Night of the Proms",
+          "Live Aid",
+          "The Princes Trust Rock Gala",
+          "MTV Unplugged"
+        ],
+        "correctAnswer": "Night of the Proms",
+        "status": "Inspect binary and caption; final duplicate verification and attribution pending"
+      }
+    ]
   },
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "78 entries, distinct normalized stems and valid four-option sets in new addition; permanent IDs not assigned.",
+    "internal": "102 written questions staged; new additions have distinct options and correct answer present; permanent IDs pending.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -1914,10 +2518,16 @@
       "archive": "Loaded 81,965 records from 804 ZIP pack modules. Searched title, artist, collaboration and award keywords in question and correct-answer fields; inspected hits. Heart of Stone Cher question and No Doubt/Lady Saw question test different facts. Exact comparison of every new prompt against all archived normalized prompts not run; pending.",
       "other": "All new stems compared to normalized source text of five newer master and eleven numbered held packs; no exact substring matches. Additional artist staging JSONs and final fact-level checks pending.",
       "sources": "AllMusic credits; Proper Music tracklist; original label box set and release announcement; MusicBrainz release; official BRIT awards; Songwriters Hall of Fame; ICMP and artist interview. Distinguish original awards from shared Eurythmics honours. This pass does not establish exhaustive solo singles and production credits."
+    },
+    "thirdPass": {
+      "date": "2026-11-29",
+      "added": 24,
+      "archive": "Loaded 804 ZIP modules exporting 81,965 records. All 24 new normalized stems compared with zero exact matches. Relevant artist/title keywords and existing A Good Heart question inspected; tested different fact. Five newer and 11 numbered held pack source texts compared for exact normalized stems with no matches. Prior 78 questions and unnumbered held staging need full normalized and fact-level comparison.",
+      "research": "Reviewed 45cat UK CD single pairings, Ultimate Eurythmics singles catalogue, official chart week, publisher, Dutch public broadcaster, IBDB, official musical website and 2026 announcements. Ghost received production nominations, not a personal Tony score nomination. No notable UK solo No.2 near miss identified in main singles list. Further catalogue credits, direct award records and remaining single variants still require review."
     }
   },
   "outstanding": [
-    "Remaining: full solo singles/B-sides catalogue, other solo and soundtrack releases, broader production/songwriting and award-nomination coverage, live projects and pictures; verify chart near-misses where notable. Separate group audits for Spiritual Cowboys, Vegas, SuperHeavy and Platinum Weird if agreed.",
-    "Full archive exact and fact-level checks, latest staging review, permanent IDs, picture rights and integration; ongoing artist."
+    "Written audit still open: check remaining solo singles (charity/promotional and soundtrack variants), production credits and award nominations; independently check earlier entries; decide separate group coverage.",
+    "Final archive and current branch duplicate checks, permanent IDs, actual picture assets/rights and deployment. Ongoing artist."
   ]
 }
