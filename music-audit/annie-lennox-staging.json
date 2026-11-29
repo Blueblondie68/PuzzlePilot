@@ -3425,6 +3425,259 @@
         "Source: https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which James Bond film previously used the headdress worn by Annie Lennox on the Diva album cover?",
+      "answers": [
+        "Octopussy",
+        "A View to a Kill",
+        "The Living Daylights",
+        "Licence to Kill"
+      ],
+      "correctAnswer": "Octopussy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/Diva_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which song appears as a bonus track on the original CD edition of Diva but not the original vinyl album?",
+      "answers": [
+        "Primitive",
+        "Keep Young and Beautiful",
+        "Cold",
+        "The Gift"
+      ],
+      "correctAnswer": "Keep Young and Beautiful",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1992",
+        "Album variants",
+        "Source: https://en.wikipedia.org/wiki/Diva_(Annie_Lennox_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which song received T's Mix and Dan's Monster Club Mix on a 1995 Annie Lennox CD single?",
+      "answers": [
+        "Waiting in Vain",
+        "Something So Right",
+        "Train in Vain",
+        "Why"
+      ],
+      "correctAnswer": "Train in Vain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Remixes",
+        "Source: https://annie-lennox.com/waiting2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Medusa single had a CD edition containing live versions of 'Who's That Girl', 'Sweet Dreams' and 'I Love You Like a Ball and Chain'?",
+      "answers": [
+        "Waiting in Vain",
+        "A Whiter Shade of Pale",
+        "No More 'I Love You's'",
+        "Something So Right"
+      ],
+      "correctAnswer": "Something So Right",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "1995",
+        "Single variants",
+        "Source: https://annie-lennox.com/something2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which track from Bare closes the original eleven-track album?",
+      "answers": [
+        "Oh God (Prayer)",
+        "Twisted",
+        "Wonderful",
+        "Erased"
+      ],
+      "correctAnswer": "Oh God (Prayer)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2003",
+        "Album tracks",
+        "Source: https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which drummer appears in the credits for Songs of Mass Destruction?",
+      "answers": [
+        "Clem Burke",
+        "Blair Sinta",
+        "Peter-John Vettese",
+        "Chris Sharrock"
+      ],
+      "correctAnswer": "Blair Sinta",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Session musicians",
+        "Source: https://www.qobuz.com/ca-en/album/songs-of-mass-destruction-annie-lennox/0886446796079"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which South African organisation received proceeds from Annie Lennox's 'Sing'?",
+      "answers": [
+        "Crisis",
+        "War Child",
+        "Treatment Action Campaign",
+        "Amnesty International"
+      ],
+      "correctAnswer": "Treatment Action Campaign",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2007",
+        "Charity",
+        "charity",
+        "Source: https://www.qobuz.com/nz-en/album/songs-of-mass-destruction-annie-lennox/0886446796079"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which traditional carol was the second digital single from A Christmas Cornucopia?",
+      "answers": [
+        "Silent Night",
+        "The First Nowell",
+        "O Holy Night",
+        "God Rest Ye Merry Gentlemen"
+      ],
+      "correctAnswer": "God Rest Ye Merry Gentlemen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2010",
+        "Singles",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/A_Christmas_Cornucopia"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Who worked as producer with Annie Lennox on Nostalgia?",
+      "answers": [
+        "Mike Stevens",
+        "Stephen Lipson",
+        "Glen Ballard",
+        "Dave Stewart"
+      ],
+      "correctAnswer": "Mike Stevens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2014",
+        "Production",
+        "Source: https://www.allmusic.com/album/mw0002738886"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Annie Lennox",
+      "question": "Which Ralph McTell song was re-recorded with the Crisis Choir and Annie Lennox to raise money for people experiencing homelessness?",
+      "answers": [
+        "From Clare to Here",
+        "Streets of London",
+        "The Ferryman",
+        "Brighton Belle"
+      ],
+      "correctAnswer": "Streets of London",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Annie Lennox",
+        "Artist: Annie Lennox",
+        "British music",
+        "Scottish music",
+        "Pop",
+        "2017",
+        "Charity",
+        "charity",
+        "Source: https://www.annielennox.com/new-track-streets-london-now/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3538,7 +3791,7 @@
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
     "internal": "89 distinct prompts, four distinct options and one correct answer; source links attached",
     "bankWide": "Not checked against entire current bank or all staged facts",
-    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks."
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification."
   },
   "outstanding": [
     "Verify remaining original draft facts, album credits and single variants; current and archive duplicate check; pictures/rights; permitted lyrics; deployment."
