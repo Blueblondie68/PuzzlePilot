@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — expanded written audit, not connected or deployed",
+  "status": "HELD — 208 written questions staged; integration pending",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5045,6 +5045,236 @@
         "Source: https://www.electricscotland.com/culture/features/singasang/tarwathie.htm"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Eurythmics' Love Is a Stranger in 1983?",
+      "answers": [
+        "3",
+        "6",
+        "10",
+        "14"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1983",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Eurythmics and Aretha Franklin's Sisters Are Doin' It for Themselves?",
+      "answers": [
+        "2",
+        "5",
+        "9",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Eurythmics' Beethoven (I Love to Listen To)?",
+      "answers": [
+        "12",
+        "25",
+        "41",
+        "52"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1987",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of the 1991 reissue of Eurythmics' Love Is a Stranger?",
+      "answers": [
+        "6",
+        "24",
+        "46",
+        "61"
+      ],
+      "correctAnswer": "46",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1991",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Singles Chart peak of Eurythmics' Sweet Dreams '91?",
+      "answers": [
+        "2",
+        "18",
+        "35",
+        "48"
+      ],
+      "correctAnswer": "48",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1991",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Albums Chart peak of Eurythmics' Touch Dance?",
+      "answers": [
+        "4",
+        "17",
+        "31",
+        "45"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1984",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the original UK Albums Chart peak of Eurythmics' 1984 (For the Love of Big Brother)?",
+      "answers": [
+        "3",
+        "12",
+        "23",
+        "37"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1984",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Albums Chart peak of Eurythmics' Revenge?",
+      "answers": [
+        "1",
+        "3",
+        "7",
+        "11"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1986",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Albums Chart peak of Eurythmics Live 1983–1989?",
+      "answers": [
+        "5",
+        "14",
+        "22",
+        "38"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1993",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the UK Albums Chart peak of Eurythmics' Ultimate Collection?",
+      "answers": [
+        "1",
+        "5",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5192,6 +5422,13 @@
       "date": "2026-11-29",
       "added": 1,
       "scope": "1990 VHS listing credits Farewell To Tawathie; historic lyric independently documented in Greig's 10 April 1908 collected version and Electric Scotland, attributed to George Scroggie (1850s). Prompt tests the historic text, not a modern arrangement or exact performance transcription. Searched 806 archived quiz pack/data/bank files, 18 audit staging/verification/handover files for title variants and 5 newer master packs for title/fragment; no matching title or fragment found in archive or newer packs, no title match in held files. Permanent ID and refreshed fact-level check pending. Do not reuse fragment for other singers."
+    },
+    "chartFollowUp": {
+      "date": "2026-11-29",
+      "added": 10,
+      "source": "Official Charts artist history, main UK singles and albums chart entries only, not physical or other specialist charts.",
+      "archive": "Executed 804 archived quiz pack modules, 81,965 exported records. All ten exact normalized stems checked: zero matches. Reviewed 17 archived questions mentioning Eurythmics or relevant titles, including TV cross-reference; legacy artist-identification questions test different facts. Cross-branch and semantic checks remain outstanding.",
+      "status": "Ten new unnumbered supplements staged; numbered pack unchanged; historic public-domain lyric preserved."
     }
   },
   "outstanding": [
