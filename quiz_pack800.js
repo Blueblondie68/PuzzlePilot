@@ -207,7 +207,8 @@ const questions = [
       "Pop",
       "1992",
       "Production",
-      "Source: https://musicchartsarchive.com/albums/annie-lennox/diva"
+      "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
   },
@@ -259,7 +260,7 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -390,7 +391,7 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -755,7 +756,7 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/annie-lennox-no-more-i-love-yous/"
+      "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -781,7 +782,8 @@ const questions = [
       "Pop",
       "1995",
       "near_miss_no_1",
-      "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950212/750140/",
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950219/750140/"
     ],
     "dailyEligible": true
   },
@@ -807,7 +809,8 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/annie-lennox-no-more-i-love-yous/"
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950212/750140/",
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950219/750140/"
     ],
     "dailyEligible": true
   },
@@ -2151,7 +2154,7 @@ const questions = [
     "id": "music_16406",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which Annie Lennox studio album received a commercial vinyl release in November 2026, according to Sony Music?",
+    "question": "Which Annie Lennox album was issued on white vinyl for the UK's National Album Day in October 2026?",
     "answers": [
       "Diva",
       "Nostalgia",
@@ -2169,7 +2172,8 @@ const questions = [
       "Pop",
       "2026",
       "Reissues",
-      "Source: https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp"
+      "Source: https://recordstore.co.uk/collections/new-on-store/products/bare-white-vinyl-lp-nad26",
+      "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
     ],
     "dailyEligible": true
   },
@@ -2870,6 +2874,7 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -2895,7 +2900,8 @@ const questions = [
       "Scottish music",
       "Pop",
       "Awards",
-      "Source: https://www.ram.ac.uk/profile/annie-lennox"
+      "Source: https://www.ram.ac.uk/profile/annie-lennox",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
   },
@@ -2921,6 +2927,7 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -3502,7 +3509,7 @@ const questions = [
     "id": "music_16458",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which colour was the first commercial vinyl edition of Bare released in 2026?",
+    "question": "Which colour was the vinyl edition of Bare issued for National Album Day 2026?",
     "answers": [
       "Red",
       "White",
@@ -3520,7 +3527,8 @@ const questions = [
       "Pop",
       "2026",
       "Reissues",
-      "Source: https://vinyl.sonymusic.com/products/annie-lennox-bare-d2c-exclusive-lp"
+      "Source: https://recordstoreday.com/UPC/199584619118",
+      "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
     ],
     "dailyEligible": true
   },
@@ -3965,6 +3973,7 @@ const questions = [
       "Pop",
       "2003",
       "Recording credits",
+      "Source: https://musicbrainz.org/release/5871fb1f-0238-4fa9-8a4a-ac0c1168b25a",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -4202,7 +4211,8 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
+      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox",
+      "Source: https://musicbrainz.org/release/8373d50f-65cf-41a6-bde5-e0df83c7d508"
     ],
     "dailyEligible": true
   },
@@ -4228,7 +4238,8 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/"
+      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox",
+      "Source: https://musicbrainz.org/release/8373d50f-65cf-41a6-bde5-e0df83c7d508"
     ],
     "dailyEligible": true
   },
@@ -4254,7 +4265,7 @@ const questions = [
       "Pop",
       "2014",
       "Songwriters",
-      "Source: https://www.annielennox.com/annie-lennox-confirms-release-new-album-nostalgia/"
+      "Source: https://www.bluenote.com/artist/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -4280,7 +4291,7 @@ const questions = [
       "Pop",
       "2014",
       "Album tracks",
-      "Source: https://www.annielennox.com/annie-lennox-confirms-release-new-album-nostalgia/"
+      "Source: https://www.bluenote.com/artist/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -4906,7 +4917,7 @@ const questions = [
       "Pop",
       "2009",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
+      "Source: https://annie-lennox.com/collection.htm"
     ],
     "dailyEligible": true
   },
@@ -4932,7 +4943,7 @@ const questions = [
       "Pop",
       "2009",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
+      "Source: https://annie-lennox.com/collection.htm"
     ],
     "dailyEligible": true
   },
@@ -4986,7 +4997,7 @@ const questions = [
       "2010",
       "Song meanings",
       "christmas",
-      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
+      "Source: https://www.looktothestars.org/news/5372-annie-lennox-releases-christmas-album-for-charity"
     ],
     "dailyEligible": true
   },
@@ -5151,7 +5162,7 @@ const questions = [
     "id": "music_16521",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which Jimmy Cliff album features his duet Love Comes with Annie Lennox?",
+    "question": "Which Jimmy Cliff album includes Love Comes, featuring Annie Lennox and Hawk Eye?",
     "answers": [
       "Rebirth",
       "Cliff Hanger",
@@ -5169,7 +5180,7 @@ const questions = [
       "Pop",
       "2002",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://www.jimmycliff.com/discography/"
     ],
     "dailyEligible": true
   },
@@ -5533,7 +5544,7 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
+      "Source: https://www.covermesongs.com/2020/09/in-the-spotlight-annie-lennox.html"
     ],
     "dailyEligible": true
   },
@@ -6110,7 +6121,7 @@ const questions = [
       "UK charts",
       "christmas",
       "A Christmas Cornucopia",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
   },
@@ -6118,7 +6129,7 @@ const questions = [
     "id": "music_16556",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "What was the title of Annie Lennox's companion video album to Diva?",
+    "question": "Under what title was Annie Lennox's Diva video album reissued with two additional videos in 1992?",
     "answers": [
       "Simply Diva",
       "Totally Diva",
@@ -6136,7 +6147,8 @@ const questions = [
       "Pop",
       "1992",
       "Video albums",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://en.wikipedia.org/wiki/Diva_(Annie_Lennox_album)",
+      "Source: https://www.classicpopmag.com/features/classic-album/annie-lennox-diva/"
     ],
     "dailyEligible": true
   },
@@ -6293,6 +6305,84 @@ const questions = [
       "2017–2018",
       "Awards",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16563",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox album won the Hungarian music industry's Best Foreign Album award in 1993?",
+    "answers": [
+      "Diva",
+      "Medusa",
+      "Bare",
+      "Nostalgia"
+    ],
+    "correctAnswer": "Diva",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "1993",
+      "Awards",
+      "Source: https://mail.fonogram.hu/nyertesek-1993"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16564",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which honorary degree did Annie Lennox receive through the Royal Academy of Music in 2017?",
+    "answers": [
+      "Honorary Doctorate of the University of Oxford",
+      "Honorary Doctorate of the University of London",
+      "Honorary Doctorate of the University of Cambridge",
+      "Honorary Doctorate of the University of Edinburgh"
+    ],
+    "correctAnswer": "Honorary Doctorate of the University of London",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2017",
+      "Honours",
+      "Source: https://www.ram.ac.uk/profile/annie-lennox"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_16565",
+    "category": "Music",
+    "topic": "Annie Lennox",
+    "question": "Which Annie Lennox album reached number nine on the US Billboard 200 in 2007?",
+    "answers": [
+      "Bare",
+      "Medusa",
+      "Songs of Mass Destruction",
+      "Diva"
+    ],
+    "correctAnswer": "Songs of Mass Destruction",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Annie Lennox",
+      "Artist: Annie Lennox",
+      "British music",
+      "Scottish music",
+      "Pop",
+      "2007",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
     ],
     "dailyEligible": true
   }
