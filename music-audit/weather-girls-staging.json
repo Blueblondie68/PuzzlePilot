@@ -2198,6 +2198,131 @@
         "Source: https://music.apple.com/us/artist/the-weather-girls/461231"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which song backed the original UK single of 'I'm Gonna Wash That Man Right Outa My Hair'?",
+      "answers": [
+        "Ladies Hot Line",
+        "Hope",
+        "Success",
+        "Hungry for Love"
+      ],
+      "correctAnswer": "Ladies Hot Line",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1983",
+        "B-sides",
+        "Source: https://umdmusic.com/default.asp?Lang=English&Umd=W50555"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Paul Jabara album originally included 'Ladies Hot Line', later added to the expanded Success album?",
+      "answers": [
+        "Keeping Time",
+        "Paul Jabara and Friends",
+        "Shut Out",
+        "The Third Album"
+      ],
+      "correctAnswer": "Paul Jabara and Friends",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1983",
+        "Collaborations",
+        "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single was released with a Choo-Choo Mix in 1988?",
+      "answers": [
+        "Land of the Believer",
+        "Opposite Directions",
+        "Love You Like a Train",
+        "Burn Me!"
+      ],
+      "correctAnswer": "Love You Like a Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1988",
+        "Remixes",
+        "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls album features covers of Creedence Clearwater Revival's 'Down on the Corner' and Neil Sedaka's 'Laughter in the Rain'?",
+      "answers": [
+        "Success",
+        "The Weather Girls",
+        "Think Big!",
+        "Big Girls Don't Cry"
+      ],
+      "correctAnswer": "Big Girls Don't Cry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1985",
+        "Album tracks",
+        "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls song was released in a Larger Than Life remix?",
+      "answers": [
+        "Success",
+        "Well-A-Wiggy",
+        "It's Raining Men",
+        "No One Can Love You More Than Me"
+      ],
+      "correctAnswer": "Success",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1984",
+        "Remixes",
+        "Source: https://theseconddisc.com/2023/04/12/its-raining-discs-soulmusic-promises-tons-o-fun-with-weather-girls-martha-wash-collection/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2360,7 +2485,7 @@
     "index": "All seven original index CSVs searched for Weather Girls, Two Tons, Martha Wash, Izora and Raining Men; only related Geri Halliwell item surfaced",
     "internal": "56 unique stems; 4 distinct options and one correct answer each",
     "bankWide": "Not yet verified against entire current live bank or all staged facts",
-    "research": "Official Charts, Grammy, official website, label reissues, AllMusic and MusicBrainz later albums, Apple Music 2026 catalogue reviewed. Some later release variants and album session credits still require confirmation."
+    "research": "Official Charts, Grammy, official website, label reissues, AllMusic and MusicBrainz later albums, Apple Music 2026 catalogue reviewed. Some later release variants and album session credits still require confirmation. Original Columbia-era alternate mixes and release variants reviewed using the 2023 expanded collection; later discography detail remains incomplete where sources are unavailable."
   },
   "outstanding": [
     "Complete remaining single variants and detailed later recording credits; actual archive and current ID checks; picture clearance and upload; permitted lyrics."
