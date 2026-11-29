@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "STAGED — expanded and corrected written questions; no live changes",
+  "status": "HELD — written audit expanded; not connected or deployed",
   "originalQuestions": [
     {
       "pack": 21,
@@ -35,29 +35,6 @@
     }
   ],
   "questions": [
-    {
-      "category": "Music",
-      "topic": "Shakespears Sister",
-      "question": "Who founded Shakespears Sister as a solo project?",
-      "answers": [
-        "Siobhan Fahey",
-        "Marcella Detroit",
-        "Annie Lennox",
-        "Alison Moyet"
-      ],
-      "correctAnswer": "Siobhan Fahey",
-      "difficulty": "Easy",
-      "tags": [
-        "Music",
-        "Shakespears Sister",
-        "Artist: Shakespears Sister",
-        "Pop rock",
-        "1988",
-        "Formation",
-        "Source: https://londonrecords.co.uk/artists/shakespears-sister/"
-      ],
-      "dailyEligible": true
-    },
     {
       "category": "Music",
       "topic": "Shakespears Sister",
@@ -2537,11 +2514,15 @@
   "checks": {
     "pack": "794 absent from all three branches",
     "index": "six unique legacy IDs across 21, 86, 92, 159",
-    "internal": "70 distinct stems; 4 distinct answers and one correct answer per stem",
-    "bankWide": "pending full live and staging cross-check including Bananarama and Eurythmics",
+    "internal": "103 distinct normalized prompts and IDs, four unique answers and correct answer present, artist and source tags",
+    "bankWide": "81,965 archive questions screened by normalized prompt hash (104 candidates, zero matches), max archive music ID music_14453. 1,487 more recent master and held records screened for exact prompts, zero matches, highest music ID music_15940. Removed inverse founder question because music_15765 already tests founding of the act; retain six original IDs. Final current-head and all staging checks required before deployment.",
     "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified."
   },
   "outstanding": [
-    "Remaining early and later single release variants and album track/production credits, additional awards and tour dates; verify current activity through November 2026; bank-wide fact-level duplicates and final IDs; image permissions, independent licensed Marcella Detroit photograph and duo photo, downloads; lyric items only with permission."
+    "Pictures and permission, actual asset upload; permitted missing lyrics; verify remaining later release variants and tour dates; current head check before deployment."
+  ],
+  "reservedIDs": [
+    "music_15941",
+    "music_16043"
   ]
 }
