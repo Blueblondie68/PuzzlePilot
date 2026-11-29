@@ -236,8 +236,7 @@
         "Pop",
         "1992",
         "Production",
-        "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+        "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
       ],
       "dailyEligible": true
     },
@@ -2106,14 +2105,14 @@
     {
       "category": "Music",
       "topic": "Annie Lennox",
-      "question": "Which Annie Lennox album was issued on white vinyl for the UK's National Album Day in October 2026?",
+      "question": "Which solo hit did Annie Lennox perform at the closing ceremony of the London 2012 Olympic Games?",
       "answers": [
-        "Diva",
-        "Nostalgia",
-        "Bare",
-        "Medusa"
+        "Why",
+        "Little Bird",
+        "Cold",
+        "Walking on Broken Glass"
       ],
-      "correctAnswer": "Bare",
+      "correctAnswer": "Little Bird",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2122,10 +2121,10 @@
         "British music",
         "Scottish music",
         "Pop",
-        "2026",
-        "Reissues",
-        "Source: https://recordstore.co.uk/collections/new-on-store/products/bare-white-vinyl-lp-nad26",
-        "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
+        "2012",
+        "Live performances",
+        "sport",
+        "Source: https://www.annielennox.com/annie-lennox-performs-at-the-2012-olympic-closing-ceremony/"
       ],
       "dailyEligible": true
     },
@@ -3428,7 +3427,7 @@
         "Pop",
         "2026",
         "Reissues",
-        "Source: https://recordstoreday.com/UPC/199584619118",
+        "Source: https://recordstore.co.uk/collections/gifts-30-under/products/bare-white-vinyl-lp-nad26",
         "Source: https://hmv.com/store/music/vinyl/bare-%28national-album-day-2026%29"
       ],
       "dailyEligible": true
@@ -3857,7 +3856,7 @@
         "Pop",
         "2003",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
+        "Source: https://www.qobuz.com/gb-en/album/bare-annie-lennox/0828765240529"
       ],
       "dailyEligible": true
     },
@@ -4338,7 +4337,7 @@
         "Pop",
         "1998",
         "Film music",
-        "Source: https://eurythmics-ultimate.com/100-beautiful-songs-annie-lennox-song-list-and-listening-2/"
+        "Source: https://www.moviemusic.com/soundtrack/M00141/avengers/"
       ],
       "dailyEligible": true
     },
@@ -4565,7 +4564,7 @@
         "Pop",
         "1992",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
+        "Source: https://www.allmusic.com/album/diva-mw0000073559"
       ],
       "dailyEligible": true
     },
@@ -5075,14 +5074,14 @@
     {
       "category": "Music",
       "topic": "Annie Lennox",
-      "question": "At which music awards was Annie Lennox nominated for Best International Female in 1996, three years after winning it?",
+      "question": "Which charity concert celebrating Nelson Mandela's 90th birthday featured Annie Lennox in London's Hyde Park?",
       "answers": [
-        "ECHO Awards",
-        "BRIT Awards",
-        "Juno Awards",
-        "ARIA Awards"
+        "Live Aid",
+        "46664",
+        "Concert for Diana",
+        "Live Earth"
       ],
-      "correctAnswer": "ECHO Awards",
+      "correctAnswer": "46664",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -5091,9 +5090,10 @@
         "British music",
         "Scottish music",
         "Pop",
-        "1996",
-        "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+        "2008",
+        "Live performances",
+        "charity",
+        "Source: https://www.nelsonmandela.org/news/entry/46664-concert-a-huge-success"
       ],
       "dailyEligible": true
     },
@@ -5369,8 +5369,7 @@
         "Pop",
         "1995",
         "Cover versions",
-        "Source: https://www.allmusic.com/song/mama-mt0003266960",
-        "Source: https://www.covermesongs.com/2020/09/in-the-spotlight-annie-lennox.html"
+        "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
       ],
       "dailyEligible": true
     },
@@ -5873,7 +5872,7 @@
         "Pop",
         "2011",
         "Exhibitions",
-        "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
+        "Source: https://www.annielennox.com/the-house-of-annie-lennox-exhibition-at-the-va-museum-london/"
       ],
       "dailyEligible": true
     },
@@ -6152,7 +6151,8 @@
         "Pop",
         "2017",
         "Honours",
-        "Source: https://www.ram.ac.uk/profile/annie-lennox"
+        "Source: https://www.ram.ac.uk/profile/annie-lennox",
+        "Source: https://www.annielennox.com/royal-academy-music-awards-annie-lennox-honorary-doctorate-university-london/"
       ],
       "dailyEligible": true
     },
@@ -6293,10 +6293,10 @@
     "index": "5 original solo IDs and 1 Eurythmics-related ID; no direct matching new stems",
     "internal": "242 unique IDs and normalized stems; four distinct answers and correct answer. No conflicts with ten held packs. Previous 239 checked against original indexed music questions.",
     "bankWide": "145 normalized prompt hashes compared against actual 81,965-record archive, zero hash matches; max archived music ID 14453. 1,870 newer and held questions compared for exact wording and IDs before pack creation, zero conflicts. Six relevant legacy IDs reviewed; preserve and clarify cover version wording where necessary. Full semantic duplicate review not complete. The 34 questions added in commit 09ac0061 were checked for ID and normalized wording against Pack 800 and the other ten held packs, but a refreshed live-bank-wide check was not performed. The 28 added in 4923b9a were checked against other held packs and Pack 800; refreshed live bank checks remain outstanding. All 219 current questions checked against all 14,100 original indexed music records with zero exact wording or ID collisions. This is not a refreshed full live-bank check. All 239 entries checked against original 14,100 music records and ten other held packs with no exact stem or ID conflicts. Full current live-bank check remains outstanding.",
-    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references. Further source verification using official artist site, Official Charts, Blue Note, UNAIDS, Royal Academy of Music, original credits, and public-domain hymn texts. 12 additions (including three traditional carol missing-word questions); 19 existing entries reviewed and source/wording refinements applied. Verified official Christmas reissue announcement, liner credits, published hymn texts and solo discography and awards lists. Replaced unsubstantiated Hungarian award claim with documented ECHO nomination. Added 20 questions including five public-domain carol questions, eight lyric questions in total. Independently retrieved Recording Academy, Official Charts dated charts, Royal Academy of Music, Hungarian Fonogram winners, artist and label releases, MusicBrainz credits, and discography references. Verified the 1993 Hungarian album award and reinstated it as a separate entry. Distinguished October UK National Album Day from November US vinyl release, clarified Totally Diva reissue, and strengthened sources. Three new entries. Remaining minor award categories backed by published secondary lists rather than independently checked primary archives. Independently browsed MusicBrainz, artist release notes, Official Charts near-miss article, Royal Academy of Music, compilation listings and published awards table with references. Updated 53 entries; replaced unverified Full Steam director with documented filming location and clarified Angel solo re-recording. Minor awards corroborated by published referenced awards table; some original archives not accessible. No additional questions in this pass."
+    "research": "Official Charts, Grammy, Golden Globes, Academy profile, UK chart and awards tables, selected original album notes, gigography and official 2025 charity and 2026 vinyl announcements checked. December 1 2026 humanitarian honour not yet awarded as at November 29. Legacy draft references and remaining singles variants require further checks. Checked remaining Medusa UK CD variants and selected later album credits, 2017 charity single and 2026 Record Store Day release. International single variants, detailed awards and some draft facts still require independent verification. Further review covered selected album personnel, US dance hits, release variants, additional soundtrack/collaboration recordings and awards, adding 34 questions. Not a full closure of the written audit. 28 additional questions after checking MusicBrainz release credits, artist and label album announcements, discography and award lists. Corrected nine source links. Some award-list entries still rely on secondary references. Further source verification using official artist site, Official Charts, Blue Note, UNAIDS, Royal Academy of Music, original credits, and public-domain hymn texts. 12 additions (including three traditional carol missing-word questions); 19 existing entries reviewed and source/wording refinements applied. Verified official Christmas reissue announcement, liner credits, published hymn texts and solo discography and awards lists. Replaced unsubstantiated Hungarian award claim with documented ECHO nomination. Added 20 questions including five public-domain carol questions, eight lyric questions in total. Independently retrieved Recording Academy, Official Charts dated charts, Royal Academy of Music, Hungarian Fonogram winners, artist and label releases, MusicBrainz credits, and discography references. Verified the 1993 Hungarian album award and reinstated it as a separate entry. Distinguished October UK National Album Day from November US vinyl release, clarified Totally Diva reissue, and strengthened sources. Three new entries. Remaining minor award categories backed by published secondary lists rather than independently checked primary archives. Independently browsed MusicBrainz, artist release notes, Official Charts near-miss article, Royal Academy of Music, compilation listings and published awards table with references. Updated 53 entries; replaced unverified Full Steam director with documented filming location and clarified Angel solo re-recording. Minor awards corroborated by published referenced awards table; some original archives not accessible. No additional questions in this pass. Rechecked published sources for original recording credits, Billboard/MTV/Pollstar awards listings, charity recordings, chart history, museum exhibition and vinyl. Replaced two overlapping prompts about the 2026 vinyl and ECHO award with independently sourced Olympic and 46664 concert questions; corrected the V&A source and eight other references. Pack count unchanged."
   },
   "outstanding": [
-    "Current live-bank scan and semantic duplicate checks remain; verify outstanding picture rights, assets and testing; deployment. Some obscure award entries rely on sourced secondary table."
+    "Recheck the two replacements against indexed legacy music and held packs; full current live-bank exact and semantic duplicate scan still outstanding; picture rights, actual assets and testing; deployment. Minor awards use cited secondary records where primary archives are unavailable."
   ],
   "reservedIDs": [
     "music_16324",
