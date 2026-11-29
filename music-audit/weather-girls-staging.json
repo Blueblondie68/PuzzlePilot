@@ -7,7 +7,7 @@
     "Two Tons of Fun"
   ],
   "proposedPack": 790,
-  "status": "STAGED — no live deployment; further research and bank-wide checks pending",
+  "status": "STAGED — expanded written audit pending final screening",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1150,7 +1150,7 @@
     {
       "category": "Music",
       "topic": "The Weather Girls",
-      "question": "What was the title of the Weather Girls' 2009 studio album?",
+      "question": "What was the title of the Weather Girls' studio album that includes 'Human Love'?",
       "answers": [
         "Double Tons of Fun",
         "Puttin' On the Hits",
@@ -1168,7 +1168,7 @@
         "Dance",
         "2009",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+        "Source: https://getsongbpm.com/album/the-woman-i-am/PJnk6"
       ],
       "dailyEligible": true
     },
@@ -1225,7 +1225,7 @@
     {
       "category": "Music",
       "topic": "The Weather Girls",
-      "question": "Which Weather Girls release was promoted by Music House in October 2026?",
+      "question": "Which Weather Girls single was released in May 2026?",
       "answers": [
         "Spell On Me",
         "Sweet Dreams",
@@ -1243,7 +1243,7 @@
         "Dance",
         "2026",
         "Singles",
-        "Source: https://www.music-house.co.uk/eurosolution/news_article.html?newsitem_id=6697"
+        "Source: https://music.apple.com/us/artist/the-weather-girls/461231"
       ],
       "dailyEligible": true
     },
@@ -1421,6 +1421,783 @@
         "Source: https://www.cherryred.co.uk/the-weather-girls-amp-martha-wash-carry-on-the-deluxe-edition-19821992-4cd-deluxe-edition"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "In which American city did Martha Wash and Izora Armstead begin their musical partnership?",
+      "answers": [
+        "San Francisco",
+        "Chicago",
+        "Detroit",
+        "New York"
+      ],
+      "correctAnswer": "San Francisco",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1976",
+        "Formation",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which producer ran the Honey label that issued the original Two Tons albums?",
+      "answers": [
+        "Paul Jabara",
+        "Harvey Fuqua",
+        "Giorgio Moroder",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Harvey Fuqua",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1980",
+        "Record labels",
+        "Source: https://www.allmusic.com/artist/the-weather-girls-mn0000586493/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Sylvester live album featured the Two Tons in 1979?",
+      "answers": [
+        "Step II",
+        "Stars",
+        "Living Proof",
+        "Sell My Soul"
+      ],
+      "correctAnswer": "Living Proof",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1979",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Two Tons track from their debut album became a US top-five dance hit alongside 'Earth Can Be Just Like Heaven'?",
+      "answers": [
+        "Never Like This",
+        "I Depend on You",
+        "Success",
+        "I Got the Feeling"
+      ],
+      "correctAnswer": "I Got the Feeling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1980",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Why did Two Tons o' Fun shorten their name to The Two Tons after their debut album?",
+      "answers": [
+        "Another act had registered the name",
+        "Their record label closed",
+        "A third singer joined",
+        "They moved to Germany"
+      ],
+      "correctAnswer": "Another act had registered the name",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1980",
+        "Band history",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single peaked at No. 95 on the UK Singles Chart in 1984?",
+      "answers": [
+        "Well-A-Wiggy",
+        "Success",
+        "Hungry for Love",
+        "Land of the Believer"
+      ],
+      "correctAnswer": "Success",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1984",
+        "UK charts",
+        "Source: https://www.charttimemachine.com/?artist_id=3066&view=artist"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "What position did 'It's Raining Men' reach during its 2014 return to the UK Singles Chart?",
+      "answers": [
+        "2",
+        "21",
+        "31",
+        "46"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2014",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/weather-girls-its-raining-men/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "How many weeks did the first UK chart run of the Weather Girls' 'It's Raining Men' last in 1983?",
+      "answers": [
+        "1",
+        "8",
+        "11",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1983",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/weather-girls-its-raining-men/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which US certification does the Weather Girls' official website report for 'It's Raining Men'?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "Diamond"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1980s",
+        "Certifications",
+        "Source: https://www.theweathergirlsofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Rodgers and Hammerstein musical introduced 'I'm Gonna Wash That Man Right Outa My Hair', later recorded by The Weather Girls?",
+      "answers": [
+        "Oklahoma!",
+        "South Pacific",
+        "Carousel",
+        "The King and I"
+      ],
+      "correctAnswer": "South Pacific",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1983",
+        "Musicals",
+        "musicals",
+        "Source: https://en.wikipedia.org/wiki/I%27m_Gonna_Wash_That_Man_Right_Outa_My_Hair"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which producer worked on The Weather Girls' self-titled 1988 album alongside Full Force?",
+      "answers": [
+        "Harvey Fuqua",
+        "Quincy Jones",
+        "Reggie Lucas",
+        "Stock Aitken Waterman"
+      ],
+      "correctAnswer": "Reggie Lucas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1988",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which album by The Weather Girls includes 'We're Gonna Party' and 'Sexy Ghost'?",
+      "answers": [
+        "Think Big!",
+        "Totally Wild!",
+        "Success",
+        "Double Tons of Fun"
+      ],
+      "correctAnswer": "Double Tons of Fun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/double-tons-of-fun-mw0001475301"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single from Double Tons of Fun reached No. 75 in Germany?",
+      "answers": [
+        "Can U Feel It",
+        "We Shall All Be Free",
+        "Sweet Thang",
+        "Sexy Ghost"
+      ],
+      "correctAnswer": "Can U Feel It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which single from Double Tons of Fun reached No. 80 in Germany?",
+      "answers": [
+        "Can U Feel It",
+        "We Shall All Be Free",
+        "Sweet Thang",
+        "Here Goes My Heart"
+      ],
+      "correctAnswer": "We Shall All Be Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1993",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls album contains 'Oh, What a Night' and 'Laser Dance'?",
+      "answers": [
+        "Double Tons of Fun",
+        "The Woman I Am",
+        "Think Big!",
+        "Totally Wild!"
+      ],
+      "correctAnswer": "Think Big!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1995",
+        "Album tracks",
+        "Source: https://musicbrainz.org/release/f51e9c8e-bd38-4802-8eec-9f89e7f9e584"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Heatwave hit did The Weather Girls cover on Think Big!?",
+      "answers": [
+        "Always and Forever",
+        "The Groove Line",
+        "Mind Blowing Decisions",
+        "Boogie Nights"
+      ],
+      "correctAnswer": "Boogie Nights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1995",
+        "Cover versions",
+        "Source: https://musicbrainz.org/release/f51e9c8e-bd38-4802-8eec-9f89e7f9e584"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which non-album Weather Girls single was released in 1999?",
+      "answers": [
+        "Big Brown Girl",
+        "Wild Thang",
+        "Break You",
+        "We Need Love"
+      ],
+      "correctAnswer": "Big Brown Girl",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "1999",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Where did The Weather Girls and the Disco Brothers finish in the 2002 German Eurovision national selection?",
+      "answers": [
+        "1st",
+        "13th",
+        "5th",
+        "10th"
+      ],
+      "correctAnswer": "13th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2002",
+        "Eurovision",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which singer began substituting for Ingrid Arthur in The Weather Girls in 2006?",
+      "answers": [
+        "Dawn Tallman",
+        "Martha Wash",
+        "Joan Faulkner",
+        "Dorrey Lin Lyles"
+      ],
+      "correctAnswer": "Joan Faulkner",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2006",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Patrick Hernandez disco hit is covered on Totally Wild!?",
+      "answers": [
+        "Disco Inferno",
+        "Ring My Bell",
+        "I Will Survive",
+        "Born to Be Alive"
+      ],
+      "correctAnswer": "Born to Be Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2004",
+        "Cover versions",
+        "Source: https://www.allmusic.com/album/totally-wild-mw0000704044"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which member of The Weather Girls co-wrote 'Just for Your Love' for Totally Wild!?",
+      "answers": [
+        "Ingrid Arthur",
+        "Martha Wash",
+        "Izora Armstead",
+        "Dynelle Rhodes"
+      ],
+      "correctAnswer": "Ingrid Arthur",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2004",
+        "Songwriters",
+        "Source: https://www.allmusic.com/album/totally-wild-mw0000704044"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which producer and keyboard player worked on Totally Wild! alongside Kent Larsson and Sebastian Simmich?",
+      "answers": [
+        "Bob Esty",
+        "Tony Catania",
+        "Reggie Lucas",
+        "Harvey Fuqua"
+      ],
+      "correctAnswer": "Tony Catania",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2004",
+        "Production",
+        "Source: https://www.allmusic.com/album/totally-wild-mw0000704044"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls album contains 'Can't Put It in Words' and 'Love Will Lift You Up'?",
+      "answers": [
+        "Totally Wild!",
+        "Think Big!",
+        "The Woman I Am",
+        "Double Tons of Fun"
+      ],
+      "correctAnswer": "The Woman I Am",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2009",
+        "Album tracks",
+        "Source: https://getsongbpm.com/album/the-woman-i-am/PJnk6"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls compilation appeared in 2007 under a title referring to muscles and men?",
+      "answers": [
+        "Super Hits",
+        "Carry On",
+        "Double Tons of Fun",
+        "Muscles, Men & More"
+      ],
+      "correctAnswer": "Muscles, Men & More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2007",
+        "Compilations",
+        "Source: https://music.apple.com/us/artist/the-weather-girls/461231"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Who produced the 2012 rerecording 'It's Raining Men 2K12'?",
+      "answers": [
+        "Sebo Reed",
+        "Paul Jabara",
+        "Reggie Lucas",
+        "Tony Catania"
+      ],
+      "correctAnswer": "Sebo Reed",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2012",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single featuring Jason Anousheh was released in 2018?",
+      "answers": [
+        "Stand Up",
+        "We Need Love",
+        "Pride Strong",
+        "Supa Luv"
+      ],
+      "correctAnswer": "We Need Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2018",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which single did The Weather Girls release with Terri Green and Rob Hardt in 2020?",
+      "answers": [
+        "We Need Love",
+        "Supa Luv",
+        "Stand Up",
+        "Delusions"
+      ],
+      "correctAnswer": "Stand Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2020",
+        "Collaborations",
+        "Source: https://www.theweathergirlsofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which chart did 'Stand Up' reach No. 1 on, according to the group's official website?",
+      "answers": [
+        "UK Singles Chart",
+        "Billboard Hot 100",
+        "UK Rock & Metal chart",
+        "UK Soul chart"
+      ],
+      "correctAnswer": "UK Soul chart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2020",
+        "UK charts",
+        "Source: https://www.theweathergirlsofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which two singers began alternating as Dynelle Rhodes' singing partner in 2025?",
+      "answers": [
+        "Darnita Williams and Dawn Tallman",
+        "Martha Wash and Izora Armstead",
+        "Ingrid Arthur and Joan Faulkner",
+        "Dorrey Lin Lyles and Martha Wash"
+      ],
+      "correctAnswer": "Darnita Williams and Dawn Tallman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2025",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_Weather_Girls"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which Weather Girls single was released in 2025, following 'Supa Luv'?",
+      "answers": [
+        "Spell On Me",
+        "Delusions",
+        "Success",
+        "Stand Up"
+      ],
+      "correctAnswer": "Delusions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2025",
+        "Singles",
+        "Source: https://music.apple.com/us/artist/the-weather-girls/461231"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Weather Girls",
+      "question": "Which song from the duo's Two Tons era was released in a new version in 2026?",
+      "answers": [
+        "Never Like This",
+        "I Depend on You",
+        "Earth Can Be Just Like Heaven",
+        "I Got the Feeling"
+      ],
+      "correctAnswer": "Earth Can Be Just Like Heaven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Weather Girls",
+        "Artist: The Weather Girls",
+        "American music",
+        "Disco",
+        "Dance",
+        "2026",
+        "Singles",
+        "Source: https://music.apple.com/us/artist/the-weather-girls/461231"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1582,9 +2359,10 @@
     "pack": "790 absent from all three repository branches; reclaimed spare film allocation",
     "index": "All seven original index CSVs searched for Weather Girls, Two Tons, Martha Wash, Izora and Raining Men; only related Geri Halliwell item surfaced",
     "internal": "56 unique stems; 4 distinct options and one correct answer each",
-    "bankWide": "Not yet verified against entire current live bank or all staged facts"
+    "bankWide": "Not yet verified against entire current live bank or all staged facts",
+    "research": "Official Charts, Grammy, official website, label reissues, AllMusic and MusicBrainz later albums, Apple Music 2026 catalogue reviewed. Some later release variants and album session credits still require confirmation."
   },
   "outstanding": [
-    "Later album track lists and credits, complete single variants and international charts, 2026 line-up and live history; check other acts' questions for ambiguous versions and duplicates; final IDs; artwork permission and picture file checks; lyric items only where permissible."
+    "Complete remaining single variants and detailed later recording credits; actual archive and current ID checks; picture clearance and upload; permitted lyrics."
   ]
 }
