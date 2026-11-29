@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 208 written questions staged; integration pending",
+  "status": "HELD — 217 written questions staged; integration pending",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5275,6 +5275,213 @@
         "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many bonus recordings were included in Eurythmics' 2005 Boxed collection?",
+      "answers": [
+        "24",
+        "32",
+        "43",
+        "56"
+      ],
+      "correctAnswer": "43",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339192"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album's 2005 remaster includes Satellite of Love as a bonus track?",
+      "answers": [
+        "In the Garden",
+        "Sweet Dreams (Are Made of This)",
+        "Touch",
+        "Savage"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339192"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album's 2005 remaster includes Fame as a bonus track?",
+      "answers": [
+        "Revenge",
+        "Touch",
+        "Peace",
+        "In the Garden"
+      ],
+      "correctAnswer": "Touch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339192"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album's 2005 remaster includes Hello, I Love You as a bonus track?",
+      "answers": [
+        "We Too Are One",
+        "Savage",
+        "Be Yourself Tonight",
+        "Touch"
+      ],
+      "correctAnswer": "Be Yourself Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://music.apple.com/us/song/207058287"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album's 2005 remaster includes My Guy as a bonus track?",
+      "answers": [
+        "Savage",
+        "Peace",
+        "Be Yourself Tonight",
+        "Revenge"
+      ],
+      "correctAnswer": "Revenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339192"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album's 2005 remaster includes Come Together as a bonus track?",
+      "answers": [
+        "Savage",
+        "Touch",
+        "In the Garden",
+        "Peace"
+      ],
+      "correctAnswer": "Savage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Reissues",
+        "Source: https://music.apple.com/us/song/207059478"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which U2 musician inducted Eurythmics into the Rock & Roll Hall of Fame in 2022?",
+      "answers": [
+        "Bono",
+        "Adam Clayton",
+        "The Edge",
+        "Larry Mullen Jr."
+      ],
+      "correctAnswer": "The Edge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2022",
+        "Awards",
+        "Source: https://eurythmicsvideovisionaries.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which city hosted the Rock & Roll Hall of Fame ceremony at which Eurythmics were inducted?",
+      "answers": [
+        "New York",
+        "London",
+        "Cleveland",
+        "Los Angeles"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2022",
+        "Awards",
+        "Source: https://www.annielennox.com/rock-roll-hall-of-fame-eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song did Eurythmics perform together at their 2022 Songwriters Hall of Fame ceremony?",
+      "answers": [
+        "Here Comes the Rain Again",
+        "Missionary Man",
+        "Thorn in My Side",
+        "Would I Lie to You?"
+      ],
+      "correctAnswer": "Here Comes the Rain Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2022",
+        "Live performances",
+        "Source: https://www.nme.com/news/music/eurythmics-reunion-perform-rock-roll-hall-of-fame-induction-ceremony-3343812"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5429,6 +5636,11 @@
       "source": "Official Charts artist history, main UK singles and albums chart entries only, not physical or other specialist charts.",
       "archive": "Executed 804 archived quiz pack modules, 81,965 exported records. All ten exact normalized stems checked: zero matches. Reviewed 17 archived questions mentioning Eurythmics or relevant titles, including TV cross-reference; legacy artist-identification questions test different facts. Cross-branch and semantic checks remain outstanding.",
       "status": "Ten new unnumbered supplements staged; numbered pack unchanged; historic public-domain lyric preserved."
+    },
+    "remasterFollowUp": {
+      "date": "2026-11-29",
+      "added": 9,
+      "research": "Reopened Recording Academy list and matched all seven entries to existing questions; verified 2005 Boxed track listings, Apple Music track metadata, Rock Hall and Annie Lennox official websites, and contemporary reunion reporting. Confirmed original 1984 soundtrack peak and Miracle of Love against specific Official Charts records. Archive: executed 804 modules exporting 81,965 records, zero exact normalized stem matches for nine additions. Reviewed 17 Eurythmics/Satellite of Love keyword hits, no same fact for additions. All 217 staged stems distinct, four unique options and correct answer present. Latest master and other held packs not rechecked in this pass."
     }
   },
   "outstanding": [
