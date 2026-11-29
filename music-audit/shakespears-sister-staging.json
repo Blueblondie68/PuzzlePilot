@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — written audit expanded; not connected or deployed",
+  "status": "HELD — 119 numbered and five supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 21,
@@ -2822,6 +2822,121 @@
         "Source: https://en.wikipedia.org/wiki/Shakespears_Sister_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Right Said Fred single replaced Shakespears Sister's Stay at No. 1 in the UK?",
+      "answers": [
+        "I'm Too Sexy",
+        "Deeply Dippy",
+        "Don't Talk Just Kiss",
+        "Stick It Out"
+      ],
+      "correctAnswer": "Deeply Dippy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19920412/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "How many weeks did Shakespears Sister's Hormonally Yours spend on the UK Albums Chart during its original chart run?",
+      "answers": [
+        "23",
+        "35",
+        "55",
+        "75"
+      ],
+      "correctAnswer": "55",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/25568/shakespears-sister/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What position did the 30th-anniversary edition of Shakespears Sister's Hormonally Yours reach on the UK Albums Chart in 2022?",
+      "answers": [
+        "3",
+        "14",
+        "37",
+        "67"
+      ],
+      "correctAnswer": "37",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2022",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/25568/shakespears-sister/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which model presented Shakespears Sister with the Best British Video award for Stay at the 1993 BRIT Awards?",
+      "answers": [
+        "Kate Moss",
+        "Naomi Campbell",
+        "Cindy Crawford",
+        "Christy Turlington"
+      ],
+      "correctAnswer": "Naomi Campbell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1993",
+        "Awards",
+        "Source: https://www.nme.com/features/music-interviews/rock-n-roll-kill-braincells-shakespears-sister-2497509"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister song received a new video version included on the 2022 Hormonally Yours anniversary DVD?",
+      "answers": [
+        "Stay",
+        "Goodbye Cruel World",
+        "I Don't Care",
+        "My 16th Apology"
+      ],
+      "correctAnswer": "Goodbye Cruel World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2022",
+        "Music videos",
+        "Source: https://shakespearssister.bandcamp.com/album/hormonally-yours"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2900,7 +3015,12 @@
     "index": "six unique legacy IDs across 21, 86, 92, 159",
     "internal": "119 unique IDs and normalized prompts, four distinct answers, correct answer and artist tag",
     "bankWide": "Checked all 119 normalized prompt hashes and reserved IDs against local index of 81,965 archived questions; zero matches. Directly compared 1,487 newer and held questions, zero exact wording or ID matches. Six original Shakespears Sister entries retained; inverse founder question omitted because Bananarama pack tests same fact. Recheck current head before connection.",
-    "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified. Further review of 45cat UK releases, London Records' Bandcamp and official store, Official Charts' reunion-tour announcement, 2020 Music Week finalist listing and available recording credits; added 16 sourced questions. Obscure variants and minor credits not exhaustively established."
+    "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified. Further review of 45cat UK releases, London Records' Bandcamp and official store, Official Charts' reunion-tour announcement, 2020 Music Week finalist listing and available recording credits; added 16 sourced questions. Obscure variants and minor credits not exhaustively established.",
+    "followUp": {
+      "date": "2026-11-29",
+      "added": 5,
+      "verification": "Opened Official Charts artist history and historical chart records, official label Bandcamp anniversary DVD tracklisting; NME interview search excerpt confirms BRIT award presenter (full interview returned HTTP 403). Executed 804 archived quiz pack modules in Node: 81,965 records, no failures, zero exact normalized matches for five new stems. Reviewed six archive keyword hits, no same fact. All 124 staged stems distinct, four unique options and correct answer. New supplements without IDs. Ivors Academy 1993 archive returned no award records in retrieved page; independent verification of all nomination categories remains open. No refreshed cross-branch check."
+    }
   },
   "outstanding": [
     "Pictures and actual asset upload/permissions; missing lyrics only where permitted; deployment-time current-head and fact-level checks. Some obscure release variants and minor recording credits not independently established."
