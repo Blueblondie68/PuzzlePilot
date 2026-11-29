@@ -1,0 +1,1026 @@
+{
+  "artist": "Dave Stewart (David A. Stewart, Eurythmics)",
+  "proposedPack": 802,
+  "status": "HELD — partial written audit, not connected or deployed",
+  "originalQuestions": [
+    {
+      "pack": 150,
+      "id": "music_13069",
+      "action": "retain: keyboards in Eurythmics"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who was Dave Stewart's recording partner on the early Girl EP?",
+      "answers": [
+        "Brian Harrison",
+        "Peet Coombes",
+        "Trevor Horn",
+        "John McBride"
+      ],
+      "correctAnswer": "Brian Harrison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1971",
+        "Early recordings",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which label issued Dave Stewart and Brian Harrison's Girl EP?",
+      "answers": [
+        "Anxious",
+        "RCA",
+        "Surfdog",
+        "Multicord"
+      ],
+      "correctAnswer": "Multicord",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1971",
+        "Early recordings",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which traditional song appeared on Dave Stewart and Brian Harrison's Girl EP?",
+      "answers": [
+        "The Water Is Wide",
+        "The Leaving of Liverpool",
+        "A Blacksmith Courted Me",
+        "Scarborough Fair"
+      ],
+      "correctAnswer": "A Blacksmith Courted Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1971",
+        "Traditional folk",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Complete the traditional folk lyric from A Blacksmith Courted Me, recorded by Dave Stewart with Brian Harrison: 'A blacksmith courted me, nine months and ___'.",
+      "answers": [
+        "more",
+        "better",
+        "longer",
+        "over"
+      ],
+      "correctAnswer": "better",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1971",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://fromwww.traditionalmusic.co.uk/song-midis/Blacksmith.htm",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which song by Dave Stewart and Brian Harrison on their Girl EP contains a month in its title?",
+      "answers": [
+        "Deep December",
+        "Cold November",
+        "April Morning",
+        "September Song"
+      ],
+      "correctAnswer": "Deep December",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1971",
+        "Early recordings",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which instrumental hit paired Dave Stewart with Candy Dulfer?",
+      "answers": [
+        "Songbird",
+        "Baker Street",
+        "Saxuality",
+        "Lily Was Here"
+      ],
+      "correctAnswer": "Lily Was Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1989",
+        "Film music",
+        "Source: https://www.nporadio2.nl/nieuws/muziek/5868ae9a-43e7-496d-9865-08146e8021c2/candy-dulfer-over-lily-was-here-voor-mezelf-voelde-het-heel-onveilig"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which instrument did Candy Dulfer play on her collaboration Lily Was Here with Dave Stewart?",
+      "answers": [
+        "Clarinet",
+        "Flute",
+        "Saxophone",
+        "Trumpet"
+      ],
+      "correctAnswer": "Saxophone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1989",
+        "Film music",
+        "Source: https://www.nporadio2.nl/nieuws/muziek/5868ae9a-43e7-496d-9865-08146e8021c2/candy-dulfer-over-lily-was-here-voor-mezelf-voelde-het-heel-onveilig"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What position did Dave Stewart and Candy Dulfer's Lily Was Here reach on the UK Singles Chart?",
+      "answers": [
+        "28",
+        "6",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1990",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/david-a-stewart-featuring-candy-dulfer-lily-was-here-ft-candy-dulfer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "The film for which Dave Stewart wrote Lily Was Here was originally titled what in Dutch?",
+      "answers": [
+        "De Kassière",
+        "De Lift",
+        "De Aanslag",
+        "Turks Fruit"
+      ],
+      "correctAnswer": "De Kassière",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1989",
+        "Film music",
+        "Source: https://www.nporadio2.nl/nieuws/muziek/5868ae9a-43e7-496d-9865-08146e8021c2/candy-dulfer-over-lily-was-here-voor-mezelf-voelde-het-heel-onveilig"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What is the missing word in Dave Stewart's solo album title Greetings from the ___?",
+      "answers": [
+        "Street",
+        "City",
+        "Road",
+        "Gutter"
+      ],
+      "correctAnswer": "Gutter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Missing song title",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart solo single reached No. 36 in the UK in 1994?",
+      "answers": [
+        "Secret",
+        "Happy to Be Here",
+        "Heart of Stone",
+        "Jealousy"
+      ],
+      "correctAnswer": "Heart of Stone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29897/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the UK Albums Chart peak of Dave Stewart's Greetings from the Gutter?",
+      "answers": [
+        "63",
+        "93",
+        "38",
+        "35"
+      ],
+      "correctAnswer": "93",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29897/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart single entered the UK chart in April 1995 and peaked at No. 86?",
+      "answers": [
+        "Jealousy",
+        "Secret",
+        "Heart of Stone",
+        "Cookie"
+      ],
+      "correctAnswer": "Jealousy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29897/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which guitarist contributed to Dave Stewart's Greetings from the Gutter album?",
+      "answers": [
+        "Jeff Beck",
+        "David Gilmour",
+        "Mark Knopfler",
+        "Lou Reed"
+      ],
+      "correctAnswer": "Lou Reed",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/greetings-from-the-gutter-dave-stewart/0075596173568"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which saxophonist contributed to Dave Stewart's Greetings from the Gutter album?",
+      "answers": [
+        "Stan Getz",
+        "Branford Marsalis",
+        "David Sanborn",
+        "Kenny G"
+      ],
+      "correctAnswer": "David Sanborn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/greetings-from-the-gutter-dave-stewart/0075596173568"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which former Funkadelic musician played keyboards on Dave Stewart's Greetings from the Gutter?",
+      "answers": [
+        "Steve Nieve",
+        "Bernie Worrell",
+        "Billy Preston",
+        "Ray Manzarek"
+      ],
+      "correctAnswer": "Bernie Worrell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1994",
+        "Recording credits",
+        "Source: https://www.qobuz.com/us-en/album/greetings-from-the-gutter-dave-stewart/0075596173568"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart solo album followed Greetings from the Gutter in 1998?",
+      "answers": [
+        "SlyFi",
+        "Lucky Numbers",
+        "The Blackbird Diaries",
+        "Ebony McQueen"
+      ],
+      "correctAnswer": "SlyFi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1998",
+        "Albums",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the title of Dave Stewart's 2009 festive release?",
+      "answers": [
+        "Christmas in the City",
+        "Christmas Cornucopia",
+        "Winter Songs",
+        "Cocktail Christmas"
+      ],
+      "correctAnswer": "Cocktail Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2009",
+        "christmas",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Nashville studio was used for Dave Stewart's 2011 album The Blackbird Diaries?",
+      "answers": [
+        "Sun Studio",
+        "Muscle Shoals Sound Studio",
+        "Blackbird Studios",
+        "RCA Studio B"
+      ],
+      "correctAnswer": "Blackbird Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Recording",
+        "Source: https://surfdog.com/releases/the-blackbird-diaries/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "How many days did the Nashville recording session for Dave Stewart's The Blackbird Diaries last?",
+      "answers": [
+        "Thirty",
+        "Five",
+        "Ten",
+        "Twenty"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2011",
+        "Recording",
+        "Source: https://surfdog.com/releases/the-blackbird-diaries/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart album was released in 2012 after The Blackbird Diaries?",
+      "answers": [
+        "The Ringmaster General",
+        "Lucky Numbers",
+        "SlyFi",
+        "Ebony McQueen"
+      ],
+      "correctAnswer": "The Ringmaster General",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2012",
+        "Albums",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who duetted with Dave Stewart on Drowning in the Blues?",
+      "answers": [
+        "Martina McBride",
+        "Karen Elson",
+        "Colbie Caillat",
+        "Alison Krauss"
+      ],
+      "correctAnswer": "Alison Krauss",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2012",
+        "Duets",
+        "Source: https://www.hitparade.ch/album/Dave-Stewart/The-Ringmaster-General-202979"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which singer features on Dave Stewart's I Got Love from The Ringmaster General?",
+      "answers": [
+        "Stevie Nicks",
+        "Sheryl Crow",
+        "Joss Stone",
+        "Diane Birch"
+      ],
+      "correctAnswer": "Joss Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2012",
+        "Duets",
+        "Source: https://www.hitparade.ch/album/Dave-Stewart/The-Ringmaster-General-202979"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart album followed The Ringmaster General in 2013?",
+      "answers": [
+        "The Blackbird Diaries",
+        "Lucky Numbers",
+        "Nashville Sessions",
+        "Ebony McQueen"
+      ],
+      "correctAnswer": "Lucky Numbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2013",
+        "Albums",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who provided guest vocals on Dave Stewart's Every Single Night?",
+      "answers": [
+        "Martina McBride",
+        "Alison Krauss",
+        "Joss Stone",
+        "Karen Elson"
+      ],
+      "correctAnswer": "Martina McBride",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2013",
+        "Duets",
+        "Source: https://www.allmusic.com/album/lucky-numbers-mw0002571123"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which model and singer appeared on Dave Stewart's Nashville Snow?",
+      "answers": [
+        "Sophie Ellis-Bextor",
+        "Diane Birch",
+        "Colbie Caillat",
+        "Karen Elson"
+      ],
+      "correctAnswer": "Karen Elson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2013",
+        "Duets",
+        "Source: https://www.allmusic.com/album/lucky-numbers-mw0002571123"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the title of Dave Stewart's 2022 autobiographical music project?",
+      "answers": [
+        "Lucky Numbers",
+        "The Ringmaster General",
+        "Ebony McQueen",
+        "SlyFi"
+      ],
+      "correctAnswer": "Ebony McQueen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2022",
+        "Albums",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which singer-songwriter's work did Dave Stewart revisit on his 2025 tribute album?",
+      "answers": [
+        "Tom Petty",
+        "Bob Dylan",
+        "Neil Young",
+        "Leonard Cohen"
+      ],
+      "correctAnswer": "Bob Dylan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2025",
+        "Cover versions",
+        "Source: https://surfdog.com/artists/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "For which annual record-buying event was Dave Does Dylan first issued as a limited vinyl release?",
+      "answers": [
+        "Record Store Day",
+        "National Album Day",
+        "Independent Venue Week",
+        "BBC Music Day"
+      ],
+      "correctAnswer": "Record Store Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2025",
+        "Releases",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart solo album arrived on streaming services on 30 October 2026?",
+      "answers": [
+        "Dave Does Dylan",
+        "Ebony McQueen",
+        "Nashville Sessions",
+        "The Way It Was Back Then"
+      ],
+      "correctAnswer": "The Way It Was Back Then",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2026",
+        "Albums",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which record label issued Dave Stewart's The Way It Was Back Then?",
+      "answers": [
+        "Island Records",
+        "Stax",
+        "Bay Street Records",
+        "Motown"
+      ],
+      "correctAnswer": "Bay Street Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2026",
+        "Record labels",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Complete the Dave Stewart song title from The Way It Was Back Then: The House Where I Was ___.",
+      "answers": [
+        "Loved",
+        "Born",
+        "Raised",
+        "Young"
+      ],
+      "correctAnswer": "Born",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2026",
+        "Missing song title",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-the-way-it-was-back-then-across-dsps-today-official-music-video/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which song on Dave Stewart's The Way It Was Back Then features a feline in its title?",
+      "answers": [
+        "Black Cat",
+        "Alley Cat",
+        "Wildcat",
+        "Stray Cat"
+      ],
+      "correctAnswer": "Black Cat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2026",
+        "animals",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-the-way-it-was-back-then-across-dsps-today-official-music-video/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which film contained the Golden Globe-winning song Old Habits Die Hard co-written by Dave Stewart?",
+      "answers": [
+        "Notting Hill",
+        "Love Actually",
+        "Bridget Jones's Diary",
+        "Alfie"
+      ],
+      "correctAnswer": "Alfie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2005",
+        "Film music",
+        "Source: https://goldenglobes.com/person/dave-stewart/",
+        "Source: https://www.nme.com/news/music/the-rolling-stones-482-1354957"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Who shared the Golden Globe songwriting win for Old Habits Die Hard with Dave Stewart?",
+      "answers": [
+        "Tom Petty",
+        "Bryan Ferry",
+        "Mick Jagger",
+        "Keith Richards"
+      ],
+      "correctAnswer": "Mick Jagger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2005",
+        "Awards",
+        "Source: https://goldenglobes.com/person/dave-stewart/",
+        "Source: https://www.nme.com/news/music/the-rolling-stones-482-1354957"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "In which BRIT Awards category did Dave Stewart win in 1987?",
+      "answers": [
+        "Best British Single",
+        "Best British Producer",
+        "Best British Male Solo Artist",
+        "Best British Album"
+      ],
+      "correctAnswer": "Best British Producer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1987",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1987/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Tom Petty and the Heartbreakers single did Dave Stewart co-write and co-produce?",
+      "answers": [
+        "Don't Come Around Here No More",
+        "Free Fallin'",
+        "Learning to Fly",
+        "Refugee"
+      ],
+      "correctAnswer": "Don't Come Around Here No More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "1985",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/82e2308b-684f-4275-9fe8-3bac4e7c2c8f"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which No Doubt single from Rock Steady credits Dave Stewart as a co-writer?",
+      "answers": [
+        "Hey Baby",
+        "Hella Good",
+        "Running",
+        "Underneath It All"
+      ],
+      "correctAnswer": "Underneath It All",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2001",
+        "Songwriting",
+        "Source: https://www.youtube.com/watch?v=kfUcVNWm8Rw"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which NBC music competition series did Dave Stewart executive produce?",
+      "answers": [
+        "American Idol",
+        "The X Factor",
+        "Songland",
+        "The Voice"
+      ],
+      "correctAnswer": "Songland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2019",
+        "Television",
+        "Source: https://www.songhall.org/profiles/dave-stewart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Microsoft co-founder helped Dave Stewart establish The Hospital Club?",
+      "answers": [
+        "Steve Jobs",
+        "Paul Allen",
+        "Bill Gates",
+        "Steve Ballmer"
+      ],
+      "correctAnswer": "Paul Allen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2000s",
+        "Business",
+        "Source: https://www.songhall.org/profiles/dave-stewart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which book did Dave Stewart co-author about creativity and commerce?",
+      "answers": [
+        "The Business Playground",
+        "The Music Lesson",
+        "The Creative Act",
+        "The Art of Noise"
+      ],
+      "correctAnswer": "The Business Playground",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "2010",
+        "Books",
+        "Source: https://www.songhall.org/profiles/dave-stewart"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictures": {
+    "status": "Planning only; cover rights and photo verification pending",
+    "albumCoverCandidates": [
+      "Greetings from the Gutter",
+      "SlyFi",
+      "The Blackbird Diaries",
+      "The Ringmaster General",
+      "Lucky Numbers",
+      "Ebony McQueen",
+      "Dave Does Dylan",
+      "The Way It Was Back Then"
+    ],
+    "photoCandidate": "https://commons.wikimedia.org/wiki/Category:Dave_Stewart_(musician)"
+  },
+  "checks": {
+    "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
+    "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
+    "internal": "41 unique normalized stems, four distinct choices, correct answer present, source tags. Permanent IDs not assigned.",
+    "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording."
+  },
+  "outstanding": [
+    "Complete solo singles/B-sides, early releases and album track credits; further production/songwriting, soundtracks, awards and nominations, later live projects, notable near-misses and artist-specific picture research. Spiritual Cowboys, Vegas, SuperHeavy and Platinum Weird separate group coverage if agreed; no repeat Eurythmics/Tourists facts.",
+    "Pictures and rights, final current-bank verification, permanent IDs and deployment; ongoing artist."
+  ]
+}
