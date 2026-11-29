@@ -1,7 +1,7 @@
 {
   "artist": "ABBA",
   "targetPack": 821,
-  "status": "WRITTEN COVERAGE CLOSED — staged supplement, not live; pictures, permitted missing lyrics and safe deployment remain deferred. Correct concrete verified defects if identified.",
+  "status": "WRITTEN COVERAGE CLOSED — staged supplement including two traditional folk missing-lyrics questions, not live; pictures and safe deployment remain deferred.",
   "base": {
     "branch": "master",
     "blob": "05cbeea3691e03619cb32d72cf5b10c7b8e92742",
@@ -7879,6 +7879,62 @@
         "Source: https://abbaomnibus.com/songs/musicians/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Complete the traditional folk lyric from On Top of Old Smokey, recorded in ABBA's folk medley: 'All covered in ___'.",
+      "answers": [
+        "mist",
+        "snow",
+        "cloud",
+        "ice"
+      ],
+      "correctAnswer": "snow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Traditional folk",
+        "1975",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "On Top of Old Smokey",
+        "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/",
+        "Source: https://www.horntip.com/html/books_&_MSS/1910s/1912-1915_songs_from_the_south_(articles)/part_3/index.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Complete this traditional line from Midnight Special, recorded in ABBA's folk medley: 'Hear the ding dong ___'.",
+      "answers": [
+        "call",
+        "sound",
+        "ring",
+        "chime"
+      ],
+      "correctAnswer": "ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Traditional folk",
+        "1975",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Midnight Special",
+        "Source: https://abbasite.com/articles/the-folk-medley-abbas-rare-cover-versions/",
+        "Source: https://en.wikisource.org/wiki/Midnight_Special"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -8197,14 +8253,30 @@
       "standard": "User clarified that comprehensive coverage means a substantial, varied and challenging quiz for fans, covering the applicable career and catalogue categories, not every possible question or every obscure fact. Do not reopen content research merely because more international release variants or individual credits exist.",
       "writtenCoverage": "Sufficient breadth and depth for the clarified scope; stop routine expansion.",
       "liveQuestions": 353,
-      "stagedQuestions": 316,
+      "stagedQuestions": 318,
       "validation": "Latest combined 669-question check found no normalized exact prompt duplicates, invalid answer sets or missing source tags. Prior candidate-based fact checks remain documented; this does not certify every source or prove zero semantic duplicates.",
       "deferred": [
         "Pictures",
-        "Copyright-permitted missing lyrics",
         "Safe deployment and associated final integration checks"
       ],
       "next": "Cilla Black is next for written coverage audit. Correct any concrete error discovered; do not start a new general ABBA research pass."
+    },
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 2,
+      "scope": "Official artist history confirms the three traditional folk tunes in the 1975 medley. Only short traditional fragments independently documented in versions predating the 1975 arrangement were used; no newly arranged lyrics. First stem refers explicitly to the traditional text (1915 uses 'in', ABBA version uses 'with'). Second is independently transcribed from 1926 and 1927 versions. Compared both exact normalized stems and song-title/fragment candidates against 81,965 actual indexed archive records; zero matches. Checked against existing 316 supplement prompts. Final current-head and cross-stage recheck and ID allocation required before deployment.",
+      "evidence": [
+        {
+          "song": "On Top of Old Smokey",
+          "source": "https://www.horntip.com/html/books_&_MSS/1910s/1912-1915_songs_from_the_south_(articles)/part_3/index.htm",
+          "early": "1915 printed traditional text, collected 1913"
+        },
+        {
+          "song": "Midnight Special",
+          "source": "https://en.wikisource.org/wiki/Midnight_Special",
+          "early": "Traditional line documented in 1926 and 1927 recorded versions"
+        }
+      ]
     }
   }
 }
