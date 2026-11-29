@@ -1,7 +1,7 @@
 {
   "artist": "The Tourists",
   "proposedPack": 798,
-  "status": "HELD — Pack 798 contains 67 numbered written questions; six supplementary verified questions staged for integration",
+  "status": "HELD — 67 numbered written questions and 12 supplementary questions staged; final integration pending",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1693,7 +1693,7 @@
         "New wave",
         "1979",
         "Songwriters",
-        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
+        "Source: https://eurythmics-ultimate.com/lyrics/lyrics-for-i-only-want-to-be-with-you-by-the-tourists-from-the-album-reality-effect/"
       ],
       "dailyEligible": true
     },
@@ -1717,7 +1717,7 @@
         "New wave",
         "1980",
         "Rarities",
-        "Source: https://eurythmics-ultimate.com/2010/09/record-of-the-week-the-tourists-from-the-middle-room/"
+        "Source: https://eurythmics-ultimate.com/discography/from-the-middle-room-single-the-tourists/"
       ],
       "dailyEligible": true
     },
@@ -1765,7 +1765,7 @@
         "New wave",
         "1980",
         "Tours",
-        "Source: https://eurythmics-ultimate.com/tour-programmes/"
+        "Source: https://www.concertarchives.org/bands/the-tourists-4adff967-b000-48f2-b001-d2b2ca65d301?date=past&page=2"
       ],
       "dailyEligible": true
     },
@@ -1789,7 +1789,151 @@
         "New wave",
         "1980",
         "Recording",
-        "Source: https://www.shugarecords.com/products/thetouristsluminousbasement-vglprecord1980rcaaustraliaimportvinyl-newwave"
+        "Source: https://livinginmontserrat.wordpress.com/2022/09/03/we-were-tourists-when-annie-lennox-came-to-montserrat/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "How many tracks appear on The Tourists' 1997 Greatest Hits compilation?",
+      "answers": [
+        "10",
+        "14",
+        "20",
+        "26"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1997",
+        "Compilations",
+        "Source: https://music.apple.com/us/album/greatest-hits/1308969782"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which Japanese release format did The Tourists' Luminous Basement receive in 1997?",
+      "answers": [
+        "8-track cartridge",
+        "MiniDisc",
+        "CD",
+        "Reel-to-reel tape"
+      ],
+      "correctAnswer": "CD",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1997",
+        "Reissues",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which photographer is credited on The Tourists' Reality Effect album sleeve?",
+      "answers": [
+        "Neil Kirk",
+        "Gered Mankowitz",
+        "Anton Corbijn",
+        "Pennie Smith"
+      ],
+      "correctAnswer": "Gered Mankowitz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Artwork",
+        "Source: https://musicbase.net/reality-effect"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which record label issued The Tourists' Luminous Basement in the USA?",
+      "answers": [
+        "Logo",
+        "Island",
+        "Chrysalis",
+        "Epic"
+      ],
+      "correctAnswer": "Epic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Luminous_Basement"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which track from The Tourists' debut album immediately follows Blind Among the Flowers?",
+      "answers": [
+        "Save Me",
+        "Deadly Kiss",
+        "Another English Day",
+        "Just Like You"
+      ],
+      "correctAnswer": "Save Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1979",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_Tourists_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which two tracks from the UK Reality Effect album were omitted from its US edition?",
+      "answers": [
+        "Circular Fever and Nothing to Do",
+        "Something in the Air Tonight and Summers Night",
+        "Blind Among the Flowers and Fool's Paradise",
+        "It Doesn't Have to Be This Way and In My Mind"
+      ],
+      "correctAnswer": "Something in the Air Tonight and Summers Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "1980",
+        "International editions",
+        "Source: https://rectangletriangle.com/products/reality-effect-the-tourists"
       ],
       "dailyEligible": true
     }
@@ -1862,6 +2006,12 @@
       "added": 6,
       "archive": "Loaded all 804 ZIP modules, 81,965 records, compared six normalized new stems with zero matches. Artist/title keyword search found legacy Dusty Springfield original-performer item only; distinct facts. Compared six stems with 67 existing Pack 798 questions. Other held and current packs require final refreshed checks.",
       "research": "Official Charts, album credits, specialist discography, tour programmes. Gold certification corroborated by 1980 Cash Box contemporary report; no band-specific competitive award found. All six are supplementary staged entries without IDs; numbered pack remains at 67 pending integration. Existing picture and copyright checks remain open."
+    },
+    "catalogueVerification": {
+      "date": "2026-11-29",
+      "added": 6,
+      "archive": "Executed all archived quiz pack modules, yielding 81,965 exported questions. Compared all 12 supplementary normalized stems against archive: zero matches. Keyword review located music_0768 (Dusty Springfield performer; not a duplicate of songwriting credits), no other matching Tourists facts among searched titles. Current and held branch-wide checks remain pending.",
+      "sources": "Official Charts full artist history and specific single record, specialist discography, concert archive, Apple Music label listing, album credits, independent Montserrat recording account. Earlier six additions reverified and four citations replaced with more direct evidence. No UK No.2 single. No further band-specific competitive awards verified. Not every early draft citation independently reopened."
     }
   },
   "outstanding": [
