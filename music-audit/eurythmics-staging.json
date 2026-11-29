@@ -888,7 +888,7 @@
     {
       "category": "Music",
       "topic": "Eurythmics",
-      "question": "Which Eurythmics album reached No. 3 in the UK in July 1985?",
+      "question": "Which Eurythmics album, released in 1985, peaked at No. 3 in the UK?",
       "answers": [
         "Be Yourself Tonight",
         "Touch",
@@ -906,7 +906,7 @@
         "Synth-pop",
         "1985",
         "UK charts",
-        "Source: https://www.eurythmics.com/history/"
+        "Source: https://www.officialcharts.com/albums/eurythmics-be-yourself-tonight/"
       ],
       "dailyEligible": true
     },
@@ -1733,7 +1733,8 @@
         "Synth-pop",
         "1999",
         "Awards",
-        "Source: https://eurythmics-ultimate.com/2022/02/eurythmics-members-annie-lennox-and-dave-stewart-issue-a-press-release-for-their-2022-rock-roll-hall-of-fame-nomination/"
+        "Source: https://eurythmics-ultimate.com/2022/02/eurythmics-members-annie-lennox-and-dave-stewart-issue-a-press-release-for-their-2022-rock-roll-hall-of-fame-nomination/",
+        "Source: https://www.brits.co.uk/history/the-brits-1999/"
       ],
       "dailyEligible": true
     },
@@ -4459,7 +4460,8 @@
         "Synth-pop",
         "2020",
         "Honours",
-        "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/",
+        "Source: https://www.grammy.com/news/recordings-neil-diamond-eurythmics-elton-john-more-inducted-grammy-hall-fame/"
       ],
       "dailyEligible": true
     },
@@ -5532,7 +5534,7 @@
     {
       "category": "Music",
       "topic": "Eurythmics",
-      "question": "Which engineer recorded Annie Lennox's lead vocal on the title track of Eurythmics' Savage?",
+      "question": "Who is credited as the recording engineer on the title track of Eurythmics' Savage?",
       "answers": [
         "John Punter",
         "Hugh Padgham",
@@ -5548,7 +5550,7 @@
         "British music",
         "1987",
         "Recording credits",
-        "Source: https://www.musik-sammler.de/release/eurythmics-savage-lp-382020/"
+        "Source: https://musicbrainz.org/release/82263b1b-b9ec-49b2-97ac-1dbf8843a7ee"
       ],
       "dailyEligible": true
     },
@@ -5594,7 +5596,8 @@
         "British music",
         "1999",
         "Tours",
-        "Source: https://www.eurythmics.com/history/"
+        "Source: https://www.eurythmics.com/history/",
+        "Source: https://www.setlist.fm/setlist/eurythmics/1999/kolnarena-cologne-germany-4bd7237a.html"
       ],
       "dailyEligible": true
     },
@@ -5663,7 +5666,8 @@
         "British music",
         "2005",
         "International charts",
-        "Source: https://en.wikipedia.org/wiki/I%27ve_Got_a_Life"
+        "Source: https://en.wikipedia.org/wiki/I%27ve_Got_a_Life",
+        "Source: https://eurythmicsvideovisionaries.com/history/"
       ],
       "dailyEligible": true
     },
@@ -5938,7 +5942,8 @@
         "British music",
         "1985",
         "Music videos",
-        "Source: https://eurythmicsvideovisionaries.com/videography/"
+        "Source: https://eurythmicsvideovisionaries.com/videography/",
+        "Source: https://mubi.com/en/us/films/eurythmics-would-i-lie-to-you-mv"
       ],
       "dailyEligible": true
     },
@@ -6177,11 +6182,15 @@
         }
       ],
       "verification": "Reopened Official Charts artist and individual Sweet Dreams chart records (one week at number 2); checked listed main UK chart peaks for later releases and all 12 albums. Reopened specialist video credits, Sony label press release, Grammy biography, original Savage LP credits, AllMusic We Too Are One credits, NZ chart archive and official band chronology. Replaced three general citations with more directly relevant sources; narrowed Savage engineer prompt to title track vocal recording. Loaded 81,965 archived records from 804 quiz pack modules, zero failures, and inspected 17 records mentioning Eurythmics in the question or correct answer. The proposed retirement music_0320 duplicates music_0023. Related TV question in Pack 819 remains separate. All 197 numbered stems present in staging; all 238 staged prompts pass exact internal structural validation. Full bank-wide exact screening of revised stem and semantic/source review of every early question not performed in this pass."
+    },
+    "directSourceReview": {
+      "date": "2026-11-29",
+      "verification": "Compared all 29 listed main UK singles chart entries and 12 listed main albums chart entries against Official Charts artist history; 1985 Be Yourself Tonight reached its peak in May, so removed misleading month. All seven Grammy nomination entries including one win match the Recording Academy artist page. Verified 1999 BRIT, 2020 Grammy Hall of Fame, cover photographer Lewis Ziolek, Alan Moulder recording engineer credit on Savage title track, Jean-Baptiste Mondino photography, Mary Lambert and Steven Bauer video credits, Cologne tour date, dance chart run and New Zealand Greatest Hits chart duration via published sources. Archive reloaded in Node: 81,965 exported questions, no failed modules; 17 Eurythmics keyword matches reviewed. Two revised question stems compared directly against every archived stem: no matches. Staging structural validation passes for 238 questions. Numbered Pack 796 unchanged; one original numbered stem now has a revised staging counterpart and must be updated in place retaining its ID at integration. No claim all historical credits or latest branch records independently reviewed."
     }
   },
   "outstanding": [
-    "Final source and fact-level review of obscure international releases, older draft sources and minor recording credits; refreshed bank-wide comparison.",
-    "Pictures and rights; 41 supplements require permanent IDs; deployment and duplicate retirement held. Historic lyric retained."
+    "Final fact-level and source verification of less documented international variants and minor credits; refreshed cross-branch duplicate checks.",
+    "Pictures and rights, 41 unnumbered supplements, update existing 1985 album question in place, duplicate retirement and integration held. Historic lyric retained."
   ],
   "reservedIDs": [
     "music_16060",
