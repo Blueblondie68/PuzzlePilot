@@ -1,7 +1,7 @@
 {
   "artist": "Ace",
   "proposedPack": 835,
-  "status": "STAGED — expanded written audit; bank check and final IDs pending; no live changes",
+  "status": "HELD — written audit; not connected or deployed",
   "originalQuestions": [
     {
       "pack": 152,
@@ -1716,7 +1716,7 @@
   "checks": {
     "withinStaging": "68 unique normalized questions, four distinct options and correct answer present",
     "originalArtistIndex": "one existing Ace question retained; no direct equivalent in this draft",
-    "bankWide": "pending full current bank and alias/incidental mention check",
+    "bankWide": "No exact wording hash collisions in 81,965-question snapshot; no ID or normalized wording matches against 736 newer master questions and 84 held Buggles questions. Existing Ace keyboard question retained. Current master and other staged IDs must be rechecked before deployment.",
     "research": "Singles/B-sides, three albums, charts, production, radio and cover versions expanded; award search did not establish band-specific award."
   },
   "pictures": {
@@ -1773,6 +1773,10 @@
     ]
   },
   "outstanding": [
-    "Current-bank check and final ID allocation; cover and group photo permissions and upload; lyrics only where permitted. Solo careers separate. No verified band-specific awards found in targeted award searches."
+    "Picture assets and permissions; permitted missing lyrics; deployment-time recheck. No confirmed band-specific award found in targeted searches."
+  ],
+  "reservedIDs": [
+    "music_15274",
+    "music_15341"
   ]
 }
