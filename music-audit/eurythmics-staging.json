@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 197 numbered and 48 supplementary written questions; not live",
+  "status": "HELD — 197 numbered questions and 51 supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 4,
@@ -6129,6 +6129,75 @@
         "Source: https://musicchartsarchive.com/artists/eurythmics"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Annie Lennox solo hit appears as a live recording on the second UK CD single of Eurythmics' 17 Again?",
+      "answers": [
+        "Why",
+        "Walking on Broken Glass",
+        "Little Bird",
+        "No More I Love You's"
+      ],
+      "correctAnswer": "Why",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1999",
+        "Singles",
+        "Source: https://eurythmics-ultimate.com/records/0371-eurythmics-17-again-the-uk-cd-single-74321726272/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which DJ remixed Sweet Dreams (Are Made of This) for the first UK CD single of Eurythmics' I've Got a Life?",
+      "answers": [
+        "Steve Angello",
+        "Paul Oakenfold",
+        "David Guetta",
+        "Pete Tong"
+      ],
+      "correctAnswer": "Steve Angello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Singles",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339199"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Whose You're It remix of I've Got a Life appeared on the second UK CD single?",
+      "answers": [
+        "Sander Kleinenberg",
+        "Armin van Buuren",
+        "Tiësto",
+        "Eric Prydz"
+      ],
+      "correctAnswer": "Sander Kleinenberg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "2005",
+        "Singles",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=339199"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -6269,7 +6338,7 @@
   "checks": {
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
-    "internal": "245 distinct normalized stems, four distinct answer choices and correct answer present; 48 supplements without permanent IDs.",
+    "internal": "248 unique normalized stems and four distinct choices including the correct answer; 51 supplementary questions lack permanent IDs.",
     "bankWide": "Existing 175-question check recorded in previous pass. This pass: all 22 new exact stems compared to the 81,965-question saved archive with no matches; all 197 IDs checked against the archive, no overlap. All 197 questions compared against 1,606 newer and held records for exact normalized wording and ID overlap; no matches. Legacy music_0320 retirement held. Fact-level duplication and latest master require recheck before deployment.",
     "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down. Rechecked Sweet Dreams original UK chart run against Official Charts: exactly one week at No. 2 (19 March 1983), corrected previous answer. Added 22 questions on 1985–2010 awards, later releases, tour history, chart peaks and seasonal recording, sourced to consulted pages. Some obscure international variants and minor credits remain unverified.",
     "publicDomainLyrics": {
@@ -6351,11 +6420,16 @@
       "date": "2026-11-29",
       "added": 7,
       "verification": "Opened Music Charts Archive, AllMusic artist biography, Australian chart archive, historical Australian number-one album listing, NZ chart archive and corroborating discography. Executed all 804 quiz pack modules from archived ZIP (81,965 questions, zero failures). Zero exact normalized matches for all seven new stems; reviewed archive hits for artist and relevant titles. Structural validation of all 245 staged entries passed. No refreshed complete cross-branch review performed."
+    },
+    "ukCdFollowUp": {
+      "date": "2026-11-29",
+      "added": 3,
+      "verification": "Opened UK CD2 17 Again (74321726272) release listing, UK 2-CD I've Got a Life (82876748342/352) track listing, and cross-checked Steve Angello remix against RareVinyl. Reconfirmed Touch and Peace US album peaks and Touch/Revenge NZ number ones against Music Charts Archive and charts.nz. Ran all 804 archived modules: 81,965 records, no failures, no exact matches for three new stems; one Steve Angello archive question concerns a different recording. Validated all 248 staging entries structurally. No final cross-branch or exhaustive older source review."
     }
   },
   "outstanding": [
-    "Less-documented international release variants and older source/credit verification remain incomplete; final refreshed bank-wide cross-branch and semantic duplicate screening.",
-    "Picture rights and assets; 48 supplements require permanent IDs; update 1985 album question in place, duplicate retirement and deployment held. Historic lyric retained."
+    "Obscure international versions and older credits not independently verified in full; refreshed whole-bank fact-level checks before integration.",
+    "Pictures and rights; 51 supplements require permanent IDs; update earlier album question in place; duplicate retirement and integration held. Historic lyric retained."
   ],
   "reservedIDs": [
     "music_16060",
