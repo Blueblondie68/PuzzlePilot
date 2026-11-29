@@ -1,7 +1,7 @@
 {
   "artist": "Bananarama",
   "proposedPack": 792,
-  "status": "STAGED — expanded written audit; no live changes",
+  "status": "HELD — expanded written audit, not connected or deployed",
   "originalQuestions": [
     {
       "pack": 23,
@@ -5077,11 +5077,15 @@
   "checks": {
     "pack": "792 absent from all three branches",
     "originalIndex": "15 original artist records across packs 23, 58 and 61; separate Shakespears Sister question in 159",
-    "internal": "122 distinct stems, four distinct answers and one correct answer each; source references attached",
-    "bankWide": "Pending full current bank semantic duplicate and cross-artist checks",
+    "internal": "198 unique IDs and normalized prompts; four distinct options, correct answer present, artist and source tags",
+    "bankWide": "Saved 81,965-question archive checked for normalized wording hashes; zero matches; largest archived music ID 14453. 1270 newer/held records directly checked for exact normalized wording and ID overlap; zero matches. Legacy Cruel Summer versions require clarification; removed reverse Benidorm question. Pack absent on all three branches before creation. Recheck current master and other staged IDs before deployment.",
     "research": "Official biography, label discography, 45cat original UK singles, Official Charts, award finalist and winner lists, official 2026 reissues and announced tour reviewed. Detailed session personnel and some variant releases still need verification. Additional session credits, music-video directors, remix and sleeve credits and 2026 rare editions verified. Some detailed personnel of less documented recordings and international variants remain unverified."
   },
   "outstanding": [
-    "Final bank checks and IDs; more detailed album/session credits and international editions; picture permission and actual asset upload; permitted lyrics."
+    "Picture permissions and actual image upload; missing lyrics only where permitted; deployment-time current-head checks; some less documented session credits and international release variants not fully verified."
+  ],
+  "reservedIDs": [
+    "music_15724",
+    "music_15921"
   ]
 }
