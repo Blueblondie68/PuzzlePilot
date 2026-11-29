@@ -1,5 +1,5 @@
 {
-  "status": "WRITTEN COVERAGE CLOSED — supplement only; pictures, permitted missing lyrics and deployment deferred.",
+  "status": "WRITTEN COVERAGE CLOSED — supplement and eight public-domain lyric questions held; pictures and safe deployment deferred.",
   "originalIds": [
     "music_1181",
     "music_1182",
@@ -539,6 +539,238 @@
         "Source: https://www.richardandkarencarpenter.com/SN_Tryin%27ToGetTheFeelingAgain.htm"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "In the traditional carol O Come, O Come, Emmanuel, featured on Carpenters' Christmas Portrait, complete the words: 'And ransom captive ___'.",
+      "answers": [
+        "Israel",
+        "Egypt",
+        "Rome",
+        "Judah"
+      ],
+      "correctAnswer": "Israel",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "O Come, O Come, Emmanuel",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/o_come_o_come_emmanuel_and_ransom"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional lyrics of What Child Is This?, featured in the Carpenters' Christmas Portrait overture: 'On Mary's lap is ___'.",
+      "answers": [
+        "weeping",
+        "sleeping",
+        "dreaming",
+        "resting"
+      ],
+      "correctAnswer": "sleeping",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "What Child Is This?",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/what_child_is_this_who_laid_to_rest"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional carol Away in a Manger, featured in the Carpenters' Christmas Portrait overture: 'No crib for a ___'.",
+      "answers": [
+        "throne",
+        "king",
+        "bed",
+        "child"
+      ],
+      "correctAnswer": "bed",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "Away in a Manger",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/away_in_a_manger_no_crib_for_a_bed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional English lyrics of O Come, All Ye Faithful, featured on Carpenters' Christmas Portrait: 'Joyful and ___'.",
+      "answers": [
+        "peaceful",
+        "thankful",
+        "hopeful",
+        "triumphant"
+      ],
+      "correctAnswer": "triumphant",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "O Come, All Ye Faithful",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/o_come_all_ye_faithful_joyful_and_triump"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional lyrics of I Saw Three Ships, featured on Carpenters' Christmas Portrait: 'Come sailing in on Christmas Day in the ___'.",
+      "answers": [
+        "morning",
+        "evening",
+        "snow",
+        "night"
+      ],
+      "correctAnswer": "morning",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "I Saw Three Ships",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/i_saw_three_ships_come_sailing_in"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the original lyrics of Jingle Bells, recorded by Carpenters on Christmas Portrait: 'In a one-horse open ___'.",
+      "answers": [
+        "cart",
+        "sleigh",
+        "carriage",
+        "wagon"
+      ],
+      "correctAnswer": "sleigh",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1978",
+        "Christmas Portrait",
+        "Jingle Bells",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://www.loc.gov/item/2017764780/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional lyrics of It Came Upon the Midnight Clear, featured on Carpenters' An Old-Fashioned Christmas: 'To touch their harps of ___'.",
+      "answers": [
+        "silver",
+        "wood",
+        "gold",
+        "brass"
+      ],
+      "correctAnswer": "gold",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1984",
+        "An Old-Fashioned Christmas",
+        "It Came Upon the Midnight Clear",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/it_came_upon_the_midnight_clear"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Carpenters",
+      "question": "Complete the traditional English lyrics of O Holy Night, recorded by Carpenters on An Old-Fashioned Christmas: 'The stars are brightly ___'.",
+      "answers": [
+        "glowing",
+        "burning",
+        "gleaming",
+        "shining"
+      ],
+      "correctAnswer": "shining",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Carpenters",
+        "Artist: Carpenters",
+        "American music",
+        "Pop",
+        "1984",
+        "An Old-Fashioned Christmas",
+        "O Holy Night",
+        "christmas",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Source: https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+        "Source: https://hymnary.org/text/o_holy_night_the_stars_are_brightly_shin"
+      ],
+      "dailyEligible": true
     }
   ],
   "picturePlan": {
@@ -748,8 +980,8 @@
   },
   "remaining": [
     "Picture rights and binary uploads",
-    "Copyright-permitted missing lyrics",
-    "Safe deployment and permanent IDs; apply two corrections to existing Pack 827."
+    "Safe deployment and permanent IDs; apply two corrections to existing Pack 827.",
+    "Final ID assignment and current-bank duplicate scan for eight public-domain lyric additions; no reuse of the same lyric fragment in other artist rounds."
   ],
   "targetPack": 827,
   "base": {
@@ -778,6 +1010,12 @@
           "source": "https://www.officialcharts.com/artist/14139/carpenters/"
         }
       ]
+    },
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 8,
+      "source": "https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
+      "scope": "Traditional texts and pre-1929 English lyrics; album liner notes confirm recordings or overture inclusions. Questions refer to traditional lyrics, not necessarily vocal performances of the specific fragments. Different fragments from Pack 800. Checked normalized prompts against live Pack 827, Pack 800 and the held Carpenters supplement only. Full current-bank check remains outstanding."
     }
   }
 }
