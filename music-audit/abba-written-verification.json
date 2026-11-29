@@ -6628,6 +6628,460 @@
         "Source: https://abbasite.com/articles/abba-for-the-last-time/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA deluxe album contains a spoken-word recording intended to promote the group's 1973 Swedish folkpark tour?",
+      "answers": [
+        "Ring Ring",
+        "Waterloo",
+        "Arrival",
+        "ABBA – The Album"
+      ],
+      "correctAnswer": "Ring Ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Rarities",
+        "1973",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which two languages were used for alternate recordings of Waterloo in addition to the original Swedish and English versions?",
+      "answers": [
+        "Spanish and Italian",
+        "German and French",
+        "French and Dutch",
+        "German and Portuguese"
+      ],
+      "correctAnswer": "German and French",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Foreign-language recordings",
+        "1974",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA song is Wer im Wartesaal der Liebe steht the German version of?",
+      "answers": [
+        "Ring Ring",
+        "Disillusion",
+        "Another Town, Another Train",
+        "He Is Your Brother"
+      ],
+      "correctAnswer": "Another Town, Another Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Ring Ring",
+        "Foreign-language recordings",
+        "1973",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Arrival hit was recorded in Spanish as La Reina del Baile?",
+      "answers": [
+        "Knowing Me, Knowing You",
+        "Money, Money, Money",
+        "Fernando",
+        "Dancing Queen"
+      ],
+      "correctAnswer": "Dancing Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Arrival",
+        "Foreign-language recordings",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song from ABBA – The Album was recorded in Spanish as Al Andar?",
+      "answers": [
+        "Move On",
+        "Eagle",
+        "I Wonder (Departure)",
+        "One Man, One Woman"
+      ],
+      "correctAnswer": "Move On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA – The Album",
+        "Foreign-language recordings",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA title had two separate 1974 remixes, one issued as a UK single and the other on the North American Waterloo album?",
+      "answers": [
+        "People Need Love",
+        "Ring Ring",
+        "Honey, Honey",
+        "He Is Your Brother"
+      ],
+      "correctAnswer": "Ring Ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Waterloo",
+        "Ring Ring",
+        "Remixes",
+        "1974",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which song from Arrival is heard in an early mix in the TV film ABBA-dabba-dooo!! included with the deluxe album?",
+      "answers": [
+        "Tiger",
+        "That's Me",
+        "When I Kissed the Teacher",
+        "Dum Dum Diddle"
+      ],
+      "correctAnswer": "When I Kissed the Teacher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Arrival",
+        "Television",
+        "Alternate mix",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which non-album ABBA single features a longer version on the 1994 Thank You for the Music box set and the deluxe Voulez-Vous album?",
+      "answers": [
+        "Fernando",
+        "Under Attack",
+        "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "Summer Night City"
+      ],
+      "correctAnswer": "Summer Night City",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Voulez-Vous",
+        "Rarities",
+        "Alternate mix",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which Swedish instrumental and previously unreleased ABBA song appear on Live at Wembley Arena but not on the group's studio albums?",
+      "answers": [
+        "Gammal fäbodpsalm and I'm Still Alive",
+        "Intermezzo No. 1 and Get on the Carousel",
+        "Arrival and I Am the City",
+        "Tivedshambo and Dream World"
+      ],
+      "correctAnswer": "Gammal fäbodpsalm and I'm Still Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Live at Wembley Arena",
+        "Live recordings",
+        "2014",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "On which date was the complete concert released as ABBA's Live at Wembley Arena recorded?",
+      "answers": [
+        "6 November 1979",
+        "10 November 1979",
+        "11 March 1977",
+        "27 April 1981"
+      ],
+      "correctAnswer": "10 November 1979",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Live at Wembley Arena",
+        "Tour",
+        "1979",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many songs are included on ABBA's 1986 live album ABBA Live?",
+      "answers": [
+        "9",
+        "19",
+        "14",
+        "25"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "ABBA Live",
+        "Live recordings",
+        "1986",
+        "Source: https://abbaomnibus.com/discs/bare-minimum-abba-collection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation reached No. 17 on the main UK Albums Chart in 1983?",
+      "answers": [
+        "Absolute ABBA",
+        "Love Stories",
+        "More ABBA Gold",
+        "Thank You for the Music"
+      ],
+      "correctAnswer": "Thank You for the Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Compilations",
+        "1983",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation released in 1988 reached No. 70 on the main UK Albums Chart?",
+      "answers": [
+        "Absolute ABBA",
+        "The Definitive Collection",
+        "Love Stories",
+        "18 Hits"
+      ],
+      "correctAnswer": "Absolute ABBA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Compilations",
+        "1988",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation reached No. 51 on the main UK Albums Chart in 1998?",
+      "answers": [
+        "Number Ones",
+        "Love Stories",
+        "Absolute ABBA",
+        "More ABBA Gold"
+      ],
+      "correctAnswer": "Love Stories",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Compilations",
+        "1998",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which ABBA compilation released in 2001 peaked at No. 17 on the main UK Albums Chart?",
+      "answers": [
+        "18 Hits",
+        "Number Ones",
+        "The Definitive Collection",
+        "ABBA Oro"
+      ],
+      "correctAnswer": "The Definitive Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Compilations",
+        "2001",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "What was the main UK Albums Chart peak of ABBA's The Singles – The First Fifty Years in 2024?",
+      "answers": [
+        "1",
+        "7",
+        "27",
+        "17"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "Compilations",
+        "2024",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "How many weeks has ABBA Gold spent at No. 1 on the main UK Albums Chart, according to Official Charts as at November 2026?",
+      "answers": [
+        "Eight",
+        "Four",
+        "Ten",
+        "Eleven"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "Charts",
+        "UK",
+        "ABBA Gold",
+        "Source: https://www.officialcharts.com/artist/8604/abba/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "ABBA",
+      "question": "Which member of ABBA sang lead on Head Over Heels?",
+      "answers": [
+        "Anni-Frid Lyngstad",
+        "Agnetha Fältskog",
+        "Benny Andersson",
+        "Björn Ulvaeus"
+      ],
+      "correctAnswer": "Agnetha Fältskog",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "ABBA",
+        "Artist: ABBA",
+        "Swedish music",
+        "Pop",
+        "The Visitors",
+        "Vocals",
+        "1981",
+        "Source: https://abbasite.com/articles/the-making-of-the-visitors/"
+      ],
+      "dailyEligible": true
     }
   ],
   "review": {
@@ -6889,6 +7343,15 @@
       "date": "2026-11-29",
       "added": 19,
       "scope": "Read official artist essays on Voulez-Vous, Super Trouper, The Visitors and the final 1982 sessions. Compared new claims with previous staged list and actual snapshot candidate matches; distinct track vocal, recording, promotional and personnel facts. Normalized exact stems screened against 1155 question strings from Pack 821, subsequent five live packs, and staged 833; no matches. Full exact snapshot and cross-stage check for these new entries still to do; full written sign-off not claimed."
+    },
+    "catalogueClosure": {
+      "date": "2026-11-29",
+      "added": 18,
+      "source": "https://abbaomnibus.com/discs/bare-minimum-abba-collection/",
+      "scope": "Compared published collection of unique recordings, foreign-language versions and alternate mixes with existing written coverage; added omitted key variants and live tracks, plus missing UK charted compilations and a lead vocal. All nine studio albums and international standard album tracks already represented. Rechecked latest 19 entries against the official Voulez-Vous, Super Trouper, The Visitors and final 1982 sessions articles; all supported. No additional speculative historical awards included. Earlier 265 staged prompts: 265 unique normalized fingerprints, zero matches against all 81,965 loaded bank entries and all exported arrays in the ZIP. All 265 also compared against 1,427 questions in 15 other staging files; zero exact matches. Candidate comparison against Pack 821 and within staging (17 pairs selected using common significant tokens and same correct answer or high similarity) found no same tested fact; 131 non-ABBA-topic snapshot title/name candidates inspected, with unrelated homonyms and distinct covers/TV references distinguished. These are targeted semantic checks, not proof of exhaustive semantic uniqueness. All 283 stems screened against 1155 live/newer/unconnected question strings: zero exact matches. Latest additions still need snapshot and cross-stage screening. Further international chart and track-level credit coverage cannot yet be certified exhaustive.",
+      "priorSnapshotCount": 81965,
+      "priorStagedExactMatches": 0,
+      "newerCount": 1155
     }
   }
 }
