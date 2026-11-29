@@ -782,8 +782,7 @@ const questions = [
       "Pop",
       "1995",
       "near_miss_no_1",
-      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950212/750140/",
-      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950219/750140/"
+      "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
     ],
     "dailyEligible": true
   },
@@ -809,8 +808,7 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
-      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950212/750140/",
-      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19950219/750140/"
+      "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
     ],
     "dailyEligible": true
   },
@@ -3162,7 +3160,8 @@ const questions = [
       "Pop",
       "2016",
       "Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox",
+      "Source: https://www.noise11.com/news/jeff-lynne-and-annie-lennox-in-line-for-daytime-emmy-awards-20160325"
     ],
     "dailyEligible": true
   },
@@ -3817,7 +3816,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
   },
@@ -3843,7 +3842,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
   },
@@ -3869,7 +3868,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
   },
@@ -3973,7 +3972,6 @@ const questions = [
       "Pop",
       "2003",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/5871fb1f-0238-4fa9-8a4a-ac0c1168b25a",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -4211,8 +4209,8 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox",
-      "Source: https://musicbrainz.org/release/8373d50f-65cf-41a6-bde5-e0df83c7d508"
+      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/",
+      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
     ],
     "dailyEligible": true
   },
@@ -4238,8 +4236,8 @@ const questions = [
       "Pop",
       "2014",
       "Recording credits",
-      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox",
-      "Source: https://musicbrainz.org/release/8373d50f-65cf-41a6-bde5-e0df83c7d508"
+      "Source: https://eurythmics-ultimate.com/annie-lennox-nostalgia-album-credits/",
+      "Source: https://www.allaboutjazz.com/album/nostalgia-annie-lennox"
     ],
     "dailyEligible": true
   },
@@ -4474,7 +4472,7 @@ const questions = [
       "Pop",
       "1998",
       "Film music",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://eurythmics-ultimate.com/100-beautiful-songs-annie-lennox-song-list-and-listening-2/"
     ],
     "dailyEligible": true
   },
@@ -4552,7 +4550,7 @@ const questions = [
       "Pop",
       "2006",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://eurythmics-ultimate.com/ultimate-eurythmics-interview-with-yungchen-lhamo/"
     ],
     "dailyEligible": true
   },
@@ -4560,7 +4558,7 @@ const questions = [
     "id": "music_16498",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which Annie Lennox recording appeared on the Diana, Princess of Wales tribute album?",
+    "question": "Which Eurythmics song did Annie Lennox re-record solo for the Diana, Princess of Wales tribute album?",
     "answers": [
       "Why",
       "Angel",
@@ -4579,7 +4577,8 @@ const questions = [
       "1997",
       "Charity",
       "charity",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://en.wikipedia.org/wiki/Annie_Lennox",
+      "Source: https://en.wikipedia.org/wiki/Diana%2C_Princess_of_Wales%3A_Tribute"
     ],
     "dailyEligible": true
   },
@@ -4709,7 +4708,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
   },
@@ -4735,7 +4734,7 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
+      "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
   },
@@ -4917,7 +4916,7 @@ const questions = [
       "Pop",
       "2009",
       "Collaborations",
-      "Source: https://annie-lennox.com/collection.htm"
+      "Source: https://musicbrainz.org/release/471c1035-1fbb-31fc-b473-1d4ea67ecc8b"
     ],
     "dailyEligible": true
   },
@@ -5154,7 +5153,7 @@ const questions = [
       "Pop",
       "1997",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://eurythmics-ultimate.com/the-ultimate-eurythmics-archives-library-press-releases/"
     ],
     "dailyEligible": true
   },
@@ -5206,7 +5205,7 @@ const questions = [
       "Pop",
       "2006",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://eurythmics-ultimate.com/100-beautiful-songs-annie-lennox-song-list-and-listening/"
     ],
     "dailyEligible": true
   },
@@ -5232,7 +5231,7 @@ const questions = [
       "Pop",
       "1994",
       "Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
     ],
     "dailyEligible": true
   },
@@ -5414,7 +5413,8 @@ const questions = [
       "Pop",
       "2016",
       "Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox",
+      "Source: https://www.noise11.com/news/jeff-lynne-and-annie-lennox-in-line-for-daytime-emmy-awards-20160325"
     ],
     "dailyEligible": true
   },
@@ -5440,7 +5440,7 @@ const questions = [
       "Pop",
       "1995",
       "Artwork",
-      "Source: https://eurythmics-ultimate.com/annie-lennoxs-album-medusa-has-just-turned-30-join-us-in-our-celebration-where-we-explore-a-legacy-of-sound-imagery-and-success/"
+      "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
   },
@@ -5544,6 +5544,7 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Source: https://www.allmusic.com/song/mama-mt0003266960",
       "Source: https://www.covermesongs.com/2020/09/in-the-spotlight-annie-lennox.html"
     ],
     "dailyEligible": true
@@ -6065,7 +6066,7 @@ const questions = [
       "Pop",
       "2011",
       "Exhibitions",
-      "Source: https://www.annielennox.com/the-house-of-annie-lennox-exhibition-at-the-va-museum-london/"
+      "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
     ],
     "dailyEligible": true
   },
@@ -6121,7 +6122,7 @@ const questions = [
       "UK charts",
       "christmas",
       "A Christmas Cornucopia",
-      "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
+      "Source: https://www.officialcharts.com/songs/annie-lennox-universal-child/"
     ],
     "dailyEligible": true
   },
@@ -6147,8 +6148,7 @@ const questions = [
       "Pop",
       "1992",
       "Video albums",
-      "Source: https://en.wikipedia.org/wiki/Diva_(Annie_Lennox_album)",
-      "Source: https://www.classicpopmag.com/features/classic-album/annie-lennox-diva/"
+      "Source: https://eurythmics-ultimate.com/annie-lennox-diva-25/"
     ],
     "dailyEligible": true
   },
@@ -6200,7 +6200,7 @@ const questions = [
       "Pop",
       "2009",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://musicvideo.fandom.com/wiki/Shining_Light"
     ],
     "dailyEligible": true
   },
@@ -6208,14 +6208,14 @@ const questions = [
     "id": "music_16559",
     "category": "Music",
     "topic": "Annie Lennox",
-    "question": "Which director made the music video for Annie Lennox and David Gray's Full Steam?",
+    "question": "At which London landmark was the video for David Gray and Annie Lennox's Full Steam filmed?",
     "answers": [
-      "Andy Morahan",
-      "David Fincher",
-      "Michel Gondry",
-      "Anton Corbijn"
+      "Battersea Power Station",
+      "Tower Bridge",
+      "Alexandra Palace",
+      "Somerset House"
     ],
-    "correctAnswer": "Andy Morahan",
+    "correctAnswer": "Battersea Power Station",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -6226,7 +6226,7 @@ const questions = [
       "Pop",
       "2009",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
+      "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-annie-lennox-and-david-gray/"
     ],
     "dailyEligible": true
   },
