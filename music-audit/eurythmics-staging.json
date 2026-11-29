@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 225 written questions staged; integration pending",
+  "status": "HELD — 232 written questions staged; integration pending",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5666,6 +5666,167 @@
         "Source: https://www.eurythmics.com/history/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who directed the music video for Eurythmics' Love Is a Stranger?",
+      "answers": [
+        "Willy Smax",
+        "Mike Brady",
+        "Duncan Gibbins",
+        "Derek Burbidge"
+      ],
+      "correctAnswer": "Mike Brady",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1982",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who co-directed the Sweet Dreams (Are Made of This) music video with Dave Stewart?",
+      "answers": [
+        "Chris Ashbrook",
+        "Russell Mulcahy",
+        "David Mallet",
+        "Steve Barron"
+      ],
+      "correctAnswer": "Chris Ashbrook",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1983",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who directed the music video for Eurythmics' Missionary Man?",
+      "answers": [
+        "Duncan Gibbins",
+        "Willy Smax",
+        "Mike Brady",
+        "Chris Ashbrook"
+      ],
+      "correctAnswer": "Willy Smax",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1986",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which director collaborated with Eurythmics on the Savage video album?",
+      "answers": [
+        "Mary Lambert",
+        "Paula Greif",
+        "Sophie Muller",
+        "Diane Martel"
+      ],
+      "correctAnswer": "Sophie Muller",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1987",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many individual song videos were created for Eurythmics' Savage video album?",
+      "answers": [
+        "4",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1987",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/videography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who directed the main concert and narrative footage of Eurythmics' Sweet Dreams video album?",
+      "answers": [
+        "Derek Burbidge",
+        "Mike Brady",
+        "Willy Smax",
+        "Sophie Muller"
+      ],
+      "correctAnswer": "Derek Burbidge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1983",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/eurythmics-video-compilation-dvds-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which director made the music video for Eurythmics' Who's That Girl?",
+      "answers": [
+        "Willy Smax",
+        "Chris Ashbrook",
+        "Duncan Gibbins",
+        "Derek Burbidge"
+      ],
+      "correctAnswer": "Duncan Gibbins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1983",
+        "Music videos",
+        "Source: https://eurythmicsvideovisionaries.com/eurythmics-video-compilation-dvds-2/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5830,6 +5991,11 @@
       "date": "2026-11-29",
       "added": 8,
       "verification": "Opened official band chronology and New Zealand chart archive; used Official Charts individual records to confirm Love Is a Stranger peak 6 and 1984 peak 23 despite inconsistencies in band chronology. Strengthened ceremony performance citation using the Songwriters Hall of Fame itself. Executed all 804 archived pack modules in Node (81,965 records, zero failures); compared eight normalized new question stems with all archived stems, zero matches. Reviewed 17 archive keyword hits. All 225 staged questions validated for distinct normalized wording and four distinct choices with correct answer. Other held and latest live packs not screened in this pass; obscure international variants and older sources remain outstanding."
+    },
+    "videoFollowUp": {
+      "date": "2026-11-29",
+      "added": 7,
+      "verification": "Opened Official Charts main singles and album listings and checked the peaks against existing coverage; specialist Eurythmics Video Visionaries videography and home video listings, corroborated by the discography and contemporary Music Week search excerpt, supported seven new video questions. Executed 804 archived quiz pack modules (81,965 records), checked all seven normalized stems with zero matches and examined 17 relevant archive records. Reviewed artist staging and numbered files for Eurythmics, Annie Lennox, Dave Stewart and The Tourists for director names; related Annie Lennox solo video references are not Eurythmics director facts. All 232 staged questions pass structural validation. No refreshed full-branch semantic check; no new permanent IDs."
     }
   },
   "outstanding": [
