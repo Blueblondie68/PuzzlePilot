@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 238 written questions staged; integration pending",
+  "status": "HELD — 197 numbered and 41 supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5532,7 +5532,7 @@
     {
       "category": "Music",
       "topic": "Eurythmics",
-      "question": "Which recording engineer worked on Eurythmics' Savage alongside Fred Defaye and Mani Guiot?",
+      "question": "Which engineer recorded Annie Lennox's lead vocal on the title track of Eurythmics' Savage?",
       "answers": [
         "John Punter",
         "Hugh Padgham",
@@ -5548,7 +5548,7 @@
         "British music",
         "1987",
         "Recording credits",
-        "Source: https://www.eurythmics.com/history/"
+        "Source: https://www.musik-sammler.de/release/eurythmics-savage-lp-382020/"
       ],
       "dailyEligible": true
     },
@@ -5571,7 +5571,7 @@
         "British music",
         "1989",
         "Artwork",
-        "Source: https://www.eurythmics.com/history/"
+        "Source: https://www.allmusic.com/album/we-too-are-one-mw0000200915"
       ],
       "dailyEligible": true
     },
@@ -5663,7 +5663,7 @@
         "British music",
         "2005",
         "International charts",
-        "Source: https://www.eurythmics.com/history/"
+        "Source: https://en.wikipedia.org/wiki/I%27ve_Got_a_Life"
       ],
       "dailyEligible": true
     },
@@ -6138,10 +6138,50 @@
       "date": "2026-11-29",
       "added": 6,
       "verification": "Sony/Legacy original press release confirms first Peace vinyl release, retrospective DJ and repeat ASCAP recognition; specialist videography confirms director and actor; Recording Academy Annie Lennox biography confirms 1984 Grammy performance. Rechecked 1990 Savage Grammy nomination and chart peaks for Touch Dance, 1984, Revenge, Live 1983–1989, Ultimate Collection and both 1991 singles. Executed all 804 archive pack modules: 81,965 exported records, zero module failures and zero exact normalized stem matches for six additions. Reviewed 17 archive records matching Eurythmics, Eurythmix or new names. All 238 staged stems distinct with four options and correct answer. No refreshed cross-branch check performed for these six; further obscure catalogue and prior-source verification remains."
+    },
+    "reconciliation": {
+      "date": "2026-11-29",
+      "staged": 238,
+      "numbered": 197,
+      "unnumbered": 41,
+      "exactRelated": [
+        {
+          "file": "music-audit/annie-lennox-staging.json",
+          "count": 242,
+          "exact": []
+        },
+        {
+          "file": "music-audit/dave-stewart-staging.json",
+          "count": 138,
+          "exact": []
+        },
+        {
+          "file": "music-audit/tourists-staging.json",
+          "count": 82,
+          "exact": []
+        },
+        {
+          "file": "music-audit/shakespears-sister-staging.json",
+          "count": 119,
+          "exact": []
+        },
+        {
+          "file": "quiz_pack798.js",
+          "count": 67,
+          "exact": []
+        },
+        {
+          "file": "quiz_pack800.js",
+          "count": 242,
+          "exact": []
+        }
+      ],
+      "verification": "Reopened Official Charts artist and individual Sweet Dreams chart records (one week at number 2); checked listed main UK chart peaks for later releases and all 12 albums. Reopened specialist video credits, Sony label press release, Grammy biography, original Savage LP credits, AllMusic We Too Are One credits, NZ chart archive and official band chronology. Replaced three general citations with more directly relevant sources; narrowed Savage engineer prompt to title track vocal recording. Loaded 81,965 archived records from 804 quiz pack modules, zero failures, and inspected 17 records mentioning Eurythmics in the question or correct answer. The proposed retirement music_0320 duplicates music_0023. Related TV question in Pack 819 remains separate. All 197 numbered stems present in staging; all 238 staged prompts pass exact internal structural validation. Full bank-wide exact screening of revised stem and semantic/source review of every early question not performed in this pass."
     }
   },
   "outstanding": [
-    "Picture rights and actual asset upload; permitted missing lyrics; current-head and fact-level verification at deployment. Obscure international variants and minor recording credits are not exhaustively established."
+    "Final source and fact-level review of obscure international releases, older draft sources and minor recording credits; refreshed bank-wide comparison.",
+    "Pictures and rights; 41 supplements require permanent IDs; deployment and duplicate retirement held. Historic lyric retained."
   ],
   "reservedIDs": [
     "music_16060",
