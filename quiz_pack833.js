@@ -1145,7 +1145,8 @@ const questions = [
       "Duos",
       "2010",
       "Live performances",
-      "Source: https://www.theguardian.com/music/2010/sep/29/buggles-lost-gig-review"
+      "Source: https://www.theguardian.com/music/2010/sep/29/buggles-lost-gig-review",
+      "charity"
     ],
     "dailyEligible": true
   },
@@ -1886,7 +1887,8 @@ const questions = [
       "Duos",
       "1980",
       "Awards",
-      "Source: https://musicforstowaways.wordpress.com/2018/11/01/ivor-novello-awards-the-1980s/"
+      "Source: https://musicforstowaways.wordpress.com/2018/11/01/ivor-novello-awards-the-1980s/",
+      "Source: https://www.roundhillmusic.com/news/round-hill-administration-deal-video-killed-the-radio-star"
     ],
     "dailyEligible": true
   },
@@ -1914,7 +1916,7 @@ const questions = [
       "Duos",
       "1979",
       "US charts",
-      "Source: https://en.wikipedia.org/wiki/The_Buggles_discography"
+      "Source: https://www.chartreign.com/song/71834?chart=uk-singles"
     ],
     "dailyEligible": true
   },
@@ -1970,7 +1972,7 @@ const questions = [
       "Duos",
       "1982",
       "International charts",
-      "Source: https://dutchcharts.nl/showperson.asp?name=Geoff+Downes"
+      "Source: https://hitparade.ch/song/Buggles/Lenny-12535"
     ],
     "dailyEligible": true
   },
@@ -1998,7 +2000,7 @@ const questions = [
       "Duos",
       "1979",
       "Songwriters",
-      "Source: https://musicbrainz.org/release/3690e9d6-9d42-43e0-80bb-3b20c8f153d8"
+      "Source: https://www.45cat.com/record/dusty4"
     ],
     "dailyEligible": true
   },
@@ -2054,6 +2056,7 @@ const questions = [
       "Duos",
       "1980",
       "Production",
+      "Source: https://www.albumoftheyear.org/song/174473-the-plastic-age/",
       "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
     ],
     "dailyEligible": true
@@ -2082,6 +2085,7 @@ const questions = [
       "Duos",
       "1980",
       "Session musicians",
+      "Source: https://www.albumoftheyear.org/song/174473-the-plastic-age/",
       "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
     ],
     "dailyEligible": true
@@ -2110,6 +2114,7 @@ const questions = [
       "Duos",
       "1982",
       "TV crossover",
+      "Source: https://www.electricityclub.co.uk/tag/abc/page/2/",
       "Source: https://en.wikipedia.org/wiki/Adventures_in_Modern_Recording"
     ],
     "dailyEligible": true
@@ -2166,7 +2171,7 @@ const questions = [
       "Duos",
       "1980",
       "Influences",
-      "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
+      "Source: https://dcsaudio.com/edit/revisiting-the-buggles"
     ],
     "dailyEligible": true
   },
@@ -2195,6 +2200,177 @@ const questions = [
       "1979",
       "Original recordings",
       "Source: https://en.wikipedia.org/wiki/The_Age_of_Plastic"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15268",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which group opened for The Buggles at their 2010 Lost Gig?",
+    "answers": [
+      "The Human League",
+      "Heaven 17",
+      "Orchestral Manoeuvres in the Dark",
+      "Pet Shop Boys"
+    ],
+    "correctAnswer": "Orchestral Manoeuvres in the Dark",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "2010",
+      "Live performances",
+      "charity",
+      "Source: https://www.last.fm/event/1634220%2BThe%2BBuggles%2B-%2BThe%2BLost%2BGig"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15269",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "At which London venue did The Buggles perform their first full-length concert?",
+    "answers": [
+      "The Roundhouse",
+      "The Borderline",
+      "The 100 Club",
+      "Supperclub"
+    ],
+    "correctAnswer": "Supperclub",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "2010",
+      "Live performances",
+      "charity",
+      "Source: https://www.theguardian.com/music/2010/sep/29/buggles-lost-gig-review"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15270",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which Buggles co-founder left to form the Camera Club?",
+    "answers": [
+      "Bruce Woolley",
+      "Geoff Downes",
+      "Trevor Horn",
+      "Hans Zimmer"
+    ],
+    "correctAnswer": "Bruce Woolley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1979",
+      "Members",
+      "Source: https://www.bondegezou.co.uk/wnth.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15271",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which Liquid Gold keyboard player recorded 'Film Star', written by Trevor Horn and Geoff Downes?",
+    "answers": [
+      "David Grant",
+      "Tom Marshall",
+      "Paul Hardcastle",
+      "Thomas Dolby"
+    ],
+    "correctAnswer": "Tom Marshall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1981",
+      "Songwriters",
+      "Source: https://thestrangebrew.co.uk/tom-marshall/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15272",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which studio album did The Buggles perform in its entirety at The Lost Gig?",
+    "answers": [
+      "Adventures in Modern Recording",
+      "Drama",
+      "The Age of Plastic",
+      "English Garden"
+    ],
+    "correctAnswer": "The Age of Plastic",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "2010",
+      "Live performances",
+      "charity",
+      "Source: https://theartofnoiseonline.com/REALTESTOF/Latest-News.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15273",
+    "category": "Music",
+    "topic": "The Buggles",
+    "artist": "The Buggles",
+    "question": "Which song won Best Pop Song at the 1980 Ivor Novello Awards, ahead of The Buggles' nominated debut single?",
+    "answers": [
+      "Off the Wall",
+      "Bright Eyes",
+      "The Logical Song",
+      "I Don't Like Mondays"
+    ],
+    "correctAnswer": "I Don't Like Mondays",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Buggles",
+      "Artist: The Buggles",
+      "British music",
+      "Pop",
+      "Synth-pop",
+      "Duos",
+      "1980",
+      "Awards",
+      "Source: https://musicforstowaways.wordpress.com/2018/11/01/ivor-novello-awards-the-1980s/"
     ],
     "dailyEligible": true
   }
