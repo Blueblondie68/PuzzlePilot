@@ -29,7 +29,7 @@ const questions = [
     "id": "music_15412",
     "category": "Music",
     "topic": "The Bangles",
-    "question": "What name did The Bangles use when they first emerged?",
+    "question": "What name did The Bangles use on their first single before becoming The Bangles?",
     "answers": [
       "The Bracelets",
       "The Bangs",
@@ -796,7 +796,8 @@ const questions = [
       "Pop rock",
       "1986",
       "B-sides",
-      "Source: https://www.45cat.com/artist/bangles/uk"
+      "Source: https://www.45cat.com/artist/bangles/uk",
+      "dance_craze"
     ],
     "dailyEligible": true
   },
@@ -2857,7 +2858,8 @@ const questions = [
       "Pop rock",
       "1987",
       "Awards",
-      "Source: https://en.wikipedia.org/wiki/American_Video_Awards"
+      "Source: https://www.latimes.com/archives/la-xpm-1987-02-28-ca-6433-story.html",
+      "dance_craze"
     ],
     "dailyEligible": true
   },
@@ -3033,6 +3035,681 @@ const questions = [
       "2005",
       "Members",
       "Source: https://www.thebangles.com/about_thebangles.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15532",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which singer chose The Bangles as an opening act for her 1984 Fun Tour?",
+    "answers": [
+      "Cyndi Lauper",
+      "Madonna",
+      "Pat Benatar",
+      "Tina Turner"
+    ],
+    "correctAnswer": "Cyndi Lauper",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1984",
+      "Tours",
+      "Source: https://apnews.com/article/b867d32bfdb46a12df777d49e21baca2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15533",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "In which year did The Bangles resume global touring following their original hiatus?",
+    "answers": [
+      "1994",
+      "2000",
+      "1996",
+      "2003"
+    ],
+    "correctAnswer": "2000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2000",
+      "Tours",
+      "Source: https://www.thebangles.com/about_thebangles.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15534",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which bassist toured with The Bangles after Michael Steele's departure and had previously played with the pre-Bangles group Those Girls?",
+    "answers": [
+      "Kathy Valentine",
+      "Charlotte Caffey",
+      "Amanda Hills",
+      "Gail Ann Dorsey"
+    ],
+    "correctAnswer": "Amanda Hills",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2005",
+      "Touring musicians",
+      "Source: https://www.thebangles.com/about_thebangles.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15535",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which Bangles song features a string arrangement by Jimmie Haskell on their debut album?",
+    "answers": [
+      "Hero Takes a Fall",
+      "Dover Beach",
+      "James",
+      "More Than Meets the Eye"
+    ],
+    "correctAnswer": "More Than Meets the Eye",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1984",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/All_Over_the_Place_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15536",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Who mixed the original All Over the Place album?",
+    "answers": [
+      "Joe Chiccarelli",
+      "Frank Filipetti",
+      "Bob Clearmountain",
+      "Hugh Padgham"
+    ],
+    "correctAnswer": "Joe Chiccarelli",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1984",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/All_Over_the_Place_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15537",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which musician is credited with keyboards alongside David Kahne on Different Light?",
+    "answers": [
+      "Matthew Sweet",
+      "Mitchell Froom",
+      "Todd Rundgren",
+      "David Lindley"
+    ],
+    "correctAnswer": "Mitchell Froom",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1986",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Different_Light"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15538",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which member of Kiss co-wrote 'Make a Play for Her Now' and played 12-string guitar on the recording?",
+    "answers": [
+      "Ace Frehley",
+      "Paul Stanley",
+      "Vinnie Vincent",
+      "Bruce Kulick"
+    ],
+    "correctAnswer": "Vinnie Vincent",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "Session musicians",
+      "Source: https://newikis.com/en/Everything_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15539",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which musician contributed instruments including dobro and bouzouki to Everything?",
+    "answers": [
+      "Ry Cooder",
+      "David Gilmour",
+      "Mark Knopfler",
+      "David Lindley"
+    ],
+    "correctAnswer": "David Lindley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "Session musicians",
+      "Source: https://newikis.com/en/Everything_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15540",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which engineer mixed Everything at Studio 55 in Los Angeles?",
+    "answers": [
+      "Frank Filipetti",
+      "Joe Chiccarelli",
+      "Gary Langan",
+      "Chris Lord-Alge"
+    ],
+    "correctAnswer": "Frank Filipetti",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "Production",
+      "Source: https://newikis.com/en/Everything_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15541",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which singer co-wrote 'Crash and Burn' with Vicki Peterson?",
+    "answers": [
+      "Charlotte Caffey",
+      "Rachel Sweet",
+      "Linda Perry",
+      "Belinda Carlisle"
+    ],
+    "correctAnswer": "Rachel Sweet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "Songwriters",
+      "Source: https://newikis.com/en/Everything_(The_Bangles_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15542",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which Foo Fighters frontman contributed backing vocals as part of the Bangle Boys Choir on Doll Revolution?",
+    "answers": [
+      "Taylor Hawkins",
+      "Josh Homme",
+      "Dave Grohl",
+      "Eddie Vedder"
+    ],
+    "correctAnswer": "Dave Grohl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2003",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15543",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which member of The dB's contributed mandolin, accordion and keyboards to Doll Revolution?",
+    "answers": [
+      "Chris Stamey",
+      "Mitch Easter",
+      "Alex Chilton",
+      "Peter Holsapple"
+    ],
+    "correctAnswer": "Peter Holsapple",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2003",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15544",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Who arranged strings for The Bangles' recording of 'I Will Take Care of You'?",
+    "answers": [
+      "David Campbell",
+      "Jimmie Haskell",
+      "George Martin",
+      "Anne Dudley"
+    ],
+    "correctAnswer": "David Campbell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2003",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Doll_Revolution"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15545",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Who provided bass guitar accompaniment on Sweetheart of the Sun alongside producer Matthew Sweet?",
+    "answers": [
+      "Michael Steele",
+      "Derrick Anderson",
+      "Terry Comer",
+      "John Taylor"
+    ],
+    "correctAnswer": "Derrick Anderson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2011",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15546",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which member of The Cowsills contributed harmony vocals on 'Circles in the Sky'?",
+    "answers": [
+      "Bob Cowsill",
+      "Paul Cowsill",
+      "John Cowsill",
+      "Barry Cowsill"
+    ],
+    "correctAnswer": "John Cowsill",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2011",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15547",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which musician contributed mandolin and pedal steel to Sweetheart of the Sun?",
+    "answers": [
+      "David Kahne",
+      "Peter Buck",
+      "Rusty Anderson",
+      "Greg Leisz"
+    ],
+    "correctAnswer": "Greg Leisz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2011",
+      "Session musicians",
+      "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15548",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which musician wrote 'Open My Eyes', the closing track of Sweetheart of the Sun?",
+    "answers": [
+      "Todd Rundgren",
+      "Elvis Costello",
+      "Prince",
+      "Liam Sternberg"
+    ],
+    "correctAnswer": "Todd Rundgren",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2011",
+      "Songwriters",
+      "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15549",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which single from Sweetheart of the Sun was co-written with Charlotte Caffey?",
+    "answers": [
+      "Under a Cloud",
+      "I'll Never Be Through with You",
+      "Ball N Chain",
+      "One of Two"
+    ],
+    "correctAnswer": "I'll Never Be Through with You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2011",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Sweetheart_of_the_Sun"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15550",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "What UK Albums Chart position did All Over the Place reach?",
+    "answers": [
+      "3",
+      "5",
+      "86",
+      "62"
+    ],
+    "correctAnswer": "86",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1985",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/22369/bangles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15551",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which Bangles single reached No. 56 in the UK when reissued in 1986?",
+    "answers": [
+      "Hero Takes a Fall",
+      "Following",
+      "Manic Monday",
+      "Going Down to Liverpool"
+    ],
+    "correctAnswer": "Going Down to Liverpool",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1986",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/22369/bangles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15552",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which track backed the 1986 UK reissue of 'Going Down to Liverpool'?",
+    "answers": [
+      "Let It Go",
+      "Dover Beach",
+      "Not Like You",
+      "Return Post"
+    ],
+    "correctAnswer": "Let It Go",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1986",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Going_Down_to_Liverpool"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15553",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which Bangles single reached No. 5 on the US Billboard Hot 100 in 1988?",
+    "answers": [
+      "Be with You",
+      "In Your Room",
+      "Following",
+      "Walking Down Your Street"
+    ],
+    "correctAnswer": "In Your Room",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15554",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which album earned The Bangles a US triple-platinum certification?",
+    "answers": [
+      "Everything",
+      "Doll Revolution",
+      "Different Light",
+      "All Over the Place"
+    ],
+    "correctAnswer": "Different Light",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1986",
+      "Certifications",
+      "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15555",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which 1990 Bangles single was included on Greatest Hits and reached No. 41 in New Zealand?",
+    "answers": [
+      "I'll Set You Free",
+      "In Your Room",
+      "The Real World",
+      "Everything I Wanted"
+    ],
+    "correctAnswer": "Everything I Wanted",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1990",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15556",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which 2020 three-CD Bangles compilation reached No. 38 on the UK Albums Chart?",
+    "answers": [
+      "Gold",
+      "Glitter Years: Rarities & Gems",
+      "Super Hits",
+      "The Essential Bangles"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "2020",
+      "Compilations",
+      "Source: https://www.officialcharts.com/artist/22369/bangles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15557",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Who directed the music video for 'Manic Monday'?",
+    "answers": [
+      "Gary Weis",
+      "Leslie Libman",
+      "Tim Pope",
+      "Jim Shea"
+    ],
+    "correctAnswer": "Leslie Libman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1986",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_15558",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Who directed the video for 'In Your Room'?",
+    "answers": [
+      "Tamar Hoffs",
+      "Leslie Libman",
+      "Tamra Davis",
+      "Marty Callner"
+    ],
+    "correctAnswer": "Tamra Davis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "The Bangles",
+      "Artist: The Bangles",
+      "American music",
+      "Pop rock",
+      "1988",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
     ],
     "dailyEligible": true
   }
