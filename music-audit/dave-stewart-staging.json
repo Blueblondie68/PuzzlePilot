@@ -85,7 +85,7 @@
     {
       "category": "Music",
       "topic": "Dave Stewart",
-      "question": "Complete the traditional folk lyric from A Blacksmith Courted Me, recorded by Dave Stewart with Brian Harrison: 'A blacksmith courted me, nine months and ___'.",
+      "question": "Complete the historic folk lyric from A Blacksmith Courted Me, recorded by Dave Stewart with Brian Harrison: 'A blacksmith courted me nine long months and ___'.",
       "answers": [
         "more",
         "better",
@@ -104,6 +104,8 @@
         "Missing lyrics",
         "Public domain lyrics",
         "Source: https://fromwww.traditionalmusic.co.uk/song-midis/Blacksmith.htm",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/",
+        "Source: https://www.lieder.net/lieder/get_text.html?TextId=16688",
         "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-dave-stewart-and-brian-harrison/"
       ],
       "dailyEligible": true
@@ -2032,7 +2034,7 @@
     {
       "category": "Music",
       "topic": "Dave Stewart",
-      "question": "Which track accompanied Lily Was Here on its original UK CD single alongside a remix?",
+      "question": "Which track accompanied Here Comes the Rain Again on the 1989 UK CD single of Dave Stewart and Candy Dulfer's Lily Was Here?",
       "answers": [
         "Cool Nights",
         "New York Hustle",
@@ -2049,7 +2051,8 @@
         "British music",
         "B-sides",
         "1989",
-        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all"
+        "Source: https://www.45cat.com/cdsingle/artist/david-a-stewart/all",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=99022"
       ],
       "dailyEligible": true
     },
@@ -2817,6 +2820,150 @@
         "Source: https://www.diversevinyl.com/product/lucky-numbers/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which guitar manufacturer introduced Dave Stewart's Blackbird signature model in 2011?",
+      "correctAnswer": "Duesenberg",
+      "answers": [
+        "Duesenberg",
+        "Fender",
+        "Gibson",
+        "Gretsch"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Instruments",
+        "2011",
+        "Source: https://www.premierguitar.com/duesenberg-introduces-dave-stewart-blackbird-signature-guitar"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which original Dave Stewart Christmas song had its video included on the DVD accompanying Cocktail Christmas?",
+      "correctAnswer": "Christmas Is for Lovers",
+      "answers": [
+        "Christmas in L.A.",
+        "Rock Fabulous Christmas",
+        "I Want You for Christmas",
+        "Christmas Is for Lovers"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "christmas",
+        "2009",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=499926"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart single from The Blackbird Diaries was released in September 2011?",
+      "correctAnswer": "Can't Get You Out of My Head",
+      "answers": [
+        "Happy to Be Here",
+        "Heart of Stone",
+        "Can't Get You Out of My Head",
+        "Nashville Snow"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Singles",
+        "2011",
+        "Source: https://eurythmics-ultimate.com/discography/dave-stewart-solo-singles-dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "What was the UK Singles Chart peak of Old Habits Die Hard by Mick Jagger and Dave Stewart?",
+      "correctAnswer": "45",
+      "answers": [
+        "65",
+        "45",
+        "15",
+        "25"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "UK charts",
+        "2004",
+        "Source: https://www.officialcharts.com/artist/29897/dave-stewart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart music video released in October 2026 was filmed at a fan's home in Buckinghamshire?",
+      "correctAnswer": "Cry If You Want To",
+      "answers": [
+        "Cry If You Want To",
+        "Your Wishes",
+        "Black Cat",
+        "Thin Ice"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Music videos",
+        "2026",
+        "Source: https://milestonecollective.com/headlines/dave-stewart-releases-new-album-launches-interactive-app/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Dave Stewart and Mick Jagger song won the 2004 Las Vegas Film Critics Society award for Best Song?",
+      "correctAnswer": "Old Habits Die Hard",
+      "answers": [
+        "Ruthless People",
+        "Lonely Without You (This Christmas)",
+        "Let's Make It Up",
+        "Old Habits Die Hard"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "2004",
+        "Source: https://lvfcs.org/sierra-award-winners/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2867,7 +3014,7 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "117 written questions staged; additions have distinct options and correct answer present; permanent IDs pending.",
+    "internal": "123 distinct normalized stems, four distinct options, correct answer present on all; permanent IDs pending.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -2888,10 +3035,17 @@
       "archive": "Executed 804 archived quiz pack modules, 81965 records; compared all 15 new normalized stems, zero exact matches. Searched related titles and inspected matching legacy records; existing Here Comes the Rain Again performer question is not the soundtrack arrangement fact.",
       "other": "Compared 15 normalized stems to five newer master packs and 11 numbered held packs and existing Pack 802 entries; zero exact matches. Still need all-stage fact-level check.",
       "sources": "Official Charts, AllMusic, Bryan Ferry official site, label reissue, Qobuz credits, Stewart interview and award reporting. 1992 BRIT nomination also reported by Billboard December 14 1991 and winner by Music Week March 7 1992. Golden Globes official entry confirms one nomination/one win; shared Eurythmics and Shakespears Sister awards remain in respective artist audits. No claim of complete catalogue verification."
+    },
+    "finalReview": {
+      "date": "2026-11-29",
+      "archive": "Loaded 81,965 archived questions from 804 exported pack arrays. Compared 117 FNV-1a normalized prompt hashes against all 81,965; no matches. Compared two revised stems and six new stems directly against the same archive, no matches. Only Pack 150 music_13069 matched individual artist/major solo title search. This is exact-stem screening, not a guarantee of semantic uniqueness.",
+      "staging": "Compared original 117 to ten held artist audit JSONs and revised 123 to eight other audit JSONs, zero normalized substring matches. Revised and added questions still need refreshed comparison to first ten and numbered held/current live packs.",
+      "sources": "Rechecked UK singles/album charts, 45cat singles, early EP listing, historic folk text, SlyFi tracklist, Nashville album credits, 2025 label release, October 2026 release, 2015 award, 1992 winner, 28-title specialist solo-singles discography and promotional Christmas compilation. Corrected CD single companion-track description and exact folk-text variant. No additional public-domain carols identified on the Christmas compilation. New questions on guitar, Christmas DVD, 2011 single, chart peak, 2026 video and film critics award.",
+      "limitations": "Some obscure production and promotional catalogue credits and earlier questions still have not been independently reverified. Do not mark complete before final verification. No permanent IDs or deployment."
     }
   },
   "outstanding": [
-    "Remaining written review: verify earlier prompts independently (especially obscure singles/credits), complete relevant solo catalogue and additional production credits; distinct group coverage separate.",
-    "Full archive and all staging comparison, permanent IDs, actual picture assets/rights and deployment. Ongoing artist."
+    "Written: remaining independently unverified earlier credits and less documented promotional/production releases; refresh all-branch comparisons for eight changed/new entries. No assumption of complete catalogue coverage.",
+    "Picture rights/assets, permanent IDs, integration and runtime checks. Ongoing artist."
   ]
 }
