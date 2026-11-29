@@ -1,5 +1,5 @@
 {
-  "status": "WRITTEN COVERAGE CLOSED — supplement only; pictures, permitted missing lyrics and safe deployment deferred.",
+  "status": "WRITTEN COVERAGE CLOSED — supplement including traditional missing lyrics held; pictures and safe deployment deferred.",
   "questions": [
     {
       "category": "Music",
@@ -444,6 +444,34 @@
         "Source: https://www.thescottishsun.co.uk/tvandshowbiz/13628069/sandra-lee-martin-lee-brotherhood-man-wife-eurovision-who/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Brotherhood of Man",
+      "question": "Complete the traditional Caribbean lyric from Brown Girl in the Ring, also recorded by Brotherhood of Man: 'Then skip across the ___'.",
+      "answers": [
+        "river",
+        "ocean",
+        "garden",
+        "mountain"
+      ],
+      "correctAnswer": "ocean",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Brotherhood of Man",
+        "Artist: Brotherhood of Man",
+        "British music",
+        "Pop",
+        "Traditional folk",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "Brown Girl in the Ring",
+        "Source: https://www.qobuz.com/us-en/album/presenting-brotherhood-of-man-brotherhood-of-man/wh8jl1gkig2ka",
+        "Source: https://www.mamalisa.com/?c=162&p=1252&t=em",
+        "Source: https://balladindex.org/Ballads/Jek019.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "originalPacks": [],
@@ -701,7 +729,6 @@
   },
   "remaining": [
     "Pictures and rights",
-    "Copyright-permitted missing lyrics",
     "Safe deployment and permanent IDs"
   ],
   "targetPack": 831,
@@ -716,6 +743,11 @@
     "alreadyLive": 121,
     "legacy": 0,
     "newAdded": 19,
-    "total": 140
+    "total": 140,
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 1,
+      "scope": "Qobuz label-supplied credits list Brown Girl in the Ring as traditional; the 1922 Folk-games of Jamaica version reproduced by Mama Lisa documents the specific fragment. Question explicitly tests traditional words, not later arrangement. Searched all 81965 archived question/answer pairs for title and fragment and checked five later connected packs plus ten other held packs for title/fragment; no matches. All remaining staging-only supplements require final comparison and permanent IDs before deployment. Do not reuse the same fragment for Boney M."
+    }
   }
 }
