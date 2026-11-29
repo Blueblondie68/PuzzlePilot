@@ -2860,7 +2860,7 @@
         "Sweden",
         "1972",
         "Source: https://abbaomnibus.com/discs/number-one-singles/",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/",
         "Source: https://en.wikipedia.org/wiki/ABBA_discography"
       ],
       "dailyEligible": true
@@ -5461,7 +5461,7 @@
         "Film",
         "Songwriting",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5486,7 +5486,7 @@
         "Ring Ring",
         "Recording",
         "1973",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5511,7 +5511,7 @@
         "Ring Ring",
         "Recording",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5764,7 +5764,7 @@
         "Ring Ring",
         "Recording",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5789,7 +5789,7 @@
         "Ring Ring",
         "Recording",
         "1973",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -5815,7 +5815,7 @@
         "B-sides",
         "Japan",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
       ],
       "dailyEligible": true
     },
@@ -6046,7 +6046,7 @@
         "Concert",
         "Production",
         "2022",
-        "Source: https://www.ilm.com/vfx/abba-voyage/"
+        "Source: https://auditoria.systems/project/abba-voyage/"
       ],
       "dailyEligible": true
     },
@@ -6072,7 +6072,7 @@
         "Concert",
         "Production",
         "2022",
-        "Source: https://www.ilm.com/vfx/abba-voyage/"
+        "Source: https://auditoria.systems/project/abba-voyage/"
       ],
       "dailyEligible": true
     },
@@ -6098,7 +6098,7 @@
         "Concert",
         "Production",
         "2022",
-        "Source: https://www.ilm.com/vfx/abba-voyage/"
+        "Source: https://auditoria.systems/project/abba-voyage/"
       ],
       "dailyEligible": true
     },
@@ -6150,7 +6150,8 @@
         "Concert",
         "Costumes",
         "2022",
-        "Source: https://www.sohohouse.com/house-notes/issue-006/film-and-entertainment/abba-voyage"
+        "Source: https://www.sohohouse.com/house-notes/issue-006/film-and-entertainment/abba-voyage",
+        "Source: https://www.britishmusicexperience.com/abbavoyage"
       ],
       "dailyEligible": true
     }
@@ -6404,6 +6405,11 @@
       "newerQuestionStrings": 802,
       "newerExactMatches": 0,
       "correctedLinks": 7
+    },
+    "crossStageAndSourceCorrection": {
+      "date": "2026-11-29",
+      "scope": "Compared 246 staged ABBA stems with all 1,427 written entries in 15 other staging files; zero normalized exact matches and no internal exact matches. Cross-artist name/credit matches reviewed, Cilla cover question retained as distinct. Reopened original official Ring Ring, Waterloo, Arrival, People Need Love, third album and German history articles, plus Voyage production supplier credits; corrected official Ring Ring URL to verified -2/ path and replaced ILM citation with actual production credit list. Independently loaded the user ZIP with quiz_bank.js (81,965 questions, 804 connected packs); reviewed 13 non-ABBA-topic artist/member-name matches and 81 selected title matches, no equivalent staged fact identified in those candidate groups. Not an exhaustive semantic comparison or full catalogue sign-off. Pictures, permitted lyrics and deployment remain deferred.",
+      "changedSourceLinks": 10
     }
   }
 }
