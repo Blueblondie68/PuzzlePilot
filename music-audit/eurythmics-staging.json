@@ -5016,6 +5016,35 @@
         "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Complete the historic folk lyric from Farewell to Tarwathie, featured in Eurythmics' 1990 video We Two Are One Too: 'In hopes to find riches in hunting the ___'.",
+      "answers": [
+        "seal",
+        "whale",
+        "shark",
+        "walrus"
+      ],
+      "correctAnswer": "whale",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Scottish folk",
+        "Missing lyrics",
+        "Public domain lyrics",
+        "animals",
+        "Farewell to Tarwathie",
+        "1990",
+        "Source: https://www.chartsurfer.de/artist/eurythmics/we-too-are-one-album_frpnhf.html",
+        "Source: https://mudcat.org/thread.cfm?threadid=40025",
+        "Source: https://www.electricscotland.com/culture/features/singasang/tarwathie.htm"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -5156,9 +5185,14 @@
   "checks": {
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
-    "internal": "197 unique IDs and normalized prompts; four distinct choices, correct answer and artist tag",
+    "internal": "197 unique IDs and normalized prompts; four distinct choices, correct answer and artist tag; one additional public-domain question staged without permanent ID.",
     "bankWide": "Existing 175-question check recorded in previous pass. This pass: all 22 new exact stems compared to the 81,965-question saved archive with no matches; all 197 IDs checked against the archive, no overlap. All 197 questions compared against 1,606 newer and held records for exact normalized wording and ID overlap; no matches. Legacy music_0320 retirement held. Fact-level duplication and latest master require recheck before deployment.",
-    "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down. Rechecked Sweet Dreams original UK chart run against Official Charts: exactly one week at No. 2 (19 March 1983), corrected previous answer. Added 22 questions on 1985–2010 awards, later releases, tour history, chart peaks and seasonal recording, sourced to consulted pages. Some obscure international variants and minor credits remain unverified."
+    "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down. Rechecked Sweet Dreams original UK chart run against Official Charts: exactly one week at No. 2 (19 March 1983), corrected previous answer. Added 22 questions on 1985–2010 awards, later releases, tour history, chart peaks and seasonal recording, sourced to consulted pages. Some obscure international variants and minor credits remain unverified.",
+    "publicDomainLyrics": {
+      "date": "2026-11-29",
+      "added": 1,
+      "scope": "1990 VHS listing credits Farewell To Tawathie; historic lyric independently documented in Greig's 10 April 1908 collected version and Electric Scotland, attributed to George Scroggie (1850s). Prompt tests the historic text, not a modern arrangement or exact performance transcription. Searched 806 archived quiz pack/data/bank files, 18 audit staging/verification/handover files for title variants and 5 newer master packs for title/fragment; no matching title or fragment found in archive or newer packs, no title match in held files. Permanent ID and refreshed fact-level check pending. Do not reuse fragment for other singers."
+    }
   },
   "outstanding": [
     "Picture rights and actual asset upload; permitted missing lyrics; current-head and fact-level verification at deployment. Obscure international variants and minor recording credits are not exhaustively established."
