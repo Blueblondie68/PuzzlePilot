@@ -2860,7 +2860,7 @@
         "Sweden",
         "1972",
         "Source: https://abbaomnibus.com/discs/number-one-singles/",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/",
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/",
         "Source: https://en.wikipedia.org/wiki/ABBA_discography"
       ],
       "dailyEligible": true
@@ -5461,7 +5461,7 @@
         "Film",
         "Songwriting",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5486,7 +5486,7 @@
         "Ring Ring",
         "Recording",
         "1973",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5511,7 +5511,7 @@
         "Ring Ring",
         "Recording",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5662,8 +5662,7 @@
         "Arrival",
         "Television",
         "1976",
-        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/",
-        "Source: https://www.carlmagnuspalm.com/abba/studio-albums/arrival-deluxe-edition-liner-notes-part-2"
+        "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
       ],
       "dailyEligible": true
     },
@@ -5765,7 +5764,7 @@
         "Ring Ring",
         "Recording",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5790,7 +5789,7 @@
         "Ring Ring",
         "Recording",
         "1973",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5816,7 +5815,7 @@
         "B-sides",
         "Japan",
         "1972",
-        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision-2/"
+        "Source: https://abbasite.com/articles/ring-ring-abbas-journey-towards-eurovision/"
       ],
       "dailyEligible": true
     },
@@ -5976,7 +5975,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which West German television programme featured ABBA's first appearance outside the Nordic countries in early 1973?",
+      "question": "Which West German television programme featured ABBA's first television appearance outside the Nordic countries in early 1973?",
       "answers": [
         "Show Express",
         "Musikladen",
@@ -6125,7 +6124,7 @@
         "Concert",
         "Production",
         "2022",
-        "Source: https://auditoria.systems/project/abba-voyage/"
+        "Source: https://wonder.co.uk/mies_portfolio/abba-voyage-2022/"
       ],
       "dailyEligible": true
     },
@@ -6396,6 +6395,15 @@
       "date": "2026-11-29",
       "added": 18,
       "scope": "Direct official ABBA article verification of early recordings, early singles charts, Waterloo recording and costume history, German release and television history; ILM, production supplier and interview credits for Voyage. Re-read latest fourteen claims against the official articles, including direct confirmation of the No. 17 Swedish combined chart peak and the separate No. 3 Tio i topp peak. Recovered actual 81,965-question snapshot and reviewed artist/title matches across subjects (199 non-ABBA-topic title matches, most unrelated) and targeted credit/name matches. Compared with live Pack 821 and previous staged supplement. No identified equivalent fact in those matches; added questions need final all-stage and newer-pack check. Two historical German award claims remain unsubstantiated after targeted search; do not add them. No completion or deployment."
+    },
+    "latest32Verification": {
+      "date": "2026-11-29",
+      "scope": "Directly opened the official People Need Love, Ring Ring, Waterloo, Germany, third album and Arrival histories; corroborated Voyage studio and production credits using official album announcement, ILM, production company Wonder Works and director interview. Corrected six Ring Ring links, musical director citation and clarified German television appearance (not first international appearance). Compared all 246 pre-edit normalized question fingerprints (FNV-1a 32-bit) against 81,965 actual questions loaded from ZIP; no matches. Reviewed 15 non-ABBA-topic records in snapshot matching ABBA/member and recent question-specific terms; no equivalent recent fact. After clarification, compared all 246 normalized stems against 802 newer pack question strings (master 823,825,827,829,831 and staging 833); zero matches. Remaining cross-stage exact comparison for latest 18, earlier full semantic and catalogue research not complete. No deployment.",
+      "snapshotQuestions": 81965,
+      "snapshotFingerprintMatches": 0,
+      "newerQuestionStrings": 802,
+      "newerExactMatches": 0,
+      "correctedLinks": 7
     }
   }
 }
