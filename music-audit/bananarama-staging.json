@@ -4443,6 +4443,438 @@
         "Source: https://newikis.com/en/Bananarama"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which producer remixed 'Aie a Mwana' for Bananarama's Deep Sea Skiving?",
+      "answers": [
+        "John Luongo",
+        "John Martin",
+        "Tony Swain",
+        "Dave Jordan"
+      ],
+      "correctAnswer": "John Luongo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1983",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Deep_Sea_Skiving"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which pair of Ultravox members directed the videos for 'Really Saying Something' and 'Shy Boy'?",
+      "answers": [
+        "Billy Currie and Warren Cann",
+        "Midge Ure and Chris Cross",
+        "John Foxx and Robin Simon",
+        "Mick Karn and David Sylvian"
+      ],
+      "correctAnswer": "Midge Ure and Chris Cross",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1982",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Deep_Sea_Skiving"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which musician programmed the Fairlight synthesiser on Wow!?",
+      "answers": [
+        "Tony Swain",
+        "John Luongo",
+        "Ian Curnow",
+        "Dave Jordan"
+      ],
+      "correctAnswer": "Ian Curnow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Wow!_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which photographer took the gatefold sleeve photographs for Wow!?",
+      "answers": [
+        "David Bailey",
+        "Anton Corbijn",
+        "Pennie Smith",
+        "Herb Ritts"
+      ],
+      "correctAnswer": "Herb Ritts",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1987",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/Wow!_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama single was re-recorded with Jacquie O'Sullivan for its 1988 release, after Siobhan Fahey sang on the original album version?",
+      "answers": [
+        "I Want You Back",
+        "I Heard a Rumour",
+        "Love in the First Degree",
+        "I Can't Help It"
+      ],
+      "correctAnswer": "I Want You Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1988",
+        "Single versions",
+        "Source: https://en.wikipedia.org/wiki/Wow!_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Killing Joke member was credited as producer Youth on Bananarama's Pop Life?",
+      "answers": [
+        "Jaz Coleman",
+        "Martin Glover",
+        "Geordie Walker",
+        "Paul Ferguson"
+      ],
+      "correctAnswer": "Martin Glover",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pop_Life_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which blues musician contributed harmonica to Pop Life?",
+      "answers": [
+        "Paul Jones",
+        "Charlie Musselwhite",
+        "Johnny Mars",
+        "John Mayall"
+      ],
+      "correctAnswer": "Johnny Mars",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Pop_Life_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which band contributed flamenco guitar and vocals to Bananarama's 'Long Train Running' under the name Alma De Noche?",
+      "answers": [
+        "Los Lobos",
+        "Ketama",
+        "Santana",
+        "Gipsy Kings"
+      ],
+      "correctAnswer": "Gipsy Kings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Pop_Life_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which American remixer provided additional production and a remix of 'Preacher Man'?",
+      "answers": [
+        "Shep Pettibone",
+        "David Morales",
+        "Todd Terry",
+        "Frankie Knuckles"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Pop_Life_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which photographer is credited on the cover of Pop Life?",
+      "answers": [
+        "Herb Ritts",
+        "Ellen von Unwerth",
+        "Andy Earl",
+        "David LaChapelle"
+      ],
+      "correctAnswer": "Ellen von Unwerth",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "1991",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/Pop_Life_(Bananarama_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which producer worked on In Stereo alongside Ian Masterson?",
+      "answers": [
+        "Youth",
+        "Pascal Caubet",
+        "Richard X",
+        "Gary Miller"
+      ],
+      "correctAnswer": "Richard X",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2019",
+        "Production",
+        "Source: https://www.allmusic.com/album/in-stereo-mw0003247514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song on Masquerade features additional keyboards and guitar by James MacKenzie Robinson?",
+      "answers": [
+        "Favourite",
+        "Forever Young",
+        "Velvet Lies",
+        "Brand New"
+      ],
+      "correctAnswer": "Brand New",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Session musicians",
+        "Source: https://ww2.bananarama.co.uk/album_masquerade/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "At which London studio was Masquerade recorded?",
+      "answers": [
+        "Wapping Studios",
+        "Abbey Road Studios",
+        "AIR Studios",
+        "Sarm West Studios"
+      ],
+      "correctAnswer": "Wapping Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Recording studios",
+        "Source: https://ww2.bananarama.co.uk/album_masquerade/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which track closes the original eleven-track edition of Masquerade?",
+      "answers": [
+        "Forever Young",
+        "Waiting for the Sun to Shine",
+        "Need a Little More Time",
+        "Brand New"
+      ],
+      "correctAnswer": "Waiting for the Sun to Shine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2022",
+        "Album tracks",
+        "Source: https://ww2.bananarama.co.uk/album_masquerade/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which track was remixed by Almighty for Masquerade: The Unmasked Edition?",
+      "answers": [
+        "Velvet Lies",
+        "Forever Young",
+        "Running with the Night",
+        "Stay Wild"
+      ],
+      "correctAnswer": "Running with the Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2023",
+        "Remixes",
+        "Source: https://ww2.bananarama.co.uk/album_masquerade/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which Bananarama studio album was issued on picture-disc vinyl for the first time in August 2026?",
+      "answers": [
+        "Wow!",
+        "Deep Sea Skiving",
+        "Pop Life",
+        "True Confessions"
+      ],
+      "correctAnswer": "True Confessions",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Reissues",
+        "Source: https://store.bananarama.co.uk/product/bananarama-true-confessions-40th-anniversary-picture-disc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which song by Bananarama was remixed by AMYL for the 2026 True Confessions anniversary project?",
+      "answers": [
+        "More Than Physical",
+        "Venus",
+        "A Trick of the Night",
+        "Do Not Disturb"
+      ],
+      "correctAnswer": "More Than Physical",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Remixes",
+        "Source: https://bananarama.bandcamp.com/album/true-confessions-40th-anniversary-edition-1?from=com-nr"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Bananarama",
+      "question": "Which 1985 single received a Kelly's Eye version included in the 2026 True Confessions rarities edition?",
+      "answers": [
+        "Venus",
+        "Do Not Disturb",
+        "More Than Physical",
+        "A Trick of the Night"
+      ],
+      "correctAnswer": "Do Not Disturb",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Bananarama",
+        "Artist: Bananarama",
+        "British music",
+        "Pop",
+        "2026",
+        "Rarities",
+        "Source: https://retropopmagazine.com/bananarama-true-confessions-40th-anniversary-digital-exclusive-material/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -4647,7 +5079,7 @@
     "originalIndex": "15 original artist records across packs 23, 58 and 61; separate Shakespears Sister question in 159",
     "internal": "122 distinct stems, four distinct answers and one correct answer each; source references attached",
     "bankWide": "Pending full current bank semantic duplicate and cross-artist checks",
-    "research": "Official biography, label discography, 45cat original UK singles, Official Charts, award finalist and winner lists, official 2026 reissues and announced tour reviewed. Detailed session personnel and some variant releases still need verification."
+    "research": "Official biography, label discography, 45cat original UK singles, Official Charts, award finalist and winner lists, official 2026 reissues and announced tour reviewed. Detailed session personnel and some variant releases still need verification. Additional session credits, music-video directors, remix and sleeve credits and 2026 rare editions verified. Some detailed personnel of less documented recordings and international variants remain unverified."
   },
   "outstanding": [
     "Final bank checks and IDs; more detailed album/session credits and international editions; picture permission and actual asset upload; permitted lyrics."
