@@ -1,7 +1,7 @@
 {
   "artist": "4 Non Blondes",
   "proposedPack": 837,
-  "status": "STAGED — no deployment or live changes; current bank duplicate verification and ID allocation pending",
+  "status": "STAGED — expanded written audit, not deployed",
   "originalQuestions": [
     {
       "pack": 77,
@@ -1142,6 +1142,535 @@
         "Source: https://en.wikipedia.org/wiki/4_Non_Blondes"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "What was the Billboard 200 peak of 4 Non Blondes' debut album?",
+      "answers": [
+        "13",
+        "4",
+        "14",
+        "45"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "US charts",
+        "Source: https://www.chartvault.fm/album/15343/bigger-better-faster-more-4-non-blondes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which national album chart did Bigger, Better, Faster, More! top?",
+      "answers": [
+        "United Kingdom",
+        "Germany",
+        "United States",
+        "Canada"
+      ],
+      "correctAnswer": "Germany",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "International charts",
+        "Source: https://uk-charts.com/showitem.asp?cat=a&interpret=4+Non+Blondes&titel=Bigger%2C+Better%2C+Faster%2C+More%21"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which Billboard album chart did Bigger, Better, Faster, More! top?",
+      "answers": [
+        "Billboard 200",
+        "Top Country Albums",
+        "Heatseekers Albums",
+        "Top R&B Albums"
+      ],
+      "correctAnswer": "Heatseekers Albums",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Bigger,_Better,_Faster,_More!"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which song was included as an additional track on the UK CD single of 'Dear Mr. President', alongside 'Superfly'?",
+      "answers": [
+        "Strange",
+        "Train",
+        "Spaceman",
+        "Drifting"
+      ],
+      "correctAnswer": "Drifting",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1992",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/Four_Non_Blondes.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which song backed 'Spaceman' on the European 7-inch single?",
+      "answers": [
+        "Pleasantly Blue",
+        "Train",
+        "Superfly",
+        "Calling All the People"
+      ],
+      "correctAnswer": "Pleasantly Blue",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Spaceman_(4_Non_Blondes_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which song accompanied 'What's Up?' on the original US cassette single?",
+      "answers": [
+        "Spaceman",
+        "Train",
+        "Strange",
+        "Drifting"
+      ],
+      "correctAnswer": "Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/What's_Up%3F_(4_Non_Blondes_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which alternative arrangement of 'What's Up?' appeared on the European 7-inch single?",
+      "answers": [
+        "Orchestral version",
+        "Reggae version",
+        "Piano version",
+        "Disco version"
+      ],
+      "correctAnswer": "Piano version",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "Single versions",
+        "Source: https://en.wikipedia.org/wiki/What's_Up%3F_(4_Non_Blondes_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which track appeared alongside 'Pleasantly Blue' and a remix of 'What's Up?' on the UK CD single of 'Spaceman'?",
+      "answers": [
+        "Drifting",
+        "Train",
+        "Superfly",
+        "Strange"
+      ],
+      "correctAnswer": "Strange",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/Four_Non_Blondes.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which founding 4 Non Blondes guitarist wrote 'Morphine & Chocolate'?",
+      "answers": [
+        "Shaunna Hall",
+        "Roger Rocha",
+        "Christa Hillhouse",
+        "Wanda Day"
+      ],
+      "correctAnswer": "Shaunna Hall",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1992",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Bigger,_Better,_Faster,_More!"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which instrument did Rory Kaplan contribute to the original 4 Non Blondes studio album?",
+      "answers": [
+        "Trumpet",
+        "Mellotron",
+        "Banjo",
+        "Saxophone"
+      ],
+      "correctAnswer": "Mellotron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1992",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Bigger,_Better,_Faster,_More!"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which musician contributed cello and accordion to Bigger, Better, Faster, More!?",
+      "answers": [
+        "Rory Kaplan",
+        "Louis Metoyer",
+        "Suzie Katayama",
+        "Laurent Tardy"
+      ],
+      "correctAnswer": "Suzie Katayama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1992",
+        "Session musicians",
+        "Source: https://en.wikipedia.org/wiki/Bigger,_Better,_Faster,_More!"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which musician co-wrote 'Superfly' with Linda Perry?",
+      "answers": [
+        "Wanda Day",
+        "Christa Hillhouse",
+        "Dawn Richardson",
+        "Katrina Sirdofsky"
+      ],
+      "correctAnswer": "Katrina Sirdofsky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1992",
+        "Songwriters",
+        "Source: https://en.wikipedia.org/wiki/Bigger,_Better,_Faster,_More!"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which 4 Non Blondes single was released after 'Spaceman' from their first album?",
+      "answers": [
+        "Superfly",
+        "Dear Mr. President",
+        "What's Up?",
+        "I'm the One"
+      ],
+      "correctAnswer": "Superfly",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1994",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/4_Non_Blondes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which rock band, besides Aerosmith, did 4 Non Blondes open for during their original career?",
+      "answers": [
+        "Oasis",
+        "Pearl Jam",
+        "Blur",
+        "Radiohead"
+      ],
+      "correctAnswer": "Pearl Jam",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1990s",
+        "Tours",
+        "Source: https://christahillhouse.net/4nb/?page_id=11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which music magazine's readers nominated 4 Non Blondes for Best New Band in 1993?",
+      "answers": [
+        "Mojo",
+        "Q",
+        "Rolling Stone",
+        "NME"
+      ],
+      "correctAnswer": "Rolling Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "1993",
+        "Awards",
+        "Source: https://christahillhouse.net/4nb/?page_id=11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which group won Best Throwback Song at the 2026 American Music Awards, beating 4 Non Blondes' 'What's Up?'?",
+      "answers": [
+        "4 Non Blondes",
+        "The Killers",
+        "Fleetwood Mac",
+        "Black Eyed Peas"
+      ],
+      "correctAnswer": "Black Eyed Peas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2026",
+        "Awards",
+        "Source: https://www.theamas.com/2026/05/winners-announced-for-the-52nd-american-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which California festival in Napa Valley featured the reunited 4 Non Blondes in May 2025?",
+      "answers": [
+        "BottleRock",
+        "Coachella",
+        "Stagecoach",
+        "Outside Lands"
+      ],
+      "correctAnswer": "BottleRock",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2025",
+        "Live performances",
+        "Source: https://www.setlist.fm/news/05-25/4-non-blondes-returns-to-festivals-after-31-years-away-1bd6a1d4"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "At which London venue did 4 Non Blondes perform their first UK concert in more than three decades in 2026?",
+      "answers": [
+        "Royal Albert Hall",
+        "O2 Shepherd's Bush Empire",
+        "Wembley Arena",
+        "Brixton Academy"
+      ],
+      "correctAnswer": "O2 Shepherd's Bush Empire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2026",
+        "Live performances",
+        "Source: https://www.metaltalk.net/gig-review-4-non-blondes-in-london-from-past-to-future-after-three-decades.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which act supported 4 Non Blondes at their 2026 Shepherd's Bush Empire concert?",
+      "answers": [
+        "Wet Leg",
+        "The Last Dinner Party",
+        "Lucia & the Best Boys",
+        "Wolf Alice"
+      ],
+      "correctAnswer": "Lucia & the Best Boys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2026",
+        "Tours",
+        "Source: https://loudwomen.org/2026/06/27/4-non-blondes-lucia-the-best-boys-at-o2-shepherds-bush-empire-live-review-and-photo-galleries/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which record imprint did Linda Perry establish in partnership with Kill Rock Stars to co-release new 4 Non Blondes music?",
+      "answers": [
+        "Anchor Records",
+        "ZTT Records",
+        "Factory Records",
+        "670 Records"
+      ],
+      "correctAnswer": "670 Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2025",
+        "Record labels",
+        "Source: https://pitchfork.com/news/4-non-blondes-prepping-first-new-album-in-34-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "Which televised New Year's Eve programme featured 4 Non Blondes in its 2025 celebrations?",
+      "answers": [
+        "Dick Clark's New Year's Rockin' Eve",
+        "Jools' Annual Hootenanny",
+        "Top of the Pops",
+        "Saturday Night Live"
+      ],
+      "correctAnswer": "Dick Clark's New Year's Rockin' Eve",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2025",
+        "TV crossover",
+        "new_year",
+        "Source: https://digital.abcaudio.com/news/thats-whats-4-non-blondes-release-first-album-over-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "4 Non Blondes",
+      "question": "According to Linda Perry's 2026 announcement, in which year was the second 4 Non Blondes studio album expected to be released?",
+      "answers": [
+        "2025",
+        "2027",
+        "2026",
+        "2028"
+      ],
+      "correctAnswer": "2027",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "4 Non Blondes",
+        "Artist: 4 Non Blondes",
+        "American music",
+        "Alternative rock",
+        "2026",
+        "Album announcements",
+        "Source: https://www.nme.com/news/music/linda-perry-4-non-blondes-reunion-confirms-first-new-album-in-33-years-1994-3946949"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -1178,10 +1707,11 @@
     ]
   },
   "outstanding": [
-    "Full bank-wide wording and semantic duplicate check, confirm later 2026 releases, current award outcomes and tour history, original single B-sides and variant releases, original album credits and international chart discrepancy (US album peak differing across sources; not included), image asset verification and licensing, lyrics only where permitted. Linda Perry solo career separate."
+    "Pictures (rights, asset download and upload); permitted missing lyrics; final current-bank and staging checks. No confirmed later 2026 single release found; next album announced for 2027. Linda Perry solo career separate."
   ],
   "checks": {
-    "internal": "47 distinct prompts, four distinct options and one correct answer",
-    "originalIndex": "one existing artist question retained; no identical prompt"
+    "internal": "69 unique normalized questions with four options and one correct answer",
+    "originalIndex": "one existing artist question retained; no identical prompt",
+    "research": "Verified 2026 award outcome, UK return, future album announcement, B-sides, album and recording credits; Billboard 200 peak verified from chart history."
   }
 }
