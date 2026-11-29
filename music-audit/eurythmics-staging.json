@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "HELD — 197 numbered and 41 supplementary written questions; not live",
+  "status": "HELD — 197 numbered and 48 supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 4,
@@ -5969,6 +5969,166 @@
         "Source: https://www.grammy.com/artists/annie-lennox/10037/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the US Billboard Hot 100 peak of Eurythmics' Would I Lie to You?",
+      "answers": [
+        "1",
+        "5",
+        "12",
+        "17"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "International charts",
+        "Source: https://musicchartsarchive.com/artists/eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the US Billboard Hot 100 peak of Eurythmics' There Must Be an Angel (Playing with My Heart)?",
+      "answers": [
+        "1",
+        "8",
+        "14",
+        "22"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "International charts",
+        "Source: https://musicchartsarchive.com/artists/eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which 1985 Eurythmics studio album spent four weeks at No. 1 in Australia?",
+      "answers": [
+        "Touch",
+        "Be Yourself Tonight",
+        "Revenge",
+        "Savage"
+      ],
+      "correctAnswer": "Be Yourself Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1985",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/List_of_number-one_albums_in_Australia_during_the_1980s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "How many weeks did Eurythmics' Greatest Hits spend at No. 1 in Australia?",
+      "answers": [
+        "Three",
+        "Five",
+        "Seven",
+        "Ten"
+      ],
+      "correctAnswer": "Seven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1991",
+        "International charts",
+        "Source: https://www.bubblingdownunder.com/2022/03/?m=0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which two Eurythmics studio albums topped the New Zealand chart in the 1980s?",
+      "answers": [
+        "Touch and Revenge",
+        "Sweet Dreams and Savage",
+        "In the Garden and We Too Are One",
+        "Be Yourself Tonight and Savage"
+      ],
+      "correctAnswer": "Touch and Revenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "International charts",
+        "Source: https://www.charts.nz/showitem.asp?cat=a&interpret=Eurythmics&titel=Touch"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the US Billboard 200 peak of Eurythmics' Touch?",
+      "answers": [
+        "1",
+        "7",
+        "15",
+        "25"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1984",
+        "International charts",
+        "Source: https://musicchartsarchive.com/artists/eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "What was the US Billboard 200 peak of Eurythmics' Peace?",
+      "answers": [
+        "4",
+        "9",
+        "15",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "1999",
+        "International charts",
+        "Source: https://musicchartsarchive.com/artists/eurythmics"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -6109,7 +6269,7 @@
   "checks": {
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
-    "internal": "238 distinct normalized staged prompts, four distinct answer options and correct answer present; supplements lack permanent IDs.",
+    "internal": "245 distinct normalized stems, four distinct answer choices and correct answer present; 48 supplements without permanent IDs.",
     "bankWide": "Existing 175-question check recorded in previous pass. This pass: all 22 new exact stems compared to the 81,965-question saved archive with no matches; all 197 IDs checked against the archive, no overlap. All 197 questions compared against 1,606 newer and held records for exact normalized wording and ID overlap; no matches. Legacy music_0320 retirement held. Fact-level duplication and latest master require recheck before deployment.",
     "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed. Added later chart peaks, 1991 reissue B-sides, further personnel credits and official 2020/2022 honours; corrected the title When the Day Goes Down. Rechecked Sweet Dreams original UK chart run against Official Charts: exactly one week at No. 2 (19 March 1983), corrected previous answer. Added 22 questions on 1985–2010 awards, later releases, tour history, chart peaks and seasonal recording, sourced to consulted pages. Some obscure international variants and minor credits remain unverified.",
     "publicDomainLyrics": {
@@ -6186,11 +6346,16 @@
     "directSourceReview": {
       "date": "2026-11-29",
       "verification": "Compared all 29 listed main UK singles chart entries and 12 listed main albums chart entries against Official Charts artist history; 1985 Be Yourself Tonight reached its peak in May, so removed misleading month. All seven Grammy nomination entries including one win match the Recording Academy artist page. Verified 1999 BRIT, 2020 Grammy Hall of Fame, cover photographer Lewis Ziolek, Alan Moulder recording engineer credit on Savage title track, Jean-Baptiste Mondino photography, Mary Lambert and Steven Bauer video credits, Cologne tour date, dance chart run and New Zealand Greatest Hits chart duration via published sources. Archive reloaded in Node: 81,965 exported questions, no failed modules; 17 Eurythmics keyword matches reviewed. Two revised question stems compared directly against every archived stem: no matches. Staging structural validation passes for 238 questions. Numbered Pack 796 unchanged; one original numbered stem now has a revised staging counterpart and must be updated in place retaining its ID at integration. No claim all historical credits or latest branch records independently reviewed."
+    },
+    "internationalChartPass": {
+      "date": "2026-11-29",
+      "added": 7,
+      "verification": "Opened Music Charts Archive, AllMusic artist biography, Australian chart archive, historical Australian number-one album listing, NZ chart archive and corroborating discography. Executed all 804 quiz pack modules from archived ZIP (81,965 questions, zero failures). Zero exact normalized matches for all seven new stems; reviewed archive hits for artist and relevant titles. Structural validation of all 245 staged entries passed. No refreshed complete cross-branch review performed."
     }
   },
   "outstanding": [
-    "Final fact-level and source verification of less documented international variants and minor credits; refreshed cross-branch duplicate checks.",
-    "Pictures and rights, 41 unnumbered supplements, update existing 1985 album question in place, duplicate retirement and integration held. Historic lyric retained."
+    "Less-documented international release variants and older source/credit verification remain incomplete; final refreshed bank-wide cross-branch and semantic duplicate screening.",
+    "Picture rights and assets; 48 supplements require permanent IDs; update 1985 album question in place, duplicate retirement and deployment held. Historic lyric retained."
   ],
   "reservedIDs": [
     "music_16060",
