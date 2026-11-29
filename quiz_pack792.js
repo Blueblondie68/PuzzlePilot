@@ -454,14 +454,14 @@ const questions = [
     "id": "music_15742",
     "category": "Music",
     "topic": "Bananarama",
-    "question": "Which Bananarama debut album spent three weeks in the UK album chart top ten in 1983?",
+    "question": "For how many weeks did Bananarama's Deep Sea Skiving spend in the UK album chart top ten?",
     "answers": [
-      "Deep Sea Skiving",
-      "True Confessions",
-      "Wow!",
-      "Bananarama"
+      "3",
+      "6",
+      "8",
+      "12"
     ],
-    "correctAnswer": "Deep Sea Skiving",
+    "correctAnswer": "3",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -5351,14 +5351,14 @@ const questions = [
     "id": "music_15937",
     "category": "Music",
     "topic": "Bananarama",
-    "question": "Which album originally peaked at No. 46 in the UK before its 40th-anniversary reissue reached No. 6?",
+    "question": "What was the original 1986 UK album chart peak of True Confessions, before its 40th-anniversary reissue?",
     "answers": [
-      "Wow!",
-      "Deep Sea Skiving",
-      "Pop Life",
-      "True Confessions"
+      "26",
+      "46",
+      "16",
+      "6"
     ],
-    "correctAnswer": "True Confessions",
+    "correctAnswer": "46",
     "difficulty": "Hard",
     "tags": [
       "Music",
