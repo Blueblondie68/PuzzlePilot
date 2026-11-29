@@ -1,7 +1,7 @@
 {
   "artist": "The Tourists",
   "proposedPack": 798,
-  "status": "HELD — 67 numbered written questions and 12 supplementary questions staged; final integration pending",
+  "status": "HELD — 67 numbered questions and 15 supplementary written questions staged; final integration pending",
   "originalQuestions": [],
   "relatedOriginalQuestions": [
     {
@@ -1620,7 +1620,7 @@
         "Pop rock",
         "2023",
         "Members",
-        "Source: https://en.wikipedia.org/wiki/The_Tourists"
+        "Source: https://www.camdennewjournal.co.uk/article/bass-instinct"
       ],
       "dailyEligible": true
     },
@@ -1717,7 +1717,7 @@
         "New wave",
         "1980",
         "Rarities",
-        "Source: https://eurythmics-ultimate.com/discography/from-the-middle-room-single-the-tourists/"
+        "Source: https://eurythmics-ultimate.com/discography/luminous-basement-album-the-tourists/"
       ],
       "dailyEligible": true
     },
@@ -1741,7 +1741,7 @@
         "New wave",
         "1980",
         "Songwriters",
-        "Source: https://eurythmics-ultimate.com/discography/from-the-middle-room-single-the-tourists/"
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-the-tourists/"
       ],
       "dailyEligible": true
     },
@@ -1765,7 +1765,7 @@
         "New wave",
         "1980",
         "Tours",
-        "Source: https://www.concertarchives.org/bands/the-tourists-4adff967-b000-48f2-b001-d2b2ca65d301?date=past&page=2"
+        "Source: https://eurythmics-ultimate.com/tour-programmes/"
       ],
       "dailyEligible": true
     },
@@ -1789,7 +1789,7 @@
         "New wave",
         "1980",
         "Recording",
-        "Source: https://livinginmontserrat.wordpress.com/2022/09/03/we-were-tourists-when-annie-lennox-came-to-montserrat/"
+        "Source: https://www.shugarecords.com/products/thetouristsluminousbasement-vglprecord1980rcaaustraliaimportvinyl-newwave"
       ],
       "dailyEligible": true
     },
@@ -1909,7 +1909,7 @@
         "New wave",
         "1979",
         "Album tracks",
-        "Source: https://en.wikipedia.org/wiki/The_Tourists_(album)"
+        "Source: https://eurythmics-ultimate.com/records/0987-the-tourists-the-tourists-the-uk-lp-logo-1018/"
       ],
       "dailyEligible": true
     },
@@ -1934,6 +1934,75 @@
         "1980",
         "International editions",
         "Source: https://rectangletriangle.com/products/reality-effect-the-tourists"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which band had drummer Jim Toomey played with before joining The Tourists?",
+      "answers": [
+        "Titus Groan",
+        "The Motors",
+        "The Vapors",
+        "The Ruts"
+      ],
+      "correctAnswer": "Titus Groan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Formation",
+        "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-the-tourists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which founding member of The Tourists died in 1997?",
+      "answers": [
+        "Peet Coombes",
+        "Eddie Chin",
+        "Jim Toomey",
+        "Dave Stewart"
+      ],
+      "correctAnswer": "Peet Coombes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Peet_Coombes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Tourists",
+      "question": "Which two London studios were used to record The Tourists' Reality Effect?",
+      "answers": [
+        "Abbey Road and Trident",
+        "Olympic and DJM",
+        "AIR and Wessex",
+        "Island and RAK"
+      ],
+      "correctAnswer": "Olympic and DJM",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "The Tourists",
+        "Artist: The Tourists",
+        "British music",
+        "New wave",
+        "Recording",
+        "Source: https://en.wikipedia.org/wiki/Reality_Effect"
       ],
       "dailyEligible": true
     }
@@ -2012,10 +2081,16 @@
       "added": 6,
       "archive": "Executed all archived quiz pack modules, yielding 81,965 exported questions. Compared all 12 supplementary normalized stems against archive: zero matches. Keyword review located music_0768 (Dusty Springfield performer; not a duplicate of songwriting credits), no other matching Tourists facts among searched titles. Current and held branch-wide checks remain pending.",
       "sources": "Official Charts full artist history and specific single record, specialist discography, concert archive, Apple Music label listing, album credits, independent Montserrat recording account. Earlier six additions reverified and four citations replaced with more direct evidence. No UK No.2 single. No further band-specific competitive awards verified. Not every early draft citation independently reopened."
+    },
+    "sourceFollowUp": {
+      "date": "2026-11-29",
+      "added": 3,
+      "verification": "Opened Official Charts artist history, Ultimate Eurythmics discography and tour programme listings, album personnel and track listings for Reality Effect and Luminous Basement, Apple Music compilation and Camden New Journal obituary. Rechecked 11 of the 12 previous additions; songwriter credits for I Only Want to Be with You not independently reopened in this pass. Gold certification supported by contemporary Cash Box search excerpt (July 5 1980). Six citations strengthened. Ran all 804 archive pack modules, 81,965 questions; zero exact normalized matches for the three new stems and zero question/correct-answer keyword matches for Jim Toomey, Titus Groan, Peet Coombes or Reality Effect. Inspected five closely related held files for new facts; no matching fact found. Remaining older sources and comprehensive cross-branch semantic checks not completed."
     }
   },
   "outstanding": [
-    "Picture permissions and actual asset upload; permitted missing lyrics; recheck current master and all staging at deployment. Some old draft source links were not independently reopened."
+    "Final verification of older draft sources and whole-bank cross-branch semantic checks, permanent IDs for 15 supplements.",
+    "Artwork rights and picture assets; no copyright-cleared missing lyric identified; integration remains on hold."
   ],
   "reservedIDs": [
     "music_16257",
