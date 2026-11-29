@@ -6183,7 +6183,7 @@
     {
       "category": "Music",
       "topic": "ABBA",
-      "question": "Which track had ABBA originally intended to donate to UNICEF before choosing Chiquitita?",
+      "question": "Which song was originally planned as ABBA's next single before Chiquitita was chosen for the UNICEF project?",
       "answers": [
         "I Have a Dream",
         "If It Wasn't for the Nights",
@@ -6201,7 +6201,8 @@
         "Voulez-Vous",
         "charity",
         "1979",
-        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/",
+        "Source: https://abbasite.com/articles/the-chiquitita-story/"
       ],
       "dailyEligible": true
     },
@@ -6226,7 +6227,8 @@
         "Chiquitita",
         "charity",
         "1979",
-        "Source: https://abbasite.com/articles/voulez-vous-in-focus/"
+        "Source: https://abbasite.com/articles/voulez-vous-in-focus/",
+        "Source: https://abbasite.com/articles/the-chiquitita-story/"
       ],
       "dailyEligible": true
     },
@@ -7381,6 +7383,10 @@
         "Final semantic bank-wide check remains candidate-based rather than comprehensive."
       ],
       "deployment": "No master or loader changes; no final permanent IDs allocated; no Render request. Do not mark fully complete on the spreadsheet."
+    },
+    "sourceReview29Nov": {
+      "scope": "Directly consulted official Ring Ring, Waterloo, People Need Love, Voulez-Vous, Chiquitita, Super Trouper, The Visitors and final 1982 appearance histories, and the Official Charts main albums list. Confirmed 2024 compilation peak 17 (physical albums chart peak 18 is separate), 1983/1988/1998/2001 compilation peaks, Gold eight weeks at No. 1, Waterloo studio and costume designer, early Ring Ring recording credits, Voulez-Vous Miami musician credits, Visitors final mixing session, Dutch documentary and final photo session. Clarified wording of the pre-Chiquitita planned single and attached the direct primary source for both UNICEF questions. No new questions; no whole-bank duplicate recheck for revised stem or complete written sign-off claimed.",
+      "date": "2026-11-29"
     }
   }
 }
