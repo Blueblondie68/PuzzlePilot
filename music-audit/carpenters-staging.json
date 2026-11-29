@@ -981,7 +981,7 @@
   "remaining": [
     "Picture rights and binary uploads",
     "Safe deployment and permanent IDs; apply two corrections to existing Pack 827.",
-    "Final ID assignment and current-bank duplicate scan for eight public-domain lyric additions; no reuse of the same lyric fragment in other artist rounds."
+    "Assign permanent IDs and recheck current bank and all staging before deployment; no reuse of the same lyric fragment in other artist rounds."
   ],
   "targetPack": 827,
   "base": {
@@ -1015,7 +1015,16 @@
       "date": "2026-11-29",
       "added": 8,
       "source": "https://www.richardandkarencarpenter.com/Album_ChristmasCollection.htm",
-      "scope": "Traditional texts and pre-1929 English lyrics; album liner notes confirm recordings or overture inclusions. Questions refer to traditional lyrics, not necessarily vocal performances of the specific fragments. Different fragments from Pack 800. Checked normalized prompts against live Pack 827, Pack 800 and the held Carpenters supplement only. Full current-bank check remains outstanding."
+      "scope": "Traditional texts and pre-1929 English lyrics; album liner notes confirm recordings or overture inclusions. Questions refer to traditional lyrics, not necessarily vocal performances of the specific fragments. Different fragments from Pack 800. Checked normalized prompts against live Pack 827, Pack 800 and the held Carpenters supplement only. Full current-bank check remains outstanding. Independently confirmed the original 1978 and 1984 track listings on Richard Carpenter's own website and A&M discography. All eight traditional lyric fragments reviewed; overture inclusions are not represented as sung words.",
+      "duplicateCheck": {
+        "archiveRecords": 81965,
+        "newerAndHeldRecords": 2112,
+        "allSupplementPrompts": 31,
+        "exactStemMatches": 0,
+        "matchingLyricFragments": 0,
+        "checked": "2026-11-29",
+        "limitation": "Permanent IDs not assigned; no full semantic-duplicate certification; remaining staging-only supplements not included in this scan."
+      }
     }
   }
 }
