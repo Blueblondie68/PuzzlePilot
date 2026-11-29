@@ -1,7 +1,7 @@
 {
   "artist": "Ace",
   "proposedPack": 835,
-  "status": "STAGED ONLY — no live loader changes, no deployment; pack number and IDs require current bank confirmation",
+  "status": "STAGED — expanded written audit; bank check and final IDs pending; no live changes",
   "originalQuestions": [
     {
       "pack": 152,
@@ -1111,12 +1111,613 @@
         "Source: https://jazzrocksoul.com/artists/ace/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which 1960s band featured Ace guitarist Alan King before he joined Mighty Baby?",
+      "answers": [
+        "The Action",
+        "The Creation",
+        "The Move",
+        "The Small Faces"
+      ],
+      "correctAnswer": "The Action",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1960s",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace single reached No. 71 on the Billboard Hot 100?",
+      "answers": [
+        "No Future in Your Eyes",
+        "Rock & Roll Runaway",
+        "You're All That I Need",
+        "Found Out the Hard Way"
+      ],
+      "correctAnswer": "Rock & Roll Runaway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace single reached No. 51 in the UK in 1975?",
+      "answers": [
+        "Rock & Roll Singer",
+        "Crazy World",
+        "I Ain't Gonna Stand for This No More",
+        "Tongue Tied"
+      ],
+      "correctAnswer": "I Ain't Gonna Stand for This No More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which track backed Ace's UK single 'I Ain't Gonna Stand for This No More'?",
+      "answers": [
+        "Sniffin' About",
+        "I'm a Man",
+        "Crazy World",
+        "Rock & Roll Runaway"
+      ],
+      "correctAnswer": "Rock & Roll Runaway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "B-sides",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "What was the Canadian singles chart peak of Ace's 'How Long'?",
+      "answers": [
+        "3",
+        "1",
+        "11",
+        "20"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "International charts",
+        "Source: https://paulcarrack.net/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "How many weeks did the original Ace recording of 'How Long' spend on the UK singles chart in its initial run?",
+      "answers": [
+        "3",
+        "10",
+        "20",
+        "26"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/ace-how-long/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Billboard chart did Ace's 'How Long' top in 2020?",
+      "answers": [
+        "Hot 100",
+        "Adult Contemporary",
+        "Rock Digital Song Sales",
+        "Mainstream Rock Airplay"
+      ],
+      "correctAnswer": "Rock Digital Song Sales",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "2020",
+        "US charts",
+        "Source: https://paulcarrack.net/news/how-long-reaches-no-1-45-years-after-original-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which company's advertising campaign helped revive Ace's 'How Long' in 2020?",
+      "answers": [
+        "Apple Music",
+        "Spotify",
+        "Netflix",
+        "Amazon Prime"
+      ],
+      "correctAnswer": "Amazon Prime",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "2020",
+        "Advertising",
+        "Source: https://en.wikipedia.org/wiki/How_Long_(Ace_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album reached No. 153 on the Billboard 200?",
+      "answers": [
+        "Time for Another",
+        "No Strings",
+        "Five-A-Side",
+        "Six-A-Side"
+      ],
+      "correctAnswer": "Time for Another",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album reached No. 170 on the Billboard 200?",
+      "answers": [
+        "Five-A-Side",
+        "No Strings",
+        "Time for Another",
+        "Six-A-Side"
+      ],
+      "correctAnswer": "No Strings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album starts with 'Sniffin’ About'?",
+      "answers": [
+        "Time for Another",
+        "No Strings",
+        "Five-A-Side",
+        "Nightbird"
+      ],
+      "correctAnswer": "Five-A-Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace studio album includes 'Satellite' and '24 Hours'?",
+      "answers": [
+        "Time for Another",
+        "No Strings",
+        "Suburban Voodoo",
+        "Five-A-Side"
+      ],
+      "correctAnswer": "Five-A-Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which song closes the original Ace album Five-A-Side?",
+      "answers": [
+        "So Sorry Baby",
+        "Satellite",
+        "How Long",
+        "Why"
+      ],
+      "correctAnswer": "So Sorry Baby",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1974",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album opens with 'I Think It's Gonna Last'?",
+      "answers": [
+        "Five-A-Side",
+        "Time for Another",
+        "No Strings",
+        "Nightbird"
+      ],
+      "correctAnswer": "Time for Another",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace album includes 'Message to You' and 'This Is What You Find'?",
+      "answers": [
+        "Five-A-Side",
+        "No Strings",
+        "Time for Another",
+        "One Good Reason"
+      ],
+      "correctAnswer": "Time for Another",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which London studio was used alongside Rockfield for Ace's Time for Another?",
+      "answers": [
+        "Abbey Road Studios",
+        "Trident Studios",
+        "Olympic Studios",
+        "Advision Studios"
+      ],
+      "correctAnswer": "Advision Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Production",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace studio album opens with 'Rock and Roll Singer'?",
+      "answers": [
+        "No Strings",
+        "Time for Another",
+        "Five-A-Side",
+        "Nightbird"
+      ],
+      "correctAnswer": "No Strings",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which track closes Ace's final original studio album, No Strings?",
+      "answers": [
+        "Movin'",
+        "C'est La Vie",
+        "Crazy World",
+        "Found Out the Hard Way"
+      ],
+      "correctAnswer": "C'est La Vie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Album tracks",
+        "Source: https://propermusic.com/collections/bgo-records/products/ace-fiveasidebonustracktimeforanothernostrings"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which California studio in Malibu was used for Ace's No Strings?",
+      "answers": [
+        "Sunset Sound",
+        "Sound City",
+        "Shangri-La",
+        "United Western"
+      ],
+      "correctAnswer": "Shangri-La",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Production",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which saxophonist, famous for his work with the Rolling Stones, played on Ace's 'Rock and Roll Singer'?",
+      "answers": [
+        "Clarence Clemons",
+        "Dick Parry",
+        "Mel Collins",
+        "Bobby Keys"
+      ],
+      "correctAnswer": "Bobby Keys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/ace/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Who mixed Ace's No Strings?",
+      "answers": [
+        "Bill Schnee",
+        "Bob Clearmountain",
+        "Glyn Johns",
+        "Ken Scott"
+      ],
+      "correctAnswer": "Bill Schnee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1977",
+        "Production",
+        "Source: https://www.qobuz.com/jp-ja/album/no-strings-ace/k0umuipcifvtt"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which BBC Radio 1 presenter recorded sessions with Ace in 1974 and 1975?",
+      "answers": [
+        "Tony Blackburn",
+        "John Peel",
+        "Alan Freeman",
+        "Terry Wogan"
+      ],
+      "correctAnswer": "John Peel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1975",
+        "Radio crossover",
+        "Source: https://www.peelacres.co.uk/home/sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which Ace compilation released in 1982 had a title playing on the name of their first album?",
+      "answers": [
+        "Five-A-Side",
+        "Time for Another",
+        "Six-A-Side",
+        "No Strings"
+      ],
+      "correctAnswer": "Six-A-Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1982",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Ace_(band)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Ace",
+      "question": "Which artist covered Ace's 'How Long' on the album Tonight I'm Yours?",
+      "answers": [
+        "Elton John",
+        "Bryan Ferry",
+        "Joe Cocker",
+        "Rod Stewart"
+      ],
+      "correctAnswer": "Rod Stewart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Ace",
+        "Artist: Ace",
+        "British music",
+        "Rock",
+        "Pub rock",
+        "1981",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/How_Long_(Ace_song)"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "withinStaging": "44 unique questions, four unique options and one correct answer each",
+    "withinStaging": "68 unique normalized questions, four distinct options and correct answer present",
     "originalArtistIndex": "one existing Ace question retained; no direct equivalent in this draft",
-    "bankWide": "pending full current bank and alias/incidental mention check"
+    "bankWide": "pending full current bank and alias/incidental mention check",
+    "research": "Singles/B-sides, three albums, charts, production, radio and cover versions expanded; award search did not establish band-specific award."
   },
   "pictures": {
     "status": "Candidates only, no downloads or permission for cover reproduction",
@@ -1172,6 +1773,6 @@
     ]
   },
   "outstanding": [
-    "Verify complete singles and B-side catalogue against label or 45cat; original Ace album recording credits and tracklists; tour and award research; incidental mentions and current bank-wide duplicate verification; image downloads, group photo and cover rights; lyrics only where permissions allow. Solo career and other bands separate."
+    "Current-bank check and final ID allocation; cover and group photo permissions and upload; lyrics only where permitted. Solo careers separate. No verified band-specific awards found in targeted award searches."
   ]
 }
