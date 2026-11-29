@@ -1,7 +1,7 @@
 {
   "artist": "Dave Stewart (David A. Stewart, Eurythmics)",
   "proposedPack": 802,
-  "status": "HELD — partial written audit, not connected or deployed",
+  "status": "HELD — substantial written audit staged; final specific awards/source verification, picture assets and deployment outstanding",
   "originalQuestions": [
     {
       "pack": 150,
@@ -2964,6 +2964,151 @@
         "Source: https://lvfcs.org/sierra-award-winners/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "At the 2003 BMI London Awards, which Dave Stewart co-written No Doubt song was named Song of the Year?",
+      "correctAnswer": "Underneath It All",
+      "answers": [
+        "Underneath It All",
+        "Hey Baby",
+        "Hella Good",
+        "It's My Life"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "2003",
+        "Source: https://www.bmi.com/press-release/bmi_honors_top_uk_european_writers_and_publishers_at_london_awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Céline Dion title track was co-written by Dave Stewart and Kara DioGuardi?",
+      "correctAnswer": "Taking Chances",
+      "answers": [
+        "A New Day Has Come",
+        "Loved Me Back to Life",
+        "One Heart",
+        "Taking Chances"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Songwriting",
+        "2007",
+        "Source: https://www.celinedion.com/discography/taking-chances/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which song co-written by Dave Stewart and Glen Ballard won the 2006 Las Vegas Film Critics Society Best Song award for Charlotte's Web?",
+      "correctAnswer": "Ordinary Miracle",
+      "answers": [
+        "The Call",
+        "Accidentally in Love",
+        "Ordinary Miracle",
+        "Old Habits Die Hard"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Awards",
+        "Film music",
+        "2006",
+        "Source: https://lvfcs.org/sierra-award-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Australian guitarist recorded the album Heaven in This Hell with Dave Stewart as producer?",
+      "correctAnswer": "Orianthi",
+      "answers": [
+        "Samantha Fish",
+        "Orianthi",
+        "Jennifer Batten",
+        "Ana Popović"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Production",
+        "2013",
+        "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which New York studio did Dave Stewart recall using to make Greetings from the Gutter?",
+      "correctAnswer": "Electric Lady Studios",
+      "answers": [
+        "Electric Lady Studios",
+        "The Hit Factory",
+        "Power Station",
+        "Record Plant"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Recording",
+        "1994",
+        "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Dave Stewart",
+      "question": "Which Indian stringed instrument did Dave Stewart play on Tom Petty's Don't Come Around Here No More?",
+      "correctAnswer": "Sitar",
+      "answers": [
+        "Sarod",
+        "Veena",
+        "Sarangi",
+        "Sitar"
+      ],
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Dave Stewart",
+        "Artist: Dave Stewart",
+        "David A. Stewart",
+        "British music",
+        "Instruments",
+        "1985",
+        "Source: https://www.musicradar.com/news/guitars/production-legend-dave-stewart-on-17-career-defining-records-575421"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3014,7 +3159,7 @@
   "checks": {
     "archive": "Executed all 804 archived quiz pack modules from uploaded ZIP, 81,965 exported records; searched question/correct answer for Dave Stewart, David A. Stewart, Lily Was Here, Old Habits Die Hard, Blacksmith Courted Me, Blackbird Diaries, Ebony McQueen, SuperHeavy and Greetings from the Gutter. Only music_13069 matched; not repeated. Not a full semantic check on every tested fact.",
     "newerAndHeld": "Compared normalized new prompts as substrings of source files for five newer master packs and 11 held numbered packs, no matches. Related Eurythmics/Tourists/Shakespears Sister staging facts inspected separately. Final full loaded exact and fact-level comparison outstanding.",
-    "internal": "123 distinct normalized stems, four distinct options, correct answer present on all; permanent IDs pending.",
+    "internal": "129 distinct normalized stems; four distinct choices and correct answer present for all; no permanent IDs assigned.",
     "sourceNotes": "Official Charts artist page conflates two musicians named Dave Stewart; only attributable records used. Golden Globe and 1987 BRIT official sources checked. 2026 release verified from publicity and Apple Music. Historical folk lyric is from the 1909 collected version, not a transcription of Stewart's arrangement; early EP discography confirms recording.",
     "secondPass": {
       "date": "2026-11-29",
@@ -3042,10 +3187,18 @@
       "staging": "Compared original 117 to ten held artist audit JSONs and revised 123 to eight other audit JSONs, zero normalized substring matches. Revised and added questions still need refreshed comparison to first ten and numbered held/current live packs.",
       "sources": "Rechecked UK singles/album charts, 45cat singles, early EP listing, historic folk text, SlyFi tracklist, Nashville album credits, 2025 label release, October 2026 release, 2015 award, 1992 winner, 28-title specialist solo-singles discography and promotional Christmas compilation. Corrected CD single companion-track description and exact folk-text variant. No additional public-domain carols identified on the Christmas compilation. New questions on guitar, Christmas DVD, 2011 single, chart peak, 2026 video and film critics award.",
       "limitations": "Some obscure production and promotional catalogue credits and earlier questions still have not been independently reverified. Do not mark complete before final verification. No permanent IDs or deployment."
+    },
+    "closingPass": {
+      "date": "2026-11-29",
+      "added": 6,
+      "archive": "Actually executed 804 quiz_pack modules from uploaded master ZIP: 81,965 records. Compared normalized-question FNV-1a hashes for all 123 preceding and six new questions, zero matches. Related artist/title search found music_13069 (Pack 150) and music_14070 (Pack 160, No Doubt/Lady Saw collaboration, different tested fact).",
+      "other": "All 129 normalized stems checked against source text of five newer master packs, eleven numbered held packs and eighteen unnumbered held artist JSONs; zero exact matches. All 129 distinct normalized stems, four unique options and correct answer present.",
+      "research": "Reopened Official Charts David A Stewart, Old Habits Die Hard and Heart of Stone, 1989 UK CD Lily Was Here retailer and MusicBrainz metadata, Qobuz and AllMusic Greetings from the Gutter credits, Blackbird Diaries original press release, artist interview in MusicRadar, 2026 release announcement, BMI award record, Céline Dion official credits and Las Vegas Film Critics Society official winners. Major solo career and representative production coverage staged. No claim every prior source independently reopened or every semantic duplicate eliminated. Further award leads: Critics Choice, Clive Davis Legend in Songwriting Award, other ASCAP/BMI awards need specific source verification; do not treat this as complete audit.",
+      "packs": "150 and proposed 802; related No Doubt fact in 160 not credited to Dave in question; separate artist/group packs not included."
     }
   },
   "outstanding": [
-    "Written: remaining independently unverified earlier credits and less documented promotional/production releases; refresh all-branch comparisons for eight changed/new entries. No assumption of complete catalogue coverage.",
-    "Picture rights/assets, permanent IDs, integration and runtime checks. Ongoing artist."
+    "Verify specific outstanding award leads (Critics Choice, Clive Davis, other ASCAP/BMI distinctions) and remaining unreopened older sources before declaring written audit complete. Representative rather than exhaustive production catalogue; distinct band entries separate.",
+    "Final current-head semantic comparison, permanent IDs, picture rights/assets and integration. Ongoing artist."
   ]
 }
