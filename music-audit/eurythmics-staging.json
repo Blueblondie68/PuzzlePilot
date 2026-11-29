@@ -1,7 +1,7 @@
 {
   "artist": "Eurythmics",
   "proposedPack": 796,
-  "status": "STAGED ONLY — not live; further catalogue coverage required",
+  "status": "STAGED — expanded written audit, not connected",
   "originalQuestions": [
     {
       "pack": 4,
@@ -313,7 +313,7 @@
     {
       "category": "Music",
       "topic": "Eurythmics",
-      "question": "Which Eurythmics song was released as a single in November 1982 and became a much bigger hit on reissue in 1983?",
+      "question": "Which Eurythmics single first entered the UK chart in November 1982 before becoming a bigger hit in 1983?",
       "answers": [
         "The Walk",
         "This Is the House",
@@ -331,7 +331,7 @@
         "Synth-pop",
         "1982",
         "Singles",
-        "Source: https://en.wikipedia.org/wiki/Eurythmics_discography"
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
       ],
       "dailyEligible": true
     },
@@ -465,12 +465,12 @@
       "topic": "Eurythmics",
       "question": "How many weeks did Sweet Dreams (Are Made of This) spend at No. 2 in the UK in 1983?",
       "answers": [
-        "Four",
         "One",
         "Two",
-        "Three"
+        "Three",
+        "Four"
       ],
-      "correctAnswer": "One",
+      "correctAnswer": "Two",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -1363,31 +1363,6 @@
     {
       "category": "Music",
       "topic": "Eurythmics",
-      "question": "Which album was Eurythmics' final studio album of the 1980s?",
-      "answers": [
-        "Peace",
-        "We Too Are One",
-        "Savage",
-        "Revenge"
-      ],
-      "correctAnswer": "We Too Are One",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Eurythmics",
-        "Artist: Eurythmics",
-        "British music",
-        "Pop",
-        "Synth-pop",
-        "1989",
-        "Albums",
-        "Source: https://www.eurythmics.com/music/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Eurythmics",
       "question": "Which 1989 Eurythmics studio album topped the UK chart?",
       "answers": [
         "We Too Are One",
@@ -2261,6 +2236,1632 @@
         "Source: https://www.universalcompendium.com/tables/art/music/pop/euryth.htm"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Blondie drummer contributed to In the Garden?",
+      "answers": [
+        "Clem Burke",
+        "Frank Infante",
+        "Chris Stein",
+        "Nigel Harrison"
+      ],
+      "correctAnswer": "Clem Burke",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which former Can drummer played on Eurythmics' 'Never Gonna Cry Again'?",
+      "answers": [
+        "Holger Czukay",
+        "Jaki Liebezeit",
+        "Michael Karoli",
+        "Irmin Schmidt"
+      ],
+      "correctAnswer": "Jaki Liebezeit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Can musician contributed brass and a Thai stringed instrument to In the Garden?",
+      "answers": [
+        "Michael Karoli",
+        "Irmin Schmidt",
+        "Holger Czukay",
+        "Damo Suzuki"
+      ],
+      "correctAnswer": "Holger Czukay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who co-wrote 'English Summer' and 'Caveman Head' with Eurythmics?",
+      "answers": [
+        "Robert Crash",
+        "Adam Williams",
+        "John Turnbull",
+        "Roger Pomphrey"
+      ],
+      "correctAnswer": "Roger Pomphrey",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "Songwriters",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which photographer took the cover photographs for both In the Garden and Touch?",
+      "answers": [
+        "Peter Ashworth",
+        "Laurence Stevens",
+        "Lewis Ziolek",
+        "Brian Aris"
+      ],
+      "correctAnswer": "Peter Ashworth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "Artwork",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed the original UK single 'Never Gonna Cry Again'?",
+      "answers": [
+        "Heartbeat, Heartbeat",
+        "Le Sinistre",
+        "Monkey, Monkey",
+        "Step On the Beast"
+      ],
+      "correctAnswer": "Le Sinistre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed 'Belinda' on its original UK 7-inch?",
+      "answers": [
+        "Le Sinistre",
+        "Invisible Hands",
+        "Heartbeat, Heartbeat",
+        "Dr. Trash"
+      ],
+      "correctAnswer": "Heartbeat, Heartbeat",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1981",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single had 'Home Is Where the Heart Is' on the reverse?",
+      "answers": [
+        "The Walk",
+        "Belinda",
+        "Love Is a Stranger",
+        "This Is the House"
+      ],
+      "correctAnswer": "This Is the House",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1982",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single included 'Step On the Beast' on the UK 7-inch?",
+      "answers": [
+        "The Walk",
+        "This Is the House",
+        "Belinda",
+        "Never Gonna Cry Again"
+      ],
+      "correctAnswer": "The Walk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1982",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed 'Love Is a Stranger' on the original UK single?",
+      "answers": [
+        "Invisible Hands",
+        "Monkey, Monkey",
+        "Dr. Trash",
+        "Le Sinistre"
+      ],
+      "correctAnswer": "Monkey, Monkey",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1982",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed 'Sweet Dreams (Are Made of This)' on its original UK single?",
+      "answers": [
+        "This City Never Sleeps",
+        "Jennifer",
+        "I Could Give You (A Mirror)",
+        "Somebody Told Me"
+      ],
+      "correctAnswer": "I Could Give You (A Mirror)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which single had 'You Take Some Lentils… And You Take Some Rice' as its B-side?",
+      "answers": [
+        "Right by Your Side",
+        "Here Comes the Rain Again",
+        "Love Is a Stranger",
+        "Who's That Girl?"
+      ],
+      "correctAnswer": "Who's That Girl?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song had a Party Mix on the reverse of its original UK single?",
+      "answers": [
+        "Right by Your Side",
+        "Who's That Girl?",
+        "Love Is a Stranger",
+        "The Walk"
+      ],
+      "correctAnswer": "Right by Your Side",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed 'Here Comes the Rain Again' on the original UK single?",
+      "answers": [
+        "Cool Blue",
+        "Paint a Rumour",
+        "Regrets",
+        "The First Cut"
+      ],
+      "correctAnswer": "Paint a Rumour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed 'Julia' on its UK 7-inch?",
+      "answers": [
+        "Room 101",
+        "Winston's Diary",
+        "Ministry of Love",
+        "Doubleplusgood"
+      ],
+      "correctAnswer": "Ministry of Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song was the original UK B-side of 'Sisters Are Doin’ It for Themselves'?",
+      "answers": [
+        "Adrian",
+        "Conditioned Soul",
+        "Grown Up Girls",
+        "I Love You Like a Ball and Chain"
+      ],
+      "correctAnswer": "I Love You Like a Ball and Chain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "B-sides",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed 'Thorn in My Side' in the UK?",
+      "answers": [
+        "In This Town",
+        "Let's Go!",
+        "Take Your Pain Away",
+        "A Little of You"
+      ],
+      "correctAnswer": "In This Town",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which live recording was on the reverse of 'The Miracle of Love'?",
+      "answers": [
+        "Missionary Man",
+        "When Tomorrow Comes",
+        "The Last Time",
+        "I Remember You"
+      ],
+      "correctAnswer": "When Tomorrow Comes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1986",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which live recording backed 'Missionary Man' on the UK 7-inch?",
+      "answers": [
+        "When Tomorrow Comes",
+        "I Remember You",
+        "The Last Time",
+        "Thorn in My Side"
+      ],
+      "correctAnswer": "The Last Time",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed 'Shame' in the UK?",
+      "answers": [
+        "Heaven",
+        "I Need You",
+        "Wide Eyed Girl",
+        "I've Got a Lover (Back in Japan)"
+      ],
+      "correctAnswer": "I've Got a Lover (Back in Japan)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which song backed 'I Need a Man' in the UK?",
+      "answers": [
+        "I Need You",
+        "Heaven",
+        "Shame",
+        "Wide Eyed Girl"
+      ],
+      "correctAnswer": "I Need You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which recording backed 'You Have Placed a Chill in My Heart' on its UK 7-inch?",
+      "answers": [
+        "Heaven",
+        "An acoustic version of the same song",
+        "I Need You",
+        "A live version of Savage"
+      ],
+      "correctAnswer": "An acoustic version of the same song",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1988",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which track backed 'The King and Queen of America' in the UK?",
+      "answers": [
+        "Rich Girl",
+        "Precious",
+        "See No Evil",
+        "Angel"
+      ],
+      "correctAnswer": "See No Evil",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/eurythmics/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which version of 'Angel' appeared on its original single's reverse?",
+      "answers": [
+        "Party Mix",
+        "Special Dance Mix",
+        "Instrumental dub",
+        "Choir version"
+      ],
+      "correctAnswer": "Choir version",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "Single versions",
+        "Source: https://en.wikipedia.org/wiki/Angel_%28Eurythmics_song%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which singer supplied backing vocals on 'Love Is a Stranger'?",
+      "answers": [
+        "Kiki Dee",
+        "Kate Bush",
+        "Toyah Willcox",
+        "Hazel O'Connor"
+      ],
+      "correctAnswer": "Kiki Dee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1982",
+        "Session singers",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Scritti Politti vocalist sang on Eurythmics' cover of 'Wrap It Up'?",
+      "answers": [
+        "David Sylvian",
+        "Green Gartside",
+        "Glenn Gregory",
+        "Phil Oakey"
+      ],
+      "correctAnswer": "Green Gartside",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "Collaborations",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which soul duo originally recorded 'Wrap It Up'?",
+      "answers": [
+        "The Righteous Brothers",
+        "Ike & Tina Turner",
+        "Sam & Dave",
+        "The Everly Brothers"
+      ],
+      "correctAnswer": "Sam & Dave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "Cover versions",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "At which north London studio did Eurythmics complete their Sweet Dreams album?",
+      "answers": [
+        "Abbey Road Studios",
+        "Olympic Studios",
+        "AIR Studios",
+        "The Church Studios"
+      ],
+      "correctAnswer": "The Church Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "Recording studios",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which film composer conducted the string arrangements on Touch?",
+      "answers": [
+        "Michael Kamen",
+        "John Williams",
+        "Hans Zimmer",
+        "John Barry"
+      ],
+      "correctAnswer": "Michael Kamen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1983",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which DJ remixed 'The First Cut' and 'Regrets' for Touch Dance?",
+      "answers": [
+        "Shep Pettibone",
+        "François Kevorkian",
+        "Jellybean Benitez",
+        "Paul Oakenfold"
+      ],
+      "correctAnswer": "François Kevorkian",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1984",
+        "Remixes",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which remixer worked on Touch Dance alongside François Kevorkian?",
+      "answers": [
+        "Todd Terry",
+        "Frankie Knuckles",
+        "Jellybean Benitez",
+        "David Morales"
+      ],
+      "correctAnswer": "Jellybean Benitez",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1984",
+        "Remixes",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Orkney sea stack appears in the video for 'Here Comes the Rain Again'?",
+      "answers": [
+        "Old Man of Storr",
+        "Duncansby Stacks",
+        "Needles",
+        "Old Man of Hoy"
+      ],
+      "correctAnswer": "Old Man of Hoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1984",
+        "Music videos",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics song from the 1984 soundtrack opens that album?",
+      "answers": [
+        "I Did It Just the Same",
+        "Room 101",
+        "Julia",
+        "Doubleplusgood"
+      ],
+      "correctAnswer": "I Did It Just the Same",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1984",
+        "Album tracks",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Elvis Costello duet appears on Be Yourself Tonight?",
+      "answers": [
+        "Conditioned Soul",
+        "Adrian",
+        "Better to Have Lost in Love",
+        "Here Comes That Sinking Feeling"
+      ],
+      "correctAnswer": "Adrian",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Collaborations",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which member of Tom Petty's Heartbreakers contributed organ to 'Sisters Are Doin’ It for Themselves'?",
+      "answers": [
+        "Mike Campbell",
+        "Stan Lynch",
+        "Benmont Tench",
+        "Ron Blair"
+      ],
+      "correctAnswer": "Benmont Tench",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Session musicians",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which singer was originally approached to duet on 'Sisters Are Doin’ It for Themselves' before Aretha Franklin?",
+      "answers": [
+        "Diana Ross",
+        "Chaka Khan",
+        "Donna Summer",
+        "Tina Turner"
+      ],
+      "correctAnswer": "Tina Turner",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Collaborations",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Aretha Franklin album also includes 'Sisters Are Doin’ It for Themselves'?",
+      "answers": [
+        "Who's Zoomin' Who?",
+        "Jump to It",
+        "Get It Right",
+        "Aretha"
+      ],
+      "correctAnswer": "Who's Zoomin' Who?",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Album tracks",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which monarch did Dave Stewart portray in the video for 'There Must Be an Angel'?",
+      "answers": [
+        "Henry VIII of England",
+        "Louis XIV of France",
+        "Charles II of England",
+        "Louis XVI of France"
+      ],
+      "correctAnswer": "Louis XIV of France",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Music videos",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which single by Madonna replaced Eurythmics' sole UK No. 1?",
+      "answers": [
+        "Like a Virgin",
+        "Holiday",
+        "Into the Groove",
+        "Material Girl"
+      ],
+      "correctAnswer": "Into the Groove",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "UK charts",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which UK chart-topper by Sister Sledge was displaced by 'There Must Be an Angel'?",
+      "answers": [
+        "We Are Family",
+        "He's the Greatest Dancer",
+        "Lost in Music",
+        "Frankie"
+      ],
+      "correctAnswer": "Frankie",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "UK charts",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single topped the Australian chart in 1985?",
+      "answers": [
+        "Would I Lie to You?",
+        "Thorn in My Side",
+        "Missionary Man",
+        "Who's That Girl?"
+      ],
+      "correctAnswer": "Would I Lie to You?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "International charts",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which keyboard player co-wrote 'When Tomorrow Comes' with Lennox and Stewart?",
+      "answers": [
+        "Olle Romo",
+        "Patrick Seymour",
+        "Dean Garcia",
+        "Robert Crash"
+      ],
+      "correctAnswer": "Patrick Seymour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1986",
+        "Songwriters",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who painted the duo for the cover of Revenge?",
+      "answers": [
+        "Laurence Stevens",
+        "Peter Ashworth",
+        "Eric Scott",
+        "Lewis Ziolek"
+      ],
+      "correctAnswer": "Eric Scott",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1986",
+        "Artwork",
+        "Source: https://jazzrocksoul.com/artists/eurythmics/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Swedish musician handled much of the Synclavier programming on Savage?",
+      "answers": [
+        "Patrick Seymour",
+        "Dean Garcia",
+        "Clem Burke",
+        "Olle Romo"
+      ],
+      "correctAnswer": "Olle Romo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Savage_%28Eurythmics_album%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Who co-produced We Too Are One with Dave Stewart?",
+      "answers": [
+        "Jimmy Iovine",
+        "Conny Plank",
+        "Chris Thomas",
+        "Alan Moulder"
+      ],
+      "correctAnswer": "Jimmy Iovine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1989",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/We_Too_Are_One"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which New York recording studio was used for We Too Are One alongside Grande Armée in Paris?",
+      "answers": [
+        "Electric Lady Studios",
+        "Power Station",
+        "Hit Factory",
+        "Record Plant"
+      ],
+      "correctAnswer": "Power Station",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1989",
+        "Recording studios",
+        "Source: https://en.wikipedia.org/wiki/We_Too_Are_One"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which single from We Too Are One was released in the US in February 1990?",
+      "answers": [
+        "Angel",
+        "Revival",
+        "(My My) Baby's Gonna Cry",
+        "Don't Ask Me Why"
+      ],
+      "correctAnswer": "(My My) Baby's Gonna Cry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/We_Too_Are_One"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which keyboard player co-produced Peace with Eurythmics?",
+      "answers": [
+        "Olle Romo",
+        "Patrick Seymour",
+        "Robert Crash",
+        "Andy Wright"
+      ],
+      "correctAnswer": "Andy Wright",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1999",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/peace-eurythmics-annie-lennox-dave-stewart/cmvyggiyetjya"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which drummer played on the recording of '17 Again'?",
+      "answers": [
+        "Chris Sharrock",
+        "Clem Burke",
+        "Stan Lynch",
+        "Olle Romo"
+      ],
+      "correctAnswer": "Chris Sharrock",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1999",
+        "Session musicians",
+        "Source: https://www.qobuz.com/us-en/album/peace-eurythmics-annie-lennox-dave-stewart/cmvyggiyetjya"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which earlier Eurythmics hit is interpolated at the end of '17 Again'?",
+      "answers": [
+        "Love Is a Stranger",
+        "Sweet Dreams (Are Made of This)",
+        "Who's That Girl?",
+        "Missionary Man"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1999",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/17_Again_%28song%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which chart did a remix of '17 Again' top in the US?",
+      "answers": [
+        "Hot 100",
+        "Mainstream Rock",
+        "Hot Dance Music/Club Play",
+        "Adult Contemporary"
+      ],
+      "correctAnswer": "Hot Dance Music/Club Play",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "2000",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/Eurythmics"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which venue hosted the final Peacetour concert, filmed for release on video?",
+      "answers": [
+        "Wembley Stadium",
+        "Royal Albert Hall",
+        "Birmingham NEC",
+        "London Docklands Arena"
+      ],
+      "correctAnswer": "London Docklands Arena",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1999",
+        "Tours",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which German festival did Eurythmics perform at in 2000?",
+      "answers": [
+        "Rock am Ring",
+        "Wacken Open Air",
+        "Hurricane",
+        "Melt"
+      ],
+      "correctAnswer": "Rock am Ring",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "2000",
+        "Tours",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which charity concert did Eurythmics perform at Wembley Stadium in 1988?",
+      "answers": [
+        "Live Aid",
+        "Nelson Mandela 70th Birthday Tribute",
+        "Concert for Diana",
+        "Live 8"
+      ],
+      "correctAnswer": "Nelson Mandela 70th Birthday Tribute",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1988",
+        "Tours",
+        "charity",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single won Best Contemporary Song at the 1987 Ivor Novello Awards?",
+      "answers": [
+        "Missionary Man",
+        "Thorn in My Side",
+        "It's Alright (Baby's Coming Back)",
+        "The Miracle of Love"
+      ],
+      "correctAnswer": "It's Alright (Baby's Coming Back)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "In which year did Eurythmics win Songwriter of the Year at the Ivors for a second time?",
+      "answers": [
+        "1985",
+        "1986",
+        "1990",
+        "1987"
+      ],
+      "correctAnswer": "1987",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics video was nominated in five MTV VMA categories in 1987?",
+      "answers": [
+        "Missionary Man",
+        "Thorn in My Side",
+        "The Miracle of Love",
+        "Beethoven (I Love to Listen To)"
+      ],
+      "correctAnswer": "Missionary Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1987",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics video was nominated for Best Group Video at the 1988 MTV awards?",
+      "answers": [
+        "Shame",
+        "I Need a Man",
+        "Beethoven (I Love to Listen To)",
+        "Savage"
+      ],
+      "correctAnswer": "I Need a Man",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1988",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics video earned a Best Direction nomination at the 1988 MTV awards?",
+      "answers": [
+        "I Need a Man",
+        "Shame",
+        "You Have Placed a Chill in My Heart",
+        "Missionary Man"
+      ],
+      "correctAnswer": "You Have Placed a Chill in My Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1988",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics video was recognised for Best Concert Performance and Best Choreography at the 1985 Billboard Video Music Conference?",
+      "answers": [
+        "Who's That Girl?",
+        "Sweet Dreams (Are Made of This)",
+        "There Must Be an Angel",
+        "Would I Lie to You?"
+      ],
+      "correctAnswer": "Would I Lie to You?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1985",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which BRIT Award category included Eurythmics in 1984, 1986, 1987 and 1990?",
+      "answers": [
+        "British Group",
+        "British Breakthrough Act",
+        "British Producer",
+        "International Group"
+      ],
+      "correctAnswer": "British Group",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics album received a British Album nomination at the 1990 BRIT Awards?",
+      "answers": [
+        "Savage",
+        "We Too Are One",
+        "Revenge",
+        "Touch"
+      ],
+      "correctAnswer": "We Too Are One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics single earned a British Video nomination at the 1990 BRIT Awards?",
+      "answers": [
+        "Revival",
+        "Angel",
+        "Don't Ask Me Why",
+        "The King and Queen of America"
+      ],
+      "correctAnswer": "Don't Ask Me Why",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "1990",
+        "Awards",
+        "Source: https://www.eurythmics.com/history/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics recording joined the US National Recording Registry in 2023?",
+      "answers": [
+        "There Must Be an Angel",
+        "Missionary Man",
+        "Here Comes the Rain Again",
+        "Sweet Dreams (Are Made of This)"
+      ],
+      "correctAnswer": "Sweet Dreams (Are Made of This)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "2023",
+        "Honours",
+        "Source: https://www.songhall.org/news/shof-inductees-and-special-awardees-honored-by-library-of-congress-in-national-registry-class-of-2023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Eurythmics",
+      "question": "Which Eurythmics hit reached No. 14 in the UK in 2005?",
+      "answers": [
+        "I've Got a Life",
+        "I Saved the World Today",
+        "17 Again",
+        "Was It Just Another Love Affair?"
+      ],
+      "correctAnswer": "I've Got a Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Eurythmics",
+        "Artist: Eurythmics",
+        "British music",
+        "Pop rock",
+        "Synth-pop",
+        "2005",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27723/eurythmics/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -2402,9 +4003,10 @@
     "pack": "796 absent on three repository branches",
     "index": "16 unique original Eurythmics related IDs; one proposed retirement",
     "internal": "87 unique stems and four distinct options with correct answer",
-    "bankWide": "pending current live and other staging cross-check"
+    "bankWide": "pending current live and other staging cross-check",
+    "research": "Official history and Grammy award list, 45cat UK discography, Official Charts, MusicBrainz/Qobuz album credits, Songwriters Hall of Fame and Rock Hall consulted. Added 65 sourced questions and corrected wording; further international variants, later credits, and final bank screening needed."
   },
   "outstanding": [
-    "Additional singles and B-sides, later album tracklists and guest credits, international chart history and tours, cross-artist and bank-wide duplicates, final IDs, picture file downloads and rights clearance. Annie Lennox, Dave Stewart and The Tourists solo/group careers separate. No lyric excerpts."
+    "Final current-bank and staged duplicate checks; remaining catalogue details and further award verification; pictures and rights; permitted missing lyrics."
   ]
 }
