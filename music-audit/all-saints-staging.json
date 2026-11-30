@@ -4079,7 +4079,7 @@
     },
     "ariaDraftPass": {
       "date": "2026-11-30",
-      "status": "Five drafts, exact normalised wording compared against 81,965 questions from materialized ZIP and 168 retained questions; no matches. No IDs assigned; remaining staging files and any unsuccessful pack fetches must be checked before integration.",
+      "status": "Five drafts checked against loaded 81,965-question ZIP (zero exact normalised matches), 168 retained questions, five newer master packs, thirteen held packs and all 24 other artist JSON staging files. No exact matches. IDs still pending global allocation check.",
       "passed": [
         {
           "path": "quiz_pack823.js",
@@ -4155,7 +4155,9 @@
         }
       ],
       "failed": [],
-      "matches": []
+      "matches": [],
+      "stagingFiles": 24,
+      "stagingMaximumMusicId": 16991
     }
   },
   "outstanding": [
