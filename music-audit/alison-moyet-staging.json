@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 179 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
+  "status": "HELD — 200 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
   "originalPacks": [
     19,
     24,
@@ -3803,6 +3803,447 @@
         "Source: https://www.alisonmoyetmusic.com/collaborations-dusty-springfield/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which musical marked Alison Moyet's West End stage debut in 2001?",
+      "answers": [
+        "Cabaret",
+        "Cats",
+        "Evita",
+        "Chicago"
+      ],
+      "correctAnswer": "Chicago",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://playbill.com/article/dawn-french-and-alison-moyet-to-star-in-london-smaller-com-129351"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which character did Alison Moyet play in Chicago?",
+      "answers": [
+        "Matron Mama Morton",
+        "Roxie Hart",
+        "Velma Kelly",
+        "Mary Sunshine"
+      ],
+      "correctAnswer": "Matron Mama Morton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://playbill.com/article/dawn-french-and-alison-moyet-to-star-in-london-smaller-com-129351"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "At which London theatre did Alison Moyet make her West End debut in Chicago?",
+      "answers": [
+        "Lyric Theatre",
+        "Adelphi Theatre",
+        "Palace Theatre",
+        "Apollo Theatre"
+      ],
+      "correctAnswer": "Adelphi Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://www.londontheatre.co.uk/theatre-news/news/smaller-by-carmel-morgan-starring-dawn-french-alison-moyet-at-lyric-from-28-mar"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which comedian starred opposite Alison Moyet in the 2006 play Smaller?",
+      "answers": [
+        "Jennifer Saunders",
+        "Victoria Wood",
+        "Dawn French",
+        "Jo Brand"
+      ],
+      "correctAnswer": "Dawn French",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://officiallondontheatre.com/news/smaller-71614/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who directed Smaller, starring Alison Moyet?",
+      "answers": [
+        "Phyllida Lloyd",
+        "Deborah Warner",
+        "Marianne Elliott",
+        "Kathy Burke"
+      ],
+      "correctAnswer": "Kathy Burke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://officiallondontheatre.com/news/smaller-71614/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who wrote the stage play Smaller?",
+      "answers": [
+        "Carmel Morgan",
+        "Kay Mellor",
+        "Sally Wainwright",
+        "Abi Morgan"
+      ],
+      "correctAnswer": "Carmel Morgan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://officiallondontheatre.com/news/smaller-71614/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which character did Alison Moyet play in Smaller?",
+      "answers": [
+        "Bernice Clulow",
+        "Cath Clulow",
+        "Maureen Clulow",
+        "Roxie Hart"
+      ],
+      "correctAnswer": "Cath Clulow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://www.londontheatre.co.uk/theatre-news/news/smaller-by-carmel-morgan-starring-dawn-french-alison-moyet-at-lyric-from-28-mar"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet album contains three songs originally written for Smaller?",
+      "answers": [
+        "Other",
+        "Hometime",
+        "The Turn",
+        "Voice"
+      ],
+      "correctAnswer": "The Turn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Theatre",
+        "Source: https://www.allmusic.com/album/the-turn-mw0000781145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which three songs were written for Smaller and included on The Turn?",
+      "answers": [
+        "Fire, Senses and Home",
+        "One More Time, Smaller and Fire",
+        "A Guy Like You, Home and Senses",
+        "Home, Smaller and World Without End"
+      ],
+      "correctAnswer": "Home, Smaller and World Without End",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/the-turn-mw0000781145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Ocean Colour Scene debut album track features Alison Moyet on backing vocals?",
+      "answers": [
+        "Giving It All Away",
+        "The Riverboat Song",
+        "The Day We Caught the Train",
+        "You've Got It Bad"
+      ],
+      "correctAnswer": "Giving It All Away",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-ocean-colour-scene/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which French composer invited Alison Moyet to tour the UK and Ireland with him in 2009?",
+      "answers": [
+        "Francis Lai",
+        "Michel Legrand",
+        "Maurice Jarre",
+        "Jean-Michel Jarre"
+      ],
+      "correctAnswer": "Michel Legrand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-michel-legrand/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Bob Geldof single featured backing vocals from Alison Moyet, Annie Lennox and Maria McKee?",
+      "answers": [
+        "The Great Song of Indifference",
+        "Love Like a Rocket",
+        "This Is the World Calling",
+        "Room 19"
+      ],
+      "correctAnswer": "This Is the World Calling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-maria-mckee/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song did Alison Moyet perform with Paul Young at Live Aid?",
+      "answers": [
+        "Every Time You Go Away",
+        "Come Back and Stay",
+        "Love of the Common People",
+        "That's the Way Love Is"
+      ],
+      "correctAnswer": "That's the Way Love Is",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live Aid",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-paul-young/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Jools Holland album features Alison Moyet singing The Man That Got Away?",
+      "answers": [
+        "Rocking Horse",
+        "Small World Big Band",
+        "Swinging the Blues",
+        "Moving Out to the Country"
+      ],
+      "correctAnswer": "Rocking Horse",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-jools-holland/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which John Lee Hooker song did Alison Moyet perform with Jools Holland's orchestra in 2010?",
+      "answers": [
+        "Dimples",
+        "Boom Boom",
+        "I'm in the Mood",
+        "One Bourbon, One Scotch, One Beer"
+      ],
+      "correctAnswer": "Boom Boom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live performances",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-jools-holland/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Ewan MacColl song did Alison Moyet release as a single in association with her 1995 compilation Singles?",
+      "answers": [
+        "Dirty Old Town",
+        "The Shoals of Herring",
+        "The First Time Ever I Saw Your Face",
+        "The Manchester Rambler"
+      ],
+      "correctAnswer": "The First Time Ever I Saw Your Face",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Covers",
+        "Source: https://www.alisonmoyetmusic.com/the-first-time-ever-i-saw-your-face/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which single was rush-released after Alison Moyet's The First Time Ever I Saw Your Face failed to chart?",
+      "answers": [
+        "Blue",
+        "Whispering Your Name",
+        "Getting Into Something",
+        "Solid Wood"
+      ],
+      "correctAnswer": "Solid Wood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Singles",
+        "Source: https://www.alisonmoyetmusic.com/the-first-time-ever-i-saw-your-face/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which of Alison Moyet's 2026 album reissues was pressed on turquoise marble vinyl?",
+      "answers": [
+        "the minutes",
+        "Voice",
+        "Hometime",
+        "Other"
+      ],
+      "correctAnswer": "the minutes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which of Alison Moyet's 2026 album reissues was pressed on white marble vinyl?",
+      "answers": [
+        "The Turn",
+        "Voice",
+        "Other",
+        "Hometime"
+      ],
+      "correctAnswer": "Voice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 2026 deluxe CD reissue incorporates Live at Bush Hall and Guy Sigsworth remixes?",
+      "answers": [
+        "Hometime",
+        "Voice",
+        "the minutes",
+        "The Turn"
+      ],
+      "correctAnswer": "the minutes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album accompanies the studio album on the 2026 double-CD edition of Other?",
+      "answers": [
+        "One Blue Voice",
+        "Minutes and Seconds: Live",
+        "Live at Bush Hall",
+        "The Other Live Collection"
+      ],
+      "correctAnswer": "The Other Live Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3888,6 +4329,24 @@
         "https://www.alisonmoyetmusic.com/collaborations-dusty-springfield/"
       ],
       "scope": "Official artist individual single pages and collaboration archive, retrieved directly; internal format and distinct wording checked; bank-wide checks and IDs pending."
+    },
+    "theatreCollaborationsPass": {
+      "date": "2026-11-30",
+      "added": 21,
+      "sources": [
+        "https://playbill.com/article/dawn-french-and-alison-moyet-to-star-in-london-smaller-com-129351",
+        "https://www.londontheatre.co.uk/theatre-news/news/smaller-by-carmel-morgan-starring-dawn-french-alison-moyet-at-lyric-from-28-mar",
+        "https://officiallondontheatre.com/news/smaller-71614/",
+        "https://www.allmusic.com/album/the-turn-mw0000781145",
+        "https://www.alisonmoyetmusic.com/collaborations-ocean-colour-scene/",
+        "https://www.alisonmoyetmusic.com/collaborations-michel-legrand/",
+        "https://www.alisonmoyetmusic.com/collaborations-maria-mckee/",
+        "https://www.alisonmoyetmusic.com/collaborations-paul-young/",
+        "https://www.alisonmoyetmusic.com/collaborations-jools-holland/",
+        "https://www.alisonmoyetmusic.com/the-first-time-ever-i-saw-your-face/",
+        "https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "scope": "Retrieved theatre archive, artist collaboration pages, AllMusic and artist reissue announcement. Classic Pop 2018 and Goldene Europa 1985 appear in secondary listings; award category/primary records remain unresolved and not added. Artist site gives inconsistent dates for Dusty Springfield appearance (1995 vs 1996); individual Dusty page supports 1996."
     }
   },
   "outstanding": [
