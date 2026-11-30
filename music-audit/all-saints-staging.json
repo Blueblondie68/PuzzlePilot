@@ -95,7 +95,8 @@
         "All Saints",
         "Artist: All Saints",
         "History",
-        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
+        "Source: https://www.theguardian.com/music/2016/mar/13/all-saints-interview-album-red-flag-one-strike"
       ],
       "dailyEligible": true
     },
@@ -2447,7 +2448,7 @@
     {
       "category": "Music",
       "topic": "All Saints",
-      "question": "Which All Saints album was announced for a vinyl release in June 2026?",
+      "question": "Which All Saints studio album received its first vinyl edition for its 25th anniversary in 2025?",
       "answers": [
         "Studio 1",
         "Red Flag",
@@ -2461,7 +2462,8 @@
         "All Saints",
         "Artist: All Saints",
         "Reissues",
-        "Source: https://www.allsaintsofficial.co.uk/news"
+        "Source: https://media.rhino.com/release-info/saints-sinners-25th-anniversary-edition",
+        "Source: https://www.roughtrade.com/product/all-saints/saints-and-sinners"
       ],
       "dailyEligible": true
     },
@@ -2595,7 +2597,7 @@
     {
       "category": "Music",
       "topic": "All Saints",
-      "question": "How many weeks in total did Never Ever spend in the UK top ten according to Official Charts' 2018 retrospective?",
+      "question": "How many weeks did Never Ever spend in the top ten of the main UK Singles Chart according to Official Charts?",
       "answers": [
         "12",
         "21",
@@ -2609,7 +2611,8 @@
         "All Saints",
         "Artist: All Saints",
         "Charts",
-        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
+        "Source: https://www.officialcharts.com/songs/all-saints-never-ever/"
       ],
       "dailyEligible": true
     },
@@ -3812,6 +3815,10 @@
       "photoCandidates": 5,
       "coverDrafts": 7,
       "download": "Attempted original group montage URL in local container; DNS resolution failed. No bytes received."
+    },
+    "factualReview": {
+      "date": "2026-11-30",
+      "status": "Corrected anniversary vinyl question: label Rhino announcement dated 19 September 2025, release retailer lists 10 October 2025; artist blog post carries 2026 date but not relied upon. Added official chart record for Never Ever total top-ten weeks and Guardian interview for group name. Other source checks remain pending."
     }
   },
   "outstanding": [
