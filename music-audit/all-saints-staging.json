@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 202 written questions with reserved IDs; factual/catalogue review and picture blockers remain; no live connection",
+  "status": "HELD — 205 written questions with reserved IDs; named evidence and picture blockers remain; no live connection",
   "originalPacks": [
     21,
     82
@@ -4492,6 +4492,72 @@
       ],
       "dailyEligible": true,
       "id": "music_17193"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What certification did All Saints' debut album receive in Switzerland in 1998?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "2x Platinum",
+        "3x Platinum"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Certification",
+        "Source: https://hitparade.ch/edelmetall/1998"
+      ],
+      "dailyEligible": true,
+      "id": "music_17194"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single received a Swiss gold certification in 1998?",
+      "answers": [
+        "Bootie Call",
+        "War of Nerves",
+        "Never Ever",
+        "I Know Where It's At"
+      ],
+      "correctAnswer": "Never Ever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Certification",
+        "Source: https://hitparade.ch/edelmetall/1998"
+      ],
+      "dailyEligible": true,
+      "id": "music_17195"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What certification did All Saints' debut album receive in Poland on 10 November 1999?",
+      "answers": [
+        "Platinum",
+        "2x Platinum",
+        "Diamond",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Certification",
+        "Source: https://zpav.pl/pliki/dopobrania/Zlote_CD_w_kolejnosci_alfabetycznej_wykonawcow_w_podziale_na_lata.pdf#page=57"
+      ],
+      "dailyEligible": true,
+      "id": "music_17196"
     }
   ],
   "checks": {
@@ -4783,8 +4849,8 @@
     },
     "heldPackFile": {
       "path": "quiz_pack814.js",
-      "count": 202,
-      "commit": "7b5faa0c8bd29512109bf454ba4d94741fa7f61b"
+      "count": 205,
+      "commit": "ba41e9d59a1ccc7886f7d0ba16398cc70d77b3b3"
     },
     "ariaArchivePass": {
       "date": "2026-11-30",
@@ -5223,6 +5289,20 @@
         "Picture binaries and cover permission not secured; no app testing."
       ],
       "note": "Targeted verification only, not a new claim of complete factual audit. No wording or IDs changed."
+    },
+    "swissPolishCertification": {
+      "date": "2026-11-30",
+      "status": "Directly checked Swiss IFPI certification list (album platinum and Never Ever gold, 1998); official ZPAV PDF screenshot page 57 confirms album gold on 10 November 1999. Fresh ZIP bank loaded (81,965 questions) and 5 connected + 13 held pack files and 24 other artist staging files compared for exact normalized stems; no matches. Six original artist questions are distinct performer-identification facts. Internal IDs and format checked.",
+      "sources": [
+        "https://hitparade.ch/edelmetall/1998",
+        "https://zpav.pl/pliki/dopobrania/Zlote_CD_w_kolejnosci_alfabetycznej_wykonawcow_w_podziale_na_lata.pdf#page=57"
+      ],
+      "allocatedIDs": [
+        "music_17194",
+        "music_17195",
+        "music_17196"
+      ],
+      "remainingEvidence": "Classic Pop result not accessible from public voting page; direct RIAA record not found, existing certification corroborated by ChartVault and secondary sales archive; VIVA Comet listed in retrospective secondary sources, no primary corroboration; Hong Kong IFPI site blocks access."
     }
   },
   "outstanding": [
@@ -5231,7 +5311,7 @@
     "Recheck any changes and IDs before connecting to live bank; Neon block remains."
   ],
   "pictures": {
-    "status": "Candidates staged; local Wikimedia image download retried 30 Nov, DNS resolution failed (curl 6). No binaries or IDs; not app-tested. Cover reuse permission unresolved.",
+    "status": "Candidate questions staged; Wikimedia original URL retried in local container, DNS resolution failed (curl 6); no binaries or IDs; no app testing. Cover permission unresolved.",
     "photos": [
       {
         "assetKey": "all-saints-2007-montage",
@@ -5659,6 +5739,9 @@
     "music_17190",
     "music_17191",
     "music_17192",
-    "music_17193"
+    "music_17193",
+    "music_17194",
+    "music_17195",
+    "music_17196"
   ]
 }
