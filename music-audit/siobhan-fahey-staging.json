@@ -1,7 +1,7 @@
 {
   "artist": "Siobhan Fahey",
   "proposedPack": 806,
-  "status": "HELD — 32 sourced written candidates, solo career; not connected",
+  "status": "HELD — 45 written candidates; not connected",
   "questions": [
     {
       "category": "Music",
@@ -21,7 +21,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
+        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -160,7 +161,7 @@
     {
       "category": "Music",
       "topic": "Siobhan Fahey",
-      "question": "Which track closes the original twelve-track edition of The MGA Sessions?",
+      "question": "Which song is listed twelfth on the original MGA Sessions, before the hidden track?",
       "answers": [
         "The Older Sister",
         "Where's the Party?",
@@ -175,7 +176,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Album tracks",
-        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440"
+        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440",
+        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
       ],
       "dailyEligible": true
     },
@@ -264,14 +266,15 @@
         "Artist: Siobhan Fahey",
         "2012",
         "Reissues",
-        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440"
+        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440",
+        "Source: https://music.apple.com/us/album/the-mga-sessions/495278809"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Siobhan Fahey",
-      "question": "Which track was added to the expanded edition of The MGA Sessions?",
+      "question": "Which hidden song on the original MGA Sessions was listed separately on the expanded 2012 edition?",
       "answers": [
         "Suddenly",
         "After All",
@@ -286,7 +289,8 @@
         "Artist: Siobhan Fahey",
         "2012",
         "Reissues",
-        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440"
+        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440",
+        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
       ],
       "dailyEligible": true
     },
@@ -330,7 +334,8 @@
         "Artist: Siobhan Fahey",
         "2012",
         "Labels",
-        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440"
+        "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440",
+        "Source: https://music.apple.com/us/album/the-mga-sessions/495278809"
       ],
       "dailyEligible": true
     },
@@ -352,7 +357,8 @@
         "Artist: Siobhan Fahey",
         "2002",
         "Labels",
-        "Source: https://en.wikipedia.org/wiki/Bitter_Pill_(Siobhan_Fahey_song)"
+        "Source: https://en.wikipedia.org/wiki/Bitter_Pill_(Siobhan_Fahey_song)",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -418,7 +424,8 @@
         "Artist: Siobhan Fahey",
         "2002",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Bitter_Pill_(Siobhan_Fahey_song)"
+        "Source: https://en.wikipedia.org/wiki/Bitter_Pill_(Siobhan_Fahey_song)",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -440,7 +447,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Songwriting",
-        "Source: https://www.qobuz.com/us-en/album/pcd-the-pussycat-dolls/rpr03g3aalaxa"
+        "Source: https://www.qobuz.com/us-en/album/pcd-the-pussycat-dolls/rpr03g3aalaxa",
+        "Source: https://www.qobuz.com/nz-en/album/pcd-the-pussycat-dolls/0060249886801"
       ],
       "dailyEligible": true
     },
@@ -462,7 +470,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey"
+        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey",
+        "Source: https://www.qobuz.com/nz-en/album/pcd-the-pussycat-dolls/0060249886801"
       ],
       "dailyEligible": true
     },
@@ -506,7 +515,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Pulsatron"
+        "Source: https://en.wikipedia.org/wiki/Pulsatron",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -528,7 +538,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Pulsatron"
+        "Source: https://en.wikipedia.org/wiki/Pulsatron",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -550,7 +561,8 @@
         "Artist: Siobhan Fahey",
         "2005",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Bad_Blood_(Siobhan_Fahey_song)"
+        "Source: https://en.wikipedia.org/wiki/Bad_Blood_(Siobhan_Fahey_song)",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -594,7 +606,8 @@
         "Artist: Siobhan Fahey",
         "1993",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/vegas-walk-into-the-wind/"
+        "Source: https://www.officialcharts.com/songs/vegas-walk-into-the-wind/",
+        "Source: https://www.officialcharts.com/artist/28089/vegas/"
       ],
       "dailyEligible": true
     },
@@ -645,7 +658,7 @@
     {
       "category": "Music",
       "topic": "Siobhan Fahey",
-      "question": "Which act collaborated with Siobhan Fahey on She's Lost Control in 2004?",
+      "question": "Under which artist name was the collaboration She's Lost Control with Siobhan Fahey credited on the back of the 2004 single?",
       "answers": [
         "Vegas",
         "The Psychonauts",
@@ -660,7 +673,9 @@
         "Artist: Siobhan Fahey",
         "2004",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey"
+        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey",
+        "Source: https://musicbase.net/shes-lost-control"
       ],
       "dailyEligible": true
     },
@@ -682,7 +697,8 @@
         "Artist: Siobhan Fahey",
         "2004",
         "Cover versions",
-        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey"
+        "Source: https://en.wikipedia.org/wiki/Siobhan_Fahey",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
       ],
       "dailyEligible": true
     },
@@ -702,19 +718,305 @@
         "Music",
         "Siobhan Fahey",
         "Artist: Siobhan Fahey",
-        "2008",
         "Film",
-        "Source: https://www.wetpainttheatre.co.uk/4ABOUTCHRIS.htm"
+        "Source: https://www.wetpainttheatre.co.uk/4ABOUTCHRIS.htm",
+        "Source: https://www.ft.com/content/5b919869-bd0a-4514-b5ec-43fc36129bbc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which individual honour did Siobhan Fahey receive at the 2024 Irish Post Awards?",
+      "answers": [
+        "Outstanding Contribution to Music",
+        "Outstanding Contribution to Film and Television",
+        "Outstanding Contribution to Sport",
+        "Outstanding Contribution to the Community"
+      ],
+      "correctAnswer": "Outstanding Contribution to Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2024",
+        "Awards",
+        "Source: https://www.irishpost.com/entertainment/laura-whitmore-ryan-tubridy-and-siobhan-fahey-share-pride-in-irishness-at-irish-post-awards-280717"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which guitarist, also known as Bobby Bluebell, co-wrote Young at Heart with Siobhan Fahey?",
+      "answers": [
+        "Ken McCluskey",
+        "David McCluskey",
+        "Bobby Gillespie",
+        "Robert Hodgens"
+      ],
+      "correctAnswer": "Robert Hodgens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "1980s",
+        "Songwriting",
+        "Source: https://londonrecords.co.uk/features/sleeve-notes-the-bluebells-young-at-heart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which car brand's advert helped send the Bluebells' recording of Young at Heart to UK No. 1 in 1993?",
+      "answers": [
+        "Renault",
+        "Peugeot",
+        "Volkswagen",
+        "Ford"
+      ],
+      "correctAnswer": "Volkswagen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "1993",
+        "Music in advertising",
+        "Source: https://londonrecords.co.uk/features/sleeve-notes-the-bluebells-young-at-heart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which 2004 Siobhan Fahey limited-edition vinyl single featured remixes by Death in Vegas?",
+      "answers": [
+        "Pulsatron",
+        "Cold",
+        "Bad Blood",
+        "Bitter Pill"
+      ],
+      "correctAnswer": "Cold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2004",
+        "Singles",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "What colour was the limited Icon Series Number 5 seven-inch single featuring Siobhan Fahey?",
+      "answers": [
+        "Baby pink",
+        "Transparent blue",
+        "White",
+        "Red"
+      ],
+      "correctAnswer": "Baby pink",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2004",
+        "Vinyl editions",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which remix of It's a Trip appeared on Siobhan Fahey's Icon Series Number 5 single?",
+      "answers": [
+        "Skylab Mix",
+        "Death in Vegas Dub",
+        "Whitey Mix",
+        "Punx Soundcheck Remix"
+      ],
+      "correctAnswer": "Punx Soundcheck Remix",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2004",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which version of Pulsatron was issued on the B-side of its limited seven-inch single?",
+      "answers": [
+        "Live version",
+        "Demo version",
+        "Instrumental version",
+        "Acoustic version"
+      ],
+      "correctAnswer": "Instrumental version",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2005",
+        "B-sides",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which single by Siobhan Fahey included a remix by Go Home Productions on its UK twelve-inch edition?",
+      "answers": [
+        "Pulsatron",
+        "Bad Blood",
+        "Cold",
+        "Bitter Pill"
+      ],
+      "correctAnswer": "Bad Blood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2005",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which Siobhan Fahey song appeared in a Spektrum Vocal Mix on its 2004 twelve-inch single?",
+      "answers": [
+        "She's Lost Control",
+        "Cold",
+        "Bitter Pill",
+        "Bad Blood"
+      ],
+      "correctAnswer": "She's Lost Control",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2004",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which label issued The Psychonauts' album Songs for Creatures, featuring Siobhan Fahey?",
+      "answers": [
+        "SF Records",
+        "Mute Records",
+        "London Records",
+        "International DeeJay Gigolo Records"
+      ],
+      "correctAnswer": "International DeeJay Gigolo Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2003",
+        "Labels",
+        "Source: https://ra.co/reviews/7012"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which television film directed by Sophie Muller featured Siobhan Fahey as a fan-dancer?",
+      "answers": [
+        "The Russian Film",
+        "The Passion",
+        "Jiggery Pokery",
+        "Pinned"
+      ],
+      "correctAnswer": "Jiggery Pokery",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "1994",
+        "Film",
+        "Source: https://www.irishpost.com/news/music-superstar-siobhan-fahey-to-receive-major-award-279705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which Irish short film featured Siobhan Fahey opposite Martin Dunne in 1997?",
+      "answers": [
+        "The Russian Film",
+        "Pinned",
+        "Jiggery Pokery",
+        "What Shall We Do with the Drunken Sailor?"
+      ],
+      "correctAnswer": "Pinned",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "1997",
+        "Film",
+        "Source: https://www.irishpost.com/news/music-superstar-siobhan-fahey-to-receive-major-award-279705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "How many tracks are listed on the 2012 digital edition of The MGA Sessions?",
+      "answers": [
+        "16",
+        "10",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2012",
+        "Reissues",
+        "Source: https://music.apple.com/us/album/the-mga-sessions/495278809"
       ],
       "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "Distinct normalised stems, four unique answers, correct answer included; no permanent IDs.",
+    "internal": "45 distinct stems, four unique choices and answer included; no permanent IDs.",
     "related": "Compared exact stems against 661 questions from four related held artist/group packs; manually excluded existing group questions on the Bitter Pill release, Pulsatron main UK peak, Bad Blood album working title, group awards and band history. Legacy index lists Pack 159, retain group collaboration.",
     "pack": "quiz_pack806.js not found on master, music-audit-index or neon-transfer-optimisation.",
-    "awards": "Group Ivor Novello and BRIT material already in Shakespears Sister staging; no solo-specific award established from initial searches. Further award and songwriter credit research required.",
-    "research": "Official Charts, AllMusic and Apple Music catalogue, physical/remix listings as transcribed in individual single articles, original PCD credit listing on Qobuz, Psychonauts album review, filmmaker's website and artist discography. Secondary release details still need primary cross-checks."
+    "awards": "2024 Irish Post Outstanding Contribution to Music confirmed by award organiser's report and added. 1993 Ivor Novello shared award and BRIT for Stay already in Shakespears Sister staging; no duplicate created. No additional individual honour identified in this search.",
+    "research": "Official Charts, AllMusic and Apple Music catalogue, physical/remix listings as transcribed in individual single articles, original PCD credit listing on Qobuz, Psychonauts album review, filmmaker's website and artist discography. Secondary release details still need primary cross-checks.; 30 November directly checked Official Charts, AllMusic, physical single retailer listings, discography, Qobuz label credits, RA review, London Records sleeve notes, Irish Post awards coverage and Commons licence. Corrected Suddenly hidden track, She's Lost Control artist credit specificity and removed disputed Drunken Sailor year. Early MGA background/artwork still relies heavily on secondary sources."
   },
   "pictures": {
     "status": "Source leads only, not prepared",
@@ -731,7 +1033,7 @@
         "credit": "Raph_PH; cropped by Surtsicna",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "notes": "2018 Bananarama performance; already listed in Shakespears Sister photo staging; coordinate one contextual image question only, avoid duplicate use."
+        "notes": "Commons page opened and checked: Raph_PH original, cropped by Surtsicna, 29 June 2018, 693 × 810 JPEG, CC BY 2.0. Shared candidate with group audit; prepare once, contextual question only. Asset not yet prepared."
       }
     ]
   },
@@ -739,8 +1041,8 @@
     "status": "No public-domain lyric candidate established; original modern material not eligible. Do not reproduce protected lyrics."
   },
   "outstanding": [
-    "Verify less documented collaborations, original single credits, solo songwriting and any additional releases; check primary awards sources.",
+    "Check rare MGA original credits, further songwriting credits and remaining solo releases; no comprehensive certification yet.",
     "Full bank and other held pack fact-level duplicate/ID checks before integration.",
-    "Prepare licensed photo and masked permission-cleared cover; integration only after Neon available."
+    "Actual picture preparation, cover permission and masking; no live integration before Neon available."
   ]
 }
