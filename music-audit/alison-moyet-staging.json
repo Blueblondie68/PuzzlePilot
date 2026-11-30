@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 218 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 220 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -4842,6 +4842,51 @@
       ],
       "dailyEligible": true,
       "id": "music_16978"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which subject did Alison Moyet earn a first-class degree in 2023 at the University of Brighton?",
+      "answers": [
+        "Music Technology",
+        "Fine Art Printmaking",
+        "Fashion Design",
+        "Photography"
+      ],
+      "correctAnswer": "Fine Art Printmaking",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.reybee.com/alison-moyet/",
+        "Source: https://au.rollingstone.com/music/music-features/alison-moyet-interview-key-67809/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16979"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Essex college lists Alison Moyet among its honorary degree holders in its 2013 higher education prospectus?",
+      "answers": [
+        "Colchester Institute",
+        "Chelmsford College",
+        "South Essex College",
+        "Harlow College"
+      ],
+      "correctAnswer": "South Essex College",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.southessex.ac.uk/sites/default/files/downloads/HE_prospectus_2013.pdf"
+      ],
+      "dailyEligible": true,
+      "id": "music_16980"
     }
   ],
   "checks": {
@@ -5250,16 +5295,16 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16978"
+        "music_16980"
       ],
-      "count": 218,
+      "count": 220,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 218,
-      "commit": "c4bb43679787c3137af337faf5f8320d6e2a3565"
+      "count": 220,
+      "commit": "d5263bb43c7c7ec1ef23507b8556394b8d39d3e5"
     },
     "closingChartPass": {
       "date": "2026-11-30",
@@ -5606,7 +5651,7 @@
         "https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/",
         "https://www.southessex.ac.uk/sites/default/files/downloads/HE_prospectus_2013.pdf"
       ],
-      "notes": "Degree corroborated in publicist biography and published interview; college prospectus directly lists Moyet as honorary degree holder in extracted text, screenshot failed 404. No extra Key artwork question as music_16811 covers it. Both education facts absent from Alison-related questions in ZIP (81,965) and held pack. Newer/held/staging cross-checks and ID allocation pending. Classic Pop and Virgin awards searched again; no original results retrieved."
+      "notes": "Degree corroborated in publicist biography and published interview; college prospectus directly lists Moyet as honorary degree holder in extracted text, screenshot failed 404. No extra Key artwork question as music_16811 covers it. Both education facts absent from Alison-related questions in ZIP (81,965) and held pack. Newer/held/staging cross-checks and ID allocation pending. Classic Pop and Virgin awards searched again; no original results retrieved. Both questions checked against 81,965 loaded ZIP questions, five newer master packs, twelve held packs and 23 staging files using key fact phrases and IDs; no matches. Rolling Stone interview corroborates first-class degree; college prospectus extracted text confirms honorary degree; page image remains unavailable (404)."
     }
   },
   "outstanding": [
@@ -5847,7 +5892,9 @@
     "music_16975",
     "music_16976",
     "music_16977",
-    "music_16978"
+    "music_16978",
+    "music_16979",
+    "music_16980"
   ],
   "pictures": {
     "photos": [
@@ -6226,49 +6273,5 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  },
-  "pendingWrittenQuestions": [
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "In which subject did Alison Moyet earn a first-class degree in 2023 at the University of Brighton?",
-      "answers": [
-        "Music Technology",
-        "Fine Art Printmaking",
-        "Fashion Design",
-        "Photography"
-      ],
-      "correctAnswer": "Fine Art Printmaking",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "History",
-        "Source: https://www.reybee.com/alison-moyet/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which Essex college lists Alison Moyet among its honorary degree holders in its 2013 higher education prospectus?",
-      "answers": [
-        "Colchester Institute",
-        "Chelmsford College",
-        "South Essex College",
-        "Harlow College"
-      ],
-      "correctAnswer": "South Essex College",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "History",
-        "Source: https://www.southessex.ac.uk/sites/default/files/downloads/HE_prospectus_2013.pdf"
-      ],
-      "dailyEligible": true
-    }
-  ]
+  }
 }
