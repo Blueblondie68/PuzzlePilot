@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — 119 numbered and 18 supplementary written questions; not live",
+  "status": "HELD — 119 numbered and 21 supplementary written questions (two existing award questions on verification hold; not live)",
   "originalQuestions": [
     {
       "pack": 21,
@@ -2152,7 +2152,7 @@
         "Awards",
         "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -2176,7 +2176,7 @@
         "Awards",
         "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -3244,6 +3244,75 @@
         "Source: https://londonrecords.co.uk/artists/shakespears-sister/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister single reached No. 1 on the UK Official Vinyl Singles Chart in 2022?",
+      "answers": [
+        "Stay",
+        "You're History",
+        "Black Sky",
+        "I Don't Care"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2022",
+        "UK vinyl chart",
+        "Source: https://www.officialcharts.com/songs/shakespears-sister-stay/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What was the UK Official Vinyl Singles Chart peak of Shakespears Sister's 2026 reissue of Stay?",
+      "answers": [
+        "1",
+        "6",
+        "14",
+        "20"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2026",
+        "UK vinyl chart",
+        "Source: https://www.officialcharts.com/songs/shakespears-sister-stay/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What was the title of Shakespears Sister's 2004 CD and DVD retrospective featuring 15 audio tracks?",
+      "answers": [
+        "Best Of",
+        "Long Live the Queens!",
+        "Singles Party",
+        "Our History"
+      ],
+      "correctAnswer": "Best Of",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2004",
+        "Compilations",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=307697"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3320,7 +3389,7 @@
   "checks": {
     "pack": "794 absent from all three branches",
     "index": "six unique legacy IDs across 21, 86, 92, 159",
-    "internal": "137 distinct normalized stems, four distinct choices and correct answer; 18 supplementary entries without IDs.",
+    "internal": "140 distinct normalized stems, four distinct answer choices and correct answer present; 21 supplements without permanent IDs; two existing questions on verification hold.",
     "bankWide": "Checked all 119 normalized prompt hashes and reserved IDs against local index of 81,965 archived questions; zero matches. Directly compared 1,487 newer and held questions, zero exact wording or ID matches. Six original Shakespears Sister entries retained; inverse founder question omitted because Bananarama pack tests same fact. Recheck current head before connection.",
     "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified. Further review of 45cat UK releases, London Records' Bandcamp and official store, Official Charts' reunion-tour announcement, 2020 Music Week finalist listing and available recording credits; added 16 sourced questions. Obscure variants and minor credits not exhaustively established.",
     "followUp": {
@@ -3347,14 +3416,54 @@
     "directAwardReview": {
       "date": "2026-11-30",
       "verified": "Official Charts artist page confirms all nine main singles entries and five main albums entries including 2022 reissue. Official Charts flashback confirms eight UK and six Irish number-one weeks and US peak four. Official BRIT archive confirms 1993 video win and historical 1990 category label Best British Newcomer (the retrieved official pages list winners, not full nominees). London Records confirms formation, pregnancies during recording, split, two solo albums and reunion EP. Anniversary publicity confirms precise Ivor winning category. Secondary award lists report RSH Gold and Smash Hits nominations, but independent original records not located; flag these for review. No new questions; no fresh archive duplicate comparison in this pass. All 137 staged questions passed structural validation."
+    },
+    "finalCatalogueReview": {
+      "date": "2026-11-30",
+      "added": 3,
+      "verification": "Official Charts individual Stay record shows UK Vinyl Singles Chart No.1 on 10 March 2022 and No.6 on 9 July 2026. Official label Bandcamp confirms June 26 2026 vinyl reissue track list. EIL listing 307697 and Ultimate Eurythmics discography document 2004 Best Of CD/DVD. All 804 archived quiz modules executed locally: 81,965 exported records, zero module failures; exact normalized check of three new stems found zero matches; five direct artist-related records reviewed, none duplicates.",
+      "related": [
+        {
+          "path": "music-audit/bananarama-staging.json",
+          "count": 217,
+          "matches": 0
+        },
+        {
+          "path": "music-audit/dave-stewart-staging.json",
+          "count": 138,
+          "matches": 0
+        },
+        {
+          "path": "music-audit/eurythmics-staging.json",
+          "count": 248,
+          "matches": 0
+        },
+        {
+          "path": "quiz_pack794.js",
+          "count": 119,
+          "matches": 0
+        }
+      ],
+      "limitations": "RSH and Smash Hits award entries held from deployment pending original evidence. No full semantic review of all current branch records or complete older catalogue-source verification."
     }
   },
   "outstanding": [
-    "Independent original records for RSH Gold, Smash Hits and other historical nominations; older catalogue variants and minor credits; full cross-branch fact-level screening.",
-    "Pictures and rights; no copyright-cleared missing lyrics identified; 18 supplementary questions require IDs, and 1990 BRIT category answer must be synchronised to numbered pack before deployment. Live bank untouched."
+    "Verify or exclude two flagged award entries; resolve other older minor credits and international variants; refreshed cross-branch fact-level and ID checks.",
+    "Pictures and rights; no copyright-cleared missing lyrics identified; 21 supplements need IDs and 1990 BRIT category answer must be synchronised to numbered pack before deployment. Live bank untouched."
   ],
   "reservedIDs": [
     "music_15941",
     "music_16059"
+  ],
+  "verificationHold": [
+    {
+      "question": "Which award did Shakespears Sister win at the German RSH Gold Awards in 1993?",
+      "reason": "Secondary RSH award list names duo, but contemporaneous Hörzu TV listing (8/1993 p45) reproduced at https://www.fernsehserien.de/r-sh-gold/episodenguide/0/25567 lists Erasure among winners and does not identify Shakespears Sister. Original award records not established.",
+      "action": "Exclude from deployment until independently verified; preserve underlying question and original reserved ID."
+    },
+    {
+      "question": "Which category did the duo receive a nomination for at the 1989 Smash Hits Poll Winners Party?",
+      "reason": "Secondary nomination list not corroborated by original Smash Hits results or programme.",
+      "action": "Exclude from deployment until independently verified; preserve underlying question and original reserved ID."
+    }
   ]
 }
