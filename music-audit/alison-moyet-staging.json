@@ -5961,13 +5961,11 @@
           ]
         },
         "classicPop": {
-          "status": "Original publication identified: Classic Pop issue 37 (February 2018), announced on 19 January 2018, contains the 2017 readers' awards results. Publisher announcement does not name winners. Secondary award table reports Solo Act of the Year won; original results remain uninspected. No question added.",
+          "status": "Confirmed by the awarding magazine itself, May 2018 issue, page 91, review of The Other Live Collection. Alison won Solo Artist of the Year, and Other was runner-up for Album of the Year. Results originally announced January 2018 for 2017 poll. Two questions staged pending duplicate and ID checks.",
           "sources": [
-            "https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/",
-            "https://shop.classicpopmag.com/classic-pop/single-issues/print.htm",
-            "https://en.wikipedia.org/wiki/Alison_Moyet"
-          ],
-          "note": "Spanish Wikipedia lists nomination rather than win, unlike English Wikipedia; original issue required before asserting result."
+            "https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+            "https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+          ]
         },
         "virginMedia": {
           "status": "Secondary table specifically reports Best Comeback nomination in 2004, citing Virgin.net Music Awards archived 5 May 2005; original nominee list still not recovered. No question added.",
@@ -6014,7 +6012,7 @@
     }
   },
   "outstanding": [
-    "Original Classic Pop and Virgin Media award evidence remains outstanding. Direct BPI confirmation and four additional certification questions resolved.",
+    "Virgin Media Best Comeback nomination original evidence remains outstanding. Classic Pop award and runner-up confirmed; two new questions pending duplicate and ID checks. BPI verification resolved.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
@@ -6641,5 +6639,51 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  }
+  },
+  "pendingWrittenQuestions": [
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which individual award did Alison Moyet win in the Classic Pop readers' poll for 2017, announced in 2018?",
+      "answers": [
+        "Best Live Act",
+        "Solo Artist of the Year",
+        "Best New Artist",
+        "Lifetime Achievement"
+      ],
+      "correctAnswer": "Solo Artist of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet album was runner-up for Album of the Year in the Classic Pop readers' poll for 2017?",
+      "answers": [
+        "the minutes",
+        "Key",
+        "Other",
+        "Hometime"
+      ],
+      "correctAnswer": "Other",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+      ],
+      "dailyEligible": true
+    }
+  ]
 }
