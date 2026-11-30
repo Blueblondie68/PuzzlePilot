@@ -1688,7 +1688,8 @@
         "Artist: All Time Low",
         "Awards",
         "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
-        "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
+        "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/",
+        "Source: https://loudwire.com/marilyn-manson-judas-priest-babymetal-2015-kerrang-awards-winners/"
       ],
       "dailyEligible": true,
       "id": "music_17273"
@@ -2044,7 +2045,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Certifications",
-        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low",
+        "Source: https://www.popfiltr.com/articles/all-time-low-so-wrong-it-s-right-platinum-november-18-2025"
       ],
       "dailyEligible": true,
       "id": "music_17289"
@@ -2154,7 +2156,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Certifications",
-        "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
+        "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/",
+        "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS.pdf#page=15"
       ],
       "dailyEligible": true,
       "id": "music_17294"
@@ -2639,7 +2642,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "US Charts",
-        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
       "dailyEligible": true,
       "id": "music_17316"
@@ -2896,6 +2900,12 @@
         "https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
       ],
       "notes": "Eight existing facts corroborated with award organiser, chart or label records and contemporary reporting; no prompts or IDs changed. Direct RIAA not retrieved."
+    },
+    "latestEvidence": {
+      "date": "2026-11-30",
+      "riaa": "Direct 2015 RIAA awards PDF page 15 inspected; Dear Maria, Count Me In first platinum 14 April 2015. 2021 double platinum and 2025 album platinum remain supported by dated secondary reports; not directly verified with later RIAA records.",
+      "awards": "2022 iHeartRadio official winner list confirms Monsters. 2016 Kerrang and APMAs official pages support existing answers. Official Charts confirms Lost in Stereo 63 and Birthday vinyl peak 3.",
+      "picture": "2017 Emma photograph licence provenance independently confirmed by Commons Flickr review."
     }
   },
   "outstanding": [
@@ -3039,6 +3049,15 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
         "caption": "2020 group photograph per source",
         "status": "Verify original licensing provenance and retrieve image before use; use contextual question rather than identifying people from image."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:All_Time_Low_2017.jpg",
+        "credit": "Emma (emmarsheehan)",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "originalSource": "https://www.flickr.com/photos/esheehanphotos/34324722884/",
+        "caption": "All Time Low, 3 June 2017",
+        "status": "Commons Flickr licence review dated 15 September 2025 confirms licence. Original image not transferred; contextual question candidate only."
       }
     ],
     "covers": [
