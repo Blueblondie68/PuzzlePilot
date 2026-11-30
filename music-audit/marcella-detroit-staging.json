@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 83 written questions and one photo candidate, not connected",
+  "status": "HELD — 104 written questions, one licensed photo candidate; not connected",
   "questions": [
     {
       "category": "Music",
@@ -1299,7 +1299,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Marcella Detroit album includes Last Night I Kissed a Drag Queen?",
+      "question": "Which Marcella Detroit album features the song Drag Queen?",
       "answers": [
         "Gray Matterz",
         "Jewel",
@@ -1315,7 +1315,8 @@
         "Marcy Levy",
         "2015",
         "Album tracks",
-        "Source: https://www.lanceastonmusicpublishing.com/bio"
+        "Source: https://www.lanceastonmusicpublishing.com/bio",
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
       ],
       "dailyEligible": true
     },
@@ -1430,7 +1431,8 @@
         "Marcy Levy",
         "1995",
         "Awards",
-        "Source: https://musicforstowaways.wordpress.com/tag/nellee-hooper/"
+        "Source: https://musicforstowaways.wordpress.com/tag/nellee-hooper/",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-01-21.pdf"
       ],
       "dailyEligible": true
     },
@@ -1922,12 +1924,494 @@
         "Source: https://en.wikipedia.org/wiki/Dancing_Madly_Sideways"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the name of Marcy Levy's first band?",
+      "answers": [
+        "The Gap Band",
+        "The Bad Luck and Troubles Blues Band",
+        "The Marcy Levy Band",
+        "Julia"
+      ],
+      "correctAnswer": "The Bad Luck and Troubles Blues Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician went to school with Marcy Levy?",
+      "answers": [
+        "Don Was",
+        "Larry Klein",
+        "Trevor Horn",
+        "Richard Feldman"
+      ],
+      "correctAnswer": "Don Was",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which instrument did Marcy Levy study before taking up the ukulele and guitar?",
+      "answers": [
+        "Trumpet",
+        "Cello",
+        "Clarinet",
+        "Violin"
+      ],
+      "correctAnswer": "Violin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Instruments",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "On which Eric Clapton album does the Marcy Levy co-written song Tangled in Love appear?",
+      "answers": [
+        "Backless",
+        "August",
+        "Behind the Sun",
+        "Slowhand"
+      ],
+      "correctAnswer": "Behind the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1985",
+        "Songwriting",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which of these live Eric Clapton albums features Marcy Levy?",
+      "answers": [
+        "Just One Night",
+        "E. C. Was Here",
+        "Unplugged",
+        "24 Nights"
+      ],
+      "correctAnswer": "E. C. Was Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1975",
+        "Session credits",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which singer covered Love Side from Marcy Levy's debut album under the title Hit Me on the Loveside?",
+      "answers": [
+        "Rita Coolidge",
+        "Linda Ronstadt",
+        "Bonnie Tyler",
+        "Carly Simon"
+      ],
+      "correctAnswer": "Rita Coolidge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1984",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Marcella_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song appeared alongside I Believe on Marcella Detroit's original UK CD single?",
+      "answers": [
+        "You Own the Moon",
+        "Crucify Me",
+        "Monday Morning",
+        "Shadow"
+      ],
+      "correctAnswer": "Shadow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which track appears alongside I'm No Angel on its UK CD single?",
+      "answers": [
+        "Break the Chain",
+        "Second Class Citizen",
+        "You Own the Moon",
+        "Shadow"
+      ],
+      "correctAnswer": "You Own the Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton hit did Marcella Detroit record herself for the limited edition I'm No Angel single?",
+      "answers": [
+        "After Midnight",
+        "Lay Down Sally",
+        "Wonderful Tonight",
+        "Cocaine"
+      ],
+      "correctAnswer": "Lay Down Sally",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song was issued as an acoustic-session CD single with acoustic versions of I Believe and I'm No Angel?",
+      "answers": [
+        "Perfect World",
+        "Boy",
+        "Flower",
+        "Good Girl Down"
+      ],
+      "correctAnswer": "Perfect World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1995",
+        "Single editions",
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song appears on the UK two-track CD single of I Hate You Now...?",
+      "answers": [
+        "Flower",
+        "Sunday",
+        "Gasoline",
+        "Boy"
+      ],
+      "correctAnswer": "Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "B-sides",
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit track appears in a Vertigo Mix on the expanded Jewel?",
+      "answers": [
+        "Shadow",
+        "I Believe",
+        "I Want to Take You Higher",
+        "Perfect World"
+      ],
+      "correctAnswer": "I Want to Take You Higher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Remixes",
+        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which track on the expanded Jewel has a Natural Mystic Mix?",
+      "answers": [
+        "Detroit",
+        "I Believe",
+        "Cool People",
+        "James Brown"
+      ],
+      "correctAnswer": "I Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Remixes",
+        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "At the 2011 BMI London Awards, what milestone was recognised for the song Lay Down Sally, co-written by Marcella Levy?",
+      "answers": [
+        "Four million performances",
+        "One million performances",
+        "Two million performances",
+        "Six million performances"
+      ],
+      "correctAnswer": "Four million performances",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "Awards",
+        "Source: https://www.bmi.com/news/queen_the_script_andrew_frampton_fraser_t-_smith_more_honored_at_2011_bmi_l"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Australian performer inspired Marcella Detroit's song Drag Queen after appearing in her dream?",
+      "answers": [
+        "Dame Edna Everage",
+        "Kylie Minogue",
+        "Dannii Minogue",
+        "Courtney Act"
+      ],
+      "correctAnswer": "Courtney Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2015",
+        "Songwriting",
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Gray Matterz song explores the effect of social media on younger people?",
+      "answers": [
+        "Drag Queen",
+        "Gold",
+        "Digital Age",
+        "England Calling"
+      ],
+      "correctAnswer": "Digital Age",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2015",
+        "Songwriting",
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What is the opening track of Marcella Detroit's Gold?",
+      "answers": [
+        "Hey Maestro",
+        "Girl on Instagram",
+        "Freedom",
+        "Boxes"
+      ],
+      "correctAnswer": "Girl on Instagram",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Album tracks",
+        "Source: https://music.amazon.com/albums/B09LZ979VN"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit album includes Hornet's Nest and Call Me Sunshine?",
+      "answers": [
+        "Gold",
+        "Gray Matterz",
+        "The Vehicle",
+        "Feeler"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Album tracks",
+        "Source: https://music.amazon.com/albums/B09LZ979VN"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Complete the title of Marcella Detroit's song on Gold: Our Love Can ___ It.",
+      "answers": [
+        "Take",
+        "Beat",
+        "Make",
+        "Handle"
+      ],
+      "correctAnswer": "Handle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Missing title word",
+        "Source: https://music.amazon.com/albums/B09LZ979VN"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song closes the 20-track digital edition of Marcella Detroit's Gold?",
+      "answers": [
+        "The Dreamers",
+        "Earlier",
+        "Alien 2 Me (7th Heaven Radio Edit)",
+        "Gold"
+      ],
+      "correctAnswer": "Alien 2 Me (7th Heaven Radio Edit)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Remixes",
+        "Source: https://music.amazon.com/albums/B09LZ979VN"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit festive EP followed Happy Holiday!?",
+      "answers": [
+        "A Winter's Tale",
+        "Holiday 2012",
+        "Holiday 2010",
+        "Christmas 2014"
+      ],
+      "correctAnswer": "Holiday 2012",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2012",
+        "EPs",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "83 distinct normalized stems, four distinct choices and correct answer. No permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.",
-    "pack": "Provisional 804 absent on master and music-audit-index; other Work branches not verified.",
+    "internal": "104 distinct normalized stems; four distinct options and correct answer; no permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.",
+    "pack": "804 absent on master, music-audit-index and neon-transfer-optimisation; all three branches listed by connector; audit-only provisional allocation. Original ZIP contains odd numbers through 821 and even gaps 788–820.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification."
   },
   "pictures": {
@@ -1979,8 +2463,8 @@
     ]
   },
   "outstanding": [
-    "Bank-wide and cross-branch fact and ID duplicate checks; confirm 804 across Work branches.",
-    "Remaining deep catalogue, session credits, B-sides, Gray Matterz, Gold track details and awards primary record verification; audit earlier source links.",
-    "Actual photo asset and game test, permissions for masked album artwork. No integration until Neon available."
+    "Full current bank and all staged questions fact-level duplicate and permanent ID validation; original snapshot search only so far.",
+    "Remaining detailed session credits, later singles and independent catalogue source verification; check all earlier research links and facts before declaring written audit complete.",
+    "Actual photo asset and game test; album artwork rights and masking; integration after Neon available."
   ]
 }
