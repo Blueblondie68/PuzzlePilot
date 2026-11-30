@@ -5537,7 +5537,8 @@
         },
         "directBPI": {
           "status": "Former official Brit Certified URL returned 404 on 2026-11-30; no individual BPI record retrieved.",
-          "source": "https://www.bpi.co.uk/brit-certified/"
+          "source": "https://www.bpi.co.uk/brit-certified/",
+          "currentSite": "Current BPI homepage is accessible but does not expose a public certification search in retrieved navigation: https://www.bpi.co.uk/"
         }
       },
       "mercury": {
@@ -5565,6 +5566,13 @@
           "status": "Secondary table cites archived 2005 Virgin.net page; original nomination list not retrieved.",
           "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
         }
+      },
+      "contemporaryTradePress": {
+        "date": "2026-11-30",
+        "source": "https://worldradiohistory.com/UK/Music-Week/1984/Music-Week-1984-12-08.pdf",
+        "page": 1,
+        "findings": "Music Week dated 8 December 1984 reports silver for All Cried Out and gold for Alf, presented by Andy Peebles after Dominion concerts. This documents early awards, not the eventual four-times-platinum level. It also lists the female nominees for the February 1985 ceremony, which was described at the time as the 1984 industry awards. Do not conflate this with the February 1984 ceremony.",
+        "limitation": "Indexed full text retrieved; page image returned HTTP 403. No new question added."
       }
     }
   },
