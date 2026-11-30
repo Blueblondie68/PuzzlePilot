@@ -1,7 +1,7 @@
 {
   "artist": "Alvvays",
   "proposedPack": 830,
-  "status": "HELD — 61 written drafts; no IDs or live connection",
+  "status": "HELD — 73 written drafts; no IDs or live connection",
   "originalPacks": [
     131
   ],
@@ -1301,6 +1301,258 @@
         "Source: https://www.officialcharts.com/artist/32619/alvvays/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which two Canadian bands featured Alec O'Hanley before Alvvays?",
+      "answers": [
+        "Sloan and Broken Social Scene",
+        "Stars and Metric",
+        "Arcade Fire and The New Pornographers",
+        "Two Hours Traffic and The Danks"
+      ],
+      "correctAnswer": "Two Hours Traffic and The Danks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "History",
+        "Source: https://www.undertheradarmag.com/interviews/pleased_to_meet_you_spotlight_alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Swedish indie-pop group did Molly Rankin tour with in 2011 before Alvvays' debut?",
+      "answers": [
+        "The Hives",
+        "The Radio Dept.",
+        "Peter Bjorn and John",
+        "The Cardigans"
+      ],
+      "correctAnswer": "Peter Bjorn and John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Touring",
+        "Source: https://exclaim.ca/music/article/alvvays-long_journey_to_overnight_success"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Canadian record label originally released Alvvays' debut album in their home country?",
+      "answers": [
+        "Last Gang Records",
+        "Royal Mountain Records",
+        "Arts & Crafts",
+        "Paper Bag Records"
+      ],
+      "correctAnswer": "Royal Mountain Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Record labels",
+        "Source: https://music-ontario.ca/news/recent-news/read%2Carticle/3534/the-2015-polaris-short-list"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which mastering engineer remastered Alvvays' debut for its tenth-anniversary vinyl edition?",
+      "answers": [
+        "Bernie Grundman",
+        "Bob Ludwig",
+        "Ted Jensen",
+        "Greg Calbi"
+      ],
+      "correctAnswer": "Bernie Grundman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays-10th-anniversary-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which award did Alvvays win at the 2015 SiriusXM Indie Awards?",
+      "answers": [
+        "Group of the Year",
+        "Live Artist of the Year",
+        "Songwriter of the Year",
+        "Emerging Artist of the Year (English)"
+      ],
+      "correctAnswer": "Emerging Artist of the Year (English)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://730ckdm.com/article-archive/42-music-news/585-manitobans-tanya-tagaq-and-del-barber-score-hardware-at-canadian-music-week-indie-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Deana Carter song did Molly Rankin cite when describing the nostalgic feeling she wanted for Blue Rev?",
+      "answers": [
+        "How Do I Get There",
+        "Did I Shave My Legs for This?",
+        "Strawberry Wine",
+        "We Danced Anyway"
+      ],
+      "correctAnswer": "Strawberry Wine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songwriting",
+        "Source: https://pitchfork.com/features/profile/alvvays-blue-rev-interview"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song closes Alvvays' Blue Rev album?",
+      "answers": [
+        "Velveteen",
+        "Fourth Figure",
+        "Lottery Noises",
+        "Bored in Bristol"
+      ],
+      "correctAnswer": "Fourth Figure",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Complete the Alvvays song title: Pomeranian _____.",
+      "answers": [
+        "Spinster",
+        "Sister",
+        "Singer",
+        "Summer"
+      ],
+      "correctAnswer": "Spinster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Missing words: titles",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays track on Blue Rev has an English city in its title?",
+      "answers": [
+        "After the Earthquake",
+        "Lottery Noises",
+        "Tile by Tile",
+        "Bored in Bristol"
+      ],
+      "correctAnswer": "Bored in Bristol",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays song retains a vocal take Molly Rankin recorded in the band's practice shed during the pandemic?",
+      "answers": [
+        "Fourth Figure",
+        "Many Mirrors",
+        "Pomeranian Spinster",
+        "Pharmacist"
+      ],
+      "correctAnswer": "Pomeranian Spinster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://tidal.com/magazine/article/alvvays-blue-rev/1-87078"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Canadian band originally recorded I Am the Cancer, covered live by Alvvays at Halifax Music Fest in 2025?",
+      "answers": [
+        "The Dears",
+        "Sloan",
+        "Metric",
+        "Stars"
+      ],
+      "correctAnswer": "Sloan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Covers",
+        "Source: https://www.setlist.fm/setlist/alvvays/2025/halifax-citadel-national-historic-site-halifax-ns-canada-13589925.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song, also recorded by Patsy Cline, appeared in Alvvays' Beijing concert set list in October 2026?",
+      "answers": [
+        "Always",
+        "Crazy",
+        "I Fall to Pieces",
+        "Walkin' After Midnight"
+      ],
+      "correctAnswer": "Always",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Covers",
+        "Source: https://www.setlist.fm/setlist/alvvays/2026/rmmf-798-beijing-china-6371da3b.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1354,11 +1606,31 @@
         "https://www.officialcharts.com/artist/32619/alvvays/",
         "https://junoawards.ca/artist-profile/alvvays/"
       ]
+    },
+    "catalogueFollowup": {
+      "date": "2026-11-30",
+      "added": 12,
+      "notes": "Official Charts main and independent album peaks reverified. Additional history, record labels, anniversary mastering, 2015 Indie award, track listings and 2025–2026 live covers researched. US gold corroborated by Billboard and Exclaim; direct RIAA search not resolved. Always (1925 Irving Berlin song) is a potential lyric candidate; US publication age alone does not establish UK reuse status. Live version and applicable territorial rights must be verified before adding lyrics. No lyrics included at this point.",
+      "sources": [
+        "https://www.undertheradarmag.com/interviews/pleased_to_meet_you_spotlight_alvvays",
+        "https://exclaim.ca/music/article/alvvays-long_journey_to_overnight_success",
+        "https://music-ontario.ca/news/recent-news/read%2Carticle/3534/the-2015-polaris-short-list",
+        "https://www.polyvinylrecords.com/products/alvvays-alvvays-10th-anniversary-edition",
+        "https://730ckdm.com/article-archive/42-music-news/585-manitobans-tanya-tagaq-and-del-barber-score-hardware-at-canadian-music-week-indie-awards",
+        "https://pitchfork.com/features/profile/alvvays-blue-rev-interview",
+        "https://alvvays.bandcamp.com/album/blue-rev",
+        "https://tidal.com/magazine/article/alvvays-blue-rev/1-87078",
+        "https://www.setlist.fm/setlist/alvvays/2025/halifax-citadel-national-historic-site-halifax-ns-canada-13589925.html",
+        "https://www.setlist.fm/setlist/alvvays/2026/rmmf-798-beijing-china-6371da3b.html",
+        "https://www.officialcharts.com/artist/32619/alvvays/",
+        "https://ca.billboard.com/music/music-news/alvvays-archie-marry-me",
+        "https://exclaim.ca/music/article/alvvays-archie-marry-me-is-certified-gold"
+      ]
     }
   },
   "outstanding": [
-    "Further track, singles, B-sides, solo and personnel history; international chart and certification checks; direct Juno verification, lesser awards.",
-    "Public-domain lyric review, pictures and bank-wide wording/ID checks.",
-    "No live connection until Neon permits."
+    "Bank-wide wording and ID checks; review factual uncertainties and any remaining catalogue gaps.",
+    "Always lyric candidate held pending applicable rights and performance verification; no lyric question added.",
+    "Licensed picture preparation; direct RIAA confirmation outstanding; no live connection until Neon permits."
   ]
 }
