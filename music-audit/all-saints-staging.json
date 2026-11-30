@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 152 written drafts, no IDs, no live connection",
+  "status": "HELD — 161 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -3223,6 +3223,195 @@
         "Source: https://www.officialcharts.com/charts/albums-chart/19980111/7502/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What certification did All Saints' debut album receive in Canada on 20 October 1998?",
+      "answers": [
+        "Triple Platinum",
+        "Gold",
+        "Double Platinum",
+        "Diamond"
+      ],
+      "correctAnswer": "Triple Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=All+Saints+All+Saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single appears in a Krazee Alley Mix and a Dreem Teem Vocal mix on The Remix Album?",
+      "answers": [
+        "Never Ever",
+        "Pure Shores",
+        "Black Coffee",
+        "Bootie Call"
+      ],
+      "correctAnswer": "Bootie Call",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single received a Ganja Kru remix on their 1998 remix album?",
+      "answers": [
+        "Pure Shores",
+        "Black Coffee",
+        "War of Nerves",
+        "Lady Marmalade"
+      ],
+      "correctAnswer": "War of Nerves",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which remixer supplied both a vocal mix and an Up North Dub of Never Ever on The Remix Album?",
+      "answers": [
+        "Tourist",
+        "Booker T",
+        "Timbaland",
+        "The Neptunes"
+      ],
+      "correctAnswer": "Booker T",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints song appears in a Nu Birth Riddum Dub on The Remix Album?",
+      "answers": [
+        "I Know Where It's At",
+        "Bootie Call",
+        "Never Ever",
+        "Under the Bridge"
+      ],
+      "correctAnswer": "I Know Where It's At",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song appeared as a B-side to All Saints' Bootie Call?",
+      "answers": [
+        "Inside",
+        "Trapped",
+        "Take the Key",
+        "Get Down"
+      ],
+      "correctAnswer": "Get Down",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song was a B-side to All Saints' Under the Bridge / Lady Marmalade single?",
+      "answers": [
+        "Get Down",
+        "Surrender",
+        "No More Lies",
+        "I Remember"
+      ],
+      "correctAnswer": "No More Lies",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which 2010 two-CD All Saints compilation included material from their first three studio albums?",
+      "answers": [
+        "Testament",
+        "Pure Shores: The Very Best of All Saints",
+        "All Hits",
+        "The Remix Album"
+      ],
+      "correctAnswer": "Pure Shores: The Very Best of All Saints",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Compilations",
+        "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which production duo's remix of Black Coffee is included on the 2010 compilation Pure Shores: The Very Best of All Saints?",
+      "answers": [
+        "The Neptunes",
+        "Stock Aitken Waterman",
+        "Chase & Status",
+        "Basement Jaxx"
+      ],
+      "correctAnswer": "The Neptunes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3426,6 +3615,16 @@
         "https://www.officialcharts.com/charts/albums-chart/19980111/7502/"
       ],
       "notes": "Classic Pop original 2 January 2019 nomination announcement confirms group, album (Testament) and single (Love Lasts Forever) for 2018 poll; final results not yet retrieved. NME 2001 winners list indexed directly confirms Best Pop Act win, contrary to secondary nomination-only table; full page returned 403. Contemporary Billboard 23 Dec 2000 p64 confirms all finalist point totals and Westlife winner; page image returned 403, extracted text available. Line of Best Fit dated 27 July 2018 names Love Lasts Forever, despite erroneous 2016 subheading. Official Charts weekly records directly checked 12 Nov 2006 and 11 Jan 1998. NRJ website winner Alizee confirmed by award body; All Saints nomination not yet independently verified. Virgin Media and other award leads remain open. Bank-wide duplicate and IDs pending."
+    },
+    "remixCanadaPass": {
+      "date": "2026-11-30",
+      "added": 9,
+      "sources": [
+        "https://musiccanada.com/gold-platinum/?_gp_search=All+Saints+All+Saints",
+        "https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362",
+        "https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
+      ],
+      "notes": "Music Canada official database directly confirms all four certification milestones (Gold 11 March, Platinum 27 April, Double Platinum 14 July, Triple Platinum 20 October 1998). Warner-supplied Qobuz remix track list and Second Disc compilation notes directly inspected. NRJ ceremony retrospective lists International Group nomination (winner The Corrs) and Website of the Year nomination (winner Alizée); official NRJ winners list corroborates winners, not nominees. Retrospective inaccurately calls The Corrs Scottish, so keep nomination questions pending original broadcast/nominee evidence. Sources: https://nostalgie2000s.com/index.php/nrj-music-awards-2001/ and https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039. Classic Pop issue 49 announcement confirms results issue, not outcomes: https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/. External duplicate and ID checks pending."
     }
   },
   "outstanding": [
