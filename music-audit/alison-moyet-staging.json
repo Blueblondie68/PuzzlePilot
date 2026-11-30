@@ -5266,7 +5266,43 @@
         "https://en.wikipedia.org/wiki/Brit_Award_for_British_Female_Solo_Artist",
         "https://metropolis-records.com/artist/alison-moyet"
       ],
-      "notes": "Eleven omitted main UK chart peaks and Key vinyl chart peak directly checked in Official Charts. BRIT 1984/1986 nominee lists supported by secondary award tables; certification statements supported by secondary discography and label biography, not direct BPI records. New IDs provisional, exact external duplicate check outstanding. Classic Pop, Goldene Europa, Virgin Media awards still lack reliable primary category confirmation."
+      "notes": "Eleven omitted main UK chart peaks and Key vinyl chart peak directly checked in Official Charts. BRIT 1984/1986 nominee lists supported by secondary award tables; certification statements supported by secondary discography and label biography, not direct BPI records. New IDs provisional, exact external duplicate check outstanding. Classic Pop, Goldene Europa, Virgin Media awards still lack reliable primary category confirmation.",
+      "duplicateChecks": {
+        "archive": {
+          "count": 81965,
+          "hashMatches": 0,
+          "idMatches": 0
+        },
+        "newer": [
+          {
+            "path": "quiz_pack823.js",
+            "count": 187,
+            "matches": []
+          },
+          {
+            "path": "quiz_pack825.js",
+            "count": 100,
+            "matches": []
+          },
+          {
+            "path": "quiz_pack827.js",
+            "count": 169,
+            "matches": []
+          },
+          {
+            "path": "quiz_pack829.js",
+            "count": 159,
+            "matches": []
+          },
+          {
+            "path": "quiz_pack831.js",
+            "count": 121,
+            "matches": []
+          }
+        ],
+        "held": [],
+        "staging": []
+      }
     }
   },
   "outstanding": [
