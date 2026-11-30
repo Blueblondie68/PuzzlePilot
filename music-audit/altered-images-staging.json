@@ -5697,8 +5697,57 @@
           "count": 24,
           "matches": [],
           "reserved": []
+        },
+        {
+          "path": "music-audit/dave-stewart-staging.json",
+          "count": 140,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/eurythmics-staging.json",
+          "count": 257,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/liberty-x-staging.json",
+          "count": 10,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/marcella-detroit-staging.json",
+          "count": 161,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/shakespears-sister-staging.json",
+          "count": 152,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/siobhan-fahey-staging.json",
+          "count": 56,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/tourists-staging.json",
+          "count": 86,
+          "matches": [],
+          "reserved": []
+        },
+        {
+          "path": "music-audit/weather-girls-staging.json",
+          "count": 121,
+          "matches": [],
+          "reserved": []
         }
-      ]
+      ],
+      "status": "Passed exact wording and ID comparisons across all listed newer connected, held and separate staging files"
     }
   },
   "pictures": {
@@ -5846,8 +5895,7 @@
     "Any track-level claims not directly confirmed by grouped sources; direct BPI records not retrieved.",
     "Photo binary transfer and application rendering; artwork permission and masking.",
     "No live integration until Neon available.",
-    "Revalidate against any future branch changes immediately before integration.",
-    "Nine final catalogue additions need exact comparison with newer connected packs and separate staging files before integration."
+    "Revalidate against any future branch changes immediately before integration."
   ],
   "reservedIDs": [
     "music_16566",
