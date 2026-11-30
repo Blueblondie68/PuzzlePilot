@@ -4798,6 +4798,28 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16977"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which German entertainment award did Alison Moyet receive in 1985?",
+    "answers": [
+      "Bambi",
+      "Goldene Europa",
+      "Echo",
+      "Goldene Kamera"
+    ],
+    "correctAnswer": "Goldene Europa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Awards",
+      "Source: https://www.worldradiohistory.com/UK/Music-and-Media/80s/1985/M%26M-1985-11-25.pdf"
+    ],
+    "dailyEligible": true,
+    "id": "music_16978"
   }
 ];
 const ids=new Set(),texts=new Set();
