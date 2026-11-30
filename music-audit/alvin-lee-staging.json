@@ -1,0 +1,811 @@
+{
+  "artist": "Alvin Lee",
+  "proposedPack": 828,
+  "status": "HELD — 37 written drafts; no IDs or live connection",
+  "originalPacks": [
+    154
+  ],
+  "originalQuestionIds": [
+    "music_13404"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was Alvin Lee's birth name?",
+      "answers": [
+        "Graham Anthony Barnes",
+        "John Richard Lee",
+        "Michael Anthony Green",
+        "Peter James Brown"
+      ],
+      "correctAnswer": "Graham Anthony Barnes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Alvin_Lee"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "In which English city was Alvin Lee born?",
+      "answers": [
+        "Leicester",
+        "Birmingham",
+        "Liverpool",
+        "Nottingham"
+      ],
+      "correctAnswer": "Nottingham",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "History",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the name of Alvin Lee's band before it became Ten Years After?",
+      "answers": [
+        "The Birds",
+        "The Pretty Things",
+        "The Jaybirds",
+        "The Yardbirds"
+      ],
+      "correctAnswer": "The Jaybirds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "History",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "In which German city did Alvin Lee gain early live experience with the Jaybirds?",
+      "answers": [
+        "Bremen",
+        "Hamburg",
+        "Munich",
+        "Berlin"
+      ],
+      "correctAnswer": "Hamburg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "History",
+        "Source: https://www.allmusic.com/artist/alvin-lee-mn0000011620/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Who played bass alongside Alvin Lee in the original Ten Years After line-up?",
+      "answers": [
+        "Leo Lyons",
+        "Ric Lee",
+        "Chick Churchill",
+        "Mick Taylor"
+      ],
+      "correctAnswer": "Leo Lyons",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Who played drums in the original Ten Years After line-up?",
+      "answers": [
+        "Leo Lyons",
+        "Chick Churchill",
+        "Mick Fleetwood",
+        "Ric Lee"
+      ],
+      "correctAnswer": "Ric Lee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Who was the original organist in Ten Years After?",
+      "answers": [
+        "Jon Lord",
+        "Keith Emerson",
+        "Chick Churchill",
+        "Steve Winwood"
+      ],
+      "correctAnswer": "Chick Churchill",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which major American music festival in 1969 helped establish Alvin Lee's international reputation?",
+      "answers": [
+        "Newport Folk Festival",
+        "Woodstock",
+        "Monterey Pop",
+        "Altamont"
+      ],
+      "correctAnswer": "Woodstock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Touring",
+        "Source: https://www.udiscovermusic.com/stories/alvin-lee-ten-years-after-the-woodstock-effect/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which song was the closing number of Ten Years After's Woodstock performance?",
+      "answers": [
+        "I'm Going Home",
+        "Hear Me Calling",
+        "Love Like a Man",
+        "I'd Love to Change the World"
+      ],
+      "correctAnswer": "I'm Going Home",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Songs",
+        "Source: https://www.udiscovermusic.com/stories/alvin-lee-ten-years-after-the-woodstock-effect/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album released in 1968 was recorded live?",
+      "answers": [
+        "Stonedhenge",
+        "Watt",
+        "Ssssh",
+        "Undead"
+      ],
+      "correctAnswer": "Undead",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album reached number six in the UK in 1969?",
+      "answers": [
+        "Watt",
+        "A Space in Time",
+        "Stonedhenge",
+        "Undead"
+      ],
+      "correctAnswer": "Stonedhenge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "UK Charts",
+        "Source: https://www.udiscovermusic.com/stories/ten-years-after-stonedhenge-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album featured their single Love Like a Man?",
+      "answers": [
+        "Positive Vibrations",
+        "Cricklewood Green",
+        "Watt",
+        "Stonedhenge"
+      ],
+      "correctAnswer": "Cricklewood Green",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Singles",
+        "Source: https://www.udiscovermusic.com/stories/alvin-lee-ten-years-after-the-woodstock-effect/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album featured I'd Love to Change the World?",
+      "answers": [
+        "A Space in Time",
+        "Watt",
+        "Ssssh",
+        "About Time"
+      ],
+      "correctAnswer": "A Space in Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which American gospel singer collaborated with Alvin Lee on On the Road to Freedom?",
+      "answers": [
+        "Larry Norman",
+        "Andraé Crouch",
+        "Keith Green",
+        "Mylon LeFevre"
+      ],
+      "correctAnswer": "Mylon LeFevre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/1973-the-beginning-of-alvin-lees-solo-career/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which former Beatle wrote So Sad (No Love of His Own) for Alvin Lee and Mylon LeFevre's 1973 album?",
+      "answers": [
+        "John Lennon",
+        "Ringo Starr",
+        "George Harrison",
+        "Paul McCartney"
+      ],
+      "correctAnswer": "George Harrison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/1973-the-beginning-of-alvin-lees-solo-career/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Fleetwood Mac drummer contributed to On the Road to Freedom?",
+      "answers": [
+        "Danny Kirwan",
+        "Mick Fleetwood",
+        "Peter Green",
+        "John McVie"
+      ],
+      "correctAnswer": "Mick Fleetwood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which London venue hosted Alvin Lee's concert released as In Flight?",
+      "answers": [
+        "Rainbow Theatre",
+        "Royal Albert Hall",
+        "Roundhouse",
+        "Hammersmith Odeon"
+      ],
+      "correctAnswer": "Rainbow Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Complete the title of Alvin Lee's 1975 album: Pump _____.",
+      "answers": [
+        "Steel",
+        "Gold",
+        "Lead",
+        "Iron"
+      ],
+      "correctAnswer": "Iron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Missing words: titles",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the name of Alvin Lee's late-1970s power trio?",
+      "answers": [
+        "Alvin Lee and the Jaybirds",
+        "The Bluesbreakers",
+        "Ten Years Later",
+        "Ten Years Before"
+      ],
+      "correctAnswer": "Ten Years Later",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which bassist played with Alvin Lee in Ten Years Later?",
+      "answers": [
+        "Jack Bruce",
+        "Mick Hawksworth",
+        "Leo Lyons",
+        "John McVie"
+      ],
+      "correctAnswer": "Mick Hawksworth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Who was the drummer in Alvin Lee's Ten Years Later trio?",
+      "answers": [
+        "Tom Compton",
+        "Ric Lee",
+        "Mick Fleetwood",
+        "Ian Paice"
+      ],
+      "correctAnswer": "Tom Compton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1978 album was released by Ten Years Later?",
+      "answers": [
+        "Detroit Diesel",
+        "Free Fall",
+        "RX5",
+        "Rocket Fuel"
+      ],
+      "correctAnswer": "Rocket Fuel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1979 album followed Rocket Fuel in the Ten Years Later catalogue?",
+      "answers": [
+        "Pump Iron",
+        "Zoom",
+        "Ride On",
+        "Let It Rock"
+      ],
+      "correctAnswer": "Ride On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1980 album was credited to the Alvin Lee Band?",
+      "answers": [
+        "Detroit Diesel",
+        "Free Fall",
+        "Zoom",
+        "Saguitar"
+      ],
+      "correctAnswer": "Free Fall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the title of the Alvin Lee Band's 1981 album?",
+      "answers": [
+        "RX5",
+        "RX7",
+        "RX8",
+        "RX3"
+      ],
+      "correctAnswer": "RX5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which former Rolling Stones guitarist toured with Alvin Lee in the 1980s?",
+      "answers": [
+        "Brian Jones",
+        "Keith Richards",
+        "Ron Wood",
+        "Mick Taylor"
+      ],
+      "correctAnswer": "Mick Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Touring",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Complete Alvin Lee's 1986 album title: Detroit _____.",
+      "answers": [
+        "Motor",
+        "Thunder",
+        "Diesel",
+        "Rock"
+      ],
+      "correctAnswer": "Diesel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Missing words: titles",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the title of Ten Years After's 1989 reunion studio album featuring Alvin Lee?",
+      "answers": [
+        "Cricklewood Green",
+        "About Time",
+        "Watt",
+        "Positive Vibrations"
+      ],
+      "correctAnswer": "About Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/last-show-sotrtf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Alvin Lee solo album was released in 1992?",
+      "answers": [
+        "Zoom",
+        "Saguitar",
+        "Pump Iron",
+        "Free Fall"
+      ],
+      "correctAnswer": "Zoom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which former Beatle played slide guitar on Alvin Lee's The Bluest Blues?",
+      "answers": [
+        "John Lennon",
+        "Paul McCartney",
+        "Ringo Starr",
+        "George Harrison"
+      ],
+      "correctAnswer": "George Harrison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/about/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which alternate title is associated with Alvin Lee's album Nineteen Ninety Four?",
+      "answers": [
+        "Ride On",
+        "The Last Show",
+        "I Hear You Rockin'",
+        "Let It Rock"
+      ],
+      "correctAnswer": "I Hear You Rockin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Album editions",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Austrian city features in the title of an Alvin Lee live album?",
+      "answers": [
+        "Graz",
+        "Vienna",
+        "Salzburg",
+        "Innsbruck"
+      ],
+      "correctAnswer": "Vienna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which guitarist associated with Elvis Presley guested on Alvin Lee in Tennessee?",
+      "answers": [
+        "Scotty Moore",
+        "James Burton",
+        "Chet Atkins",
+        "Hank Marvin"
+      ],
+      "correctAnswer": "Scotty Moore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/last-show-sotrtf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the title of Alvin Lee's 2007 studio album?",
+      "answers": [
+        "Zoom",
+        "RX5",
+        "Pump Iron",
+        "Saguitar"
+      ],
+      "correctAnswer": "Saguitar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the title of Alvin Lee's final studio album released in 2012?",
+      "answers": [
+        "Saguitar",
+        "Detroit Diesel",
+        "Still on the Road to Freedom",
+        "The Last Show"
+      ],
+      "correctAnswer": "Still on the Road to Freedom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/last-show-sotrtf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Alvin Lee album features Back in 69 and Midnight Creeper?",
+      "answers": [
+        "Free Fall",
+        "Still on the Road to Freedom",
+        "Saguitar",
+        "Zoom"
+      ],
+      "correctAnswer": "Still on the Road to Freedom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the title of Alvin Lee's posthumously released 2013 live album?",
+      "answers": [
+        "The Last Show",
+        "In Flight",
+        "Recorded Live",
+        "Undead"
+      ],
+      "correctAnswer": "The Last Show",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "bio": "https://alvinlee.com/about/",
+      "disc": "https://alvinlee.com/the-music/",
+      "early": "https://alvinlee.com/timeline/1960s/",
+      "solo": "https://alvinlee.com/1973-the-beginning-of-alvin-lees-solo-career/",
+      "last": "https://alvinlee.com/last-show-sotrtf/",
+      "all": "https://www.allmusic.com/artist/alvin-lee-mn0000011620/biography",
+      "name": "https://en.wikipedia.org/wiki/Alvin_Lee",
+      "wood": "https://www.udiscovermusic.com/stories/alvin-lee-ten-years-after-the-woodstock-effect/",
+      "chart": "https://www.udiscovermusic.com/stories/ten-years-after-stonedhenge-album/",
+      "label": "https://repertoirerecords.com/artists/alvin-lee/"
+    },
+    "internal": "Unique normalised prompts and distinct answer choices; original guitarist question retained. Official artist discography and biography used for initial catalogue pass."
+  },
+  "outstanding": [
+    "Complete solo album tracks, singles, B-sides, personnel and session credits; verify UK and international charts, awards and certifications; public-domain repertoire and picture preparation.",
+    "Ten Years After coverage restricted to Alvin Lee era in this artist audit; avoid overlap with future full band audit.",
+    "Bank-wide and both branch duplicate and ID checks; no live connection until Neon permits."
+  ]
+}
