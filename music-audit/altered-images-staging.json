@@ -1,7 +1,7 @@
 {
   "artist": "Altered Images",
   "proposedPack": 810,
-  "status": "HELD — 114 written candidates, not connected",
+  "status": "HELD — 135 written candidates, not connected",
   "originalQuestions": [
     {
       "pack": 33,
@@ -2180,17 +2180,17 @@
       "answers": [
         "Nick Rhodes",
         "Dave Formula",
-        "Pete Vitesse",
+        "Peter Vettese",
         "Mick MacNeil"
       ],
-      "correctAnswer": "Pete Vitesse",
+      "correctAnswer": "Peter Vettese",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "Altered Images",
         "Artist: Altered Images",
         "Personnel",
-        "Source: https://www.qobuz.com/us-en/album/bite-altered-images/0888880651563"
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
       "dailyEligible": true
     },
@@ -2442,15 +2442,456 @@
         "Altered Images",
         "Artist: Altered Images",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/Bite_(Altered_Images_album)"
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the Australian Kent Music Report singles chart peak of Happy Birthday?",
+      "answers": [
+        "23",
+        "2",
+        "16",
+        "56"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the Irish singles chart peak of Happy Birthday?",
+      "answers": [
+        "2",
+        "3",
+        "7",
+        "13"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the Swedish singles chart peak of Happy Birthday?",
+      "answers": [
+        "2",
+        "23",
+        "16",
+        "56"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://swedishcharts.com/song/altered-images/happy-birthday-22233"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the West German singles chart peak of Happy Birthday?",
+      "answers": [
+        "16",
+        "23",
+        "35",
+        "56"
+      ],
+      "correctAnswer": "56",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-song_efec.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "In which country did Happy Birthday reach No. 2 on the Springbok Radio singles chart?",
+      "answers": [
+        "South Africa",
+        "Australia",
+        "Canada",
+        "Ireland"
+      ],
+      "correctAnswer": "South Africa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images single reached No. 45 on the US Billboard dance chart in 1982?",
+      "answers": [
+        "Happy Birthday",
+        "I Could Be Happy",
+        "Pinky Blue",
+        "See Those Eyes"
+      ],
+      "correctAnswer": "I Could Be Happy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/I_Could_Be_Happy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the Australian chart peak of Pinky Blue as an album?",
+      "answers": [
+        "12",
+        "10",
+        "23",
+        "85"
+      ],
+      "correctAnswer": "23",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images album reached No. 10 in New Zealand?",
+      "answers": [
+        "Happy Birthday",
+        "Bite",
+        "Mascara Streakz",
+        "Pinky Blue"
+      ],
+      "correctAnswer": "Pinky Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the Canadian RPM album chart peak of Bite?",
+      "answers": [
+        "94",
+        "11",
+        "16",
+        "85"
+      ],
+      "correctAnswer": "94",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images compilation was first released in May 1984?",
+      "answers": [
+        "Reflected Images",
+        "Collected Images",
+        "Destiny – The Hits",
+        "The Epic Years"
+      ],
+      "correctAnswer": "Collected Images",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Complete the title of the 1996 Altered Images compilation: ___ Images – The Best of Altered Images.",
+      "answers": [
+        "Collected",
+        "Selected",
+        "Reflected",
+        "Projected"
+      ],
+      "correctAnswer": "Reflected",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the title of the Altered Images compilation released in March 2003?",
+      "answers": [
+        "The Collection",
+        "Collected Images",
+        "The Epic Years",
+        "Destiny – The Hits"
+      ],
+      "correctAnswer": "Destiny – The Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images cover appeared on the Party Party film soundtrack?",
+      "answers": [
+        "Little Town Flirt",
+        "Song Sung Blue",
+        "Jeepster",
+        "Happy Birthday"
+      ],
+      "correctAnswer": "Little Town Flirt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Film and TV",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which American music magazine included an extended version of See Those Eyes on a flexidisc?",
+      "answers": [
+        "Rolling Stone",
+        "Trouser Press",
+        "Billboard",
+        "Creem"
+      ],
+      "correctAnswer": "Trouser Press",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "How many sessions did Altered Images record for John Peel between 1980 and 1981?",
+      "answers": [
+        "Two",
+        "Four",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Radio",
+        "Source: https://en.wikipedia.org/wiki/List_of_Peel_Sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images song topped the band's Official Charts streaming rundown published in August 2022?",
+      "answers": [
+        "Happy Birthday",
+        "I Could Be Happy",
+        "See Those Eyes",
+        "Don't Talk to Me About Love"
+      ],
+      "correctAnswer": "Don't Talk to Me About Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/altered-images-official-most-streamed-songs-in-the-uk-revealed-as-the-band-release-their-first-album-in-39-years__37267/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which designer shares the design credit for Bite with Altered Images?",
+      "answers": [
+        "Martyn Atkins",
+        "David Band",
+        "Peter Saville",
+        "Malcolm Garrett"
+      ],
+      "correctAnswer": "Martyn Atkins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Artwork",
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which two engineers are credited on the original album track Bring Me Closer?",
+      "answers": [
+        "Ted Sharp and Hugh Padgham",
+        "Bryan Evans and Robin Black",
+        "Martin Rushent and John Leckie",
+        "Alan Parsons and Chris Thomas"
+      ],
+      "correctAnswer": "Bryan Evans and Robin Black",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which producer worked on the Bite album track Change of Heart?",
+      "answers": [
+        "Tony Visconti",
+        "Martin Rushent",
+        "Mike Chapman",
+        "Steven Severin"
+      ],
+      "correctAnswer": "Mike Chapman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which producer worked on the Bite album track Thinking About You?",
+      "answers": [
+        "Mike Chapman",
+        "Martin Rushent",
+        "Steven Severin",
+        "Tony Visconti"
+      ],
+      "correctAnswer": "Tony Visconti",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which 1981 single by Altered Images was ranked 15th in the UK year-end singles chart?",
+      "answers": [
+        "Happy Birthday",
+        "I Could Be Happy",
+        "Dead Pop Stars",
+        "A Day's Wait"
+      ],
+      "correctAnswer": "Happy Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
       ],
       "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "114 distinct normalized stems; four distinct options with correct answer included; checked against seven recorded legacy stems. Permanent IDs unassigned.",
+    "internal": "135 distinct normalized stems, four distinct answers and correct answer present; seven recorded legacy stems checked. Full bank duplicate and ID allocation pending.",
     "legacy": "Compared seven original questions in packs 33 and 55, avoided repeated artist-recording questions.",
-    "research": "Web results consulted for Official Charts artist and individual weekly charts, Cherry Red track listings, NME archive, Smash Hits poll summary, musician interview, Record Store Day, Qobuz credit listings and 2026 tour interview. Individual facts based on secondary sources require corroboration.; 30 November actual source review: Cherry Red Epic Years full track list, 45cat original UK singles, Official Charts, AllMusic Mascara Streakz credits, Qobuz, Classic Pop, Grogan interview, Record Store Day and Apple Music. New questions reflect these sources. Corrected earlier ambiguous Insects re-recording wording. NME Best New Act/Group wording varies by source. Remaining earlier claims still require individual verification.; Further 30 November pass: original UK/US sleeve credits (Chartsurfer), Bite credits (AllMusic, Qobuz, liner-note summary), 2019 Clare Grogan interview, New Zealand chart index, Official Charts 2023 reissue charts, AFI film catalogue, September 2026 Norwich tour review. Added BPI silver album certification from secondary source; primary BPI verification outstanding.",
+    "research": "Web results consulted for Official Charts artist and individual weekly charts, Cherry Red track listings, NME archive, Smash Hits poll summary, musician interview, Record Store Day, Qobuz credit listings and 2026 tour interview. Individual facts based on secondary sources require corroboration.; 30 November actual source review: Cherry Red Epic Years full track list, 45cat original UK singles, Official Charts, AllMusic Mascara Streakz credits, Qobuz, Classic Pop, Grogan interview, Record Store Day and Apple Music. New questions reflect these sources. Corrected earlier ambiguous Insects re-recording wording. NME Best New Act/Group wording varies by source. Remaining earlier claims still require individual verification.; Further 30 November pass: original UK/US sleeve credits (Chartsurfer), Bite credits (AllMusic, Qobuz, liner-note summary), 2019 Clare Grogan interview, New Zealand chart index, Official Charts 2023 reissue charts, AFI film catalogue, September 2026 Norwich tour review. Added BPI silver album certification from secondary source; primary BPI verification outstanding.; Actual additional web verification: Official Charts reissue chart peaks and 2022 streaming rundown; original Bite sleeve credits, including correction of Qobuz spelling Pete Vitesse to Peter Vettese; Swedish chart archive, Chartsurfer, historical discography compilation and overseas charts. Historical Australian/Irish/Canadian/South African and Billboard figures rely partly on referenced secondary chart summaries; primary BPI search and some chart sources inaccessible. Further verification before integration.",
     "awards": "NME and Smash Hits poll awards included. Further award verification needed. Both early albums' UK silver certifications added provisionally from secondary sources; verify directly with BPI."
   },
   "pictures": {
@@ -2496,8 +2937,8 @@
     "status": "No cleared lyric candidate identified; further public-domain check required."
   },
   "outstanding": [
-    "Further international charts (Australia, Ireland, US, continental Europe), compilations, source-by-source verification of earlier claims, primary award/certification checks and additional film/TV links; verify any eligible public-domain lyrics.",
+    "Primary BPI certification and remaining source-by-source verification (including secondary international chart data, early awards and biography); review additional soundtrack and catalogue links.",
     "Full bank and held-pack fact-level duplicate and ID checks.",
-    "Prepare actual licensed photo and permitted masked album covers; no live integration until Neon available."
+    "Actual licensed photo and permitted masked album covers; permitted lyric eligibility research; no live integration until Neon available."
   ]
 }
