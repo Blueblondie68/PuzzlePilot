@@ -2964,8 +2964,8 @@
     }
   },
   "outstanding": [
-    "Remaining factual/catalogue issues if identified; latest US certification levels not established.",
-    "Licensed photos and masked album covers; written pack held until picture readiness and live connection approval.",
+    "Licensed picture asset transfer and preparation; cover reuse basis and masking; picture IDs and validation.",
+    "Latest US certification levels not independently established; written pack remains held.",
     "No live integration until Neon permits."
   ],
   "reservedIDs": [
@@ -3082,7 +3082,7 @@
     "music_17615"
   ],
   "pictures": {
-    "status": "Source and rights research saved; actual assets not yet downloaded, masked, uploaded or tested",
+    "status": "Picture question plans and source URLs recorded; binary transfer failed; no picture IDs allocated, no deployment",
     "licensedSources": [
       {
         "subject": "alt-J concert, 7 June 2022",
@@ -3142,6 +3142,130 @@
         "notes": "Official artwork source; reuse permission not established."
       }
     ],
-    "notes": "Attribution and licence links must be included with reused assets, with modifications declared. Album masks do not create reuse permission. No asset or picture question treated as complete."
+    "notes": "Attribution and licence links must be included with reused assets, with modifications declared. Album masks do not create reuse permission. No asset or picture question treated as complete.",
+    "preferredBandPhoto": {
+      "source": "https://commons.wikimedia.org/wiki/File:Alt-J_@_Bonnaroo_2018.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Alt-J_%40_Bonnaroo_2018.jpg/960px-Alt-J_%40_Bonnaroo_2018.jpg",
+      "credit": "ThorntonDrury (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "notes": "Source caption establishes festival performance. Preview visually inspected: three musicians at keyboards, guitar and drums against blue stage lights. Prefer this to the Kingston photo where equipment bears the band name. Commons page EXIF credits Nick Trogdon and says all rights reserved, but page declares own work CC BY-SA; clarify this discrepancy before public distribution."
+    },
+    "transferAttempts": {
+      "date": "2026-11-30",
+      "result": "Download failed from both Commons thumbnail URLs for the original captioned Joe Newman source and Bonnaroo group photograph; original portrait too large for web retrieval. No image files created. Do not count these as completed."
+    },
+    "coverQuestions": [
+      {
+        "category": "Music",
+        "topic": "alt-J",
+        "question": "Which alt-J release is shown on this album cover?",
+        "answers": [
+          "An Awesome Wave",
+          "This Is All Yours",
+          "Relaxer",
+          "The Dream"
+        ],
+        "correctAnswer": "An Awesome Wave",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "alt-J",
+          "Artist: alt-J",
+          "Albums",
+          "Picture round"
+        ],
+        "imageInstructions": "Use the documented original artwork with all answer-revealing lettering masked; obtain permission or establish applicable reuse basis, then inspect and upload the actual image. No filename or ID assigned.",
+        "status": "HOLD"
+      },
+      {
+        "category": "Music",
+        "topic": "alt-J",
+        "question": "Which alt-J release is shown on this album cover?",
+        "answers": [
+          "This Is All Yours",
+          "An Awesome Wave",
+          "Relaxer",
+          "The Dream"
+        ],
+        "correctAnswer": "This Is All Yours",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "alt-J",
+          "Artist: alt-J",
+          "Albums",
+          "Picture round"
+        ],
+        "imageInstructions": "Use the documented original artwork with all answer-revealing lettering masked; obtain permission or establish applicable reuse basis, then inspect and upload the actual image. No filename or ID assigned.",
+        "status": "HOLD"
+      },
+      {
+        "category": "Music",
+        "topic": "alt-J",
+        "question": "Which alt-J release is shown on this album cover?",
+        "answers": [
+          "Relaxer",
+          "An Awesome Wave",
+          "This Is All Yours",
+          "The Dream"
+        ],
+        "correctAnswer": "Relaxer",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "alt-J",
+          "Artist: alt-J",
+          "Albums",
+          "Picture round"
+        ],
+        "imageInstructions": "Use the documented original artwork with all answer-revealing lettering masked; obtain permission or establish applicable reuse basis, then inspect and upload the actual image. No filename or ID assigned.",
+        "status": "HOLD"
+      },
+      {
+        "category": "Music",
+        "topic": "alt-J",
+        "question": "Which alt-J release is shown on this album cover?",
+        "answers": [
+          "The Dream",
+          "An Awesome Wave",
+          "This Is All Yours",
+          "Relaxer"
+        ],
+        "correctAnswer": "The Dream",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "alt-J",
+          "Artist: alt-J",
+          "Albums",
+          "Picture round"
+        ],
+        "imageInstructions": "Use the documented original artwork with all answer-revealing lettering masked; obtain permission or establish applicable reuse basis, then inspect and upload the actual image. No filename or ID assigned.",
+        "status": "HOLD"
+      },
+      {
+        "category": "Music",
+        "topic": "alt-J",
+        "question": "Which alt-J release is shown on this album cover?",
+        "answers": [
+          "Reduxer",
+          "An Awesome Wave",
+          "This Is All Yours",
+          "Relaxer"
+        ],
+        "correctAnswer": "Reduxer",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "alt-J",
+          "Artist: alt-J",
+          "Albums",
+          "Picture round"
+        ],
+        "imageInstructions": "Use the documented original artwork with all answer-revealing lettering masked; obtain permission or establish applicable reuse basis, then inspect and upload the actual image. No filename or ID assigned.",
+        "status": "HOLD"
+      }
+    ]
   }
 }
