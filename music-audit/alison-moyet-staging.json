@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 225 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 229 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -4749,7 +4749,8 @@
         "Alison Moyet",
         "Artist: Alison Moyet",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography",
+        "Source: https://certified-awards.bpi.co.uk/"
       ],
       "dailyEligible": true,
       "id": "music_16974"
@@ -4771,7 +4772,8 @@
         "Alison Moyet",
         "Artist: Alison Moyet",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography",
+        "Source: https://certified-awards.bpi.co.uk/"
       ],
       "dailyEligible": true,
       "id": "music_16975"
@@ -4794,7 +4796,8 @@
         "Artist: Alison Moyet",
         "Certifications",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography",
-        "Source: https://metropolis-records.com/artist/alison-moyet"
+        "Source: https://metropolis-records.com/artist/alison-moyet",
+        "Source: https://certified-awards.bpi.co.uk/"
       ],
       "dailyEligible": true,
       "id": "music_16976"
@@ -4999,6 +5002,98 @@
       ],
       "dailyEligible": true,
       "id": "music_16985"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What UK BPI certification has Alison Moyet's Raindancing album achieved?",
+      "answers": [
+        "Gold",
+        "2x Platinum",
+        "4x Platinum",
+        "Silver"
+      ],
+      "correctAnswer": "2x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16986"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet compilation is listed as two-times platinum by the BPI?",
+      "answers": [
+        "The Best Of",
+        "The Essential",
+        "Singles",
+        "The Essential Alison Moyet"
+      ],
+      "correctAnswer": "Singles",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16987"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What BPI certification is listed for Alison Moyet's 2009 compilation The Best Of?",
+      "answers": [
+        "Platinum",
+        "Silver",
+        "2x Platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16988"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which UK certification is listed by the BPI for Alison Moyet's four singles All Cried Out, That Ole Devil Called Love, Is This Love? and Love Letters?",
+      "answers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16989"
     }
   ],
   "checks": {
@@ -5407,16 +5502,16 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16985"
+        "music_16989"
       ],
-      "count": 225,
+      "count": 229,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 225,
-      "commit": "5d65ab4f195571707d1f82502ff8c4ff37d742d5"
+      "count": 229,
+      "commit": "1a4a373e50073c8f158c2f9daa814e9ad9d87511"
     },
     "closingChartPass": {
       "date": "2026-11-30",
@@ -5915,11 +6010,11 @@
         "music_16976"
       ],
       "newDrafts": 4,
-      "notes": "Existing certification answers confirmed. Four distinct additional question facts drafted, grouping four silver singles rather than repeating the same question four times. Separate Essential entries retained in evidence, not questioned pending edition clarification. External duplicate and ID validation pending."
+      "notes": "Existing certification answers confirmed. Four distinct additional question facts drafted, grouping four silver singles rather than repeating the same question four times. Separate Essential entries retained in evidence, not questioned pending edition clarification. External duplicate and ID validation pending. Four additional questions passed archive comparison of 81,965 entries (no Alison-related certification questions or proposed ID matches), five newer master packs, twelve held packs and 23 staging files (no Alison Moyet references or proposed ID matches). Added music_16986–music_16989. Updated original three certification questions with official BPI source tag."
     }
   },
   "outstanding": [
-    "Original Classic Pop and Virgin Media award evidence remains outstanding. Direct BPI confirmation resolved; four new certification questions pending duplicate and ID checks.",
+    "Original Classic Pop and Virgin Media award evidence remains outstanding. Direct BPI confirmation and four additional certification questions resolved.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
@@ -6163,7 +6258,11 @@
     "music_16982",
     "music_16983",
     "music_16984",
-    "music_16985"
+    "music_16985",
+    "music_16986",
+    "music_16987",
+    "music_16988",
+    "music_16989"
   ],
   "pictures": {
     "photos": [
@@ -6542,95 +6641,5 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  },
-  "pendingWrittenQuestions": [
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "What UK BPI certification has Alison Moyet's Raindancing album achieved?",
-      "answers": [
-        "Gold",
-        "2x Platinum",
-        "4x Platinum",
-        "Silver"
-      ],
-      "correctAnswer": "2x Platinum",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Charts",
-        "Certifications",
-        "Source: https://certified-awards.bpi.co.uk/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which Alison Moyet compilation is listed as two-times platinum by the BPI?",
-      "answers": [
-        "The Best Of",
-        "The Essential",
-        "Singles",
-        "The Essential Alison Moyet"
-      ],
-      "correctAnswer": "Singles",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Charts",
-        "Certifications",
-        "Source: https://certified-awards.bpi.co.uk/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "What BPI certification is listed for Alison Moyet's 2009 compilation The Best Of?",
-      "answers": [
-        "Platinum",
-        "Silver",
-        "2x Platinum",
-        "Gold"
-      ],
-      "correctAnswer": "Gold",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Charts",
-        "Certifications",
-        "Source: https://certified-awards.bpi.co.uk/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which UK certification is listed by the BPI for Alison Moyet's four singles All Cried Out, That Ole Devil Called Love, Is This Love? and Love Letters?",
-      "answers": [
-        "Silver",
-        "Gold",
-        "Platinum",
-        "2x Platinum"
-      ],
-      "correctAnswer": "Silver",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Charts",
-        "Certifications",
-        "Source: https://certified-awards.bpi.co.uk/"
-      ],
-      "dailyEligible": true
-    }
-  ]
+  }
 }
