@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 95 written drafts; no IDs or live connection",
+  "status": "HELD — 102 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -2014,6 +2014,153 @@
         "Source: https://www.nme.com/news/music/alt-j-60-1257458"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was alt-J called before adopting their current name?",
+      "answers": [
+        "Scenes",
+        "Films",
+        "Frames",
+        "Pictures"
+      ],
+      "correctAnswer": "Films",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "History",
+        "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which two songs formed alt-J's debut double A-side single in 2011?",
+      "answers": [
+        "Bloodflood and Tessellate",
+        "Matilda and Fitzpleasure",
+        "Taro and Ms",
+        "Breezeblocks and Dissolve Me"
+      ],
+      "correctAnswer": "Bloodflood and Tessellate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Singles",
+        "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which music magazine's record label released alt-J's debut single in 2011?",
+      "answers": [
+        "Mojo",
+        "Uncut",
+        "Q",
+        "Loud and Quiet"
+      ],
+      "correctAnswer": "Loud and Quiet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Singles",
+        "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album was reported to have gone gold in the UK in March 2015?",
+      "answers": [
+        "The Dream",
+        "Reduxer",
+        "This Is All Yours",
+        "Relaxer"
+      ],
+      "correctAnswer": "This Is All Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: https://www.nme.com/news/music/alt-j-14-1208516"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album did the band perform in full on their tenth-anniversary tour in 2023?",
+      "answers": [
+        "The Dream",
+        "An Awesome Wave",
+        "This Is All Yours",
+        "Relaxer"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Touring",
+        "Source: https://www.frontiertouring.com/anawesomewave"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which American arena hosted a sold-out alt-J concert during the This Is All Yours tour?",
+      "answers": [
+        "Madison Square Garden",
+        "Hollywood Bowl",
+        "Red Rocks Amphitheatre",
+        "United Center"
+      ],
+      "correctAnswer": "Madison Square Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Touring",
+        "Source: https://thequietus.com/interviews/alt-j-interview-relaxer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which London venue sold out in ten minutes for alt-J's September 2014 show?",
+      "answers": [
+        "Royal Albert Hall",
+        "Roundhouse",
+        "Brixton Academy",
+        "Alexandra Palace"
+      ],
+      "correctAnswer": "Alexandra Palace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Touring",
+        "Source: https://www.the-independent.com/arts-entertainment/music/features/altj-interview-collaborations-with-stars-like-miley-cyrus-signal-a-whole-new-direction-for-the-boys-from-leeds-9757274.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2111,6 +2258,20 @@
         "https://www.lpm.org/music/2017-06-21/alt-j-dancing-in-the-moonlight-thin-lizzy-cover",
         "https://music.apple.com/us/song/1614703235",
         "https://www.nme.com/news/music/alt-j-60-1257458"
+      ]
+    },
+    "earlyHistoryTourPass": {
+      "date": "2026-11-30",
+      "added": 7,
+      "notes": "Grammy interview, promoter archive, contemporary Independent feature and Quietus interview support history and tour additions. NME indexed report and Bestsellingalbums corroborate historical UK gold award, not direct BPI verification or current certification level.",
+      "sources": [
+        "https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/",
+        "https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/",
+        "https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/",
+        "https://www.nme.com/news/music/alt-j-14-1208516",
+        "https://www.frontiertouring.com/anawesomewave",
+        "https://thequietus.com/interviews/alt-j-interview-relaxer/",
+        "https://www.the-independent.com/arts-entertainment/music/features/altj-interview-collaborations-with-stars-like-miley-cyrus-signal-a-whole-new-direction-for-the-boys-from-leeds-9757274.html"
       ]
     }
   },
