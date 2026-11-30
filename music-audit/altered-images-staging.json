@@ -4874,6 +4874,41 @@
       ],
       "scope": "25 existing questions checked against indexed credits, full track metadata, label catalogue and interview. No stem or answer changes. Direct BPI lookup unsuccessful; secondary support only.",
       "count": 25
+    },
+    "finalRevisedCheck": {
+      "archive": {
+        "count": 81965,
+        "method": "Loaded original ZIP quiz_bank.js in Node; compared five revised stems and all 181 reserved numeric IDs.",
+        "matches": 0
+      },
+      "newer": [
+        {
+          "p": 823,
+          "count": 187,
+          "matches": []
+        },
+        {
+          "p": 825,
+          "count": 100,
+          "matches": []
+        },
+        {
+          "p": 827,
+          "count": 169,
+          "matches": []
+        },
+        {
+          "p": 829,
+          "count": 159,
+          "matches": []
+        },
+        {
+          "p": 831,
+          "count": 121,
+          "matches": []
+        }
+      ],
+      "date": "2026-11-30"
     }
   },
   "pictures": {
