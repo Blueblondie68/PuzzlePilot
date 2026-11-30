@@ -1676,7 +1676,8 @@ const questions = [
       "Artist: All Time Low",
       "Awards",
       "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
-      "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
+      "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/",
+      "Source: https://loudwire.com/marilyn-manson-judas-priest-babymetal-2015-kerrang-awards-winners/"
     ],
     "dailyEligible": true,
     "id": "music_17273"
@@ -2032,7 +2033,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Certifications",
-      "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      "Source: https://www.chartvault.fm/artist/6437/all-time-low",
+      "Source: https://www.popfiltr.com/articles/all-time-low-so-wrong-it-s-right-platinum-november-18-2025"
     ],
     "dailyEligible": true,
     "id": "music_17289"
@@ -2142,7 +2144,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Certifications",
-      "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
+      "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/",
+      "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS.pdf#page=15"
     ],
     "dailyEligible": true,
     "id": "music_17294"
@@ -2627,7 +2630,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "US Charts",
-      "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+      "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/",
+      "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
     ],
     "dailyEligible": true,
     "id": "music_17316"
