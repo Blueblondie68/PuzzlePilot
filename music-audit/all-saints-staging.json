@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 166 written drafts, no IDs, no live connection",
+  "status": "HELD — 168 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -3523,6 +3523,52 @@
         "Source: https://www.officialcharts.com/chart-news/all-saints-return-with-first-single-in-nine-years-one-strike-listen__13903/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Irish group won Best International Group at the 2001 NRJ Music Awards, ahead of All Saints?",
+      "answers": [
+        "Westlife",
+        "The Cranberries",
+        "Boyzone",
+        "The Corrs"
+      ],
+      "correctAnswer": "The Corrs",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.radioactu.com/nrj-music-awards-votez-sur-internet/",
+        "Source: https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
+        "Source: https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which online category featured All Saints among the nominees at the 2001 NRJ Music Awards?",
+      "answers": [
+        "Best Digital Single",
+        "Best Online Concert",
+        "Best Music Website",
+        "Best Online Music Video"
+      ],
+      "correctAnswer": "Best Music Website",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.radioactu.com/nrj-music-awards-votez-sur-internet/",
+        "Source: https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
+        "Source: https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3735,12 +3781,21 @@
         "https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362",
         "https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
-      "notes": "Music Canada official database directly confirms all four certification milestones (Gold 11 March, Platinum 27 April, Double Platinum 14 July, Triple Platinum 20 October 1998). Warner-supplied Qobuz remix track list and Second Disc compilation notes directly inspected. NRJ ceremony retrospective lists International Group nomination (winner The Corrs) and Website of the Year nomination (winner Alizée); official NRJ winners list corroborates winners, not nominees. Retrospective inaccurately calls The Corrs Scottish, so keep nomination questions pending original broadcast/nominee evidence. Sources: https://nostalgie2000s.com/index.php/nrj-music-awards-2001/ and https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039. Classic Pop issue 49 announcement confirms results issue, not outcomes: https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/. External duplicate and ID checks pending."
+      "notes": "Music Canada official database directly confirms all four certification milestones (Gold 11 March, Platinum 27 April, Double Platinum 14 July, Triple Platinum 20 October 1998). Warner-supplied Qobuz remix track list and Second Disc compilation notes directly inspected. NRJ ceremony retrospective lists International Group nomination (winner The Corrs) and Website of the Year nomination (winner Alizée); official NRJ winners list corroborates winners, not nominees. Retrospective inaccurately calls The Corrs Scottish, so keep nomination questions pending original broadcast/nominee evidence. Sources: https://nostalgie2000s.com/index.php/nrj-music-awards-2001/ and https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039. Classic Pop issue 49 announcement confirms results issue, not outcomes: https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/. External duplicate and ID checks pending. Update: both NRJ nominations resolved in nrjVerification."
     },
     "targetedAwardsAndLyrics": {
       "date": "2026-11-30",
       "added": 5,
-      "notes": "Contemporary Music Week Oct 10 1998 confirms all four MTV nominations; Billboard Nov 10 2001 retrospective confirms Best Album winner Ray of Light. Extracted PDF text inspected; both page screenshots returned 403. Vogue interview confirms Sean Ellis video credit. Shaznay's indexed Music Week interview confirms Amazing Grace piano chords, direct page restricted. Hymn words were not established as performed by All Saints, so no hymn missing-lyric question misattributed to group. Never Ever lyrics separately copyrighted. Classic Pop final issue 49 results and NRJ original nomination lists not recovered; do not mark verified. All five additions require external duplicate/ID checks."
+      "notes": "Contemporary Music Week Oct 10 1998 confirms all four MTV nominations; Billboard Nov 10 2001 retrospective confirms Best Album winner Ray of Light. Extracted PDF text inspected; both page screenshots returned 403. Vogue interview confirms Sean Ellis video credit. Shaznay's indexed Music Week interview confirms Amazing Grace piano chords, direct page restricted. Hymn words were not established as performed by All Saints, so no hymn missing-lyric question misattributed to group. Never Ever lyrics separately copyrighted. Classic Pop final issue 49 results and NRJ original nomination lists not recovered; do not mark verified. All five additions require external duplicate/ID checks. Update: NRJ shortlist recovered and verified; see nrjVerification."
+    },
+    "nrjVerification": {
+      "date": "2026-11-30",
+      "status": "Both nominations confirmed by contemporary Radio Actu shortlist of 5 December 2000 and results dated 23 January 2001. Official NRJ winners archive corroborates. International group winner The Corrs; music website winner Alizée. No international breakthrough nomination in the contemporary 2001 shortlist. Two distinct questions added; external duplicate and ID checks pending.",
+      "sources": [
+        "https://www.radioactu.com/nrj-music-awards-votez-sur-internet/",
+        "https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
+        "https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
+      ]
     }
   },
   "outstanding": [
