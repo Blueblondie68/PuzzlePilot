@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 98 written drafts, no IDs, no live connection",
+  "status": "HELD — 116 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -2085,6 +2085,384 @@
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song appears on the reverse of the UK seven-inch Pure Shores single?",
+      "answers": [
+        "If You Don't Know What I Know",
+        "Inside",
+        "I Remember",
+        "Get Down"
+      ],
+      "correctAnswer": "If You Don't Know What I Know",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which track backed the UK seven-inch promotional release of Black Coffee?",
+      "answers": [
+        "Inside",
+        "Dreams",
+        "Surrender",
+        "I Don't Wanna Be Alone"
+      ],
+      "correctAnswer": "I Don't Wanna Be Alone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which track backed the UK promotional seven-inch of War of Nerves (98 Remix)?",
+      "answers": [
+        "Heaven",
+        "Alone",
+        "Inside",
+        "Get Down"
+      ],
+      "correctAnswer": "Inside",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://www.45cat.com/artist/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which label issued the original trio's Silver Shadow seven-inch in 1994?",
+      "answers": [
+        "Rhino",
+        "ZTT",
+        "London",
+        "Parlophone"
+      ],
+      "correctAnswer": "ZTT",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Early releases",
+        "Source: https://www.45cat.com/artist/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints recording appears in a Wideboys Espresso Mix on All Hits (Special Edition)?",
+      "answers": [
+        "Black Coffee",
+        "Pure Shores",
+        "Never Ever",
+        "Bootie Call"
+      ],
+      "correctAnswer": "Black Coffee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints cover appears in a Timbaland remix on All Hits (Special Edition)?",
+      "answers": [
+        "Under the Bridge",
+        "Message in a Bottle",
+        "Silver Shadow",
+        "Lady Marmalade"
+      ],
+      "correctAnswer": "Lady Marmalade",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song appears in a remix titled 2 da Beach U Don't Stop?",
+      "answers": [
+        "War of Nerves",
+        "All Hooked Up",
+        "Pure Shores",
+        "Black Coffee"
+      ],
+      "correctAnswer": "Pure Shores",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song features Jean Paul E.S.Q. in its Ignorants remix?",
+      "answers": [
+        "Lady Marmalade",
+        "Under the Bridge",
+        "Never Ever",
+        "Bootie Call"
+      ],
+      "correctAnswer": "Under the Bridge",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which pair produced the 1998 remix of Lady Marmalade according to the recording credits?",
+      "answers": [
+        "Johnny Douglas and John Benson",
+        "William Orbit and Paul Simm",
+        "Rick Nowels and Greg Kurstin",
+        "Karl Gordon and Nellee Hooper"
+      ],
+      "correctAnswer": "Johnny Douglas and John Benson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which three producers are credited on Dreams from Saints & Sinners?",
+      "answers": [
+        "Johnny Douglas, John Benson and Karl Gordon",
+        "Greg Kurstin, Rick Nowels and Ian Dench",
+        "Magnus Fiennes, Nellee Hooper and Stuart Zender",
+        "William Orbit, Cameron McVey and Paul Simm"
+      ],
+      "correctAnswer": "William Orbit, Cameron McVey and Paul Simm",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who produced the Studio 1 single Chick Fit and played Rhodes piano on it?",
+      "answers": [
+        "Karl Gordon",
+        "William Orbit",
+        "Rick Nowels",
+        "Greg Kurstin"
+      ],
+      "correctAnswer": "Rick Nowels",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer worked on Scar and Too Nasty from Studio 1?",
+      "answers": [
+        "Cameron McVey",
+        "Karl Gordon",
+        "Rick Nowels",
+        "William Orbit"
+      ],
+      "correctAnswer": "Karl Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Studio 1 track has production credits for Amanda Ghost, Ian Dench and Natalie Appleton?",
+      "answers": [
+        "Flashback",
+        "Chick Fit",
+        "Rock Steady",
+        "Headlock"
+      ],
+      "correctAnswer": "Flashback",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which musician is credited on guitar on Fundamental from Studio 1?",
+      "answers": [
+        "William Orbit",
+        "Stuart Zender",
+        "John Benson",
+        "Ben Cullum"
+      ],
+      "correctAnswer": "Ben Cullum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Instruments",
+        "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which musician joined All Saints for their 2020 recording of Message in a Bottle?",
+      "answers": [
+        "Phil Collins",
+        "George Michael",
+        "Sting",
+        "Bryan Adams"
+      ],
+      "correctAnswer": "Sting",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Collaborations",
+        "Source: https://sting.com/blogs/news/all-saints-sting-message-in-a-bottle-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What prompted All Saints to develop their arrangement of Message in a Bottle?",
+      "answers": [
+        "A charity concert finale",
+        "Preparation for a radio session",
+        "A film soundtrack commission",
+        "A television advert"
+      ],
+      "correctAnswer": "Preparation for a radio session",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Collaborations",
+        "Source: https://sting.com/blogs/news/all-saints-sting-message-in-a-bottle-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which electronic musician collaborated on a new remix of Pure Shores released in May 2025?",
+      "answers": [
+        "Tourist",
+        "Calvin Harris",
+        "Fatboy Slim",
+        "Moby"
+      ],
+      "correctAnswer": "Tourist",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Remixes",
+        "Source: https://www.allsaintsofficial.co.uk/news"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album was announced for a vinyl release in June 2026?",
+      "answers": [
+        "Studio 1",
+        "Red Flag",
+        "Testament",
+        "Saints & Sinners"
+      ],
+      "correctAnswer": "Saints & Sinners",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Reissues",
+        "Source: https://www.allsaintsofficial.co.uk/news"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2233,6 +2611,18 @@
         "https://www.mobo.com/history/1998"
       ],
       "notes": "Australian and NZ chart tables opened directly; US chart archive accessed, RIAA individual record not yet independently retrieved. MTV wins confirmed by contemporary reporting. APRA original archives directly confirm both nominations and winners. MOBO official indexed result specifies Under the Bridge, corroborated by Royal Albert Hall catalogue and everyHit; direct MOBO page returned 403. Do not repeat incorrect secondary claim of Never Ever winning MOBO. Other nominations and international certifications still pending. External duplicate and ID checks pending."
+    },
+    "singlesAndCreditsPass": {
+      "date": "2026-11-30",
+      "added": 18,
+      "sources": [
+        "https://www.45cat.com/artist/all-saints",
+        "https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161",
+        "https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458",
+        "https://www.allsaintsofficial.co.uk/news",
+        "https://sting.com/blogs/news/all-saints-sting-message-in-a-bottle-out-now"
+      ],
+      "notes": "Directly inspected 45cat seven-inch discography, Warner-supplied Qobuz metadata, artist news and Sting official release announcement. Questions distinguish promo formats and original release from reissues. Reverse Espresso remix question omitted as redundant. Remaining CD/12-inch variants, credits, further awards and full external duplicate/ID checks pending."
     }
   },
   "outstanding": [
