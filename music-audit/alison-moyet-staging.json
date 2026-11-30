@@ -4483,6 +4483,57 @@
           "matches": [],
           "artistRefs": []
         }
+      ],
+      "staging": [
+        {
+          "path": "music-audit/4-non-blondes-staging.json",
+          "count": 71,
+          "maxMusicId": 15410,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/abba-written-verification.json",
+          "count": 318,
+          "maxMusicId": 284,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/ace-staging.json",
+          "count": 72,
+          "maxMusicId": 15341,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/althea-donna-staging.json",
+          "count": 57,
+          "maxMusicId": 15614,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/altered-images-staging.json",
+          "count": 210,
+          "maxMusicId": 16760,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/annie-lennox-staging.json",
+          "count": 251,
+          "maxMusicId": 16565,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/bananarama-staging.json",
+          "count": 230,
+          "maxMusicId": 15940,
+          "matches": [],
+          "artistRefs": []
+        }
       ]
     }
   },
