@@ -1,7 +1,7 @@
 {
   "artist": "All Time Low",
   "proposedPack": 816,
-  "status": "HELD — 124 written drafts; no IDs or live connection",
+  "status": "HELD — 124 written questions allocated to pack 816; final factual verification and picture preparation outstanding; no live connection",
   "originalPacks": [
     109
   ],
@@ -36,7 +36,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17198"
     },
     {
       "category": "Music",
@@ -57,7 +58,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17199"
     },
     {
       "category": "Music",
@@ -78,7 +80,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17200"
     },
     {
       "category": "Music",
@@ -99,7 +102,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17201"
     },
     {
       "category": "Music",
@@ -120,7 +124,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17202"
     },
     {
       "category": "Music",
@@ -141,7 +146,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17203"
     },
     {
       "category": "Music",
@@ -162,7 +168,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17204"
     },
     {
       "category": "Music",
@@ -183,7 +190,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17205"
     },
     {
       "category": "Music",
@@ -204,7 +212,8 @@
         "History",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17206"
     },
     {
       "category": "Music",
@@ -225,7 +234,8 @@
         "History",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17207"
     },
     {
       "category": "Music",
@@ -246,7 +256,8 @@
         "History",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17208"
     },
     {
       "category": "Music",
@@ -267,7 +278,8 @@
         "Missing words: titles",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17209"
     },
     {
       "category": "Music",
@@ -288,7 +300,8 @@
         "Albums",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17210"
     },
     {
       "category": "Music",
@@ -309,7 +322,8 @@
         "Missing words: titles",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17211"
     },
     {
       "category": "Music",
@@ -330,7 +344,8 @@
         "Albums",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17212"
     },
     {
       "category": "Music",
@@ -351,7 +366,8 @@
         "Albums",
         "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17213"
     },
     {
       "category": "Music",
@@ -372,7 +388,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17214"
     },
     {
       "category": "Music",
@@ -393,7 +410,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17215"
     },
     {
       "category": "Music",
@@ -414,7 +432,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17216"
     },
     {
       "category": "Music",
@@ -435,7 +454,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17217"
     },
     {
       "category": "Music",
@@ -456,7 +476,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17218"
     },
     {
       "category": "Music",
@@ -477,7 +498,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17219"
     },
     {
       "category": "Music",
@@ -498,7 +520,8 @@
         "Awards",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17220"
     },
     {
       "category": "Music",
@@ -519,7 +542,8 @@
         "Collaborations",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17221"
     },
     {
       "category": "Music",
@@ -540,7 +564,8 @@
         "Collaborations",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17222"
     },
     {
       "category": "Music",
@@ -561,7 +586,8 @@
         "US Charts",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17223"
     },
     {
       "category": "Music",
@@ -582,7 +608,8 @@
         "Albums",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17224"
     },
     {
       "category": "Music",
@@ -603,7 +630,8 @@
         "Albums",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17225"
     },
     {
       "category": "Music",
@@ -624,7 +652,8 @@
         "US Charts",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17226"
     },
     {
       "category": "Music",
@@ -645,7 +674,8 @@
         "Awards",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17227"
     },
     {
       "category": "Music",
@@ -666,7 +696,8 @@
         "Awards",
         "Source: https://everythingiswine.alltimelow.com/pages/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17228"
     },
     {
       "category": "Music",
@@ -687,7 +718,8 @@
         "History",
         "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17229"
     },
     {
       "category": "Music",
@@ -708,7 +740,8 @@
         "Albums",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17230"
     },
     {
       "category": "Music",
@@ -729,7 +762,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17231"
     },
     {
       "category": "Music",
@@ -750,7 +784,8 @@
         "Singles",
         "Source: https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17232"
     },
     {
       "category": "Music",
@@ -771,7 +806,8 @@
         "Albums",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17233"
     },
     {
       "category": "Music",
@@ -792,7 +828,8 @@
         "EPs",
         "Source: https://www.allmusic.com/album/r842110"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17234"
     },
     {
       "category": "Music",
@@ -813,7 +850,8 @@
         "EPs",
         "Source: https://www.allmusic.com/album/r842110"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17235"
     },
     {
       "category": "Music",
@@ -834,7 +872,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17236"
     },
     {
       "category": "Music",
@@ -855,7 +894,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17237"
     },
     {
       "category": "Music",
@@ -876,7 +916,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17238"
     },
     {
       "category": "Music",
@@ -897,7 +938,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17239"
     },
     {
       "category": "Music",
@@ -918,7 +960,8 @@
         "Missing words: titles",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17240"
     },
     {
       "category": "Music",
@@ -939,7 +982,8 @@
         "Production",
         "Source: https://www.allmusic.com/album/dirty-work-mw0002125955"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17241"
     },
     {
       "category": "Music",
@@ -960,7 +1004,8 @@
         "Collaborations",
         "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17242"
     },
     {
       "category": "Music",
@@ -981,7 +1026,8 @@
         "Collaborations",
         "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17243"
     },
     {
       "category": "Music",
@@ -1002,7 +1048,8 @@
         "Production",
         "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17244"
     },
     {
       "category": "Music",
@@ -1023,7 +1070,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17245"
     },
     {
       "category": "Music",
@@ -1044,7 +1092,8 @@
         "Missing words: titles",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17246"
     },
     {
       "category": "Music",
@@ -1065,7 +1114,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/all-time-low-top-official-record-store-chart__2460/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17247"
     },
     {
       "category": "Music",
@@ -1086,7 +1136,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17248"
     },
     {
       "category": "Music",
@@ -1107,7 +1158,8 @@
         "Missing words: titles",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17249"
     },
     {
       "category": "Music",
@@ -1128,7 +1180,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17250"
     },
     {
       "category": "Music",
@@ -1149,7 +1202,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17251"
     },
     {
       "category": "Music",
@@ -1170,7 +1224,8 @@
         "Collaborations",
         "Source: https://www.spirit-of-rock.com/en/discography/All_Time_Low/1"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17252"
     },
     {
       "category": "Music",
@@ -1191,7 +1246,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17253"
     },
     {
       "category": "Music",
@@ -1212,7 +1268,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17254"
     },
     {
       "category": "Music",
@@ -1233,7 +1290,8 @@
         "Collaborations",
         "Source: https://www.kerrang.com/all-time-low-alex-gaskarths-track-by-track-guide-to-wake-up-sunshine"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17255"
     },
     {
       "category": "Music",
@@ -1254,7 +1312,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17256"
     },
     {
       "category": "Music",
@@ -1275,7 +1334,8 @@
         "Albums",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17257"
     },
     {
       "category": "Music",
@@ -1296,7 +1356,8 @@
         "Collaborations",
         "Source: https://rock-atlas.com/charts/bands/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17258"
     },
     {
       "category": "Music",
@@ -1317,7 +1378,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17259"
     },
     {
       "category": "Music",
@@ -1338,7 +1400,8 @@
         "Missing words: titles",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17260"
     },
     {
       "category": "Music",
@@ -1359,7 +1422,8 @@
         "Collaborations",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17261"
     },
     {
       "category": "Music",
@@ -1380,7 +1444,8 @@
         "Albums",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17262"
     },
     {
       "category": "Music",
@@ -1401,7 +1466,8 @@
         "Singles",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17263"
     },
     {
       "category": "Music",
@@ -1422,7 +1488,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17264"
     },
     {
       "category": "Music",
@@ -1443,7 +1510,8 @@
         "Live releases",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17265"
     },
     {
       "category": "Music",
@@ -1464,7 +1532,8 @@
         "Live releases",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17266"
     },
     {
       "category": "Music",
@@ -1485,7 +1554,8 @@
         "Collaborations",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17267"
     },
     {
       "category": "Music",
@@ -1506,7 +1576,8 @@
         "Collaborations",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17268"
     },
     {
       "category": "Music",
@@ -1527,7 +1598,8 @@
         "B-sides",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17269"
     },
     {
       "category": "Music",
@@ -1548,7 +1620,8 @@
         "Tours",
         "Source: https://discover.ticketmaster.co.uk/news/all-time-low-announce-major-uk-arena-dates-for-2026-65957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17270"
     },
     {
       "category": "Music",
@@ -1569,7 +1642,8 @@
         "Awards",
         "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17271"
     },
     {
       "category": "Music",
@@ -1590,7 +1664,8 @@
         "Awards",
         "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17272"
     },
     {
       "category": "Music",
@@ -1611,7 +1686,8 @@
         "Awards",
         "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17273"
     },
     {
       "category": "Music",
@@ -1633,7 +1709,8 @@
         "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
         "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17274"
     },
     {
       "category": "Music",
@@ -1655,7 +1732,8 @@
         "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
         "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17275"
     },
     {
       "category": "Music",
@@ -1677,7 +1755,8 @@
         "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
         "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17276"
     },
     {
       "category": "Music",
@@ -1698,7 +1777,8 @@
         "Awards",
         "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17277"
     },
     {
       "category": "Music",
@@ -1719,7 +1799,8 @@
         "Awards",
         "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17278"
     },
     {
       "category": "Music",
@@ -1740,7 +1821,8 @@
         "Awards",
         "Source: https://news.iheart.com/featured/iheartradio-music-awards/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17279"
     },
     {
       "category": "Music",
@@ -1761,7 +1843,8 @@
         "Re-recordings",
         "Source: https://music.apple.com/us/album/the-forever-sessions-vol-1-rerecorded/1811919731"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17280"
     },
     {
       "category": "Music",
@@ -1782,7 +1865,8 @@
         "History",
         "Source: https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17281"
     },
     {
       "category": "Music",
@@ -1803,7 +1887,8 @@
         "Re-recordings",
         "Source: https://music.apple.com/us/album/the-forever-sessions-vol-1-rerecorded/1811919731"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17282"
     },
     {
       "category": "Music",
@@ -1824,7 +1909,8 @@
         "Collaborations",
         "Source: https://music.apple.com/us/album/hate-this-song-single/1765611962"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17283"
     },
     {
       "category": "Music",
@@ -1845,7 +1931,8 @@
         "Singles",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17284"
     },
     {
       "category": "Music",
@@ -1866,7 +1953,8 @@
         "Production",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17285"
     },
     {
       "category": "Music",
@@ -1887,7 +1975,8 @@
         "Production",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17286"
     },
     {
       "category": "Music",
@@ -1908,7 +1997,8 @@
         "Albums",
         "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17287"
     },
     {
       "category": "Music",
@@ -1929,7 +2019,8 @@
         "US Charts",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17288"
     },
     {
       "category": "Music",
@@ -1950,7 +2041,8 @@
         "Certifications",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17289"
     },
     {
       "category": "Music",
@@ -1971,7 +2063,8 @@
         "US Charts",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17290"
     },
     {
       "category": "Music",
@@ -1992,7 +2085,8 @@
         "Live releases",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17291"
     },
     {
       "category": "Music",
@@ -2013,7 +2107,8 @@
         "Albums",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17292"
     },
     {
       "category": "Music",
@@ -2034,7 +2129,8 @@
         "Production",
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17293"
     },
     {
       "category": "Music",
@@ -2055,7 +2151,8 @@
         "Certifications",
         "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17294"
     },
     {
       "category": "Music",
@@ -2076,7 +2173,8 @@
         "Certifications",
         "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17295"
     },
     {
       "category": "Music",
@@ -2097,7 +2195,8 @@
         "Collaborations",
         "Source: https://www.allmusic.com/album/future-hearts-mw0002809711"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17296"
     },
     {
       "category": "Music",
@@ -2118,7 +2217,8 @@
         "Collaborations",
         "Source: https://www.allmusic.com/album/future-hearts-mw0002809711"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17297"
     },
     {
       "category": "Music",
@@ -2139,7 +2239,8 @@
         "Missing words: titles",
         "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17298"
     },
     {
       "category": "Music",
@@ -2160,7 +2261,8 @@
         "Collaborations",
         "Source: https://www.mlb.com/news/mlbfancavecom-concert-series-all-time-low/c-38408570"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17299"
     },
     {
       "category": "Music",
@@ -2181,7 +2283,8 @@
         "Collaborations",
         "Source: https://www.mlb.com/news/mlbfancavecom-concert-series-all-time-low/c-38408570"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17300"
     },
     {
       "category": "Music",
@@ -2202,7 +2305,8 @@
         "Re-recordings",
         "Source: https://www.altpress.com/all-time-low-nothing-personal-interview-alex-gaskarth/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17301"
     },
     {
       "category": "Music",
@@ -2223,7 +2327,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/albums/all-time-low-straight-to-dvd-2-past-present-future/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17302"
     },
     {
       "category": "Music",
@@ -2244,7 +2349,8 @@
         "Tours",
         "Source: https://www.nme.com/news/music/all-time-low-announce-new-album-everyones-talking-with-details-of-2026-uk-and-european-arena-tour-3878254"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17303"
     },
     {
       "category": "Music",
@@ -2265,7 +2371,8 @@
         "Tours",
         "Source: https://www.theo2.co.uk/events/detail/all-time-low-2026"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17304"
     },
     {
       "category": "Music",
@@ -2286,7 +2393,8 @@
         "Albums",
         "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17305"
     },
     {
       "category": "Music",
@@ -2307,7 +2415,8 @@
         "Missing words: titles",
         "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17306"
     },
     {
       "category": "Music",
@@ -2328,7 +2437,8 @@
         "Album editions",
         "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17307"
     },
     {
       "category": "Music",
@@ -2349,7 +2459,8 @@
         "Covers",
         "Source: https://secondhandsongs.com/artist/31136/all"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17308"
     },
     {
       "category": "Music",
@@ -2370,7 +2481,8 @@
         "Covers",
         "Source: https://secondhandsongs.com/artist/31136/all"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17309"
     },
     {
       "category": "Music",
@@ -2391,7 +2503,8 @@
         "Covers",
         "Source: https://secondhandsongs.com/artist/31136/all"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17310"
     },
     {
       "category": "Music",
@@ -2412,7 +2525,8 @@
         "Covers",
         "Source: https://en.wikipedia.org/wiki/All_Time_Low_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17311"
     },
     {
       "category": "Music",
@@ -2433,7 +2547,8 @@
         "christmas",
         "Source: https://en.wikipedia.org/wiki/All_Time_Low_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17312"
     },
     {
       "category": "Music",
@@ -2454,7 +2569,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/all-time-lows-top-10-biggest-songs-on-the-official-chart__29954/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17313"
     },
     {
       "category": "Music",
@@ -2475,7 +2591,8 @@
         "US Charts",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17314"
     },
     {
       "category": "Music",
@@ -2496,7 +2613,8 @@
         "US Charts",
         "Source: https://www.chartvault.fm/artist/6437/all-time-low"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17315"
     },
     {
       "category": "Music",
@@ -2517,7 +2635,8 @@
         "US Charts",
         "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17316"
     },
     {
       "category": "Music",
@@ -2538,7 +2657,8 @@
         "History",
         "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17317"
     },
     {
       "category": "Music",
@@ -2560,7 +2680,8 @@
         "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/",
         "Source: https://www.youtube.com/watch?v=iORUCwmLyPk"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17318"
     },
     {
       "category": "Music",
@@ -2581,7 +2702,8 @@
         "B-sides",
         "Source: https://www.kerrang.com/all-time-low-announce-straight-to-dvd-ii-past-present-and-future-hearts"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17319"
     },
     {
       "category": "Music",
@@ -2602,7 +2724,8 @@
         "B-sides",
         "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-songs-from-a-to-z/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17320"
     },
     {
       "category": "Music",
@@ -2623,7 +2746,8 @@
         "birthday",
         "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17321"
     }
   ],
   "checks": {
@@ -2716,16 +2840,172 @@
         "music-audit-index",
         "neon-transfer-optimisation"
       ],
-      "status": "No quiz_pack816.js on any of the three branch trees at time of check. IDs not allocated."
+      "status": "Allocated following snapshot, newer connected pack and held-file ID checks.",
+      "ids": "music_17198–music_17321",
+      "snapshotMaxMusicID": 14453,
+      "highestHeldMusicID": 17197
     },
     "targetedReview": {
       "date": "2026-11-30",
       "notes": "Corrected two questions describing the announced 2027 anniversary concert as a series/plural. Added official Alternative Press award results to three existing questions. Official Charts, artist biography and 2026 tour sources checked. Bank ZIP not accessible in current runtime or located in Library search; full duplicate screening not yet claimed."
+    },
+    "duplicateReview": {
+      "date": "2026-11-30",
+      "snapshot": "Prior turn reports 81,965 questions in 804 packs with no normalised wording matches; 804 pack files and maximum music ID 14453 independently confirmed from ZIP this turn.",
+      "newerConnectedPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "newerConnectedQuestions": 736,
+      "heldNumberedPacks": [
+        800,
+        810,
+        812,
+        814,
+        833,
+        835,
+        837,
+        839
+      ],
+      "heldNumberedQuestions": 1243,
+      "otherAuditFilesChecked": 25,
+      "normalisedWordingMatches": 0,
+      "internal": "124 unique normalised prompts and IDs; four distinct answers per question; correct answer present; artist tag present.",
+      "limitations": "Normalised exact wording checks do not establish absence of every semantic duplicate; remaining factual verification and pictures still outstanding."
     }
   },
   "outstanding": [
-    "Complete full discography including ten studio albums, EPs, singles, B-sides, track lists, collaborations, production, live releases and tours, missing title words, UK and US charts, awards and certifications, current 2026 coverage.",
-    "Check permitted lyrics and prepare pictures; no copyright-protected lyric questions.",
-    "Allocate pack and IDs after checking branches and bank snapshot. Do not connect until Neon available."
+    "Complete remaining targeted factual checks and confirm any unsupported answers; direct RIAA verification if accessible without disproportionate effort.",
+    "Prepare licensed photos and cover images where reuse permitted, test picture questions; no confirmed eligible missing lyrics.",
+    "Recheck concurrent additions and integration when Neon is available; do not connect to live bank now."
+  ],
+  "reservedIDs": [
+    "music_17198",
+    "music_17199",
+    "music_17200",
+    "music_17201",
+    "music_17202",
+    "music_17203",
+    "music_17204",
+    "music_17205",
+    "music_17206",
+    "music_17207",
+    "music_17208",
+    "music_17209",
+    "music_17210",
+    "music_17211",
+    "music_17212",
+    "music_17213",
+    "music_17214",
+    "music_17215",
+    "music_17216",
+    "music_17217",
+    "music_17218",
+    "music_17219",
+    "music_17220",
+    "music_17221",
+    "music_17222",
+    "music_17223",
+    "music_17224",
+    "music_17225",
+    "music_17226",
+    "music_17227",
+    "music_17228",
+    "music_17229",
+    "music_17230",
+    "music_17231",
+    "music_17232",
+    "music_17233",
+    "music_17234",
+    "music_17235",
+    "music_17236",
+    "music_17237",
+    "music_17238",
+    "music_17239",
+    "music_17240",
+    "music_17241",
+    "music_17242",
+    "music_17243",
+    "music_17244",
+    "music_17245",
+    "music_17246",
+    "music_17247",
+    "music_17248",
+    "music_17249",
+    "music_17250",
+    "music_17251",
+    "music_17252",
+    "music_17253",
+    "music_17254",
+    "music_17255",
+    "music_17256",
+    "music_17257",
+    "music_17258",
+    "music_17259",
+    "music_17260",
+    "music_17261",
+    "music_17262",
+    "music_17263",
+    "music_17264",
+    "music_17265",
+    "music_17266",
+    "music_17267",
+    "music_17268",
+    "music_17269",
+    "music_17270",
+    "music_17271",
+    "music_17272",
+    "music_17273",
+    "music_17274",
+    "music_17275",
+    "music_17276",
+    "music_17277",
+    "music_17278",
+    "music_17279",
+    "music_17280",
+    "music_17281",
+    "music_17282",
+    "music_17283",
+    "music_17284",
+    "music_17285",
+    "music_17286",
+    "music_17287",
+    "music_17288",
+    "music_17289",
+    "music_17290",
+    "music_17291",
+    "music_17292",
+    "music_17293",
+    "music_17294",
+    "music_17295",
+    "music_17296",
+    "music_17297",
+    "music_17298",
+    "music_17299",
+    "music_17300",
+    "music_17301",
+    "music_17302",
+    "music_17303",
+    "music_17304",
+    "music_17305",
+    "music_17306",
+    "music_17307",
+    "music_17308",
+    "music_17309",
+    "music_17310",
+    "music_17311",
+    "music_17312",
+    "music_17313",
+    "music_17314",
+    "music_17315",
+    "music_17316",
+    "music_17317",
+    "music_17318",
+    "music_17319",
+    "music_17320",
+    "music_17321"
   ]
 }
