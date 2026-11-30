@@ -1,7 +1,7 @@
 {
   "artist": "Aly & AJ",
   "proposedPack": null,
-  "status": "STAGING — 80 written questions; unallocated IDs; no live connection",
+  "status": "STAGING — 100 written questions; unallocated IDs; no live connection",
   "originalPacks": [],
   "questions": [
     {
@@ -1701,6 +1701,426 @@
         "Source: https://musicbrainz.org/release/f408365d-4799-4cc5-b8bc-cea7e1f166e0"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track opens Aly & AJ's 2021 album A Touch of the Beat?",
+      "answers": [
+        "Slow Dancing",
+        "Hold Out",
+        "Pretty Places",
+        "Lost Cause"
+      ],
+      "correctAnswer": "Pretty Places",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track closes the standard twelve-track version of A Touch of the Beat?",
+      "answers": [
+        "Paradise",
+        "Hold Out",
+        "Pretty Places",
+        "Stomach"
+      ],
+      "correctAnswer": "Hold Out",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title from A Touch of the Beat: Symptom of Your ...",
+      "answers": [
+        "Touch",
+        "Love",
+        "Heart",
+        "Voice"
+      ],
+      "correctAnswer": "Touch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title: Personal ...",
+      "answers": [
+        "Letters",
+        "Memories",
+        "Secrets",
+        "Cathedrals"
+      ],
+      "correctAnswer": "Cathedrals",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which organ supplies the title of the tenth track on A Touch of the Beat?",
+      "answers": [
+        "Liver",
+        "Lung",
+        "Stomach",
+        "Heart"
+      ],
+      "correctAnswer": "Stomach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ album contains Lost Cause and Break Yourself?",
+      "answers": [
+        "Insomniatic",
+        "A Touch of the Beat",
+        "With Love From",
+        "Silver Deliverer"
+      ],
+      "correctAnswer": "A Touch of the Beat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ album contains Love You This Way and Tear the Night Up?",
+      "answers": [
+        "With Love From",
+        "Silver Deliverer",
+        "Into the Rush",
+        "Insomniatic"
+      ],
+      "correctAnswer": "With Love From",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the title of the Aly & AJ track: Way of Nature Way of ...",
+      "answers": [
+        "Life",
+        "Love",
+        "Light",
+        "Grace"
+      ],
+      "correctAnswer": "Grace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title: Talking in My ...",
+      "answers": [
+        "Room",
+        "Head",
+        "Sleep",
+        "Dreams"
+      ],
+      "correctAnswer": "Sleep",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track immediately precedes the closing song on Aly & AJ's With Love From?",
+      "answers": [
+        "Sunchoke",
+        "Baby Lay Your Head Down",
+        "After Hours",
+        "Blue Dress"
+      ],
+      "correctAnswer": "Baby Lay Your Head Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is the name of the three-LP live collection featuring Aly & AJ's performance of Silver Deliverer?",
+      "answers": [
+        "Live Silver",
+        "Silver Sessions",
+        "Silver on Stage",
+        "Live Gold"
+      ],
+      "correctAnswer": "Live Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Live albums",
+        "Source: https://shop.alyandaj.com/products/live-silver-3lp-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which singer is featured on both Lasso and Blue Dress on Aly & AJ's Live Silver?",
+      "answers": [
+        "Brandi Carlile",
+        "Jenny Lewis",
+        "Margo Price",
+        "Amanda Shires"
+      ],
+      "correctAnswer": "Amanda Shires",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Collaborations",
+        "Source: https://shop.alyandaj.com/products/live-silver-3lp-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which 2006 Aly & AJ single appears on side D of the three-LP Live Silver release?",
+      "answers": [
+        "Like Whoa",
+        "Potential Breakup Song",
+        "Chemicals React",
+        "Rush"
+      ],
+      "correctAnswer": "Chemicals React",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Live albums",
+        "Source: https://shop.alyandaj.com/products/live-silver-3lp-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which song closes Aly & AJ's Live Silver triple-LP?",
+      "answers": [
+        "Take Your Time",
+        "Potential Breakup Song",
+        "Dandelions",
+        "Pretty Places"
+      ],
+      "correctAnswer": "Potential Breakup Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Live albums",
+        "Source: https://shop.alyandaj.com/products/live-silver-3lp-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which production partnership worked on Aly & AJ's Acoustic Hearts of Winter?",
+      "answers": [
+        "Antonina Armato and Tim James",
+        "Yves Rothman and Jonathan Rado",
+        "Stock Aitken Waterman",
+        "Jimmy Jam and Terry Lewis"
+      ],
+      "correctAnswer": "Antonina Armato and Tim James",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Production",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Who played bass on Aly & AJ's Acoustic Hearts of Winter?",
+      "answers": [
+        "John Deacon",
+        "Guy Pratt",
+        "Pino Palladino",
+        "Sean Hurley"
+      ],
+      "correctAnswer": "Sean Hurley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Who is credited with drums on Acoustic Hearts of Winter by Aly & AJ?",
+      "answers": [
+        "Steve Gadd",
+        "Josh Freese",
+        "Dorian Crozier",
+        "Dave Grohl"
+      ],
+      "correctAnswer": "Dorian Crozier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which cellist played on Aly & AJ's Acoustic Hearts of Winter?",
+      "answers": [
+        "Julian Lloyd Webber",
+        "Cameron Stone",
+        "Yo-Yo Ma",
+        "David Darling"
+      ],
+      "correctAnswer": "Cameron Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which 2005 Disney film features Aly & AJ's recording of No One?",
+      "answers": [
+        "Ice Princess",
+        "Herbie: Fully Loaded",
+        "Sky High",
+        "The Pacifier"
+      ],
+      "correctAnswer": "Ice Princess",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Soundtracks",
+        "Source: https://www.allmusic.com/album/release/into-the-rush-deluxe-edition-mr0001119748"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which 2005 film features Aly & AJ's cover of Walking on Sunshine?",
+      "answers": [
+        "Ice Princess",
+        "Sky High",
+        "The Pacifier",
+        "Herbie: Fully Loaded"
+      ],
+      "correctAnswer": "Herbie: Fully Loaded",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Soundtracks",
+        "Source: https://www.allmusic.com/album/release/into-the-rush-deluxe-edition-mr0001119748"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1731,6 +2151,11 @@
       "date": "2026-11-30",
       "added": 21,
       "notes": "Official EP store track lists, Bandcamp album credits, AllMusic biography, MusicBrainz deluxe release credits, and Insomniatic release history checked. Direct RIAA verification still outstanding. Internal normalised prompt and option checks passed; bank-wide comparison pending."
+    },
+    "modernAlbumPass": {
+      "date": "2026-11-30",
+      "added": 20,
+      "notes": "Verified track titles, sequencing, credits and live album features directly against official artist store, Bandcamp, and AllMusic. Exact internal prompt and option checks passed; external bank comparison pending."
     }
   },
   "outstanding": [
