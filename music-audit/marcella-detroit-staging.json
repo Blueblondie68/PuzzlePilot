@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 152 written candidates including two public-domain lyrics, one licensed photo candidate; no live integration",
+  "status": "HELD — 160 written candidates, two public-domain lyrics, licensed photo source; not connected",
   "questions": [
     {
       "category": "Music",
@@ -73,7 +73,8 @@
         "Marcy Levy",
         "Career history",
         "Source: https://www.lanceastonmusicpublishing.com/bio",
-        "Source: https://whereseric.com/eric-clapton-news/303-marcy-levy-wheres-eric-interview/"
+        "Source: https://whereseric.com/eric-clapton-news/303-marcy-levy-wheres-eric-interview/",
+        "Source: https://whereseric.com/eric-clapton-news/303-marcella-detroit-uk-dates-support-vehicle/"
       ],
       "dailyEligible": true
     },
@@ -395,7 +396,8 @@
         "Marcy Levy",
         "1994",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/",
+        "Source: https://www.officialcharts.com/albums/marcella-detroit-jewel/"
       ],
       "dailyEligible": true
     },
@@ -418,7 +420,8 @@
         "Marcy Levy",
         "1994",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/",
+        "Source: https://www.officialcharts.com/albums/marcella-detroit-jewel/"
       ],
       "dailyEligible": true
     },
@@ -1237,7 +1240,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Approximately how long did Marcella Detroit take to record her self-produced album The Vehicle, according to her publisher?",
+      "question": "According to Marcella Detroit's music publisher, how many days did recording The Vehicle take?",
       "answers": [
         "14 months",
         "Six months",
@@ -2262,7 +2265,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Australian performer inspired Marcella Detroit's song Drag Queen after appearing in her dream?",
+      "question": "Which Australian performer inspired Marcella Detroit's song Drag Queen, as described in her Pennyblackmusic interview?",
       "answers": [
         "Dame Edna Everage",
         "Kylie Minogue",
@@ -2536,7 +2539,8 @@
         "2006",
         "Band members",
         "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit",
+        "Source: https://wikipedia.cvstech.com/content/wikipedia_en_all_maxi_2024-01/A/The_Upside_of_Being_Down"
       ],
       "dailyEligible": true
     },
@@ -2560,7 +2564,8 @@
         "2006",
         "Band members",
         "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit",
+        "Source: https://wikipedia.cvstech.com/content/wikipedia_en_all_maxi_2024-01/A/The_Upside_of_Being_Down"
       ],
       "dailyEligible": true
     },
@@ -2584,14 +2589,15 @@
         "2006",
         "Band members",
         "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit",
+        "Source: https://wikipedia.cvstech.com/content/wikipedia_en_all_maxi_2024-01/A/The_Upside_of_Being_Down"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which musician played bass in the Marcy Levy Band?",
+      "question": "Who is credited with bass on Happiness from the Marcy Levy Band's 2006 album?",
       "answers": [
         "Michael Fell",
         "Rick Reed",
@@ -2608,7 +2614,8 @@
         "2006",
         "Band members",
         "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit",
+        "Source: https://wikipedia.cvstech.com/content/wikipedia_en_all_maxi_2024-01/A/The_Upside_of_Being_Down"
       ],
       "dailyEligible": true
     },
@@ -2632,7 +2639,8 @@
         "2006",
         "Labels",
         "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
-        "Source: https://guitargirlmag.com/interviews/interview-with-marcella-detroit-four-decades-of-music-and-still-going-strong/"
+        "Source: https://guitargirlmag.com/interviews/interview-with-marcella-detroit-four-decades-of-music-and-still-going-strong/",
+        "Source: https://wikipedia.cvstech.com/content/wikipedia_en_all_maxi_2024-01/A/The_Upside_of_Being_Down"
       ],
       "dailyEligible": true
     },
@@ -3537,17 +3545,202 @@
         "Source: https://retropopmagazine.com/marcella-detroit-gold-solo-album-50-years-music/?noamp=available"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eagles guitarist played slide guitar on Love Side from Marcy Levy's debut album?",
+      "answers": [
+        "Don Felder",
+        "Joe Walsh",
+        "Bernie Leadon",
+        "Glenn Frey"
+      ],
+      "correctAnswer": "Don Felder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Session credits",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Who co-produced Marcy Levy's Marcella album with John Boylan and Frank Rand credited as producers?",
+      "answers": [
+        "Alan Pasqua",
+        "Mike Botts",
+        "Bob Glaub",
+        "Richard Feldman"
+      ],
+      "correctAnswer": "Richard Feldman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Production",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song on Feeler was issued as a single between I Hate You Now and Boy?",
+      "answers": [
+        "Gasoline",
+        "Flower",
+        "Somebody's Mother",
+        "Sunday"
+      ],
+      "correctAnswer": "Somebody's Mother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which recording was issued as a promotional single by Marcella Detroit in 2010?",
+      "answers": [
+        "Love, Faith and Hope",
+        "All Is Forgiven",
+        "Good Girl Down",
+        "Flower"
+      ],
+      "correctAnswer": "All Is Forgiven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2010",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which blues band featured Marcella Detroit on Fantasy and Paint You a Picture?",
+      "answers": [
+        "The Alex Dixon Band",
+        "The Derek Trucks Band",
+        "The Robert Cray Band",
+        "The Fabulous Thunderbirds"
+      ],
+      "correctAnswer": "The Alex Dixon Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2009",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song on Jewel features Jools Holland playing piano rather than Hammond organ?",
+      "answers": [
+        "James Brown",
+        "I Believe",
+        "Prima Donna",
+        "Detroit"
+      ],
+      "correctAnswer": "Detroit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician mixed Marcella Detroit's The Vehicle and is the brother of songwriter Lamont Dozier?",
+      "answers": [
+        "Richard Feldman",
+        "Larry Klein",
+        "Reggie Dozier",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "Reggie Dozier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Production",
+        "Source: https://whereseric.com/eric-clapton-news/303-marcella-detroit-uk-dates-support-vehicle/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Shakespears Sister song did Marcella Detroit rerecord for The Vehicle as a bonus track?",
+      "answers": [
+        "My 16th Apology",
+        "Stay",
+        "You're History",
+        "I Don't Care"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Rerecordings",
+        "Source: https://whereseric.com/eric-clapton-news/303-marcella-detroit-uk-dates-support-vehicle/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "152 distinct normalized stems; four distinct options with correct answer present. No permanent IDs.",
+    "internal": "160 distinct normalized stems; four distinct options, correct answer present; permanent IDs unassigned.",
     "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).; independently opened original label reissue listing, published personnel/track tables, specialist Clapton biography, Amazon Gold listing, festive track listing, Commons licence and BMI award records, contemporary BRIT report. Added nine catalogue/collaboration facts. Unresolved specific earlier claims flagged for verification hold.",
     "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
     "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks.",
-    "archive": "Independently reran all 804 pack modules from PuzzlePilot-master.zip in isolated Node VM: 81,965 questions; zero failures. Search of serialized questions for all three artist names, O Holy Night, Silent Night and relevant lyric phrases found five group-related records (Packs 86, 92, 159) and no solo or carol matches. Snapshot not current master; semantic comparison not complete.",
+    "archive": "30 November independent local Node VM execution of all 804 ZIP pack modules: 81,965 records, zero failures. Targeted scan of aliases, two carols and related titles found seven records: music_12380 (Slowhand artist), music_5296 (Vixen recording Love Made Me), music_13941 (Stay collaborator), music_6668–6670 and music_7283 (Shakespears Sister recordings). Distinct facts from new questions; no carol hits. Current master and staging-wide exact and semantic comparisons not yet complete.",
     "holdResolution": "Seven held questions confirmed directly in artist publisher, Bandcamp writer credit, session discography, physical CD catalogues and AFI soundtrack credits. Eighth rewritten as a title completion using the documented 2012 single; dedication not independently established.",
-    "finalPass": "Directly consulted Official Charts artist history, Feeler and Jewel track/personnel tables, Dancing Madly Sideways track list, published discography, Where's Eric career and holiday EP, interview with Marcella, publisher/agent bio, Little Black Book copyright registration, and RETROPOP Gold report. Added missing songwriting and collaboration facts; earlier claims not all individually reverified in this pass."
+    "finalPass": "Directly consulted Official Charts artist history, Feeler and Jewel track/personnel tables, Dancing Madly Sideways track list, published discography, Where's Eric career and holiday EP, interview with Marcella, publisher/agent bio, Little Black Book copyright registration, and RETROPOP Gold report. Added missing songwriting and collaboration facts; earlier claims not all individually reverified in this pass.",
+    "currentPass": "30 November: directly checked Sessiondays liner-note transcription, original album and single discographies, official UK chart album history, London Records reissue listing, physical single catalogue numbers, Amazon Gold track listing, Where's Eric Vehicle press release, band personnel transcription, Marcella interview, and Commons source/license. Clarified Rick Reed's track-specific credit. Publisher states 14 days for The Vehicle; Where's Eric states 16; question explicitly attributes publisher figure. Added eight previously uncovered facts."
   },
   "pictures": {
     "status": "CC BY 2.0 historical photo verified; candidate metadata staged only. Actual image file, asset preparation, album artwork permissions and game tests outstanding.",
@@ -3586,7 +3779,7 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "credit": "Matt Gibbons, 15 August 1975, via Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); unmodified original.",
-        "assetStatus": "Original image URL opened successfully, source description confirms tour and date, licence section and Flickr review confirm CC BY 2.0. URL staged; asset ingestion/gameplay remains pending.",
+        "assetStatus": "30 November original image independently opened through Commons original-file link; 1000 x 1372 JPEG, 484 KB. Source description confirms tour and date; CC BY 2.0 verified in licensing section. Image reference ready for schema preparation; actual repo asset and game testing pending.",
         "tags": [
           "Music",
           "Marcella Detroit",
@@ -3600,14 +3793,14 @@
     ]
   },
   "outstanding": [
-    "Check remaining individual claims against primary credits where available; no outstanding specific verification holds from previous pass, but written audit not certified comprehensively complete.",
-    "Current-bank and other staged packs semantic duplicate and permanent-ID validation before integration; archive scan complete.",
-    "Licensed photo asset/game schema and test, album art permissions and masking; do not connect to live bank until Neon available."
+    "Complete remaining individual source verification (not every candidate has been independently checked).",
+    "Compare against current bank and all other held packs before assigning IDs; ZIP targeted scan complete.",
+    "Prepare picture in actual game schema, confirm album art permissions and mask permitted artwork; no live integration until Neon available."
   ],
   "verificationHold": [],
   "handover": {
-    "next": "Do not restart the artist or repeat broad research. Resolve only documented outstanding checks and picture work, then integrate when Neon available. No new artist tonight.",
-    "spreadsheet": "804 — white until comprehensive completion",
+    "next": "Continue specific outstanding checks and actual picture preparation; do not restart broad audit.",
+    "spreadsheet": "804 — white until completed",
     "liveBank": "untouched"
   }
 }
