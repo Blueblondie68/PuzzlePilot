@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 78 written drafts; no IDs or live connection",
+  "status": "HELD — 87 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -1657,6 +1657,195 @@
         "Source: https://www.itv.com/news/calendar/story/2012-11-02/alt-j-win-mercury-music-prize/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What certification did Music Canada award An Awesome Wave in November 2013?",
+      "answers": [
+        "Platinum",
+        "Diamond",
+        "Gold",
+        "Silver"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=An+Awesome+Wave+Alt-J"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album received a Canadian gold award in January 2015?",
+      "answers": [
+        "Reduxer",
+        "This Is All Yours",
+        "Relaxer",
+        "The Dream"
+      ],
+      "correctAnswer": "This Is All Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=This+Is+All+Yours+Alt-J"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "For which 2017 film soundtrack did alt-J record Hares on the Mountain?",
+      "answers": [
+        "Bright",
+        "Baby Driver",
+        "Logan",
+        "The Shape of Water"
+      ],
+      "correctAnswer": "Bright",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://www.qobuz.com/us-en/album/bright-the-album-various-artists/0075679886491"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song features on the soundtrack of Silver Linings Playbook?",
+      "answers": [
+        "Taro",
+        "Matilda",
+        "Bloodflood",
+        "Buffalo"
+      ],
+      "correctAnswer": "Buffalo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://music.apple.com/us/album/silver-linings-playbook-original-motion-picture-soundtrack/572049729"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which folk group collaborated with alt-J on Buffalo?",
+      "answers": [
+        "First Aid Kit",
+        "Fleet Foxes",
+        "Mountain Man",
+        "The Staves"
+      ],
+      "correctAnswer": "Mountain Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://catalog.afi.com/Film/69093-SILVER-LININGSPLAYBOOK"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song was included in the FIFA 18 video game soundtrack?",
+      "answers": [
+        "Last Year",
+        "Deadcrush",
+        "Pleader",
+        "Adeline"
+      ],
+      "correctAnswer": "Deadcrush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Video games",
+        "Source: https://www.nme.com/news/music/fifa-18-soundtrack-2140556"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Complete the title of the 2026 JJerome87 single featuring alt-J: Brush Me Like a _____.",
+      "answers": [
+        "Horse",
+        "Cat",
+        "Lion",
+        "Bear"
+      ],
+      "correctAnswer": "Horse",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Missing words: titles",
+        "Source: https://music.apple.com/us/song/1870856809"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which 2026 JJerome87 single featuring alt-J has a title associated with athletics?",
+      "answers": [
+        "Hard Drive Gold",
+        "Left Hand Free",
+        "Every Other Freckle",
+        "Track and Field"
+      ],
+      "correctAnswer": "Track and Field",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://music.apple.com/us/artist/alt-j/494311026"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Who produced Joe Newman's 2026 solo album The Canyon?",
+      "answers": [
+        "Paul Epworth",
+        "James Ford",
+        "Carlos de la Garza",
+        "Charlie Andrew"
+      ],
+      "correctAnswer": "Carlos de la Garza",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Production",
+        "Source: https://www.qobuz.com/no-en/album/the-canyon-jjerome87-feat-alt-j/znovp5fwk0hj4"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1724,6 +1913,22 @@
         "https://www.itv.com/news/calendar/story/2012-11-02/alt-j-win-mercury-music-prize/"
       ],
       "notes": "Official Charts main singles and albums entries inspected; Grammy official result, BRIT 2015 nominations, contemporary Ivors, AIM and NME results corroborate additions. ZIP bank.json contains 81,965 questions; search for rising sun and house in new orleans yielded only music_0373, existing Animals performer question. Traditional lyric retained; full normalised bank comparison not yet done."
+    },
+    "certificationSoundtrackPass": {
+      "date": "2026-11-30",
+      "added": 9,
+      "sources": [
+        "https://musiccanada.com/gold-platinum/?_gp_search=An+Awesome+Wave+Alt-J",
+        "https://musiccanada.com/gold-platinum/?_gp_search=This+Is+All+Yours+Alt-J",
+        "https://www.qobuz.com/us-en/album/bright-the-album-various-artists/0075679886491",
+        "https://music.apple.com/us/album/silver-linings-playbook-original-motion-picture-soundtrack/572049729",
+        "https://catalog.afi.com/Film/69093-SILVER-LININGSPLAYBOOK",
+        "https://www.nme.com/news/music/fifa-18-soundtrack-2140556",
+        "https://music.apple.com/us/song/1870856809",
+        "https://music.apple.com/us/artist/alt-j/494311026",
+        "https://www.qobuz.com/no-en/album/the-canyon-jjerome87-feat-alt-j/znovp5fwk0hj4"
+      ],
+      "notes": "Music Canada direct certification entries verified, soundtrack release credits and contemporary game coverage checked, and 2026 solo release credit verified. Internal normalised wording and answer checks passed. Bank-wide checks and direct BPI/RIAA certification levels remain outstanding. Hares on the Mountain traditional origin identified; no new lyric prompt pending historical text and overlap verification."
     }
   },
   "outstanding": [
