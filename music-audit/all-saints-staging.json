@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 168 written questions with reserved IDs; factual/catalogue review and pictures open; no live connection",
+  "status": "HELD — 173 written questions with reserved IDs; factual/catalogue review and pictures open; no live connection",
   "originalPacks": [
     21,
     82
@@ -3740,6 +3740,116 @@
       ],
       "dailyEligible": true,
       "id": "music_17159"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did All Saints' Never Ever spend at No. 1 on the Australian singles chart?",
+      "answers": [
+        "Seven",
+        "Four",
+        "Five",
+        "Nine"
+      ],
+      "correctAnswer": "Seven",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Australian Charts",
+        "Source: https://www.aria.com.au/charts/news/all-the-aria-singles-chart-1s"
+      ],
+      "dailyEligible": true,
+      "id": "music_17160"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single finished fifth on Australia's 1998 year-end singles chart?",
+      "answers": [
+        "I Know Where It's At",
+        "Never Ever",
+        "Bootie Call",
+        "War of Nerves"
+      ],
+      "correctAnswer": "Never Ever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Australian Charts",
+        "Source: https://www.aria.com.au/charts/1998/singles-chart"
+      ],
+      "dailyEligible": true,
+      "id": "music_17161"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What Australian certification was listed for All Saints' Never Ever on the 1998 ARIA year-end chart?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "2x Platinum",
+        "3x Platinum"
+      ],
+      "correctAnswer": "2x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Australian Charts",
+        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
+      ],
+      "dailyEligible": true,
+      "id": "music_17162"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What Australian certification was listed for All Saints' debut album on the 1998 ARIA year-end chart?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "3x Platinum",
+        "2x Platinum"
+      ],
+      "correctAnswer": "2x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Australian Charts",
+        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Albums%20Chart%20-%201998.pdf?seq=43"
+      ],
+      "dailyEligible": true,
+      "id": "music_17163"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints double A-side was listed as Gold on Australia's 1998 year-end singles chart?",
+      "answers": [
+        "Under the Bridge / Lady Marmalade",
+        "Never Ever / I Remember",
+        "Pure Shores / Black Coffee",
+        "Bootie Call / War of Nerves"
+      ],
+      "correctAnswer": "Under the Bridge / Lady Marmalade",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Australian Charts",
+        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
+      ],
+      "dailyEligible": true,
+      "id": "music_17164"
     }
   ],
   "checks": {
@@ -4031,8 +4141,8 @@
     },
     "heldPackFile": {
       "path": "quiz_pack814.js",
-      "count": 168,
-      "commit": "7e8a8374e0cd1fd7365d3937c78d8c83f27876de"
+      "count": 173,
+      "commit": "9989380dc8e453ecd5eac4db46be1a97744ab1a3"
     },
     "ariaArchivePass": {
       "date": "2026-11-30",
@@ -4079,7 +4189,7 @@
     },
     "ariaDraftPass": {
       "date": "2026-11-30",
-      "status": "Five drafts checked against loaded 81,965-question ZIP (zero exact normalised matches), 168 retained questions, five newer master packs, thirteen held packs and all 24 other artist JSON staging files. No exact matches. IDs still pending global allocation check.",
+      "status": "Integrated into held pack only; five additions passed 81,965-question ZIP exact-wording check (fresh Node load), newer connected and held packs and 24 other staging files. IDs 17160–17164 allocated; format, answer uniqueness and internal exact wording passed. All current quiz-pack blobs on neon-transfer-optimisation match master.",
       "passed": [
         {
           "path": "quiz_pack823.js",
@@ -4560,113 +4670,11 @@
     "music_17156",
     "music_17157",
     "music_17158",
-    "music_17159"
-  ],
-  "pendingAriaQuestions": [
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "How many weeks did All Saints' Never Ever spend at No. 1 on the Australian singles chart?",
-      "answers": [
-        "Seven",
-        "Four",
-        "Five",
-        "Nine"
-      ],
-      "correctAnswer": "Seven",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Australian Charts",
-        "Source: https://www.aria.com.au/charts/news/all-the-aria-singles-chart-1s"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "Which All Saints single finished fifth on Australia's 1998 year-end singles chart?",
-      "answers": [
-        "I Know Where It's At",
-        "Never Ever",
-        "Bootie Call",
-        "War of Nerves"
-      ],
-      "correctAnswer": "Never Ever",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Australian Charts",
-        "Source: https://www.aria.com.au/charts/1998/singles-chart"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "What Australian certification was listed for All Saints' Never Ever on the 1998 ARIA year-end chart?",
-      "answers": [
-        "Gold",
-        "Platinum",
-        "2x Platinum",
-        "3x Platinum"
-      ],
-      "correctAnswer": "2x Platinum",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Australian Charts",
-        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "What Australian certification was listed for All Saints' debut album on the 1998 ARIA year-end chart?",
-      "answers": [
-        "Gold",
-        "Platinum",
-        "3x Platinum",
-        "2x Platinum"
-      ],
-      "correctAnswer": "2x Platinum",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Australian Charts",
-        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Albums%20Chart%20-%201998.pdf?seq=43"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "Which All Saints double A-side was listed as Gold on Australia's 1998 year-end singles chart?",
-      "answers": [
-        "Under the Bridge / Lady Marmalade",
-        "Never Ever / I Remember",
-        "Pure Shores / Black Coffee",
-        "Bootie Call / War of Nerves"
-      ],
-      "correctAnswer": "Under the Bridge / Lady Marmalade",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Australian Charts",
-        "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
-      ],
-      "dailyEligible": true
-    }
+    "music_17159",
+    "music_17160",
+    "music_17161",
+    "music_17162",
+    "music_17163",
+    "music_17164"
   ]
 }
