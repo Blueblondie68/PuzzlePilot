@@ -4627,6 +4627,16 @@
         "internalFormat": "passed",
         "scope": "Existing reviewed pack files and staging files only; revalidate before live integration."
       }
+    },
+    "secondAlbumCredits": {
+      "date": "2026-11-30",
+      "status": "Five distinct facts checked directly against Warner-supplied Qobuz 25th anniversary track credits; Zender's Jamiroquai membership corroborated by Guitar World interview. Exact normalised stems checked against Node-loaded 81,965-question ZIP and 183 held questions; zero matches. Remaining newer/held packs and artist staging comparisons and ID allocation pending.",
+      "sources": [
+        "https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb",
+        "https://www.qobuz.com/us-en/album/saints-sinners-all-saints/0685738529865",
+        "https://musicbrainz.org/release/117c1d2f-95ba-4104-b0ab-e5ec8e40523b",
+        "https://www.guitarworld.com/artists/bassists/when-stuart-zender-met-stevie-wonder"
+      ]
     }
   },
   "outstanding": [
@@ -5045,5 +5055,113 @@
     "music_17172",
     "music_17173",
     "music_17174"
+  ],
+  "pendingSecondAlbumQuestions": [
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which former Jamiroquai bassist is credited as a producer and co-writer of All Saints' I Feel You?",
+      "answers": [
+        "Paul Turner",
+        "Nick Fyffe",
+        "Stuart Zender",
+        "Stuart Clayton"
+      ],
+      "correctAnswer": "Stuart Zender",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb",
+        "Source: https://www.guitarworld.com/artists/bassists/when-stuart-zender-met-stevie-wonder"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints member co-wrote Ha Ha with Jonny Douglas?",
+      "answers": [
+        "Shaznay Lewis",
+        "Natalie Appleton",
+        "Nicole Appleton",
+        "Melanie Blatt"
+      ],
+      "correctAnswer": "Melanie Blatt",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who played guitar on Love Is Love from All Saints' Saints & Sinners?",
+      "answers": [
+        "Alan Ross",
+        "Ben Cullum",
+        "Andrew Smith",
+        "John Benson"
+      ],
+      "correctAnswer": "Alan Ross",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer is credited on both Distance and the title track of Saints & Sinners?",
+      "answers": [
+        "William Orbit",
+        "Karl Gordon",
+        "Greg Kurstin",
+        "Cameron McVey"
+      ],
+      "correctAnswer": "Karl Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which three songwriters are credited on All Saints' Black Coffee?",
+      "answers": [
+        "Shaznay Lewis, William Orbit and Karl Gordon",
+        "Melanie Blatt, Jonny Douglas and Stuart Zender",
+        "Tom Nichols, Alexander von Soos and Kirsty Elizabeth",
+        "Cameron McVey, Magnus Fiennes and Paul Simm"
+      ],
+      "correctAnswer": "Tom Nichols, Alexander von Soos and Kirsty Elizabeth",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production credits",
+        "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+      ],
+      "dailyEligible": true
+    }
   ]
 }
