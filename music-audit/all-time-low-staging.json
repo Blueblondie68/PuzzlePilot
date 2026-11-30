@@ -496,7 +496,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "UK Charts",
-        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/",
+        "Source: https://www.officialcharts.com/songs/all-time-low-lost-in-stereo/"
       ],
       "dailyEligible": true,
       "id": "music_17219"
@@ -1640,7 +1641,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/"
+        "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/",
+        "Source: https://www.kerrang.com/kerrang-awards-2016-the-winners"
       ],
       "dailyEligible": true,
       "id": "music_17271"
@@ -1662,7 +1664,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
+        "Source: https://www.musicweek.com/news/read/alice-cooper-marilyn-manson-among-winners-at-relentless-kerrang-awards-2015/062042"
       ],
       "dailyEligible": true,
       "id": "music_17272"
@@ -1684,7 +1687,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
+        "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
       ],
       "dailyEligible": true,
       "id": "music_17273"
@@ -1775,7 +1779,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
+        "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/",
+        "Source: https://shop.altpress.com/blogs/news/and_the_nominees_for_the_2016_apmas_are"
       ],
       "dailyEligible": true,
       "id": "music_17277"
@@ -2501,7 +2506,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Covers",
-        "Source: https://secondhandsongs.com/artist/31136/all"
+        "Source: https://secondhandsongs.com/artist/31136/all",
+        "Source: https://hopelessrecords.bandcamp.com/track/true-colors-cyndi-lauper-cover"
       ],
       "dailyEligible": true,
       "id": "music_17310"
@@ -2744,7 +2750,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "birthday",
-        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/",
+        "Source: https://www.officialcharts.com/songs/all-time-low-birthday/"
       ],
       "dailyEligible": true,
       "id": "music_17321"
@@ -2875,6 +2882,20 @@
       "normalisedWordingMatches": 0,
       "internal": "124 unique normalised prompts and IDs; four distinct answers per question; correct answer present; artist tag present.",
       "limitations": "Normalised exact wording checks do not establish absence of every semantic duplicate; remaining factual verification and pictures still outstanding."
+    },
+    "primarySourcePass": {
+      "date": "2026-11-30",
+      "sources": [
+        "https://www.kerrang.com/kerrang-awards-2016-the-winners",
+        "https://news.iheart.com/featured/iheartradio-music-awards/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/",
+        "https://shop.altpress.com/blogs/news/and_the_nominees_for_the_2016_apmas_are",
+        "https://www.officialcharts.com/songs/all-time-low-lost-in-stereo/",
+        "https://www.officialcharts.com/songs/all-time-low-birthday/",
+        "https://hopelessrecords.bandcamp.com/track/true-colors-cyndi-lauper-cover",
+        "https://www.musicweek.com/news/read/alice-cooper-marilyn-manson-among-winners-at-relentless-kerrang-awards-2015/062042",
+        "https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
+      ],
+      "notes": "Eight existing facts corroborated with award organiser, chart or label records and contemporary reporting; no prompts or IDs changed. Direct RIAA not retrieved."
     }
   },
   "outstanding": [
@@ -3007,5 +3028,60 @@
     "music_17319",
     "music_17320",
     "music_17321"
-  ]
+  ],
+  "pictures": {
+    "status": "Source candidate only; original binary and permissions provenance not independently confirmed; no picture IDs or tests.",
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:All_Time_Low.jpg",
+        "credit": "All Time Low (as listed on Commons)",
+        "license": "CC BY-SA 4.0 (as listed)",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": "2020 group photograph per source",
+        "status": "Verify original licensing provenance and retrieve image before use; use contextual question rather than identifying people from image."
+      }
+    ],
+    "covers": [
+      {
+        "title": "The Party Scene",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "So Wrong, It's Right",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Nothing Personal",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Dirty Work",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Don't Panic",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Future Hearts",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Last Young Renegade",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Wake Up, Sunshine",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Tell Me I'm Alive",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      },
+      {
+        "title": "Everyone's Talking!",
+        "status": "HOLD — artwork reuse permission, actual image and masking outstanding"
+      }
+    ]
+  }
 }
