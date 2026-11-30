@@ -4966,10 +4966,25 @@
           "matches": []
         }
       ]
+    },
+    "pictureReview": {
+      "date": "2026-11-30",
+      "newPhotoSources": [
+        "https://commons.wikimedia.org/wiki/File:Clare_Grogan_-_Altered_Images.jpg",
+        "https://commons.wikimedia.org/wiki/File:ClareGrogan2026Edited.jpg",
+        "https://commons.wikimedia.org/wiki/File:Clare_Grogan.jpg"
+      ],
+      "directImageInspection": true,
+      "localDownload": "2009 image download failed",
+      "notes": "Contextual artist-related questions; no face identification prompts. No new picture IDs reserved."
+    },
+    "certificationReview": {
+      "date": "2026-11-30",
+      "status": "Secondary evidence for silver certifications retained; indexed BPI individual entries not found. No claim of direct BPI verification."
     }
   },
   "pictures": {
-    "status": "One contextual picture question staged with verified CC BY 2.0 original remote image and attribution. Local download unsuccessful. Four album cover question drafts held pending permission and masking.",
+    "status": "Four contextual photograph drafts with verified source and reuse licence; actual binaries not transferred and in-app rendering untested. Four album cover drafts remain held pending rights and masking. No additional written questions counted.",
     "albumCovers": [
       {
         "title": "Happy Birthday",
@@ -5046,6 +5061,63 @@
         "dimensions": "3925 × 1979",
         "bytes": 1197852,
         "alternativeOriginalURL": "https://live.staticflickr.com/65535/48449348861_22e81e2b9c_o.jpg"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Clare_Grogan_-_Altered_Images.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/5/53/Clare_Grogan_-_Altered_Images.jpg",
+        "credit": "MouldyHants",
+        "license": "CC0 1.0",
+        "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "date": "2014-07-12",
+        "dimensions": "2960 × 3712",
+        "attribution": "MouldyHants / Wikimedia Commons, CC0 1.0",
+        "question": "This photograph documents Clare Grogan performing at an 80s rock event in July 2014. Which south-coast city hosted that event?",
+        "answers": [
+          "Southampton",
+          "Brighton",
+          "Portsmouth",
+          "Bournemouth"
+        ],
+        "correctAnswer": "Southampton",
+        "status": "Source file and image retrieved via web, licence and creator verified; local binary not transferred; held pending rendering and final bank checks."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:ClareGrogan2026Edited.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/78/ClareGrogan2026Edited.jpg",
+        "credit": "Joe Vitale 5",
+        "license": "CC0 1.0",
+        "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "date": "2026-09-15",
+        "dimensions": "2530 × 3163",
+        "attribution": "Joe Vitale 5 / Wikimedia Commons, CC0 1.0",
+        "question": "This 2026 Altered Images performance photograph shows Clare Grogan at Band on the Wall. In which city is that venue?",
+        "answers": [
+          "Birmingham",
+          "Liverpool",
+          "Manchester",
+          "Leeds"
+        ],
+        "correctAnswer": "Manchester",
+        "status": "Source file and image retrieved via web, licence and creator verified; local binary not transferred; held pending rendering and final bank checks."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Clare_Grogan.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Clare_Grogan.jpg",
+        "credit": "Paul Munkenbeck",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "date": "2009-08-08",
+        "dimensions": "433 × 504",
+        "attribution": "Paul Munkenbeck / Wikimedia Commons, CC BY 2.0; unmodified",
+        "question": "At which racecourse did Clare Grogan perform with Altered Images in August 2009, as documented in this photograph?",
+        "answers": [
+          "Aintree",
+          "Ascot",
+          "Newmarket",
+          "Epsom"
+        ],
+        "correctAnswer": "Ascot",
+        "status": "Source file and image retrieved via web, licence and creator verified; local binary not transferred; held pending rendering and final bank checks."
       }
     ]
   },
