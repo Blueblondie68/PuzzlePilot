@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 87 written drafts; no IDs or live connection",
+  "status": "HELD — 95 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -335,7 +335,7 @@
     {
       "category": "Music",
       "topic": "alt-J",
-      "question": "Which alt-J song shares a triangular seven-inch single with Fitzpleasure?",
+      "question": "Which alt-J song shares a triangular picture-disc single with Fitzpleasure?",
       "answers": [
         "Dissolve Me",
         "Matilda",
@@ -349,7 +349,7 @@
         "alt-J",
         "Artist: alt-J",
         "Singles",
-        "Source: https://www.banquetrecords.com/alt-j/an-awesome-wave/altjwave"
+        "Source: https://www.normanrecords.com/records/131521-altj-matilda-fitzpleasure"
       ],
       "dailyEligible": true
     },
@@ -1846,6 +1846,174 @@
         "Source: https://www.qobuz.com/no-en/album/the-canyon-jjerome87-feat-alt-j/znovp5fwk0hj4"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album received a US gold certification on 1 February 2016 when the RIAA introduced streaming into its album awards?",
+      "answers": [
+        "The Dream",
+        "An Awesome Wave",
+        "This Is All Yours",
+        "Relaxer"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: https://www.riaa.com/wp-content/uploads/2016/02/FINAL-News-Release-RIAA-DEBUTS-ALBUM-AWARD-WITH-STREAMS-lk-1-31-16-docx.pdf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which 2013 British film about young asylum seekers did alt-J compose music for?",
+      "answers": [
+        "Leave to Remain",
+        "Pride",
+        "The Selfish Giant",
+        "Philomena"
+      ],
+      "correctAnswer": "Leave to Remain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://www.screendaily.com/news/alt-j-to-score-leave-to-remain/5052199.article"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which director worked with alt-J on the music for Leave to Remain?",
+      "answers": [
+        "Ken Loach",
+        "Mike Leigh",
+        "Danny Boyle",
+        "Bruce Goodison"
+      ],
+      "correctAnswer": "Bruce Goodison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://carbonlogic.co.uk/project/leave-to-remain/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "In which city did alt-J record their 2013 iTunes Session?",
+      "answers": [
+        "New York",
+        "Sydney",
+        "Toronto",
+        "London"
+      ],
+      "correctAnswer": "Toronto",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Live releases",
+        "Source: https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which song by College featuring Electric Youth did alt-J cover on their 2013 iTunes Session?",
+      "answers": [
+        "Drive",
+        "A Real Hero",
+        "Nightcall",
+        "Under Your Spell"
+      ],
+      "correctAnswer": "A Real Hero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Covers",
+        "Source: https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Irish rock band originally recorded the version of Dancing in the Moonlight that alt-J covered for Spotify Singles in 2017?",
+      "answers": [
+        "Thin Lizzy",
+        "U2",
+        "The Cranberries",
+        "The Corrs"
+      ],
+      "correctAnswer": "Thin Lizzy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Covers",
+        "Source: https://www.lpm.org/music/2017-06-21/alt-j-dancing-in-the-moonlight-thin-lizzy-cover"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Beatles song did alt-J record for their Apple Music Home Session released in 2022?",
+      "answers": [
+        "Blackbird",
+        "Yesterday",
+        "Here Comes the Sun",
+        "Golden Slumbers"
+      ],
+      "correctAnswer": "Golden Slumbers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Covers",
+        "Source: https://music.apple.com/us/song/1614703235"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which British television channel used alt-J's music in its refreshed station idents in 2013?",
+      "answers": [
+        "ITV",
+        "Channel 4",
+        "BBC Two",
+        "BBC One"
+      ],
+      "correctAnswer": "BBC Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "TV",
+        "Source: https://www.nme.com/news/music/alt-j-60-1257458"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1929,6 +2097,21 @@
         "https://www.qobuz.com/no-en/album/the-canyon-jjerome87-feat-alt-j/znovp5fwk0hj4"
       ],
       "notes": "Music Canada direct certification entries verified, soundtrack release credits and contemporary game coverage checked, and 2026 solo release credit verified. Internal normalised wording and answer checks passed. Bank-wide checks and direct BPI/RIAA certification levels remain outstanding. Hares on the Mountain traditional origin identified; no new lyric prompt pending historical text and overlap verification."
+    },
+    "sessionPass": {
+      "date": "2026-11-30",
+      "added": 8,
+      "notes": "RIAA original announcement directly inspected; session releases and film/TV credits checked. Removed disputed disc diameter from Matilda/Fitzpleasure question. Direct BPI and full current US single certifications not established; no bank-wide validation claimed.",
+      "sources": [
+        "https://www.riaa.com/wp-content/uploads/2016/02/FINAL-News-Release-RIAA-DEBUTS-ALBUM-AWARD-WITH-STREAMS-lk-1-31-16-docx.pdf",
+        "https://www.screendaily.com/news/alt-j-to-score-leave-to-remain/5052199.article",
+        "https://carbonlogic.co.uk/project/leave-to-remain/",
+        "https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml",
+        "https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml",
+        "https://www.lpm.org/music/2017-06-21/alt-j-dancing-in-the-moonlight-thin-lizzy-cover",
+        "https://music.apple.com/us/song/1614703235",
+        "https://www.nme.com/news/music/alt-j-60-1257458"
+      ]
     }
   },
   "outstanding": [
