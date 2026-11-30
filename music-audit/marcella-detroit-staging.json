@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 104 written questions, one licensed photo candidate; not connected",
+  "status": "HELD — 117 written questions, two public-domain lyrics, one licensed photo candidate; not connected",
   "questions": [
     {
       "category": "Music",
@@ -562,7 +562,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Marcella Detroit album followed The Vehicle in her solo discography?",
+      "question": "Which Marcella Detroit album of original non-festive material followed The Vehicle?",
       "answers": [
         "Jewel",
         "Feeler",
@@ -578,7 +578,8 @@
         "Marcy Levy",
         "2015",
         "Albums",
-        "Source: https://www.allmusic.com/artist/marcella-detroit-mn0000675984"
+        "Source: https://www.allmusic.com/artist/marcella-detroit-mn0000675984",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
       ],
       "dailyEligible": true
     },
@@ -955,7 +956,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Who produced Marcella Detroit's Jewel album?",
+      "question": "Which producer worked with Marcella Detroit on Jewel?",
       "answers": [
         "Trevor Horn",
         "Stock Aitken Waterman",
@@ -971,7 +972,8 @@
         "Marcy Levy",
         "1994",
         "Production",
-        "Source: https://recordstore.co.uk/products/jewel-2cd"
+        "Source: https://recordstore.co.uk/products/jewel-2cd",
+        "Source: https://www.allmusic.com/album/jewel-mw0000624490/credits"
       ],
       "dailyEligible": true
     },
@@ -1835,7 +1837,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which jazz vocalist shared billing with Marcy Levy on the 1985 album Ballerina?",
+      "question": "Which jazz vocalist shared billing with Marcy Levy on the BBC Radioplay LP Ballerina?",
       "answers": [
         "Sarah Vaughan",
         "Dianne Reeves",
@@ -1849,9 +1851,9 @@
         "Marcella Detroit",
         "Artist: Marcella Detroit",
         "Marcy Levy",
-        "1985",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography",
+        "Source: https://6868.me.uk/view-list.php?version=BBC+Radioplay"
       ],
       "dailyEligible": true
     },
@@ -2271,7 +2273,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Gray Matterz song explores the effect of social media on younger people?",
+      "question": "Which Gray Matterz song explores the negative effects of internet culture?",
       "answers": [
         "Drag Queen",
         "Gold",
@@ -2287,6 +2289,7 @@
         "Marcy Levy",
         "2015",
         "Songwriting",
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909",
         "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
       ],
       "dailyEligible": true
@@ -2406,13 +2409,317 @@
         "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which city in Oklahoma did Marcy Levy move to after working with Bob Seger?",
+      "answers": [
+        "Tulsa",
+        "Oklahoma City",
+        "Norman",
+        "Stillwater"
+      ],
+      "correctAnswer": "Tulsa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which of these bands did Marcy Levy perform with before joining Bob Seger's band?",
+      "answers": [
+        "Heart",
+        "Fanny",
+        "The Runaways",
+        "Julia"
+      ],
+      "correctAnswer": "Julia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which female singer worked with Marcy Levy in Bob Seger's band before both worked with Eric Clapton?",
+      "answers": [
+        "Linda Ronstadt",
+        "Rita Coolidge",
+        "Shaun Murphy",
+        "Bonnie Raitt"
+      ],
+      "correctAnswer": "Shaun Murphy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton song co-written by Marcy Levy contains the word Innocent in its title?",
+      "answers": [
+        "Innocent Heart",
+        "Innocent Times",
+        "Innocent Days",
+        "Innocent Eyes"
+      ],
+      "correctAnswer": "Innocent Times",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Songwriting",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician played harmonica in the Marcy Levy Band?",
+      "answers": [
+        "Michael Fell",
+        "Rick Reed",
+        "Job Striles",
+        "Max Bangwell"
+      ],
+      "correctAnswer": "Michael Fell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician played guitar in the Marcy Levy Band?",
+      "answers": [
+        "Rick Reed",
+        "Michael Fell",
+        "Max Bangwell",
+        "Job Striles"
+      ],
+      "correctAnswer": "Job Striles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician was the drummer in the Marcy Levy Band?",
+      "answers": [
+        "Job Striles",
+        "Michael Fell",
+        "Max Bangwell",
+        "Rick Reed"
+      ],
+      "correctAnswer": "Max Bangwell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician played bass in the Marcy Levy Band?",
+      "answers": [
+        "Michael Fell",
+        "Rick Reed",
+        "Max Bangwell",
+        "Job Striles"
+      ],
+      "correctAnswer": "Rick Reed",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Band members",
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which label released the Marcy Levy Band's The Upside of Being Down?",
+      "answers": [
+        "Lofi Records",
+        "Handmade Records",
+        "London Records",
+        "Right Recordings"
+      ],
+      "correctAnswer": "Lofi Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the original UK record label for Marcella Detroit's Feeler?",
+      "answers": [
+        "Banned Records",
+        "Lofi Records",
+        "Epic Records",
+        "AAA Records"
+      ],
+      "correctAnswer": "AAA Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit festive album was originally announced with the title Hollydaze?",
+      "answers": [
+        "Holiday 2012",
+        "Gold",
+        "For the Holidays",
+        "Happy Holiday!"
+      ],
+      "correctAnswer": "For the Holidays",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Albums",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/For_the_Holidays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the title of Marcella Detroit's 2014 release of early versions of songs from her second solo album?",
+      "answers": [
+        "Abfab Songs",
+        "Jewel: The Original Demo Recordings",
+        "Demoz",
+        "Without Medication Plus MTV Buzz Live"
+      ],
+      "correctAnswer": "Jewel: The Original Demo Recordings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2014",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Complete the traditional public-domain English words of Silent Night, recorded by Marcella Detroit: 'All is calm, all is ___'.",
+      "answers": [
+        "bright",
+        "still",
+        "clear",
+        "right"
+      ],
+      "correctAnswer": "bright",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Missing lyrics",
+        "christmas",
+        "Source: https://hymnary.org/text/silent_night_holy_night_all_is_calm_all?extended=false",
+        "Public domain: John Freeman Young 1859 translation",
+        "Source: https://en.wikipedia.org/wiki/For_the_Holidays"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "104 distinct normalized stems; four distinct options and correct answer; no permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.",
+    "internal": "117 distinct normalized stems, four distinct answers, correct answer included; no permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.",
     "pack": "804 absent on master, music-audit-index and neon-transfer-optimisation; all three branches listed by connector; audit-only provisional allocation. Original ZIP contains odd numbers through 821 and even gaps 788–820.",
-    "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification."
+    "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
+    "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks."
   },
   "pictures": {
     "status": "CC BY 2.0 historical photo verified; candidate metadata staged only. Actual image file, asset preparation, album artwork permissions and game tests outstanding.",
@@ -2458,13 +2765,14 @@
           "1975",
           "Live performances",
           "Eric Clapton"
-        ]
+        ],
+        "licenseEvidence": "Commons licensing section confirms CC BY 2.0, Flickr licence review dated 4 November 2009; metadata dated 15 August 1975. Actual asset not yet prepared."
       }
     ]
   },
   "outstanding": [
-    "Full current bank and all staged questions fact-level duplicate and permanent ID validation; original snapshot search only so far.",
-    "Remaining detailed session credits, later singles and independent catalogue source verification; check all earlier research links and facts before declaring written audit complete.",
-    "Actual photo asset and game test; album artwork rights and masking; integration after Neon available."
+    "Current full bank and all staged questions fact-level duplicate and permanent ID validation (snapshot keyword scan and Shakespears Sister main-array exact-stem check done).",
+    "Verify remaining earlier claims and full catalogue/session credits; do not mark written audit complete while outstanding.",
+    "Actual picture asset and game test; licensed/permission-cleared masked album art; integration after Neon available."
   ]
 }
