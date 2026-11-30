@@ -1,0 +1,1264 @@
+{
+  "artist": "Altered Images",
+  "proposedPack": 810,
+  "status": "HELD — initial written catalogue audit; not connected",
+  "originalQuestions": [
+    {
+      "pack": 33,
+      "id": "music_1420",
+      "question": "Which artist recorded Happy Birthday?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 33,
+      "id": "music_1421",
+      "question": "Which artist recorded I Could Be Happy?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 33,
+      "id": "music_1422",
+      "question": "Which artist recorded See Those Eyes?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 33,
+      "id": "music_1423",
+      "question": "Which artist recorded Don't Talk to Me About Love?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 33,
+      "id": "music_1424",
+      "question": "Which artist recorded Dead Pop Stars?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 55,
+      "id": "music_3625",
+      "question": "Which group recorded 'Pinky Blue'?",
+      "correctAnswer": "Altered Images"
+    },
+    {
+      "pack": 55,
+      "id": "music_3626",
+      "question": "Which group recorded 'Bring Me Closer'?",
+      "correctAnswer": "Altered Images"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "In which city did Altered Images form?",
+      "answers": [
+        "Glasgow",
+        "Dundee",
+        "Edinburgh",
+        "Aberdeen"
+      ],
+      "correctAnswer": "Glasgow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "History",
+        "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "In which year did Altered Images form?",
+      "answers": [
+        "1976",
+        "1981",
+        "1983",
+        "1979"
+      ],
+      "correctAnswer": "1979",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "History",
+        "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Who was the original lead singer of Altered Images?",
+      "answers": [
+        "Hazel O'Connor",
+        "Kim Wilde",
+        "Clare Grogan",
+        "Toyah Willcox"
+      ],
+      "correctAnswer": "Clare Grogan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which founding Altered Images guitarist was nicknamed Caesar?",
+      "answers": [
+        "Stephen Lironi",
+        "Gerard McInulty",
+        "Jim McKinven",
+        "Tony McDaid"
+      ],
+      "correctAnswer": "Gerard McInulty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which founding member of Altered Images was nicknamed Tich?",
+      "answers": [
+        "Michael Anderson",
+        "Johnny McElhone",
+        "Tony McDaid",
+        "Jim McKinven"
+      ],
+      "correctAnswer": "Michael Anderson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which instrument did founding member Johnny McElhone originally play?",
+      "answers": [
+        "Drums",
+        "Keyboards",
+        "Saxophone",
+        "Bass guitar"
+      ],
+      "correctAnswer": "Bass guitar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which band's fan club brought the original Altered Images members together through their shared musical interests?",
+      "answers": [
+        "The Clash",
+        "The Damned",
+        "Siouxsie and the Banshees",
+        "The Jam"
+      ],
+      "correctAnswer": "Siouxsie and the Banshees",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which BBC Radio 1 DJ invited Altered Images to record a session in 1980?",
+      "answers": [
+        "Peter Powell",
+        "John Peel",
+        "Tony Blackburn",
+        "Mike Read"
+      ],
+      "correctAnswer": "John Peel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Radio",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which major record label signed Altered Images in their original incarnation?",
+      "answers": [
+        "Epic",
+        "Island",
+        "Virgin",
+        "Polydor"
+      ],
+      "correctAnswer": "Epic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Labels",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the debut single by Altered Images?",
+      "answers": [
+        "Happy Birthday",
+        "I Could Be Happy",
+        "Pinky Blue",
+        "Dead Pop Stars"
+      ],
+      "correctAnswer": "Dead Pop Stars",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Singles",
+        "Source: https://www.loudersound.com/features/i-love-the-exploited-altered-images-clare-grogan-on-how-punk-rock-changed-her-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK chart peak of Dead Pop Stars?",
+      "answers": [
+        "46",
+        "83",
+        "67",
+        "35"
+      ],
+      "correctAnswer": "67",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the highest UK singles chart position achieved by Happy Birthday?",
+      "answers": [
+        "11",
+        "2",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "birthday",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "How many weeks did Happy Birthday spend at UK No. 2 in 1981?",
+      "answers": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "birthday",
+        "Source: https://www.officialcharts.com/songs/altered-images-happy-birthday/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which recording by Dave Stewart and Barbara Gaskin held Happy Birthday at No. 2 in October 1981?",
+      "answers": [
+        "Vienna",
+        "O Superman",
+        "Under Pressure",
+        "It's My Party"
+      ],
+      "correctAnswer": "It's My Party",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Near misses",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19811025/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Police single kept Happy Birthday at No. 2 in the chart dated 8 November 1981?",
+      "answers": [
+        "Spirits in the Material World",
+        "Don't Stand So Close to Me",
+        "Every Little Thing She Does Is Magic",
+        "Invisible Sun"
+      ],
+      "correctAnswer": "Every Little Thing She Does Is Magic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Near misses",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19811108/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK singles chart peak of I Could Be Happy?",
+      "answers": [
+        "35",
+        "7",
+        "2",
+        "11"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images single reached No. 11 in March-April 1982?",
+      "answers": [
+        "See Those Eyes",
+        "Pinky Blue",
+        "Love to Stay",
+        "Change of Heart"
+      ],
+      "correctAnswer": "See Those Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK singles chart peak of Pinky Blue?",
+      "answers": [
+        "12",
+        "29",
+        "46",
+        "35"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which lead single from Bite reached No. 7 in the UK in 1983?",
+      "answers": [
+        "Bring Me Closer",
+        "Change of Heart",
+        "Don't Talk to Me About Love",
+        "Love to Stay"
+      ],
+      "correctAnswer": "Don't Talk to Me About Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK singles chart peak of Bring Me Closer?",
+      "answers": [
+        "46",
+        "29",
+        "7",
+        "35"
+      ],
+      "correctAnswer": "29",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Altered Images single reached No. 46 in 1983?",
+      "answers": [
+        "Love to Stay",
+        "Change of Heart",
+        "Bring Me Closer",
+        "Pinky Blue"
+      ],
+      "correctAnswer": "Love to Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which 1983 Altered Images single reached No. 83?",
+      "answers": [
+        "Love to Stay",
+        "Bring Me Closer",
+        "See Those Eyes",
+        "Change of Heart"
+      ],
+      "correctAnswer": "Change of Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK Albums Chart peak of Happy Birthday?",
+      "answers": [
+        "16",
+        "28",
+        "26",
+        "12"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK Albums Chart peak of Pinky Blue?",
+      "answers": [
+        "26",
+        "12",
+        "2",
+        "16"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK Albums Chart peak of Bite?",
+      "answers": [
+        "16",
+        "12",
+        "26",
+        "28"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What was the UK Albums Chart peak of Mascara Streakz in 2022?",
+      "answers": [
+        "12",
+        "16",
+        "26",
+        "28"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which award did Altered Images win in the 1981 NME poll?",
+      "answers": [
+        "Best Single",
+        "Best Live Act",
+        "Best New Act",
+        "Best Album"
+      ],
+      "correctAnswer": "Best New Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Awards",
+        "Source: https://www.nme.com/nme-awards/awards-history/1981-606191"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which honour did Altered Images win in the 1981 Smash Hits readers' poll?",
+      "answers": [
+        "Best Single",
+        "Most Promising New Act for 1982",
+        "Best Group",
+        "Best Dressed Group"
+      ],
+      "correctAnswer": "Most Promising New Act for 1982",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_Smash_Hits_Poll_Winners_Party_winners"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Siouxsie and the Banshees member produced most of the debut Altered Images album?",
+      "answers": [
+        "Steven Severin",
+        "Budgie",
+        "John McGeoch",
+        "Siouxsie Sioux"
+      ],
+      "correctAnswer": "Steven Severin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://trouserpress.com/reviews/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Who produced the title track of Happy Birthday?",
+      "answers": [
+        "Steven Severin",
+        "Mike Chapman",
+        "Tony Visconti",
+        "Martin Rushent"
+      ],
+      "correctAnswer": "Martin Rushent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://trouserpress.com/reviews/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "At which studio was most of the debut Altered Images album recorded?",
+      "answers": [
+        "AIR Studios",
+        "Trident Studios",
+        "Rockfield Studios",
+        "Abbey Road Studios"
+      ],
+      "correctAnswer": "Rockfield Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Recording",
+        "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/clare-grogan-of-altered-images-ive-realised-that-performing-is-in-every-fibre-of-my-being-8815876"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Who produced the entire original Pinky Blue album?",
+      "answers": [
+        "Steven Severin",
+        "Martin Rushent",
+        "Mike Chapman",
+        "Tony Visconti"
+      ],
+      "correctAnswer": "Martin Rushent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://trouserpress.com/reviews/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which two producers worked on Bite?",
+      "answers": [
+        "Mike Chapman and Tony Visconti",
+        "Martin Rushent and Steven Severin",
+        "Trevor Horn and Steve Lipson",
+        "Stock and Aitken"
+      ],
+      "correctAnswer": "Mike Chapman and Tony Visconti",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://superdeluxeedition.com/news/altered-images-bite-40th-anniversary-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which album contains Real Toys and Insects?",
+      "answers": [
+        "Pinky Blue",
+        "Bite",
+        "Mascara Streakz",
+        "Happy Birthday"
+      ],
+      "correctAnswer": "Happy Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Complete the title of a song from Happy Birthday: Beckoning ___.",
+      "answers": [
+        "Shadows",
+        "Voices",
+        "Strings",
+        "Stars"
+      ],
+      "correctAnswer": "Strings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Missing title word",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song from the debut album was re-recorded for its American release?",
+      "answers": [
+        "Faithless",
+        "Insects",
+        "Idols",
+        "Midnight"
+      ],
+      "correctAnswer": "Insects",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Alternate versions",
+        "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which album opens with its title track followed by See Those Eyes?",
+      "answers": [
+        "Pinky Blue",
+        "Bite",
+        "Happy Birthday",
+        "Mascara Streakz"
+      ],
+      "correctAnswer": "Pinky Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which Neil Diamond song did Altered Images include on Pinky Blue?",
+      "answers": [
+        "Sweet Caroline",
+        "Cracklin' Rosie",
+        "Beautiful Noise",
+        "Song Sung Blue"
+      ],
+      "correctAnswer": "Song Sung Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Cover versions",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song closes the original Pinky Blue album?",
+      "answers": [
+        "Funny Funny Me",
+        "Forgotten",
+        "Goodnight and I Wish",
+        "Jump Jump"
+      ],
+      "correctAnswer": "Goodnight and I Wish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song opens Bite?",
+      "answers": [
+        "Another Lost Look",
+        "Bring Me Closer",
+        "Change of Heart",
+        "Love to Stay"
+      ],
+      "correctAnswer": "Bring Me Closer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song closes Bite?",
+      "answers": [
+        "Thinking About You",
+        "Stand So Quiet",
+        "Change of Heart",
+        "Now That You're Here"
+      ],
+      "correctAnswer": "Thinking About You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which album features Another Lost Look and Stand So Quiet?",
+      "answers": [
+        "Pinky Blue",
+        "Happy Birthday",
+        "Mascara Streakz",
+        "Bite"
+      ],
+      "correctAnswer": "Bite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song from Bite is included in a live version on The Epic Years box set?",
+      "answers": [
+        "Love to Stay",
+        "Thinking About You",
+        "Another Lost Look",
+        "Change of Heart"
+      ],
+      "correctAnswer": "Another Lost Look",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Live recordings",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which four-CD Altered Images box set collects the original three albums and extended mixes?",
+      "answers": [
+        "The Platinum Collection",
+        "The Epic Years",
+        "The Complete Cooking Vinyl Years",
+        "The Singles Collection"
+      ],
+      "correctAnswer": "The Epic Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Compilations",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "How many extended mixes are included on the fourth disc of The Epic Years?",
+      "answers": [
+        "Eight",
+        "Four",
+        "Six",
+        "Twelve"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Remixes",
+        "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What is the title of the Altered Images album released in 2022 after a 39-year gap?",
+      "answers": [
+        "Clara Libre",
+        "Bite Back",
+        "The Return of the Teenage Popstar",
+        "Mascara Streakz"
+      ],
+      "correctAnswer": "Mascara Streakz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Who co-wrote and produced Mascara Streakz with Clare Grogan?",
+      "answers": [
+        "Jim McKinven",
+        "Tony McDaid",
+        "Stephen Lironi",
+        "Martin Rushent"
+      ],
+      "correctAnswer": "Stephen Lironi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Production",
+        "Source: https://www.officialcharts.com/artist/18914/altered-images/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which label released Mascara Streakz?",
+      "answers": [
+        "Island",
+        "Cooking Vinyl",
+        "Epic",
+        "Cherry Red"
+      ],
+      "correctAnswer": "Cooking Vinyl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Labels",
+        "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song follows the title track on Mascara Streakz?",
+      "answers": [
+        "Red Startles the Sky",
+        "Glitter Ball",
+        "Home",
+        "The Flame"
+      ],
+      "correctAnswer": "Red Startles the Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which album contains Colour of My Dreams and Glitter Ball?",
+      "answers": [
+        "Bite",
+        "Pinky Blue",
+        "Happy Birthday",
+        "Mascara Streakz"
+      ],
+      "correctAnswer": "Mascara Streakz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Complete the Mascara Streakz song title: Double ___.",
+      "answers": [
+        "Trouble",
+        "Time",
+        "Reflection",
+        "Vision"
+      ],
+      "correctAnswer": "Reflection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Missing title word",
+        "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which song closes Mascara Streakz?",
+      "answers": [
+        "Beautiful Thing",
+        "Sleep",
+        "The Flame",
+        "Home"
+      ],
+      "correctAnswer": "Sleep",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Who is credited with electric guitar on Mascara Streakz in the digital recording credits?",
+      "answers": [
+        "Roxy Rizzo",
+        "Tony McDaid",
+        "Jim McKinven",
+        "John McElhone"
+      ],
+      "correctAnswer": "Roxy Rizzo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Personnel",
+        "Source: https://www.qobuz.com/us-en/album/mascara-streakz-altered-images/wz9pg7ci5gxsb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which EP was issued for Record Store Day in 2023 with new recordings of four classic Altered Images hits?",
+      "answers": [
+        "The Epic Years",
+        "Pinky Blue",
+        "Bite",
+        "Clara Libre"
+      ],
+      "correctAnswer": "Clara Libre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "EPs",
+        "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "What colour was the limited 2023 Record Store Day vinyl edition of Clara Libre?",
+      "answers": [
+        "Pink",
+        "Blue",
+        "White",
+        "Silver"
+      ],
+      "correctAnswer": "White",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Release editions",
+        "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Altered Images",
+      "question": "Which album was the focus of the autumn 2026 Altered Images tour announced in Clare Grogan's Yorkshire Post interview?",
+      "answers": [
+        "Mascara Streakz",
+        "Happy Birthday",
+        "Bite",
+        "Pinky Blue"
+      ],
+      "correctAnswer": "Happy Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Altered Images",
+        "Artist: Altered Images",
+        "Tours",
+        "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/clare-grogan-of-altered-images-ive-realised-that-performing-is-in-every-fibre-of-my-being-8815876"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "internal": "56 distinct normalized stems and valid answer choices. Permanent IDs not assigned.",
+    "legacy": "Compared seven original questions in packs 33 and 55, avoided repeated artist-recording questions.",
+    "research": "Web results consulted for Official Charts artist and individual weekly charts, Cherry Red track listings, NME archive, Smash Hits poll summary, musician interview, Record Store Day, Qobuz credit listings and 2026 tour interview. Individual facts based on secondary sources require corroboration.",
+    "awards": "NME and Smash Hits poll awards included. Further award verification needed."
+  },
+  "pictures": {
+    "status": "Artwork source leads, no assets prepared or licensed photos confirmed.",
+    "albumCovers": [
+      {
+        "title": "Happy Birthday",
+        "source": "https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      },
+      {
+        "title": "Pinky Blue",
+        "source": "https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      },
+      {
+        "title": "Bite",
+        "source": "https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
+      },
+      {
+        "title": "Mascara Streakz",
+        "source": "https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
+      }
+    ]
+  },
+  "lyrics": {
+    "status": "No cleared lyric candidate identified; further public-domain check required."
+  },
+  "outstanding": [
+    "Complete B-sides, rare recordings, 2022 EP, career/personnel, awards and individual credit corroboration.",
+    "Full bank and held-pack fact/ID duplicate checks.",
+    "Licensed pictures and masked artwork preparation; do not integrate before Neon available."
+  ]
+}
