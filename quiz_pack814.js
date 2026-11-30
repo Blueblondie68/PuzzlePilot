@@ -3726,6 +3726,116 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17159"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "How many weeks did All Saints' Never Ever spend at No. 1 on the Australian singles chart?",
+    "answers": [
+      "Seven",
+      "Four",
+      "Five",
+      "Nine"
+    ],
+    "correctAnswer": "Seven",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Australian Charts",
+      "Source: https://www.aria.com.au/charts/news/all-the-aria-singles-chart-1s"
+    ],
+    "dailyEligible": true,
+    "id": "music_17160"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which All Saints single finished fifth on Australia's 1998 year-end singles chart?",
+    "answers": [
+      "I Know Where It's At",
+      "Never Ever",
+      "Bootie Call",
+      "War of Nerves"
+    ],
+    "correctAnswer": "Never Ever",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Australian Charts",
+      "Source: https://www.aria.com.au/charts/1998/singles-chart"
+    ],
+    "dailyEligible": true,
+    "id": "music_17161"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What Australian certification was listed for All Saints' Never Ever on the 1998 ARIA year-end chart?",
+    "answers": [
+      "Gold",
+      "Platinum",
+      "2x Platinum",
+      "3x Platinum"
+    ],
+    "correctAnswer": "2x Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Australian Charts",
+      "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
+    ],
+    "dailyEligible": true,
+    "id": "music_17162"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What Australian certification was listed for All Saints' debut album on the 1998 ARIA year-end chart?",
+    "answers": [
+      "Gold",
+      "Platinum",
+      "3x Platinum",
+      "2x Platinum"
+    ],
+    "correctAnswer": "2x Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Australian Charts",
+      "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Albums%20Chart%20-%201998.pdf?seq=43"
+    ],
+    "dailyEligible": true,
+    "id": "music_17163"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which All Saints double A-side was listed as Gold on Australia's 1998 year-end singles chart?",
+    "answers": [
+      "Under the Bridge / Lady Marmalade",
+      "Never Ever / I Remember",
+      "Pure Shores / Black Coffee",
+      "Bootie Call / War of Nerves"
+    ],
+    "correctAnswer": "Under the Bridge / Lady Marmalade",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Australian Charts",
+      "Source: https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45"
+    ],
+    "dailyEligible": true,
+    "id": "music_17164"
   }
 ];
 const ids=new Set(),texts=new Set();
