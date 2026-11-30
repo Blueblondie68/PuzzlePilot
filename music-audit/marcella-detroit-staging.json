@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — initial sourced written audit, not connected",
+  "status": "HELD — 63 written questions; audit expanded, not connected",
   "questions": [
     {
       "category": "Music",
@@ -721,15 +721,754 @@
         "Source: https://www.radiotimes.com/tv/entertainment/the-masked-singer-2026-season-7-line-up"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician recommended Marcy Levy to Eric Clapton as a female vocalist?",
+      "answers": [
+        "George Terry",
+        "Carl Radle",
+        "Bobby Whitlock",
+        "Jim Gordon"
+      ],
+      "correctAnswer": "Carl Radle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Career history",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton song co-written by Marcy Levy has a title referring to the centre of something?",
+      "answers": [
+        "The Core",
+        "The Circle",
+        "The River",
+        "The Edge"
+      ],
+      "correctAnswer": "The Core",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Songwriting",
+        "Source: https://marcelladetroit.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton song did Marcy Levy help write whose title contains the word 'Tangled'?",
+      "answers": [
+        "Tangled Up in Blue",
+        "Tangled Hearts",
+        "Tangled in Dreams",
+        "Tangled in Love"
+      ],
+      "correctAnswer": "Tangled in Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1980s",
+        "Songwriting",
+        "Source: https://marcelladetroit.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "After her first period in Eric Clapton's band, Marcy Levy wrote songs recorded by which soul singer?",
+      "answers": [
+        "Tina Turner",
+        "Patti LaBelle",
+        "Chaka Khan",
+        "Dionne Warwick"
+      ],
+      "correctAnswer": "Chaka Khan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1970s",
+        "Songwriting",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "On which Alice Cooper album did Marcy Levy sing a duet?",
+      "answers": [
+        "Billion Dollar Babies",
+        "From the Inside",
+        "Welcome to My Nightmare",
+        "School's Out"
+      ],
+      "correctAnswer": "From the Inside",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1978",
+        "Collaborations",
+        "Source: https://mn2s.com/booking-agency/talent-roster/marcella-detroit-aka-marcy-levy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What is the title of Marcy Levy's duet with Alice Cooper?",
+      "answers": [
+        "Millie and Billie",
+        "Only Women Bleed",
+        "You and Me",
+        "How You Gonna See Me Now"
+      ],
+      "correctAnswer": "Millie and Billie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1978",
+        "Collaborations",
+        "Source: https://mn2s.com/booking-agency/talent-roster/marcella-detroit-aka-marcy-levy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Bee Gees member sang Help Me! with Marcy Levy?",
+      "answers": [
+        "Barry Gibb",
+        "Maurice Gibb",
+        "Andy Gibb",
+        "Robin Gibb"
+      ],
+      "correctAnswer": "Robin Gibb",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1980",
+        "Collaborations",
+        "Source: https://www.forbes.com/sites/davidchiu/2020/09/29/times-square-a-forgotten-punk-and-new-wave-movie-soundtrack-turns-40/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "For which film was Marcy Levy and Robin Gibb's Help Me! recorded?",
+      "answers": [
+        "Flashdance",
+        "Xanadu",
+        "Times Square",
+        "Fame"
+      ],
+      "correctAnswer": "Times Square",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1980",
+        "Soundtracks",
+        "Source: https://www.forbes.com/sites/davidchiu/2020/09/29/times-square-a-forgotten-punk-and-new-wave-movie-soundtrack-turns-40/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the US Billboard Hot 100 peak of Help Me! by Marcy Levy and Robin Gibb?",
+      "answers": [
+        "No. 75",
+        "No. 50",
+        "No. 5",
+        "No. 15"
+      ],
+      "correctAnswer": "No. 50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1980",
+        "Charts",
+        "Source: https://mn2s.com/booking-agency/talent-roster/marcella-detroit-aka-marcy-levy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "On which Elton John album did his collaboration with Marcella Detroit originally appear?",
+      "answers": [
+        "Duets",
+        "The One",
+        "Made in England",
+        "Sleeping with the Past"
+      ],
+      "correctAnswer": "Duets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1993",
+        "Collaborations",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Who produced Marcella Detroit's Jewel album?",
+      "answers": [
+        "Trevor Horn",
+        "Stock Aitken Waterman",
+        "Stephen Lipson",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "Chris Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Production",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What UK sales certification did Jewel receive?",
+      "answers": [
+        "Platinum",
+        "Double platinum",
+        "Silver",
+        "Gold"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Certifications",
+        "Source: https://marcelladetroit.tmstor.es/product/142812"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song opens Marcella Detroit's 1994 album Jewel?",
+      "answers": [
+        "James Brown",
+        "Jewel",
+        "Perfect World",
+        "I Believe"
+      ],
+      "correctAnswer": "Jewel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Album tracks",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which track closes the original 13-track edition of Marcella Detroit's Jewel?",
+      "answers": [
+        "Prima Donna",
+        "Cool People",
+        "Out of My Mind",
+        "I Feel Free"
+      ],
+      "correctAnswer": "Prima Donna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Album tracks",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which of these Marcella Detroit album tracks appears on Jewel?",
+      "answers": [
+        "Lust for Like",
+        "Flower",
+        "Somebody's Mother",
+        "Art of Melancholy"
+      ],
+      "correctAnswer": "Art of Melancholy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Album tracks",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which track on the 30th-anniversary Jewel reissue has a live recording from the Jazz Café?",
+      "answers": [
+        "Flower",
+        "Lust for Like",
+        "Stay",
+        "Boy"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Live recordings",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which track by Marcella Detroit and Elton John appears in a Kenny Dope Extended Mix on the Jewel reissue?",
+      "answers": [
+        "I'm No Angel",
+        "Ain't Nothing Like the Real Thing",
+        "I Believe",
+        "Perfect World"
+      ],
+      "correctAnswer": "Ain't Nothing Like the Real Thing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Remixes",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What colour was the anniversary vinyl pressing of Jewel?",
+      "answers": [
+        "Sapphire blue",
+        "Emerald green",
+        "Ruby red",
+        "Amber yellow"
+      ],
+      "correctAnswer": "Sapphire blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Reissues",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which record label issued the 30th-anniversary edition of Jewel?",
+      "answers": [
+        "Epic Records",
+        "Island Records",
+        "Virgin Records",
+        "London Records"
+      ],
+      "correctAnswer": "London Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2024",
+        "Labels",
+        "Source: https://recordstore.co.uk/products/jewel-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which single was the final release from Marcella Detroit's Feeler album?",
+      "answers": [
+        "Perfect World",
+        "I'm No Angel",
+        "Flower",
+        "I Believe"
+      ],
+      "correctAnswer": "Flower",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1997",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit album contains the track Somebody's Mother?",
+      "answers": [
+        "Gray Matterz",
+        "Feeler",
+        "Jewel",
+        "Marcella"
+      ],
+      "correctAnswer": "Feeler",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which producer and bassist worked with Marcella Detroit on the project Skin I'm In?",
+      "answers": [
+        "Larry Klein",
+        "Tony Levin",
+        "Nathan East",
+        "Pino Palladino"
+      ],
+      "correctAnswer": "Larry Klein",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Production",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Approximately how long did Marcella Detroit take to record her self-produced album The Vehicle, according to her publisher?",
+      "answers": [
+        "14 months",
+        "Six months",
+        "One year",
+        "14 days"
+      ],
+      "correctAnswer": "14 days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Production",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "At which Los Angeles venue did Marcella Detroit debut The Vehicle live in 2012?",
+      "answers": [
+        "Whisky a Go Go",
+        "Hollywood Bowl",
+        "Largo",
+        "The Troubadour"
+      ],
+      "correctAnswer": "Largo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2012",
+        "Live performances",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Complete Marcella Detroit's song title: You Can't Keep a Good Girl ___.",
+      "answers": [
+        "Away",
+        "Down",
+        "Waiting",
+        "Quiet"
+      ],
+      "correctAnswer": "Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Missing title word",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit album includes Last Night I Kissed a Drag Queen?",
+      "answers": [
+        "Gray Matterz",
+        "Jewel",
+        "The Vehicle",
+        "Feeler"
+      ],
+      "correctAnswer": "Gray Matterz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2015",
+        "Album tracks",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which London venue hosted Marcella Detroit's one-woman career retrospective?",
+      "answers": [
+        "Ronnie Scott's",
+        "The Palladium",
+        "The Roundhouse",
+        "Boisdale"
+      ],
+      "correctAnswer": "Boisdale",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Live performances",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which original festive song appears on Marcella Detroit's Happy Holiday! EP?",
+      "answers": [
+        "Santa Baby",
+        "Step Into Christmas",
+        "You Better Be Good",
+        "Christmas Wrapping"
+      ],
+      "correctAnswer": "You Better Be Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "Christmas songs",
+        "christmas",
+        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician co-wrote What Do You See with Marcella Detroit in 2026?",
+      "answers": [
+        "Siobhan Fahey",
+        "Chihsuan",
+        "Joana Zimmer",
+        "Larry Klein"
+      ],
+      "correctAnswer": "Chihsuan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2026",
+        "Collaborations",
+        "Source: https://chihsuan.bandcamp.com/track/what-do-you-see"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit compilation was released in 1999 and has a title beginning with Abfab?",
+      "answers": [
+        "Abfab Songs",
+        "Abfab Sessions",
+        "Abfab Classics",
+        "Abfab Live"
+      ],
+      "correctAnswer": "Abfab Songs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1999",
+        "Compilations",
+        "Source: https://www.allmusic.com/artist/mn0000675984"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which BRIT Award category included Marcella Detroit among its nominees in 1995?",
+      "answers": [
+        "British Female Solo Artist",
+        "British Group",
+        "British Album of the Year",
+        "International Breakthrough Act"
+      ],
+      "correctAnswer": "International Breakthrough Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1995",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Brit_Award_for_International_Breakthrough_Act"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Complete the original public-domain English words of O Holy Night, a carol recorded by Marcella Detroit: 'the stars are brightly ___'.",
+      "answers": [
+        "glowing",
+        "gleaming",
+        "shining",
+        "burning"
+      ],
+      "correctAnswer": "shining",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "Missing lyrics",
+        "christmas",
+        "Source: https://hymnkeys.com/hymns/o-holy-night/",
+        "Public domain: Dwight translation, 1916 hymnal transcription",
+        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "31 distinct normalized stems, four unique choices and correct answer. No permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.",
-    "pack": "Provisional 804; absent from music-audit-index tree, other branches not checked."
+    "internal": "63 distinct normalised stems, four distinct choices and correct answer. No permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.",
+    "pack": "Provisional 804; absent from music-audit-index tree, other branches not checked.",
+    "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification."
   },
   "pictures": {
-    "status": "Pending source and rights research",
+    "status": "Source leads only; no assets approved or prepared. Verify licensing and permitted use before integration.",
     "albumCandidates": [
       "Marcella",
       "Jewel",
@@ -737,11 +1476,23 @@
       "Dancing Madly Sideways",
       "The Vehicle",
       "Gray Matterz"
+    ],
+    "sourceLeads": [
+      {
+        "album": "Jewel",
+        "source": "https://marcelladetroit.tmstor.es/product/142812",
+        "notes": "Official store cover; title/artist would need masking; rights not cleared."
+      },
+      {
+        "artist": "Marcella Detroit",
+        "source": "https://marcelladetroit.com/",
+        "notes": "Official portrait/gallery candidate; rights not cleared."
+      }
     ]
   },
   "outstanding": [
-    "Full archive and cross-branch duplicate check, legacy pack index, confirm pack availability on all branches.",
-    "Further catalogue, B-sides, session credits, awards, later releases and permitted public-domain lyric questions (O Holy Night identified; check existing bank first).",
-    "Pictures, permanent IDs and integration."
+    "Full bank and cross-branch duplicate screening; verify provisional pack 804 and permanent IDs before deployment.",
+    "Expand and verify remaining catalogue including Feeler, Dancing Madly Sideways, holiday album, Gray Matterz, Gold and later releases, session and songwriting credits, B-sides and awards from primary records; check source conflict on release dates.",
+    "Pictures: permissions and actual masked assets outstanding. No live-bank integration before Neon available."
   ]
 }
