@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 48 written drafts, no IDs, no live connection",
+  "status": "HELD — 76 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -116,7 +116,8 @@
         "All Saints",
         "Artist: All Saints",
         "History",
-        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
+        "Source: https://www.officialcharts.com/artist/35611/all-saints-1-9-7-5/"
       ],
       "dailyEligible": true
     },
@@ -641,7 +642,8 @@
         "All Saints",
         "Artist: All Saints",
         "Awards",
-        "Source: https://www.allsaintsofficial.co.uk/about"
+        "Source: https://www.allsaintsofficial.co.uk/about",
+        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
       ],
       "dailyEligible": true
     },
@@ -1030,6 +1032,594 @@
         "Source: https://certified-awards.bpi.co.uk/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did Under the Bridge / Lady Marmalade spend at No. 1 on the main UK singles chart?",
+      "answers": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album reached No. 8 on the Official Vinyl Albums Chart in October 2024?",
+      "answers": [
+        "Red Flag",
+        "Testament",
+        "Studio 1",
+        "All Saints"
+      ],
+      "correctAnswer": "All Saints",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints studio album topped the Official Independent Albums Chart in 2018?",
+      "answers": [
+        "Studio 1",
+        "Saints & Sinners",
+        "Testament",
+        "Red Flag"
+      ],
+      "correctAnswer": "Testament",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did the debut All Saints album spend at No. 1 on the Official Hip Hop and R&B Albums Chart?",
+      "answers": [
+        "12",
+        "21",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the peak of Rock Steady on the Official Singles Downloads Chart in 2006?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the peak of One Strike on the Official Singles Sales Chart in 2016?",
+      "answers": [
+        "88",
+        "18",
+        "10",
+        "45"
+      ],
+      "correctAnswer": "45",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did Never Ever spend in the UK top ten before reaching No. 1?",
+      "answers": [
+        "Four",
+        "Six",
+        "Eight",
+        "Two"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which pair produced the original recording of Never Ever, with additional production credited separately?",
+      "answers": [
+        "Karl Gordon and John Benson",
+        "Cameron McVey and Magnus Fiennes",
+        "William Orbit and Greg Kurstin",
+        "Johnny Douglas and Nellee Hooper"
+      ],
+      "correctAnswer": "Cameron McVey and Magnus Fiennes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer is credited on All Saints' Bootie Call and Alone?",
+      "answers": [
+        "Karl Gordon",
+        "William Orbit",
+        "Greg Kurstin",
+        "Johnny Douglas"
+      ],
+      "correctAnswer": "Karl Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer worked with Karl Gordon on All Saints' version of Under the Bridge?",
+      "answers": [
+        "William Orbit",
+        "John Benson",
+        "Greg Kurstin",
+        "Nellee Hooper"
+      ],
+      "correctAnswer": "Nellee Hooper",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which trio of producers is credited for Trapped on the debut All Saints album?",
+      "answers": [
+        "Magnus Fiennes, Nellee Hooper and Johnny Douglas",
+        "Cameron McVey, Greg Kurstin and John Benson",
+        "Neville Henry, Karen Gibbs and John Benson",
+        "William Orbit, Greg Kurstin and Karl Gordon"
+      ],
+      "correctAnswer": "Neville Henry, Karen Gibbs and John Benson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What earlier title is given for If You Want to Party (I Found Lovin') in the recording metadata?",
+      "answers": [
+        "I Know Where It's At",
+        "Let's Get Started",
+        "Silver Shadow",
+        "Take the Key"
+      ],
+      "correctAnswer": "Let's Get Started",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who produced All Saints' If You Want to Party (I Found Lovin')?",
+      "answers": [
+        "Johnny Douglas",
+        "John Benson",
+        "William Orbit",
+        "Greg Kurstin"
+      ],
+      "correctAnswer": "Johnny Douglas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which band is sampled in All Saints' I Know Where It's At, according to the album review?",
+      "answers": [
+        "Fleetwood Mac",
+        "The Police",
+        "Earth, Wind & Fire",
+        "Steely Dan"
+      ],
+      "correctAnswer": "Steely Dan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which debut album track is included in an All Star remix at the end of the group's official track listing?",
+      "answers": [
+        "Heaven",
+        "Take the Key",
+        "Never Ever",
+        "Bootie Call"
+      ],
+      "correctAnswer": "Never Ever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album features Trapped, Beg and Take the Key?",
+      "answers": [
+        "Red Flag",
+        "All Saints",
+        "Saints & Sinners",
+        "Studio 1"
+      ],
+      "correctAnswer": "All Saints",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album features Dreams, Distance and Surrender?",
+      "answers": [
+        "Saints & Sinners",
+        "All Saints",
+        "Red Flag",
+        "Testament"
+      ],
+      "correctAnswer": "Saints & Sinners",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album contains the track One More Tequila?",
+      "answers": [
+        "Studio 1",
+        "Testament",
+        "Red Flag",
+        "Saints & Sinners"
+      ],
+      "correctAnswer": "Saints & Sinners",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who produced both Pure Shores and Black Coffee for All Saints?",
+      "answers": [
+        "Karl Gordon",
+        "Johnny Douglas",
+        "William Orbit",
+        "Greg Kurstin"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which track was the second single from Studio 1?",
+      "answers": [
+        "Headlock",
+        "Chick Fit",
+        "Scar",
+        "Not Eazy"
+      ],
+      "correctAnswer": "Chick Fit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album contains Too Nasty, Flashback and Fundamental?",
+      "answers": [
+        "Studio 1",
+        "Red Flag",
+        "Saints & Sinners",
+        "Testament"
+      ],
+      "correctAnswer": "Studio 1",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which single introduced the 2016 All Saints comeback album Red Flag?",
+      "answers": [
+        "One Woman Man",
+        "After All",
+        "Love Lasts Forever",
+        "One Strike"
+      ],
+      "correctAnswer": "One Strike",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album includes Summer Rain, Who Hurt Who and Ratchet Behaviour?",
+      "answers": [
+        "Testament",
+        "Saints & Sinners",
+        "Red Flag",
+        "Studio 1"
+      ],
+      "correctAnswer": "Red Flag",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album begins with Who Do You Love?",
+      "answers": [
+        "Saints & Sinners",
+        "Testament",
+        "Red Flag",
+        "Studio 1"
+      ],
+      "correctAnswer": "Testament",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which pair of interludes appears on Testament?",
+      "answers": [
+        "Nowhere to Hide and Breathe and Let Go",
+        "Dreams and Distance",
+        "Fear and Tribal",
+        "Scar and Headlock"
+      ],
+      "correctAnswer": "Nowhere to Hide and Breathe and Let Go",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which track closes All Saints' Testament?",
+      "answers": [
+        "Glorious",
+        "Fumes",
+        "After All",
+        "Footprints"
+      ],
+      "correctAnswer": "Footprints",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer reunited with All Saints for After All on Testament?",
+      "answers": [
+        "Nellee Hooper",
+        "Johnny Douglas",
+        "William Orbit",
+        "Cameron McVey"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "In which category did Pure Shores win an Ivor Novello Award in 2001?",
+      "answers": [
+        "Best Film Score",
+        "PRS Most Performed Work",
+        "Best Contemporary Song",
+        "Best Dance Song"
+      ],
+      "correctAnswer": "PRS Most Performed Work",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1150,6 +1740,19 @@
           "evidence": "Screenshot 2026-11-30 185712.png"
         }
       ]
+    },
+    "cataloguePass": {
+      "date": "2026-11-30",
+      "added": 28,
+      "sources": [
+        "https://www.officialcharts.com/artist/3467/all-saints/",
+        "https://www.officialcharts.com/artist/35611/all-saints-1-9-7-5/",
+        "https://www.allsaintsofficial.co.uk/music",
+        "https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669",
+        "https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
+        "https://www.allsaintsofficial.co.uk/about"
+      ],
+      "scope": "Main chart peaks directly checked, separate original trio chart verified, album track lists for all five albums directly retrieved on artist site, debut production credits checked against label metadata. Ivor category from secondary award table corroborated by contemporary Billboard report; primary award archive pending. More detailed credits, international charts, award nominations, B-sides and remixes pending. No bank-wide duplicate or IDs yet."
     }
   },
   "outstanding": [
