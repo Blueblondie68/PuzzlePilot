@@ -4865,6 +4865,118 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16980"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Who conducted the orchestra accompanying Alison Moyet at Burberry's 2015 fashion show?",
+    "answers": [
+      "Anne Dudley",
+      "Joe Duddell",
+      "Jools Holland",
+      "Guy Sigsworth"
+    ],
+    "correctAnswer": "Joe Duddell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Live",
+      "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_16981"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which four songs were performed by Alison Moyet for her Live for Burberry EP?",
+    "answers": [
+      "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
+      "Invisible, Love Resurrection, Is This Love? and Don't Go",
+      "Ordinary Girl, Nobody's Diary, This House and Situation",
+      "Hoodoo, Love Letters, Other and Blue"
+    ],
+    "correctAnswer": "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "EPs",
+      "Source: https://www.alisonmoyetmusic.com/live-for-burberry/",
+      "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_16982"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which singer and actress did Alison Moyet surprise with a guest appearance at the final show of the Fairytales Tour in 2012?",
+    "answers": [
+      "Jane McDonald",
+      "Martine McCutcheon",
+      "Heather Peace",
+      "Samantha Womack"
+    ],
+    "correctAnswer": "Heather Peace",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Collaborations",
+      "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16983"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which song did Alison Moyet perform with Heather Peace at Islington Assembly Halls in June 2012?",
+    "answers": [
+      "All Cried Out",
+      "Love Resurrection",
+      "Whispering Your Name",
+      "Invisible"
+    ],
+    "correctAnswer": "Whispering Your Name",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Collaborations",
+      "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16984"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which football club has Alison Moyet supported?",
+    "answers": [
+      "Colchester United",
+      "Ipswich Town",
+      "Leyton Orient",
+      "Southend United"
+    ],
+    "correctAnswer": "Southend United",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "History",
+      "Source: https://www.releasemagazine.net/features/interviews/alison-moyet-tour-interview-a-return-to-electronic-music/",
+      "Source: https://www.theguardian.com/lifeandstyle/2001/aug/05/foodanddrink.theatre"
+    ],
+    "dailyEligible": true,
+    "id": "music_16985"
   }
 ];
 const ids=new Set(),texts=new Set();
