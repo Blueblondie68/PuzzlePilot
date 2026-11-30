@@ -1,7 +1,7 @@
 {
   "artist": "Altered Images",
   "proposedPack": 810,
-  "status": "HELD — 181 written candidates, not connected",
+  "status": "HELD — 181 written candidates with reserved IDs, not connected",
   "originalQuestions": [
     {
       "pack": 33,
@@ -66,7 +66,8 @@
         "History",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16566"
     },
     {
       "category": "Music",
@@ -87,7 +88,8 @@
         "History",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16567"
     },
     {
       "category": "Music",
@@ -108,7 +110,8 @@
         "Personnel",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16568"
     },
     {
       "category": "Music",
@@ -130,7 +133,8 @@
         "Source: https://en.wikipedia.org/wiki/Altered_Images",
         "Source: https://www.factoryrecords.org/wake.php"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16569"
     },
     {
       "category": "Music",
@@ -151,7 +155,8 @@
         "Personnel",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16570"
     },
     {
       "category": "Music",
@@ -172,7 +177,8 @@
         "Personnel",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16571"
     },
     {
       "category": "Music",
@@ -193,7 +199,8 @@
         "History",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16572"
     },
     {
       "category": "Music",
@@ -214,7 +221,8 @@
         "Radio",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16573"
     },
     {
       "category": "Music",
@@ -235,7 +243,8 @@
         "Labels",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16574"
     },
     {
       "category": "Music",
@@ -256,7 +265,8 @@
         "Singles",
         "Source: https://www.loudersound.com/features/i-love-the-exploited-altered-images-clare-grogan-on-how-punk-rock-changed-her-life"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16575"
     },
     {
       "category": "Music",
@@ -277,7 +287,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16576"
     },
     {
       "category": "Music",
@@ -299,7 +310,8 @@
         "birthday",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16577"
     },
     {
       "category": "Music",
@@ -321,7 +333,8 @@
         "birthday",
         "Source: https://www.officialcharts.com/songs/altered-images-happy-birthday/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16578"
     },
     {
       "category": "Music",
@@ -342,7 +355,8 @@
         "Near misses",
         "Source: https://www.officialcharts.com/charts/singles-chart/19811025/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16579"
     },
     {
       "category": "Music",
@@ -364,7 +378,8 @@
         "Source: https://www.officialcharts.com/charts/singles-chart/19811108/7501/",
         "Source: https://www.officialcharts.com/chart-news/altered-images-official-most-streamed-songs-in-the-uk-revealed-as-the-band-release-their-first-album-in-39-years__37267/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16580"
     },
     {
       "category": "Music",
@@ -385,7 +400,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16581"
     },
     {
       "category": "Music",
@@ -406,7 +422,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16582"
     },
     {
       "category": "Music",
@@ -427,7 +444,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16583"
     },
     {
       "category": "Music",
@@ -448,7 +466,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16584"
     },
     {
       "category": "Music",
@@ -469,7 +488,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16585"
     },
     {
       "category": "Music",
@@ -490,7 +510,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16586"
     },
     {
       "category": "Music",
@@ -511,7 +532,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16587"
     },
     {
       "category": "Music",
@@ -532,7 +554,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16588"
     },
     {
       "category": "Music",
@@ -553,7 +576,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16589"
     },
     {
       "category": "Music",
@@ -574,7 +598,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16590"
     },
     {
       "category": "Music",
@@ -595,7 +620,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16591"
     },
     {
       "category": "Music",
@@ -616,7 +642,8 @@
         "Awards",
         "Source: https://www.nme.com/nme-awards/awards-history/1981-606191"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16592"
     },
     {
       "category": "Music",
@@ -637,7 +664,8 @@
         "Awards",
         "Source: https://www.worldradiohistory.com/UK/Smash-Hits/1981/Smash-Hits-1981-12-24.pdf"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16593"
     },
     {
       "category": "Music",
@@ -658,7 +686,8 @@
         "Production",
         "Source: https://trouserpress.com/reviews/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16594"
     },
     {
       "category": "Music",
@@ -680,7 +709,8 @@
         "Source: https://trouserpress.com/reviews/altered-images/",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16595"
     },
     {
       "category": "Music",
@@ -701,7 +731,8 @@
         "Recording",
         "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/clare-grogan-of-altered-images-ive-realised-that-performing-is-in-every-fibre-of-my-being-8815876"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16596"
     },
     {
       "category": "Music",
@@ -722,7 +753,8 @@
         "Production",
         "Source: https://trouserpress.com/reviews/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16597"
     },
     {
       "category": "Music",
@@ -743,7 +775,8 @@
         "Production",
         "Source: https://superdeluxeedition.com/news/altered-images-bite-40th-anniversary-reissue/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16598"
     },
     {
       "category": "Music",
@@ -764,7 +797,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16599"
     },
     {
       "category": "Music",
@@ -785,7 +819,8 @@
         "Missing title word",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16600"
     },
     {
       "category": "Music",
@@ -806,7 +841,8 @@
         "Alternate versions",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16601"
     },
     {
       "category": "Music",
@@ -827,7 +863,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16602"
     },
     {
       "category": "Music",
@@ -848,7 +885,8 @@
         "Cover versions",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16603"
     },
     {
       "category": "Music",
@@ -869,7 +907,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16604"
     },
     {
       "category": "Music",
@@ -890,7 +929,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16605"
     },
     {
       "category": "Music",
@@ -911,7 +951,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16606"
     },
     {
       "category": "Music",
@@ -932,7 +973,8 @@
         "Album tracks",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16607"
     },
     {
       "category": "Music",
@@ -953,7 +995,8 @@
         "Live recordings",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16608"
     },
     {
       "category": "Music",
@@ -974,7 +1017,8 @@
         "Compilations",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16609"
     },
     {
       "category": "Music",
@@ -995,7 +1039,8 @@
         "Remixes",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16610"
     },
     {
       "category": "Music",
@@ -1016,7 +1061,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16611"
     },
     {
       "category": "Music",
@@ -1037,7 +1083,8 @@
         "Production",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16612"
     },
     {
       "category": "Music",
@@ -1058,7 +1105,8 @@
         "Labels",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16613"
     },
     {
       "category": "Music",
@@ -1079,7 +1127,8 @@
         "Album tracks",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16614"
     },
     {
       "category": "Music",
@@ -1100,7 +1149,8 @@
         "Album tracks",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16615"
     },
     {
       "category": "Music",
@@ -1121,7 +1171,8 @@
         "Missing title word",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16616"
     },
     {
       "category": "Music",
@@ -1142,7 +1193,8 @@
         "Album tracks",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16617"
     },
     {
       "category": "Music",
@@ -1163,7 +1215,8 @@
         "Personnel",
         "Source: https://www.qobuz.com/us-en/album/mascara-streakz-altered-images/wz9pg7ci5gxsb"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16618"
     },
     {
       "category": "Music",
@@ -1184,7 +1237,8 @@
         "EPs",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16619"
     },
     {
       "category": "Music",
@@ -1205,7 +1259,8 @@
         "Release editions",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16620"
     },
     {
       "category": "Music",
@@ -1226,7 +1281,8 @@
         "Tours",
         "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/clare-grogan-of-altered-images-ive-realised-that-performing-is-in-every-fibre-of-my-being-8815876"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16621"
     },
     {
       "category": "Music",
@@ -1247,7 +1303,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16622"
     },
     {
       "category": "Music",
@@ -1268,7 +1325,8 @@
         "Singles",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16623"
     },
     {
       "category": "Music",
@@ -1289,7 +1347,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16624"
     },
     {
       "category": "Music",
@@ -1310,7 +1369,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16625"
     },
     {
       "category": "Music",
@@ -1331,7 +1391,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16626"
     },
     {
       "category": "Music",
@@ -1352,7 +1413,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16627"
     },
     {
       "category": "Music",
@@ -1373,7 +1435,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16628"
     },
     {
       "category": "Music",
@@ -1394,7 +1457,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16629"
     },
     {
       "category": "Music",
@@ -1415,7 +1479,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16630"
     },
     {
       "category": "Music",
@@ -1436,7 +1501,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16631"
     },
     {
       "category": "Music",
@@ -1457,7 +1523,8 @@
         "Rarities",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16632"
     },
     {
       "category": "Music",
@@ -1479,7 +1546,8 @@
         "new_year",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16633"
     },
     {
       "category": "Music",
@@ -1500,7 +1568,8 @@
         "Advertising",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16634"
     },
     {
       "category": "Music",
@@ -1521,7 +1590,8 @@
         "EPs",
         "Source: https://www.45cat.com/artist/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16635"
     },
     {
       "category": "Music",
@@ -1542,7 +1612,8 @@
         "Cover versions",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16636"
     },
     {
       "category": "Music",
@@ -1563,7 +1634,8 @@
         "Rarities",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16637"
     },
     {
       "category": "Music",
@@ -1584,7 +1656,8 @@
         "Rarities",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16638"
     },
     {
       "category": "Music",
@@ -1605,7 +1678,8 @@
         "Remixes",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16639"
     },
     {
       "category": "Music",
@@ -1626,7 +1700,8 @@
         "Remixes",
         "Source: https://www.cherryred.co.uk/format/box-set/altered-images-the-epic-years-4cd-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16640"
     },
     {
       "category": "Music",
@@ -1647,7 +1722,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16641"
     },
     {
       "category": "Music",
@@ -1668,7 +1744,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16642"
     },
     {
       "category": "Music",
@@ -1690,7 +1767,8 @@
         "Source: https://en.wikipedia.org/wiki/Altered_Images",
         "Source: https://www.factoryrecords.org/wake.php"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16643"
     },
     {
       "category": "Music",
@@ -1711,7 +1789,8 @@
         "Personnel",
         "Source: https://en.wikipedia.org/wiki/Altered_Images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16644"
     },
     {
       "category": "Music",
@@ -1732,7 +1811,8 @@
         "Personnel",
         "Source: https://www.allmusic.com/artist/altered-images-mn0000178645"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16645"
     },
     {
       "category": "Music",
@@ -1753,7 +1833,8 @@
         "Career history",
         "Source: https://www.thetimes.co.uk/article/clare-grogan-altered-images-net-worth-80s-tv-show-lhqnz5x59"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16646"
     },
     {
       "category": "Music",
@@ -1774,7 +1855,8 @@
         "Songwriting",
         "Source: https://www.allmusic.com/album/mascara-streakz-mw0003736878"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16647"
     },
     {
       "category": "Music",
@@ -1795,7 +1877,8 @@
         "Songwriting",
         "Source: https://www.classicpopmag.com/features/clare-grogan-altered-images-interview/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16648"
     },
     {
       "category": "Music",
@@ -1816,7 +1899,8 @@
         "Songwriting",
         "Source: https://www.allmusic.com/album/mascara-streakz-mw0003736878"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16649"
     },
     {
       "category": "Music",
@@ -1837,7 +1921,8 @@
         "Production",
         "Source: https://www.allmusic.com/album/mascara-streakz-mw0003736878"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16650"
     },
     {
       "category": "Music",
@@ -1858,7 +1943,8 @@
         "Artwork",
         "Source: https://www.allmusic.com/album/mascara-streakz-mw0003736878"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16651"
     },
     {
       "category": "Music",
@@ -1879,7 +1965,8 @@
         "Personnel",
         "Source: https://www.allmusic.com/album/mascara-streakz-mw0003736878"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16652"
     },
     {
       "category": "Music",
@@ -1900,7 +1987,8 @@
         "Rarities",
         "Source: https://superdeluxeedition.com/interview/clare-grogan-on-altered-images-first-new-album-for-39-years/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16653"
     },
     {
       "category": "Music",
@@ -1921,7 +2009,8 @@
         "EPs",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16654"
     },
     {
       "category": "Music",
@@ -1942,7 +2031,8 @@
         "EPs",
         "Source: https://music.apple.com/us/album/clara-libre-ep/1852758403"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16655"
     },
     {
       "category": "Music",
@@ -1963,7 +2053,8 @@
         "EPs",
         "Source: https://www.recordstoreday.co.uk/release/altered-images-clara-libre"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16656"
     },
     {
       "category": "Music",
@@ -1984,7 +2075,8 @@
         "Production",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16657"
     },
     {
       "category": "Music",
@@ -2005,7 +2097,8 @@
         "Artwork",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16658"
     },
     {
       "category": "Music",
@@ -2026,7 +2119,8 @@
         "Artwork",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16659"
     },
     {
       "category": "Music",
@@ -2047,7 +2141,8 @@
         "Artwork",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16660"
     },
     {
       "category": "Music",
@@ -2068,7 +2163,8 @@
         "History",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16661"
     },
     {
       "category": "Music",
@@ -2090,7 +2186,8 @@
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html",
         "Source: https://www.factoryrecords.org/wake.php"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16662"
     },
     {
       "category": "Music",
@@ -2111,7 +2208,8 @@
         "Releases",
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16663"
     },
     {
       "category": "Music",
@@ -2133,7 +2231,8 @@
         "Source: https://en.wikipedia.org/wiki/Bite_(Altered_Images_album)",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16664"
     },
     {
       "category": "Music",
@@ -2154,7 +2253,8 @@
         "Artwork",
         "Source: https://www.allmusic.com/album/bite-mw0000471734"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16665"
     },
     {
       "category": "Music",
@@ -2175,7 +2275,8 @@
         "Personnel",
         "Source: https://www.qobuz.com/us-en/album/bite-altered-images/0888880651563"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16666"
     },
     {
       "category": "Music",
@@ -2197,7 +2298,8 @@
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html",
         "Source: https://www.allmusic.com/album/mw0000471734"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16667"
     },
     {
       "category": "Music",
@@ -2219,7 +2321,8 @@
         "Source: https://jazzrocksoul.com/artists/altered-images/",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16668"
     },
     {
       "category": "Music",
@@ -2240,7 +2343,8 @@
         "Personnel",
         "Source: https://www.outlineonline.co.uk/reviews/claire-grogan-of-altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16669"
     },
     {
       "category": "Music",
@@ -2261,7 +2365,8 @@
         "Tours",
         "Source: https://www.outlineonline.co.uk/reviews/claire-grogan-of-altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16670"
     },
     {
       "category": "Music",
@@ -2282,7 +2387,8 @@
         "Tours",
         "Source: https://www.outlineonline.co.uk/reviews/claire-grogan-of-altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16671"
     },
     {
       "category": "Music",
@@ -2304,7 +2410,8 @@
         "Source: https://charts.nz/artist/altered-images-4449",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16672"
     },
     {
       "category": "Music",
@@ -2326,7 +2433,8 @@
         "Source: https://charts.nz/artist/altered-images-4449",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16673"
     },
     {
       "category": "Music",
@@ -2347,7 +2455,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/altered-images-happy-birthday/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16674"
     },
     {
       "category": "Music",
@@ -2368,7 +2477,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/altered-images-happy-birthday/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16675"
     },
     {
       "category": "Music",
@@ -2390,7 +2500,8 @@
         "Source: https://catalog.afi.com/Film/57194-SIXTEEN-CANDLES?cxt=filmography",
         "Source: https://www.imdb.com/title/tt0088128/soundtrack/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16676"
     },
     {
       "category": "Music",
@@ -2411,7 +2522,8 @@
         "Tours",
         "Source: https://www.outlineonline.co.uk/reviews/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16677"
     },
     {
       "category": "Music",
@@ -2432,7 +2544,8 @@
         "Tours",
         "Source: https://www.outlineonline.co.uk/reviews/altered-images"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16678"
     },
     {
       "category": "Music",
@@ -2456,7 +2569,8 @@
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-happy-birthday-2cd-deluxe-gatefold-packaging/",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-pinky-blue-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16679"
     },
     {
       "category": "Music",
@@ -2478,7 +2592,8 @@
         "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16680"
     },
     {
       "category": "Music",
@@ -2500,7 +2615,8 @@
         "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16681"
     },
     {
       "category": "Music",
@@ -2522,7 +2638,8 @@
         "Source: https://swedishcharts.com/song/altered-images/happy-birthday-22233",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16682"
     },
     {
       "category": "Music",
@@ -2544,7 +2661,8 @@
         "Source: https://www.chartsurfer.de/artist/altered-images/happy-birthday-song_efec.html",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16683"
     },
     {
       "category": "Music",
@@ -2566,7 +2684,8 @@
         "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16684"
     },
     {
       "category": "Music",
@@ -2588,7 +2707,8 @@
         "Source: https://en.wikipedia.org/wiki/I_Could_Be_Happy",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16685"
     },
     {
       "category": "Music",
@@ -2609,7 +2729,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16686"
     },
     {
       "category": "Music",
@@ -2630,7 +2751,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16687"
     },
     {
       "category": "Music",
@@ -2651,7 +2773,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16688"
     },
     {
       "category": "Music",
@@ -2672,7 +2795,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16689"
     },
     {
       "category": "Music",
@@ -2693,7 +2817,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16690"
     },
     {
       "category": "Music",
@@ -2714,7 +2839,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16691"
     },
     {
       "category": "Music",
@@ -2735,7 +2861,8 @@
         "Film and TV",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16692"
     },
     {
       "category": "Music",
@@ -2756,7 +2883,8 @@
         "Rarities",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16693"
     },
     {
       "category": "Music",
@@ -2777,7 +2905,8 @@
         "Radio",
         "Source: https://en.wikipedia.org/wiki/List_of_Peel_Sessions"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16694"
     },
     {
       "category": "Music",
@@ -2798,7 +2927,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/altered-images-official-most-streamed-songs-in-the-uk-revealed-as-the-band-release-their-first-album-in-39-years__37267/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16695"
     },
     {
       "category": "Music",
@@ -2819,7 +2949,8 @@
         "Artwork",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16696"
     },
     {
       "category": "Music",
@@ -2838,9 +2969,11 @@
         "Altered Images",
         "Artist: Altered Images",
         "Production",
-        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
+        "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html",
+        "Source: https://www.qobuz.com/us-en/album/bite-altered-images/0888880651563"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16697"
     },
     {
       "category": "Music",
@@ -2861,7 +2994,8 @@
         "Production",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16698"
     },
     {
       "category": "Music",
@@ -2882,7 +3016,8 @@
         "Production",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16699"
     },
     {
       "category": "Music",
@@ -2904,7 +3039,8 @@
         "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)",
         "Source: https://www.officialcharts.com/chart-news/the-official-top-50-best-selling-songs-of-1981__32604/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16700"
     },
     {
       "category": "Music",
@@ -2925,7 +3061,8 @@
         "Career",
         "Source: https://www.lyndsanity.com/music/gary-kemp-talks-solo-album-anxiety-aging-grief-spandau-ballet-reunion-true-soul-train/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16701"
     },
     {
       "category": "Music",
@@ -2947,7 +3084,8 @@
         "Source: https://superdeluxeedition.com/interview/clare-grogan-on-altered-images-first-new-album-for-39-years/",
         "Source: https://www.classicpopmag.com/interviews/clare-grogan-interview-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16702"
     },
     {
       "category": "Music",
@@ -2968,7 +3106,8 @@
         "Songwriting",
         "Source: https://superdeluxeedition.com/interview/clare-grogan-on-altered-images-first-new-album-for-39-years/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16703"
     },
     {
       "category": "Music",
@@ -2989,7 +3128,8 @@
         "Career",
         "Source: https://www.ukmusicreviews.co.uk/interviews/interview-clare-grogan/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16704"
     },
     {
       "category": "Music",
@@ -3010,7 +3150,8 @@
         "Covers",
         "Source: https://en.wikipedia.org/wiki/Little_Town_Flirt"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16705"
     },
     {
       "category": "Music",
@@ -3031,7 +3172,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16706"
     },
     {
       "category": "Music",
@@ -3052,7 +3194,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16707"
     },
     {
       "category": "Music",
@@ -3074,7 +3217,8 @@
         "Source: https://todestrieb.co.uk/blogs/daily-noise/40-years-ago-altered-images-record-their-first-peel-session",
         "Source: https://jazzrocksoul.com/artists/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16708"
     },
     {
       "category": "Music",
@@ -3095,7 +3239,8 @@
         "Rarities",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16709"
     },
     {
       "category": "Music",
@@ -3116,7 +3261,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16710"
     },
     {
       "category": "Music",
@@ -3137,7 +3283,8 @@
         "Certifications",
         "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16711"
     },
     {
       "category": "Music",
@@ -3158,7 +3305,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16712"
     },
     {
       "category": "Music",
@@ -3178,9 +3326,11 @@
         "Artist: Altered Images",
         "Film and TV",
         "Source: https://www.legacyrecordings.com/releases/lady-bird-soundtrack-motion-picture/",
-        "Source: https://www.cuefinda.com/contributors/altered-images"
+        "Source: https://www.cuefinda.com/contributors/altered-images",
+        "Source: https://www.sonymusic.com/legacy/legacy-recordings-to-release-lady-bird-soundtrack-from-the-motion-picture-as-digital-album-on-january-12-2018-cd-edition-will-be-available-february-2-and-2lp-12-vinyl-edition-comes-out-friday/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16713"
     },
     {
       "category": "Music",
@@ -3201,7 +3351,8 @@
         "Videos",
         "Source: https://en.wikipedia.org/wiki/I_Could_Be_Happy"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16714"
     },
     {
       "category": "Music",
@@ -3223,7 +3374,8 @@
         "Source: https://en.wikipedia.org/wiki/I_Could_Be_Happy",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16715"
     },
     {
       "category": "Music",
@@ -3244,7 +3396,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16716"
     },
     {
       "category": "Music",
@@ -3265,7 +3418,8 @@
         "Singles",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16717"
     },
     {
       "category": "Music",
@@ -3286,7 +3440,8 @@
         "Reissues",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-bite-40th-anniversary-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16718"
     },
     {
       "category": "Music",
@@ -3307,7 +3462,8 @@
         "Production",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-bite-40th-anniversary-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16719"
     },
     {
       "category": "Music",
@@ -3328,7 +3484,8 @@
         "Reissues",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-bite-40th-anniversary-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16720"
     },
     {
       "category": "Music",
@@ -3349,7 +3506,8 @@
         "Covers",
         "Source: https://stereogum.com/23741/more_indie_rockers_visit_yo_gabba_gabba/news"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16721"
     },
     {
       "category": "Music",
@@ -3370,7 +3528,8 @@
         "Covers",
         "Source: https://radiomilwaukee.org/discover-music/5-oclock-shadow/2016-12-12/nouvellevaguecoversalteredimages"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16722"
     },
     {
       "category": "Music",
@@ -3392,7 +3551,8 @@
         "Source: https://www.banquetrecords.com/altered-images/the-return-of-the-teenage-popstar-%5Brsd22%5D/RSD2022-001",
         "Source: https://www.nme.com/news/music/record-store-day-2022-full-list-of-releases-3163023"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16723"
     },
     {
       "category": "Music",
@@ -3413,7 +3573,8 @@
         "EPs",
         "Source: https://sisterray.co.uk/products/the-adventures-of-teen-popstars-dupe-rsd-2022"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16724"
     },
     {
       "category": "Music",
@@ -3434,7 +3595,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16725"
     },
     {
       "category": "Music",
@@ -3455,7 +3617,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16726"
     },
     {
       "category": "Music",
@@ -3476,7 +3639,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16727"
     },
     {
       "category": "Music",
@@ -3497,7 +3661,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16728"
     },
     {
       "category": "Music",
@@ -3518,7 +3683,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16729"
     },
     {
       "category": "Music",
@@ -3539,7 +3705,8 @@
         "Certifications",
         "Source: https://en.wikipedia.org/wiki/I_Could_Be_Happy"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16730"
     },
     {
       "category": "Music",
@@ -3560,7 +3727,8 @@
         "Rarities",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16731"
     },
     {
       "category": "Music",
@@ -3581,7 +3749,8 @@
         "Releases",
         "Source: https://alteredimages.tmstor.es/product/101544"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16732"
     },
     {
       "category": "Music",
@@ -3602,7 +3771,8 @@
         "Tours",
         "Source: https://alteredimages.tmstor.es/product/101544"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16733"
     },
     {
       "category": "Music",
@@ -3624,7 +3794,8 @@
         "Source: https://alteredimages.tmstor.es/product/101544",
         "Source: https://sisterray.co.uk/products/mascara-streakz"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16734"
     },
     {
       "category": "Music",
@@ -3646,7 +3817,8 @@
         "Source: https://alteredimages.tmstor.es/product/101544",
         "Source: https://www.rarewaves.com/collections/vinyl-offers/products/0711297532517-mascara-streakz"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16735"
     },
     {
       "category": "Music",
@@ -3667,7 +3839,8 @@
         "Covers",
         "Source: https://www.allmusic.com/song/happy-birthday-mt0010643146"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16736"
     },
     {
       "category": "Music",
@@ -3688,7 +3861,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16737"
     },
     {
       "category": "Music",
@@ -3709,7 +3883,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16738"
     },
     {
       "category": "Music",
@@ -3730,7 +3905,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/18914/altered-images/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16739"
     },
     {
       "category": "Music",
@@ -3752,7 +3928,8 @@
         "Source: https://alteredimages.tmstor.es/product/101544",
         "Source: https://www.banquetrecords.com/altered-images/mascara-streakz/COOKCD825"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16740"
     },
     {
       "category": "Music",
@@ -3773,7 +3950,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16741"
     },
     {
       "category": "Music",
@@ -3794,7 +3972,8 @@
         "History",
         "Source: https://www.loudersound.com/features/i-love-the-exploited-altered-images-clare-grogan-on-how-punk-rock-changed-her-life"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16742"
     },
     {
       "category": "Music",
@@ -3816,7 +3995,8 @@
         "Source: https://www.glasgowist.com/rod-stewart-performs-at-specsavers-scottish-music-awards/",
         "Source: https://musicnewsscotland.com/2022/11/06/specsavers-scottish-music-awards-honours-the-best-homegrown-talent-at-this-years-star-studded-ceremony-in-support-of-nordoff-robbins-music-therapy-charity/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16743"
     },
     {
       "category": "Music",
@@ -3837,7 +4017,8 @@
         "Awards",
         "Source: https://www.sundaypost.com/fp/altered-images-the-view-and-dylan-john-thomas-to-play-at-barrowlands-for-specsavers-scottish-music-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16744"
     },
     {
       "category": "Music",
@@ -3858,7 +4039,8 @@
         "Reissues",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-pinky-blue-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16745"
     },
     {
       "category": "Music",
@@ -3879,13 +4061,14 @@
         "Albums",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-pinky-blue-2cd-deluxe-gatefold-packaging/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16746"
     }
   ],
   "checks": {
-    "internal": "All 181 current normalized written stems validated; four unique answer choices each, correct answer present. Compared complete version against 14,100 original indexed music records and 2,267 written questions from 20 held artist files (including ABBA), with zero exact normalized stem matches. No need to repeat this unchanged snapshot comparison. Does not establish absence of all fact-level or current-bank duplicates; permanent IDs not yet assigned.",
+    "internal": "181 unique normalized written stems and 181 unique reserved IDs, four distinct answer choices per question with correct answer present. Full current master snapshot and added packs screened for exact wording; other held JS packs and regular artist staging checked. Fact-level review limited to identified references, not exhaustive paraphrase detection.",
     "legacy": "Compared seven original questions in packs 33 and 55, avoided repeated artist-recording questions.",
-    "research": "Web results consulted for Official Charts artist and individual weekly charts, Cherry Red track listings, NME archive, Smash Hits poll summary, musician interview, Record Store Day, Qobuz credit listings and 2026 tour interview. Individual facts based on secondary sources require corroboration.; 30 November actual source review: Cherry Red Epic Years full track list, 45cat original UK singles, Official Charts, AllMusic Mascara Streakz credits, Qobuz, Classic Pop, Grogan interview, Record Store Day and Apple Music. New questions reflect these sources. Corrected earlier ambiguous Insects re-recording wording. NME Best New Act/Group wording varies by source. Remaining earlier claims still require individual verification.; Further 30 November pass: original UK/US sleeve credits (Chartsurfer), Bite credits (AllMusic, Qobuz, liner-note summary), 2019 Clare Grogan interview, New Zealand chart index, Official Charts 2023 reissue charts, AFI film catalogue, September 2026 Norwich tour review. Added BPI silver album certification from secondary source; primary BPI verification outstanding.; Actual additional web verification: Official Charts reissue chart peaks and 2022 streaming rundown; original Bite sleeve credits, including correction of Qobuz spelling Pete Vitesse to Peter Vettese; Swedish chart archive, Chartsurfer, historical discography compilation and overseas charts. Historical Australian/Irish/Canadian/South African and Billboard figures rely partly on referenced secondary chart summaries; primary BPI search and some chart sources inaccessible. Further verification before integration.; Rechecked international discography chart table, original Bite and Happy Birthday credits, John Peel session archive, Official Charts streaming ranking, and 2022 SuperDeluxeEdition first-hand interview. Both early album silver certifications and single silver supported by secondary sources citing BPI; direct award lookup unresolved. Full bank code search returned no results (not evidence of absence).; 30 November source verification: historical chart table and compilation listing, songwriter interview SuperDeluxeEdition, AllMusic credits, original sleeve transcription, official Record Store Day listing and Apple Music EP date, contemporary Smash Hits poll text, NME archive search excerpt and Gary Kemp interview. Replaced several weak source links and narrowed award/Universal Love School wording.; 30 November actual opened sources: 45cat UK single discography, Chartsurfer original Bite credits, Factory Records/LTM biography of Caesar, Official Charts artist chart, Wikipedia album/single chart table, Legacy Recordings Lady Bird soundtrack (new question). BPI targeted search did not return a direct record. Wikimedia original photo inspected and licence verified.; Actual opened source review: New Zealand chart archive search data; discography album and singles tables (Canadian, Australian, Irish, other charts); Official Charts streaming history; first-person Grogan interview; AFI Sixteen Candles catalogue and Legacy Lady Bird soundtrack; original Bite credit transcription; official Demon Music Group 2023 anniversary edition track listing; Stereogum 2008 Ting Tings coverage; Radio Milwaukee and Rambling Records Nouvelle Vague cover; Wikimedia Commons licence and original JPEG directly opened. Added nine verified candidates. No direct BPI result returned.; 30 November direct source review: Official Charts artist page confirms all nine original UK single peaks and all four studio album peaks; Demon 2023 Bite reissue confirms Edsel, split production and bonus-disc opener; historical discography tables confirm overseas figures and compilation dates; SuperDeluxeEdition first-person interview confirms songwriting anecdote; Todestrieb confirms first of three Peel sessions in October 1980; 2022 RSD EP retail listing and NME announcement identify omitted release. Added nine candidates. I Could Be Happy silver certification is secondary-source supported, pending direct BPI verification.; Latest direct source pass confirmed original UK singles/albums chart peaks, 2023 physical/vinyl charts, three weeks at UK No. 2 and both blocking singles (Official Charts); original international chart figures and compilations (discography tables); I Could Be Happy and Happy Birthday single certifications (secondary references to BPI); record-store EP format (Sister Ray/Banquet); Bite anniversary contents (Demon); keyboard credit spelling (AllMusic); and song split (Grogan interview). Clarified two stems to avoid inconsistent chart date convention and cassette track ambiguity.; Source review: artist's official deluxe digital album listing (six radio edits, Human League support, lead single and track order); AllMusic Wedding Present cover discography; Official Charts independent, Scottish and record store peaks; historical international chart table; AllMusic Bite additional keyboard credit; Wikimedia Commons original Flickr URL, date, licence and checksum confirmed. Added 10 candidates. Full current bank verification remains outstanding.; Actual opened sources this pass: Official Charts artist chart tables; artist's official shop track list; AllMusic cover and album credits; Sony/Legacy soundtrack; Demon Music Group 2024 reissues; historical chart tables; Clare Grogan's own 2024 interview corrects return-to-stage year from 2004 to 2002; contemporary Scottish Music Awards announcement and post-event report. Wikimedia source and original image opened. Attempted local image download failed.; This pass explicitly opened Official Charts artist chart tables (UK single/album peaks, Scottish/independent and Record Store charts), discography tables (all listed overseas chart peaks and compilation titles/dates), I Could Be Happy single page (video director, B-side, certification and chart reference), NME 2022 RSD announcement and retailer EP listing, Banquet/Rarewaves/Sister Ray Mascara Streakz listing, AllMusic and Pitchfork Wedding Present cover sources, Grogan interview (song split), IMDb Sixteen Candles and soundtrack index, 45cat singles listing, Demon Bite reissue, Music News Scotland 6 Nov 2022 award winners, and Commons file metadata and actual photograph. Added corroborating source tags. No additional questions for count alone.; Directly inspected Official Charts full artist tables, discography album and single tables, artist shop deluxe track list, SuperDeluxeEdition 2022 interview, Banquet/Sister Ray RSD listing, Classic Pop and SuperDeluxeEdition Bite reissue contents, AFI Sixteen Candles catalogue, Legacy Recordings Lady Bird soundtrack, 4 September 2026 Norwich review and Wikimedia Commons original file. All corresponding answers supported. Corrected dependent songwriting question to be standalone; revised unfair city photo question to source-supported festival context. No fresh written questions added.; Final snapshot comparison performed for all 181 current written stems. Official Charts directly confirms the 1981 year-end ranking (15), complete original UK and specialist chart peaks; official artist shop confirms deluxe radio edits and track ordering; discography tables confirm listed overseas figures and compilations; contemporary Glasgowist confirms Living Legend Award and Demon label confirms both silver albums. Direct BPI record retrieval not achieved.; Directly reopened official artist shop and Demon 2023 Bite reissue listing, and discography and individual singles chart tables; corroborated track order, six radio edits, Human League support, first single, reissue bonus-disc opener, split producer credits, international chart peaks and two single certifications (secondary BPI citations).",
+    "research": "Web results consulted for Official Charts artist and individual weekly charts, Cherry Red track listings, NME archive, Smash Hits poll summary, musician interview, Record Store Day, Qobuz credit listings and 2026 tour interview. Individual facts based on secondary sources require corroboration.; 30 November actual source review: Cherry Red Epic Years full track list, 45cat original UK singles, Official Charts, AllMusic Mascara Streakz credits, Qobuz, Classic Pop, Grogan interview, Record Store Day and Apple Music. New questions reflect these sources. Corrected earlier ambiguous Insects re-recording wording. NME Best New Act/Group wording varies by source. Remaining earlier claims still require individual verification.; Further 30 November pass: original UK/US sleeve credits (Chartsurfer), Bite credits (AllMusic, Qobuz, liner-note summary), 2019 Clare Grogan interview, New Zealand chart index, Official Charts 2023 reissue charts, AFI film catalogue, September 2026 Norwich tour review. Added BPI silver album certification from secondary source; primary BPI verification outstanding.; Actual additional web verification: Official Charts reissue chart peaks and 2022 streaming rundown; original Bite sleeve credits, including correction of Qobuz spelling Pete Vitesse to Peter Vettese; Swedish chart archive, Chartsurfer, historical discography compilation and overseas charts. Historical Australian/Irish/Canadian/South African and Billboard figures rely partly on referenced secondary chart summaries; primary BPI search and some chart sources inaccessible. Further verification before integration.; Rechecked international discography chart table, original Bite and Happy Birthday credits, John Peel session archive, Official Charts streaming ranking, and 2022 SuperDeluxeEdition first-hand interview. Both early album silver certifications and single silver supported by secondary sources citing BPI; direct award lookup unresolved. Full bank code search returned no results (not evidence of absence).; 30 November source verification: historical chart table and compilation listing, songwriter interview SuperDeluxeEdition, AllMusic credits, original sleeve transcription, official Record Store Day listing and Apple Music EP date, contemporary Smash Hits poll text, NME archive search excerpt and Gary Kemp interview. Replaced several weak source links and narrowed award/Universal Love School wording.; 30 November actual opened sources: 45cat UK single discography, Chartsurfer original Bite credits, Factory Records/LTM biography of Caesar, Official Charts artist chart, Wikipedia album/single chart table, Legacy Recordings Lady Bird soundtrack (new question). BPI targeted search did not return a direct record. Wikimedia original photo inspected and licence verified.; Actual opened source review: New Zealand chart archive search data; discography album and singles tables (Canadian, Australian, Irish, other charts); Official Charts streaming history; first-person Grogan interview; AFI Sixteen Candles catalogue and Legacy Lady Bird soundtrack; original Bite credit transcription; official Demon Music Group 2023 anniversary edition track listing; Stereogum 2008 Ting Tings coverage; Radio Milwaukee and Rambling Records Nouvelle Vague cover; Wikimedia Commons licence and original JPEG directly opened. Added nine verified candidates. No direct BPI result returned.; 30 November direct source review: Official Charts artist page confirms all nine original UK single peaks and all four studio album peaks; Demon 2023 Bite reissue confirms Edsel, split production and bonus-disc opener; historical discography tables confirm overseas figures and compilation dates; SuperDeluxeEdition first-person interview confirms songwriting anecdote; Todestrieb confirms first of three Peel sessions in October 1980; 2022 RSD EP retail listing and NME announcement identify omitted release. Added nine candidates. I Could Be Happy silver certification is secondary-source supported, pending direct BPI verification.; Latest direct source pass confirmed original UK singles/albums chart peaks, 2023 physical/vinyl charts, three weeks at UK No. 2 and both blocking singles (Official Charts); original international chart figures and compilations (discography tables); I Could Be Happy and Happy Birthday single certifications (secondary references to BPI); record-store EP format (Sister Ray/Banquet); Bite anniversary contents (Demon); keyboard credit spelling (AllMusic); and song split (Grogan interview). Clarified two stems to avoid inconsistent chart date convention and cassette track ambiguity.; Source review: artist's official deluxe digital album listing (six radio edits, Human League support, lead single and track order); AllMusic Wedding Present cover discography; Official Charts independent, Scottish and record store peaks; historical international chart table; AllMusic Bite additional keyboard credit; Wikimedia Commons original Flickr URL, date, licence and checksum confirmed. Added 10 candidates. Full current bank verification remains outstanding.; Actual opened sources this pass: Official Charts artist chart tables; artist's official shop track list; AllMusic cover and album credits; Sony/Legacy soundtrack; Demon Music Group 2024 reissues; historical chart tables; Clare Grogan's own 2024 interview corrects return-to-stage year from 2004 to 2002; contemporary Scottish Music Awards announcement and post-event report. Wikimedia source and original image opened. Attempted local image download failed.; This pass explicitly opened Official Charts artist chart tables (UK single/album peaks, Scottish/independent and Record Store charts), discography tables (all listed overseas chart peaks and compilation titles/dates), I Could Be Happy single page (video director, B-side, certification and chart reference), NME 2022 RSD announcement and retailer EP listing, Banquet/Rarewaves/Sister Ray Mascara Streakz listing, AllMusic and Pitchfork Wedding Present cover sources, Grogan interview (song split), IMDb Sixteen Candles and soundtrack index, 45cat singles listing, Demon Bite reissue, Music News Scotland 6 Nov 2022 award winners, and Commons file metadata and actual photograph. Added corroborating source tags. No additional questions for count alone.; Directly inspected Official Charts full artist tables, discography album and single tables, artist shop deluxe track list, SuperDeluxeEdition 2022 interview, Banquet/Sister Ray RSD listing, Classic Pop and SuperDeluxeEdition Bite reissue contents, AFI Sixteen Candles catalogue, Legacy Recordings Lady Bird soundtrack, 4 September 2026 Norwich review and Wikimedia Commons original file. All corresponding answers supported. Corrected dependent songwriting question to be standalone; revised unfair city photo question to source-supported festival context. No fresh written questions added.; Final snapshot comparison performed for all 181 current written stems. Official Charts directly confirms the 1981 year-end ranking (15), complete original UK and specialist chart peaks; official artist shop confirms deluxe radio edits and track ordering; discography tables confirm listed overseas figures and compilations; contemporary Glasgowist confirms Living Legend Award and Demon label confirms both silver albums. Direct BPI record retrieval not achieved.; Directly reopened official artist shop and Demon 2023 Bite reissue listing, and discography and individual singles chart tables; corroborated track order, six radio edits, Human League support, first single, reissue bonus-disc opener, split producer credits, international chart peaks and two single certifications (secondary BPI citations).; Verified full historical chart/compilation tables, actual artist-shop track listing and six radio edits, Grogan's account of the song split, Sony soundtrack release, original Bite sleeve credit transcription, AllMusic and Qobuz Mascara Streakz credits, and 2022 record-store release listing. Added stronger direct source links to relevant existing questions.",
     "awards": "NME 1981 Best New Act verified against award archive search result; Smash Hits 24 December 1981 issue confirms Most Promising New Act for 1982 in indexed page text (page screenshot unavailable, HTTP 403). Both early album silver certifications corroborated by secondary sources citing BPI; direct BPI certified-awards link returned HTTP 404. Single silver remains secondary-source supported. Direct BPI landing page and embedded search interface now accessible at https://certified-awards.bpi.co.uk/ but individual search results not exposed by available web retrieval. Four silver certifications supported by cited secondary sources; no claim of direct BPI confirmation. 2022 Scottish Music Awards Living Legend Award added from contemporary announcement and post-event reporting. Both album silver certifications now corroborated directly by Edsel/Demon reissue label catalogue; BPI individual search not retrieved.",
     "newerConnectedPacks": {
       "packs": [
@@ -3940,6 +4123,51 @@
       "additionalExactStemMatches": 0,
       "latestMusicIdInSnapshot": 15189,
       "note": "Archive parsed successfully across all 804 exported packs; 181 normalized question hashes compared, no matches. Five additional packs compared in previous current-branch pass. Older pack edits after ZIP snapshot not excluded; compare changes and ID reservations at integration."
+    },
+    "branchComparison": {
+      "archiveCommit": "6bc508f68aafa1dc6f083b6df035e99d926af0c4",
+      "masterHead": "0a0924b98587ff35a2417f7ded952a48c51194d8",
+      "changedFiles": [
+        "quiz_bank.js",
+        "quiz_pack823.js",
+        "quiz_pack825.js",
+        "quiz_pack827.js",
+        "quiz_pack829.js",
+        "quiz_pack831.js"
+      ],
+      "oldPackChanges": 0,
+      "neonBranchAdditionalFiles": [
+        "quiz_bank_sync.js"
+      ],
+      "note": "No older pack changed since the ZIP; five added packs already screened."
+    },
+    "otherHeldPacks": {
+      "packs": [
+        788,
+        790,
+        792,
+        794,
+        796,
+        798,
+        800,
+        833,
+        835,
+        837,
+        839
+      ],
+      "questions": 1376,
+      "exactNormalizedStemMatches": 0,
+      "maxMusicId": 16565,
+      "allRead": true
+    },
+    "idReservation": {
+      "range": [
+        "music_16566",
+        "music_16746"
+      ],
+      "count": 181,
+      "highestExistingOrReservedMusicId": 16565,
+      "scope": "Master ZIP plus five newer packs, 11 held JS packs, 21 artist staging/handover files and branch comparisons; revalidate before integration."
     }
   },
   "pictures": {
@@ -4027,9 +4255,12 @@
     "status": "No cleared lyric candidate identified. The identified covers Little Town Flirt (1962), Song Sung Blue (1972) and Jeepster (1971) are modern copyrighted songs; title-completion questions retained. Other rare recordings still require rights review; no unlicensed lyrics added."
   },
   "outstanding": [
-    "Residual individual factual verification and direct BPI record retrieval.",
-    "Check any older bank changes since ZIP snapshot and other held pack ID reservations before allocating permanent IDs; full archive and five newer packs now screened, plus 20 staging files. Do not repeat unchanged comparison.",
-    "Picture binary transfer/rendering; album artwork permissions and masking.",
-    "No live integration until Neon available."
+    "Direct BPI individual records remain unavailable; residual individual fact verification not represented as fully complete.",
+    "Picture binary transfer/rendering; album artwork permission and masking.",
+    "Recheck any changes after the checked heads and reserved ID range before integration; no live integration until Neon available."
+  ],
+  "reservedIDs": [
+    "music_16566",
+    "music_16746"
   ]
 }
