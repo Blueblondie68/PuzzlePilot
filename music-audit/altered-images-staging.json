@@ -5135,7 +5135,50 @@
         "https://en.wikipedia.org/wiki/Pinky_Blue"
       ],
       "duplicateScope": "ZIP loaded 81,965 questions; direct artist references reviewed (7 legacy music and one TV); 14 newer and held packs inspected for artist references and new IDs. Two newer packs and separate staging files still require updated ID and exact stem check before integration.",
-      "internalValidation": "186 distinct IDs and normalized stems; all four-option answers valid"
+      "internalValidation": "186 distinct IDs and normalized stems; all four-option answers valid",
+      "finalChecks": {
+        "archive": {
+          "count": 81965,
+          "matches": 0
+        },
+        "files": [
+          {
+            "path": "quiz_pack829.js",
+            "count": 159,
+            "matches": []
+          },
+          {
+            "path": "quiz_pack831.js",
+            "count": 121,
+            "matches": []
+          },
+          {
+            "path": "music-audit/4-non-blondes-staging.json",
+            "count": 71,
+            "matches": []
+          },
+          {
+            "path": "music-audit/abba-written-verification.json",
+            "count": 318,
+            "matches": []
+          },
+          {
+            "path": "music-audit/ace-staging.json",
+            "count": 72,
+            "matches": []
+          },
+          {
+            "path": "music-audit/althea-donna-staging.json",
+            "count": 57,
+            "matches": []
+          },
+          {
+            "path": "music-audit/annie-lennox-staging.json",
+            "count": 251,
+            "matches": []
+          }
+        ]
+      }
     }
   },
   "pictures": {
