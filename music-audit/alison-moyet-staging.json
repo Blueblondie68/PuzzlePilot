@@ -4397,6 +4397,57 @@
           "matches": [],
           "artistRefs": []
         }
+      ],
+      "held": [
+        {
+          "pack": 788,
+          "count": 56,
+          "maxMusicId": 15614,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 790,
+          "count": 109,
+          "maxMusicId": 15723,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 792,
+          "count": 217,
+          "maxMusicId": 15940,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 794,
+          "count": 119,
+          "maxMusicId": 16059,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 796,
+          "count": 197,
+          "maxMusicId": 16256,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 798,
+          "count": 67,
+          "maxMusicId": 16323,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 800,
+          "count": 242,
+          "maxMusicId": 16565,
+          "matches": [],
+          "artistRefs": []
+        }
       ]
     }
   },
