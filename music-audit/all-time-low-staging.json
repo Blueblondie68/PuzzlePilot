@@ -1,7 +1,7 @@
 {
   "artist": "All Time Low",
   "proposedPack": null,
-  "status": "HELD — 96 written draft questions; no IDs or live connection",
+  "status": "HELD — 110 written drafts; no IDs or live connection",
   "originalPacks": [
     109
   ],
@@ -2032,6 +2032,300 @@
         "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What US certification did Dear Maria, Count Me In reach in March 2021?",
+      "answers": [
+        "Double platinum",
+        "Gold",
+        "Diamond",
+        "Triple platinum"
+      ],
+      "correctAnswer": "Double platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Certifications",
+        "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low single from Nothing Personal received US gold certification in March 2021?",
+      "answers": [
+        "Hello, Brooklyn",
+        "Stella",
+        "Therapy",
+        "Damned If I Do Ya (Damned If I Don't)"
+      ],
+      "correctAnswer": "Damned If I Do Ya (Damned If I Don't)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Certifications",
+        "Source: https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Blink-182 member appears on All Time Low's Tidal Waves?",
+      "answers": [
+        "Tom DeLonge",
+        "Matt Skiba",
+        "Mark Hoppus",
+        "Travis Barker"
+      ],
+      "correctAnswer": "Mark Hoppus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/future-hearts-mw0002809711"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Good Charlotte singer guests on Bail Me Out?",
+      "answers": [
+        "Dean Butterworth",
+        "Joel Madden",
+        "Benji Madden",
+        "Paul Thomas"
+      ],
+      "correctAnswer": "Joel Madden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/future-hearts-mw0002809711"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the title of the expanded edition of Don't Panic: It's _____ Now!",
+      "answers": [
+        "Longer",
+        "Later",
+        "Louder",
+        "Better"
+      ],
+      "correctAnswer": "Longer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Fall Out Boy singer co-wrote Outlines?",
+      "answers": [
+        "Pete Wentz",
+        "Joe Trohman",
+        "Andy Hurley",
+        "Patrick Stump"
+      ],
+      "correctAnswer": "Patrick Stump",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.mlb.com/news/mlbfancavecom-concert-series-all-time-low/c-38408570"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which former Acceptance vocalist features on the original studio recording of Outlines?",
+      "answers": [
+        "Joel Madden",
+        "Mark Hoppus",
+        "Jason Vena",
+        "Josh Franceschi"
+      ],
+      "correctAnswer": "Jason Vena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.mlb.com/news/mlbfancavecom-concert-series-all-time-low/c-38408570"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which 2009 album did All Time Low revisit in a 2019 live-in-studio anniversary recording?",
+      "answers": [
+        "Dirty Work",
+        "Nothing Personal",
+        "So Wrong, It's Right",
+        "The Party Scene"
+      ],
+      "correctAnswer": "Nothing Personal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Re-recordings",
+        "Source: https://www.altpress.com/all-time-low-nothing-personal-interview-alex-gaskarth/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What position did Straight to DVD II reach on the main UK Albums Chart?",
+      "answers": [
+        "40",
+        "7",
+        "15",
+        "1"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/albums/all-time-low-straight-to-dvd-2-past-present-future/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which city hosted the opening date of All Time Low's January 2026 UK arena tour?",
+      "answers": [
+        "Cardiff",
+        "Manchester",
+        "London",
+        "Glasgow"
+      ],
+      "correctAnswer": "Glasgow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Tours",
+        "Source: https://www.nme.com/news/music/all-time-low-announce-new-album-everyones-talking-with-details-of-2026-uk-and-european-arena-tour-3878254"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which London arena hosted All Time Low on 24 January 2026?",
+      "answers": [
+        "Alexandra Palace",
+        "Royal Albert Hall",
+        "The O2",
+        "Wembley Arena"
+      ],
+      "correctAnswer": "The O2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Tours",
+        "Source: https://www.theo2.co.uk/events/detail/all-time-low-2026"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which song opens the expanded edition of Don't Panic?",
+      "answers": [
+        "For Baltimore",
+        "The Reckless and the Brave",
+        "Outlines",
+        "Backseat Serenade"
+      ],
+      "correctAnswer": "The Reckless and the Brave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the All Time Low song title If These Sheets Were _____.",
+      "answers": [
+        "States",
+        "Stars",
+        "Songs",
+        "Streets"
+      ],
+      "correctAnswer": "States",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album's expanded edition includes acoustic versions of For Baltimore and Backseat Serenade?",
+      "answers": [
+        "Dirty Work",
+        "Future Hearts",
+        "Nothing Personal",
+        "Don't Panic"
+      ],
+      "correctAnswer": "Don't Panic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Album editions",
+        "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2085,6 +2379,21 @@
         "https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
       "internal": "Unique normalised prompts, four distinct answers, correct choice present. Bank-wide checks pending; US certification is secondary archive, not direct RIAA."
+    },
+    "followup": {
+      "date": "2026-11-30",
+      "added": 14,
+      "verification": "New questions checked against opened or indexed sources; US certification based on contemporary reporting, direct RIAA pending. Official Charts verified Dirty Work 20, Don't Panic 9, Tell Me I'm Alive 12, Everyone's Talking! 68, Straight to DVD II 40. Bank-wide checks pending.",
+      "sources": [
+        "https://headlineplanet.com/home/2021/03/18/all-time-lows-dear-maria-count-me-in-earns-2x-platinum-certification-damned-if-i-do-ya-reaches-gold/",
+        "https://www.allmusic.com/album/future-hearts-mw0002809711",
+        "https://alltimelowstore.com/products/dont-panic-its-longer-now-cd",
+        "https://www.mlb.com/news/mlbfancavecom-concert-series-all-time-low/c-38408570",
+        "https://www.altpress.com/all-time-low-nothing-personal-interview-alex-gaskarth/",
+        "https://www.officialcharts.com/albums/all-time-low-straight-to-dvd-2-past-present-future/",
+        "https://www.nme.com/news/music/all-time-low-announce-new-album-everyones-talking-with-details-of-2026-uk-and-european-arena-tour-3878254",
+        "https://www.theo2.co.uk/events/detail/all-time-low-2026"
+      ]
     }
   },
   "outstanding": [
