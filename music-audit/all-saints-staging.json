@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 144 written drafts, no IDs, no live connection",
+  "status": "HELD — 152 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -3054,6 +3054,175 @@
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which award did All Saints win at the 2001 NME Carling Awards?",
+      "answers": [
+        "Best Pop Act",
+        "Best Live Act",
+        "Best British Band",
+        "Best Album"
+      ],
+      "correctAnswer": "Best Pop Act",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.nme.com/news/music/u2-612-1396550",
+        "Source: https://www.nme.com/nme-awards/awards-history/2001-606148"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which three categories featured All Saints or their recordings in Classic Pop's 2018 Reader Awards nominations?",
+      "answers": [
+        "Group, Video and Live Act of the Year",
+        "Album, Reissue and Video of the Year",
+        "Group, Live Act and Reissue of the Year",
+        "Group, Album and Single of the Year"
+      ],
+      "correctAnswer": "Group, Album and Single of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.classicpopmag.com/magazine/2018-reader-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints album was nominated for Album of the Year in Classic Pop's 2018 reader poll?",
+      "answers": [
+        "Studio 1",
+        "Saints & Sinners",
+        "Testament",
+        "Red Flag"
+      ],
+      "correctAnswer": "Testament",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.classicpopmag.com/magazine/2018-reader-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single was shortlisted for the 2018 Popjustice Twenty Quid Music Prize?",
+      "answers": [
+        "One Woman Man",
+        "Love Lasts Forever",
+        "After All",
+        "One Strike"
+      ],
+      "correctAnswer": "Love Lasts Forever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.thelineofbestfit.com/News/latest-news/lets-eat-grandma-all-saints-rita-ora-popjustice-twenty-quid-prize"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Westlife single won the ITV Record of the Year vote in 2000, ahead of All Saints' Pure Shores?",
+      "answers": [
+        "My Love",
+        "Flying Without Wings",
+        "Swear It Again",
+        "Uptown Girl"
+      ],
+      "correctAnswer": "My Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-12-23.pdf#page=82"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Where did Pure Shores finish in the public vote for ITV's Record of the Year in 2000?",
+      "answers": [
+        "Second",
+        "Fourth",
+        "Tenth",
+        "Seventh"
+      ],
+      "correctAnswer": "Seventh",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-12-23.pdf#page=82"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Westlife single topped the UK chart when All Saints' Rock Steady reached its peak of No. 3 on 12 November 2006?",
+      "answers": [
+        "Amazing",
+        "Home",
+        "The Rose",
+        "You Raise Me Up"
+      ],
+      "correctAnswer": "The Rose",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/20061112/750140/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which album was at No. 1 when All Saints' debut first reached No. 2 on the UK albums chart dated 11 January 1998?",
+      "answers": [
+        "Life Thru a Lens by Robbie Williams",
+        "Urban Hymns by The Verve",
+        "Spiceworld by Spice Girls",
+        "Let's Talk About Love by Celine Dion"
+      ],
+      "correctAnswer": "Urban Hymns by The Verve",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/albums-chart/19980111/7502/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3243,6 +3412,20 @@
         "https://www.classicpopmag.com/features/all-saints-testament-interview/"
       ],
       "notes": "Edison awarding body's original 1999 winners archive confirms international newcomer win. Label-supplied Qobuz full track credits directly inspected for Red Flag and Testament; interview corroborates executive producer. Original single listing supports I Remember B-side. MTV 1998 nominee tables supported by contemporary indexed reports; primary nominee announcement still to locate. Other award leads include Classic Pop 2018 reader awards issue 49 (publisher announcement confirms issue but not shortlist), Popjustice, NRJ, NME and Record of the Year. No external duplicate/ID checks yet."
+    },
+    "awardNearMissPass": {
+      "date": "2026-11-30",
+      "added": 8,
+      "sources": [
+        "https://www.classicpopmag.com/magazine/2018-reader-awards/",
+        "https://www.nme.com/news/music/u2-612-1396550",
+        "https://www.nme.com/nme-awards/awards-history/2001-606148",
+        "https://www.thelineofbestfit.com/News/latest-news/lets-eat-grandma-all-saints-rita-ora-popjustice-twenty-quid-prize",
+        "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-12-23.pdf#page=82",
+        "https://www.officialcharts.com/charts/uk-top-40-singles-chart/20061112/750140/",
+        "https://www.officialcharts.com/charts/albums-chart/19980111/7502/"
+      ],
+      "notes": "Classic Pop original 2 January 2019 nomination announcement confirms group, album (Testament) and single (Love Lasts Forever) for 2018 poll; final results not yet retrieved. NME 2001 winners list indexed directly confirms Best Pop Act win, contrary to secondary nomination-only table; full page returned 403. Contemporary Billboard 23 Dec 2000 p64 confirms all finalist point totals and Westlife winner; page image returned 403, extracted text available. Line of Best Fit dated 27 July 2018 names Love Lasts Forever, despite erroneous 2016 subheading. Official Charts weekly records directly checked 12 Nov 2006 and 11 Jan 1998. NRJ website winner Alizee confirmed by award body; All Saints nomination not yet independently verified. Virgin Media and other award leads remain open. Bank-wide duplicate and IDs pending."
     }
   },
   "outstanding": [
