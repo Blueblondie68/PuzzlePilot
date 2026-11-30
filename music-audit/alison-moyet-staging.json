@@ -5835,7 +5835,19 @@
         "correctAnswer": "Ipswich",
         "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_-_Key_Tour_-_Ipswich_Regent_1st_March_2025.jpg",
         "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Alison_Moyet_-_Key_Tour_-_Ipswich_Regent_1st_March_2025.jpg",
-        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+        "status": "Licensed source recorded; contextual draft only; image bytes unavailable; no ID assigned.",
+        "assetKey": "alison-moyet-photo-1",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Picture round",
+          "Live"
+        ],
+        "attributionTiming": "Show credit and licence with question where non-revealing; show full source link after answer if filename reveals answer."
       },
       {
         "file": "Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
@@ -5853,7 +5865,19 @@
         "correctAnswer": "Berlin",
         "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
         "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
-        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+        "status": "Licensed source recorded; contextual draft only; image bytes unavailable; no ID assigned.",
+        "assetKey": "alison-moyet-photo-2",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Picture round",
+          "Live"
+        ],
+        "attributionTiming": "Show credit and licence with question where non-revealing; show full source link after answer if filename reveals answer."
       },
       {
         "file": "Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
@@ -5871,7 +5895,19 @@
         "correctAnswer": "Apollo Theatre",
         "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
         "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
-        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+        "status": "Licensed source recorded; contextual draft only; image bytes unavailable; no ID assigned.",
+        "assetKey": "alison-moyet-photo-3",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Picture round",
+          "Live"
+        ],
+        "attributionTiming": "Show credit and licence with question where non-revealing; show full source link after answer if filename reveals answer."
       },
       {
         "file": "Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
@@ -5889,62 +5925,274 @@
         "correctAnswer": "Hamburg",
         "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
         "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
-        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+        "status": "Licensed source recorded; contextual draft only; image bytes unavailable; no ID assigned.",
+        "assetKey": "alison-moyet-photo-4",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Picture round",
+          "Live"
+        ],
+        "attributionTiming": "Show credit and licence with question where non-revealing; show full source link after answer if filename reveals answer."
       }
     ],
     "albumCovers": [
       {
         "title": "Alf",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Alf",
+          "Raindancing",
+          "Essex",
+          "The Turn"
+        ],
+        "correctAnswer": "Alf",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-1",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Raindancing",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Hoodoo",
+          "Hometime",
+          "the minutes",
+          "Raindancing"
+        ],
+        "correctAnswer": "Raindancing",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-2",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Hoodoo",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Voice",
+          "Other",
+          "Hoodoo",
+          "Essex"
+        ],
+        "correctAnswer": "Hoodoo",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-3",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Essex",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Key",
+          "Essex",
+          "Hometime",
+          "The Turn"
+        ],
+        "correctAnswer": "Essex",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-4",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Hometime",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Hometime",
+          "Voice",
+          "the minutes",
+          "Alf"
+        ],
+        "correctAnswer": "Hometime",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-5",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Voice",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "The Turn",
+          "Other",
+          "Raindancing",
+          "Voice"
+        ],
+        "correctAnswer": "Voice",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-6",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "The Turn",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Key",
+          "Hoodoo",
+          "The Turn",
+          "the minutes"
+        ],
+        "correctAnswer": "The Turn",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-7",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "the minutes",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Essex",
+          "the minutes",
+          "Other",
+          "Alf"
+        ],
+        "correctAnswer": "the minutes",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-8",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Other",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Other",
+          "Key",
+          "Raindancing",
+          "Hometime"
+        ],
+        "correctAnswer": "Other",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-9",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       },
       {
         "title": "Key",
         "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
-        "status": "Artwork rights and title masking not established; held"
+        "status": "Artwork rights and title masking not established; held",
+        "category": "Music",
+        "topic": "Alison Moyet",
+        "question": "Which Alison Moyet album is shown on this cover?",
+        "answers": [
+          "Alf",
+          "Hoodoo",
+          "Voice",
+          "Key"
+        ],
+        "correctAnswer": "Key",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Alison Moyet",
+          "Artist: Alison Moyet",
+          "Albums",
+          "Picture round"
+        ],
+        "assetKey": "alison-moyet-cover-10",
+        "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       }
     ],
-    "localDownload": "Attempted 2010 concert photograph; upload.wikimedia.org DNS resolution failed in local container.",
-    "status": "Four licensed concert photographs located; ten cover candidates held. No picture questions included in written pack."
+    "localDownload": "Retried Wikimedia original on 2026-11-30; container DNS resolution failed before any bytes were received.",
+    "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
   }
 }
