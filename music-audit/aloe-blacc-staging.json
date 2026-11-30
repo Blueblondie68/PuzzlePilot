@@ -1,7 +1,7 @@
 {
   "artist": "Aloe Blacc",
   "proposedPack": 822,
-  "status": "HELD — initial 25 written questions; no IDs or live connection",
+  "status": "HELD — 55 written drafts; no IDs or live connection",
   "originalPacks": [
     159
   ],
@@ -533,6 +533,636 @@
         "Source: https://www.officialcharts.com/artist/6825/aloe-blacc/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What is Aloe Blacc's birth name?",
+      "answers": [
+        "Nathaniel James Cole",
+        "John Roger Stephens",
+        "Christopher Maurice Brown",
+        "Egbert Nathaniel Dawkins III"
+      ],
+      "correctAnswer": "Egbert Nathaniel Dawkins III",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/aloe-blacc-debuts-at-number-1-with-the-man__3942/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which single was at UK number one on 5 June 2011, when I Need a Dollar peaked at number two?",
+      "answers": [
+        "Mr Saxobeat",
+        "Party Rock Anthem",
+        "Give Me Everything",
+        "The Lazy Song"
+      ],
+      "correctAnswer": "Give Me Everything",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/20110605/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which band's She Looks So Perfect was displaced by The Man at the UK number one spot in 2014?",
+      "answers": [
+        "McFly",
+        "5 Seconds of Summer",
+        "One Direction",
+        "The Vamps"
+      ],
+      "correctAnswer": "5 Seconds of Summer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/aloe-blacc-debuts-at-number-1-with-the-man__3942/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was the UK Albums Chart peak of Good Things?",
+      "answers": [
+        "8",
+        "2",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6825/aloe-blacc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was the UK Albums Chart peak of Lift Your Spirit?",
+      "answers": [
+        "1",
+        "8",
+        "22",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6825/aloe-blacc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What UK Singles Chart peak did Aloe Blacc's own acoustic version of Wake Me Up achieve?",
+      "answers": [
+        "6",
+        "20",
+        "69",
+        "1"
+      ],
+      "correctAnswer": "69",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6825/aloe-blacc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which posthumously released Avicii single featuring Aloe Blacc reached number six in the UK in 2019?",
+      "answers": [
+        "Waiting for Love",
+        "SOS",
+        "Heaven",
+        "Levels"
+      ],
+      "correctAnswer": "SOS",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/6825/aloe-blacc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which foundation was set to benefit from the proceeds of SOS?",
+      "answers": [
+        "Tim Bergling Foundation",
+        "Elton John AIDS Foundation",
+        "Make-A-Wish Foundation",
+        "The Prince's Trust"
+      ],
+      "correctAnswer": "Tim Bergling Foundation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Charity",
+        "Source: https://www.officialcharts.com/chart-news/aviciis-posthumous-single-sos-featuring-aloe-blacc-is-number-1-on-the-uks-official-trending-chart__26144/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which song opens Aloe Blacc's debut album Shine Through?",
+      "answers": [
+        "Busking",
+        "Long Time Coming",
+        "Bailar - Scene I",
+        "Whole World"
+      ],
+      "correctAnswer": "Whole World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://www.allmusic.com/album/r828592"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Under what title did Aloe Blacc adapt Sam Cooke's A Change Is Gonna Come on Shine Through?",
+      "answers": [
+        "Good Things",
+        "Life So Hard",
+        "Long Time Coming",
+        "Whole World"
+      ],
+      "correctAnswer": "Long Time Coming",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://www.allmusic.com/album/r828592"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which producer worked on Long Time Coming for Shine Through?",
+      "answers": [
+        "Timbaland",
+        "Oh No",
+        "Pharrell Williams",
+        "Mark Ronson"
+      ],
+      "correctAnswer": "Oh No",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Production",
+        "Source: https://www.allmusic.com/album/r828592"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which band originally recorded Femme Fatale, covered by Aloe Blacc on Good Things?",
+      "answers": [
+        "The Velvet Underground",
+        "The Doors",
+        "The Kinks",
+        "The Byrds"
+      ],
+      "correctAnswer": "The Velvet Underground",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://music.apple.com/us/album/good-things-deluxe-edition/469302521"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which album features Green Lights and Loving You Is Killing Me?",
+      "answers": [
+        "Shine Through",
+        "Lift Your Spirit",
+        "Stand Together",
+        "Good Things"
+      ],
+      "correctAnswer": "Good Things",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://aloeblacc1.bandcamp.com/album/good-things"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Complete the Aloe Blacc song title Mama Hold My _____.",
+      "answers": [
+        "Dream",
+        "Love",
+        "Hand",
+        "Heart"
+      ],
+      "correctAnswer": "Hand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Missing words: titles",
+        "Source: https://aloeblacc1.bandcamp.com/album/good-things"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which producer collaborated with Aloe Blacc on Love Is the Answer?",
+      "answers": [
+        "Calvin Harris",
+        "Pharrell Williams",
+        "David Guetta",
+        "Exile"
+      ],
+      "correctAnswer": "Pharrell Williams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Production",
+        "Source: https://www.allmusic.com/album/lift-your-spirit-mw0002586642"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which album includes Can You Do This and Red Velvet Seat?",
+      "answers": [
+        "Lift Your Spirit",
+        "Good Things",
+        "All Love Everything",
+        "Shine Through"
+      ],
+      "correctAnswer": "Lift Your Spirit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://www.allmusic.com/album/lift-your-spirit-mw0002586642"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which album opens with Family?",
+      "answers": [
+        "Good Things",
+        "Lift Your Spirit",
+        "Stand Together",
+        "All Love Everything"
+      ],
+      "correctAnswer": "All Love Everything",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://aloeblacc.shop.musictoday.com/product/Y9DDAB03/all-love-everything-digital-download"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which album includes I Do and My Way?",
+      "answers": [
+        "Christmas Funk",
+        "Shine Through",
+        "All Love Everything",
+        "Good Things"
+      ],
+      "correctAnswer": "All Love Everything",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://www.roughtrade.com/en-gb/product/aloe-blacc/all-love-everything"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which single introduced Aloe Blacc's 2025 album Stand Together?",
+      "answers": [
+        "Green Lights",
+        "Don't Go Alone",
+        "My Way",
+        "The Man"
+      ],
+      "correctAnswer": "Don't Go Alone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Singles",
+        "Source: https://standtogether.org/newsroom/strong-safe-communities/aloe-blacc-announces-new-album-stand-together-out-feb-28-on-good-morning-america-with-performance-of-lead-single-dont-go-alone"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which US breakfast television programme hosted the announcement of Stand Together?",
+      "answers": [
+        "Good Morning America",
+        "Today",
+        "CBS Mornings",
+        "Fox & Friends"
+      ],
+      "correctAnswer": "Good Morning America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "TV",
+        "Source: https://standtogether.org/newsroom/strong-safe-communities/aloe-blacc-announces-new-album-stand-together-out-feb-28-on-good-morning-america-with-performance-of-lead-single-dont-go-alone"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Marvin Gaye song did Aloe Blacc reinterpret on Stand Together?",
+      "answers": [
+        "Sexual Healing",
+        "Let's Get It On",
+        "Mercy Mercy Me (The Ecology)",
+        "What's Going On"
+      ],
+      "correctAnswer": "What's Going On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://ratedrnb.com/2025/01/aloe-blacc-announces-new-album-stand-together/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which song on Stand Together was inspired by urban farming organisations such as Bonton Farms?",
+      "answers": [
+        "Stand Together",
+        "Love in Control",
+        "My World",
+        "Don't Go Alone"
+      ],
+      "correctAnswer": "My World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Songwriting",
+        "Source: https://shorefire.com/roster/aloe-blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Emanon album was released in 2005?",
+      "answers": [
+        "Good Things",
+        "The Waiting Room",
+        "Dystopia",
+        "Shine Through"
+      ],
+      "correctAnswer": "The Waiting Room",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://emanon.bandcamp.com/album/the-waiting-room"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which 2016 Emanon album reunited Aloe Blacc with Exile?",
+      "answers": [
+        "Dystopia",
+        "The Waiting Room",
+        "Stand Together",
+        "Lift Your Spirit"
+      ],
+      "correctAnswer": "Dystopia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Albums",
+        "Source: https://emanon.bandcamp.com/album/dystopia"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "In which category was Aloe Blacc nominated at the 2012 BRIT Awards?",
+      "answers": [
+        "British Male Solo Artist",
+        "International Group",
+        "British Breakthrough Act",
+        "International Male Solo Artist"
+      ],
+      "correctAnswer": "International Male Solo Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2012/2012-nominees-international-male-solo-artist/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which singer collaborated with Aloe Blacc on The World Is Ours for the 2014 FIFA World Cup campaign?",
+      "answers": [
+        "Pitbull",
+        "Jason Derulo",
+        "David Correy",
+        "Ricky Martin"
+      ],
+      "correctAnswer": "David Correy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "sport",
+        "Source: https://investors.coca-colacompany.com/news-events/press-releases/detail/663/coca-cola-releases-the-world-is-ours-by-aloe-blacc-x-david-correy-for-brands-2014-fifa-world-cuptm-campaign"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which company commissioned the 2014 World Cup campaign version of The World Is Ours?",
+      "answers": [
+        "Adidas",
+        "Coca-Cola",
+        "Pepsi",
+        "Nike"
+      ],
+      "correctAnswer": "Coca-Cola",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "sport",
+        "Source: https://investors.coca-colacompany.com/news-events/press-releases/detail/663/coca-cola-releases-the-world-is-ours-by-aloe-blacc-x-david-correy-for-brands-2014-fifa-world-cuptm-campaign"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which 2019 Fast & Furious spin-off features Aloe Blacc's Getting Started?",
+      "answers": [
+        "Hobbs & Shaw",
+        "Fast Five",
+        "Furious 7",
+        "The Fate of the Furious"
+      ],
+      "correctAnswer": "Hobbs & Shaw",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://filmmusicreporter.com/2019/07/03/aloe-blaccs-song-getting-started-from-hobbs-shaw-released/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which rapper features on Getting Started from Hobbs & Shaw?",
+      "answers": [
+        "Kendrick Lamar",
+        "Drake",
+        "Ludacris",
+        "J.I.D"
+      ],
+      "correctAnswer": "J.I.D",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://filmmusicreporter.com/2019/07/23/fast-furious-presents-hobbs-shaw-soundtrack-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which 2016 film about Jesse Owens features Aloe Blacc's Let the Games Begin?",
+      "answers": [
+        "Invictus",
+        "Chariots of Fire",
+        "Race",
+        "42"
+      ],
+      "correctAnswer": "Race",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://filmmusicreporter.com/2016/01/09/race-soundtrack-details/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -554,7 +1184,34 @@
       "stand": "https://musicbrainz.org/release/23c41cf0-1ff4-4622-a3e0-5af2cd15265f",
       "g": "https://www.grammy.com/news/aloe-blacc-musical-message-maker-required-listening/"
     },
-    "internal": "25 distinct normalised prompts, four distinct choices and correct answer present. Sources consulted in this turn; pack 822 absent on three branch trees. Bank-wide comparison pending."
+    "internal": "25 distinct normalised prompts, four distinct choices and correct answer present. Sources consulted in this turn; pack 822 absent on three branch trees. Bank-wide comparison pending.",
+    "cataloguePass": {
+      "date": "2026-11-30",
+      "added": 30,
+      "sources": [
+        "https://www.officialcharts.com/artist/6825/aloe-blacc/",
+        "https://www.officialcharts.com/charts/singles-chart/20110605/7501/",
+        "https://www.officialcharts.com/chart-news/aloe-blacc-debuts-at-number-1-with-the-man__3942/",
+        "https://www.allmusic.com/album/r828592",
+        "https://aloeblacc1.bandcamp.com/album/good-things",
+        "https://music.apple.com/us/album/good-things-deluxe-edition/469302521",
+        "https://www.allmusic.com/album/lift-your-spirit-mw0002586642",
+        "https://aloeblacc.shop.musictoday.com/product/Y9DDAB03/all-love-everything-digital-download",
+        "https://www.roughtrade.com/en-gb/product/aloe-blacc/all-love-everything",
+        "https://standtogether.org/newsroom/strong-safe-communities/aloe-blacc-announces-new-album-stand-together-out-feb-28-on-good-morning-america-with-performance-of-lead-single-dont-go-alone",
+        "https://ratedrnb.com/2025/01/aloe-blacc-announces-new-album-stand-together/",
+        "https://shorefire.com/roster/aloe-blacc",
+        "https://emanon.bandcamp.com/album/the-waiting-room",
+        "https://emanon.bandcamp.com/album/dystopia",
+        "https://www.brits.co.uk/news/2012/2012-nominees-international-male-solo-artist/",
+        "https://investors.coca-colacompany.com/news-events/press-releases/detail/663/coca-cola-releases-the-world-is-ours-by-aloe-blacc-x-david-correy-for-brands-2014-fifa-world-cuptm-campaign",
+        "https://filmmusicreporter.com/2019/07/03/aloe-blaccs-song-getting-started-from-hobbs-shaw-released/",
+        "https://filmmusicreporter.com/2019/07/23/fast-furious-presents-hobbs-shaw-soundtrack-details/",
+        "https://filmmusicreporter.com/2016/01/09/race-soundtrack-details/",
+        "https://www.officialcharts.com/chart-news/aviciis-posthumous-single-sos-featuring-aloe-blacc-is-number-1-on-the-uks-official-trending-chart__26144/"
+      ],
+      "notes": "Main UK peaks and near miss checked against official historical chart for 5 June 2011 and following week. Label/artist release pages, official BRIT nomination, and soundtrack reports checked. Full bank-wide and existing draft factual verification pending."
+    }
   },
   "outstanding": [
     "Full solo catalogue, Emanon and Roseaux associations, album tracks, singles, B-sides, remixes, major collaborations and soundtrack credits, UK and US charts, near misses and certifications, awards and recent releases.",
