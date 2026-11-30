@@ -1803,7 +1803,8 @@
         "All Saints",
         "Artist: All Saints",
         "Certifications",
-        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+        "Source: https://www.chartvault.fm/artist/1429/all-saints",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/1990s/1999/RR-1999-02-05.pdf#page=33"
       ],
       "dailyEligible": true,
       "id": "music_17072"
@@ -5342,6 +5343,13 @@
         "exactMatches": 0
       },
       "id": "music_17197"
+    },
+    "followupEvidence": {
+      "date": "2026-11-30",
+      "riaa": "Contemporary Radio & Records issue 5 February 1999, printed page 31, lists debut album among November 1998 RIAA platinum awards. PDF text retrieved; screenshot failed 403. Direct RIAA record still inaccessible.",
+      "classicPop": "Publisher confirms 2018 reader poll results published in issue 49, 30 January 2019; results not visible in public announcement. https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/",
+      "viva": "German awards list agrees with English group entry on 1998 international newcomer, but no independent contemporary or primary report retrieved. No question added.",
+      "validation": "Only source tag changed; no new question text or IDs."
     }
   },
   "outstanding": [
@@ -5396,7 +5404,8 @@
         "source": "https://commons.wikimedia.org/wiki/File:Allsaints3.jpg",
         "credit": "ger1axg",
         "license": "CC BY-SA 3.0",
-        "status": "Source candidate listed; verify full licence page and inspect original before release."
+        "status": "Full Commons licence and source caption verified (CC BY-SA 3.0, ger1axg, 15 April 2007); binary not transferred.",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Natalie_Appleton_of_All_Saints_(2007).jpg",
