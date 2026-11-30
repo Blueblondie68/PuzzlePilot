@@ -4033,6 +4033,49 @@
       "path": "quiz_pack814.js",
       "count": 168,
       "commit": "7e8a8374e0cd1fd7365d3937c78d8c83f27876de"
+    },
+    "ariaArchivePass": {
+      "date": "2026-11-30",
+      "status": "Official ARIA 1998 year-end singles and albums charts directly checked. Singles PDF page 1 visually inspected; albums PDF parsed table checked, screenshot timed out. Seven-week Australian number-one run confirmed by ARIA's official historical list. New facts retained for question drafting and bank-wide duplicate checks; no new IDs assigned.",
+      "sources": [
+        "https://www.aria.com.au/charts/1998/singles-chart",
+        "https://www.aria.com.au/charts/1998/albums-chart",
+        "https://www.aria.com.au/charts/news/all-the-aria-singles-chart-1s",
+        "https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Singles%20Chart%20-%201998.pdf?seq=45",
+        "https://cdn.aria.com.au/pdfs/443C08EA6879CA4D52A5AE43A7354B7BDC198020307216B359F356A0EB1C76BC/ARIA%20Top%20100%20Albums%20Chart%20-%201998.pdf?seq=43"
+      ],
+      "facts": [
+        {
+          "title": "Never Ever",
+          "year": 1998,
+          "yearEndSinglesRank": 5,
+          "certification": "2x Platinum",
+          "weeksAtNumberOne": 7
+        },
+        {
+          "title": "Under the Bridge / Lady Marmalade",
+          "year": 1998,
+          "yearEndSinglesRank": 45,
+          "certification": "Gold"
+        },
+        {
+          "title": "All Saints",
+          "year": 1998,
+          "yearEndAlbumsRank": 14,
+          "certification": "2x Platinum"
+        }
+      ],
+      "existingQuestionVerified": "music_17073: Australian No. 1 component confirmed by ARIA."
+    },
+    "followupAwards": {
+      "date": "2026-11-30",
+      "status": "Popjustice 2018 winner reported as Rita Ora — Anywhere in secondary award table; organiser page inaccessible, no additional question yet. Direct RIAA query inaccessible; ChartVault still corroborates existing US platinum answer. Classic Pop issue 49 public listing does not disclose results.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Popjustice_%C2%A320_Music_Prize",
+        "https://www.popjustice.com/twentyquidmusicprize/",
+        "https://www.chartvault.fm/album/17885/all-saints-all-saints",
+        "https://pocketmags.com/classic-pop-magazine/feb-2019"
+      ]
     }
   },
   "outstanding": [
