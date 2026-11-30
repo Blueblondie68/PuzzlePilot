@@ -1,0 +1,539 @@
+{
+  "artist": "Alto Reed",
+  "proposedPack": 826,
+  "status": "HELD — 24 written drafts; no IDs or live connection",
+  "originalPacks": [
+    152
+  ],
+  "originalQuestionIds": [
+    "music_13265"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "What was Alto Reed's birth name?",
+      "answers": [
+        "Thomas Neal Cartmell",
+        "Robert Clark Seger",
+        "Michael Bruce Campbell",
+        "John Charles Martin"
+      ],
+      "correctAnswer": "Thomas Neal Cartmell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "In which US city was Alto Reed born?",
+      "answers": [
+        "Chicago",
+        "Memphis",
+        "Cleveland",
+        "Detroit"
+      ],
+      "correctAnswer": "Detroit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "According to Bob Seger, in which year did he first play with Alto Reed?",
+      "answers": [
+        "1977",
+        "1981",
+        "1971",
+        "1965"
+      ],
+      "correctAnswer": "1971",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bob Seger album was Alto Reed's first recorded appearance with him?",
+      "answers": [
+        "Against the Wind",
+        "Back in '72",
+        "Night Moves",
+        "Stranger in Town"
+      ],
+      "correctAnswer": "Back in '72",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://au.rollingstone.com/music/music-news/bob-seger-saxophonist-alto-reed-tribute-21440/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bob Seger song begins with Alto Reed's distinctive saxophone introduction?",
+      "answers": [
+        "Turn the Page",
+        "We've Got Tonight",
+        "Still the Same",
+        "You'll Accomp'ny Me"
+      ],
+      "correctAnswer": "Turn the Page",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Songs",
+        "Source: https://au.rollingstone.com/music/music-news/bob-seger-saxophonist-alto-reed-tribute-21440/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which 1976 Bob Seger live album features Alto Reed's famous version of Turn the Page?",
+      "answers": [
+        "Nine Tonight",
+        "Live at the Fillmore",
+        "Live Rust",
+        "Live Bullet"
+      ],
+      "correctAnswer": "Live Bullet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Live releases",
+        "Source: https://au.rollingstone.com/music/music-news/bob-seger-saxophonist-alto-reed-tribute-21440/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "At which Detroit arena did Alto Reed perform with Bob Seger for his early headline arena concerts?",
+      "answers": [
+        "Palace of Auburn Hills",
+        "Little Caesars Arena",
+        "Cobo Arena",
+        "Joe Louis Arena"
+      ],
+      "correctAnswer": "Cobo Arena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Touring",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Who gave Alto Reed his stage name?",
+      "answers": [
+        "Jeff Daniels",
+        "Bob Seger",
+        "Robin Gibb",
+        "Ted Nugent"
+      ],
+      "correctAnswer": "Bob Seger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://au.rollingstone.com/music/music-news/bob-seger-saxophonist-alto-reed-tribute-21440/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "What nickname did Bob Seger use for Alto Reed, who taught him to sail?",
+      "answers": [
+        "Captain",
+        "Professor",
+        "Chief",
+        "Doctor"
+      ],
+      "correctAnswer": "Captain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which two types of saxophone did Bob Seger recall Alto Reed being able to play simultaneously?",
+      "answers": [
+        "Soprano and baritone",
+        "Bass and soprano",
+        "Tenor and bass",
+        "Alto and tenor"
+      ],
+      "correctAnswer": "Alto and tenor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Instruments",
+        "Source: https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "What was the title of Alto Reed's 1997 solo album?",
+      "answers": [
+        "Tonight We Ride",
+        "Live Bullet",
+        "Cool Breeze",
+        "Hot Rock"
+      ],
+      "correctAnswer": "Cool Breeze",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://music.apple.com/us/album/cool-breeze/352880252"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which musical style did Alto Reed explore in his solo career alongside his rock work?",
+      "answers": [
+        "Punk rock",
+        "Contemporary crossover jazz",
+        "Bluegrass",
+        "Opera"
+      ],
+      "correctAnswer": "Contemporary crossover jazz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Solo projects",
+        "Source: https://www.qobuz.com/se-en/interpreter/altoreed-10003335620/3335620"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which singer-songwriter joined Alto Reed to form the Reed & Dickinson Band?",
+      "answers": [
+        "Steve Dickinson",
+        "Bruce Dickinson",
+        "Paul Rodgers",
+        "Steve Winwood"
+      ],
+      "correctAnswer": "Steve Dickinson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Complete the Reed & Dickinson Band album title: Tonight We _____.",
+      "answers": [
+        "Dance",
+        "Sing",
+        "Rock",
+        "Ride"
+      ],
+      "correctAnswer": "Ride",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Missing words: titles",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "What was the name of Alto Reed's own blues group?",
+      "answers": [
+        "Blues Band",
+        "Blues Project",
+        "Blues Entourage",
+        "Bluesbreakers"
+      ],
+      "correctAnswer": "Blues Entourage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Personnel",
+        "Source: https://www.udiscovermusic.com/news/alto-reed-saxophonist-bob-segers-silver-bullet-band-dead-72/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which hall of fame inducted Alto Reed in 2012?",
+      "answers": [
+        "Jazz Hall of Fame",
+        "Canadian Blues Hall of Fame",
+        "Country Music Hall of Fame",
+        "Songwriters Hall of Fame"
+      ],
+      "correctAnswer": "Canadian Blues Hall of Fame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Awards",
+        "Source: https://www.udiscovermusic.com/news/alto-reed-saxophonist-bob-segers-silver-bullet-band-dead-72/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "In which Canadian city did Alto Reed's 2012 hall of fame induction take place?",
+      "answers": [
+        "Windsor",
+        "Toronto",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "correctAnswer": "Windsor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Awards",
+        "Source: https://www.udiscovermusic.com/news/alto-reed-saxophonist-bob-segers-silver-bullet-band-dead-72/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which actor and filmmaker's films Escanaba in Da Moonlight and Super Sucker featured scores by Alto Reed?",
+      "answers": [
+        "Steve Martin",
+        "Bill Murray",
+        "Kevin Costner",
+        "Jeff Daniels"
+      ],
+      "correctAnswer": "Jeff Daniels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Film",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which 2001 comedy set around a hunting camp had a score by Alto Reed?",
+      "answers": [
+        "Joe Dirt",
+        "Rat Race",
+        "Escanaba in Da Moonlight",
+        "Super Sucker"
+      ],
+      "correctAnswer": "Escanaba in Da Moonlight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Film",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Foghat album features saxophone by Alto Reed?",
+      "answers": [
+        "Energized",
+        "Boogie Motel",
+        "Fool for the City",
+        "Stone Blue"
+      ],
+      "correctAnswer": "Boogie Motel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/boogie-motel-mw0000551123"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "On which Grand Funk Railroad live album is Alto Reed credited as a guest saxophonist?",
+      "answers": [
+        "Bosnia",
+        "Caught in the Act",
+        "Grand Funk Live Album",
+        "Live: The 1971 Tour"
+      ],
+      "correctAnswer": "Bosnia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/bosnia-mw0000028824"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bee Gees member's 1985 solo album Walls Have Eyes features Alto Reed on horns?",
+      "answers": [
+        "Barry Gibb",
+        "Maurice Gibb",
+        "Andy Gibb",
+        "Robin Gibb"
+      ],
+      "correctAnswer": "Robin Gibb",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.columbia.edu/~brennan/beegees/85.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Lansing band did Alto Reed play in before joining Bob Seger?",
+      "answers": [
+        "The Stooges",
+        "The MC5",
+        "Ormandy",
+        "The Amboy Dukes"
+      ],
+      "correctAnswer": "Ormandy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "History",
+        "Source: https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which bassist, alongside Alto Reed, remained a mainstay of the Silver Bullet Band throughout its history?",
+      "answers": [
+        "Robyn Robbins",
+        "Chris Campbell",
+        "Drew Abbott",
+        "Charlie Martin"
+      ],
+      "correctAnswer": "Chris Campbell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Personnel",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "seg": "https://www.bobseger.com/oakland-press-bob-seger-remembers-alto-reed-his-bold-and-brave-bandmate-and-friend/",
+      "bio": "https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/",
+      "apple": "https://music.apple.com/us/album/cool-breeze/352880252",
+      "roll": "https://au.rollingstone.com/music/music-news/bob-seger-saxophonist-alto-reed-tribute-21440/",
+      "uni": "https://www.udiscovermusic.com/news/alto-reed-saxophonist-bob-segers-silver-bullet-band-dead-72/",
+      "fog": "https://www.allmusic.com/album/boogie-motel-mw0000551123",
+      "grand": "https://www.allmusic.com/album/bosnia-mw0000028824",
+      "gibb": "https://www.columbia.edu/~brennan/beegees/85.html",
+      "disc": "https://musicbase.net/alto-reed",
+      "early": "https://quarterdetroit.com/person/?lang=en&slug=alto-reed",
+      "qob": "https://www.qobuz.com/se-en/interpreter/altoreed-10003335620/3335620"
+    },
+    "internal": "Unique normalised prompts; four distinct answer choices and correct answer included; existing Silver Bullet Band saxophonist prompt not repeated."
+  },
+  "outstanding": [
+    "Complete solo discography and track credits, individual session credits, sports and charity appearances, awards and certifications review, public-domain song opportunities.",
+    "Full bank and branch duplicate checks, ID allocation, picture sources and assets.",
+    "No live connection until Neon permits."
+  ]
+}
