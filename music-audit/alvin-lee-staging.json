@@ -2058,11 +2058,15 @@
       "highestAdditionalMusicId": 17660,
       "reservedRange": "music_17661–music_17748",
       "notes": "Original snapshot checked locally via normalised FNV-1a prompt hashes; no matching hashes. All listed newer and held packs and staging files compared using normalised exact question text. Existing legacy guitar question retained. Midnight Special occurs in the answer to ABBA folk medley question music_14288, which does not duplicate the new traditional missing-lyrics question. Exact wording checks do not guarantee semantic uniqueness."
+    },
+    "finalFollowup": {
+      "date": "2026-11-30",
+      "notes": "Rechecked all 88 prompt hashes against actual locally extracted bank.json of 81,965 entries: zero matches, highest music ID 14453. Official artist site confirms A Space in Time US platinum; secondary sources corroborate, direct RIAA result still unavailable. BPI indexed search did not return certification records; absence not inferred. Photo download failed; no assets or picture questions counted."
     }
   },
   "outstanding": [
-    "Picture sources, asset preparation and picture validation.",
-    "Direct RIAA confirmation remains unavailable; existing certification item explicitly attributed to artist website. Review any further verifiable catalogue or award evidence as available.",
+    "Actual picture assets, masking, rights verification for covers and picture IDs.",
+    "Direct RIAA/BPI award records not independently retrieved; certification question remains attributed to artist website.",
     "No live connection until Neon permits."
   ],
   "reservedIDs": [
@@ -2154,5 +2158,226 @@
     "music_17746",
     "music_17747",
     "music_17748"
-  ]
+  ],
+  "pictures": {
+    "status": "HOLD — licensed source records and cover prompts saved; no local assets or picture IDs",
+    "photoCandidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Alvin_Lee.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Alvin_Lee.jpg",
+        "credit": "Jim Summaria",
+        "date": "1975",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "permission": "Wikimedia VRT ticket 2008121610028814",
+        "notes": "Source caption identifies artist; original 1988 × 1599. Direct download attempted and failed."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:760606_16_Sunrise_Festival_OG_Alvin_Lee.jpg",
+        "credit": "Peter Nath",
+        "date": "1976-06-06",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "notes": "Source caption documents artist and Gibson ES-335 at Sunrise Festival in Offenburg. Alternative candidate; actual file not downloaded."
+      }
+    ],
+    "covers": [
+      {
+        "title": "On the Road to Freedom",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!",
+          "Let It Rock"
+        ],
+        "correctAnswer": "On the Road to Freedom",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "In Flight",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "In Flight",
+          "On the Road to Freedom",
+          "Pump Iron!",
+          "Let It Rock"
+        ],
+        "correctAnswer": "In Flight",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Pump Iron!",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Pump Iron!",
+          "On the Road to Freedom",
+          "In Flight",
+          "Let It Rock"
+        ],
+        "correctAnswer": "Pump Iron!",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Let It Rock",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Let It Rock",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Let It Rock",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Rocket Fuel",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Rocket Fuel",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Rocket Fuel",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Ride On",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Ride On",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Ride On",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Free Fall",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Free Fall",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Free Fall",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "RX5",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "RX5",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "RX5",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Detroit Diesel",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Detroit Diesel",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Detroit Diesel",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Zoom",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Zoom",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Zoom",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Nineteen Ninety Four",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Nineteen Ninety Four",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Nineteen Ninety Four",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Alvin Lee in Tennessee",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Alvin Lee in Tennessee",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Alvin Lee in Tennessee",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Saguitar",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Saguitar",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Saguitar",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "Still on the Road to Freedom",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "Still on the Road to Freedom",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "Still on the Road to Freedom",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      },
+      {
+        "title": "The Last Show",
+        "source": "https://alvinlee.com/the-music/",
+        "question": "Which Alvin Lee release is shown on this album cover?",
+        "answers": [
+          "The Last Show",
+          "On the Road to Freedom",
+          "In Flight",
+          "Pump Iron!"
+        ],
+        "correctAnswer": "The Last Show",
+        "status": "HOLD — verify original cover, reuse basis and mask answer-revealing lettering before adding question"
+      }
+    ],
+    "notes": "One artist portrait should be sufficient; assess alternate photograph for separate guitar-specific prompt only if not duplicating written instrument question. Attribution and share-alike apply to modified licensed photographs."
+  }
 }
