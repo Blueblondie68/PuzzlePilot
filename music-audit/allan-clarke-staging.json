@@ -1,7 +1,7 @@
 {
   "artist": "Allan Clarke",
   "proposedPack": 818,
-  "status": "HELD — 56 written drafts; no allocated IDs or live connection",
+  "status": "HELD — 71 written drafts; no allocated IDs or live connection",
   "originalPacks": [
     155
   ],
@@ -321,7 +321,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "Albums",
-        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+        "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
       "dailyEligible": true
     },
@@ -594,7 +595,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "Albums",
-        "Source: https://music.apple.com/us/album/ill-never-forget/1667338895"
+        "Source: https://music.apple.com/us/album/ill-never-forget/1667338895",
+        "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
       ],
       "dailyEligible": true
     },
@@ -657,7 +659,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "UK Charts",
-        "Source: https://www.officialcharts.com/albums/allan-clarke-ill-never-forget/"
+        "Source: https://www.officialcharts.com/albums/allan-clarke-ill-never-forget/",
+        "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
       ],
       "dailyEligible": true
     },
@@ -888,7 +891,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "Covers",
-        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+        "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
       "dailyEligible": true
     },
@@ -1140,7 +1144,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "Albums",
-        "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits"
+        "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Allan-Clarke-Releases-First-New-Studio-Album-in-20-Years-20190921"
       ],
       "dailyEligible": true
     },
@@ -1161,6 +1166,7 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "UK Charts",
+        "Source: https://www.officialcharts.com/artist/56365/allan-clarke/",
         "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
       ],
       "dailyEligible": true
@@ -1182,7 +1188,323 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "UK Charts",
+        "Source: https://www.officialcharts.com/artist/56365/allan-clarke/",
         "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "In which year did Allan Clarke retire from the Hollies before his lengthy break from recording?",
+      "answers": [
+        "1999",
+        "1989",
+        "2009",
+        "1979"
+      ],
+      "correctAnswer": "1999",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which music recording app did Allan Clarke use to develop his comeback material at home?",
+      "answers": [
+        "Audacity",
+        "Sibelius",
+        "Cubase",
+        "GarageBand"
+      ],
+      "correctAnswer": "GarageBand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://thestrangebrew.co.uk/interviews/allan-clarke/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song was the first single from Resurgence?",
+      "answers": [
+        "You Broke My Heart",
+        "Don't Let Me Down",
+        "Journey of Regret",
+        "I'm Comin' Home"
+      ],
+      "correctAnswer": "Journey of Regret",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Singles",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Allan-Clarke-Releases-First-New-Studio-Album-in-20-Years-20190921"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the name of the Textones' 2018 album featuring Allan Clarke on harmonica?",
+      "answers": [
+        "Through the Canyon",
+        "Old Stone Gang",
+        "Midnight Mission",
+        "Back in Time"
+      ],
+      "correctAnswer": "Old Stone Gang",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "On which Textones track did Allan Clarke play harmonica in 2018?",
+      "answers": [
+        "20 Miles South of Wrong",
+        "Walkin' or Waitin'",
+        "Old Stone Gang",
+        "Midnight Mission"
+      ],
+      "correctAnswer": "20 Miles South of Wrong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.goldminemag.com/columns/fabulous-flip-sides/fabulous-flip-sides-interview-with-carla-olson-of-the-textones/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song on I'll Never Forget did Allan Clarke dedicate to his wife Jennifer?",
+      "answers": [
+        "Movin' On",
+        "Who Am I?",
+        "You Shine a Light",
+        "The Presence of You"
+      ],
+      "correctAnswer": "The Presence of You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Songwriting",
+        "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song did Clarke send to Graham Nash to persuade him to collaborate on the 2023 album?",
+      "answers": [
+        "Maybe the Next Time",
+        "When Love Walked Out the Room",
+        "I'll Never Forget",
+        "Who Am I?"
+      ],
+      "correctAnswer": "I'll Never Forget",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Songwriting",
+        "Source: https://thestrangebrew.co.uk/interviews/allan-clarke/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which 2023 Allan Clarke song features shared lead vocals with Graham Nash?",
+      "answers": [
+        "You Shine a Light",
+        "Buddy's Back",
+        "Movin' On",
+        "The Presence of You"
+      ],
+      "correctAnswer": "Buddy's Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.goldminemag.com/columns/fabulous-flip-sides/allan-clarke-on-reuniting-with-hollies-co-founder-graham-nash-on-solo-lp/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song closes Allan Clarke's I'll Never Forget?",
+      "answers": [
+        "Who Am I?",
+        "Movin' On",
+        "Buddy's Back",
+        "You Shine a Light"
+      ],
+      "correctAnswer": "Who Am I?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo album contains I'm Betting My Life on You?",
+      "answers": [
+        "Headroom",
+        "Resurgence",
+        "I'll Never Forget",
+        "I Wasn't Born Yesterday"
+      ],
+      "correctAnswer": "I Wasn't Born Yesterday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://sessiondays.com/2018/11/06/1979-allan-clarke-i-wasnt-born-yesterday/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Complete the title of the song Driving the Doomsday _____.",
+      "answers": [
+        "Buses",
+        "Ships",
+        "Cars",
+        "Trains"
+      ],
+      "correctAnswer": "Cars",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Missing words: titles",
+        "Source: https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke single was backed by Imagination's Child?",
+      "answers": [
+        "Losing Me",
+        "Slipstream",
+        "Born to Run",
+        "Sideshow"
+      ],
+      "correctAnswer": "Slipstream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "B-sides",
+        "Source: https://umdmusic.com/default.asp?Lang=English&Umd=H8583"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke album features Hallelujah Freedom and Living in Love?",
+      "answers": [
+        "I've Got Time",
+        "Headroom",
+        "Legendary Heroes",
+        "Resurgence"
+      ],
+      "correctAnswer": "I've Got Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which solo album by Allan Clarke includes Fishin' and Give Us a Song?",
+      "answers": [
+        "I've Got Time",
+        "Allan Clarke",
+        "Resurgence",
+        "Headroom"
+      ],
+      "correctAnswer": "Headroom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Hollies hit did Allan Clarke perform with Crosby and Nash at the Royal Albert Hall in 2011?",
+      "answers": [
+        "Jennifer Eccles",
+        "Sorry Suzanne",
+        "Bus Stop",
+        "Carrie Anne"
+      ],
+      "correctAnswer": "Bus Stop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Live appearances",
+        "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
       "dailyEligible": true
     }
@@ -1223,6 +1545,24 @@
         "https://easkey.com/hipgnoart/index.php/allan-clarke-my-real-name-is-arold/"
       ],
       "remaining": "Original singles variants and later album track credits, factual review, full duplicate screening, images."
+    },
+    "laterCatalogue": {
+      "date": "2026-11-30",
+      "added": 15,
+      "notes": "Official Charts directly verifies independent album peaks 26 and 6 and breakers peak 3 for 2023. Artist interview, label metadata, reissue track lists and contemporary interviews consulted. No new solo studio album after 2023 identified in this search. Remaining targeted earlier factual checks, duplicate screening and pictures.",
+      "sources": [
+        "https://thestrangebrew.co.uk/interviews/allan-clarke/",
+        "https://www.broadwayworld.com/bwwmusic/article/Allan-Clarke-Releases-First-New-Studio-Album-in-20-Years-20190921",
+        "https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169",
+        "https://www.goldminemag.com/columns/fabulous-flip-sides/fabulous-flip-sides-interview-with-carla-olson-of-the-textones/",
+        "https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography",
+        "https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/",
+        "https://sessiondays.com/2018/11/06/1979-allan-clarke-i-wasnt-born-yesterday/",
+        "https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+        "https://www.officialcharts.com/artist/56365/allan-clarke/",
+        "https://umdmusic.com/default.asp?Lang=English&Umd=H8583",
+        "https://www.goldminemag.com/columns/fabulous-flip-sides/allan-clarke-on-reuniting-with-hollies-co-founder-graham-nash-on-solo-lp/"
+      ]
     }
   },
   "pictures": {
