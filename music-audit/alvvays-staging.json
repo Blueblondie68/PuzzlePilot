@@ -1,7 +1,7 @@
 {
   "artist": "Alvvays",
   "proposedPack": 830,
-  "status": "HELD — 52 written drafts; no IDs or live connection",
+  "status": "HELD — 61 written drafts; no IDs or live connection",
   "originalPacks": [
     131
   ],
@@ -623,7 +623,10 @@
         "Alvvays",
         "Artist: Alvvays",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Alvvays"
+        "Source: https://en.wikipedia.org/wiki/Alvvays",
+        "Source: https://junoawards.ca/artist-profile/alvvays/",
+        "Source: https://ca.billboard.com/fyi/juno-awards-saturday-night-edmonton",
+        "Source: https://exclaim.ca/music/article/here_are_the_2018_juno_winners"
       ],
       "dailyEligible": true
     },
@@ -1109,6 +1112,195 @@
         "Source: https://en.wikipedia.org/wiki/Alvvays"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "What was the title of Molly Rankin's 2010 solo EP?",
+      "answers": [
+        "She",
+        "Blue Rev",
+        "Antisocialites",
+        "Tricky Fellows"
+      ],
+      "correctAnswer": "She",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Solo projects",
+        "Source: https://zunior.com/products/molly-rankin-she-ep"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song opens Molly Rankin's She EP?",
+      "answers": [
+        "Bombshell",
+        "Mistake",
+        "Way Home",
+        "One of Each"
+      ],
+      "correctAnswer": "One of Each",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Solo projects",
+        "Source: https://zunior.com/products/molly-rankin-she-ep"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which of these tracks appeared on Molly Rankin's She EP?",
+      "answers": [
+        "Red Planet",
+        "Pecking Order",
+        "Tricky Fellows",
+        "Pharmacist"
+      ],
+      "correctAnswer": "Tricky Fellows",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Solo projects",
+        "Source: https://zunior.com/products/molly-rankin-she-ep"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which video game creator directed the music video for Many Mirrors?",
+      "answers": [
+        "Jonathan Blow",
+        "Eric Barone",
+        "Toby Fox",
+        "Markus Persson"
+      ],
+      "correctAnswer": "Eric Barone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Music videos",
+        "Source: https://pitchfork.com/news/alvvays-share-new-video-for-many-mirrors-watch/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which video game is associated with the creator of Alvvays' Many Mirrors video?",
+      "answers": [
+        "Stardew Valley",
+        "Undertale",
+        "Minecraft",
+        "Terraria"
+      ],
+      "correctAnswer": "Stardew Valley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Video games",
+        "Source: https://pitchfork.com/news/alvvays-share-new-video-for-many-mirrors-watch/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which musician contributed cello and viola to Blue Rev?",
+      "answers": [
+        "Joseph Shabason",
+        "Phil Hartunian",
+        "Chris Dadge",
+        "Drew Jurecka"
+      ],
+      "correctAnswer": "Drew Jurecka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Collaborations",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which musician played flute and baritone saxophone on Blue Rev?",
+      "answers": [
+        "Phil Hartunian",
+        "Moshe Fisher-Rozenberg",
+        "Joseph Shabason",
+        "Drew Jurecka"
+      ],
+      "correctAnswer": "Joseph Shabason",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Collaborations",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which band won the 2024 Grammy for Best Alternative Music Performance ahead of Alvvays?",
+      "answers": [
+        "The National",
+        "Paramore",
+        "Arctic Monkeys",
+        "Boygenius"
+      ],
+      "correctAnswer": "Paramore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://www.grammy.com/awards/66th-annual-grammy-awards-2023/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays album reached number two on the UK Independent Albums Chart?",
+      "answers": [
+        "Blue Rev",
+        "Antisocialites",
+        "Alvvays",
+        "She"
+      ],
+      "correctAnswer": "Blue Rev",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/32619/alvvays/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1148,6 +1340,19 @@
         "https://pitchfork.com/reviews/albums/alvvays-antisocialites/",
         "https://www.drownedinsound.org/archive-having-no-expectations-has-served-us-rather-well-dis-meets-alvvays-4149357/",
         "https://en.wikipedia.org/wiki/Alvvays"
+      ]
+    },
+    "soloAndAwardsPass": {
+      "date": "2026-11-30",
+      "added": 9,
+      "notes": "Official Juno artist archive lists both alternative album entries; contemporary winner reports independently corroborate wins in 2018 and 2023. Grammy result verified directly. Original digital retailer lists six tracks on She. Official Bandcamp credits, Official Charts and contemporary video coverage inspected. Direct RIAA confirmation still outstanding. Internal format and exact wording checks passed; bank-wide checks pending.",
+      "sources": [
+        "https://zunior.com/products/molly-rankin-she-ep",
+        "https://pitchfork.com/news/alvvays-share-new-video-for-many-mirrors-watch/",
+        "https://alvvays.bandcamp.com/album/blue-rev",
+        "https://www.grammy.com/awards/66th-annual-grammy-awards-2023/",
+        "https://www.officialcharts.com/artist/32619/alvvays/",
+        "https://junoawards.ca/artist-profile/alvvays/"
       ]
     }
   },
