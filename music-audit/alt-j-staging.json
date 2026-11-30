@@ -3080,5 +3080,68 @@
     "music_17613",
     "music_17614",
     "music_17615"
-  ]
+  ],
+  "pictures": {
+    "status": "Source and rights research saved; actual assets not yet downloaded, masked, uploaded or tested",
+    "licensedSources": [
+      {
+        "subject": "alt-J concert, 7 June 2022",
+        "source": "https://commons.wikimedia.org/wiki/File:Alt-J,_Pryzm,_Kingston_(52132709047).jpg",
+        "author": "Drew de F Fawkes",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "notes": "File description establishes concert; use one band-level item only after checking suitability."
+      },
+      {
+        "subject": "Joe Newman (source caption)",
+        "source": "https://commons.wikimedia.org/wiki/File:Joe_Newman.jpg",
+        "author": "Abby Gillardi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "subject": "Gus Unger-Hamilton (source caption)",
+        "source": "https://commons.wikimedia.org/wiki/File:Gus_Unger-Hamilton.jpg",
+        "author": "Abby Gillardi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "subject": "2013 Melt! Festival photograph, listed in Thom Sonny Green category",
+        "source": "https://commons.wikimedia.org/wiki/File:Alt-j-18.jpg",
+        "author": "Henry Laurisch",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "notes": "File description names band only; individual subject not confirmed by caption. Do not use as individual identification without reliable source metadata."
+      }
+    ],
+    "coverSources": [
+      {
+        "title": "An Awesome Wave",
+        "source": "https://www.esa.int/About_Us/Art_Culture_in_Space/An_awesome_wave",
+        "notes": "ESA original Ganges delta image documented as cover; check exact image rights and commercial game permission before use."
+      },
+      {
+        "title": "This Is All Yours",
+        "source": "https://store.warnermusic.com/collections/alt-j",
+        "notes": "Official artwork source; reuse permission not established."
+      },
+      {
+        "title": "Relaxer",
+        "source": "https://altjband.com/products/relaxer-vinyl",
+        "notes": "Official artwork source; reuse permission not established."
+      },
+      {
+        "title": "The Dream",
+        "source": "https://altjband.com/products/the-dream-cd",
+        "notes": "Official artwork source; reuse permission not established."
+      },
+      {
+        "title": "Reduxer",
+        "source": "https://altjband.com/products/reduxer-cd",
+        "notes": "Official artwork source; reuse permission not established."
+      }
+    ],
+    "notes": "Attribution and licence links must be included with reused assets, with modifications declared. Album masks do not create reuse permission. No asset or picture question treated as complete."
+  }
 }
