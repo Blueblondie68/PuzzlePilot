@@ -1,7 +1,7 @@
 {
   "artist": "Aloe Blacc",
   "proposedPack": 822,
-  "status": "HELD — 55 written drafts; no IDs or live connection",
+  "status": "HELD — 77 written drafts; no IDs or live connection",
   "originalPacks": [
     159
   ],
@@ -1163,6 +1163,468 @@
         "Source: https://filmmusicreporter.com/2016/01/09/race-soundtrack-details/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which French musical project released an album featuring Aloe Blacc on every track in 2012?",
+      "answers": [
+        "Nouvelle Vague",
+        "Roseaux",
+        "Air",
+        "Phoenix"
+      ],
+      "correctAnswer": "Roseaux",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://roseaux.bandcamp.com/album/roseaux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which song by the Police did Aloe Blacc record with Roseaux?",
+      "answers": [
+        "Walking on the Moon",
+        "Roxanne",
+        "Message in a Bottle",
+        "Every Breath You Take"
+      ],
+      "correctAnswer": "Walking on the Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://roseaux.bandcamp.com/album/roseaux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Who produced and mixed the 2012 Roseaux album?",
+      "answers": [
+        "Exile",
+        "DJ Khalil",
+        "Pharrell Williams",
+        "Alex Finkin"
+      ],
+      "correctAnswer": "Alex Finkin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Production",
+        "Source: https://roseaux.bandcamp.com/album/roseaux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Complete the title of the Roseaux collaboration with Aloe Blacc: More Than _____.",
+      "answers": [
+        "Music",
+        "Words",
+        "Material",
+        "Money"
+      ],
+      "correctAnswer": "Material",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Missing words: titles",
+        "Source: https://roseaux.bandcamp.com/album/roseaux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was the name of Aloe Blacc's duo with Japanese producer Cradle?",
+      "answers": [
+        "The Bamboos",
+        "Bee",
+        "Emanon",
+        "Roseaux"
+      ],
+      "correctAnswer": "Bee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://universalmusic.fr/artistes/30013605968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which producer was chiefly responsible for the album Lift Your Spirit?",
+      "answers": [
+        "DJ Khalil",
+        "Mark Ronson",
+        "Danger Mouse",
+        "Rick Rubin"
+      ],
+      "correctAnswer": "DJ Khalil",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Production",
+        "Source: https://www.allmusic.com/artist/aloe-blacc-mn0000015856"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which production team worked on Aloe Blacc's album Good Things?",
+      "answers": [
+        "The Neptunes",
+        "Stock Aitken Waterman",
+        "The Smeezingtons",
+        "Truth & Soul"
+      ],
+      "correctAnswer": "Truth & Soul",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Production",
+        "Source: https://www.songwritingmagazine.co.uk/interviews/aloe-blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which country were Aloe Blacc's parents from?",
+      "answers": [
+        "Colombia",
+        "Jamaica",
+        "Panama",
+        "Mexico"
+      ],
+      "correctAnswer": "Panama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "History",
+        "Source: https://shorefire.com/roster/aloe-blacc/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was Exile's birth surname, as reported by the University of Southern California?",
+      "answers": [
+        "Williams",
+        "Manfredi",
+        "Dawkins",
+        "Finkin"
+      ],
+      "correctAnswer": "Manfredi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Personnel",
+        "Source: https://dornsife.usc.edu/news/stories/the-man/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Aloe Blacc hit was nominated for the Centric Award at the 2014 BET Awards?",
+      "answers": [
+        "The Man",
+        "Green Lights",
+        "I Need a Dollar",
+        "Love Is the Answer"
+      ],
+      "correctAnswer": "The Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Awards",
+        "Source: https://ir.paramount.com/news-releases/news-release-details/bet-awards-2014-nominations-announced/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Whose album Love, Marriage & Divorce won Best R&B Album at the 2015 Grammys, ahead of Lift Your Spirit?",
+      "answers": [
+        "Beyoncé and Jay-Z",
+        "John Legend and Alicia Keys",
+        "Brandy and Monica",
+        "Toni Braxton and Babyface"
+      ],
+      "correctAnswer": "Toni Braxton and Babyface",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-rb-album/2015/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What US Billboard Hot 100 peak did The Man reach?",
+      "answers": [
+        "4",
+        "20",
+        "8",
+        "1"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "US Charts",
+        "Source: https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which DJ collaborated with Aloe Blacc on Candyman in 2016?",
+      "answers": [
+        "Calvin Harris",
+        "Zedd",
+        "Avicii",
+        "Tiesto"
+      ],
+      "correctAnswer": "Zedd",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which confectionery brand's 75th anniversary was celebrated by Zedd and Aloe Blacc's Candyman?",
+      "answers": [
+        "M&M's",
+        "Skittles",
+        "KitKat",
+        "Twix"
+      ],
+      "correctAnswer": "M&M's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Advertising",
+        "Source: https://en.wikipedia.org/wiki/The_Candy_Man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Belgian DJ released Truth Never Lies featuring Aloe Blacc in 2019?",
+      "answers": [
+        "Martin Garrix",
+        "Afrojack",
+        "Hardwell",
+        "Lost Frequencies"
+      ],
+      "correctAnswer": "Lost Frequencies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Danish DJ joined David Guetta and Aloe Blacc on Never Be Alone?",
+      "answers": [
+        "Alesso",
+        "Alan Walker",
+        "MORTEN",
+        "Kygo"
+      ],
+      "correctAnswer": "MORTEN",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/4bf89e02-6c30-4603-9f6a-52619b1bea1a/releases?page=2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Dutch DJ collaborated with Aloe Blacc on In My World in 2025?",
+      "answers": [
+        "Martin Garrix",
+        "Afrojack",
+        "Hardwell",
+        "Armin van Buuren"
+      ],
+      "correctAnswer": "Afrojack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://www.swedishcharts.com/showinterpret.asp?interpret=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which costume did Aloe Blacc wear on the fourth US series of The Masked Singer?",
+      "answers": [
+        "Mushroom",
+        "Sun",
+        "Crocodile",
+        "Seahorse"
+      ],
+      "correctAnswer": "Mushroom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "TV",
+        "Source: https://www.thewrap.com/aloe-blacc-masked-singer-mushroom/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Who won the fourth US series of The Masked Singer ahead of Aloe Blacc?",
+      "answers": [
+        "Nick Carter",
+        "Tori Kelly",
+        "Taylor Dayne",
+        "LeAnn Rimes"
+      ],
+      "correctAnswer": "LeAnn Rimes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "TV",
+        "Source: https://www.thewrap.com/aloe-blacc-masked-singer-mushroom/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Stevie Wonder song did Aloe Blacc perform in the 2020 Masked Singer finale?",
+      "answers": [
+        "Sir Duke",
+        "Higher Ground",
+        "I Wish",
+        "Superstition"
+      ],
+      "correctAnswer": "I Wish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "TV",
+        "Source: https://www.thewrap.com/aloe-blacc-masked-singer-mushroom/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which IMAX documentary follows Aloe Blacc's journey through American musical history?",
+      "answers": [
+        "Muscle Shoals",
+        "America's Musical Journey",
+        "Amazing Grace",
+        "Summer of Soul"
+      ],
+      "correctAnswer": "America's Musical Journey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://americasmusicaljourney.com/about-the-film"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which jazz musician's career inspired Aloe Blacc's travels in America's Musical Journey?",
+      "answers": [
+        "Louis Armstrong",
+        "Duke Ellington",
+        "Miles Davis",
+        "Charlie Parker"
+      ],
+      "correctAnswer": "Louis Armstrong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://americasmusicaljourney.com/about-the-film"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1211,6 +1673,29 @@
         "https://www.officialcharts.com/chart-news/aviciis-posthumous-single-sos-featuring-aloe-blacc-is-number-1-on-the-uks-official-trending-chart__26144/"
       ],
       "notes": "Main UK peaks and near miss checked against official historical chart for 5 June 2011 and following week. Label/artist release pages, official BRIT nomination, and soundtrack reports checked. Full bank-wide and existing draft factual verification pending."
+    },
+    "collaborationPass": {
+      "date": "2026-11-30",
+      "added": 22,
+      "sources": [
+        "https://roseaux.bandcamp.com/album/roseaux",
+        "https://www.allmusic.com/artist/aloe-blacc-mn0000015856",
+        "https://ir.paramount.com/news-releases/news-release-details/bet-awards-2014-nominations-announced/",
+        "https://www.grammy.com/awards/categories/best-rb-album/2015/",
+        "https://www.grammy.com/news/video-aloe-blacc-is-the-answer/",
+        "https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc",
+        "https://www.swedishcharts.com/showinterpret.asp?interpret=Aloe+Blacc",
+        "https://musicbrainz.org/artist/4bf89e02-6c30-4603-9f6a-52619b1bea1a/releases?page=2",
+        "https://www.thewrap.com/aloe-blacc-masked-singer-mushroom/",
+        "https://americasmusicaljourney.com/about-the-film",
+        "https://universalmusic.fr/artistes/30013605968",
+        "https://dornsife.usc.edu/news/stories/the-man/",
+        "https://shorefire.com/roster/aloe-blacc/bio",
+        "https://www.songwritingmagazine.co.uk/interviews/aloe-blacc",
+        "https://en.wikipedia.org/wiki/The_Candy_Man",
+        "https://www.officialcharts.com/chart-news/aloe-blacc-debuts-at-number-1-with-the-man__3942/"
+      ],
+      "notes": "Direct Roseaux release credits, BET nominations and Grammy winners checked, with dance collaborations from chart discographies and Masked Singer finale confirmed by contemporary interview. Remaining targeted checks, catalogue, certification and picture preparation."
     }
   },
   "outstanding": [
