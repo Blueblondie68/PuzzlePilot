@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 217 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 218 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -4820,6 +4820,28 @@
       ],
       "dailyEligible": true,
       "id": "music_16977"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which German entertainment award did Alison Moyet receive in 1985?",
+      "answers": [
+        "Bambi",
+        "Goldene Europa",
+        "Echo",
+        "Goldene Kamera"
+      ],
+      "correctAnswer": "Goldene Europa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-and-Media/80s/1985/M%26M-1985-11-25.pdf"
+      ],
+      "dailyEligible": true,
+      "id": "music_16978"
     }
   ],
   "checks": {
@@ -5228,16 +5250,16 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16977"
+        "music_16978"
       ],
-      "count": 217,
+      "count": 218,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 217,
-      "commit": "2fcf421e8a5db196333b827917a21ef76faea7f3"
+      "count": 218,
+      "commit": "c4bb43679787c3137af337faf5f8320d6e2a3565"
     },
     "closingChartPass": {
       "date": "2026-11-30",
@@ -5574,15 +5596,13 @@
         "findings": "Music Week dated 8 December 1984 reports silver for All Cried Out and gold for Alf, presented by Andy Peebles after Dominion concerts. This documents early awards, not the eventual four-times-platinum level. It also lists the female nominees for the February 1985 ceremony, which was described at the time as the 1984 industry awards. Do not conflate this with the February 1984 ceremony.",
         "limitation": "Indexed full text retrieved; page image returned HTTP 403. No new question added."
       },
-      "pendingWrittenQuestions": "One new sourced Goldene Europa question passed internal stem and fact-overlap check; ZIP unavailable in current room, full bank comparisons and ID assignment pending. Held 217-question pack unchanged."
+      "pendingWrittenQuestions": "Goldene Europa question cleared 81,965 archived questions, five newer connected packs, twelve held packs and 23 staging files by award-name and reserved-ID comparison; added music_16978. Revalidate before integration."
     }
   },
   "outstanding": [
-    "Complete remaining catalogue and award checks, especially UK singles peaks not yet covered, individual certifications, minor awards and nominations; factual review remains open.",
-    "Picture file transfer, app rendering, artwork permission and masking; contextual drafts held separately.",
-    "Revalidate IDs and any new or revised stems against the bank and both branches before integration.",
-    "Do not connect to live bank until authorised.",
-    "All 23 listed staging comparisons now recorded for the final 17 additions. Direct BPI records and lesser awards remain unconfirmed; picture assets and final integration remain held."
+    "Direct BPI record confirmation and original Classic Pop and Virgin Media award evidence remain outstanding.",
+    "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
+    "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
   "lyrics": {
     "added": 4,
@@ -5816,7 +5836,8 @@
     "music_16974",
     "music_16975",
     "music_16976",
-    "music_16977"
+    "music_16977",
+    "music_16978"
   ],
   "pictures": {
     "photos": [
@@ -6195,28 +6216,5 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  },
-  "pendingWrittenQuestions": [
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which German entertainment award did Alison Moyet receive in 1985?",
-      "answers": [
-        "Bambi",
-        "Goldene Europa",
-        "Echo",
-        "Goldene Kamera"
-      ],
-      "correctAnswer": "Goldene Europa",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Awards",
-        "Source: https://www.worldradiohistory.com/UK/Music-and-Media/80s/1985/M%26M-1985-11-25.pdf"
-      ],
-      "dailyEligible": true
-    }
-  ]
+  }
 }
