@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 130 written candidates, IDs pending, not connected",
+  "status": "HELD — 140 written candidates, IDs pending, not connected",
   "originalPacks": [
     19,
     24,
@@ -26,7 +26,7 @@
     {
       "category": "Music",
       "topic": "Alison Moyet",
-      "question": "In which Essex town was Alison Moyet born?",
+      "question": "According to Official Charts and the Royal Albert Hall archive, in which Essex town was Alison Moyet born?",
       "answers": [
         "Billericay",
         "Basildon",
@@ -40,7 +40,8 @@
         "Alison Moyet",
         "Artist: Alison Moyet",
         "History",
-        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "Source: https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F6&src=CalmView.Persons"
       ],
       "dailyEligible": true
     },
@@ -2759,6 +2760,224 @@
         "Source: https://www.alisonmoyetmusic.com/live-dates/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which two years did Alison Moyet win the solo BRIT Award for Best British Female?",
+      "answers": [
+        "1985 and 1988",
+        "1984 and 1986",
+        "1986 and 1989",
+        "1985 and 2003"
+      ],
+      "correctAnswer": "1985 and 1988",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1985/",
+        "Source: https://www.brits.co.uk/history/the-brits-1988/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which category did Alison Moyet win her two solo BRIT Awards?",
+      "answers": [
+        "Best British Album",
+        "Best British Female",
+        "Best British Newcomer",
+        "Best British Single"
+      ],
+      "correctAnswer": "Best British Female",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1985/",
+        "Source: https://www.brits.co.uk/history/the-brits-1988/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which singer won Best British Female at the 2003 BRIT Awards, when Alison Moyet was nominated?",
+      "answers": [
+        "Dido",
+        "Annie Lennox",
+        "Ms Dynamite",
+        "Sophie Ellis-Bextor"
+      ],
+      "correctAnswer": "Ms Dynamite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-2003/",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-hosts-a-hometime-listening-party/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which category was Alison Moyet shortlisted at the 2025 AIM Independent Music Awards?",
+      "answers": [
+        "Best Independent Album",
+        "Independent Breakthrough",
+        "Best Independent Track",
+        "Best Live Performer"
+      ],
+      "correctAnswer": "Best Live Performer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://independentmusicawards.co.uk/2025/09/04/osey-fanni-tutti-shed-seven-to-be-honoured/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which band won Best Live Performer at the 2025 AIM Independent Music Awards, ahead of Alison Moyet?",
+      "answers": [
+        "Shed Seven",
+        "Wunderhorse",
+        "Fontaines D.C.",
+        "Suede"
+      ],
+      "correctAnswer": "Shed Seven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://independentmusicawards.co.uk/2025/09/04/osey-fanni-tutti-shed-seven-to-be-honoured/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which year did Alison Moyet receive a BASCA Gold Badge Award?",
+      "answers": [
+        "2004",
+        "2014",
+        "2010",
+        "2021"
+      ],
+      "correctAnswer": "2014",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://ivorsacademy.com/news/gold-badge-awards-2014-recipients/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which year did Alison Moyet receive the Silver Clef Icon Award?",
+      "answers": [
+        "2003",
+        "2008",
+        "2013",
+        "2018"
+      ],
+      "correctAnswer": "2013",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.independent.co.uk/arts-entertainment/music/news/one-direction-beat-the-rolling-stones-to-win-silver-clef-award-8678924.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which single kept Alison Moyet's That Ole Devil Called Love at No. 2 in the UK in March 1985?",
+      "answers": [
+        "Material Girl",
+        "Every Time You Go Away",
+        "You Spin Me Round (Like a Record)",
+        "Easy Lover"
+      ],
+      "correctAnswer": "Easy Lover",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Near misses",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19850317/7501/",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19850324/750140/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "How many weeks did Alison Moyet's That Ole Devil Called Love spend at No. 2 on the UK Singles Chart in March 1985?",
+      "answers": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Near misses",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19850317/7501/",
+        "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19850324/750140/",
+        "Source: https://www.charttimemachine.com/?title_id=10941&view=title"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which town did Alison Moyet grow up?",
+      "answers": [
+        "Southend-on-Sea",
+        "Basildon",
+        "Harlow",
+        "Colchester"
+      ],
+      "correctAnswer": "Basildon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.thenationalnews.com/arts-culture/alison-moyet-on-the-other-side-1.92658",
+        "Source: https://www.electricityclub.co.uk/alison-moyet-interview/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2791,6 +3010,24 @@
         "https://www.alisonmoyetmusic.com/ask-alison-2007/"
       ],
       "note": "Direct artist discography tracklists and chart archive used; all ten album UK peaks cross-checked. No final bank-wide duplicate check yet."
+    },
+    "awardReview": {
+      "date": "2026-11-30",
+      "added": 10,
+      "primaryConfirmed": [
+        "BRIT wins 1985 and 1988",
+        "Grammy nomination 1993",
+        "AIM Best Live Performer shortlist 2025",
+        "BASCA Gold Badge 2014"
+      ],
+      "secondaryPending": [
+        "BRIT nominations 1984 and 1986 (official pages list winners only)",
+        "Classic Pop readers award 2018",
+        "Goldene Europa 1985",
+        "Virgin Media 2004"
+      ],
+      "mercury": "Artist website describes Hometime as nominated; official shortlist not yet confirmed. No question asserting shortlist added.",
+      "birth": "Official Charts and Royal Albert Hall archive say Billericay; Wikipedia says Basildon. Source-qualified stem."
     }
   },
   "outstanding": [
