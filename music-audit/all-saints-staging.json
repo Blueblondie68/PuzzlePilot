@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 181 written questions with reserved IDs; remaining factual/catalogue review and pictures open; no live connection",
+  "status": "HELD — 183 written questions with reserved IDs; remaining factual/catalogue review and pictures open; no live connection",
   "originalPacks": [
     21,
     82
@@ -4027,6 +4027,52 @@
       ],
       "dailyEligible": true,
       "id": "music_17172"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who won Best British Dance Act at the 1999 BRIT Awards, ahead of nominees All Saints?",
+      "answers": [
+        "Faithless",
+        "Fatboy Slim",
+        "Jamiroquai",
+        "Massive Attack"
+      ],
+      "correctAnswer": "Fatboy Slim",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.theguardian.com/uk/1999/jan/12/2",
+        "Source: https://www.brits.co.uk/history/the-brits-1999/"
+      ],
+      "dailyEligible": true,
+      "id": "music_17173"
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Besides Most Performed Work, in which category was Pure Shores nominated at the 2001 Ivor Novello Awards?",
+      "answers": [
+        "Best Contemporary Song",
+        "International Hit of the Year",
+        "Best Selling UK Single",
+        "Best Song Musically and Lyrically"
+      ],
+      "correctAnswer": "Best Selling UK Single",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.nme.com/news/music/bob-the-builder-10-1395592",
+        "Source: https://www.theguardian.com/uk/2001/may/25/estheraddley"
+      ],
+      "dailyEligible": true,
+      "id": "music_17174"
     }
   ],
   "checks": {
@@ -4318,8 +4364,8 @@
     },
     "heldPackFile": {
       "path": "quiz_pack814.js",
-      "count": 181,
-      "commit": "ce85b0a5711c190143c9daac4b4cf491ce5ba124"
+      "count": 183,
+      "commit": "b07257ffc8720514573c91082a0c28d00e3291ef"
     },
     "ariaArchivePass": {
       "date": "2026-11-30",
@@ -4566,7 +4612,21 @@
         "music_17021",
         "music_17137",
         "music_17138"
-      ]
+      ],
+      "duplicatePass": {
+        "archiveCount": 81965,
+        "archiveExactMatches": 0,
+        "newerConnectedPacks": 5,
+        "heldPacks": 13,
+        "otherStagingFiles": 24,
+        "exactMatches": 0,
+        "allocatedIDs": [
+          "music_17173",
+          "music_17174"
+        ],
+        "internalFormat": "passed",
+        "scope": "Existing reviewed pack files and staging files only; revalidate before live integration."
+      }
     }
   },
   "outstanding": [
@@ -4982,52 +5042,8 @@
     "music_17169",
     "music_17170",
     "music_17171",
-    "music_17172"
-  ],
-  "pendingAwardQuestions": [
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "Who won Best British Dance Act at the 1999 BRIT Awards, ahead of nominees All Saints?",
-      "answers": [
-        "Faithless",
-        "Fatboy Slim",
-        "Jamiroquai",
-        "Massive Attack"
-      ],
-      "correctAnswer": "Fatboy Slim",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Awards",
-        "Source: https://www.theguardian.com/uk/1999/jan/12/2",
-        "Source: https://www.brits.co.uk/history/the-brits-1999/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "All Saints",
-      "question": "Besides Most Performed Work, in which category was Pure Shores nominated at the 2001 Ivor Novello Awards?",
-      "answers": [
-        "Best Contemporary Song",
-        "International Hit of the Year",
-        "Best Selling UK Single",
-        "Best Song Musically and Lyrically"
-      ],
-      "correctAnswer": "Best Selling UK Single",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "All Saints",
-        "Artist: All Saints",
-        "Awards",
-        "Source: https://www.nme.com/news/music/bob-the-builder-10-1395592",
-        "Source: https://www.theguardian.com/uk/2001/may/25/estheraddley"
-      ],
-      "dailyEligible": true
-    }
+    "music_17172",
+    "music_17173",
+    "music_17174"
   ]
 }
