@@ -4013,6 +4013,52 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17172"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Who won Best British Dance Act at the 1999 BRIT Awards, ahead of nominees All Saints?",
+    "answers": [
+      "Faithless",
+      "Fatboy Slim",
+      "Jamiroquai",
+      "Massive Attack"
+    ],
+    "correctAnswer": "Fatboy Slim",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Awards",
+      "Source: https://www.theguardian.com/uk/1999/jan/12/2",
+      "Source: https://www.brits.co.uk/history/the-brits-1999/"
+    ],
+    "dailyEligible": true,
+    "id": "music_17173"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Besides Most Performed Work, in which category was Pure Shores nominated at the 2001 Ivor Novello Awards?",
+    "answers": [
+      "Best Contemporary Song",
+      "International Hit of the Year",
+      "Best Selling UK Single",
+      "Best Song Musically and Lyrically"
+    ],
+    "correctAnswer": "Best Selling UK Single",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Awards",
+      "Source: https://www.nme.com/news/music/bob-the-builder-10-1395592",
+      "Source: https://www.theguardian.com/uk/2001/may/25/estheraddley"
+    ],
+    "dailyEligible": true,
+    "id": "music_17174"
   }
 ];
 const ids=new Set(),texts=new Set();
