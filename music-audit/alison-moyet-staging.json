@@ -5688,43 +5688,164 @@
       "heldPackMatchesStaging": true,
       "certifications": {
         "Alf": {
-          "status": "secondary corroboration, BPI not directly retrieved",
+          "status": "Direct BPI evidence confirmed via user-supplied screenshot",
           "source": "https://www.tsort.info/music/038zbq.htm",
           "sources": [
             "https://www.bestsellingalbums.org/album/1984",
             "https://www.tsort.info/music/038zbq.htm"
-          ]
+          ],
+          "officialSource": "https://certified-awards.bpi.co.uk/"
         },
         "Hoodoo": {
-          "status": "secondary corroboration, BPI not directly retrieved",
+          "status": "Direct BPI evidence confirmed via user-supplied screenshot",
           "sources": [
             "https://www.bestsellingalbums.org/album/1986",
             "https://www.chart2000.com/music/038zbq.htm"
-          ]
+          ],
+          "officialSource": "https://certified-awards.bpi.co.uk/"
         },
         "Hometime": {
-          "status": "artist's official reissue announcement confirms gold",
+          "status": "Direct BPI evidence confirmed via user-supplied screenshot",
           "source": "https://www.alisonmoyetmusic.com/reissues/",
           "sources": [
             "https://www.alisonmoyetmusic.com/reissues/",
             "https://www.classicpopmag.com/features/alison-moyet-interview/"
           ],
           "additionalSource": "https://www.averyspecialchristmas.org/artists/alison-moyet",
-          "additionalEvidence": "Official charity artist biography confirms sales above 100,000 and 2003 BRIT nomination."
+          "additionalEvidence": "Official charity artist biography confirms sales above 100,000 and 2003 BRIT nomination.",
+          "officialSource": "https://certified-awards.bpi.co.uk/"
         },
         "Voice": {
-          "status": "Gold corroborated directly by label biography and Classic Pop interview; BPI record not retrieved.",
+          "status": "Direct BPI evidence confirmed via user-supplied screenshot",
           "sources": [
             "https://metropolis-records.com/artist/alison-moyet",
             "https://www.classicpopmag.com/features/alison-moyet-interview/",
             "https://www.tsort.info/music/038zbq.htm"
-          ]
+          ],
+          "officialSource": "https://certified-awards.bpi.co.uk/"
         },
         "directBPI": {
-          "status": "Official replacement database identified and search form accessible; individual artist search results cannot be retrieved by available web reader. Search and q URL attempts returned inaccessible. Individual records remain unverified.",
-          "source": "https://www.bpi.co.uk/page/certified-awards",
-          "database": "https://certified-awards.bpi.co.uk/",
-          "date": "2026-11-30"
+          "status": "Confirmed from seven user-supplied screenshots of official BRIT Certified records, 30 November 2026. All four existing studio album certification facts verified; thirteen database entries transcribed. Dates transcribed as displayed, not independently established original release dates; Hoodoo certification precedes displayed release date, and Singles shows a later edition release. The Essential and The Essential Alison Moyet listed separately; do not infer two independent albums or aggregate sales.",
+          "source": "https://certified-awards.bpi.co.uk/",
+          "records": [
+            {
+              "title": "The Essential",
+              "format": "Album",
+              "label": "Columbia",
+              "award": "Gold",
+              "latestCertification": "2013-07-22",
+              "released": "2001-09-10",
+              "evidence": "Screenshot 2026-11-30 184345.png"
+            },
+            {
+              "title": "The Best Of",
+              "format": "Album",
+              "label": "Modest/Sony Music",
+              "award": "Gold",
+              "latestCertification": "2013-07-21",
+              "released": "2009-10-18",
+              "evidence": "Screenshot 2026-11-30 184345.png"
+            },
+            {
+              "title": "Singles",
+              "format": "Album",
+              "label": "Columbia",
+              "award": "2x Platinum",
+              "latestCertification": "2013-07-21",
+              "released": "2007-02-26",
+              "evidence": "Screenshot 2026-11-30 184358.png"
+            },
+            {
+              "title": "Hometime",
+              "format": "Album",
+              "label": "Sanctuary",
+              "award": "Gold",
+              "latestCertification": "2013-07-21",
+              "released": "2002-08-18",
+              "evidence": "Screenshot 2026-11-30 184358.png"
+            },
+            {
+              "title": "Voice",
+              "format": "Album",
+              "label": "Sanctuary Records",
+              "award": "Gold",
+              "latestCertification": "2004-09-24",
+              "released": "2004-09-06",
+              "evidence": "Screenshot 2026-11-30 184410.png"
+            },
+            {
+              "title": "The Essential Alison Moyet",
+              "format": "Album",
+              "label": "Sony",
+              "award": "Silver",
+              "latestCertification": "2001-11-09",
+              "released": "2001-09-10",
+              "evidence": "Screenshot 2026-11-30 184410.png"
+            },
+            {
+              "title": "Hoodoo",
+              "format": "Album",
+              "label": "Columbia",
+              "award": "Silver",
+              "latestCertification": "1991-03-31",
+              "released": "1991-04-21",
+              "evidence": "Screenshot 2026-11-30 184422.png"
+            },
+            {
+              "title": "Love Letters",
+              "format": "Single",
+              "label": "CBS",
+              "award": "Silver",
+              "latestCertification": "1988-01-01",
+              "released": "1987-11-16",
+              "evidence": "Screenshot 2026-11-30 184422.png"
+            },
+            {
+              "title": "Raindancing",
+              "format": "Album",
+              "label": "CBS",
+              "award": "2x Platinum",
+              "latestCertification": "1987-12-16",
+              "released": "1987-04-05",
+              "evidence": "Screenshot 2026-11-30 184435.png"
+            },
+            {
+              "title": "Alf",
+              "format": "Album",
+              "label": "CBS",
+              "award": "4x Platinum",
+              "latestCertification": "1987-02-27",
+              "released": "1984-11-05",
+              "evidence": "Screenshot 2026-11-30 184435.png"
+            },
+            {
+              "title": "Is This Love",
+              "format": "Single",
+              "label": "CBS",
+              "award": "Silver",
+              "latestCertification": "1987-01-01",
+              "released": "1986-11-17",
+              "evidence": "Screenshot 2026-11-30 184447.png"
+            },
+            {
+              "title": "That Ole Devil Called Love",
+              "format": "Single",
+              "label": "CBS",
+              "award": "Silver",
+              "latestCertification": "1985-03-31",
+              "released": "1985-03-04",
+              "evidence": "Screenshot 2026-11-30 184447.png"
+            },
+            {
+              "title": "All Cried Out",
+              "format": "Single",
+              "label": "CBS",
+              "award": "Silver",
+              "latestCertification": "1984-11-01",
+              "released": "1984-09-30",
+              "evidence": "Screenshot 2026-11-30 184453.png"
+            }
+          ]
         }
       },
       "mercury": {
@@ -5785,10 +5906,20 @@
         "https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
       ],
       "notes": "Five questions drafted from artist and company sources and interviews. Existing Burberry brand question music_16805 retained without duplication; new questions cover conductor and setlist. Archive loaded and searched for artist-related facts; no matching questions on these subjects. Exact stems internally distinct; external newer pack and staging checks and IDs pending. Classic Pop and Virgin Media original award results still unavailable; no speculative additions. Five questions cleared comparison of 81,965 archive entries, five newer master packs, twelve held packs and 23 staging files using key facts and candidate IDs. Four archive TV references to Heather Peace concern EastEnders only, no equivalent question. Artist's official EP page, Burberry press release, artist collaboration page and Release interview verified again. IDs music_16981–music_16985 allocated."
+    },
+    "bpiScreenshotPass": {
+      "date": "2026-11-30",
+      "existingQuestionIDs": [
+        "music_16974",
+        "music_16975",
+        "music_16976"
+      ],
+      "newDrafts": 4,
+      "notes": "Existing certification answers confirmed. Four distinct additional question facts drafted, grouping four silver singles rather than repeating the same question four times. Separate Essential entries retained in evidence, not questioned pending edition clarification. External duplicate and ID validation pending."
     }
   },
   "outstanding": [
-    "Direct BPI record confirmation and original Classic Pop and Virgin Media award evidence remain outstanding.",
+    "Original Classic Pop and Virgin Media award evidence remains outstanding. Direct BPI confirmation resolved; four new certification questions pending duplicate and ID checks.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
@@ -6411,5 +6542,95 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  }
+  },
+  "pendingWrittenQuestions": [
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What UK BPI certification has Alison Moyet's Raindancing album achieved?",
+      "answers": [
+        "Gold",
+        "2x Platinum",
+        "4x Platinum",
+        "Silver"
+      ],
+      "correctAnswer": "2x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet compilation is listed as two-times platinum by the BPI?",
+      "answers": [
+        "The Best Of",
+        "The Essential",
+        "Singles",
+        "The Essential Alison Moyet"
+      ],
+      "correctAnswer": "Singles",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What BPI certification is listed for Alison Moyet's 2009 compilation The Best Of?",
+      "answers": [
+        "Platinum",
+        "Silver",
+        "2x Platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which UK certification is listed by the BPI for Alison Moyet's four singles All Cried Out, That Ole Devil Called Love, Is This Love? and Love Letters?",
+      "answers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    }
+  ]
 }
