@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 102 written drafts; no IDs or live connection",
+  "status": "HELD — 110 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -2081,7 +2081,7 @@
     {
       "category": "Music",
       "topic": "alt-J",
-      "question": "Which alt-J album was reported to have gone gold in the UK in March 2015?",
+      "question": "Which alt-J album received UK gold certification on 27 March 2015?",
       "answers": [
         "The Dream",
         "Reduxer",
@@ -2095,7 +2095,7 @@
         "alt-J",
         "Artist: alt-J",
         "Certifications",
-        "Source: https://www.nme.com/news/music/alt-j-14-1208516"
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
       "dailyEligible": true
     },
@@ -2159,6 +2159,174 @@
         "Artist: alt-J",
         "Touring",
         "Source: https://www.the-independent.com/arts-entertainment/music/features/altj-interview-collaborations-with-stars-like-miley-cyrus-signal-a-whole-new-direction-for-the-boys-from-leeds-9757274.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J single was certified double platinum in the UK on 20 March 2026?",
+      "answers": [
+        "Fitzpleasure",
+        "Matilda",
+        "Breezeblocks",
+        "Tessellate"
+      ],
+      "correctAnswer": "Breezeblocks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J single received UK platinum certification on 9 September 2022?",
+      "answers": [
+        "Every Other Freckle",
+        "Left Hand Free",
+        "Hunger of the Pine",
+        "Taro"
+      ],
+      "correctAnswer": "Left Hand Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album was certified platinum in the UK in August 2013?",
+      "answers": [
+        "An Awesome Wave",
+        "This Is All Yours",
+        "Relaxer",
+        "The Dream"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What UK certification did Relaxer receive in May 2020?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "Double platinum",
+        "Silver"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which pair of alt-J songs received UK silver certifications in 2023?",
+      "answers": [
+        "Tessellate and Something Good",
+        "Breezeblocks and Left Hand Free",
+        "Fitzpleasure and Every Other Freckle",
+        "Taro and Matilda"
+      ],
+      "correctAnswer": "Fitzpleasure and Every Other Freckle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song received UK silver certification in February 2025?",
+      "answers": [
+        "Something Good",
+        "Taro",
+        "Matilda",
+        "Fitzpleasure"
+      ],
+      "correctAnswer": "Taro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which three alt-J songs received UK silver awards in 2020 and 2021?",
+      "answers": [
+        "Tessellate, Something Good and Matilda",
+        "Taro, Fitzpleasure and Every Other Freckle",
+        "Breezeblocks, Left Hand Free and Taro",
+        "Hunger of the Pine, Fitzpleasure and Taro"
+      ],
+      "correctAnswer": "Tessellate, Something Good and Matilda",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J single was certified silver in the UK in January 2022?",
+      "answers": [
+        "Left Hand Free",
+        "Breezeblocks",
+        "Taro",
+        "Hunger of the Pine"
+      ],
+      "correctAnswer": "Hunger of the Pine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
       "dailyEligible": true
     }
@@ -2273,11 +2441,116 @@
         "https://thequietus.com/interviews/alt-j-interview-relaxer/",
         "https://www.the-independent.com/arts-entertainment/music/features/altj-interview-collaborations-with-stars-like-miley-cyrus-signal-a-whole-new-direction-for-the-boys-from-leeds-9757274.html"
       ]
+    },
+    "bpiPass": {
+      "date": "2026-11-30",
+      "source": "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)",
+      "awards": [
+        {
+          "title": "Taro",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2025-02-07",
+          "releaseDate": "2012-05-28",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Every Other Freckle",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2023-05-26",
+          "releaseDate": "2014-08-13",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Fitzpleasure",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2023-04-07",
+          "releaseDate": "2012-01-12",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Left Hand Free",
+          "format": "Single",
+          "award": "Platinum",
+          "date": "2022-09-09",
+          "releaseDate": "2014-07-07",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Hunger of the Pine",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2022-01-21",
+          "releaseDate": "2014-06-18",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Matilda",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2021-04-23",
+          "releaseDate": "2012-01-10",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Breezeblocks",
+          "format": "Single",
+          "award": "2x Platinum",
+          "date": "2026-03-20",
+          "releaseDate": "2012-05-20",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Something Good",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2020-12-04",
+          "releaseDate": "2012-05-28",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Tessellate",
+          "format": "Single",
+          "award": "Silver",
+          "date": "2020-09-18",
+          "releaseDate": "2012-05-28",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "Relaxer",
+          "format": "Album",
+          "award": "Silver",
+          "date": "2020-05-01",
+          "releaseDate": "2017-06-02",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "This Is All Yours",
+          "format": "Album",
+          "award": "Gold",
+          "date": "2015-03-27",
+          "releaseDate": "2014-09-22",
+          "label": "Infectious Music"
+        },
+        {
+          "title": "An Awesome Wave",
+          "format": "Album",
+          "award": "Platinum",
+          "date": "2013-08-02",
+          "releaseDate": "2012-05-28",
+          "label": "Infectious Music"
+        }
+      ],
+      "added": 8,
+      "revised": 1,
+      "notes": "All twelve records transcribed from six user-provided BPI screenshots. Grouped silver awards to avoid eleven near-identical prompts. All nine new/revised prompts passed normalised wording comparison against local 81,965-question bank.json; internal format checks passed. Newer packs and staging comparisons remain pending."
     }
   },
   "outstanding": [
-    "Further targeted factual verification of previous drafts and additional releases, production and certifications; direct BPI/RIAA levels not yet established.",
-    "Full bank-wide wording and ID checks; licensed photos and masked covers.",
+    "Remaining targeted catalogue and factual checks; BPI records supplied and recorded, US album gold confirmed historically; current RIAA single certifications not independently established.",
+    "Full comparisons against newer connected and held packs and staging files; ID allocation/checks; licensed photos and masked covers.",
     "No live integration until Neon permits."
   ]
 }
