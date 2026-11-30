@@ -1,7 +1,7 @@
 {
   "artist": "Alto Reed",
   "proposedPack": 826,
-  "status": "HELD — 34 written drafts; no IDs or live connection",
+  "status": "HELD — 41 written drafts; no IDs or live connection",
   "originalPacks": [
     152
   ],
@@ -722,6 +722,153 @@
         "Source: https://en.wikipedia.org/wiki/Against_the_Wind_%28album%29"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Detroit soul group enlisted Alto Reed for its 1977 album Once Upon a Dream?",
+      "answers": [
+        "The Four Tops",
+        "The Dramatics",
+        "Enchantment",
+        "The Temptations"
+      ],
+      "correctAnswer": "Enchantment",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/once-upon-a-dream-mw0000852087"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which instrument did Alto Reed play on the final track of Bob Seger's Like a Rock album?",
+      "answers": [
+        "Accordion",
+        "Organ",
+        "Piano",
+        "Harmonica"
+      ],
+      "correctAnswer": "Organ",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Instruments",
+        "Source: https://en.wikipedia.org/wiki/Like_a_Rock"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bob Seger song featured Alto Reed playing maracas and timpani during live performances?",
+      "answers": [
+        "Come to Poppa",
+        "Night Moves",
+        "Mainstreet",
+        "Still the Same"
+      ],
+      "correctAnswer": "Come to Poppa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Touring",
+        "Source: https://www.fox2detroit.com/news/alto-reed-detroit-musician-and-longtime-saxophone-player-with-bob-segers-silver-bullet-band-dies-at-72.amp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which museum received one of Alto Reed's saxophones as a gift from his family, as reported in 2026?",
+      "answers": [
+        "Country Music Hall of Fame and Museum",
+        "National Blues Museum",
+        "GRAMMY Museum",
+        "Rock & Roll Hall of Fame"
+      ],
+      "correctAnswer": "Rock & Roll Hall of Fame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Legacy",
+        "Source: https://bluewaterhealthyliving.com/news/local-news/michigan/family-of-beloved-bob-seger-sideman-sends-musical-treasures-to-auction/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "What was the name of Bob Seger's farewell tour, on which Alto Reed played saxophone in 2018 and 2019?",
+      "answers": [
+        "Hollywood Nights",
+        "Night Moves",
+        "Roll Me Away",
+        "Against the Wind"
+      ],
+      "correctAnswer": "Roll Me Away",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Touring",
+        "Source: https://www.rrauction.com/auctions/lot-detail/351070207370716-bob-seger-alto-reeds-stage-used-international-woodwind-bass-saxophone-played-on-segers-roll-me-away-the-final-tour-2018-19/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which record label is credited on the digital releases of Alto Reed's Cool Breeze and RockHits?",
+      "answers": [
+        "Atlantic Records",
+        "Motor City Records",
+        "Capitol Records",
+        "Motown Records"
+      ],
+      "correctAnswer": "Motor City Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Record labels",
+        "Source: https://music.apple.com/us/album/rockhits/352850466"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bob Seger hit featured in the film Risky Business is associated with Alto Reed's saxophone playing?",
+      "answers": [
+        "Old Time Rock and Roll",
+        "Turn the Page",
+        "Night Moves",
+        "Against the Wind"
+      ],
+      "correctAnswer": "Old Time Rock and Roll",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Film",
+        "Source: https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -756,6 +903,20 @@
         "https://musicbrainz.org/release/6fda6ee9-6562-424c-a8bb-6c8303fcc258",
         "https://en.wikipedia.org/wiki/Against_the_Wind_%28album%29"
       ]
+    },
+    "sessionAndLegacy": {
+      "date": "2026-11-30",
+      "added": 7,
+      "sources": [
+        "https://www.allmusic.com/album/once-upon-a-dream-mw0000852087",
+        "https://en.wikipedia.org/wiki/Like_a_Rock",
+        "https://www.fox2detroit.com/news/alto-reed-detroit-musician-and-longtime-saxophone-player-with-bob-segers-silver-bullet-band-dies-at-72.amp",
+        "https://bluewaterhealthyliving.com/news/local-news/michigan/family-of-beloved-bob-seger-sideman-sends-musical-treasures-to-auction/",
+        "https://www.rrauction.com/auctions/lot-detail/351070207370716-bob-seger-alto-reeds-stage-used-international-woodwind-bass-saxophone-played-on-segers-roll-me-away-the-final-tour-2018-19/",
+        "https://music.apple.com/us/album/rockhits/352850466",
+        "https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
+      ],
+      "notes": "Apple Music confirms both solo digital album credits. AllMusic directly lists Enchantment alto sax credit. Contemporary obituary confirms stage percussion; 2026 Detroit Free Press report confirms museum donation. Original Hot Rock release remains uncorroborated; full bank comparisons pending."
     }
   },
   "outstanding": [
