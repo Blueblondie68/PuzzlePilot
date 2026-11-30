@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 111 written drafts; no IDs or live connection",
+  "status": "HELD — 111 written questions with reserved IDs; no live connection",
   "originalPacks": [
     121,
     125,
@@ -36,7 +36,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/alt-j-mn0002867436"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17505"
     },
     {
       "category": "Music",
@@ -57,7 +58,8 @@
         "History",
         "Source: https://en.wikipedia.org/wiki/Alt-J"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17506"
     },
     {
       "category": "Music",
@@ -78,7 +80,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17507"
     },
     {
       "category": "Music",
@@ -99,7 +102,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17508"
     },
     {
       "category": "Music",
@@ -120,7 +124,8 @@
         "Personnel",
         "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17509"
     },
     {
       "category": "Music",
@@ -141,7 +146,8 @@
         "Personnel",
         "Source: https://en.wikipedia.org/wiki/Alt-J"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17510"
     },
     {
       "category": "Music",
@@ -162,7 +168,8 @@
         "Production",
         "Source: https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17511"
     },
     {
       "category": "Music",
@@ -183,7 +190,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/alt-j/18794/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17512"
     },
     {
       "category": "Music",
@@ -204,7 +212,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17513"
     },
     {
       "category": "Music",
@@ -225,7 +234,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17514"
     },
     {
       "category": "Music",
@@ -246,7 +256,8 @@
         "UK Charts",
         "Source: https://www.nme.com/news/music/alt-j-23-1246124"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17515"
     },
     {
       "category": "Music",
@@ -267,7 +278,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/7455/alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17516"
     },
     {
       "category": "Music",
@@ -288,7 +300,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/7455/alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17517"
     },
     {
       "category": "Music",
@@ -309,7 +322,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/alt-j/18794/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17518"
     },
     {
       "category": "Music",
@@ -330,7 +344,8 @@
         "Awards",
         "Source: https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17519"
     },
     {
       "category": "Music",
@@ -351,7 +366,8 @@
         "Singles",
         "Source: https://www.normanrecords.com/records/131521-altj-matilda-fitzpleasure"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17520"
     },
     {
       "category": "Music",
@@ -372,7 +388,8 @@
         "Missing words: titles",
         "Source: https://www.banquetrecords.com/alt-j/an-awesome-wave/altjwave"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17521"
     },
     {
       "category": "Music",
@@ -393,7 +410,8 @@
         "Albums",
         "Source: https://store.warnermusic.com/products/an-awesome-wave-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17522"
     },
     {
       "category": "Music",
@@ -414,7 +432,8 @@
         "Albums",
         "Source: https://store.warnermusic.com/products/an-awesome-wave-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17523"
     },
     {
       "category": "Music",
@@ -435,7 +454,8 @@
         "Album editions",
         "Source: https://open.spotify.com/album/5GijmnuzQJgJOiL5BpL9Tu"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17524"
     },
     {
       "category": "Music",
@@ -456,7 +476,8 @@
         "Albums",
         "Source: https://altjband.com/products/relaxer-vinyl"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17525"
     },
     {
       "category": "Music",
@@ -477,7 +498,8 @@
         "Literature",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17526"
     },
     {
       "category": "Music",
@@ -498,7 +520,8 @@
         "Production",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17527"
     },
     {
       "category": "Music",
@@ -519,7 +542,8 @@
         "Covers",
         "Source: https://www.wbur.org/npr/530746851/alt-j-talk-chasing-excitement-and-magic-on-a-confident-new-album"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17528"
     },
     {
       "category": "Music",
@@ -540,7 +564,8 @@
         "Songwriting",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17529"
     },
     {
       "category": "Music",
@@ -561,7 +586,8 @@
         "animals",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17530"
     },
     {
       "category": "Music",
@@ -582,7 +608,8 @@
         "Songwriting",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17531"
     },
     {
       "category": "Music",
@@ -603,7 +630,8 @@
         "Collaborations",
         "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17532"
     },
     {
       "category": "Music",
@@ -624,7 +652,8 @@
         "Albums",
         "Source: https://altjband.com/products/relaxer-vinyl"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17533"
     },
     {
       "category": "Music",
@@ -645,7 +674,8 @@
         "Remixes",
         "Source: https://www.allmusic.com/artist/alt-j-mn0002867436"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17534"
     },
     {
       "category": "Music",
@@ -666,7 +696,8 @@
         "Live releases",
         "Source: https://musicbrainz.org/artist/fc7bbf00-fbaa-4736-986b-b3ac0266ca9b"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17535"
     },
     {
       "category": "Music",
@@ -687,7 +718,8 @@
         "Albums",
         "Source: https://altjband.com/products/the-dream-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17536"
     },
     {
       "category": "Music",
@@ -708,7 +740,8 @@
         "Albums",
         "Source: https://altjband.com/products/the-dream-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17537"
     },
     {
       "category": "Music",
@@ -729,7 +762,8 @@
         "Albums",
         "Source: https://altjband.com/products/the-dream-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17538"
     },
     {
       "category": "Music",
@@ -750,7 +784,8 @@
         "Missing words: titles",
         "Source: https://altjband.com/products/the-dream-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17539"
     },
     {
       "category": "Music",
@@ -771,12 +806,13 @@
         "Albums",
         "Source: https://altjband.com/products/the-dream-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17540"
     },
     {
       "category": "Music",
       "topic": "alt-J",
-      "question": "Under which alias did Joe Newman release his first solo album in 2026?",
+      "question": "Under which alias did Joe Newman release his debut solo album in December 2025?",
       "answers": [
         "JJerome87",
         "JJNewman",
@@ -790,14 +826,15 @@
         "alt-J",
         "Artist: alt-J",
         "Solo projects",
-        "Source: https://www.nme.com/news/music/alt-j-announce-first-uk-tour-in-five-years-london-o2-date-buy-tickets-3975854"
+        "Source: https://www.thelineofbestfit.com/news/alt-js-john-newman-drops-debut-solo-album-the-canyon"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17541"
     },
     {
       "category": "Music",
       "topic": "alt-J",
-      "question": "What is the title of Joe Newman's 2026 solo debut?",
+      "question": "What is the title of Joe Newman's debut solo album, given a wider release in June 2026?",
       "answers": [
         "The Dream",
         "The Valley",
@@ -811,9 +848,10 @@
         "alt-J",
         "Artist: alt-J",
         "Solo projects",
-        "Source: https://www.nme.com/news/music/alt-j-announce-first-uk-tour-in-five-years-london-o2-date-buy-tickets-3975854"
+        "Source: https://hmv.com/store/music/cd/the-canyon-%28hmv-exclusive-signed-cd%29"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17542"
     },
     {
       "category": "Music",
@@ -834,7 +872,8 @@
         "Tours",
         "Source: https://www.axs.com/uk/artists/592/alt-j-tickets"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17543"
     },
     {
       "category": "Music",
@@ -855,7 +894,8 @@
         "Tours",
         "Source: https://www.axs.com/uk/artists/592/alt-j-tickets"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17544"
     },
     {
       "category": "Music",
@@ -879,7 +919,8 @@
         "Source: https://www.wbur.org/npr/530746851/alt-j-talk-chasing-excitement-and-magic-on-a-confident-new-album",
         "Source: https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Kronos-Quartet-April18-program.pdf#page=5"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17545"
     },
     {
       "category": "Music",
@@ -900,7 +941,8 @@
         "Collaborations",
         "Source: https://www.independent.co.uk/arts-entertainment/music/news/altj-sample-miley-cyrus-on-new-single-hunger-of-the-pine-9549113.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17546"
     },
     {
       "category": "Music",
@@ -921,7 +963,8 @@
         "Samples",
         "Source: https://www.independent.co.uk/arts-entertainment/music/news/altj-sample-miley-cyrus-on-new-single-hunger-of-the-pine-9549113.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17547"
     },
     {
       "category": "Music",
@@ -942,7 +985,8 @@
         "Collaborations",
         "Source: https://www.qobuz.com/us-en/album/this-is-all-yours-alt-j/0075679937285"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17548"
     },
     {
       "category": "Music",
@@ -963,7 +1007,8 @@
         "Collaborations",
         "Source: https://www.qobuz.com/us-en/album/this-is-all-yours-alt-j/0075679937285"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17549"
     },
     {
       "category": "Music",
@@ -984,7 +1029,8 @@
         "Instruments",
         "Source: https://music.apple.com/us/album/this-is-all-yours/887763843"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17550"
     },
     {
       "category": "Music",
@@ -1005,7 +1051,8 @@
         "Albums",
         "Source: https://musicbrainz.org/release/9020d365-7ec5-4cc6-aa35-f569c9e1e428"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17551"
     },
     {
       "category": "Music",
@@ -1026,7 +1073,8 @@
         "Missing words: titles",
         "Source: https://musicbrainz.org/release/9020d365-7ec5-4cc6-aa35-f569c9e1e428"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17552"
     },
     {
       "category": "Music",
@@ -1047,7 +1095,8 @@
         "Collaborations",
         "Source: https://altjband.com/products/reduxer-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17553"
     },
     {
       "category": "Music",
@@ -1068,7 +1117,8 @@
         "Collaborations",
         "Source: https://www.allmusic.com/album/reduxer-mw0003195763"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17554"
     },
     {
       "category": "Music",
@@ -1089,7 +1139,8 @@
         "Collaborations",
         "Source: https://altjband.com/products/reduxer-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17555"
     },
     {
       "category": "Music",
@@ -1110,7 +1161,8 @@
         "Collaborations",
         "Source: https://altjband.com/products/reduxer-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17556"
     },
     {
       "category": "Music",
@@ -1131,7 +1183,8 @@
         "Collaborations",
         "Source: https://altjband.com/products/reduxer-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17557"
     },
     {
       "category": "Music",
@@ -1152,7 +1205,8 @@
         "Awards",
         "Source: https://www.ukmusic.org/news/sampha-wins-2017-hyundai-mercury-award/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17558"
     },
     {
       "category": "Music",
@@ -1173,7 +1227,8 @@
         "Film",
         "Source: https://www.undertheradarmag.com/interviews/alt-j"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17559"
     },
     {
       "category": "Music",
@@ -1194,7 +1249,8 @@
         "Songwriting",
         "Source: https://www.undertheradarmag.com/news/watch_alt-j_-_taro_video/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17560"
     },
     {
       "category": "Music",
@@ -1215,7 +1271,8 @@
         "Songwriting",
         "Source: https://undertheradarmag.com/interviews/alt_j_on_the_dream"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17561"
     },
     {
       "category": "Music",
@@ -1236,7 +1293,8 @@
         "Songwriting",
         "Source: https://www.nme.com/news/music/alt-j-share-new-single-hard-drive-gold-upcoming-album-the-dream-3130700"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17562"
     },
     {
       "category": "Music",
@@ -1257,7 +1315,8 @@
         "Singles",
         "Source: https://www.nme.com/news/music/alt-j-share-new-single-hard-drive-gold-upcoming-album-the-dream-3130700"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17563"
     },
     {
       "category": "Music",
@@ -1278,7 +1337,8 @@
         "Solo projects",
         "Source: https://thequietus.com/articles/22603-alt-j-interview-relaxer"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17564"
     },
     {
       "category": "Music",
@@ -1299,7 +1359,8 @@
         "Production",
         "Source: https://thequietus.com/articles/22603-alt-j-interview-relaxer"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17565"
     },
     {
       "category": "Music",
@@ -1320,7 +1381,8 @@
         "Collaborations",
         "Source: https://bouncemagazine.co.uk/interview-with-gus-unger-hamilton-alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17566"
     },
     {
       "category": "Music",
@@ -1341,7 +1403,8 @@
         "History",
         "Source: https://riffmagazine.com/interview/alt-j-having-fun-in-america/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17567"
     },
     {
       "category": "Music",
@@ -1362,7 +1425,8 @@
         "Awards",
         "Source: https://www.itv.com/news/london/update/2013-05-16/ivor-novello-awards-the-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17568"
     },
     {
       "category": "Music",
@@ -1383,7 +1447,8 @@
         "Awards",
         "Source: https://www.nme.com/news/music/various-artists-3141-1250556"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17569"
     },
     {
       "category": "Music",
@@ -1404,7 +1469,8 @@
         "Awards",
         "Source: https://www.theguardian.com/music/2012/oct/30/aim-award-winners-2012"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17570"
     },
     {
       "category": "Music",
@@ -1425,7 +1491,8 @@
         "Awards",
         "Source: https://www.nme.com/news/music/alt-j-win-best-british-band-supported-zig-zag-vo5-nme-awards-2018-2241581"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17571"
     },
     {
       "category": "Music",
@@ -1446,7 +1513,8 @@
         "Awards",
         "Source: https://www.nme.com/news/music/alt-j-61-1250329"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17572"
     },
     {
       "category": "Music",
@@ -1467,7 +1535,8 @@
         "Awards",
         "Source: https://www.brits.co.uk/news/2015/mastercard-british-album-of-the-year-nominations-announced/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17573"
     },
     {
       "category": "Music",
@@ -1488,7 +1557,8 @@
         "Awards",
         "Source: https://www.officialcharts.com/chart-news/brit-awards-2015-the-full-list-of-winners-and-nominees__18094/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17574"
     },
     {
       "category": "Music",
@@ -1509,7 +1579,8 @@
         "Awards",
         "Source: https://www.grammy.com/awards/categories/best-alternative-music-album/2015/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17575"
     },
     {
       "category": "Music",
@@ -1530,7 +1601,8 @@
         "Film",
         "Source: https://www.allmusic.com/album/captain-america-civil-war-mw0002939297"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17576"
     },
     {
       "category": "Music",
@@ -1551,7 +1623,8 @@
         "Production",
         "Source: https://www.ellisbahl.com/portfolio/alt-j-breezeblocks"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17577"
     },
     {
       "category": "Music",
@@ -1572,7 +1645,8 @@
         "Awards",
         "Source: https://www.ellisbahl.com/portfolio/alt-j-breezeblocks"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17578"
     },
     {
       "category": "Music",
@@ -1593,7 +1667,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/7455/alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17579"
     },
     {
       "category": "Music",
@@ -1614,7 +1689,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/7455/alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17580"
     },
     {
       "category": "Music",
@@ -1635,7 +1711,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/7455/alt-j/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17581"
     },
     {
       "category": "Music",
@@ -1656,7 +1733,8 @@
         "History",
         "Source: https://www.itv.com/news/calendar/story/2012-11-02/alt-j-win-mercury-music-prize/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17582"
     },
     {
       "category": "Music",
@@ -1677,7 +1755,8 @@
         "Certifications",
         "Source: https://musiccanada.com/gold-platinum/?_gp_search=An+Awesome+Wave+Alt-J"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17583"
     },
     {
       "category": "Music",
@@ -1698,7 +1777,8 @@
         "Certifications",
         "Source: https://musiccanada.com/gold-platinum/?_gp_search=This+Is+All+Yours+Alt-J"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17584"
     },
     {
       "category": "Music",
@@ -1719,7 +1799,8 @@
         "Film",
         "Source: https://www.qobuz.com/us-en/album/bright-the-album-various-artists/0075679886491"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17585"
     },
     {
       "category": "Music",
@@ -1740,7 +1821,8 @@
         "Film",
         "Source: https://music.apple.com/us/album/silver-linings-playbook-original-motion-picture-soundtrack/572049729"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17586"
     },
     {
       "category": "Music",
@@ -1761,7 +1843,8 @@
         "Collaborations",
         "Source: https://catalog.afi.com/Film/69093-SILVER-LININGSPLAYBOOK"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17587"
     },
     {
       "category": "Music",
@@ -1782,7 +1865,8 @@
         "Video games",
         "Source: https://www.nme.com/news/music/fifa-18-soundtrack-2140556"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17588"
     },
     {
       "category": "Music",
@@ -1803,7 +1887,8 @@
         "Missing words: titles",
         "Source: https://music.apple.com/us/song/1870856809"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17589"
     },
     {
       "category": "Music",
@@ -1824,12 +1909,13 @@
         "Collaborations",
         "Source: https://music.apple.com/us/artist/alt-j/494311026"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17590"
     },
     {
       "category": "Music",
       "topic": "alt-J",
-      "question": "Who produced Joe Newman's 2026 solo album The Canyon?",
+      "question": "Who produced Joe Newman's debut solo album The Canyon?",
       "answers": [
         "Paul Epworth",
         "James Ford",
@@ -1843,9 +1929,10 @@
         "alt-J",
         "Artist: alt-J",
         "Production",
-        "Source: https://www.qobuz.com/no-en/album/the-canyon-jjerome87-feat-alt-j/znovp5fwk0hj4"
+        "Source: https://jjerome87.com/products/the-canyon-cd-2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17591"
     },
     {
       "category": "Music",
@@ -1866,7 +1953,8 @@
         "Certifications",
         "Source: https://www.riaa.com/wp-content/uploads/2016/02/FINAL-News-Release-RIAA-DEBUTS-ALBUM-AWARD-WITH-STREAMS-lk-1-31-16-docx.pdf"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17592"
     },
     {
       "category": "Music",
@@ -1887,7 +1975,8 @@
         "Film",
         "Source: https://www.screendaily.com/news/alt-j-to-score-leave-to-remain/5052199.article"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17593"
     },
     {
       "category": "Music",
@@ -1908,7 +1997,8 @@
         "Film",
         "Source: https://carbonlogic.co.uk/project/leave-to-remain/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17594"
     },
     {
       "category": "Music",
@@ -1929,7 +2019,8 @@
         "Live releases",
         "Source: https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17595"
     },
     {
       "category": "Music",
@@ -1950,7 +2041,8 @@
         "Covers",
         "Source: https://antimusic.com/news/13/April/17alt-J_Release_iTunes_Session.shtml"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17596"
     },
     {
       "category": "Music",
@@ -1971,7 +2063,8 @@
         "Covers",
         "Source: https://www.lpm.org/music/2017-06-21/alt-j-dancing-in-the-moonlight-thin-lizzy-cover"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17597"
     },
     {
       "category": "Music",
@@ -1992,7 +2085,8 @@
         "Covers",
         "Source: https://music.apple.com/us/song/1614703235"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17598"
     },
     {
       "category": "Music",
@@ -2013,7 +2107,8 @@
         "TV",
         "Source: https://www.nme.com/news/music/alt-j-60-1257458"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17599"
     },
     {
       "category": "Music",
@@ -2034,7 +2129,8 @@
         "History",
         "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17600"
     },
     {
       "category": "Music",
@@ -2055,7 +2151,8 @@
         "Singles",
         "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17601"
     },
     {
       "category": "Music",
@@ -2076,7 +2173,8 @@
         "Singles",
         "Source: https://www.grammy.com/news/alt-j-perform-at-987-fm-penthouse/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17602"
     },
     {
       "category": "Music",
@@ -2097,7 +2195,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17603"
     },
     {
       "category": "Music",
@@ -2118,7 +2217,8 @@
         "Touring",
         "Source: https://www.frontiertouring.com/anawesomewave"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17604"
     },
     {
       "category": "Music",
@@ -2139,7 +2239,8 @@
         "Touring",
         "Source: https://thequietus.com/interviews/alt-j-interview-relaxer/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17605"
     },
     {
       "category": "Music",
@@ -2160,7 +2261,8 @@
         "Touring",
         "Source: https://www.the-independent.com/arts-entertainment/music/features/altj-interview-collaborations-with-stars-like-miley-cyrus-signal-a-whole-new-direction-for-the-boys-from-leeds-9757274.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17606"
     },
     {
       "category": "Music",
@@ -2181,7 +2283,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17607"
     },
     {
       "category": "Music",
@@ -2202,7 +2305,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17608"
     },
     {
       "category": "Music",
@@ -2223,7 +2327,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17609"
     },
     {
       "category": "Music",
@@ -2244,7 +2349,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17610"
     },
     {
       "category": "Music",
@@ -2265,7 +2371,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17611"
     },
     {
       "category": "Music",
@@ -2286,7 +2393,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17612"
     },
     {
       "category": "Music",
@@ -2307,7 +2415,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17613"
     },
     {
       "category": "Music",
@@ -2328,7 +2437,8 @@
         "Certifications",
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17614"
     },
     {
       "category": "Music",
@@ -2349,7 +2459,8 @@
         "Certifications",
         "Source: https://www.riaa.com/wp-content/uploads/2016/03/RIAAJANFEB2016AWARDS.pdf#page=5"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17615"
     }
   ],
   "checks": {
@@ -2782,12 +2893,192 @@
           "count": 121,
           "hits": []
         }
+      ],
+      "additionalHeldComparisons": [
+        {
+          "pack": 788,
+          "count": 56,
+          "hits": []
+        },
+        {
+          "pack": 790,
+          "count": 109,
+          "hits": []
+        },
+        {
+          "pack": 792,
+          "count": 217,
+          "hits": []
+        },
+        {
+          "pack": 794,
+          "count": 119,
+          "hits": []
+        },
+        {
+          "pack": 796,
+          "count": 197,
+          "hits": []
+        },
+        {
+          "pack": 798,
+          "count": 67,
+          "hits": []
+        },
+        {
+          "pack": 800,
+          "count": 242,
+          "hits": []
+        },
+        {
+          "pack": 810,
+          "count": 195,
+          "hits": []
+        },
+        {
+          "pack": 812,
+          "count": 231,
+          "hits": []
+        },
+        {
+          "pack": 814,
+          "count": 206,
+          "hits": []
+        },
+        {
+          "pack": 816,
+          "count": 124,
+          "hits": []
+        },
+        {
+          "pack": 818,
+          "count": 74,
+          "hits": []
+        }
       ]
+    },
+    "finalIdPass": {
+      "date": "2026-11-30",
+      "range": "music_17505–music_17615",
+      "notes": "Original bank snapshot maximum 14453; newer connected packs maximum 15189; all 29 other staging files and all differing quiz packs on music-audit-index checked for music ID maxima, highest 17504. Transfer branch quiz pack blob SHAs identical to master. Reserved range has zero collisions in bank snapshot and is above all inspected additional IDs. Three amended prompts also checked against bank snapshot. Original December 2025 online debut distinguished from June 2026 wider release. No loader change."
     }
   },
   "outstanding": [
-    "Final catalogue/factual review; latest US certification levels not established.",
-    "Allocate and validate IDs against all applicable branches; prepare licensed photos and masked album covers.",
+    "Remaining factual/catalogue issues if identified; latest US certification levels not established.",
+    "Licensed photos and masked album covers; written pack held until picture readiness and live connection approval.",
     "No live integration until Neon permits."
+  ],
+  "reservedIDs": [
+    "music_17505",
+    "music_17506",
+    "music_17507",
+    "music_17508",
+    "music_17509",
+    "music_17510",
+    "music_17511",
+    "music_17512",
+    "music_17513",
+    "music_17514",
+    "music_17515",
+    "music_17516",
+    "music_17517",
+    "music_17518",
+    "music_17519",
+    "music_17520",
+    "music_17521",
+    "music_17522",
+    "music_17523",
+    "music_17524",
+    "music_17525",
+    "music_17526",
+    "music_17527",
+    "music_17528",
+    "music_17529",
+    "music_17530",
+    "music_17531",
+    "music_17532",
+    "music_17533",
+    "music_17534",
+    "music_17535",
+    "music_17536",
+    "music_17537",
+    "music_17538",
+    "music_17539",
+    "music_17540",
+    "music_17541",
+    "music_17542",
+    "music_17543",
+    "music_17544",
+    "music_17545",
+    "music_17546",
+    "music_17547",
+    "music_17548",
+    "music_17549",
+    "music_17550",
+    "music_17551",
+    "music_17552",
+    "music_17553",
+    "music_17554",
+    "music_17555",
+    "music_17556",
+    "music_17557",
+    "music_17558",
+    "music_17559",
+    "music_17560",
+    "music_17561",
+    "music_17562",
+    "music_17563",
+    "music_17564",
+    "music_17565",
+    "music_17566",
+    "music_17567",
+    "music_17568",
+    "music_17569",
+    "music_17570",
+    "music_17571",
+    "music_17572",
+    "music_17573",
+    "music_17574",
+    "music_17575",
+    "music_17576",
+    "music_17577",
+    "music_17578",
+    "music_17579",
+    "music_17580",
+    "music_17581",
+    "music_17582",
+    "music_17583",
+    "music_17584",
+    "music_17585",
+    "music_17586",
+    "music_17587",
+    "music_17588",
+    "music_17589",
+    "music_17590",
+    "music_17591",
+    "music_17592",
+    "music_17593",
+    "music_17594",
+    "music_17595",
+    "music_17596",
+    "music_17597",
+    "music_17598",
+    "music_17599",
+    "music_17600",
+    "music_17601",
+    "music_17602",
+    "music_17603",
+    "music_17604",
+    "music_17605",
+    "music_17606",
+    "music_17607",
+    "music_17608",
+    "music_17609",
+    "music_17610",
+    "music_17611",
+    "music_17612",
+    "music_17613",
+    "music_17614",
+    "music_17615"
   ]
 }
