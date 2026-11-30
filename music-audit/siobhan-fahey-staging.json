@@ -1,7 +1,7 @@
 {
   "artist": "Siobhan Fahey",
   "proposedPack": 806,
-  "status": "HELD — 53 written candidates; solo catalogue research expanded through 2025; not connected",
+  "status": "HELD — 54 written candidates plus one research hold; not connected",
   "questions": [
     {
       "category": "Music",
@@ -110,7 +110,8 @@
         "Artist: Siobhan Fahey",
         "1998",
         "Rarities",
-        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
+        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions",
+        "Source: https://www.oocities.org/SunsetStrip/Pavilion/3545/ssml/ssmlm.txt"
       ],
       "dailyEligible": true
     },
@@ -134,7 +135,7 @@
         "Artwork",
         "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -290,7 +291,8 @@
         "2012",
         "Reissues",
         "Source: https://www.allmusic.com/album/the-mga-sessions-mw0002441440",
-        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions"
+        "Source: https://en.wikipedia.org/wiki/The_MGA_Sessions",
+        "Source: https://musicbase.net/the-mga-sessions"
       ],
       "dailyEligible": true
     },
@@ -748,7 +750,8 @@
         "2024",
         "Awards",
         "Source: https://www.irishpost.com/entertainment/laura-whitmore-ryan-tubridy-and-siobhan-fahey-share-pride-in-irishness-at-irish-post-awards-280717",
-        "Source: https://www.irishamerica.com/2024/10/music-superstar-siobhan-fahey-to-receive-major-award/"
+        "Source: https://www.irishamerica.com/2024/10/music-superstar-siobhan-fahey-to-receive-major-award/",
+        "Source: https://theirishpostawards.com/pages/2024"
       ],
       "dailyEligible": true
     },
@@ -1199,15 +1202,60 @@
         "Source: https://www.irishamerica.com/2024/10/music-superstar-siobhan-fahey-to-receive-major-award/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "Which catalogue number identifies Siobhan Fahey's original 2005 website-only CD of The MGA Sessions?",
+      "answers": [
+        "SF7-001",
+        "TMR005",
+        "SF12-001",
+        "PUNC001"
+      ],
+      "correctAnswer": "PUNC001",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2005",
+        "Release editions",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Siobhan Fahey",
+      "question": "How many copies of the 2004 limited twelve-inch vinyl edition of Cold were pressed worldwide?",
+      "answers": [
+        "1,000",
+        "5,000",
+        "500",
+        "100"
+      ],
+      "correctAnswer": "500",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Siobhan Fahey",
+        "Artist: Siobhan Fahey",
+        "2004",
+        "Vinyl editions",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Siobhan-Fahey"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "53 distinct normalized stems, four distinct answers and correct answer included. Permanent IDs unassigned.",
+    "internal": "55 distinct normalized stems, four distinct options, one correct answer; one held research question, no permanent IDs.",
     "related": "Compared exact stems against 661 questions from four related held artist/group packs; manually excluded existing group questions on the Bitter Pill release, Pulsatron main UK peak, Bad Blood album working title, group awards and band history. Legacy index lists Pack 159, retain group collaboration.",
     "pack": "quiz_pack806.js not found on master, music-audit-index or neon-transfer-optimisation.",
     "awards": "2024 Irish Post Outstanding Contribution to Music confirmed by award organiser's report and added. 1993 Ivor Novello shared award and BRIT for Stay already in Shakespears Sister staging; no duplicate created. No additional individual honour identified in this search.",
     "research": "Official Charts, AllMusic and Apple Music catalogue, physical/remix listings as transcribed in individual single articles, original PCD credit listing on Qobuz, Psychonauts album review, filmmaker's website and artist discography. Secondary release details still need primary cross-checks.; 30 November directly checked Official Charts, AllMusic, physical single retailer listings, discography, Qobuz label credits, RA review, London Records sleeve notes, Irish Post awards coverage and Commons licence. Corrected Suddenly hidden track, She's Lost Control artist credit specificity and removed disputed Drunken Sailor year. Early MGA background/artwork still relies heavily on secondary sources.; direct web comparison this turn of AllMusic track list and release label, EIL physical single listings, Official Charts Bitter Pill, Irish Post award and biographical report, Guardian interview with both Young at Heart writers, 2025 charity's own release announcement and track credits, British Council film directory and film distributor release. Added eight questions including 2025 benefit and film scoring. Some original rare claims (e.g. 1998 magazine CD, artwork design and exact original single credits) rely on secondary documentation; not all individually independently confirmed.",
-    "archive": "30 November: searched raw text of all 804 quiz_pack JS files in original master ZIP for Siobhan Fahey, Young at Heart, Deep in LA, MGA Sessions, Fear Is Real, Bitter Pill, Pulsatron and Riot on Redchurch Street. Related music hits concern group tags and Pack 159 Stay collaboration; other hits concern unrelated films/TV titles. Raw keyword scan only; not current-bank exhaustive duplicate comparison."
+    "archive": "30 November: searched raw text of all 804 quiz_pack JS files in original master ZIP for Siobhan Fahey, Young at Heart, Deep in LA, MGA Sessions, Fear Is Real, Bitter Pill, Pulsatron and Riot on Redchurch Street. Related music hits concern group tags and Pack 159 Stay collaboration; other hits concern unrelated films/TV titles. Raw keyword scan only; not current-bank exhaustive duplicate comparison.",
+    "finalRareCreditReview": "Directly opened AllMusic 2012 track/label listing, EIL physical release catalogue, and MGA article with liner-notes reference; search retrieved contemporary March 1998 fan mailing list discussing the magazine CD. Confirmed original vinyl/CD remix configurations and hidden track from catalogue evidence. Artwork designer remains on hold. Irish Post award organiser and benefit recording credits independently corroborated. A 2025 De La Soul recording credits Fahey alongside Bananarama songwriters; treat sample-derived group material in Bananarama maintenance rather than duplicate it here."
   },
   "pictures": {
     "status": "Source leads only, not prepared",
@@ -1232,8 +1280,14 @@
     "status": "No public-domain lyric candidate established; original modern material not eligible. Do not reproduce protected lyrics."
   },
   "outstanding": [
-    "Rare original credit corroboration (1998 magazine CD, artwork design, original single credits); some sources secondary.",
-    "Current bank and held pack fact-level duplicate and ID checks before integration.",
-    "Picture preparation, album artwork permissions/masking; no live integration until Neon available."
+    "Resolve original artwork designer credit if primary liner notes become available; do not deploy held question. Earlier source checks rely in part on secondary documentation.",
+    "Current bank and held pack fact-level duplicate and permanent ID checks before integration.",
+    "Actual picture preparation, album artwork rights and masking; no live integration before Neon available."
+  ],
+  "verificationHold": [
+    {
+      "question": "Who designed the original artwork for Siobhan Fahey's The MGA Sessions?",
+      "reason": "Secondary article cites original liner notes, but primary artwork credit not directly inspected. Retain as research candidate, exclude from any deployment until confirmed."
+    }
   ]
 }
