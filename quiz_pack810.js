@@ -1,5 +1,5 @@
 // Pack 810 — Altered Images written audit; HELD, not connected to live bank.
-// Image assets and direct certification confirmation tracked in music-audit/altered-images-staging.json.
+// Image assets and certification limitations tracked in music-audit/altered-images-staging.json.
 const questions = [
   {
     "category": "Music",
@@ -4194,6 +4194,204 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16751"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "At which studio did Martin Rushent record the title track of Altered Images' debut album?",
+    "answers": [
+      "Genetic Sound",
+      "Rockfield Studios",
+      "AIR Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Genetic Sound",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_album)"
+    ],
+    "dailyEligible": true,
+    "id": "music_16752"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which song was replaced by a Martin Rushent-produced re-recording on the original US edition of Happy Birthday?",
+    "answers": [
+      "Real Toys",
+      "Insects",
+      "Faithless",
+      "Midnight"
+    ],
+    "correctAnswer": "Insects",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_album)"
+    ],
+    "dailyEligible": true,
+    "id": "music_16753"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which single appeared in a distinctive extended mix on the original US edition of Pinky Blue?",
+    "answers": [
+      "Song Sung Blue",
+      "Pinky Blue",
+      "See Those Eyes",
+      "I Could Be Happy"
+    ],
+    "correctAnswer": "See Those Eyes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Pinky_Blue"
+    ],
+    "dailyEligible": true,
+    "id": "music_16754"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which band had Jim McKinven played in before joining Altered Images?",
+    "answers": [
+      "Orange Juice",
+      "The Bluebells",
+      "The Wake",
+      "Berlin Blondes"
+    ],
+    "correctAnswer": "Berlin Blondes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Altered_Images"
+    ],
+    "dailyEligible": true,
+    "id": "music_16755"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which band had Stephen Lironi been a member of before joining Altered Images?",
+    "answers": [
+      "Restricted Code",
+      "Simple Minds",
+      "Aztec Camera",
+      "Hipsway"
+    ],
+    "correctAnswer": "Restricted Code",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Altered_Images"
+    ],
+    "dailyEligible": true,
+    "id": "music_16756"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which Siouxsie and the Banshees album were that band touring in support of when Altered Images opened for them in their early career?",
+    "answers": [
+      "Juju",
+      "Kaleidoscope",
+      "The Scream",
+      "A Kiss in the Dreamhouse"
+    ],
+    "correctAnswer": "Kaleidoscope",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Tours",
+      "Source: https://www.allmusic.com/artist/mn0000178645"
+    ],
+    "dailyEligible": true,
+    "id": "music_16757"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which Altered Images album was performed in track order during the 2023 40th-anniversary concert at London's 229 venue?",
+    "answers": [
+      "Happy Birthday",
+      "Pinky Blue",
+      "Bite",
+      "Mascara Streakz"
+    ],
+    "correctAnswer": "Bite",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Tours",
+      "Source: https://postpunk.co.uk/altered-images-229-the-venue-london"
+    ],
+    "dailyEligible": true,
+    "id": "music_16758"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Who mastered the 2023 half-speed vinyl reissue of Bite?",
+    "answers": [
+      "Tim Debney",
+      "Martin Rushent",
+      "Bob Ludwig",
+      "Barry Grint"
+    ],
+    "correctAnswer": "Barry Grint",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Production",
+      "Source: https://retropopmagazine.com/altered-images-third-album-bite-gets-40th-anniversary-reissue/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16759"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "In which year did Altered Images first disband?",
+    "answers": [
+      "1983",
+      "1981",
+      "1985",
+      "1987"
+    ],
+    "correctAnswer": "1983",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Career history",
+      "Source: https://en.wikipedia.org/wiki/Altered_Images"
+    ],
+    "dailyEligible": true,
+    "id": "music_16760"
   }
 ];
 const ids = new Set(), texts = new Set();
