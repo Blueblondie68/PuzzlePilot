@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 220 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 225 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -4887,6 +4887,118 @@
       ],
       "dailyEligible": true,
       "id": "music_16980"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who conducted the orchestra accompanying Alison Moyet at Burberry's 2015 fashion show?",
+      "answers": [
+        "Anne Dudley",
+        "Joe Duddell",
+        "Jools Holland",
+        "Guy Sigsworth"
+      ],
+      "correctAnswer": "Joe Duddell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live",
+        "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
+      ],
+      "dailyEligible": true,
+      "id": "music_16981"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which four songs were performed by Alison Moyet for her Live for Burberry EP?",
+      "answers": [
+        "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
+        "Invisible, Love Resurrection, Is This Love? and Don't Go",
+        "Ordinary Girl, Nobody's Diary, This House and Situation",
+        "Hoodoo, Love Letters, Other and Blue"
+      ],
+      "correctAnswer": "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "EPs",
+        "Source: https://www.alisonmoyetmusic.com/live-for-burberry/",
+        "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
+      ],
+      "dailyEligible": true,
+      "id": "music_16982"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which singer and actress did Alison Moyet surprise with a guest appearance at the final show of the Fairytales Tour in 2012?",
+      "answers": [
+        "Jane McDonald",
+        "Martine McCutcheon",
+        "Heather Peace",
+        "Samantha Womack"
+      ],
+      "correctAnswer": "Heather Peace",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16983"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song did Alison Moyet perform with Heather Peace at Islington Assembly Halls in June 2012?",
+      "answers": [
+        "All Cried Out",
+        "Love Resurrection",
+        "Whispering Your Name",
+        "Invisible"
+      ],
+      "correctAnswer": "Whispering Your Name",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16984"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which football club has Alison Moyet supported?",
+      "answers": [
+        "Colchester United",
+        "Ipswich Town",
+        "Leyton Orient",
+        "Southend United"
+      ],
+      "correctAnswer": "Southend United",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.releasemagazine.net/features/interviews/alison-moyet-tour-interview-a-return-to-electronic-music/",
+        "Source: https://www.theguardian.com/lifeandstyle/2001/aug/05/foodanddrink.theatre"
+      ],
+      "dailyEligible": true,
+      "id": "music_16985"
     }
   ],
   "checks": {
@@ -5295,16 +5407,16 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16980"
+        "music_16985"
       ],
-      "count": 220,
+      "count": 225,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 220,
-      "commit": "d5263bb43c7c7ec1ef23507b8556394b8d39d3e5"
+      "count": 225,
+      "commit": "5d65ab4f195571707d1f82502ff8c4ff37d742d5"
     },
     "closingChartPass": {
       "date": "2026-11-30",
@@ -5660,7 +5772,7 @@
         "https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html",
         "https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
       ],
-      "notes": "Five questions drafted from artist and company sources and interviews. Existing Burberry brand question music_16805 retained without duplication; new questions cover conductor and setlist. Archive loaded and searched for artist-related facts; no matching questions on these subjects. Exact stems internally distinct; external newer pack and staging checks and IDs pending. Classic Pop and Virgin Media original award results still unavailable; no speculative additions."
+      "notes": "Five questions drafted from artist and company sources and interviews. Existing Burberry brand question music_16805 retained without duplication; new questions cover conductor and setlist. Archive loaded and searched for artist-related facts; no matching questions on these subjects. Exact stems internally distinct; external newer pack and staging checks and IDs pending. Classic Pop and Virgin Media original award results still unavailable; no speculative additions. Five questions cleared comparison of 81,965 archive entries, five newer master packs, twelve held packs and 23 staging files using key facts and candidate IDs. Four archive TV references to Heather Peace concern EastEnders only, no equivalent question. Artist's official EP page, Burberry press release, artist collaboration page and Release interview verified again. IDs music_16981–music_16985 allocated."
     }
   },
   "outstanding": [
@@ -5903,7 +6015,12 @@
     "music_16977",
     "music_16978",
     "music_16979",
-    "music_16980"
+    "music_16980",
+    "music_16981",
+    "music_16982",
+    "music_16983",
+    "music_16984",
+    "music_16985"
   ],
   "pictures": {
     "photos": [
@@ -6282,114 +6399,5 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  },
-  "pendingWrittenQuestions": [
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Who conducted the orchestra accompanying Alison Moyet at Burberry's 2015 fashion show?",
-      "answers": [
-        "Anne Dudley",
-        "Joe Duddell",
-        "Jools Holland",
-        "Guy Sigsworth"
-      ],
-      "correctAnswer": "Joe Duddell",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Live",
-        "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which four songs were performed by Alison Moyet for her Live for Burberry EP?",
-      "answers": [
-        "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
-        "Invisible, Love Resurrection, Is This Love? and Don't Go",
-        "Ordinary Girl, Nobody's Diary, This House and Situation",
-        "Hoodoo, Love Letters, Other and Blue"
-      ],
-      "correctAnswer": "All Cried Out, When I Was Your Girl, Whispering Your Name and Only You",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "EPs",
-        "Source: https://www.alisonmoyetmusic.com/live-for-burberry/",
-        "Source: https://www.prnewswire.com/news-releases/burberry-presents-the-functionregalia-collection-in-london-accompanied-by-a-live-performance-by-alison-moyet-following-its-premiere-on-snapchat-300146846.html"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which singer and actress did Alison Moyet surprise with a guest appearance at the final show of the Fairytales Tour in 2012?",
-      "answers": [
-        "Jane McDonald",
-        "Martine McCutcheon",
-        "Heather Peace",
-        "Samantha Womack"
-      ],
-      "correctAnswer": "Heather Peace",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Collaborations",
-        "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which song did Alison Moyet perform with Heather Peace at Islington Assembly Halls in June 2012?",
-      "answers": [
-        "All Cried Out",
-        "Love Resurrection",
-        "Whispering Your Name",
-        "Invisible"
-      ],
-      "correctAnswer": "Whispering Your Name",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Collaborations",
-        "Source: https://www.alisonmoyetmusic.com/collaborations-heather-peace/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which football club has Alison Moyet supported?",
-      "answers": [
-        "Colchester United",
-        "Ipswich Town",
-        "Leyton Orient",
-        "Southend United"
-      ],
-      "correctAnswer": "Southend United",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "History",
-        "Source: https://www.releasemagazine.net/features/interviews/alison-moyet-tour-interview-a-return-to-electronic-music/",
-        "Source: https://www.theguardian.com/lifeandstyle/2001/aug/05/foodanddrink.theatre"
-      ],
-      "dailyEligible": true
-    }
-  ]
+  }
 }
