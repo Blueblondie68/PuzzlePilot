@@ -1,7 +1,7 @@
 {
   "artist": "Alvin Lee",
   "proposedPack": 828,
-  "status": "HELD — 37 written drafts; no IDs or live connection",
+  "status": "HELD — 55 written drafts; no IDs or live connection",
   "originalPacks": [
     154
   ],
@@ -785,6 +785,384 @@
         "Source: https://alvinlee.com/the-music/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the UK Singles Chart peak of Ten Years After's Love Like a Man?",
+      "answers": [
+        "4",
+        "6",
+        "18",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/14068/ten-years-after/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which two Ten Years After albums both reached number four in the UK Albums Chart?",
+      "answers": [
+        "Stonedhenge and Watt",
+        "A Space in Time and Recorded Live",
+        "Ssssh and Cricklewood Green",
+        "Undead and Watt"
+      ],
+      "correctAnswer": "Ssssh and Cricklewood Green",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/14068/ten-years-after/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What was the UK Albums Chart peak of Ten Years After's Watt?",
+      "answers": [
+        "20",
+        "5",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/14068/ten-years-after/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album was awarded Canadian gold certification in July 1978?",
+      "answers": [
+        "Ssssh",
+        "Watt",
+        "Undead",
+        "Cricklewood Green"
+      ],
+      "correctAnswer": "Ssssh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=Ten+Years+After"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album received Canadian gold certification in May 1979?",
+      "answers": [
+        "Positive Vibrations",
+        "About Time",
+        "Recorded Live",
+        "A Space in Time"
+      ],
+      "correctAnswer": "A Space in Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=Ten+Years+After"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years After album is described on Alvin Lee's official website as their only US platinum album?",
+      "answers": [
+        "Watt",
+        "Ssssh",
+        "A Space in Time",
+        "Stonedhenge"
+      ],
+      "correctAnswer": "A Space in Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Certifications",
+        "Source: https://alvinlee.com/timeline/1970s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1975 Alvin Lee album includes the tracks Julian Rice and Burnt Fungus?",
+      "answers": [
+        "Detroit Diesel",
+        "Pump Iron!",
+        "Rocket Fuel",
+        "Free Fall"
+      ],
+      "correctAnswer": "Pump Iron!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which traditional folk song was included as a bonus track on the 2005 reissue of Pump Iron!?",
+      "answers": [
+        "Midnight Special",
+        "Danny Boy",
+        "Greensleeves",
+        "Scarborough Fair"
+      ],
+      "correctAnswer": "Midnight Special",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Covers",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which King Crimson saxophonist contributed soprano saxophone to Pump Iron!?",
+      "answers": [
+        "Ian McDonald",
+        "David Jackson",
+        "Dick Parry",
+        "Mel Collins"
+      ],
+      "correctAnswer": "Mel Collins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Tina Turner song did Alvin Lee cover on RX5?",
+      "answers": [
+        "Typical Male",
+        "Steamy Windows",
+        "Nutbush City Limits",
+        "Private Dancer"
+      ],
+      "correctAnswer": "Nutbush City Limits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Covers",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/rx-5/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Alvin Lee album includes Dangerous World and High Times?",
+      "answers": [
+        "Saguitar",
+        "RX5",
+        "Free Fall",
+        "Zoom"
+      ],
+      "correctAnswer": "RX5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/rx-5/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which former Rare Bird musician wrote songs and sang on Alvin Lee's Free Fall?",
+      "answers": [
+        "Steve Gould",
+        "Keith Relf",
+        "Jim Capaldi",
+        "Gary Brooker"
+      ],
+      "correctAnswer": "Steve Gould",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/free-fall/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Alvin Lee Band album contains City Lights and Dustbin City?",
+      "answers": [
+        "RX5",
+        "Ride On",
+        "Rocket Fuel",
+        "Free Fall"
+      ],
+      "correctAnswer": "Free Fall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/free-fall/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Deep Purple keyboardist played Hammond organ on Detroit Diesel?",
+      "answers": [
+        "Tony Carey",
+        "Rick Wakeman",
+        "Jon Lord",
+        "Don Airey"
+      ],
+      "correctAnswer": "Jon Lord",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/timeline/1980s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which E Street Band saxophonist appeared on Alvin Lee's Zoom album?",
+      "answers": [
+        "Raphael Ravenscroft",
+        "Clarence Clemons",
+        "Bobby Keys",
+        "Mel Collins"
+      ],
+      "correctAnswer": "Clarence Clemons",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Beatles song did Alvin Lee cover on Nineteen Ninety Four?",
+      "answers": [
+        "I Want You (She's So Heavy)",
+        "Come Together",
+        "While My Guitar Gently Weeps",
+        "Get Back"
+      ],
+      "correctAnswer": "I Want You (She's So Heavy)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Covers",
+        "Source: https://alvinlee.com/timeline/1990s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which father and daughter contributed vocals to Alvin Lee's album also known as Keep on Rockin'?",
+      "answers": [
+        "Marty and Kim Wilde",
+        "Nat King and Natalie Cole",
+        "Frank and Nancy Sinatra",
+        "Joe and Sam Brown"
+      ],
+      "correctAnswer": "Joe and Sam Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://repertoirerecords.com/artists/alvin-lee/keep-on-rockin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which compilation released in 2002 included recordings from Alvin Lee's solo and Ten Years After years?",
+      "answers": [
+        "Solid Rock",
+        "The Last Show",
+        "The Anthology",
+        "Pure Blues"
+      ],
+      "correctAnswer": "The Anthology",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Compilations",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -801,7 +1179,23 @@
       "chart": "https://www.udiscovermusic.com/stories/ten-years-after-stonedhenge-album/",
       "label": "https://repertoirerecords.com/artists/alvin-lee/"
     },
-    "internal": "Unique normalised prompts and distinct answer choices; original guitarist question retained. Official artist discography and biography used for initial catalogue pass."
+    "internal": "Unique normalised prompts and distinct answer choices; original guitarist question retained. Official artist discography and biography used for initial catalogue pass.",
+    "catalogueChartPass": {
+      "date": "2026-11-30",
+      "added": 18,
+      "sources": [
+        "https://www.officialcharts.com/artist/14068/ten-years-after/",
+        "https://musiccanada.com/gold-platinum/?_gp_search=Ten+Years+After",
+        "https://alvinlee.com/timeline/1970s/",
+        "https://alvinlee.com/the-music/",
+        "https://repertoirerecords.com/artists/alvin-lee/rx-5/",
+        "https://repertoirerecords.com/artists/alvin-lee/free-fall/",
+        "https://alvinlee.com/timeline/1980s/",
+        "https://alvinlee.com/timeline/1990s/",
+        "https://repertoirerecords.com/artists/alvin-lee/keep-on-rockin/"
+      ],
+      "notes": "Official Charts main chart peaks and Music Canada two gold album records verified. Artist website incorrectly duplicates Free Fall track list under RX5 on 1980s page; used Repertoire label's separate track listings. US platinum attributed to artist website pending direct RIAA. Midnight Special identified as public-domain lyric candidate; version and bank overlap need checking."
+    }
   },
   "outstanding": [
     "Complete solo album tracks, singles, B-sides, personnel and session credits; verify UK and international charts, awards and certifications; public-domain repertoire and picture preparation.",
