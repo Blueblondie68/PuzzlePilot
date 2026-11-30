@@ -1817,21 +1817,22 @@
     {
       "category": "Music",
       "topic": "Altered Images",
-      "question": "According to Clare Grogan's 2024 Sunday Times interview, in which year did she return to the stage as Altered Images?",
+      "question": "Which touring show helped Clare Grogan return to performing Altered Images material in the early 2000s?",
       "answers": [
-        "2002",
-        "1993",
-        "1999",
-        "2012"
+        "Night of the Proms",
+        "Here and Now",
+        "Rewind Festival",
+        "The Big Reunion"
       ],
-      "correctAnswer": "2002",
+      "correctAnswer": "Here and Now",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Altered Images",
         "Artist: Altered Images",
         "Career history",
-        "Source: https://www.thetimes.co.uk/article/clare-grogan-altered-images-net-worth-80s-tv-show-lhqnz5x59"
+        "Source: https://www.thisisnotretro.com/interviews/altered-images-clare-grogan-interview-2020/",
+        "Source: https://superdeluxeedition.com/interview/clare-grogan-on-altered-images-first-new-album-for-39-years/"
       ],
       "dailyEligible": true,
       "id": "music_16646"
@@ -2955,7 +2956,7 @@
     {
       "category": "Music",
       "topic": "Altered Images",
-      "question": "Which two engineers are credited on the original album track Bring Me Closer?",
+      "question": "Which pair of engineers worked on the original Bite album?",
       "answers": [
         "Ted Sharp and Hugh Padgham",
         "Bryan Evans and Robin Black",
@@ -2970,7 +2971,7 @@
         "Artist: Altered Images",
         "Production",
         "Source: https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html",
-        "Source: https://www.qobuz.com/us-en/album/bite-altered-images/0888880651563"
+        "Source: https://en.wikipedia.org/wiki/Bite_(Altered_Images_album)"
       ],
       "dailyEligible": true,
       "id": "music_16697"
@@ -3112,7 +3113,7 @@
     {
       "category": "Music",
       "topic": "Altered Images",
-      "question": "Which band did Clare Grogan form with Stephen Lironi in 1989?",
+      "question": "Which band did Clare Grogan form with Stephen Lironi after Altered Images originally split?",
       "answers": [
         "The Wake",
         "The Bluebells",
@@ -3126,7 +3127,8 @@
         "Altered Images",
         "Artist: Altered Images",
         "Career",
-        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-clare-grogan/"
+        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-clare-grogan/",
+        "Source: https://www.allmusic.com/artist/altered-images-mn0000178645"
       ],
       "dailyEligible": true,
       "id": "music_16704"
@@ -4168,6 +4170,31 @@
       "count": 181,
       "highestExistingOrReservedMusicId": 16565,
       "scope": "Master ZIP plus five newer packs, 11 held JS packs, 21 artist staging/handover files and branch comparisons; revalidate before integration."
+    },
+    "latestFactReview": {
+      "date": "2026-11-30",
+      "sources": [
+        "https://www.officialcharts.com/artist/18914/altered-images/",
+        "https://en.wikipedia.org/wiki/Altered_Images_discography",
+        "https://alteredimages.tmstor.es/product/101544",
+        "https://www.nme.com/nme-awards/awards-history/1981-606191",
+        "https://www.glasgowist.com/rod-stewart-performs-at-specsavers-scottish-music-awards/",
+        "https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-bite-40th-anniversary-2cd-deluxe-gatefold-packaging/",
+        "https://www.chartsurfer.de/artist/altered-images/happy-birthday-album_fhhfcn.html",
+        "https://www.chartsurfer.de/artist/altered-images/bite-album_fhheuf.html",
+        "https://www.allmusic.com/album/mw0000471734",
+        "https://www.banquetrecords.com/altered-images/the-return-of-the-teenage-popstar-%5Brsd22%5D/RSD2022-001",
+        "https://charts.nz/artist/altered-images-4449",
+        "https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)",
+        "https://en.wikipedia.org/wiki/I_Could_Be_Happy"
+      ],
+      "result": "UK/overseas chart and compilation tables, deluxe album track listing, 1981 NME and 2022 Scottish Music awards, RSD release, sleeve credits, Bite reissue and single silver certifications (secondary sources) corroborated. Three stems revised to remove contradictory dates and track-level engineering ambiguity.",
+      "changedIds": [
+        "music_16646",
+        "music_16704",
+        "music_16697"
+      ],
+      "limits": "Direct BPI records not retrieved; earlier questions beyond this source set not individually rechecked."
     }
   },
   "pictures": {
@@ -4255,9 +4282,10 @@
     "status": "No cleared lyric candidate identified. The identified covers Little Town Flirt (1962), Song Sung Blue (1972) and Jeepster (1971) are modern copyrighted songs; title-completion questions retained. Other rare recordings still require rights review; no unlicensed lyrics added."
   },
   "outstanding": [
-    "Direct BPI individual records remain unavailable; residual individual fact verification not represented as fully complete.",
-    "Picture binary transfer/rendering; album artwork permission and masking.",
-    "Recheck any changes after the checked heads and reserved ID range before integration; no live integration until Neon available."
+    "Residual source-by-source checks not covered in latestFactReview; primary BPI records unavailable (secondary support retained).",
+    "Three revised stems need recheck against bank before deployment; reserved IDs unchanged.",
+    "Photo binary transfer and app rendering; album-cover rights and masking.",
+    "No live integration until Neon available."
   ],
   "reservedIDs": [
     "music_16566",
