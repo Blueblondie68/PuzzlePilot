@@ -1,0 +1,1372 @@
+{
+  "artist": "The Bluebells",
+  "proposedPack": 808,
+  "status": "HELD — 61 written candidates, initial catalogue audit, not connected",
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "In which Scottish city did the Bluebells originate?",
+      "answers": [
+        "Glasgow",
+        "Edinburgh",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "correctAnswer": "Glasgow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Career history",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What is the real surname of the Bluebells guitarist Bobby Bluebell?",
+      "answers": [
+        "McCluskey",
+        "Irvine",
+        "Donegan",
+        "Hodgens"
+      ],
+      "correctAnswer": "Hodgens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who was the Bluebells' lead vocalist and harmonica player?",
+      "answers": [
+        "Russell Irvine",
+        "Laurence Donegan",
+        "Ken McCluskey",
+        "David McCluskey"
+      ],
+      "correctAnswer": "Ken McCluskey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which instrument did David McCluskey play in the Bluebells?",
+      "answers": [
+        "Keyboards",
+        "Drums",
+        "Bass",
+        "Lead guitar"
+      ],
+      "correctAnswer": "Drums",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which of the following musicians played bass in the early Bluebells line-up?",
+      "answers": [
+        "Laurence Donegan",
+        "Russell Irvine",
+        "David McCluskey",
+        "Ken McCluskey"
+      ],
+      "correctAnswer": "Laurence Donegan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://www.qobuz.com/ie-en/album/sisters-the-bluebells/lxni14ntvxceb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which early Bluebells member played guitar alongside Robert Hodgens?",
+      "answers": [
+        "Laurence Donegan",
+        "David McCluskey",
+        "Ken McCluskey",
+        "Russell Irvine"
+      ],
+      "correctAnswer": "Russell Irvine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://www.qobuz.com/ie-en/album/sisters-the-bluebells/lxni14ntvxceb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which band did former Bluebells bassist Laurence Donegan subsequently join?",
+      "answers": [
+        "The Waterboys",
+        "The Proclaimers",
+        "Lloyd Cole and the Commotions",
+        "Deacon Blue"
+      ],
+      "correctAnswer": "Lloyd Cole and the Commotions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What name did Ken and David McCluskey use for their musical duo?",
+      "answers": [
+        "The McCluskey Twins",
+        "The McCluskey Brothers",
+        "The Bluebell Brothers",
+        "The Glasgow Brothers"
+      ],
+      "correctAnswer": "The McCluskey Brothers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Side projects",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which band member formed a group called the Poems?",
+      "answers": [
+        "Bobby Bluebell",
+        "Ken McCluskey",
+        "David McCluskey",
+        "Russell Irvine"
+      ],
+      "correctAnswer": "Bobby Bluebell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Side projects",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the title of the Poems album mentioned in Ken McCluskey's 2023 Pennyblackmusic interview?",
+      "answers": [
+        "Young Scotland",
+        "Young at Heart",
+        "Young England",
+        "Young America"
+      ],
+      "correctAnswer": "Young America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Side projects",
+        "2000s",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What is the title of the Bluebells' debut studio album?",
+      "answers": [
+        "Exile on Twee Street",
+        "In the 21st Century",
+        "Sisters",
+        "Second"
+      ],
+      "correctAnswer": "Sisters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Albums",
+        "1984",
+        "Source: https://en.wikipedia.org/wiki/Sisters_(The_Bluebells_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which label issued the Bluebells' debut album in the UK?",
+      "answers": [
+        "Mute Records",
+        "London Records",
+        "Island Records",
+        "Virgin Records"
+      ],
+      "correctAnswer": "London Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Labels",
+        "1984",
+        "Source: https://en.wikipedia.org/wiki/Sisters_(The_Bluebells_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which US record label signed the Bluebells under Seymour Stein?",
+      "answers": [
+        "Sire Records",
+        "Motown",
+        "Atlantic Records",
+        "A&M Records"
+      ],
+      "correctAnswer": "Sire Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Labels",
+        "1980s",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells single reached No. 11 in the UK in 1984?",
+      "answers": [
+        "Cath",
+        "Sugar Bridge",
+        "Forevermore",
+        "I'm Falling"
+      ],
+      "correctAnswer": "I'm Falling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1984",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the original UK Singles Chart peak of Young at Heart in 1984?",
+      "answers": [
+        "11",
+        "22",
+        "8",
+        "1"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1984",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What UK Singles Chart peak did Cath achieve on its original 1983 release?",
+      "answers": [
+        "72",
+        "62",
+        "38",
+        "11"
+      ],
+      "correctAnswer": "62",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1983",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells single reached No. 72 in the UK in 1983?",
+      "answers": [
+        "Sugar Bridge (It Will Stand)",
+        "Cath",
+        "Forevermore",
+        "I'm Falling"
+      ],
+      "correctAnswer": "Sugar Bridge (It Will Stand)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1983",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "How many weeks did the Bluebells' Young at Heart spend at UK No. 1 in 1993?",
+      "answers": [
+        "One",
+        "Two",
+        "Six",
+        "Four"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1993",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells compilation reached No. 27 in the UK in 1993?",
+      "answers": [
+        "Sisters",
+        "Exile on Twee Street",
+        "The Singles Collection",
+        "Second"
+      ],
+      "correctAnswer": "The Singles Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1993",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the UK Albums Chart peak of the Bluebells' Sisters in 1984?",
+      "answers": [
+        "38",
+        "22",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "1984",
+        "Source: https://en.wikipedia.org/wiki/Sisters_(The_Bluebells_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the Scottish Albums Chart peak of In the 21st Century in 2023?",
+      "answers": [
+        "2",
+        "1",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "2023",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells album reached No. 1 on the Scottish Albums Chart in May 2026?",
+      "answers": [
+        "Second",
+        "Sisters",
+        "In the 21st Century",
+        "This Is the Bluebells"
+      ],
+      "correctAnswer": "This Is the Bluebells",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "2026",
+        "Source: https://www.officialcharts.com/albums/bluebells-this-is-the-bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the Official Independent Albums Chart peak of This Is the Bluebells in 2026?",
+      "answers": [
+        "7",
+        "11",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "2026",
+        "Source: https://www.officialcharts.com/albums/bluebells-this-is-the-bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the Official Vinyl Albums Chart peak of This Is the Bluebells in 2026?",
+      "answers": [
+        "11",
+        "7",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Charts",
+        "2026",
+        "Source: https://www.officialcharts.com/albums/bluebells-this-is-the-bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which singer-songwriter became a producer and mentor to the Bluebells in the 1980s?",
+      "answers": [
+        "Elvis Costello",
+        "Paul Weller",
+        "Joe Jackson",
+        "Nick Cave"
+      ],
+      "correctAnswer": "Elvis Costello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Production",
+        "1980s",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells song was produced by Robin Millar for the expanded version of Sisters?",
+      "answers": [
+        "Cath",
+        "Young at Heart",
+        "I'm Falling",
+        "Everybody's Somebody's Fool"
+      ],
+      "correctAnswer": "Everybody's Somebody's Fool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Production",
+        "1984",
+        "Source: https://www.roughtrade.com/en-gb/product/the-bluebells/sisters-expanded"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which two Elvis Costello-produced recordings were restored to the expanded running order of Sisters?",
+      "answers": [
+        "Forevermore and Sugar Bridge",
+        "I'm Falling and Fall from Grace",
+        "Some Sweet Day and Aim in Life",
+        "Cath and Young at Heart"
+      ],
+      "correctAnswer": "Some Sweet Day and Aim in Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Rarities",
+        "Source: https://www.roughtrade.com/en-gb/product/the-bluebells/sisters-expanded"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Dominic Behan composition appears on Sisters and the Bluebells' early American EP?",
+      "answers": [
+        "The Wild Rover",
+        "The Patriot's Game",
+        "The Auld Triangle",
+        "The Foggy Dew"
+      ],
+      "correctAnswer": "The Patriot's Game",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Cover versions",
+        "1984",
+        "Source: https://www.qobuz.com/ie-en/album/sisters-the-bluebells/lxni14ntvxceb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which country originally saw the release of the Bluebells' album Second in 1992?",
+      "answers": [
+        "Japan",
+        "Canada",
+        "Germany",
+        "Australia"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Albums",
+        "1992",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which compilation of early Bluebells recordings was assembled by Robert Hodgens for Cherry Red?",
+      "answers": [
+        "Second",
+        "Sisters",
+        "The Singles Collection",
+        "Exile on Twee Street"
+      ],
+      "correctAnswer": "Exile on Twee Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Rarities",
+        "2014",
+        "Source: https://www.cherryred.co.uk/genres/pop/exile-on-twee-street"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song from Exile on Twee Street had previously appeared on a rare flexidisc?",
+      "answers": [
+        "Cath",
+        "Young at Heart",
+        "Happy Birthday",
+        "One Last Love Song"
+      ],
+      "correctAnswer": "Happy Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Rarities",
+        "2014",
+        "Source: https://www.cherryred.co.uk/genres/pop/exile-on-twee-street"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who co-wrote Everybody's Somebody's Fool alongside Jack Keller?",
+      "answers": [
+        "Neil Sedaka",
+        "Howard Greenfield",
+        "Carole King",
+        "Burt Bacharach"
+      ],
+      "correctAnswer": "Howard Greenfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Songwriting",
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=22432"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Scottish band originally recorded Glasgow Is a Rainbow, later covered by the Bluebells?",
+      "answers": [
+        "Sister John",
+        "The Pastels",
+        "Orange Juice",
+        "Teenage Fanclub"
+      ],
+      "correctAnswer": "Sister John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Cover versions",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells song did Sister John cover in return?",
+      "answers": [
+        "Cath",
+        "I'm Falling",
+        "Forevermore",
+        "Young at Heart"
+      ],
+      "correctAnswer": "Young at Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Collaborations",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which label released the Bluebells' In the 21st Century?",
+      "answers": [
+        "London Records",
+        "Postcard Records",
+        "Last Night From Glasgow",
+        "Sire Records"
+      ],
+      "correctAnswer": "Last Night From Glasgow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Labels",
+        "2023",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which artist co-designed the gatefold sleeve for In the 21st Century alongside Robert Hodgens?",
+      "answers": [
+        "Jamie Reid",
+        "Jim Lambie",
+        "Peter Saville",
+        "Storm Thorgerson"
+      ],
+      "correctAnswer": "Jim Lambie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Artwork",
+        "2023",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who took the photographs for the sleeve of In the 21st Century?",
+      "answers": [
+        "Brian Sweeney",
+        "Anton Corbijn",
+        "Kevin Cummins",
+        "Pennie Smith"
+      ],
+      "correctAnswer": "Brian Sweeney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Artwork",
+        "2023",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Complete the title of the Bluebells' song from In the 21st Century: Ballad of the ___.",
+      "answers": [
+        "Birds",
+        "Stars",
+        "Streets",
+        "Bells"
+      ],
+      "correctAnswer": "Bells",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Missing title word",
+        "2023",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which 2023 Bluebells album features Gone Tomorrow and Blue Train?",
+      "answers": [
+        "Sisters",
+        "This Is the Bluebells",
+        "In the 21st Century",
+        "Second"
+      ],
+      "correctAnswer": "In the 21st Century",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Album tracks",
+        "2023",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which studio in Airdrie was used to record This Is the Bluebells?",
+      "answers": [
+        "AIR Studios",
+        "Beetroot Studios",
+        "Abbey Road Studios",
+        "Rockfield Studios"
+      ],
+      "correctAnswer": "Beetroot Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Recording",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who co-produced This Is the Bluebells at Beetroot Studios?",
+      "answers": [
+        "Stuart MacLeod",
+        "Paul McGeechan",
+        "Elvis Costello",
+        "Robin Millar"
+      ],
+      "correctAnswer": "Stuart MacLeod",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Production",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who mastered This Is the Bluebells?",
+      "answers": [
+        "Stuart MacLeod",
+        "Colin Fairley",
+        "Robin Millar",
+        "Paul McGeechan"
+      ],
+      "correctAnswer": "Paul McGeechan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Production",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "In which Scottish town were the 2026 album's vinyl editions manufactured?",
+      "answers": [
+        "Paisley",
+        "Dunfermline",
+        "Tranent",
+        "Airdrie"
+      ],
+      "correctAnswer": "Tranent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Production",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which 2025 single from This Is the Bluebells premiered on BBC Radio Scotland?",
+      "answers": [
+        "Gone Tomorrow",
+        "No Pasaran!",
+        "A Monochrome Set",
+        "Blue Train"
+      ],
+      "correctAnswer": "No Pasaran!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Singles",
+        "2025",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song from This Is the Bluebells was promoted in a Last Night From Glasgow video in January 2026?",
+      "answers": [
+        "A Monochrome Set",
+        "Red Guitars",
+        "Cath",
+        "Forevermore"
+      ],
+      "correctAnswer": "A Monochrome Set",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Singles",
+        "2026",
+        "Source: https://www.youtube.com/watch?v=bwayAmlAGLo"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which former Aztec Camera musician is listed in the line-up for This Is the Bluebells?",
+      "answers": [
+        "Laurence Donegan",
+        "Russell Irvine",
+        "Neil Baldwin",
+        "Campbell Owens"
+      ],
+      "correctAnswer": "Campbell Owens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which musician from the current Bluebells line-up shares the surname MacIntyre?",
+      "answers": [
+        "Ken",
+        "Robert",
+        "Douglas",
+        "David"
+      ],
+      "correctAnswer": "Douglas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which guitarist is listed among the six musicians who collaborated on This Is the Bluebells?",
+      "answers": [
+        "Bobby Valentino",
+        "Mick Slaven",
+        "Craig Gannon",
+        "Russell Irvine"
+      ],
+      "correctAnswer": "Mick Slaven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Personnel",
+        "2026",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which prestigious songwriting honour did the Bluebells receive in 2011?",
+      "answers": [
+        "Tartan Clef Award",
+        "Mercury Prize",
+        "Ivor Novello Fellowship",
+        "BRITs Rising Star"
+      ],
+      "correctAnswer": "Tartan Clef Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Awards",
+        "2011",
+        "Source: https://selective.agency/the-bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which honour did the Bluebells receive at the 2021 Scottish Music Awards?",
+      "answers": [
+        "Best Pop Act",
+        "Best Album",
+        "Best Live Award",
+        "Legends Award"
+      ],
+      "correctAnswer": "Legends Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Awards",
+        "2021",
+        "Source: https://news.stv.tv/entertainment/kt-tunstall-amy-macdonald-and-wet-wet-wet-honoured-at-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "In which BBC Scottish sitcom did the Bluebells perform Young at Heart during its final series in 2019?",
+      "answers": [
+        "Two Doors Down",
+        "Burnistoun",
+        "Still Game",
+        "Scot Squad"
+      ],
+      "correctAnswer": "Still Game",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Television",
+        "2019",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which musician did the reunited Bluebells support at a Glasgow concert in January 2009?",
+      "answers": [
+        "Jim Kerr",
+        "Edwyn Collins",
+        "Roddy Frame",
+        "Lloyd Cole"
+      ],
+      "correctAnswer": "Edwyn Collins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Live performances",
+        "2009",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Glasgow museum hosted the Spinning Around record shop exhibition launched by the Bluebells?",
+      "answers": [
+        "Riverside Museum",
+        "Kelvingrove Art Gallery and Museum",
+        "People's Palace",
+        "Burrell Collection"
+      ],
+      "correctAnswer": "Riverside Museum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Career history",
+        "2022",
+        "Source: https://www.glasgowlife.org.uk/news/the-bluebells-launch-new-riverside-museum-display-celebrating-golden-era-for-glasgows-record-stores"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which photographer's work was the focus of a 2024 Stirling discussion featuring Ken McCluskey and Robert Hodgens?",
+      "answers": [
+        "Brian Sweeney",
+        "Kevin Cummins",
+        "Anton Corbijn",
+        "Harry Papadopoulos"
+      ],
+      "correctAnswer": "Harry Papadopoulos",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Career history",
+        "2024",
+        "Source: https://www.stirling.gov.uk/news/the-bluebells-bring-the-80s-back-to-stirling-with-two-special-events/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which broadcaster's 1981 sessions feature on disc three of the 2025 expanded Sisters?",
+      "answers": [
+        "Janice Long",
+        "Steve Wright",
+        "Kid Jensen",
+        "John Peel"
+      ],
+      "correctAnswer": "Kid Jensen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "BBC sessions",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song opens the live sessions disc of the 2025 Sisters box set?",
+      "answers": [
+        "Red Guitars",
+        "Goodbye and Good Luck",
+        "Happy Birthday",
+        "Oh Dear"
+      ],
+      "correctAnswer": "Goodbye and Good Luck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "BBC sessions",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which recording is included as a no-strings version on the 2025 Sisters B-sides and single mixes disc?",
+      "answers": [
+        "Everybody's Somebody's Fool",
+        "Cath",
+        "Young at Heart",
+        "Forevermore"
+      ],
+      "correctAnswer": "Everybody's Somebody's Fool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Alternate recordings",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells recording is listed as Robert's Edit on the 2025 expanded Sisters?",
+      "answers": [
+        "Young at Heart",
+        "Forevermore",
+        "Sugar Bridge",
+        "All I Am (Is Loving You)"
+      ],
+      "correctAnswer": "All I Am (Is Loving You)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Alternate recordings",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song is subtitled Turn Gold on the 2025 Sisters reissue?",
+      "answers": [
+        "All I Ever Said",
+        "Tender Mercy",
+        "Happy Birthday",
+        "Forevermore"
+      ],
+      "correctAnswer": "Happy Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Rarities",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song on the 2025 Sisters box set has a subtitle of Will She Always Be Waiting?",
+      "answers": [
+        "Smalltown Martyr",
+        "Wishful Thinking",
+        "Fall from Grace",
+        "Tender Mercy"
+      ],
+      "correctAnswer": "Wishful Thinking",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Rarities",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells single is represented by a US edit on the 2025 Sisters box set?",
+      "answers": [
+        "I'm Falling",
+        "Young at Heart",
+        "Forevermore",
+        "Sugar Bridge"
+      ],
+      "correctAnswer": "I'm Falling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "Alternate recordings",
+        "2025",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "internal": "Distinct normalised stems, four unique answers, correct answer included. No permanent IDs.",
+    "related": "Compared exact stems against 272 questions from Siobhan Fahey and Bananarama staged packs; deliberately omitted Volkswagen advertising and Fahey/Hodgens co-writing facts already covered in 806. Full-bank semantic check not yet performed.",
+    "pack": "808 absent on master, music-audit-index and neon-transfer-optimisation in earlier branch check.",
+    "research": "Directly consulted Official Charts, London Records 2025 box-set track listing, Proper Music 2023 and 2026 release notes, Cherry Red archival compilation, interviews, council and museum announcements, Scottish Music Awards coverage and artist agency. Some biography and older chart details rely on secondary sources; additional individual checks required.",
+    "awards": "2011 Tartan Clef songwriting award (agency), 2021 Legends Award (STV) included; further award research pending."
+  },
+  "pictures": {
+    "status": "Album cover leads only; permissions and masking pending. No suitable licensed band photo established.",
+    "albumCovers": [
+      {
+        "title": "Sisters",
+        "source": "https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      },
+      {
+        "title": "In the 21st Century",
+        "source": "https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
+      },
+      {
+        "title": "This Is the Bluebells",
+        "source": "https://propermusic.com/products/thebluebells-thisisthebluebells"
+      },
+      {
+        "title": "Exile on Twee Street",
+        "source": "https://www.cherryred.co.uk/genres/pop/exile-on-twee-street"
+      }
+    ]
+  },
+  "lyrics": {
+    "status": "No verified public-domain lyric candidate yet. Research The Ballad of Joe Hill rights and exact version before any use; do not assume eligible."
+  },
+  "outstanding": [
+    "Expand original singles, B-sides and album track coverage, Second, 2026 catalogue, awards and verify individual personnel claims.",
+    "Full bank and held-pack fact/ID duplicate checks.",
+    "Picture rights, asset preparation and masking; public-domain lyric research; no live integration until Neon available."
+  ]
+}
