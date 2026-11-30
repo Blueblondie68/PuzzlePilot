@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — initial 41 written drafts including traditional missing lyric; no IDs or live connection",
+  "status": "HELD — 63 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -880,6 +880,468 @@
         "Source: https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Kronos-Quartet-April18-program.pdf#page=5"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which singer's voice is sampled on alt-J's Hunger of the Pine?",
+      "answers": [
+        "Lorde",
+        "Taylor Swift",
+        "Lana Del Rey",
+        "Miley Cyrus"
+      ],
+      "correctAnswer": "Miley Cyrus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://www.independent.co.uk/arts-entertainment/music/news/altj-sample-miley-cyrus-on-new-single-hunger-of-the-pine-9549113.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Miley Cyrus song is sampled in Hunger of the Pine?",
+      "answers": [
+        "We Can't Stop",
+        "Adore You",
+        "4x4",
+        "Wrecking Ball"
+      ],
+      "correctAnswer": "4x4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Samples",
+        "Source: https://www.independent.co.uk/arts-entertainment/music/news/altj-sample-miley-cyrus-on-new-single-hunger-of-the-pine-9549113.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which singer from Bright Eyes provides backing vocals on Warm Foothills?",
+      "answers": [
+        "Matt Berninger",
+        "Conor Oberst",
+        "Ben Gibbard",
+        "Justin Vernon"
+      ],
+      "correctAnswer": "Conor Oberst",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://www.qobuz.com/us-en/album/this-is-all-yours-alt-j/0075679937285"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which British soul singer contributes backing vocals to Warm Foothills?",
+      "answers": [
+        "Lianne La Havas",
+        "Jessie Ware",
+        "Jorja Smith",
+        "Laura Mvula"
+      ],
+      "correctAnswer": "Lianne La Havas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://www.qobuz.com/us-en/album/this-is-all-yours-alt-j/0075679937285"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which instrument is prominently featured in Garden of England on This Is All Yours?",
+      "answers": [
+        "Trumpet",
+        "Banjo",
+        "Accordion",
+        "Recorder"
+      ],
+      "correctAnswer": "Recorder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Instruments",
+        "Source: https://music.apple.com/us/album/this-is-all-yours/887763843"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Japanese city is named in three tracks on This Is All Yours?",
+      "answers": [
+        "Kyoto",
+        "Osaka",
+        "Nara",
+        "Tokyo"
+      ],
+      "correctAnswer": "Nara",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://musicbrainz.org/release/9020d365-7ec5-4cc6-aa35-f569c9e1e428"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Complete the title of an alt-J track from This Is All Yours: The Gospel of John _____.",
+      "answers": [
+        "Peel",
+        "Hurt",
+        "Lennon",
+        "Cale"
+      ],
+      "correctAnswer": "Hurt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Missing words: titles",
+        "Source: https://musicbrainz.org/release/9020d365-7ec5-4cc6-aa35-f569c9e1e428"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which rapper features on the OTG version of 3WW on Reduxer?",
+      "answers": [
+        "Little Simz",
+        "Lady Leshurr",
+        "Ms Banks",
+        "Stefflon Don"
+      ],
+      "correctAnswer": "Little Simz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://altjband.com/products/reduxer-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which US rapper features on Twin Shadow's version of In Cold Blood?",
+      "answers": [
+        "Kendrick Lamar",
+        "J. Cole",
+        "Nas",
+        "Pusha T"
+      ],
+      "correctAnswer": "Pusha T",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/reduxer-mw0003195763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which rapper appears on the Alchemist and Trooko version of Deadcrush?",
+      "answers": [
+        "Rejjie Snow",
+        "Kendrick Lamar",
+        "Danny Brown",
+        "GoldLink"
+      ],
+      "correctAnswer": "Danny Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://altjband.com/products/reduxer-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which rapper features on the Terrace Martin version of Last Year?",
+      "answers": [
+        "Kontra K",
+        "GoldLink",
+        "Danny Brown",
+        "Pusha T"
+      ],
+      "correctAnswer": "GoldLink",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://altjband.com/products/reduxer-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Irish rapper appears on the final track of Reduxer?",
+      "answers": [
+        "Rejjie Snow",
+        "Kojaque",
+        "Loyle Carner",
+        "Slowthai"
+      ],
+      "correctAnswer": "Rejjie Snow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://altjband.com/products/reduxer-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which album by Sampha won the 2017 Mercury Prize ahead of Relaxer?",
+      "answers": [
+        "Dual",
+        "Lahai",
+        "Timmy's Prayer",
+        "Process"
+      ],
+      "correctAnswer": "Process",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.ukmusic.org/news/sampha-wins-2017-hyundai-mercury-award/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which 1994 film inspired alt-J's Matilda?",
+      "answers": [
+        "Forrest Gump",
+        "The Shawshank Redemption",
+        "Léon: The Professional",
+        "Pulp Fiction"
+      ],
+      "correctAnswer": "Léon: The Professional",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://www.undertheradarmag.com/interviews/alt-j"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which war photographer, a partner of Gerda Taro, inspired alt-J's song Taro?",
+      "answers": [
+        "Don McCullin",
+        "Robert Capa",
+        "Henri Cartier-Bresson",
+        "David Bailey"
+      ],
+      "correctAnswer": "Robert Capa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Songwriting",
+        "Source: https://www.undertheradarmag.com/news/watch_alt-j_-_taro_video/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which actor's death inspired alt-J's song The Actor?",
+      "answers": [
+        "John Belushi",
+        "River Phoenix",
+        "James Dean",
+        "John Candy"
+      ],
+      "correctAnswer": "John Belushi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Songwriting",
+        "Source: https://undertheradarmag.com/interviews/alt_j_on_the_dream"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which financial trend inspired alt-J's Hard Drive Gold?",
+      "answers": [
+        "Gold mining",
+        "Property investment",
+        "Stamp collecting",
+        "Cryptocurrency trading"
+      ],
+      "correctAnswer": "Cryptocurrency trading",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Songwriting",
+        "Source: https://www.nme.com/news/music/alt-j-share-new-single-hard-drive-gold-upcoming-album-the-dream-3130700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the first single from alt-J's album The Dream?",
+      "answers": [
+        "The Actor",
+        "Hard Drive Gold",
+        "U&ME",
+        "Get Better"
+      ],
+      "correctAnswer": "U&ME",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Singles",
+        "Source: https://www.nme.com/news/music/alt-j-share-new-single-hard-drive-gold-upcoming-album-the-dream-3130700"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the title of Thom Sonny Green's 2016 solo electronic album?",
+      "answers": [
+        "The Canyon",
+        "High Anxiety",
+        "The Dream",
+        "Relaxer"
+      ],
+      "correctAnswer": "High Anxiety",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Solo projects",
+        "Source: https://thequietus.com/articles/22603-alt-j-interview-relaxer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which producer worked on alt-J's first three studio albums?",
+      "answers": [
+        "Charlie Andrew",
+        "Paul Epworth",
+        "James Ford",
+        "Mark Ronson"
+      ],
+      "correctAnswer": "Charlie Andrew",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Production",
+        "Source: https://thequietus.com/articles/22603-alt-j-interview-relaxer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Wolf Alice singer contributed vocals to alt-J's 3WW?",
+      "answers": [
+        "Florence Welch",
+        "Hayley Williams",
+        "Lauren Mayberry",
+        "Ellie Rowsell"
+      ],
+      "correctAnswer": "Ellie Rowsell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://bouncemagazine.co.uk/interview-with-gus-unger-hamilton-alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which subject did Gus Unger-Hamilton study at the University of Leeds?",
+      "answers": [
+        "Music technology",
+        "History",
+        "English literature",
+        "Fine art"
+      ],
+      "correctAnswer": "English literature",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "History",
+        "Source: https://riffmagazine.com/interview/alt-j-having-fun-in-america/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -906,7 +1368,29 @@
     },
     "internal": "41 unique normalised prompts and four distinct answers. Existing performer prompts retained. Pack 824 absent in three branch trees; bank-wide checks pending.",
     "lyrics": "Traditional phrase appears in 1925 published version and in 2017 NPR performance excerpt. Only traditional words used, no newly written alt-J verse. Confirm no existing equivalent in bank before inclusion.",
-    "scope": "Core albums, official UK chart peaks, major awards, 2027 announced tour (not completed), track lists and artist interviews. Formation year omitted for now because sources disagree."
+    "scope": "Core albums, official UK chart peaks, major awards, 2027 announced tour (not completed), track lists and artist interviews. Formation year omitted for now because sources disagree.",
+    "cataloguePass": {
+      "date": "2026-11-30",
+      "added": 22,
+      "sources": [
+        "https://www.independent.co.uk/arts-entertainment/music/news/altj-sample-miley-cyrus-on-new-single-hunger-of-the-pine-9549113.html",
+        "https://www.qobuz.com/us-en/album/this-is-all-yours-alt-j/0075679937285",
+        "https://music.apple.com/us/album/this-is-all-yours/887763843",
+        "https://musicbrainz.org/release/9020d365-7ec5-4cc6-aa35-f569c9e1e428",
+        "https://altjband.com/products/reduxer-cd",
+        "https://www.allmusic.com/album/reduxer-mw0003195763",
+        "https://www.ukmusic.org/news/sampha-wins-2017-hyundai-mercury-award/",
+        "https://www.undertheradarmag.com/interviews/alt-j",
+        "https://www.undertheradarmag.com/news/watch_alt-j_-_taro_video/",
+        "https://undertheradarmag.com/interviews/alt_j_on_the_dream",
+        "https://www.nme.com/news/music/alt-j-share-new-single-hard-drive-gold-upcoming-album-the-dream-3130700",
+        "https://thequietus.com/articles/22603-alt-j-interview-relaxer",
+        "https://bouncemagazine.co.uk/interview-with-gus-unger-hamilton-alt-j/",
+        "https://riffmagazine.com/interview/alt-j-having-fun-in-america/",
+        "https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
+      ],
+      "notes": "Official Reduxer track list directly inspected and checked against AllMusic for Pusha T spelling. Second album credits, Mercury shortlist and contemporary interviews consulted. Traditional lyric bank overlap not yet checked; no bank-wide validation claimed."
+    }
   },
   "outstanding": [
     "Expand second album tracks, B-sides, collaborations, samples, international charts, significant awards, 2026 releases and production details.",
