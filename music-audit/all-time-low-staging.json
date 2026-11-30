@@ -1,0 +1,775 @@
+{
+  "artist": "All Time Low",
+  "proposedPack": null,
+  "status": "HELD — initial verified written draft; no IDs or live connection",
+  "originalPacks": [
+    109
+  ],
+  "originalSongs": [
+    "Dear Maria, Count Me In",
+    "Six Feet Under the Stars",
+    "Poppin' Champagne",
+    "Weightless",
+    "Damned If I Do Ya (Damned If I Don't)",
+    "Coffee Shop Soundtrack",
+    "Jasey Rae",
+    "Remembering Sunday",
+    "Lost in Stereo"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "In which US state did All Time Low form?",
+      "answers": [
+        "Maryland",
+        "California",
+        "Florida",
+        "New Jersey"
+      ],
+      "correctAnswer": "Maryland",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Maryland community is associated with the formation of All Time Low?",
+      "answers": [
+        "Annapolis",
+        "Rockville",
+        "Bethesda",
+        "Towson"
+      ],
+      "correctAnswer": "Towson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "In which year did All Time Low form?",
+      "answers": [
+        "2006",
+        "2010",
+        "2003",
+        "1998"
+      ],
+      "correctAnswer": "2003",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which band did All Time Low initially cover while at high school?",
+      "answers": [
+        "The Offspring",
+        "Blink-182",
+        "Green Day",
+        "Sum 41"
+      ],
+      "correctAnswer": "Blink-182",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Who is All Time Low's lead singer and rhythm guitarist?",
+      "answers": [
+        "Alex Gaskarth",
+        "Jack Barakat",
+        "Zack Merrick",
+        "Rian Dawson"
+      ],
+      "correctAnswer": "Alex Gaskarth",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Personnel",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which instrument does Jack Barakat play in All Time Low?",
+      "answers": [
+        "Drums",
+        "Bass guitar",
+        "Keyboards",
+        "Lead guitar"
+      ],
+      "correctAnswer": "Lead guitar",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Personnel",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which member plays bass in All Time Low?",
+      "answers": [
+        "Alex Gaskarth",
+        "Jack Barakat",
+        "Zack Merrick",
+        "Rian Dawson"
+      ],
+      "correctAnswer": "Zack Merrick",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Personnel",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Who is All Time Low's drummer?",
+      "answers": [
+        "Alex Gaskarth",
+        "Rian Dawson",
+        "Zack Merrick",
+        "Jack Barakat"
+      ],
+      "correctAnswer": "Rian Dawson",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Personnel",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which band's song inspired the name All Time Low?",
+      "answers": [
+        "New Found Glory",
+        "Good Charlotte",
+        "Yellowcard",
+        "Simple Plan"
+      ],
+      "correctAnswer": "New Found Glory",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which New Found Glory song inspired All Time Low's name?",
+      "answers": [
+        "My Friends Over You",
+        "Hit or Miss",
+        "All Downhill from Here",
+        "Head on Collision"
+      ],
+      "correctAnswer": "Head on Collision",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which label first signed All Time Low?",
+      "answers": [
+        "Epitaph Records",
+        "Atlantic Records",
+        "Emerald Moon Records",
+        "Fueled by Ramen"
+      ],
+      "correctAnswer": "Emerald Moon Records",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the title of All Time Low's 2004 EP: The Three Words to Remember in Dealing with the _____.",
+      "answers": [
+        "World",
+        "End",
+        "Past",
+        "Future"
+      ],
+      "correctAnswer": "End",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low studio album was released in 2007?",
+      "answers": [
+        "So Wrong, It's Right",
+        "Nothing Personal",
+        "Dirty Work",
+        "Don't Panic"
+      ],
+      "correctAnswer": "So Wrong, It's Right",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the title of All Time Low's 2009 album: Nothing _____.",
+      "answers": [
+        "Serious",
+        "New",
+        "Lasts",
+        "Personal"
+      ],
+      "correctAnswer": "Personal",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album followed Nothing Personal in 2011?",
+      "answers": [
+        "Future Hearts",
+        "Last Young Renegade",
+        "Dirty Work",
+        "Don't Panic"
+      ],
+      "correctAnswer": "Dirty Work",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "In which year did All Time Low release Don't Panic?",
+      "answers": [
+        "2017",
+        "2012",
+        "2007",
+        "2015"
+      ],
+      "correctAnswer": "2012",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album became their first UK number one?",
+      "answers": [
+        "Future Hearts",
+        "Dirty Work",
+        "Don't Panic",
+        "Last Young Renegade"
+      ],
+      "correctAnswer": "Future Hearts",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Whose Chaos and the Calm album was beaten to the UK number one spot by Future Hearts?",
+      "answers": [
+        "Ed Sheeran",
+        "Sam Smith",
+        "George Ezra",
+        "James Bay"
+      ],
+      "correctAnswer": "James Bay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What UK Albums Chart peak did Dirty Work achieve?",
+      "answers": [
+        "9",
+        "40",
+        "20",
+        "1"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was the UK Albums Chart peak of Don't Panic?",
+      "answers": [
+        "35",
+        "9",
+        "2",
+        "20"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low single featuring Vic Fuentes reached number 56 in the UK in 2013?",
+      "answers": [
+        "A Love Like War",
+        "For Baltimore",
+        "Kids in the Dark",
+        "Something's Gotta Give"
+      ],
+      "correctAnswer": "A Love Like War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was the UK Singles Chart peak of Lost in Stereo in 2010?",
+      "answers": [
+        "23",
+        "5",
+        "100",
+        "63"
+      ],
+      "correctAnswer": "63",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album received a Rock Sound Award according to Official Charts?",
+      "answers": [
+        "Dirty Work",
+        "So Wrong, It's Right",
+        "Last Young Renegade",
+        "Nothing Personal"
+      ],
+      "correctAnswer": "Last Young Renegade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which guest artist featured on the original version of All Time Low's Monsters?",
+      "answers": [
+        "Mark Hoppus",
+        "blackbear",
+        "Vic Fuentes",
+        "Joel Madden"
+      ],
+      "correctAnswer": "blackbear",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which singer joined All Time Low and blackbear on a new version of Monsters in late 2020?",
+      "answers": [
+        "Demi Lovato",
+        "Hayley Williams",
+        "Avril Lavigne",
+        "Halsey"
+      ],
+      "correctAnswer": "Demi Lovato",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "How many weeks did Monsters spend at number one on Billboard's Alternative Airplay chart?",
+      "answers": [
+        "4",
+        "8",
+        "12",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album features Monsters?",
+      "answers": [
+        "Future Hearts",
+        "Last Young Renegade",
+        "Wake Up, Sunshine",
+        "Tell Me I'm Alive"
+      ],
+      "correctAnswer": "Wake Up, Sunshine",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which 2023 All Time Low album features Sleepwalking and Calm Down?",
+      "answers": [
+        "Future Hearts",
+        "Tell Me I'm Alive",
+        "Wake Up, Sunshine",
+        "Everyone's Talking!"
+      ],
+      "correctAnswer": "Tell Me I'm Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which song from Tell Me I'm Alive became a number-one alternative radio hit?",
+      "answers": [
+        "Sleepwalking",
+        "Calm Down",
+        "Monsters",
+        "Weightless"
+      ],
+      "correctAnswer": "Sleepwalking",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "For which song were All Time Low nominated for Top Rock Song at the 2021 Billboard Music Awards?",
+      "answers": [
+        "Sleepwalking",
+        "Lost in Stereo",
+        "A Love Like War",
+        "Monsters"
+      ],
+      "correctAnswer": "Monsters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "In which category were All Time Low nominated at the 2021 American Music Awards?",
+      "answers": [
+        "Favourite R&B Artist",
+        "Favourite Rap Album",
+        "Favourite Rock Artist",
+        "Favourite Country Duo"
+      ],
+      "correctAnswer": "Favourite Rock Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://everythingiswine.alltimelow.com/pages/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What is the name of All Time Low's own independent record label?",
+      "answers": [
+        "Dirty Hit",
+        "Basement Noise",
+        "Emerald Moon",
+        "Hopeless"
+      ],
+      "correctAnswer": "Basement Noise",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album marked All Time Low's first release as an independent act on their own label?",
+      "answers": [
+        "Everyone's Talking!",
+        "Wake Up, Sunshine",
+        "Tell Me I'm Alive",
+        "Last Young Renegade"
+      ],
+      "correctAnswer": "Everyone's Talking!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which numbered studio album in All Time Low's career is Everyone's Talking!?",
+      "answers": [
+        "Sixth",
+        "Eighth",
+        "Twelfth",
+        "Tenth"
+      ],
+      "correctAnswer": "Tenth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low single launched their new Basement Noise era in 2025?",
+      "answers": [
+        "Monsters",
+        "Calm Down",
+        "Suckerpunch",
+        "Sleepwalking"
+      ],
+      "correctAnswer": "Suckerpunch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Singles",
+        "Source: https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "internal": "35 distinct normalised prompts; four distinct choices; all correct answers present. Existing pack 109 performer prompts inspected, no repeated performer questions. Bank-wide and concurrent staging checks pending.",
+    "sources": {
+      "chart": "https://www.officialcharts.com/artist/6201/all-time-low/",
+      "ticket": "https://www.ticketmaster.co.uk/all-time-low-tickets/artist/1089760",
+      "recent": "https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/",
+      "bio": "https://everythingiswine.alltimelow.com/pages/about",
+      "grammy": "https://www.grammy.com/news/all-time-low-forever-sessions-album-alex-gaskarth-interview/",
+      "top": "https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/",
+      "tour": "https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour",
+      "albums": "https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+    }
+  },
+  "outstanding": [
+    "Complete full discography including ten studio albums, EPs, singles, B-sides, track lists, collaborations, production, live releases and tours, missing title words, UK and US charts, awards and certifications, current 2026 coverage.",
+    "Check permitted lyrics and prepare pictures; no copyright-protected lyric questions.",
+    "Allocate pack and IDs after checking branches and bank snapshot. Do not connect until Neon available."
+  ]
+}
