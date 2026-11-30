@@ -3796,6 +3796,22 @@
         "https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
         "https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
       ]
+    },
+    "classicPopResults": {
+      "date": "2026-11-30",
+      "status": "Three nominations confirmed by publisher's voting page. Original results are in issue 49, February 2019; public publisher announcement and Pocketmags listing do not disclose outcomes. No win or loss question added.",
+      "sources": [
+        "https://www.classicpopmag.com/magazine/2018-reader-awards/",
+        "https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/",
+        "https://pocketmags.com/classic-pop-magazine/feb-2019"
+      ]
+    },
+    "picturePass": {
+      "date": "2026-11-30",
+      "writtenCount": 168,
+      "photoCandidates": 5,
+      "coverDrafts": 7,
+      "download": "Attempted original group montage URL in local container; DNS resolution failed. No bytes received."
     }
   },
   "outstanding": [
@@ -3803,5 +3819,232 @@
     "Complete line-up and career history, international charts, near-misses, other international certifications (12 UK BPI records verified from supplied screenshots), primary award and nomination research.",
     "Picture candidates, cover masking and lawful reuse, public-domain missing lyric research, further missing-title questions.",
     "Full duplicate/ID check and held pack creation; no live integration while Neon blocked."
-  ]
+  ],
+  "pictures": {
+    "status": "Candidates staged, no binaries or IDs; not app-tested.",
+    "photos": [
+      {
+        "assetKey": "all-saints-2007-montage",
+        "source": "https://commons.wikimedia.org/wiki/File:All_Saints_in_2007.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/75/All_Saints_in_2007.jpg",
+        "credit": "ger1axg; montage uploaded by 11JORN",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "status": "Original viewed in web reader; comprises four performance portraits, not a single group photograph. Local transfer attempted and failed DNS resolution (curl exit 6).",
+        "question": "These four performance photographs date from April 2007. Which All Saints studio album was their most recent at that time?",
+        "answers": [
+          "Saints & Sinners",
+          "Studio 1",
+          "Red Flag",
+          "Testament"
+        ],
+        "correctAnswer": "Studio 1",
+        "topic": "All Saints",
+        "category": "Music",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Picture round"
+        ],
+        "instructions": "Use neutral filename and credit; preserve attribution and share-alike for adaptations."
+      }
+    ],
+    "individualPhotoCandidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Allsaints8.jpg",
+        "credit": "ger1axg",
+        "license": "CC BY-SA 3.0",
+        "status": "Licence and source caption checked; binary not transferred."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Allsaints4.jpg",
+        "credit": "ger1axg",
+        "license": "CC BY-SA 3.0",
+        "status": "Licence and category checked; binary not transferred."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Allsaints3.jpg",
+        "credit": "ger1axg",
+        "license": "CC BY-SA 3.0",
+        "status": "Source candidate listed; verify full licence page and inspect original before release."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Natalie_Appleton_of_All_Saints_(2007).jpg",
+        "credit": "ger1axg",
+        "license": "CC BY-SA 3.0",
+        "status": "Indexed licence and source checked; binary not transferred."
+      }
+    ],
+    "covers": [
+      {
+        "assetKey": "all-saints-cover-1",
+        "source": "https://www.allsaintsofficial.co.uk/music",
+        "title": "All Saints",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "All Saints",
+          "Saints & Sinners",
+          "Red Flag",
+          "All Hits"
+        ],
+        "correctAnswer": "All Saints",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-2",
+        "source": "https://www.allsaintsofficial.co.uk/music",
+        "title": "Saints & Sinners",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "Studio 1",
+          "Testament",
+          "The Remix Album",
+          "Saints & Sinners"
+        ],
+        "correctAnswer": "Saints & Sinners",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-3",
+        "source": "https://www.allsaintsofficial.co.uk/music",
+        "title": "Studio 1",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "All Hits",
+          "All Saints",
+          "Studio 1",
+          "Red Flag"
+        ],
+        "correctAnswer": "Studio 1",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-4",
+        "source": "https://www.allsaintsofficial.co.uk/music",
+        "title": "Red Flag",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "Saints & Sinners",
+          "Red Flag",
+          "Testament",
+          "The Remix Album"
+        ],
+        "correctAnswer": "Red Flag",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-5",
+        "source": "https://www.allsaintsofficial.co.uk/music",
+        "title": "Testament",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "Testament",
+          "All Hits",
+          "All Saints",
+          "Studio 1"
+        ],
+        "correctAnswer": "Testament",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-6",
+        "source": "https://www.officialcharts.com/artist/3467/all-saints/",
+        "title": "All Hits",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "The Remix Album",
+          "Saints & Sinners",
+          "Red Flag",
+          "All Hits"
+        ],
+        "correctAnswer": "All Hits",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      },
+      {
+        "assetKey": "all-saints-cover-7",
+        "source": "https://www.officialcharts.com/artist/3467/all-saints/",
+        "title": "The Remix Album",
+        "question": "Which All Saints release is shown on this cover?",
+        "answers": [
+          "Studio 1",
+          "Testament",
+          "The Remix Album",
+          "All Saints"
+        ],
+        "correctAnswer": "The Remix Album",
+        "category": "Music",
+        "topic": "All Saints",
+        "difficulty": "Hard",
+        "tags": [
+          "Music",
+          "Artist: All Saints",
+          "Albums",
+          "Picture round"
+        ],
+        "status": "HOLD — cover permission and actual image not secured.",
+        "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
+      }
+    ]
+  }
 }
