@@ -4533,6 +4533,55 @@
           "maxMusicId": 15940,
           "matches": [],
           "artistRefs": []
+        },
+        {
+          "path": "music-audit/bangles-staging.json",
+          "count": 155,
+          "maxMusicId": 15558,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/bluebells-staging.json",
+          "count": 106,
+          "maxMusicId": 0,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/brotherhood-of-man-staging.json",
+          "count": 41,
+          "maxMusicId": 0,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/bucks-fizz-staging.json",
+          "count": 21,
+          "maxMusicId": 1387,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/buggles-picture-and-handover.json",
+          "count": 2,
+          "maxMusicId": 15273,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/carpenters-staging.json",
+          "count": 48,
+          "maxMusicId": 14866,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/cilla-black-picture-staging.json",
+          "count": 17,
+          "maxMusicId": 0,
+          "matches": [],
+          "artistRefs": []
         }
       ]
     }
