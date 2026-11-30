@@ -1,7 +1,7 @@
 {
   "artist": "Aly & AJ",
   "proposedPack": null,
-  "status": "STAGING — 100 written questions; unallocated IDs; no live connection",
+  "status": "STAGING — 116 written questions; unallocated IDs; no live connection",
   "originalPacks": [],
   "questions": [
     {
@@ -2121,6 +2121,342 @@
         "Source: https://www.allmusic.com/album/release/into-the-rush-deluxe-edition-mr0001119748"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which producer worked on Aly & AJ's Silver Deliverer and the subsequent More Silver EP?",
+      "answers": [
+        "Antonina Armato",
+        "Daniel James",
+        "Max Martin",
+        "Jonathan Wilson"
+      ],
+      "correctAnswer": "Jonathan Wilson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Production",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "In which California canyon were Aly & AJ's More Silver recordings made?",
+      "answers": [
+        "Coldwater Canyon",
+        "Runyon Canyon",
+        "Topanga Canyon",
+        "Laurel Canyon"
+      ],
+      "correctAnswer": "Topanga Canyon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Production",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which song closes Aly & AJ's standard Silver Deliverer album?",
+      "answers": [
+        "Michael",
+        "Places To Run",
+        "Lasso",
+        "Sirens"
+      ],
+      "correctAnswer": "Places To Run",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/silver-deliverer-lp-33-rpm-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which man's first name is the title of the eighth track on Aly & AJ's Silver Deliverer?",
+      "answers": [
+        "Michael",
+        "David",
+        "Daniel",
+        "James"
+      ],
+      "correctAnswer": "Michael",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/silver-deliverer-lp-33-rpm-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track directly precedes Lasso on Silver Deliverer?",
+      "answers": [
+        "Michael",
+        "Take Your Time",
+        "Dandelions",
+        "Sirens"
+      ],
+      "correctAnswer": "Sirens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/silver-deliverer-lp-33-rpm-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the title of the Aly & AJ song: I Don't Know What It ...",
+      "answers": [
+        "Was",
+        "Takes",
+        "Is",
+        "Means"
+      ],
+      "correctAnswer": "Is",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://shop.alyandaj.com/products/silver-deliverer-lp-33-rpm-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which UK pressing company manufactured the signed 33 rpm Silver Deliverer test pressing?",
+      "answers": [
+        "Record Industry",
+        "The Vinyl Factory",
+        "Optimal Media",
+        "GZ Media"
+      ],
+      "correctAnswer": "The Vinyl Factory",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Rarities",
+        "Source: https://shop.alyandaj.com/products/silver-deliverer-lp-33-rpm-test-pressing-signed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track opens Aly & AJ's More Silver EP?",
+      "answers": [
+        "The Last Town",
+        "The Deep End",
+        "Strawberry Wine",
+        "Out of My Feelings"
+      ],
+      "correctAnswer": "The Last Town",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which fruit features in the title of the closing song on More Silver?",
+      "answers": [
+        "Cherry",
+        "Peach",
+        "Raspberry",
+        "Strawberry"
+      ],
+      "correctAnswer": "Strawberry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which singer-songwriter supported Aly & AJ on the 2025 Silver Deliverer tour?",
+      "answers": [
+        "Angel Olsen",
+        "Sharon Van Etten",
+        "Amanda Shires",
+        "Jenny Lewis"
+      ],
+      "correctAnswer": "Amanda Shires",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Tours",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Los Angeles venue hosted the opening two shows of the 2025 Silver Deliverer tour?",
+      "answers": [
+        "The Forum",
+        "The Ford",
+        "The Wiltern",
+        "The Greek Theatre"
+      ],
+      "correctAnswer": "The Ford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Concerts",
+        "Source: https://imprintent.org/aly-aj-debut-new-ep-more-silver-an-expansion-of-their-latest-album-silver-deliverer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ album received a grey and white swirl vinyl edition dated 20 November 2026 in the UK Disney Music Emporium?",
+      "answers": [
+        "Insomniatic",
+        "Into the Rush",
+        "Acoustic Hearts of Winter",
+        "Silver Deliverer"
+      ],
+      "correctAnswer": "Insomniatic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Rarities",
+        "Source: https://dme.universalmusic.com/products/insomniatic-grey-white-vinyl-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title from Insomniatic: Like It or Leave ...",
+      "answers": [
+        "Me",
+        "Now",
+        "Us",
+        "It"
+      ],
+      "correctAnswer": "It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing titles",
+        "Source: https://dme.universalmusic.com/products/insomniatic-grey-white-vinyl-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which arithmetic operation is the title of the fourth track on Insomniatic?",
+      "answers": [
+        "Subtraction",
+        "Multiplication",
+        "Division",
+        "Addition"
+      ],
+      "correctAnswer": "Division",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://dme.universalmusic.com/products/insomniatic-grey-white-vinyl-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Disney Channel film was associated with Aly & AJ's Radio Disney award-nominated song Rush in the February 2006 report?",
+      "answers": [
+        "Camp Rock",
+        "Twitches",
+        "Minutemen",
+        "Cow Belles"
+      ],
+      "correctAnswer": "Twitches",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Awards",
+        "Source: https://top40-charts.com/news.php?nid=20707"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ cover became a number one most-requested song on Radio Disney during their early career?",
+      "answers": [
+        "Do You Believe in Magic",
+        "Walking on Sunshine",
+        "We Three Kings",
+        "Silent Night"
+      ],
+      "correctAnswer": "Do You Believe in Magic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.allmusic.com/artist/aly-aj-mn0000390185"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2156,6 +2492,11 @@
       "date": "2026-11-30",
       "added": 20,
       "notes": "Verified track titles, sequencing, credits and live album features directly against official artist store, Bandcamp, and AllMusic. Exact internal prompt and option checks passed; external bank comparison pending."
+    },
+    "silverAndAwardsPass": {
+      "date": "2026-11-30",
+      "added": 16,
+      "notes": "Official artist store and Disney Music Emporium track lists, 2025 EP press report, 2006 contemporary nomination report and AllMusic biography checked. Actual uploaded repository ZIP independently scanned across 851 JavaScript/JSON files: zero alias matches (Aly & AJ, Aly and AJ, 78violet, Michalka); highest music ID 14453, highest quiz pack 821. Exact prompt comparisons across newer and held packs pending. Direct RIAA confirmation and Radio Disney award outcomes unresolved."
     }
   },
   "outstanding": [
