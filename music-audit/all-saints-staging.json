@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 161 written drafts, no IDs, no live connection",
+  "status": "HELD — 166 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -1954,7 +1954,8 @@
         "All Saints",
         "Artist: All Saints",
         "Awards",
-        "Source: https://www.digitalspy.com/tv/a1398/in-depth-mtv-europe-music-awards/"
+        "Source: https://www.digitalspy.com/tv/a1398/in-depth-mtv-europe-music-awards/",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
       "dailyEligible": true
     },
@@ -2735,7 +2736,8 @@
         "All Saints",
         "Artist: All Saints",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Brit_Awards_1998"
+        "Source: https://en.wikipedia.org/wiki/Brit_Awards_1998",
+        "Source: https://www.brits.co.uk/history/the-brits-1998/"
       ],
       "dailyEligible": true
     },
@@ -2777,7 +2779,8 @@
         "All Saints",
         "Artist: All Saints",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards"
+        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
       "dailyEligible": true
     },
@@ -2798,7 +2801,8 @@
         "All Saints",
         "Artist: All Saints",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards"
+        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
       "dailyEligible": true
     },
@@ -3412,6 +3416,113 @@
         "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which traditional hymn's piano chords formed the basis of the demo that Shaznay Lewis received for Never Ever?",
+      "answers": [
+        "Amazing Grace",
+        "Abide with Me",
+        "Jerusalem",
+        "Rock of Ages"
+      ],
+      "correctAnswer": "Amazing Grace",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.musicweek.com/interviews/read/hitmakers-shaznay-lewis-shares-the-secrets-behind-all-saints-never-ever/080319"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who directed the UK music video for Never Ever?",
+      "answers": [
+        "Dave Stewart",
+        "Hype Williams",
+        "Sophie Muller",
+        "Sean Ellis"
+      ],
+      "correctAnswer": "Sean Ellis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Videos",
+        "Source: https://www.vogue.co.uk/article/sean-again",
+        "Source: https://mubi.com/en/us/films/all-saints-never-ever-mv"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Madonna album won Best Album at the 1998 MTV Europe Music Awards, ahead of All Saints' debut?",
+      "answers": [
+        "Music",
+        "Erotica",
+        "Ray of Light",
+        "Bedtime Stories"
+      ],
+      "correctAnswer": "Ray of Light",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-11-10.pdf#page=50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single became their fifth UK No. 1 in October 2000?",
+      "answers": [
+        "Never Ever",
+        "Black Coffee",
+        "Pure Shores",
+        "Bootie Call"
+      ],
+      "correctAnswer": "Black Coffee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "According to Shaznay Lewis, which bandmate's marriage breakdown inspired One Strike?",
+      "answers": [
+        "Nicole Appleton",
+        "Natalie Appleton",
+        "Melanie Blatt",
+        "Simone Rainford"
+      ],
+      "correctAnswer": "Nicole Appleton",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-return-with-first-single-in-nine-years-one-strike-listen__13903/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3625,6 +3736,11 @@
         "https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
       "notes": "Music Canada official database directly confirms all four certification milestones (Gold 11 March, Platinum 27 April, Double Platinum 14 July, Triple Platinum 20 October 1998). Warner-supplied Qobuz remix track list and Second Disc compilation notes directly inspected. NRJ ceremony retrospective lists International Group nomination (winner The Corrs) and Website of the Year nomination (winner Alizée); official NRJ winners list corroborates winners, not nominees. Retrospective inaccurately calls The Corrs Scottish, so keep nomination questions pending original broadcast/nominee evidence. Sources: https://nostalgie2000s.com/index.php/nrj-music-awards-2001/ and https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039. Classic Pop issue 49 announcement confirms results issue, not outcomes: https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/. External duplicate and ID checks pending."
+    },
+    "targetedAwardsAndLyrics": {
+      "date": "2026-11-30",
+      "added": 5,
+      "notes": "Contemporary Music Week Oct 10 1998 confirms all four MTV nominations; Billboard Nov 10 2001 retrospective confirms Best Album winner Ray of Light. Extracted PDF text inspected; both page screenshots returned 403. Vogue interview confirms Sean Ellis video credit. Shaznay's indexed Music Week interview confirms Amazing Grace piano chords, direct page restricted. Hymn words were not established as performed by All Saints, so no hymn missing-lyric question misattributed to group. Never Ever lyrics separately copyrighted. Classic Pop final issue 49 results and NRJ original nomination lists not recovered; do not mark verified. All five additions require external duplicate/ID checks."
     }
   },
   "outstanding": [
