@@ -5704,7 +5704,9 @@
           "sources": [
             "https://www.alisonmoyetmusic.com/reissues/",
             "https://www.classicpopmag.com/features/alison-moyet-interview/"
-          ]
+          ],
+          "additionalSource": "https://www.averyspecialchristmas.org/artists/alison-moyet",
+          "additionalEvidence": "Official charity artist biography confirms sales above 100,000 and 2003 BRIT nomination."
         },
         "Voice": {
           "status": "Gold corroborated directly by label biography and Classic Pop interview; BPI record not retrieved.",
@@ -5738,11 +5740,15 @@
           ]
         },
         "classicPop": {
-          "status": "Secondary sources disagree or lack accessible original results; citation is to 2017 readers' awards, listed as 2018 in English Wikipedia. Do not assert result/year pending original.",
-          "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
+          "status": "Original publication identified: Classic Pop issue 37 (February 2018), announced on 19 January 2018, contains the 2017 readers' awards results. Publisher announcement does not name winners. Secondary award table reports Solo Act of the Year won; original results remain uninspected. No question added.",
+          "sources": [
+            "https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/",
+            "https://shop.classicpopmag.com/classic-pop/single-issues/print.htm",
+            "https://en.wikipedia.org/wiki/Alison_Moyet"
+          ]
         },
         "virginMedia": {
-          "status": "Secondary table cites archived 2005 Virgin.net page; original nomination list not retrieved.",
+          "status": "Secondary table specifically reports Best Comeback nomination in 2004, citing Virgin.net Music Awards archived 5 May 2005; original nominee list still not recovered. No question added.",
           "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
         }
       },
