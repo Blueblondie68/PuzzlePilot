@@ -1,7 +1,7 @@
 {
   "artist": "Altered Images",
   "proposedPack": 810,
-  "status": "HELD — 181 written candidates with reserved IDs, not connected",
+  "status": "HELD — written pack file prepared; 181 written questions, no live integration; outstanding research and picture limitations documented",
   "originalQuestions": [
     {
       "pack": 33,
@@ -2606,7 +2606,9 @@
         "Source: https://en.wikipedia.org/wiki/Altered_Images_discography",
         "Source: https://www.bestsellingalbums.org/artist/518",
         "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-happy-birthday-2cd-deluxe-gatefold-packaging/",
-        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-pinky-blue-2cd-deluxe-gatefold-packaging/"
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/altered-images-pinky-blue-2cd-deluxe-gatefold-packaging/",
+        "Source: https://www.bestsellingalbums.org/album/2098",
+        "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_album)"
       ],
       "dailyEligible": true,
       "id": "music_16679"
@@ -4975,12 +4977,30 @@
         "https://commons.wikimedia.org/wiki/File:Clare_Grogan.jpg"
       ],
       "directImageInspection": true,
-      "localDownload": "2009 image download failed",
+      "localDownload": "Local DNS resolution of upload.wikimedia.org failed; 2014 and 2026 original images opened in web viewer, confirmed URLs and CC0 licences. Local binaries and in-app rendering remain outstanding.",
       "notes": "Contextual artist-related questions; no face identification prompts. No new picture IDs reserved."
     },
     "certificationReview": {
       "date": "2026-11-30",
-      "status": "Secondary evidence for silver certifications retained; indexed BPI individual entries not found. No claim of direct BPI verification."
+      "sources": {
+        "music_16679": [
+          "https://www.bestsellingalbums.org/album/2098",
+          "https://www.bestsellingalbums.org/artist/518",
+          "https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_album)"
+        ],
+        "music_16711": [
+          "https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_song)"
+        ],
+        "music_16730": [
+          "https://en.wikipedia.org/wiki/I_Could_Be_Happy"
+        ]
+      },
+      "status": "Secondary sources confirm silver answers; BPI certified-awards iframe accessible but individual records not returned. Not primary verified."
+    },
+    "heldPackFile": {
+      "path": "quiz_pack810.js",
+      "commit": "04258f513d1c23d7cbf85a160ab7d3db4426bd00",
+      "count": 181
     }
   },
   "pictures": {
