@@ -5521,14 +5521,23 @@
         },
         "Hometime": {
           "status": "artist's official reissue announcement confirms gold",
-          "source": "https://www.alisonmoyetmusic.com/reissues/"
+          "source": "https://www.alisonmoyetmusic.com/reissues/",
+          "sources": [
+            "https://www.alisonmoyetmusic.com/reissues/",
+            "https://www.classicpopmag.com/features/alison-moyet-interview/"
+          ]
         },
         "Voice": {
-          "status": "record retailer reissue description and secondary BPI-linked database confirm gold",
+          "status": "Gold corroborated directly by label biography and Classic Pop interview; BPI record not retrieved.",
           "sources": [
-            "https://www.roughtrade.com/en-gb/product/alison-moyet/voice",
-            "https://www.bestsellingalbums.org/album/1991"
+            "https://metropolis-records.com/artist/alison-moyet",
+            "https://www.classicpopmag.com/features/alison-moyet-interview/",
+            "https://www.tsort.info/music/038zbq.htm"
           ]
+        },
+        "directBPI": {
+          "status": "Former official Brit Certified URL returned 404 on 2026-11-30; no individual BPI record retrieved.",
+          "source": "https://www.bpi.co.uk/brit-certified/"
         }
       },
       "mercury": {
@@ -5538,6 +5547,24 @@
           "https://www.theguardian.com/uk/2003/jul/22/artsfeatures.radiohead",
           "https://www.alisonmoyetmusic.com/alison-moyet-hosts-a-hometime-listening-party/"
         ]
+      },
+      "lesserAwards": {
+        "date": "2026-11-30",
+        "goldeneEuropa": {
+          "status": "1985 recipient supported by German recipient list citing archived ARD chronology, and contemporaneous broadcast programme reconstruction confirms performance of For You Only. Exact category and original award archive not directly confirmed; no question added.",
+          "sources": [
+            "https://de.wikipedia.org/wiki/Goldene_Europa",
+            "https://abbaontv.com/programmes/1985/39623"
+          ]
+        },
+        "classicPop": {
+          "status": "Secondary sources disagree or lack accessible original results; citation is to 2017 readers' awards, listed as 2018 in English Wikipedia. Do not assert result/year pending original.",
+          "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
+        },
+        "virginMedia": {
+          "status": "Secondary table cites archived 2005 Virgin.net page; original nomination list not retrieved.",
+          "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
+        }
       }
     }
   },
