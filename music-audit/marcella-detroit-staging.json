@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 146 written candidates including 8 verification holds; two public-domain lyrics and one licensed photo candidate; not connected",
+  "status": "HELD — 146 written candidates (eight specified holds resolved), two public-domain lyric questions and one licensed picture candidate; not connected",
   "questions": [
     {
       "category": "Music",
@@ -72,9 +72,10 @@
         "Artist: Marcella Detroit",
         "Marcy Levy",
         "Career history",
-        "Source: https://www.lanceastonmusicpublishing.com/bio"
+        "Source: https://www.lanceastonmusicpublishing.com/bio",
+        "Source: https://whereseric.com/eric-clapton-news/303-marcy-levy-wheres-eric-interview/"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
@@ -1393,7 +1394,7 @@
         "Collaborations",
         "Source: https://chihsuan.bandcamp.com/track/what-do-you-see"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
@@ -2066,14 +2067,15 @@
         "Marcy Levy",
         "1984",
         "Cover versions",
-        "Source: https://en.wikipedia.org/wiki/Marcella_(album)"
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/",
+        "Source: https://discog.fleetwoodmac.net/songs.php?perfid=9300&sid=4169"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which song appeared alongside I Believe on Marcella Detroit's original UK CD single?",
+      "question": "Which of these tracks features on Marcella Detroit's UK I Believe CD single LONCD347?",
       "answers": [
         "You Own the Moon",
         "Crucify Me",
@@ -2089,15 +2091,14 @@
         "Marcy Levy",
         "1994",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
         "Source: https://eil.com/shop/moreinfo.asp?catalogid=29151"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which track appears alongside I'm No Angel on its UK CD single?",
+      "question": "Which of these tracks features on Marcella Detroit's UK I'm No Angel CD single LONCD351?",
       "answers": [
         "Break the Chain",
         "Second Class Citizen",
@@ -2113,10 +2114,9 @@
         "Marcy Levy",
         "1994",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
-        "Source: https://en.wikipedia.org/wiki/I'm_No_Angel_(Marcella_Detroit_song)"
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=36845"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
@@ -2184,9 +2184,9 @@
         "Marcy Levy",
         "1996",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=117407"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
@@ -3118,21 +3118,21 @@
         "Marcy Levy",
         "1988",
         "Songwriting",
-        "Source: https://catalog.afi.com/Film/58827-MAC-AND-ME"
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/58827?cxt=filmography"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Marcella Detroit single was written as a tribute to her niece?",
+      "question": "Complete the title of Marcella Detroit's 2012 single: Madison's ___.",
       "answers": [
-        "Madison's Light",
-        "Good Girl Down",
-        "Flower",
-        "Alien 2 Me"
+        "Light",
+        "Dream",
+        "Song",
+        "Star"
       ],
-      "correctAnswer": "Madison's Light",
+      "correctAnswer": "Light",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -3140,10 +3140,10 @@
         "Artist: Marcella Detroit",
         "Marcy Levy",
         "2012",
-        "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography",
+        "Missing title word"
       ],
-      "dailyEligible": false
+      "dailyEligible": true
     },
     {
       "category": "Music",
@@ -3401,12 +3401,13 @@
     }
   ],
   "checks": {
-    "internal": "146 distinct normalized stems; four unique answers and correct answer included. 8 questions flagged on verification hold; no permanent IDs.",
+    "internal": "146 distinct normalized stems; 4 distinct answers with exactly one correct choice; all 8 specifically flagged claims resolved by verification or rewrite.",
     "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).; independently opened original label reissue listing, published personnel/track tables, specialist Clapton biography, Amazon Gold listing, festive track listing, Commons licence and BMI award records, contemporary BRIT report. Added nine catalogue/collaboration facts. Unresolved specific earlier claims flagged for verification hold.",
     "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
     "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks.",
-    "archive": "Executed all 804 pack modules in isolated Node VM from original master ZIP; 81,965 question records loaded, zero failed modules. Targeted search across all records for aliases, related group, key songs and carol titles found group/legacy overlap and no solo question or carol title hits; not an exhaustive semantic duplicate comparison. ZIP dated earlier than current branch."
+    "archive": "Re-executed 804 original ZIP quiz pack modules in isolated Node VM; 81,965 records, zero load failures. Search across serialized records for Marcella Detroit/Marcy Levy/Marcella Levy and both carol titles/phrases returned five group-related records only (Packs 86, 92, 159), no solo or carol matches. Snapshot only, not full current-bank semantic verification.",
+    "holdResolution": "Seven held questions confirmed directly in artist publisher, Bandcamp writer credit, session discography, physical CD catalogues and AFI soundtrack credits. Eighth rewritten as a title completion using the documented 2012 single; dedication not independently established."
   },
   "pictures": {
     "status": "CC BY 2.0 historical photo verified; candidate metadata staged only. Actual image file, asset preparation, album artwork permissions and game tests outstanding.",
@@ -3444,8 +3445,8 @@
         "creator": "Matt Gibbons",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "credit": "Matt Gibbons, CC BY 2.0, via Wikimedia Commons; no changes planned.",
-        "assetStatus": "Original JPEG URL and Commons licence verified and inspected; local asset and game schema integration pending. Display attribution after answer.",
+        "credit": "Matt Gibbons, 15 August 1975, via Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); unmodified original.",
+        "assetStatus": "Original image URL opened successfully, source description confirms tour and date, licence section and Flickr review confirm CC BY 2.0. URL staged; asset ingestion/gameplay remains pending.",
         "tags": [
           "Music",
           "Marcella Detroit",
@@ -3459,42 +3460,8 @@
     ]
   },
   "outstanding": [
-    "Resolve flagged verification holds and further late catalogue coverage if supported by reliable evidence.",
-    "Current bank and all staged packs complete exact/fact-level duplicate and permanent ID checks; 81,965-record ZIP targeted scan completed.",
-    "Actual photo preparation, album artwork rights/masking and game testing; integration after Neon available."
+    "Before integration: current-bank and all staged packs duplicate and permanent ID verification; source review of other earlier claims not individually reverified.",
+    "Prepare actual photo asset in game schema and test; album art rights and masking still pending; no live integration until Neon available."
   ],
-  "verificationHold": [
-    {
-      "question": "Which singer toured with Marcella Detroit before she joined Eric Clapton's band, after her time with Bob Seger?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which musician co-wrote What Do You See with Marcella Detroit in 2026?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which singer covered Love Side from Marcy Levy's debut album under the title Hit Me on the Loveside?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which song appeared alongside I Believe on Marcella Detroit's original UK CD single?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which track appears alongside I'm No Angel on its UK CD single?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which song appears on the UK two-track CD single of I Hate You Now...?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Who co-wrote You Knew What You Were Doing (Every Inch of the Way) with Marcy Levy?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    },
-    {
-      "question": "Which Marcella Detroit single was written as a tribute to her niece?",
-      "reason": "Specific claim not independently resolved in this pass; verify before release."
-    }
-  ]
+  "verificationHold": []
 }
