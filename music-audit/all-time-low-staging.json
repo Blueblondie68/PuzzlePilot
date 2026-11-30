@@ -1,7 +1,7 @@
 {
   "artist": "All Time Low",
   "proposedPack": null,
-  "status": "HELD — 110 written drafts; no IDs or live connection",
+  "status": "HELD — 124 written drafts; no IDs or live connection",
   "originalPacks": [
     109
   ],
@@ -2326,6 +2326,300 @@
         "Source: https://alltimelowstore.com/products/dont-panic-its-longer-now-cd"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Rihanna hit did All Time Low cover for the Punk Goes Crunk compilation?",
+      "answers": [
+        "Disturbia",
+        "Don't Stop the Music",
+        "Umbrella",
+        "SOS"
+      ],
+      "correctAnswer": "Umbrella",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Covers",
+        "Source: https://secondhandsongs.com/artist/31136/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Lady Gaga hit did All Time Low perform for Radio 1's Live Lounge?",
+      "answers": [
+        "Paparazzi",
+        "Alejandro",
+        "Poker Face",
+        "Bad Romance"
+      ],
+      "correctAnswer": "Alejandro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Covers",
+        "Source: https://secondhandsongs.com/artist/31136/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Cyndi Lauper hit did All Time Low cover for Love Is Hopeless 2013?",
+      "answers": [
+        "True Colors",
+        "Time After Time",
+        "Girls Just Want to Have Fun",
+        "She Bop"
+      ],
+      "correctAnswer": "True Colors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Covers",
+        "Source: https://secondhandsongs.com/artist/31136/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Green Day song did All Time Low cover for Green Day: The Early Years?",
+      "answers": [
+        "Basket Case",
+        "When I Come Around",
+        "Welcome to Paradise",
+        "Longview"
+      ],
+      "correctAnswer": "Longview",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Covers",
+        "Source: https://en.wikipedia.org/wiki/All_Time_Low_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Christmas compilation featured All Time Low's Fool's Holiday?",
+      "answers": [
+        "Punk Goes Acoustic",
+        "Punk Goes Crunk",
+        "Punk Goes Christmas",
+        "Punk Goes Pop"
+      ],
+      "correctAnswer": "Punk Goes Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "christmas",
+        "Source: https://en.wikipedia.org/wiki/All_Time_Low_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low track ranked first in Official Charts' 2020 list of their biggest UK songs?",
+      "answers": [
+        "Lost in Stereo",
+        "Dear Maria, Count Me In",
+        "Weightless",
+        "Kids in the Dark"
+      ],
+      "correctAnswer": "Dear Maria, Count Me In",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-time-lows-top-10-biggest-songs-on-the-official-chart__29954/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What US Billboard 200 peak did Future Hearts achieve?",
+      "answers": [
+        "2",
+        "1",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What US Billboard 200 peak did Don't Panic achieve?",
+      "answers": [
+        "2",
+        "4",
+        "20",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album debuted at number one on the US Top Rock Albums chart in 2020?",
+      "answers": [
+        "Last Young Renegade",
+        "Tell Me I'm Alive",
+        "Wake Up, Sunshine",
+        "Future Hearts"
+      ],
+      "correctAnswer": "Wake Up, Sunshine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album did All Time Low announce a 20th anniversary concert series for in September 2026?",
+      "answers": [
+        "The Party Scene",
+        "So Wrong, It's Right",
+        "Nothing Personal",
+        "Dirty Work"
+      ],
+      "correctAnswer": "So Wrong, It's Right",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which New York venue was announced in September 2026 for the band's 2027 anniversary concerts?",
+      "answers": [
+        "Radio City Music Hall",
+        "Madison Square Garden",
+        "Beacon Theatre",
+        "Carnegie Hall"
+      ],
+      "correctAnswer": "Radio City Music Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Tours",
+        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which unreleased song was included alongside Caroline as a bonus track on Straight to DVD II?",
+      "answers": [
+        "Missing You",
+        "Runaways",
+        "Satellite",
+        "Take Cover"
+      ],
+      "correctAnswer": "Take Cover",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "B-sides",
+        "Source: https://www.kerrang.com/all-time-low-announce-straight-to-dvd-ii-past-present-and-future-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which song appeared as a UK bonus track on Nothing Personal?",
+      "answers": [
+        "Stella",
+        "Noel",
+        "Poison",
+        "Guts"
+      ],
+      "correctAnswer": "Poison",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "B-sides",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-songs-from-a-to-z/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which 2018 All Time Low single reached number three on the UK Vinyl Singles Chart?",
+      "answers": [
+        "Monsters",
+        "Birthday",
+        "Dirty Laundry",
+        "Good Times"
+      ],
+      "correctAnswer": "Birthday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "birthday",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2393,6 +2687,21 @@
         "https://www.officialcharts.com/albums/all-time-low-straight-to-dvd-2-past-present-future/",
         "https://www.nme.com/news/music/all-time-low-announce-new-album-everyones-talking-with-details-of-2026-uk-and-european-arena-tour-3878254",
         "https://www.theo2.co.uk/events/detail/all-time-low-2026"
+      ]
+    },
+    "consolidation": {
+      "date": "2026-11-30",
+      "added": 14,
+      "notes": "Official Charts main album peaks rechecked directly. September 2026 Pollstar report confirms 2027 shows announced, not completed. Original cover recordings cross-checked against SecondHandSongs and discography. Bank-wide verification and earlier draft source-by-source checks still pending.",
+      "sources": [
+        "https://secondhandsongs.com/artist/31136/all",
+        "https://en.wikipedia.org/wiki/All_Time_Low_discography",
+        "https://www.officialcharts.com/chart-news/all-time-lows-top-10-biggest-songs-on-the-official-chart__29954/",
+        "https://www.chartvault.fm/artist/6437/all-time-low",
+        "https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/",
+        "https://www.kerrang.com/all-time-low-announce-straight-to-dvd-ii-past-present-and-future-hearts",
+        "https://www.classicrockhistory.com/complete-list-of-all-time-low-songs-from-a-to-z/",
+        "https://www.officialcharts.com/artist/6201/all-time-low/"
       ]
     }
   },
