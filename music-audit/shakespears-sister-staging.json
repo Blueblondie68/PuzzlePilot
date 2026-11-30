@@ -630,7 +630,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography"
+        "Source: https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography",
+        "Source: https://www.brits.co.uk/history/the-brits-1993/"
       ],
       "dailyEligible": true
     },
@@ -653,7 +654,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://maddogpublicity.com.au/artists-assets/2022/7/31/shakespears-sister-hormonally-yours-30th-anniversary-editions-sequinned-catsuit-white-vinyl-sequinned-catsuit-cddvd-30-year-7-cd-boxset-cd-dvd-deluxe-splattered-vinyl-white-vinyl"
       ],
       "dailyEligible": true
     },
@@ -1991,9 +1993,9 @@
         "British Album of the Year",
         "British Video of the Year",
         "British Single of the Year",
-        "British Breakthrough Act"
+        "Best British Newcomer"
       ],
-      "correctAnswer": "British Breakthrough Act",
+      "correctAnswer": "Best British Newcomer",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -2003,7 +2005,8 @@
         "Pop rock",
         "1990",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://www.brits.co.uk/history/the-brits-1990/"
       ],
       "dailyEligible": true
     },
@@ -3237,7 +3240,8 @@
         "British music",
         "1992",
         "Album history",
-        "Source: https://www.allmusic.com/album/release/hormonally-yours-mr0001066406"
+        "Source: https://www.allmusic.com/album/release/hormonally-yours-mr0001066406",
+        "Source: https://londonrecords.co.uk/artists/shakespears-sister/"
       ],
       "dailyEligible": true
     }
@@ -3339,10 +3343,15 @@
       "date": "2026-11-30",
       "added": 6,
       "verification": "Official Charts year-end sales list, London Records Bandcamp DVD listing and contemporary review, Metal Archives deluxe Thornography listing, SuperDeluxeEdition anniversary coverage and AllMusic album review support the six additions. Executed all 804 archived quiz pack modules using Node, yielding 81,965 records with no failures; exact normalized comparison of the six final stems returned zero matches; reviewed five archive records matching Shakespears Sister, Hormonally Yours or Thornography. Brighton concert city is already covered in the context of the tour finale; new question tests the source of the anniversary DVD footage. Internal structural validation of all 137 passed. Current master/held cross-branch comparison and full original award/source verification outstanding."
+    },
+    "directAwardReview": {
+      "date": "2026-11-30",
+      "verified": "Official Charts artist page confirms all nine main singles entries and five main albums entries including 2022 reissue. Official Charts flashback confirms eight UK and six Irish number-one weeks and US peak four. Official BRIT archive confirms 1993 video win and historical 1990 category label Best British Newcomer (the retrieved official pages list winners, not full nominees). London Records confirms formation, pregnancies during recording, split, two solo albums and reunion EP. Anniversary publicity confirms precise Ivor winning category. Secondary award lists report RSH Gold and Smash Hits nominations, but independent original records not located; flag these for review. No new questions; no fresh archive duplicate comparison in this pass. All 137 staged questions passed structural validation."
     }
   },
   "outstanding": [
-    "Pictures and actual asset upload/permissions; missing lyrics only where permitted; deployment-time current-head and fact-level checks. Some obscure release variants and minor recording credits not independently established."
+    "Independent original records for RSH Gold, Smash Hits and other historical nominations; older catalogue variants and minor credits; full cross-branch fact-level screening.",
+    "Pictures and rights; no copyright-cleared missing lyrics identified; 18 supplementary questions require IDs, and 1990 BRIT category answer must be synchronised to numbered pack before deployment. Live bank untouched."
   ],
   "reservedIDs": [
     "music_15941",
