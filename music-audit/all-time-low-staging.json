@@ -1,7 +1,7 @@
 {
   "artist": "All Time Low",
   "proposedPack": null,
-  "status": "HELD — 73 written draft questions; no allocated IDs or live connection",
+  "status": "HELD — 96 written draft questions; no IDs or live connection",
   "originalPacks": [
     109
   ],
@@ -692,7 +692,7 @@
     {
       "category": "Music",
       "topic": "All Time Low",
-      "question": "Which album marked All Time Low's first release as an independent act on their own label?",
+      "question": "Which All Time Low original studio album was released on their own Basement Noise imprint in 2025?",
       "answers": [
         "Everyone's Talking!",
         "Wake Up, Sunshine",
@@ -706,7 +706,7 @@
         "All Time Low",
         "Artist: All Time Low",
         "Albums",
-        "Source: https://www.officialcharts.com/chart-news/all-time-low-everyones-talking-interview/"
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
       ],
       "dailyEligible": true
     },
@@ -1549,6 +1549,489 @@
         "Source: https://discover.ticketmaster.co.uk/news/all-time-low-announce-major-uk-arena-dates-for-2026-65957/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low song won Best Track at the 2016 Kerrang! Awards?",
+      "answers": [
+        "Kids in the Dark",
+        "Dirty Laundry",
+        "Weightless",
+        "Missing You"
+      ],
+      "correctAnswer": "Missing You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which category did All Time Low win at the 2015 Kerrang! Awards as an international act?",
+      "answers": [
+        "Best Album",
+        "Best Single",
+        "Best International Band",
+        "Best Live Band"
+      ],
+      "correctAnswer": "Best International Band",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which British band shared All Time Low's Best Event award at the 2015 Kerrang! Awards?",
+      "answers": [
+        "Neck Deep",
+        "You Me at Six",
+        "Bring Me the Horizon",
+        "Enter Shikari"
+      ],
+      "correctAnswer": "You Me at Six",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low musician won Best Bassist at the 2015 Alternative Press Music Awards?",
+      "answers": [
+        "Zack Merrick",
+        "Rian Dawson",
+        "Jack Barakat",
+        "Alex Gaskarth"
+      ],
+      "correctAnswer": "Zack Merrick",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low musician won Best Drummer at the 2015 Alternative Press Music Awards?",
+      "answers": [
+        "Zack Merrick",
+        "Jack Barakat",
+        "Alex Gaskarth",
+        "Rian Dawson"
+      ],
+      "correctAnswer": "Rian Dawson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What nickname was given to All Time Low's fans in the Most Dedicated Fans category at the 2015 Alternative Press Music Awards?",
+      "answers": [
+        "Overcast Kids",
+        "Skeleton Clique",
+        "Hustlers",
+        "Parafamily"
+      ],
+      "correctAnswer": "Hustlers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Fanbase",
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low video was nominated for Best Music Video at the 2016 Alternative Press Music Awards?",
+      "answers": [
+        "Weightless",
+        "Something's Gotta Give",
+        "Missing You",
+        "Kids in the Dark"
+      ],
+      "correctAnswer": "Something's Gotta Give",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Twenty One Pilots album won Album of the Year at the 2016 Alternative Press Music Awards ahead of Future Hearts?",
+      "answers": [
+        "Blurryface",
+        "Vessel",
+        "Trench",
+        "Scaled and Icy"
+      ],
+      "correctAnswer": "Blurryface",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low collaboration won the alternative song award at the 2022 iHeartRadio Music Awards?",
+      "answers": [
+        "Favorite Place",
+        "New Religion",
+        "Hate This Song",
+        "Monsters"
+      ],
+      "correctAnswer": "Monsters",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Awards",
+        "Source: https://news.iheart.com/featured/iheartradio-music-awards/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which 2024 All Time Low project revisited early hits as new recordings?",
+      "answers": [
+        "Don't Panic",
+        "The Party Scene",
+        "The Forever Sessions, Vol. 1",
+        "Straight to DVD II"
+      ],
+      "correctAnswer": "The Forever Sessions, Vol. 1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Re-recordings",
+        "Source: https://music.apple.com/us/album/the-forever-sessions-vol-1-rerecorded/1811919731"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which anniversary did All Time Low commemorate with their 2024 Forever Sessions project?",
+      "answers": [
+        "30th anniversary",
+        "20th anniversary",
+        "10th anniversary",
+        "25th anniversary"
+      ],
+      "correctAnswer": "20th anniversary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "History",
+        "Source: https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What suffix was added to the title of the re-recorded Dear Maria, Count Me In?",
+      "answers": [
+        "ATL's Version",
+        "The Final Cut",
+        "Live Forever",
+        "Acoustic Mix"
+      ],
+      "correctAnswer": "ATL's Version",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Re-recordings",
+        "Source: https://music.apple.com/us/album/the-forever-sessions-vol-1-rerecorded/1811919731"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which rock band collaborated with All Time Low on Hate This Song in 2024?",
+      "answers": [
+        "A Day to Remember",
+        "Beartooth",
+        "Pierce the Veil",
+        "I Prevail"
+      ],
+      "correctAnswer": "I Prevail",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/hate-this-song-single/1765611962"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low song was released online after the band's departure from Interscope in 2012?",
+      "answers": [
+        "Weightless",
+        "Lost in Stereo",
+        "The Reckless and the Brave",
+        "Dirty Laundry"
+      ],
+      "correctAnswer": "The Reckless and the Brave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which producer worked with All Time Low on both Dirty Work and Future Hearts?",
+      "answers": [
+        "Bob Rock",
+        "John Feldmann",
+        "Rick Rubin",
+        "Butch Vig"
+      ],
+      "correctAnswer": "John Feldmann",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Production",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which record label first released an All Time Low studio album with Last Young Renegade?",
+      "answers": [
+        "Fueled by Ramen",
+        "Emerald Moon",
+        "Interscope",
+        "Basement Noise"
+      ],
+      "correctAnswer": "Fueled by Ramen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Production",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album contains the singles Nice2KnoU and Life of the Party?",
+      "answers": [
+        "Don't Panic",
+        "Future Hearts",
+        "Dirty Work",
+        "Last Young Renegade"
+      ],
+      "correctAnswer": "Last Young Renegade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album reached number four on the US Billboard 200 in 2009?",
+      "answers": [
+        "Dirty Work",
+        "Don't Panic",
+        "Nothing Personal",
+        "So Wrong, It's Right"
+      ],
+      "correctAnswer": "Nothing Personal",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album is listed as platinum in ChartVault's US album certification archive?",
+      "answers": [
+        "Everyone's Talking!",
+        "So Wrong, It's Right",
+        "Last Young Renegade",
+        "Wake Up, Sunshine"
+      ],
+      "correctAnswer": "So Wrong, It's Right",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Certifications",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What US Billboard 200 peak did Last Young Renegade reach?",
+      "answers": [
+        "9",
+        "1",
+        "31",
+        "62"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low release from 2010 documents an acoustic television performance?",
+      "answers": [
+        "The Forever Sessions",
+        "Future Hearts",
+        "The Party Scene",
+        "MTV Unplugged"
+      ],
+      "correctAnswer": "MTV Unplugged",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Live releases",
+        "Source: https://www.chartvault.fm/artist/6437/all-time-low"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which introductory track opens Everyone's Talking!?",
+      "answers": [
+        "The Weather",
+        "Suckerpunch",
+        "[cold open]",
+        "Sugar"
+      ],
+      "correctAnswer": "[cold open]",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What record-label partnership is credited on Everyone's Talking!?",
+      "answers": [
+        "Emerald Moon and Island",
+        "Basement Noise and Photo Finish",
+        "Hopeless and Epitaph",
+        "Interscope and Capitol"
+      ],
+      "correctAnswer": "Basement Noise and Photo Finish",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Production",
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1582,6 +2065,26 @@
         "https://www.allmusic.com/album/dirty-work-mw0002125955"
       ],
       "internal": "All 73 prompts unique after normalisation; all new items have four distinct options. Prior draft factual verification and bank-wide checks remain pending."
+    },
+    "awardsAndRecent": {
+      "date": "2026-11-30",
+      "added": 23,
+      "corrected": "2025 independent studio album wording corrected to account for 2024 Forever Sessions re-recordings.",
+      "sources": [
+        "https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/",
+        "https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
+        "https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
+        "https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/",
+        "https://news.iheart.com/featured/iheartradio-music-awards/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/",
+        "https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour",
+        "https://music.apple.com/us/album/the-forever-sessions-vol-1-rerecorded/1811919731",
+        "https://music.apple.com/us/album/hate-this-song-single/1765611962",
+        "https://www.allmusic.com/artist/all-time-low-mn0000736318/discography",
+        "https://www.chartvault.fm/artist/6437/all-time-low",
+        "https://www.officialcharts.com/artist/6201/all-time-low/",
+        "https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "internal": "Unique normalised prompts, four distinct answers, correct choice present. Bank-wide checks pending; US certification is secondary archive, not direct RIAA."
     }
   },
   "outstanding": [
