@@ -1,5 +1,5 @@
 // Pack 810 — Altered Images written audit; HELD, not connected to live bank.
-// Image assets, direct certification confirmation and outstanding review tracked in music-audit/altered-images-staging.json.
+// Image assets and direct certification confirmation tracked in music-audit/altered-images-staging.json.
 const questions = [
   {
     "category": "Music",
@@ -4079,6 +4079,121 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16746"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which founding guitarist remained in Altered Images through all three of their original 1980s studio albums?",
+    "answers": [
+      "Tony McDaid",
+      "Jim McKinven",
+      "Gerard McInulty",
+      "Stephen Lironi"
+    ],
+    "correctAnswer": "Tony McDaid",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Personnel",
+      "Source: https://www.allmusic.com/artist/altered-images-mn0000178645",
+      "Source: https://jazzrocksoul.com/artists/altered-images/",
+      "Source: https://en.wikipedia.org/wiki/Happy_Birthday_(Altered_Images_album)",
+      "Source: https://en.wikipedia.org/wiki/Bite_(Altered_Images_album)"
+    ],
+    "dailyEligible": true,
+    "id": "music_16747"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Who was credited as assistant engineer on the original Pinky Blue album?",
+    "answers": [
+      "Ted Sharp",
+      "Dave Allen",
+      "Robin Black",
+      "Bryan Evans"
+    ],
+    "correctAnswer": "Dave Allen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Production",
+      "Source: https://www.chartsurfer.de/artist/altered-images/pinky-blue-album_fhhhve.html",
+      "Source: https://en.wikipedia.org/wiki/Pinky_Blue"
+    ],
+    "dailyEligible": true,
+    "id": "music_16748"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Who took the cover photograph for the original Pinky Blue album?",
+    "answers": [
+      "Neil Kirk",
+      "Simon Fowler",
+      "Eric Watson",
+      "David Scheinmann"
+    ],
+    "correctAnswer": "Eric Watson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Artwork",
+      "Source: https://www.chartsurfer.de/artist/altered-images/pinky-blue-album_fhhhve.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_16749"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Who is credited specifically for the black-and-white photography on Pinky Blue?",
+    "answers": [
+      "Terry Lott",
+      "Eric Watson",
+      "Chris Webster",
+      "Peter Anderson"
+    ],
+    "correctAnswer": "Peter Anderson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Artwork",
+      "Source: https://www.chartsurfer.de/artist/altered-images/pinky-blue-album_fhhhve.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_16750"
+  },
+  {
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which Altered Images guitarist is also credited with keyboards on the original Pinky Blue album?",
+    "answers": [
+      "Jim McKinven",
+      "Tony McDaid",
+      "Gerard McInulty",
+      "Johnny McElhone"
+    ],
+    "correctAnswer": "Jim McKinven",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Altered Images",
+      "Artist: Altered Images",
+      "Personnel",
+      "Source: https://www.chartsurfer.de/artist/altered-images/pinky-blue-album_fhhhve.html",
+      "Source: https://en.wikipedia.org/wiki/Pinky_Blue"
+    ],
+    "dailyEligible": true,
+    "id": "music_16751"
   }
 ];
 const ids = new Set(), texts = new Set();
