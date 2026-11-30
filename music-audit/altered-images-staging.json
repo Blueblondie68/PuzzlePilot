@@ -5587,7 +5587,34 @@
         839
       ],
       "heldExactMatches": 0,
-      "scope": "Nine additional questions checked against archive and all eleven held JS packs. Newer master and other staged files still need exact comparisons."
+      "scope": "Nine additional questions checked against archive and all eleven held JS packs. Newer master and other staged files still need exact comparisons.",
+      "additionalChecks": [
+        {
+          "path": "quiz_pack823.js",
+          "count": 187,
+          "matches": []
+        },
+        {
+          "path": "quiz_pack825.js",
+          "count": 100,
+          "matches": []
+        },
+        {
+          "path": "quiz_pack827.js",
+          "count": 169,
+          "matches": []
+        },
+        {
+          "path": "quiz_pack829.js",
+          "count": 159,
+          "matches": []
+        },
+        {
+          "path": "quiz_pack831.js",
+          "count": 121,
+          "matches": []
+        }
+      ]
     }
   },
   "pictures": {
