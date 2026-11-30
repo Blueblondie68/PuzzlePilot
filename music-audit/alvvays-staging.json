@@ -1,7 +1,7 @@
 {
   "artist": "Alvvays",
   "proposedPack": 830,
-  "status": "HELD — 33 written drafts; no IDs or live connection",
+  "status": "HELD — 52 written drafts; no IDs or live connection",
   "originalPacks": [
     131
   ],
@@ -710,6 +710,405 @@
         "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays single received Canadian gold certification in November 2020?",
+      "answers": [
+        "Dreams Tonite",
+        "Adult Diversion",
+        "In Undertow",
+        "Archie, Marry Me"
+      ],
+      "correctAnswer": "Archie, Marry Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=+Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays single received Canadian gold certification in August 2022?",
+      "answers": [
+        "Party Police",
+        "Next of Kin",
+        "Dreams Tonite",
+        "Pharmacist"
+      ],
+      "correctAnswer": "Dreams Tonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=+Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which certification did Archie, Marry Me receive in the US in 2024?",
+      "answers": [
+        "Double platinum",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Certifications",
+        "Source: https://ca.billboard.com/music/music-news/alvvays-archie-marry-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays song was a finalist for the 2018 SOCAN Songwriting Prize?",
+      "answers": [
+        "Dreams Tonite",
+        "Not My Baby",
+        "Your Type",
+        "In Undertow"
+      ],
+      "correctAnswer": "Dreams Tonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://www.socan.com/women-dominate-2018-socan-songwriting-prize-finalists/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "In which Juno Award category were Alvvays nominated as newcomers in 2015?",
+      "answers": [
+        "Single of the Year",
+        "Album of the Year",
+        "Songwriter of the Year",
+        "Breakthrough Group of the Year"
+      ],
+      "correctAnswer": "Breakthrough Group of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/?search_category_val=&search_wins_val=no&search_year_val1=1970&search_year_val2=2021&submit=submit&tag_search_val=Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "For which Juno Award were Alvvays nominated alongside their alternative album nomination in 2018?",
+      "answers": [
+        "Fan Choice Award",
+        "Video of the Year",
+        "Group of the Year",
+        "Single of the Year"
+      ],
+      "correctAnswer": "Group of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/?search_category_val=&search_wins_val=no&search_year_val1=1970&search_year_val2=2021&submit=submit&tag_search_val=Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which three recordings appeared on the 2018 Alvvays North American tour seven-inch?",
+      "answers": [
+        "Hey, Your Type and Already Gone",
+        "Pecking Order, Echolalia and Supine Equine",
+        "Dives, Party Police and Red Planet",
+        "Pharmacist, Pressed and Velveteen"
+      ],
+      "correctAnswer": "Pecking Order, Echolalia and Supine Equine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Rarities",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-n-a-tour-7"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "During the sessions for which Alvvays album were Pecking Order and Supine Equine recorded?",
+      "answers": [
+        "Antisocialites",
+        "Blue Rev",
+        "Alvvays",
+        "She"
+      ],
+      "correctAnswer": "Antisocialites",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Rarities",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-n-a-tour-7"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Teenage Fanclub member contributed to Antisocialites?",
+      "answers": [
+        "Gerard Love",
+        "Raymond McGinley",
+        "Francis Macdonald",
+        "Norman Blake"
+      ],
+      "correctAnswer": "Norman Blake",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Collaborations",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song supplied the name of Alvvays' second album Antisocialites?",
+      "answers": [
+        "Hey",
+        "Already Gone",
+        "Dreams Tonite",
+        "Your Type"
+      ],
+      "correctAnswer": "Dreams Tonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songwriting",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Television Personalities song inspired Alvvays' Plimsoll Punks?",
+      "answers": [
+        "The Painted Word",
+        "Part-Time Punks",
+        "I Know Where Syd Barrett Lives",
+        "A Picture of Dorian Gray"
+      ],
+      "correctAnswer": "Part-Time Punks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songwriting",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which band inspired Lollipop (Ode to Jim) after Molly Rankin sang with them?",
+      "answers": [
+        "The Jesus and Mary Chain",
+        "The Cure",
+        "The Smiths",
+        "Cocteau Twins"
+      ],
+      "correctAnswer": "The Jesus and Mary Chain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songwriting",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Jesus and Mary Chain song did Molly Rankin perform with the band?",
+      "answers": [
+        "April Skies",
+        "Happy When It Rains",
+        "Some Candy Talking",
+        "Just Like Honey"
+      ],
+      "correctAnswer": "Just Like Honey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Collaborations",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Belinda Carlisle hit inspired Alvvays' Belinda Says?",
+      "answers": [
+        "Leave a Light On",
+        "Summer Rain",
+        "Heaven Is a Place on Earth",
+        "Circle in the Sand"
+      ],
+      "correctAnswer": "Heaven Is a Place on Earth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songwriting",
+        "Source: https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which band's singer and guitarist is commemorated in the Alvvays song Tom Verlaine?",
+      "answers": [
+        "Blondie",
+        "Television",
+        "Talking Heads",
+        "Ramones"
+      ],
+      "correctAnswer": "Television",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Songs",
+        "Source: https://exclaim.ca/music/article/alvvays_blue_rev_molly_rankin_interview"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which two major festivals did Alvvays play in 2015 and 2016 respectively?",
+      "answers": [
+        "Glastonbury and Coachella",
+        "Reading and Woodstock",
+        "Download and Bonnaroo",
+        "Isle of Wight and Lollapalooza"
+      ],
+      "correctAnswer": "Glastonbury and Coachella",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Touring",
+        "Source: https://pitchfork.com/reviews/albums/alvvays-antisocialites/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Death Cab for Cutie singer performed a cover of Alvvays' Archie, Marry Me?",
+      "answers": [
+        "Chris Walla",
+        "Matt Berninger",
+        "James Mercer",
+        "Ben Gibbard"
+      ],
+      "correctAnswer": "Ben Gibbard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Covers",
+        "Source: https://www.drownedinsound.org/archive-having-no-expectations-has-served-us-rather-well-dis-meets-alvvays-4149357/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who was Alvvays' original drummer?",
+      "answers": [
+        "Brian Murphy",
+        "Alec O'Hanley",
+        "Phil MacIsaac",
+        "Sheridan Riley"
+      ],
+      "correctAnswer": "Phil MacIsaac",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who was Alvvays' original bassist?",
+      "answers": [
+        "Alec O'Hanley",
+        "Brian Murphy",
+        "Abbey Blackwell",
+        "Phil MacIsaac"
+      ],
+      "correctAnswer": "Brian Murphy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Alvvays"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -732,7 +1131,25 @@
       "new": "https://www.polyvinylrecords.com/products/alvvays-blue-rev?goal=0_1236e41aa2-f82eec21bd-80100073",
       "father": "https://www.sfgate.com/local/article/alvvays-san-francisco-outside-lands-molly-rankin-18293740.php"
     },
-    "internal": "Unique normalised prompts and four distinct options. Existing ten performer questions retained. Grammy and Polaris official sources inspected; Juno wins supported by secondary source pending direct official result check."
+    "internal": "Unique normalised prompts and four distinct options. Existing ten performer questions retained. Grammy and Polaris official sources inspected; Juno wins supported by secondary source pending direct official result check.",
+    "awardsRaritiesPass": {
+      "date": "2026-11-30",
+      "added": 19,
+      "notes": "Direct Music Canada awards and SOCAN shortlist inspected. Official Juno nominee archive confirms 2015/2018 categories; winners-only filter unavailable and 2023 victory needs direct corroboration. US gold supported by contemporary Billboard and label announcement, direct RIAA still pending. Official Polyvinyl tour record and Antisocialites notes inspected. Full duplicate checks pending.",
+      "sources": [
+        "https://musiccanada.com/gold-platinum/?_gp_search=+Alvvays",
+        "https://ca.billboard.com/music/music-news/alvvays-archie-marry-me",
+        "https://www.socan.com/women-dominate-2018-socan-songwriting-prize-finalists/",
+        "https://junoawards.ca/awards/past-winners-nominees/?search_category_val=&search_wins_val=no&search_year_val1=1970&search_year_val2=2021&submit=submit&tag_search_val=Alvvays",
+        "https://www.polyvinylrecords.com/products/alvvays-n-a-tour-7",
+        "https://www.polyvinylrecords.com/products/alvvays-antisocialites?variant=50818988998963",
+        "https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693",
+        "https://exclaim.ca/music/article/alvvays_blue_rev_molly_rankin_interview",
+        "https://pitchfork.com/reviews/albums/alvvays-antisocialites/",
+        "https://www.drownedinsound.org/archive-having-no-expectations-has-served-us-rather-well-dis-meets-alvvays-4149357/",
+        "https://en.wikipedia.org/wiki/Alvvays"
+      ]
+    }
   },
   "outstanding": [
     "Further track, singles, B-sides, solo and personnel history; international chart and certification checks; direct Juno verification, lesser awards.",
