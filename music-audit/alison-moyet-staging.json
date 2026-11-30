@@ -5266,7 +5266,7 @@
         "https://en.wikipedia.org/wiki/Brit_Award_for_British_Female_Solo_Artist",
         "https://metropolis-records.com/artist/alison-moyet"
       ],
-      "notes": "Eleven omitted main UK chart peaks and Key vinyl chart peak directly checked in Official Charts. BRIT 1984/1986 nominee lists supported by secondary award tables; certification statements supported by secondary discography and label biography, not direct BPI records. New IDs provisional, exact external duplicate check outstanding. Classic Pop, Goldene Europa, Virgin Media awards still lack reliable primary category confirmation.",
+      "notes": "Eleven omitted main UK chart peaks and Key vinyl chart peak directly checked in Official Charts. BRIT 1984/1986 nominee lists supported by secondary award tables; certification statements supported by secondary discography and label biography, not direct BPI records. New IDs provisional, exact external duplicate check outstanding. Classic Pop, Goldene Europa, Virgin Media awards still lack reliable primary category confirmation. Final two staging files checked against all 217 stems and reserved IDs; no collisions. Direct BPI records still not retrieved.",
       "duplicateChecks": {
         "archive": {
           "count": 81965,
@@ -5488,7 +5488,55 @@
             "count": 56,
             "matches": [],
             "reserved": []
+          },
+          {
+            "path": "music-audit/tourists-staging.json",
+            "count": 86,
+            "matches": [],
+            "reserved": []
+          },
+          {
+            "path": "music-audit/weather-girls-staging.json",
+            "count": 121,
+            "matches": [],
+            "reserved": []
           }
+        ]
+      }
+    },
+    "followUpVerification": {
+      "date": "2026-11-30",
+      "heldPackMatchesStaging": true,
+      "certifications": {
+        "Alf": {
+          "status": "secondary corroboration, BPI not directly retrieved",
+          "source": "https://www.tsort.info/music/038zbq.htm"
+        },
+        "Hoodoo": {
+          "status": "secondary corroboration, BPI not directly retrieved",
+          "sources": [
+            "https://www.bestsellingalbums.org/album/1986",
+            "https://www.chart2000.com/music/038zbq.htm"
+          ]
+        },
+        "Hometime": {
+          "status": "artist's official reissue announcement confirms gold",
+          "source": "https://www.alisonmoyetmusic.com/reissues/"
+        },
+        "Voice": {
+          "status": "record retailer reissue description and secondary BPI-linked database confirm gold",
+          "sources": [
+            "https://www.roughtrade.com/en-gb/product/alison-moyet/voice",
+            "https://www.bestsellingalbums.org/album/1991"
+          ]
+        }
+      },
+      "mercury": {
+        "status": "No finalist nomination question authorised. Hometime absent from contemporary published full 2002 and 2003 shortlists despite artist site claim. Submission or longlisting not established.",
+        "sources": [
+          "https://www.theguardian.com/uk/2002/jul/31/arts.mercuryprize2002",
+          "https://www.theguardian.com/uk/2003/jul/22/artsfeatures.radiohead",
+          "https://www.alisonmoyetmusic.com/alison-moyet-hosts-a-hometime-listening-party/"
         ]
       }
     }
@@ -5498,7 +5546,7 @@
     "Picture file transfer, app rendering, artwork permission and masking; contextual drafts held separately.",
     "Revalidate IDs and any new or revised stems against the bank and both branches before integration.",
     "Do not connect to live bank until authorised.",
-    "Seventeen additional chart/award/certification questions and provisional IDs need external duplicate checks; direct BPI confirmation and lesser awards still open."
+    "All 23 listed staging comparisons now recorded for the final 17 additions. Direct BPI records and lesser awards remain unconfirmed; picture assets and final integration remain held."
   ],
   "lyrics": {
     "added": 4,
