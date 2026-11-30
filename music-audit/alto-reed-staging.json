@@ -1,7 +1,7 @@
 {
   "artist": "Alto Reed",
   "proposedPack": 826,
-  "status": "HELD — 24 written drafts; no IDs or live connection",
+  "status": "HELD — 34 written drafts; no IDs or live connection",
   "originalPacks": [
     152
   ],
@@ -512,6 +512,216 @@
         "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "For which Bob Seger release does the Recording Academy list Alto Reed's two 1981 Grammy nominations?",
+      "answers": [
+        "Against the Wind",
+        "Night Moves",
+        "Stranger in Town",
+        "The Distance"
+      ],
+      "correctAnswer": "Against the Wind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alto-reed/5454/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "In which Grammy category did Alto Reed share a 1981 win for Against the Wind?",
+      "answers": [
+        "Pop Performance by a Duo or Group with Vocals",
+        "Best Jazz Fusion Performance",
+        "Best New Artist",
+        "Rock Performance by a Duo or Group with Vocals"
+      ],
+      "correctAnswer": "Rock Performance by a Duo or Group with Vocals",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alto-reed/5454/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Alto Reed solo album followed Cool Breeze in 2001?",
+      "answers": [
+        "Hot Rock",
+        "Tonight We Ride",
+        "RockHits",
+        "Live Bullet"
+      ],
+      "correctAnswer": "RockHits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://music.apple.com/us/album/rockhits/352850466"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Alto Reed album is listed as a 2003 release on Motor City Records?",
+      "answers": [
+        "Tonight We Ride",
+        "Hot Rock",
+        "Cool Breeze",
+        "RockHits"
+      ],
+      "correctAnswer": "Hot Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://musicbase.net/alto-reed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Ted Nugent album credits Alto Reed among its songwriters?",
+      "answers": [
+        "Craveman",
+        "Spirit of the Wild",
+        "Little Miss Dangerous",
+        "Penetrator"
+      ],
+      "correctAnswer": "Craveman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.tednugent.com/discography/craveman/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "For which Detroit NFL team did Alto Reed perform the national anthem at its 2012 Thanksgiving game?",
+      "answers": [
+        "Detroit Tigers",
+        "Detroit Pistons",
+        "Detroit Red Wings",
+        "Detroit Lions"
+      ],
+      "correctAnswer": "Detroit Lions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "sport",
+        "Source: https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which orchestra's Detroit Harmony Fund was chosen by Alto Reed's family for memorial donations?",
+      "answers": [
+        "Cleveland Orchestra",
+        "Boston Symphony Orchestra",
+        "Detroit Symphony Orchestra",
+        "Chicago Symphony Orchestra"
+      ],
+      "correctAnswer": "Detroit Symphony Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "charity",
+        "Source: https://www.fox2detroit.com/news/alto-reed-detroit-musician-and-longtime-saxophone-player-with-bob-segers-silver-bullet-band-dies-at-72.amp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Besides playing several types of saxophone, which woodwind instrument did Alto Reed play on Bob Seger's Night Moves album?",
+      "answers": [
+        "Clarinet",
+        "Flute",
+        "Oboe",
+        "Bassoon"
+      ],
+      "correctAnswer": "Flute",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Instruments",
+        "Source: https://en.wikipedia.org/wiki/Night_Moves_%28album%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which 1981 live album by Bob Seger and the Silver Bullet Band credits Alto Reed on alto and tenor saxophone?",
+      "answers": [
+        "Nine Tonight",
+        "Live Bullet",
+        "Live at the Fillmore",
+        "Live in Boston"
+      ],
+      "correctAnswer": "Nine Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Live releases",
+        "Source: https://musicbrainz.org/release/6fda6ee9-6562-424c-a8bb-6c8303fcc258"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Bob Seger album features Alto Reed on The Horizontal Bop and Betty Lou's Gettin' Out Tonight?",
+      "answers": [
+        "The Distance",
+        "Like a Rock",
+        "Night Moves",
+        "Against the Wind"
+      ],
+      "correctAnswer": "Against the Wind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Against_the_Wind_%28album%29"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -529,7 +739,24 @@
       "early": "https://quarterdetroit.com/person/?lang=en&slug=alto-reed",
       "qob": "https://www.qobuz.com/se-en/interpreter/altoreed-10003335620/3335620"
     },
-    "internal": "Unique normalised prompts; four distinct answer choices and correct answer included; existing Silver Bullet Band saxophonist prompt not repeated."
+    "internal": "Unique normalised prompts; four distinct answer choices and correct answer included; existing Silver Bullet Band saxophonist prompt not repeated.",
+    "grammyAndCatalogue": {
+      "date": "2026-11-30",
+      "added": 10,
+      "notes": "Recording Academy lists one win and two nominations at the 1981 ceremony. Apple Music confirms RockHits. Hot Rock supported by secondary discography only; physical release corroboration pending. Official Ted Nugent credits inspected. Detroit award archive search returned no exact artist match; no claim of absence from all historic awards. No bank-wide duplicate check yet.",
+      "sources": [
+        "https://www.grammy.com/artists/alto-reed/5454/",
+        "https://www.grammy.com/artists/alto-reed/5454/",
+        "https://music.apple.com/us/album/rockhits/352850466",
+        "https://musicbase.net/alto-reed",
+        "https://www.tednugent.com/discography/craveman/",
+        "https://quarterdetroit.com/person/?lang=en&slug=alto-reed",
+        "https://www.fox2detroit.com/news/alto-reed-detroit-musician-and-longtime-saxophone-player-with-bob-segers-silver-bullet-band-dies-at-72.amp",
+        "https://en.wikipedia.org/wiki/Night_Moves_%28album%29",
+        "https://musicbrainz.org/release/6fda6ee9-6562-424c-a8bb-6c8303fcc258",
+        "https://en.wikipedia.org/wiki/Against_the_Wind_%28album%29"
+      ]
+    }
   },
   "outstanding": [
     "Complete solo discography and track credits, individual session credits, sports and charity appearances, awards and certifications review, public-domain song opportunities.",
