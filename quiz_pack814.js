@@ -4170,6 +4170,138 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17179"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which city hosted the opening night of All Saints' Red Flag tour in October 2016?",
+    "answers": [
+      "Newcastle upon Tyne",
+      "Glasgow",
+      "Manchester",
+      "Birmingham"
+    ],
+    "correctAnswer": "Newcastle upon Tyne",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://www.allsaintsofficial.co.uk/blog/2016/10/6/red-flag-tour-begins-today"
+    ],
+    "dailyEligible": true,
+    "id": "music_17180"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which Take That tour featured All Saints as special guests in 2017?",
+    "answers": [
+      "Progress Live",
+      "Wonderland Live",
+      "The Circus Live",
+      "Odyssey"
+    ],
+    "correctAnswer": "Wonderland Live",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://www.allsaintsofficial.co.uk/blog/2016/12/8/special-guest-on-the-take-that-tour"
+    ],
+    "dailyEligible": true,
+    "id": "music_17181"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "In which two months did All Saints announce their 2018 Testament tour would take place?",
+    "answers": [
+      "March and April",
+      "June and July",
+      "November and December",
+      "September and October"
+    ],
+    "correctAnswer": "November and December",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://www.allsaintsofficial.co.uk/blog/2018/7/23/testament-tour"
+    ],
+    "dailyEligible": true,
+    "id": "music_17182"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which British singer headlined three Australian indoor concerts featuring All Saints in early 2019?",
+    "answers": [
+      "Robbie Williams",
+      "George Ezra",
+      "James Arthur",
+      "Craig David"
+    ],
+    "correctAnswer": "Craig David",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://www.frontiertouring.com/past-tours/2019/craig-david-with-all-saints"
+    ],
+    "dailyEligible": true,
+    "id": "music_17183"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which Australian winery concert series featured All Saints, Nelly and Craig David in February 2019?",
+    "answers": [
+      "RNB Vine Days",
+      "A Day on the Green",
+      "Jazz in the Vines",
+      "Red Hot Summer Tour"
+    ],
+    "correctAnswer": "RNB Vine Days",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://themusic.com.au/news/nelly-craig-david-all-saints-more-join-2019-rnb-vine-days-tour/gtCelJeWmZg/26-10-18"
+    ],
+    "dailyEligible": true,
+    "id": "music_17184"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Who directed All Saints' This Is a War music video in 2016?",
+    "answers": [
+      "Sean Ellis",
+      "Rankin",
+      "David Fincher",
+      "Sophie Muller"
+    ],
+    "correctAnswer": "Rankin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Music videos",
+      "Source: https://www.allsaintsofficial.co.uk/blog"
+    ],
+    "dailyEligible": true,
+    "id": "music_17185"
   }
 ];
 const ids=new Set(),texts=new Set();
