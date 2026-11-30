@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 229 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 231 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -5094,6 +5094,52 @@
       ],
       "dailyEligible": true,
       "id": "music_16989"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which individual award did Alison Moyet win in the Classic Pop readers' poll for 2017, announced in 2018?",
+      "answers": [
+        "Best Live Act",
+        "Solo Artist of the Year",
+        "Best New Artist",
+        "Lifetime Achievement"
+      ],
+      "correctAnswer": "Solo Artist of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16990"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet album was runner-up for Album of the Year in the Classic Pop readers' poll for 2017?",
+      "answers": [
+        "the minutes",
+        "Key",
+        "Other",
+        "Hometime"
+      ],
+      "correctAnswer": "Other",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16991"
     }
   ],
   "checks": {
@@ -5502,16 +5548,16 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16989"
+        "music_16991"
       ],
-      "count": 229,
+      "count": 231,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 229,
-      "commit": "1a4a373e50073c8f158c2f9daa814e9ad9d87511"
+      "count": 231,
+      "commit": "c24303e06bd7ca4babe63f1b9b74322a9c54a971"
     },
     "closingChartPass": {
       "date": "2026-11-30",
@@ -5961,7 +6007,7 @@
           ]
         },
         "classicPop": {
-          "status": "Confirmed by the awarding magazine itself, May 2018 issue, page 91, review of The Other Live Collection. Alison won Solo Artist of the Year, and Other was runner-up for Album of the Year. Results originally announced January 2018 for 2017 poll. Two questions staged pending duplicate and ID checks.",
+          "status": "Confirmed by the awarding magazine itself, May 2018 issue, page 91, review of The Other Live Collection. Alison won Solo Artist of the Year, and Other was runner-up for Album of the Year. Results originally announced January 2018 for 2017 poll. Two questions staged pending duplicate and ID checks. Both questions now added, IDs music_16990–music_16991. Checked archive of 81,965 loaded questions for Alison Moyet and Classic Pop references and ID collisions; none matching the new award facts. Checked five newer master packs, twelve held packs and 23 staging files for artist references and proposed IDs; none.",
           "sources": [
             "https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
             "https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
@@ -6012,7 +6058,7 @@
     }
   },
   "outstanding": [
-    "Virgin Media Best Comeback nomination original evidence remains outstanding. Classic Pop award and runner-up confirmed; two new questions pending duplicate and ID checks. BPI verification resolved.",
+    "Virgin Media Best Comeback nomination original evidence remains outstanding. Classic Pop award and runner-up questions added and checked; BPI verification resolved.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
@@ -6260,7 +6306,9 @@
     "music_16986",
     "music_16987",
     "music_16988",
-    "music_16989"
+    "music_16989",
+    "music_16990",
+    "music_16991"
   ],
   "pictures": {
     "photos": [
@@ -6639,51 +6687,5 @@
     ],
     "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  },
-  "pendingWrittenQuestions": [
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which individual award did Alison Moyet win in the Classic Pop readers' poll for 2017, announced in 2018?",
-      "answers": [
-        "Best Live Act",
-        "Solo Artist of the Year",
-        "Best New Artist",
-        "Lifetime Achievement"
-      ],
-      "correctAnswer": "Solo Artist of the Year",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Awards",
-        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
-        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alison Moyet",
-      "question": "Which Alison Moyet album was runner-up for Album of the Year in the Classic Pop readers' poll for 2017?",
-      "answers": [
-        "the minutes",
-        "Key",
-        "Other",
-        "Hometime"
-      ],
-      "correctAnswer": "Other",
-      "difficulty": "Hard",
-      "tags": [
-        "Music",
-        "Alison Moyet",
-        "Artist: Alison Moyet",
-        "Awards",
-        "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
-        "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
-      ],
-      "dailyEligible": true
-    }
-  ]
+  }
 }
