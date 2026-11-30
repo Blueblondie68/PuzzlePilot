@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 140 written candidates, IDs pending, not connected",
+  "status": "HELD — 159 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
   "originalPacks": [
     19,
     24,
@@ -2978,6 +2978,411 @@
         "Source: https://www.electricityclub.co.uk/alison-moyet-interview/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens the original Essex album?",
+      "answers": [
+        "Falling",
+        "Satellite",
+        "So Am I",
+        "Dorothy"
+      ],
+      "correctAnswer": "Falling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which track closes the original twelve-track Essex album?",
+      "answers": [
+        "Take of Me",
+        "Ode to Boy II",
+        "Boys Own",
+        "Another Living Day"
+      ],
+      "correctAnswer": "Ode to Boy II",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two producers are credited on Essex?",
+      "answers": [
+        "Jolley and Swain",
+        "Guy Sigsworth and Sean McGhee",
+        "Ian Broudie and Pete Glenister",
+        "Anne Dudley and Trevor Horn"
+      ],
+      "correctAnswer": "Ian Broudie and Pete Glenister",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which relative inspired Alison Moyet's song Dorothy?",
+      "answers": [
+        "Her aunt",
+        "Her sister",
+        "Her daughter",
+        "Her maternal grandmother"
+      ],
+      "correctAnswer": "Her maternal grandmother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which withdrawn single was included on Essex Deluxe?",
+      "answers": [
+        "Our Colander Eyes",
+        "Life in a Hole",
+        "Beautiful",
+        "Sunderland Glynn"
+      ],
+      "correctAnswer": "Our Colander Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which former Yazoo colleague remixed Whispering Your Name?",
+      "answers": [
+        "Martin Gore",
+        "Vince Clarke",
+        "Andy Bell",
+        "Dave Gahan"
+      ],
+      "correctAnswer": "Vince Clarke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which band supplied backing vocalists Simon Fowler and Steve Cradock for Essex?",
+      "answers": [
+        "Blur",
+        "Suede",
+        "Ocean Colour Scene",
+        "Pulp"
+      ],
+      "correctAnswer": "Ocean Colour Scene",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Personnel",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Lightning Seeds collaboration is included on Essex Deluxe?",
+      "answers": [
+        "Make a Change",
+        "Solid Wood",
+        "Blue",
+        "My Best Day"
+      ],
+      "correctAnswer": "My Best Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Tricky collaboration appears on Essex Deluxe?",
+      "answers": [
+        "Make a Change",
+        "My Best Day",
+        "Life in a Hole",
+        "Never Too Late"
+      ],
+      "correctAnswer": "Make a Change",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who wrote Alison Moyet's single Whispering Your Name?",
+      "answers": [
+        "Lamont Dozier",
+        "Jules Shear",
+        "Pete Glenister",
+        "Ian Broudie"
+      ],
+      "correctAnswer": "Jules Shear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.alisonmoyetmusic.com/whispering-your-name-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which recording backed Whispering Your Name?",
+      "answers": [
+        "Baby I Do",
+        "Bilan",
+        "F.O.S.",
+        "Tongue Tied"
+      ],
+      "correctAnswer": "F.O.S.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/whispering-your-name-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Jacques Brel song appeared in an acoustic version on the CD single of Getting Into Something?",
+      "answers": [
+        "Amsterdam",
+        "La Chanson des Vieux Amants",
+        "Le Moribond",
+        "Ne Me Quitte Pas"
+      ],
+      "correctAnswer": "Ne Me Quitte Pas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/getting-into-something/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of Getting Into Something?",
+      "answers": [
+        "51",
+        "24",
+        "36",
+        "65"
+      ],
+      "correctAnswer": "51",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.alisonmoyetmusic.com/getting-into-something/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which track backed Love Resurrection?",
+      "answers": [
+        "Invisible",
+        "Baby I Do",
+        "Money Mile",
+        "Where Hides Sleep"
+      ],
+      "correctAnswer": "Baby I Do",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/love-resurrection/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes the standard eleven-track edition of Voice?",
+      "answers": [
+        "Alfie",
+        "Cry Me a River",
+        "Bye Bye Blackbird",
+        "Dido's Lament"
+      ],
+      "correctAnswer": "Bye Bye Blackbird",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/voice/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song was abandoned during rehearsals for Voice?",
+      "answers": [
+        "Almost Blue",
+        "Alfie",
+        "The Man I Love",
+        "Wild Is the Wind"
+      ],
+      "correctAnswer": "Wild Is the Wind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album history",
+        "Source: https://www.alisonmoyetmusic.com/voice/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which opera by Georges Bizet contains the aria Je crois entendre encore, recorded by Alison Moyet?",
+      "answers": [
+        "The Pearl Fishers",
+        "Carmen",
+        "The Magic Flute",
+        "Faust"
+      ],
+      "correctAnswer": "The Pearl Fishers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Classical crossover",
+        "Source: https://www.alisonmoyetmusic.com/voice/",
+        "Source: https://www.alfred.com/products/pecheurs-de-perles-les-the-pearl-fishers-act-i-romance-je-crois-entendre-encore-36-a305701"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the traditional folk song recorded by Alison Moyet as The Wraggle Taggle Gypsies-O!, using Cecil Sharp's 1916 published version: 'There were three gipsies a-come to my ___'.",
+      "answers": [
+        "house",
+        "door",
+        "town",
+        "gate"
+      ],
+      "correctAnswer": "door",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Missing lyrics",
+        "Public domain original text",
+        "Source: https://www.alisonmoyetmusic.com/voice/",
+        "Source: https://folkinfo.mainlynorfolk.info/songs/195.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the original French words of Bizet's Je crois entendre encore, recorded by Alison Moyet: 'Caché sous les ___'.",
+      "answers": [
+        "rosiers",
+        "étoiles",
+        "palmiers",
+        "nuages"
+      ],
+      "correctAnswer": "palmiers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Missing lyrics",
+        "Public domain original text",
+        "Source: https://www.alisonmoyetmusic.com/voice/",
+        "Source: https://www.old.phonobase.org/advanced_search.php?GETCompaut=&GETDate=&GETFormat=&GETInstru=&GETInterprete=&GETLieu=&GETTitre=Romance",
+        "Source: https://www.nosenchanteurs.eu/index.php/2021/03/06/david-gilmour-je-crois-entendre-encore/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3028,6 +3433,19 @@
       ],
       "mercury": "Artist website describes Hometime as nominated; official shortlist not yet confirmed. No question asserting shortlist added.",
       "birth": "Official Charts and Royal Albert Hall archive say Billericay; Wikipedia says Basildon. Source-qualified stem."
+    },
+    "essexVoicePass": {
+      "date": "2026-11-30",
+      "added": 19,
+      "sources": [
+        "https://www.alisonmoyetmusic.com/essex/",
+        "https://www.alisonmoyetmusic.com/voice/",
+        "https://www.alisonmoyetmusic.com/whispering-your-name-2/",
+        "https://www.alisonmoyetmusic.com/getting-into-something/",
+        "https://www.alisonmoyetmusic.com/love-resurrection/",
+        "https://folkinfo.mainlynorfolk.info/songs/195.html"
+      ],
+      "scope": "Artist discography and dated public-domain sources. No final external duplicate or ID check."
     }
   },
   "outstanding": [
@@ -3036,15 +3454,14 @@
     "Do not connect to live bank until authorised."
   ],
   "lyrics": {
-    "added": 2,
+    "added": 4,
     "cleared": [
       "Coventry Carol (traditional original text)",
-      "Dido's Lament (Nahum Tate died 1715)"
+      "Dido's Lament (Nahum Tate died 1715)",
+      "The Wraggle Taggle Gypsies-O! (traditional; explicit 1916 Cecil Sharp printed version)",
+      "Je crois entendre encore (1863 original libretto; Cormon died 1903, Carré died 1872)"
     ],
-    "leads": [
-      "The Wraggle-Taggle Gypsies-O! (traditional; verify exact original text and variant)",
-      "Je crois entendre encore (original French text; verify)"
-    ],
+    "leads": [],
     "held": [
       "Bye Bye Blackbird (1926; composer died 1970, UK status requires care)",
       "The Man I Love (UK lyricist term requires care)"
