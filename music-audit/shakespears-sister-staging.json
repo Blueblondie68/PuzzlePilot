@@ -1813,7 +1813,8 @@
         "Pop rock",
         "1989",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)"
+        "Source: https://en.wikipedia.org/wiki/Sacred_Heart_(Shakespears_Sister_album)",
+        "Source: https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography"
       ],
       "dailyEligible": true
     },
@@ -2030,7 +2031,8 @@
         "Pop rock",
         "1992",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://www.imdb.com/name/nm3165550/awards/"
       ],
       "dailyEligible": true
     },
@@ -2054,7 +2056,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-02-13.pdf"
       ],
       "dailyEligible": true
     },
@@ -2078,7 +2081,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://hitslist.fyi/song/shakespears-sister-stay-nj9x28252cb6"
       ],
       "dailyEligible": true
     },
@@ -2102,7 +2106,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
       ],
       "dailyEligible": true
     },
@@ -2126,7 +2131,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://www.imdb.com/name/nm3165550/awards/"
       ],
       "dailyEligible": true
     },
@@ -2750,7 +2756,8 @@
         "Pop rock",
         "1993",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-02-13.pdf"
       ],
       "dailyEligible": true
     },
@@ -2774,7 +2781,8 @@
         "Pop rock",
         "1992",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations"
+        "Source: https://en.wikipedia.org/wiki/Shakespears_Sister#Awards_and_nominations",
+        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_International_Viewer%27s_Choice"
       ],
       "dailyEligible": true
     },
@@ -3598,6 +3606,18 @@
         "https://en.wikipedia.org/wiki/Shakespears_Sister"
       ],
       "deployment": "Both award prompts remain excluded pending independent evidence. No new questions or IDs allocated; numbered pack not changed."
+    },
+    "contemporaryAwardEvidence": {
+      "date": "2026-11-30",
+      "source": "Billboard 13 February 1993, p B-6, nominations list (indexed text retrieved; PDF screenshot request returned HTTP 403).",
+      "confirmed": [
+        "Best British Group nomination",
+        "Best Album by a British Artist nomination for Hormonally Yours",
+        "Stay nomination for British Video"
+      ],
+      "corroboration": "AllMusic confirms gold certification and BRIT video win. IMDb corroborates 1992 British Video and 1993 MTV nominations. Secondary lists supply 1992 MTV, 1993 single and Ivor nomination evidence; these do not amount to primary confirmation. RSH Gold and 1989 Smash Hits remain on hold. 1990 newcomer nomination and exact Ivor nomination list still need original evidence. Siobhan Fahey's own 1993 British Female Artist nomination is documented by Billboard and should be covered in her separate artist audit.",
+      "validation": "146 distinct normalized stems, four distinct choices including correct answer. No stems added or changed; no new bank-wide comparison in this pass.",
+      "sourceTagsAdded": 8
     }
   },
   "outstanding": [
