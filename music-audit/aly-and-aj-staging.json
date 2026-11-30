@@ -1,7 +1,7 @@
 {
   "artist": "Aly & AJ",
   "proposedPack": null,
-  "status": "STAGING — 59 written questions; unallocated IDs; no live connection",
+  "status": "STAGING — 80 written questions; unallocated IDs; no live connection",
   "originalPacks": [],
   "questions": [
     {
@@ -1260,6 +1260,447 @@
         "Source: https://alyandaj.com/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Disney Channel film featured Aly & AJ's recording of Do You Believe in Magic?",
+      "answers": [
+        "Minutemen",
+        "Camp Rock",
+        "High School Musical",
+        "Now You See It..."
+      ],
+      "correctAnswer": "Now You See It...",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Soundtracks",
+        "Source: https://www.allmusic.com/artist/aly-aj-mn0000390185"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which band originally recorded Do You Believe in Magic, later covered by Aly & AJ?",
+      "answers": [
+        "The Byrds",
+        "The Turtles",
+        "The Lovin' Spoonful",
+        "The Monkees"
+      ],
+      "correctAnswer": "The Lovin' Spoonful",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Cover versions",
+        "Source: https://www.allmusic.com/artist/aly-aj-mn0000390185"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "At what position did Insomniatic by Aly & AJ debut on the US Billboard 200?",
+      "answers": [
+        "35",
+        "15",
+        "5",
+        "25"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.allmusic.com/artist/aly-aj-mn0000390185"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which single was newly added to the 2006 deluxe edition of Into the Rush?",
+      "answers": [
+        "Chemicals React",
+        "Potential Breakup Song",
+        "Hothouse",
+        "Take Me"
+      ],
+      "correctAnswer": "Chemicals React",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/release/into-the-rush-deluxe-edition-mr0001119748"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which pair of songs appeared in new versions on the deluxe edition of Into the Rush?",
+      "answers": [
+        "Take Me and I Know",
+        "Bullseye and Closure",
+        "Church and Star Maps",
+        "Something More and Collapsed"
+      ],
+      "correctAnswer": "Something More and Collapsed",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/release/into-the-rush-deluxe-edition-mr0001119748"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Australian production duo worked on Aly & AJ's early song No One?",
+      "answers": [
+        "Yves Rothman and Jonathan Rado",
+        "Jimmy Jam and Terry Lewis",
+        "Leah Haywood and Daniel James",
+        "Antonina Armato and Tim James"
+      ],
+      "correctAnswer": "Leah Haywood and Daniel James",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Production",
+        "Source: https://musicbrainz.org/release/b2d72f5f-3e9e-4e29-8386-437ac1b84cda"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which songwriting team co-wrote Potential Breakup Song with Aly & AJ?",
+      "answers": [
+        "Holland and Dozier",
+        "Antonina Armato and Tim James",
+        "Benny Andersson and Björn Ulvaeus",
+        "Leiber and Stoller"
+      ],
+      "correctAnswer": "Antonina Armato and Tim James",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which archery-related title appears immediately after Potential Breakup Song on Insomniatic?",
+      "answers": [
+        "Bullseye",
+        "Arrow",
+        "Target",
+        "Crossbow"
+      ],
+      "correctAnswer": "Bullseye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which song follows Bullseye on the standard edition of Insomniatic?",
+      "answers": [
+        "Promises",
+        "Church",
+        "Shine",
+        "Closure"
+      ],
+      "correctAnswer": "Closure",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which studio location is named in the live session recordings on the deluxe Insomniatic release?",
+      "answers": [
+        "Motown",
+        "Electric Lady",
+        "Abbey Road",
+        "Sun Studios"
+      ],
+      "correctAnswer": "Abbey Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "On which British daytime programme did Aly & AJ perform Potential Breakup Song in October 2007?",
+      "answers": [
+        "The One Show",
+        "This Morning",
+        "Loose Women",
+        "Breakfast Time"
+      ],
+      "correctAnswer": "This Morning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "TV appearances",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which British pop band did Aly & AJ support in London in 2007?",
+      "answers": [
+        "McFly",
+        "Busted",
+        "Blue",
+        "Westlife"
+      ],
+      "correctAnswer": "McFly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Insomniatic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which religious building supplies the title of the opening track of Sanctuary?",
+      "answers": [
+        "Temple",
+        "Chapel",
+        "Cathedral",
+        "Church"
+      ],
+      "correctAnswer": "Church",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which track closes Aly & AJ's original Sanctuary EP?",
+      "answers": [
+        "Church",
+        "Don't Go Changing",
+        "Sanctuary",
+        "Star Maps"
+      ],
+      "correctAnswer": "Sanctuary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the title of an Aly & AJ Sanctuary track: Star ...",
+      "answers": [
+        "Signs",
+        "Maps",
+        "Lights",
+        "Dust"
+      ],
+      "correctAnswer": "Maps",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the title of an Aly & AJ Sanctuary track: Not Ready to Wake ...",
+      "answers": [
+        "Up",
+        "Again",
+        "Early",
+        "You"
+      ],
+      "correctAnswer": "Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which two live recordings were included on the deluxe Ten Years EP?",
+      "answers": [
+        "Church and Star Maps",
+        "Rush and No One",
+        "Hothouse and Shine",
+        "Promises and Take Me"
+      ],
+      "correctAnswer": "Promises and Take Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which venue is credited for the two live tracks on the deluxe Ten Years EP?",
+      "answers": [
+        "Hollywood Bowl",
+        "The Troubadour",
+        "Thalia Hall",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "Thalia Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Live recordings",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which two additional studio tracks appeared on the deluxe Ten Years EP?",
+      "answers": [
+        "Blush and Tears",
+        "Good Love and With You",
+        "Church and Sanctuary",
+        "Shine and Chemicals React"
+      ],
+      "correctAnswer": "Good Love and With You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which historical French figure appears in the title of an Aly & AJ single paired with Attack of Panic?",
+      "answers": [
+        "Joan of Arc",
+        "Marie Antoinette",
+        "Catherine de Medici",
+        "Josephine Bonaparte"
+      ],
+      "correctAnswer": "Joan of Arc",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://shop.alyandaj.com/products/aly-aj-ep-mp3-bundle"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which album was issued in instrumental form as the second volume of Aly & AJ's Sanctuary series?",
+      "answers": [
+        "Insomniatic",
+        "Into the Rush",
+        "With Love From",
+        "A Touch of the Beat"
+      ],
+      "correctAnswer": "A Touch of the Beat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Rarities",
+        "Source: https://musicbrainz.org/release/f408365d-4799-4cc5-b8bc-cea7e1f166e0"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1285,6 +1726,11 @@
       "date": "2026-11-30",
       "added": 13,
       "notes": "UK chart peak, label, six-week run confirmed by Official Charts; US final peak corroborated by chart archives (BMI's contemporary article differs). Original Christmas track listing confirmed by AllMusic. Four public-domain original carol lyric excerpts sourced from hymnal texts, no modern arrangement lyrics. BMI confirms 2006 AMA nomination. Other initial questions remain subject to factual verification. Internal exact wording and option checks passed. ZIP artist aliases independently searched across JS and JSON, zero matches; full bank comparisons pending."
+    },
+    "expandedCatalogue": {
+      "date": "2026-11-30",
+      "added": 21,
+      "notes": "Official EP store track lists, Bandcamp album credits, AllMusic biography, MusicBrainz deluxe release credits, and Insomniatic release history checked. Direct RIAA verification still outstanding. Internal normalised prompt and option checks passed; bank-wide comparison pending."
     }
   },
   "outstanding": [
