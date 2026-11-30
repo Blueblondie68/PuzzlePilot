@@ -4549,6 +4549,24 @@
         "question": "Which Studio 1 track has vocal production credits for Amanda Ghost, Ian Dench and Natalie Appleton?",
         "source": "https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
       }
+    },
+    "awardsFollowup": {
+      "date": "2026-11-30",
+      "status": "Two new distinct award facts staged; bank comparisons and IDs pending. 1999 British Dance Act shortlist and winner confirmed directly via Guardian contemporary report and official BRIT winners page. 1999 Under the Bridge video nomination corroborated by same Guardian report. Pure Shores second Ivor nomination (Best Selling UK Single) confirmed by indexed contemporary NME shortlist; direct page returns 403. Guardian contemporary results independently confirms PRS win and Bob the Builder sales-category win. Classic Pop publisher nomination list directly confirms all three nominations; results not accessible. No result invented.",
+      "sources": [
+        "https://www.theguardian.com/uk/1999/jan/12/2",
+        "https://www.brits.co.uk/history/the-brits-1999/",
+        "https://www.nme.com/news/music/bob-the-builder-10-1395592",
+        "https://www.theguardian.com/uk/2001/may/25/estheraddley",
+        "https://www.classicpopmag.com/magazine/2018-reader-awards/"
+      ],
+      "verifiedExisting": [
+        "music_17116",
+        "music_17067",
+        "music_17021",
+        "music_17137",
+        "music_17138"
+      ]
     }
   },
   "outstanding": [
@@ -4965,5 +4983,51 @@
     "music_17170",
     "music_17171",
     "music_17172"
+  ],
+  "pendingAwardQuestions": [
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who won Best British Dance Act at the 1999 BRIT Awards, ahead of nominees All Saints?",
+      "answers": [
+        "Faithless",
+        "Fatboy Slim",
+        "Jamiroquai",
+        "Massive Attack"
+      ],
+      "correctAnswer": "Fatboy Slim",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.theguardian.com/uk/1999/jan/12/2",
+        "Source: https://www.brits.co.uk/history/the-brits-1999/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Besides Most Performed Work, in which category was Pure Shores nominated at the 2001 Ivor Novello Awards?",
+      "answers": [
+        "Best Contemporary Song",
+        "International Hit of the Year",
+        "Best Selling UK Single",
+        "Best Song Musically and Lyrically"
+      ],
+      "correctAnswer": "Best Selling UK Single",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.nme.com/news/music/bob-the-builder-10-1395592",
+        "Source: https://www.theguardian.com/uk/2001/may/25/estheraddley"
+      ],
+      "dailyEligible": true
+    }
   ]
 }
