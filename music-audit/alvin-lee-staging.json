@@ -1,7 +1,7 @@
 {
   "artist": "Alvin Lee",
   "proposedPack": 828,
-  "status": "HELD — 70 written drafts; no IDs or live connection",
+  "status": "HELD — 81 written drafts; no IDs or live connection",
   "originalPacks": [
     154
   ],
@@ -1482,6 +1482,237 @@
         "Source: https://therhapsodyproject.org/the-midnight-special-origins-sources/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1978 Alvin Lee solo album features Downhill Lady Racer and Time to Meditate?",
+      "answers": [
+        "Ride On",
+        "Pump Iron!",
+        "Let It Rock",
+        "Rocket Fuel"
+      ],
+      "correctAnswer": "Let It Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which keyboard player, formerly associated with the Big Roll Band, played piano on Alvin Lee's Let It Rock?",
+      "answers": [
+        "Chick Churchill",
+        "Zoot Money",
+        "Jon Lord",
+        "Steve Winwood"
+      ],
+      "correctAnswer": "Zoot Money",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which two instrumental jams were added to the 2000 reissue of Let It Rock?",
+      "answers": [
+        "Snake Jam and Break Jam",
+        "Blue Jam and Rock Jam",
+        "Freedom Jam and Diesel Jam",
+        "Night Jam and Road Jam"
+      ],
+      "correctAnswer": "Snake Jam and Break Jam",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Album editions",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Ten Years Later album features Friday the 13th and Alvin's Blue Thing?",
+      "answers": [
+        "Ride On",
+        "Free Fall",
+        "RX5",
+        "Rocket Fuel"
+      ],
+      "correctAnswer": "Rocket Fuel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Albums",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which Dutch town hosted the 2012 concert released as Alvin Lee's The Last Show?",
+      "answers": [
+        "Utrecht",
+        "Groningen",
+        "Raalte",
+        "Rotterdam"
+      ],
+      "correctAnswer": "Raalte",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which drummer played on Alvin Lee's final concert recording, The Last Show?",
+      "answers": [
+        "Ian Wallace",
+        "Richard Newman",
+        "Ric Lee",
+        "Tom Compton"
+      ],
+      "correctAnswer": "Richard Newman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which bassist played on The Last Show?",
+      "answers": [
+        "Pete Pritchard",
+        "Leo Lyons",
+        "Mick Hawksworth",
+        "Alan Spenner"
+      ],
+      "correctAnswer": "Pete Pritchard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Personnel",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "In which US city was Alvin Lee & Co.'s 1975 Academy of Music concert recorded, later released in 2017?",
+      "answers": [
+        "Boston",
+        "Chicago",
+        "Philadelphia",
+        "New York"
+      ],
+      "correctAnswer": "New York",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Live releases",
+        "Source: https://alvinlee.com/the-music/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "What nickname did Alvin Lee give his famous red Gibson ES-335 guitar?",
+      "answers": [
+        "Lucille",
+        "Old Black",
+        "Big Red",
+        "Black Beauty"
+      ],
+      "correctAnswer": "Big Red",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Instruments",
+        "Source: https://alvinlee.com/2013-good-bye-alvin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1970s Jerry Lee Lewis album featured Alvin Lee alongside several British and Irish guitarists?",
+      "answers": [
+        "Killer Country",
+        "The Session",
+        "Southern Roots",
+        "Last Man Standing"
+      ],
+      "correctAnswer": "The Session",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alvin_Lee"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which rock and roll pioneer featured Alvin Lee on his album The 20th Anniversary of Rock 'n' Roll?",
+      "answers": [
+        "Bo Diddley",
+        "Chuck Berry",
+        "Little Richard",
+        "Fats Domino"
+      ],
+      "correctAnswer": "Bo Diddley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alvin_Lee"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1526,6 +1757,16 @@
         "https://www.latimes.com/local/obituaries/la-me-alvin-lee-20130307-story.html",
         "https://en.wikisource.org/wiki/Midnight_Special"
       ]
+    },
+    "remainingAlbumPass": {
+      "date": "2026-11-30",
+      "added": 11,
+      "sources": [
+        "https://alvinlee.com/the-music/",
+        "https://alvinlee.com/2013-good-bye-alvin/",
+        "https://en.wikipedia.org/wiki/Alvin_Lee"
+      ],
+      "notes": "Official discography track and musician credits inspected for Let It Rock, Rocket Fuel, The Last Show and 2017 archival concert. Artist's memorial page identifies Big Red. Contemporary gold-disc reporting located on artist archive; direct RIAA result still not established. American Blues Scene 2023 retrospective reports no Grammy win or Rock Hall induction; does not establish absence of every award nomination. No negative award question added. Session credits for Jerry Lee Lewis and Bo Diddley need original album corroboration."
     }
   },
   "outstanding": [
