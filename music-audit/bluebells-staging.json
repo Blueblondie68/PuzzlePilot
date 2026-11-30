@@ -1,7 +1,7 @@
 {
   "artist": "The Bluebells",
   "proposedPack": 808,
-  "status": "HELD — 97 written candidates, remaining deployment/picture and coverage checks pending; not connected",
+  "status": "HELD — 106 written candidates; final written coverage pass recorded; no live integration",
   "questions": [
     {
       "category": "Music",
@@ -721,7 +721,8 @@
         "The Bluebells",
         "Artist: The Bluebells",
         "Songwriting",
-        "Source: https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=416284"
+        "Source: https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=416284",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells_(EP)"
       ],
       "dailyEligible": true
     },
@@ -2167,10 +2168,208 @@
         "Source: https://glastonburyfestivals.co.uk/line-up/line-up-2025/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "In which year did the Bluebells release their self-titled North American EP?",
+      "answers": [
+        "1981",
+        "1984",
+        "1986",
+        "1983"
+      ],
+      "correctAnswer": "1983",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1983",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells_(EP)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "How many songs were included on the Bluebells' self-titled 1983 EP?",
+      "answers": [
+        "Six",
+        "Eight",
+        "Five",
+        "Three"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1983",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells_(EP)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which countries were the intended markets for the Bluebells' self-titled 1983 EP?",
+      "answers": [
+        "France and Germany",
+        "United States and Canada",
+        "United Kingdom and Ireland",
+        "Australia and New Zealand"
+      ],
+      "correctAnswer": "United States and Canada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1983",
+        "Release editions",
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells_(EP)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Who replaced Laurence Donegan on bass during the recording of the Bluebells' Sisters?",
+      "answers": [
+        "Neil Baldwin",
+        "Craig Gannon",
+        "Russell Irvine",
+        "Campbell Owens"
+      ],
+      "correctAnswer": "Neil Baldwin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1984",
+        "Personnel",
+        "Source: https://www.allmusic.com/artist/the-bluebells-mn0000041810"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "In which year did the Bluebells originally disband?",
+      "answers": [
+        "1984",
+        "1988",
+        "1993",
+        "1986"
+      ],
+      "correctAnswer": "1986",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1986",
+        "Career history",
+        "Source: https://www.allmusic.com/artist/the-bluebells-mn0000041810"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which album marked the McCluskey Brothers' recording debut after the Bluebells' original split?",
+      "answers": [
+        "Sisters",
+        "Young America",
+        "Aware of All",
+        "Favourite Colours"
+      ],
+      "correctAnswer": "Aware of All",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1986",
+        "Side projects",
+        "Source: https://www.allmusic.com/artist/the-bluebells-mn0000041810"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which 2005 Bluebells concert DVD was issued by Magada?",
+      "answers": [
+        "Live in Dublin",
+        "Live in London",
+        "Live in Glasgow",
+        "Live at Glastonbury"
+      ],
+      "correctAnswer": "Live in London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2005",
+        "Live recordings",
+        "Source: https://imusic.dk/movies/0076715013994/bluebelles-2005-live-at-the-camden-palace-theatre-london-ntsc-all-region-dvd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells album was the first to involve the entire current six-member line-up in songwriting?",
+      "answers": [
+        "This Is the Bluebells",
+        "Sisters",
+        "Second",
+        "In the 21st Century"
+      ],
+      "correctAnswer": "This Is the Bluebells",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2026",
+        "Songwriting",
+        "Source: https://www.nottinghillmusic.com/releases/rising-rock-act-jayler-sign-global-publishing-deal-with-notting-hill-music-h38af-g37yk-emjj7-cftks-ytltd-8wlra-pr6nh-e2tla-arjwp-8k4bt-xes8s-8sxp6-bc4j9-xf466-2d5rz-6hd6n-2c5x8-amegn-dga25-99slm-xdaeh"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells track is included in a US remix at the end of the first CD of the 2025 Sisters box set?",
+      "answers": [
+        "Forevermore",
+        "Young at Heart",
+        "I'm Falling",
+        "Cath"
+      ],
+      "correctAnswer": "Cath",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2025",
+        "Remixes",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "97 distinct normalized stems, four unique answers and correct answer included; permanent IDs unassigned.",
+    "internal": "106 distinct normalized stems, four distinct options and correct answer included. Permanent IDs not assigned.",
     "related": "Compared exact stems against 272 questions from Siobhan Fahey and Bananarama staged packs; deliberately omitted Volkswagen advertising and Fahey/Hodgens co-writing facts already covered in 806. Full-bank semantic check not yet performed.",
     "pack": "808 absent on master, music-audit-index and neon-transfer-optimisation in earlier branch check.",
     "research": "Directly consulted Official Charts, London Records 2025 box-set track listing, Proper Music 2023 and 2026 release notes, Cherry Red archival compilation, interviews, council and museum announcements, Scottish Music Awards coverage and artist agency. Some biography and older chart details rely on secondary sources; additional individual checks required.; directly checked Official Charts artist page, original 12-inch listings on 45cat, AllMusic Second track list, Banquet 2023 album listing, Proper Music 2026 release track list, London Records 2025 box track listing, Bobby Valentino court coverage and Scottish Music Awards reporting. Added missing original singles peaks, B-sides, Second, newer album tracks and award context.",
@@ -2287,7 +2486,8 @@
       },
       "totalRecordedReviewed": 97,
       "remainingOrdinals": []
-    }
+    },
+    "finalCoverage": "30 Nov final catalogue comparison against AllMusic career/discography, 1983 EP catalogue, official label 2025 Sisters box track listing, Official Charts artist history, original 2005 Magada DVD listing, and 2026 publisher/distributor release announcements. Filled missing North American EP, replacement bassist, original split, side project debut, DVD and full-line-up songwriting facts. All 97 earlier candidates have recorded review notes; nine additions checked against sources in this pass. No claim of literally every minor credit or release variation. The Patriot Game title aligned to current label listing."
   },
   "pictures": {
     "status": "Album cover source leads remain; no clearly reusable band photograph established in search. Permissions and actual masking outstanding.",
@@ -2319,8 +2519,13 @@
     ]
   },
   "outstanding": [
-    "Current-bank and all held-pack fact-level duplicates and permanent IDs before integration.",
-    "Licensed photo source and artwork permissions/masking; no live integration until Neon available.",
-    "Source-review records cover staged items but cannot certify an exhaustive catalogue; do not claim comprehensive completion without final coverage check."
-  ]
+    "Current-bank and all held-pack exact/fact-level duplicate and permanent-ID checks before integration.",
+    "Licensed band photo or permission-cleared album covers, masked artwork and picture tests. No suitable free image confirmed.",
+    "Live integration blocked until Neon available."
+  ],
+  "handover": {
+    "next": "Pack 810 next. Do not repeat broad Bluebells written audit; return for deployment checks and picture work.",
+    "spreadsheet": "808 white pending final validation/pictures; pale pink when completed because active",
+    "liveBank": "untouched"
+  }
 }
