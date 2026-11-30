@@ -1,7 +1,7 @@
 {
   "artist": "Aloe Blacc",
   "proposedPack": 822,
-  "status": "HELD — 97 written drafts, including one public-domain missing lyric; IDs and full duplicate review pending; no live connection",
+  "status": "HELD — 101 written drafts including one public-domain lyric; no IDs or live connection",
   "originalPacks": [
     116,
     119,
@@ -2052,6 +2052,94 @@
         "Source: https://amhistory.si.edu/starspangledbanner/the-lyrics.aspx"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which UK BPI certification did Aloe Blacc's The Man receive on 8 May 2020?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Double platinum",
+        "Platinum"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Certifications",
+        "UK Charts",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which UK BPI certification did Avicii's SOS featuring Aloe Blacc reach on 9 January 2026?",
+      "answers": [
+        "Silver",
+        "Platinum",
+        "Double platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Double platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Certifications",
+        "UK Charts",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which UK BPI certification did Aloe Blacc's I Need a Dollar receive on 22 July 2013?",
+      "answers": [
+        "Double platinum",
+        "Platinum",
+        "Silver",
+        "Gold"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Certifications",
+        "UK Charts",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which UK BPI certification did Aloe Blacc's Good Things album receive in September 2011?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "Double platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Certifications",
+        "UK Charts",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2145,6 +2233,48 @@
     "lyricsAndIndex": {
       "date": "2026-11-30",
       "notes": "Smithsonian confirms performance of the anthem in 2014; original 1814 lyrics independently confirmed by museum. ZIP text search found no Star-Spangled Banner or dawn's early light literal match in quiz pack JS. ZIP also identifies Aloe Blacc tags in packs 116 and 119, not originally indexed; pack 159 retains featured vocalist question. Full bank-wide comparison still pending. User supplied two images, not readable in current file view; no certification data assumed from them."
+    },
+    "bpiScreenshotPass": {
+      "date": "2026-11-30",
+      "records": [
+        {
+          "artist": "Aloe Blacc",
+          "title": "The Man",
+          "format": "Single",
+          "label": "Interscope",
+          "award": "Platinum",
+          "date": "2020-05-08",
+          "screenshot": "Screenshot 2026-11-30 213508.png"
+        },
+        {
+          "artist": "Avicii ft Aloe Blacc",
+          "title": "SOS",
+          "format": "Single",
+          "label": "Positiva",
+          "award": "2x Platinum",
+          "date": "2026-01-09",
+          "screenshot": "Screenshot 2026-11-30 213508.png"
+        },
+        {
+          "artist": "Aloe Blacc",
+          "title": "I Need a Dollar",
+          "format": "Single",
+          "label": "Epic",
+          "award": "Platinum",
+          "date": "2013-07-22",
+          "screenshot": "Screenshot 2026-11-30 213520.png"
+        },
+        {
+          "artist": "Aloe Blacc",
+          "title": "Good Things",
+          "format": "Album",
+          "label": "Epic",
+          "award": "Gold",
+          "date": "2011-09-30",
+          "screenshot": "Screenshot 2026-11-30 213520.png"
+        }
+      ],
+      "notes": "Four user-supplied screenshots records directly read visually. Certification dates as displayed, not original release dates. UK BPI only, not US RIAA. SOS screenshot right edge partially cropped; date visible as 09.01.2026. Four drafts added; bank-wide checks pending."
     }
   },
   "outstanding": [
