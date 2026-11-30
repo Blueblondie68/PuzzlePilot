@@ -1,7 +1,7 @@
 {
   "artist": "Almost Alone",
   "proposedPack": 820,
-  "status": "HELD — eight written drafts; IDs not allocated; no live connection",
+  "status": "HELD — eight written questions allocated to Pack 820; no live connection",
   "originalPacks": [
     38
   ],
@@ -30,7 +30,8 @@
         "Source: https://www.nts.live/artists/58607-almost-alone",
         "Source: https://www.youtube.com/watch?v=Ws5BqGkwDlo"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17396"
     },
     {
       "category": "Music",
@@ -53,7 +54,8 @@
         "Source: https://www.nts.live/artists/58607-almost-alone",
         "Source: https://www.youtube.com/watch?v=Ws5BqGkwDlo"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17397"
     },
     {
       "category": "Music",
@@ -75,7 +77,8 @@
         "History",
         "Source: https://www.nts.live/artists/58607-almost-alone"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17398"
     },
     {
       "category": "Music",
@@ -98,7 +101,8 @@
         "Source: https://www.nts.live/artists/58607-almost-alone",
         "Source: https://www.andys80s.com/playlistA.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17399"
     },
     {
       "category": "Music",
@@ -120,7 +124,8 @@
         "Production",
         "Source: https://www.nts.live/artists/58607-almost-alone"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17400"
     },
     {
       "category": "Music",
@@ -142,7 +147,8 @@
         "Compilations",
         "Source: https://medicalrecords.bandcamp.com/album/electroconvulsive-therapy-vol-3-obscure-singles-circa-83-86-mr-049-2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17401"
     },
     {
       "category": "Music",
@@ -164,7 +170,8 @@
         "Compilations",
         "Source: https://deadwaxrecords.bandcamp.com/album/distant-waves-ii-dw015"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17402"
     },
     {
       "category": "Music",
@@ -187,7 +194,8 @@
         "Source: https://www.nts.live/artists/58607-almost-alone",
         "Source: https://medicalrecords.bandcamp.com/album/electroconvulsive-therapy-vol-3-obscure-singles-circa-83-86-mr-049-2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17403"
     }
   ],
   "checks": {
@@ -204,13 +212,58 @@
       "deadwax": "https://deadwaxrecords.bandcamp.com/album/distant-waves-ii-dw015",
       "radio": "https://www.andys80s.com/playlistA.html"
     },
-    "limitations": "NTS biography credited to Last.fm; personnel roles, county and studio need independent corroboration. The 1983/1984 original single release date conflicts across sources and is deliberately omitted. Medical Records directly confirms 2015 compilation; Dead Wax directly confirms 2017 compilation."
+    "limitations": "NTS biography credited to Last.fm; personnel roles, county and studio need independent corroboration. The 1983/1984 original single release date conflicts across sources and is deliberately omitted. Medical Records directly confirms 2015 compilation; Dead Wax directly confirms 2017 compilation.",
+    "duplicateReview": {
+      "date": "2026-11-30",
+      "snapshotQuestions": 81965,
+      "snapshotPacks": 804,
+      "snapshotMaxMusicID": 14453,
+      "newerConnectedPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "heldNumberedPacks": [
+        800,
+        810,
+        812,
+        814,
+        816,
+        818,
+        833,
+        835,
+        837,
+        839
+      ],
+      "otherAuditFilesChecked": 27,
+      "normalisedWordingMatches": 0,
+      "highestHeldMusicID": 17395,
+      "allocatedIDs": "music_17396–music_17403",
+      "limitations": "Exact normalised wording screening only."
+    },
+    "followupEvidence": {
+      "date": "2026-11-30",
+      "notes": "Simon Chandler's own 2017 upload identifies himself and Matthew Wilson and gives 1984 for the original single; Medical Records also identifies the original single as 1984 and Dead Wax confirms Dancing to Kill was previously unreleased. NTS biography instead says 1983 and supplies individual roles, school county and studio, not independently corroborated. Keep release year out of quiz. No additional padding."
+    }
   },
   "pictures": {
     "status": "No verified licensed band photo or cover image; no picture question staged."
   },
   "outstanding": [
-    "Cross-check newer connected and held packs, confirm pack number and allocate IDs.",
-    "Seek independent biographical corroboration and eligible artwork/photos where practicable. No evidence of a chart hit or award found; no eligible missing lyrics identified. Do not pad the small documented catalogue."
+    "Independent corroboration of roles, school county and studio where available; don't repeatedly search low-value sources.",
+    "No cleared photos or cover art located; no eligible missing lyrics identified.",
+    "Recheck concurrent additions before live integration when Neon permits."
+  ],
+  "reservedIDs": [
+    "music_17396",
+    "music_17397",
+    "music_17398",
+    "music_17399",
+    "music_17400",
+    "music_17401",
+    "music_17402",
+    "music_17403"
   ]
 }
