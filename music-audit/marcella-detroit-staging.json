@@ -1,0 +1,747 @@
+{
+  "artist": "Marcella Detroit",
+  "aliases": [
+    "Marcy Levy",
+    "Marcella Levy",
+    "Marcy Levy Band"
+  ],
+  "proposedPack": 804,
+  "status": "HELD — initial sourced written audit, not connected",
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which artist did Marcella Detroit open for during one of her earliest Detroit gigs?",
+      "answers": [
+        "Elton John",
+        "David Bowie",
+        "Rod Stewart",
+        "Paul McCartney"
+      ],
+      "correctAnswer": "David Bowie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Career history",
+        "Source: https://marcelladetroit.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which city hosted Marcella Detroit's Live Aid performance with Eric Clapton?",
+      "answers": [
+        "London",
+        "New York",
+        "Philadelphia",
+        "Chicago"
+      ],
+      "correctAnswer": "Philadelphia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1985",
+        "Live Aid",
+        "charity",
+        "Source: https://marcelladetroit.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which singer toured with Marcella Detroit before she joined Eric Clapton's band, after her time with Bob Seger?",
+      "answers": [
+        "Leon Russell",
+        "Billy Joel",
+        "Jackson Browne",
+        "Don Henley"
+      ],
+      "correctAnswer": "Leon Russell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Career history",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which 1982 album was released under Marcella Detroit's earlier professional name?",
+      "answers": [
+        "Jewel",
+        "Feeler",
+        "Marcella",
+        "The Vehicle"
+      ],
+      "correctAnswer": "Marcella",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Albums",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which record label released Marcy Levy's 1982 album Marcella?",
+      "answers": [
+        "Epic",
+        "London",
+        "Island",
+        "Virgin"
+      ],
+      "correctAnswer": "Epic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Labels",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song opens Marcy Levy's Marcella album?",
+      "answers": [
+        "Close to Her",
+        "First Invasion",
+        "All My Love",
+        "Love Side"
+      ],
+      "correctAnswer": "Close to Her",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Album tracks",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song closes Marcy Levy's Marcella album?",
+      "answers": [
+        "Waiting on You",
+        "Love Side",
+        "To You",
+        "First Invasion"
+      ],
+      "correctAnswer": "Love Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Album tracks",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which instrument did Marcy Levy play on Waiting on You?",
+      "answers": [
+        "Violin",
+        "Harmonica",
+        "Saxophone",
+        "Mandolin"
+      ],
+      "correctAnswer": "Harmonica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Instruments",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eagles musician contributed backing vocals to Life Is on the Line on Marcy Levy's Marcella album?",
+      "answers": [
+        "Joe Walsh",
+        "Don Henley",
+        "Timothy B. Schmit",
+        "Glenn Frey"
+      ],
+      "correctAnswer": "Timothy B. Schmit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Personnel",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which saxophonist played on Marcy Levy's First Invasion?",
+      "answers": [
+        "David Sanborn",
+        "Tom Scott",
+        "Candy Dulfer",
+        "Kenny G"
+      ],
+      "correctAnswer": "Tom Scott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1982",
+        "Personnel",
+        "Source: https://sessiondays.com/2020/06/01/1982-marcy-levy-marcella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which solo single by Marcella Detroit reached No. 11 in the UK in 1994?",
+      "answers": [
+        "I'm No Angel",
+        "I Believe",
+        "Perfect World",
+        "Boy"
+      ],
+      "correctAnswer": "I Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the UK chart peak of Marcella Detroit's duet Ain't Nothing Like the Real Thing?",
+      "answers": [
+        "11",
+        "15",
+        "24",
+        "33"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit single reached No. 33 in the UK in 1994?",
+      "answers": [
+        "I Believe",
+        "Perfect World",
+        "I'm No Angel",
+        "Boy"
+      ],
+      "correctAnswer": "I'm No Angel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit single reached No. 100 in the UK in 1995?",
+      "answers": [
+        "Perfect World",
+        "Boy",
+        "I Hate You Now",
+        "I Believe"
+      ],
+      "correctAnswer": "Perfect World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1995",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit single reached No. 96 in the UK in 1996?",
+      "answers": [
+        "Boy",
+        "I Hate You Now",
+        "Perfect World",
+        "I'm No Angel"
+      ],
+      "correctAnswer": "I Hate You Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the UK Singles Chart peak of Marcella Detroit's Boy?",
+      "answers": [
+        "33",
+        "67",
+        "83",
+        "96"
+      ],
+      "correctAnswer": "83",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "What was the UK Albums Chart peak of Marcella Detroit's Jewel?",
+      "answers": [
+        "3",
+        "9",
+        "15",
+        "27"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "How many weeks did Marcella Detroit's Jewel spend on the main UK Albums Chart?",
+      "answers": [
+        "Three",
+        "Six",
+        "Nine",
+        "Twelve"
+      ],
+      "correctAnswer": "Six",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician played Hammond organ on Marcella Detroit's James Brown?",
+      "answers": [
+        "Jools Holland",
+        "Rick Wakeman",
+        "Elton John",
+        "Steve Winwood"
+      ],
+      "correctAnswer": "Jools Holland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which German singer released a cover of Marcella Detroit's I Believe in 2005?",
+      "answers": [
+        "Nena",
+        "Joana Zimmer",
+        "Sandra",
+        "Cascada"
+      ],
+      "correctAnswer": "Joana Zimmer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2005",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which solo album followed Marcella Detroit's Jewel?",
+      "answers": [
+        "Feeler",
+        "Gray Matterz",
+        "Marcella",
+        "The Vehicle"
+      ],
+      "correctAnswer": "Feeler",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/marcella-detroit-mn0000675984"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit album from 2001 contains Lust for Like?",
+      "answers": [
+        "Dancing Madly Sideways",
+        "Feeler",
+        "Jewel",
+        "The Vehicle"
+      ],
+      "correctAnswer": "Dancing Madly Sideways",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2001",
+        "Albums",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which blues album was released by the Marcy Levy Band in 2006?",
+      "answers": [
+        "The Upside of Being Down",
+        "Dancing Madly Sideways",
+        "Feeler",
+        "The Vehicle"
+      ],
+      "correctAnswer": "The Upside of Being Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2006",
+        "Albums",
+        "Source: https://www.lanceastonmusicpublishing.com/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Complete the Marcella Detroit album title: The ___ (2013).",
+      "answers": [
+        "Journey",
+        "Vehicle",
+        "Road",
+        "Machine"
+      ],
+      "correctAnswer": "Vehicle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/marcella-detroit-mn0000675984"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit album followed The Vehicle in her solo discography?",
+      "answers": [
+        "Jewel",
+        "Feeler",
+        "Gray Matterz",
+        "Marcella"
+      ],
+      "correctAnswer": "Gray Matterz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2015",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/marcella-detroit-mn0000675984"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which festive EP did Marcella Detroit release in 2011?",
+      "answers": [
+        "Happy Holiday!",
+        "Christmas Wishes",
+        "Winter Songs",
+        "Christmas Calling"
+      ],
+      "correctAnswer": "Happy Holiday!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "christmas",
+        "EPs",
+        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which traditional Chanukah song appears on Marcella Detroit's Happy Holiday! EP?",
+      "answers": [
+        "Rock of Ages",
+        "Dreidel Dreidel Dreidel",
+        "Hanukkah Oh Hanukkah",
+        "Light One Candle"
+      ],
+      "correctAnswer": "Rock of Ages",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "Holiday music",
+        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Christmas carol did Marcella Detroit record a cappella on Happy Holiday!?",
+      "answers": [
+        "Silent Night",
+        "O Holy Night",
+        "Away in a Manger",
+        "The First Noel"
+      ],
+      "correctAnswer": "O Holy Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2011",
+        "christmas",
+        "Carols",
+        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Levy co-written song received a Three Million performance award at the 2004 BMI London Awards?",
+      "answers": [
+        "Lay Down Sally",
+        "Stay",
+        "The Core",
+        "Promises"
+      ],
+      "correctAnswer": "Lay Down Sally",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2004",
+        "Awards",
+        "Source: https://www.bmi.com/press-release/bmi_london_awards_song_list1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which ITV singing competition did Marcella Detroit finish third in during 2010?",
+      "answers": [
+        "The Voice UK",
+        "Popstar to Operastar",
+        "The X Factor",
+        "Fame Academy"
+      ],
+      "correctAnswer": "Popstar to Operastar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2010",
+        "Television",
+        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which costume did Marcella Detroit wear on the UK Masked Singer in 2026?",
+      "answers": [
+        "Gargoyle",
+        "Red Panda",
+        "Sloth",
+        "Moth"
+      ],
+      "correctAnswer": "Gargoyle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2026",
+        "Television",
+        "Source: https://www.radiotimes.com/tv/entertainment/the-masked-singer-2026-season-7-line-up"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "internal": "31 distinct normalized stems, four unique choices and correct answer. No permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.",
+    "pack": "Provisional 804; absent from music-audit-index tree, other branches not checked."
+  },
+  "pictures": {
+    "status": "Pending source and rights research",
+    "albumCandidates": [
+      "Marcella",
+      "Jewel",
+      "Feeler",
+      "Dancing Madly Sideways",
+      "The Vehicle",
+      "Gray Matterz"
+    ]
+  },
+  "outstanding": [
+    "Full archive and cross-branch duplicate check, legacy pack index, confirm pack availability on all branches.",
+    "Further catalogue, B-sides, session credits, awards, later releases and permitted public-domain lyric questions (O Holy Night identified; check existing bank first).",
+    "Pictures, permanent IDs and integration."
+  ]
+}
