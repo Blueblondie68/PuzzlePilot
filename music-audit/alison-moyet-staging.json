@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 200 written questions with provisional IDs; not connected",
+  "status": "HELD — 200 written questions with provisional IDs, four public-domain missing-lyrics questions; held pack file prepared, not live",
   "originalPacks": [
     19,
     24,
@@ -4857,11 +4857,17 @@
       "count": 200,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
+    },
+    "heldPackFile": {
+      "path": "quiz_pack812.js",
+      "count": 200,
+      "commit": "b0df23baba0004b0e00ed5d6a45dda9adde7746d"
     }
   },
   "outstanding": [
-    "All ten solo albums track-by-track, original and deluxe credits, singles B-sides and rare recordings, international charts and near misses, full awards nominations, collaborations, stage and film/TV work, touring and updates through November 2026.",
-    "Pictures, public-domain lyric candidates (including Voice standards; check individual rights), title completion, bank-wide duplicate and ID checks.",
+    "Complete remaining catalogue and award checks, especially UK singles peaks not yet covered, individual certifications, minor awards and nominations; factual review remains open.",
+    "Picture file transfer, app rendering, artwork permission and masking; contextual drafts held separately.",
+    "Revalidate IDs and any new or revised stems against the bank and both branches before integration.",
     "Do not connect to live bank until authorised."
   ],
   "lyrics": {
@@ -5080,5 +5086,135 @@
     "music_16958",
     "music_16959",
     "music_16960"
-  ]
+  ],
+  "pictures": {
+    "photos": [
+      {
+        "file": "Alison_Moyet_-_Key_Tour_-_Ipswich_Regent_1st_March_2025.jpg",
+        "dir": "c/c2",
+        "credit": "Steve Knight",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "question": "This photograph documents Alison Moyet's Key tour at the Regent Theatre in March 2025. Which Suffolk town hosted the concert?",
+        "answers": [
+          "Ipswich",
+          "Bury St Edmunds",
+          "Lowestoft",
+          "Sudbury"
+        ],
+        "correctAnswer": "Ipswich",
+        "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_-_Key_Tour_-_Ipswich_Regent_1st_March_2025.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Alison_Moyet_-_Key_Tour_-_Ipswich_Regent_1st_March_2025.jpg",
+        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+      },
+      {
+        "file": "Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
+        "dir": "4/4b",
+        "credit": "Sebastian Wallroth",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "question": "This photograph shows Alison Moyet at the Tempodrom on 22 September 2026. In which German city is that venue?",
+        "answers": [
+          "Berlin",
+          "Hamburg",
+          "Munich",
+          "Cologne"
+        ],
+        "correctAnswer": "Berlin",
+        "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Alison_Moyet_2026_at_Tempodrom_Berlin_16.jpg",
+        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+      },
+      {
+        "file": "Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
+        "dir": "7/7e",
+        "credit": "Man Alive! (Phil King)",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "question": "At which Manchester venue did Alison Moyet perform with Jools Holland's Rhythm and Blues Orchestra in December 2010, as documented in this photograph?",
+        "answers": [
+          "Apollo Theatre",
+          "Bridgewater Hall",
+          "Albert Hall",
+          "Manchester Academy"
+        ],
+        "correctAnswer": "Apollo Theatre",
+        "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Alison_Moyet_with_Jools_Holland_and_his_Rhythm_and_Blues_Orchestra.jpg",
+        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+      },
+      {
+        "file": "Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
+        "dir": "7/7a",
+        "credit": "Hinnerk Rümenapf",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "question": "This 2013 photograph was taken during Alison Moyet's concert at Grünspan. In which German city is Grünspan?",
+        "answers": [
+          "Hamburg",
+          "Berlin",
+          "Düsseldorf",
+          "Frankfurt"
+        ],
+        "correctAnswer": "Hamburg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Alison_Moyet_346-0010-hinnerk-ruemenapf.jpg",
+        "status": "Original opened and inspected; attribution and licence verified; not locally transferred or app-tested. Contextual draft; no new ID."
+      }
+    ],
+    "albumCovers": [
+      {
+        "title": "Alf",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Raindancing",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Hoodoo",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Essex",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Hometime",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Voice",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "The Turn",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "the minutes",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Other",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      },
+      {
+        "title": "Key",
+        "source": "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "status": "Artwork rights and title masking not established; held"
+      }
+    ],
+    "localDownload": "Attempted 2010 concert photograph; upload.wikimedia.org DNS resolution failed in local container.",
+    "status": "Four licensed concert photographs located; ten cover candidates held. No picture questions included in written pack."
+  }
 }
