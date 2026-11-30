@@ -2605,12 +2605,189 @@
           "hits": []
         }
       ],
-      "notes": "Bank snapshot normalised FNV-1a hashes compared locally; newer connected files inspected for exact normalised overlaps. Staging and held packs not yet checked in this pass."
+      "notes": "Normalised exact wording compared with original bank snapshot, five newer connected packs, six held pack files and 29 other staging files. No claim of semantic equivalence or ID validation. Snapshot comparison recorded in prior pass.",
+      "heldAndStagingComparisons": [
+        {
+          "path": "quiz_pack820.js",
+          "count": 8,
+          "hits": []
+        },
+        {
+          "path": "quiz_pack822.js",
+          "count": 101,
+          "hits": []
+        },
+        {
+          "path": "quiz_pack833.js",
+          "count": 84,
+          "hits": []
+        },
+        {
+          "path": "quiz_pack835.js",
+          "count": 68,
+          "hits": []
+        },
+        {
+          "path": "quiz_pack837.js",
+          "count": 69,
+          "hits": []
+        },
+        {
+          "path": "quiz_pack839.js",
+          "count": 148,
+          "hits": []
+        },
+        {
+          "path": "music-audit/4-non-blondes-staging.json",
+          "count": 71,
+          "hits": []
+        },
+        {
+          "path": "music-audit/abba-written-verification.json",
+          "count": 318,
+          "hits": []
+        },
+        {
+          "path": "music-audit/ace-staging.json",
+          "count": 72,
+          "hits": []
+        },
+        {
+          "path": "music-audit/alison-moyet-staging.json",
+          "count": 245,
+          "hits": []
+        },
+        {
+          "path": "music-audit/all-saints-staging.json",
+          "count": 216,
+          "hits": []
+        },
+        {
+          "path": "music-audit/all-time-low-staging.json",
+          "count": 124,
+          "hits": []
+        },
+        {
+          "path": "music-audit/allan-clarke-staging.json",
+          "count": 74,
+          "hits": []
+        },
+        {
+          "path": "music-audit/almost-alone-staging.json",
+          "count": 8,
+          "hits": []
+        },
+        {
+          "path": "music-audit/aloe-blacc-staging.json",
+          "count": 101,
+          "hits": []
+        },
+        {
+          "path": "music-audit/altered-images-staging.json",
+          "count": 210,
+          "hits": []
+        },
+        {
+          "path": "music-audit/althea-donna-staging.json",
+          "count": 57,
+          "hits": []
+        },
+        {
+          "path": "music-audit/annie-lennox-staging.json",
+          "count": 251,
+          "hits": []
+        },
+        {
+          "path": "music-audit/bananarama-staging.json",
+          "count": 230,
+          "hits": []
+        },
+        {
+          "path": "music-audit/bangles-staging.json",
+          "count": 155,
+          "hits": []
+        },
+        {
+          "path": "music-audit/bluebells-staging.json",
+          "count": 106,
+          "hits": []
+        },
+        {
+          "path": "music-audit/brotherhood-of-man-staging.json",
+          "count": 41,
+          "hits": []
+        },
+        {
+          "path": "music-audit/bucks-fizz-staging.json",
+          "count": 21,
+          "hits": []
+        },
+        {
+          "path": "music-audit/buggles-picture-and-handover.json",
+          "count": 2,
+          "hits": []
+        },
+        {
+          "path": "music-audit/carpenters-staging.json",
+          "count": 48,
+          "hits": []
+        },
+        {
+          "path": "music-audit/cilla-black-picture-staging.json",
+          "count": 17,
+          "hits": []
+        },
+        {
+          "path": "music-audit/cilla-black-written-staging.json",
+          "count": 24,
+          "hits": []
+        },
+        {
+          "path": "music-audit/dave-stewart-staging.json",
+          "count": 140,
+          "hits": []
+        },
+        {
+          "path": "music-audit/eurythmics-staging.json",
+          "count": 257,
+          "hits": []
+        },
+        {
+          "path": "music-audit/liberty-x-staging.json",
+          "count": 10,
+          "hits": []
+        },
+        {
+          "path": "music-audit/marcella-detroit-staging.json",
+          "count": 161,
+          "hits": []
+        },
+        {
+          "path": "music-audit/shakespears-sister-staging.json",
+          "count": 152,
+          "hits": []
+        },
+        {
+          "path": "music-audit/siobhan-fahey-staging.json",
+          "count": 56,
+          "hits": []
+        },
+        {
+          "path": "music-audit/tourists-staging.json",
+          "count": 86,
+          "hits": []
+        },
+        {
+          "path": "music-audit/weather-girls-staging.json",
+          "count": 121,
+          "hits": []
+        }
+      ]
     }
   },
   "outstanding": [
-    "Remaining targeted catalogue and factual checks; BPI records supplied and recorded, US album gold confirmed historically; current RIAA single certifications not independently established.",
-    "Full comparisons against newer connected and held packs and staging files; ID allocation/checks; licensed photos and masked covers.",
+    "Final catalogue/factual review; latest US certification levels not established.",
+    "Allocate and validate IDs against all applicable branches; prepare licensed photos and masked album covers.",
     "No live integration until Neon permits."
   ]
 }
