@@ -1,7 +1,7 @@
 {
   "artist": "Alvin Lee",
   "proposedPack": 828,
-  "status": "HELD — 81 written drafts; no IDs or live connection",
+  "status": "HELD — 88 written drafts; no IDs or live connection",
   "originalPacks": [
     154
   ],
@@ -1689,7 +1689,8 @@
         "Alvin Lee",
         "Artist: Alvin Lee",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Alvin_Lee"
+        "Source: https://en.wikipedia.org/wiki/Alvin_Lee",
+        "Source: https://www.allmusic.com/album/the-session-mw0000650415"
       ],
       "dailyEligible": true
     },
@@ -1710,7 +1711,155 @@
         "Alvin Lee",
         "Artist: Alvin Lee",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Alvin_Lee"
+        "Source: https://en.wikipedia.org/wiki/Alvin_Lee",
+        "Source: https://www.allmusic.com/album/the-20th-anniversary-of-rock-n-roll-mw0000852783"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which George Harrison solo album features guitar contributions from Alvin Lee?",
+      "answers": [
+        "Living in the Material World",
+        "Extra Texture",
+        "Thirty Three & 1/3",
+        "Dark Horse"
+      ],
+      "correctAnswer": "Dark Horse",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/mn0000011620"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which group recorded The Place I Love, featuring Alvin Lee and produced by George Harrison?",
+      "answers": [
+        "Stealers Wheel",
+        "Pilot",
+        "Splinter",
+        "Badfinger"
+      ],
+      "correctAnswer": "Splinter",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/the-place-i-love-mw0000850665"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which label first released Splinter's debut album featuring Alvin Lee?",
+      "answers": [
+        "Ring O' Records",
+        "Dark Horse Records",
+        "Swan Song Records",
+        "Apple Records"
+      ],
+      "correctAnswer": "Dark Horse Records",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Record labels",
+        "Source: https://www.allmusic.com/album/the-place-i-love-mw0000850665"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which song appeared on the B-side of Alvin Lee and Mylon LeFevre's single So Sad?",
+      "answers": [
+        "On the Road to Freedom",
+        "Fallen Angel",
+        "Carry My Load",
+        "Lay Me Back"
+      ],
+      "correctAnswer": "On the Road to Freedom",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/So_Sad"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which song from Alvin Lee and Mylon LeFevre's 1973 album was released as a French seven-inch single that year?",
+      "answers": [
+        "Funny",
+        "Riffin",
+        "Carry My Load",
+        "Fallen Angel"
+      ],
+      "correctAnswer": "Fallen Angel",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Singles",
+        "Source: https://www.popsike.com/ALVIN-LEE-MYLON-LEFEVRE-Fallen-Angel-1973-French-7-vinyl-TEN-YEARS-AFTER/314614835394.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1972 Ten Years After compilation contained their early singles Portable People and The Sounds?",
+      "answers": [
+        "Watt",
+        "Recorded Live",
+        "Alvin Lee and Company",
+        "A Space in Time"
+      ],
+      "correctAnswer": "Alvin Lee and Company",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Compilations",
+        "Source: https://alvinlee.com/1972-january-to-june/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvin Lee",
+      "question": "Which 1997 Alvin Lee and Ten Years After compilation first released Fight for Your Rights and I Love You When You Rock and Roll?",
+      "answers": [
+        "The Last Show",
+        "Solid Rock",
+        "Pure Blues",
+        "The Anthology"
+      ],
+      "correctAnswer": "Solid Rock",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alvin Lee",
+        "Artist: Alvin Lee",
+        "Compilations",
+        "Source: https://alvinlee.com/the-music/"
       ],
       "dailyEligible": true
     }
@@ -1767,6 +1916,22 @@
         "https://en.wikipedia.org/wiki/Alvin_Lee"
       ],
       "notes": "Official discography track and musician credits inspected for Let It Rock, Rocket Fuel, The Last Show and 2017 archival concert. Artist's memorial page identifies Big Red. Contemporary gold-disc reporting located on artist archive; direct RIAA result still not established. American Blues Scene 2023 retrospective reports no Grammy win or Rock Hall induction; does not establish absence of every award nomination. No negative award question added. Session credits for Jerry Lee Lewis and Bo Diddley need original album corroboration."
+    },
+    "sessionVerification": {
+      "date": "2026-11-30",
+      "added": 7,
+      "notes": "Jerry Lee Lewis and Bo Diddley guest credits independently corroborated by AllMusic; George Harrison and Splinter credits confirmed. French Fallen Angel single corroborated by physical record listing and austriancharts. Direct RIAA award record not located; US platinum retained as attributed to artist website, corroborated by AllMusic. No personal award claims added without evidence. Full bank duplicate checks pending.",
+      "sources": [
+        "https://www.allmusic.com/artist/mn0000011620",
+        "https://www.allmusic.com/album/the-place-i-love-mw0000850665",
+        "https://en.wikipedia.org/wiki/So_Sad",
+        "https://www.popsike.com/ALVIN-LEE-MYLON-LEFEVRE-Fallen-Angel-1973-French-7-vinyl-TEN-YEARS-AFTER/314614835394.html",
+        "https://alvinlee.com/1972-january-to-june/",
+        "https://alvinlee.com/the-music/",
+        "https://www.allmusic.com/album/the-session-mw0000650415",
+        "https://www.allmusic.com/album/the-20th-anniversary-of-rock-n-roll-mw0000852783",
+        "https://www.allmusic.com/artist/ten-years-after-mn0000020050"
+      ]
     }
   },
   "outstanding": [
