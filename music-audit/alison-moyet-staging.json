@@ -5552,10 +5552,10 @@
       "lesserAwards": {
         "date": "2026-11-30",
         "goldeneEuropa": {
-          "status": "1985 recipient supported by German recipient list citing archived ARD chronology, and contemporaneous broadcast programme reconstruction confirms performance of For You Only. Exact category and original award archive not directly confirmed; no question added.",
+          "status": "1985 win confirmed by contemporary firsthand report of Adam Zapletal, DJ/producer at SR2/Europawelle Saar, in Music & Media, 25 November 1985, printed p.20. Exact award category not specified; question limited to award name. Page image request returned 403, text directly retrieved.",
           "sources": [
-            "https://de.wikipedia.org/wiki/Goldene_Europa",
-            "https://abbaontv.com/programmes/1985/39623"
+            "https://www.worldradiohistory.com/UK/Music-and-Media/80s/1985/M%26M-1985-11-25.pdf",
+            "https://www.abbaontv.com/programmes/1985/39623"
           ]
         },
         "classicPop": {
@@ -5573,7 +5573,8 @@
         "page": 1,
         "findings": "Music Week dated 8 December 1984 reports silver for All Cried Out and gold for Alf, presented by Andy Peebles after Dominion concerts. This documents early awards, not the eventual four-times-platinum level. It also lists the female nominees for the February 1985 ceremony, which was described at the time as the 1984 industry awards. Do not conflate this with the February 1984 ceremony.",
         "limitation": "Indexed full text retrieved; page image returned HTTP 403. No new question added."
-      }
+      },
+      "pendingWrittenQuestions": "One new sourced Goldene Europa question passed internal stem and fact-overlap check; ZIP unavailable in current room, full bank comparisons and ID assignment pending. Held 217-question pack unchanged."
     }
   },
   "outstanding": [
@@ -6192,7 +6193,30 @@
         "instructions": "Original release cover, mask all answer-revealing text; verify recognisability and rights before release. Use neutral asset filename. Do not expose source filename or credits revealing answer until after response."
       }
     ],
-    "localDownload": "Retried Wikimedia original on 2026-11-30; container DNS resolution failed before any bytes were received.",
+    "localDownload": "2026-11-30 latest retry of Ipswich original failed DNS resolution (curl exit 6); no bytes received.",
     "status": "Four contextual photograph drafts and ten cover question drafts staged. All remain separate from the 217 written questions; no IDs, no image binaries, no live integration. Cover rights and actual picture testing outstanding."
-  }
+  },
+  "pendingWrittenQuestions": [
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which German entertainment award did Alison Moyet receive in 1985?",
+      "answers": [
+        "Bambi",
+        "Goldene Europa",
+        "Echo",
+        "Goldene Kamera"
+      ],
+      "correctAnswer": "Goldene Europa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/UK/Music-and-Media/80s/1985/M%26M-1985-11-25.pdf"
+      ],
+      "dailyEligible": true
+    }
+  ]
 }
