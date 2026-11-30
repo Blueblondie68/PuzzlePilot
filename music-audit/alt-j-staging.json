@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 110 written drafts; no IDs or live connection",
+  "status": "HELD — 111 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -2329,6 +2329,27 @@
         "Source: BPI BRIT Certified, user-provided screenshots dated 30 November 2026 (https://www.bpi.co.uk/brit-certified/)"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which two alt-J singles received US gold certification on 28 January 2016?",
+      "answers": [
+        "Taro and Matilda",
+        "Breezeblocks and Left Hand Free",
+        "Tessellate and Fitzpleasure",
+        "Something Good and Hunger of the Pine"
+      ],
+      "correctAnswer": "Breezeblocks and Left Hand Free",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Certifications",
+        "Source: https://www.riaa.com/wp-content/uploads/2016/03/RIAAJANFEB2016AWARDS.pdf#page=5"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2546,6 +2567,45 @@
       "added": 8,
       "revised": 1,
       "notes": "All twelve records transcribed from six user-provided BPI screenshots. Grouped silver awards to avoid eleven near-identical prompts. All nine new/revised prompts passed normalised wording comparison against local 81,965-question bank.json; internal format checks passed. Newer packs and staging comparisons remain pending."
+    },
+    "riaaHistorical": {
+      "source": "https://www.riaa.com/wp-content/uploads/2016/03/RIAAJANFEB2016AWARDS.pdf#page=5",
+      "date": "2026-11-30",
+      "notes": "Original RIAA January–February 2016 awards PDF page 5 visually inspected. Both singles received digital gold on 28 January 2016. Latest levels not independently confirmed."
+    },
+    "duplicatePass": {
+      "date": "2026-11-30",
+      "bankSnapshotCount": 81965,
+      "bankSnapshotPrompts": 111,
+      "bankSnapshotHashMatches": 0,
+      "connectedComparisons": [
+        {
+          "pack": 823,
+          "count": 187,
+          "hits": []
+        },
+        {
+          "pack": 825,
+          "count": 100,
+          "hits": []
+        },
+        {
+          "pack": 827,
+          "count": 169,
+          "hits": []
+        },
+        {
+          "pack": 829,
+          "count": 159,
+          "hits": []
+        },
+        {
+          "pack": 831,
+          "count": 121,
+          "hits": []
+        }
+      ],
+      "notes": "Bank snapshot normalised FNV-1a hashes compared locally; newer connected files inspected for exact normalised overlaps. Staging and held packs not yet checked in this pass."
     }
   },
   "outstanding": [
