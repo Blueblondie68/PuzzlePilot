@@ -1090,11 +1090,23 @@
       "highestAdditionalMusicId": 17615,
       "reservedRange": "music_17616–music_17660",
       "notes": "All comparison files fetched; original snapshot checked locally using normalised FNV-1a prompt hashes. Existing legacy question music_13265 retained; music_13266 mentions Alto Reed only as a distractor. Exact wording checks do not guarantee semantic uniqueness. Transfer branch pack SHAs previously confirmed equal to master; no loader change."
+    },
+    "lyricsReview": {
+      "date": "2026-11-30",
+      "sources": [
+        "https://www.last.fm/music/Alto%2BReed",
+        "https://music.apple.com/us/artist/alto-reed/352850467"
+      ],
+      "notes": "No copyright-cleared lyric excerpt established from accessible tracks. Full track listings not independently available from Apple album pages; do not claim definitive absence of PD repertoire. No lyric questions added."
+    },
+    "hotRockFollowup": {
+      "date": "2026-11-30",
+      "notes": "Musicbase lists a 2003 Motor City Records CD; an indexed marketplace listing names Hot Rock and Miss Hawaiian Tropic International but does not independently establish label/year. Keep pending; no active question restored."
     }
   },
   "outstanding": [
-    "Picture sources, asset preparation and picture validation; public-domain cover lyric review.",
-    "Uncorroborated Hot Rock question held separately; no current claim that exhaustive factual research is complete.",
+    "Photo download and quality check, album cover permission and preparation; no picture count yet.",
+    "Full solo track lists and further public-domain repertoire verification if sources emerge; Hot Rock held separately.",
     "No live connection until Neon permits."
   ],
   "pendingVerifiedQuestions": [
@@ -1167,5 +1179,28 @@
     "music_17658",
     "music_17659",
     "music_17660"
-  ]
+  ],
+  "pictures": {
+    "status": "HOLD — candidate photo verified, transfer failed, quality marginal; covers not cleared",
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Alto_Reed_2019_01_(cropped).jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Alto_Reed_2019_01_%28cropped%29.jpg",
+      "credit": "Montanabw; cropped by TDKR Chicago 101",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2019-01-29",
+      "notes": "Source caption names musician at Bob Seger concert. Web preview inspected: low resolution and strong magenta lighting, marginal for identification. Direct container download failed. Prefer clearer licensed image if available. No picture ID allocated."
+    },
+    "covers": [
+      {
+        "title": "Cool Breeze",
+        "source": "https://music.apple.com/us/album/cool-breeze/352880252"
+      },
+      {
+        "title": "RockHits",
+        "source": "https://music.apple.com/us/album/rockhits/352850466"
+      }
+    ],
+    "coverNotes": "Both album artworks documented; rights and suitable distractor set unresolved; no images downloaded or masked."
+  }
 }
