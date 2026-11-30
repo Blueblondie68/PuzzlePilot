@@ -1,0 +1,742 @@
+{
+  "artist": "Alvvays",
+  "proposedPack": 830,
+  "status": "HELD — 33 written drafts; no IDs or live connection",
+  "originalPacks": [
+    131
+  ],
+  "originalQuestionIds": [
+    "music_11167",
+    "music_11168",
+    "music_11169",
+    "music_11170",
+    "music_11171",
+    "music_11172",
+    "music_11173",
+    "music_11174",
+    "music_11175",
+    "music_11176"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who is the lead vocalist and guitarist of Alvvays?",
+      "answers": [
+        "Molly Rankin",
+        "Kerri MacLellan",
+        "Sheridan Riley",
+        "Abbey Blackwell"
+      ],
+      "correctAnswer": "Molly Rankin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays member plays keyboards and provides vocals?",
+      "answers": [
+        "Sheridan Riley",
+        "Abbey Blackwell",
+        "Molly Rankin",
+        "Kerri MacLellan"
+      ],
+      "correctAnswer": "Kerri MacLellan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays guitarist co-writes songs with Molly Rankin?",
+      "answers": [
+        "Shawn Everett",
+        "Graham Walsh",
+        "Alec O'Hanley",
+        "Chad VanGaalen"
+      ],
+      "correctAnswer": "Alec O'Hanley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://blog.roughtrade.com/album-of-the-month-october-2022/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who played drums on Alvvays' Blue Rev album?",
+      "answers": [
+        "Molly Rankin",
+        "Sheridan Riley",
+        "Abbey Blackwell",
+        "Kerri MacLellan"
+      ],
+      "correctAnswer": "Sheridan Riley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who played bass in the new rhythm section on Blue Rev?",
+      "answers": [
+        "Abbey Blackwell",
+        "Sheridan Riley",
+        "Molly Rankin",
+        "Kerri MacLellan"
+      ],
+      "correctAnswer": "Abbey Blackwell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Personnel",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-blue-rev?goal=0_1236e41aa2-f82eec21bd-80100073"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "In which country did Alvvays form?",
+      "answers": [
+        "Australia",
+        "Ireland",
+        "New Zealand",
+        "Canada"
+      ],
+      "correctAnswer": "Canada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "History",
+        "Source: https://transgressiverecords.com/artist/alvvays/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "In which Canadian city are Alvvays based?",
+      "answers": [
+        "Montreal",
+        "Ottawa",
+        "Toronto",
+        "Vancouver"
+      ],
+      "correctAnswer": "Toronto",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "History",
+        "Source: https://alvvays.bandcamp.com/album/antisocialites"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "On which island did Molly Rankin and Kerri MacLellan grow up?",
+      "answers": [
+        "Manitoulin Island",
+        "Cape Breton Island",
+        "Vancouver Island",
+        "Newfoundland"
+      ],
+      "correctAnswer": "Cape Breton Island",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "History",
+        "Source: https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Canadian folk group featured Molly Rankin's father, John Morris Rankin?",
+      "answers": [
+        "The Rankin Family",
+        "Great Big Sea",
+        "The Irish Rovers",
+        "The Barra MacNeils"
+      ],
+      "correctAnswer": "The Rankin Family",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "History",
+        "Source: https://www.sfgate.com/local/article/alvvays-san-francisco-outside-lands-molly-rankin-18293740.php"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Canadian musician recorded Alvvays' debut album at his Yoko Eno studio?",
+      "answers": [
+        "Dan Snaith",
+        "Owen Pallett",
+        "Mac DeMarco",
+        "Chad VanGaalen"
+      ],
+      "correctAnswer": "Chad VanGaalen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which member of Holy Fuck helped mix the first Alvvays album?",
+      "answers": [
+        "Matt Schulz",
+        "Matt McQuaid",
+        "Graham Walsh",
+        "Brian Borcherdt"
+      ],
+      "correctAnswer": "Graham Walsh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song opens Alvvays' 2014 debut album?",
+      "answers": [
+        "Party Police",
+        "Adult Diversion",
+        "Archie, Marry Me",
+        "Next of Kin"
+      ],
+      "correctAnswer": "Adult Diversion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song closes the standard edition of Alvvays' debut album?",
+      "answers": [
+        "Red Planet",
+        "Dives",
+        "Atop a Cake",
+        "The Agency Group"
+      ],
+      "correctAnswer": "Red Planet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Complete this Alvvays song title: The Agency _____.",
+      "answers": [
+        "Team",
+        "Club",
+        "Band",
+        "Group"
+      ],
+      "correctAnswer": "Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Missing words: titles",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which bonus track appeared on the 2024 tenth-anniversary vinyl edition of Alvvays' first album?",
+      "answers": [
+        "Echolalia",
+        "Supine Equine",
+        "Underneath Us",
+        "Pecking Order"
+      ],
+      "correctAnswer": "Underneath Us",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Album editions",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays-10th-anniversary-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "What was the name of Alvvays' second studio album, released in 2017?",
+      "answers": [
+        "Underneath Us",
+        "Antisocialites",
+        "Blue Rev",
+        "Alvvays"
+      ],
+      "correctAnswer": "Antisocialites",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://alvvays.bandcamp.com/album/antisocialites"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song opens Antisocialites?",
+      "answers": [
+        "In Undertow",
+        "Dreams Tonite",
+        "Plimsoll Punks",
+        "Not My Baby"
+      ],
+      "correctAnswer": "In Undertow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://alvvays.bandcamp.com/album/antisocialites"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song closes Antisocialites?",
+      "answers": [
+        "Saved by a Waif",
+        "Dreams Tonite",
+        "Not My Baby",
+        "Forget About Life"
+      ],
+      "correctAnswer": "Forget About Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://alvvays.bandcamp.com/album/antisocialites"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which 2022 Alvvays album was named after a drink familiar from Molly Rankin's youth?",
+      "answers": [
+        "Alvvays",
+        "Underneath Us",
+        "Blue Rev",
+        "Antisocialites"
+      ],
+      "correctAnswer": "Blue Rev",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Who co-produced Blue Rev with Molly Rankin and Alec O'Hanley?",
+      "answers": [
+        "Chad VanGaalen",
+        "Shawn Everett",
+        "John Agnello",
+        "Graham Walsh"
+      ],
+      "correctAnswer": "Shawn Everett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://alvvays.bandcamp.com/album/blue-rev"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "In which US city did Alvvays record with Shawn Everett in 2021?",
+      "answers": [
+        "Los Angeles",
+        "Seattle",
+        "New York",
+        "Nashville"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Production",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-blue-rev?goal=0_1236e41aa2-f82eec21bd-80100073"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which song was the first single from Blue Rev?",
+      "answers": [
+        "Belinda Says",
+        "Many Mirrors",
+        "Easy On Your Own?",
+        "Pharmacist"
+      ],
+      "correctAnswer": "Pharmacist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Singles",
+        "Source: https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "How many tracks are on the standard Blue Rev album?",
+      "answers": [
+        "10",
+        "12",
+        "14",
+        "9"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Albums",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-blue-rev?goal=0_1236e41aa2-f82eec21bd-80100073"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Alvvays song was nominated for a Grammy in 2024?",
+      "answers": [
+        "Dreams Tonite",
+        "Belinda Says",
+        "Pharmacist",
+        "Many Mirrors"
+      ],
+      "correctAnswer": "Belinda Says",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://www.grammy.com/songs/belinda-says/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "In which Grammy category was Alvvays nominated in 2024?",
+      "answers": [
+        "Best Alternative Music Performance",
+        "Best Rock Song",
+        "Best Pop Duo/Group Performance",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Best Alternative Music Performance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://www.grammy.com/songs/belinda-says/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which Canadian music prize shortlisted all three Alvvays studio albums?",
+      "answers": [
+        "Mercury Prize",
+        "Choice Music Prize",
+        "Australian Music Prize",
+        "Polaris Music Prize"
+      ],
+      "correctAnswer": "Polaris Music Prize",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://polarismusicprize.ca/past-album-prize-winners-and-nominees/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which artist won the 2018 Polaris Music Prize ahead of Antisocialites?",
+      "answers": [
+        "Feist",
+        "Kaytranada",
+        "Jeremy Dutcher",
+        "Caribou"
+      ],
+      "correctAnswer": "Jeremy Dutcher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://polarismusicprize.ca/blog/jeremy-dutcher-has-won-the-2018-polaris-music-prize-for-the-album-wolastoqiyik-lintuwakonawa/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which artist won the 2023 Polaris Music Prize ahead of Blue Rev?",
+      "answers": [
+        "Haviah Mighty",
+        "Debby Friday",
+        "Jeremy Dutcher",
+        "Pierre Kwenders"
+      ],
+      "correctAnswer": "Debby Friday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://polarismusicprize.ca/blog/debby-friday-has-won-the-2023-polaris-music-prize-for-the-album-good-luck/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which two Alvvays albums won the Juno Award for Alternative Album of the Year?",
+      "answers": [
+        "Antisocialites and Blue Rev",
+        "Alvvays and Antisocialites",
+        "Alvvays and Blue Rev",
+        "Blue Rev and Underneath Us"
+      ],
+      "correctAnswer": "Antisocialites and Blue Rev",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Alvvays"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "What UK Albums Chart peak did Blue Rev achieve in 2022?",
+      "answers": [
+        "17",
+        "7",
+        "47",
+        "27"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "UK Charts",
+        "Source: https://transgressiverecords.com/artist/alvvays/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "What UK Albums Chart peak did Antisocialites achieve in 2017?",
+      "answers": [
+        "18",
+        "38",
+        "28",
+        "8"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/32619/alvvays/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which record label releases Alvvays' albums in the UK?",
+      "answers": [
+        "XL Recordings",
+        "Transgressive Records",
+        "Domino",
+        "Warp"
+      ],
+      "correctAnswer": "Transgressive Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Record labels",
+        "Source: https://transgressiverecords.com/artist/alvvays/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alvvays",
+      "question": "Which record label released the Alvvays debut in the US?",
+      "answers": [
+        "Polyvinyl Records",
+        "Sub Pop",
+        "Matador",
+        "Merge Records"
+      ],
+      "correctAnswer": "Polyvinyl Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alvvays",
+        "Artist: Alvvays",
+        "Record labels",
+        "Source: https://www.polyvinylrecords.com/products/alvvays-alvvays"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "first": "https://www.polyvinylrecords.com/products/alvvays-alvvays",
+      "ann": "https://www.polyvinylrecords.com/products/alvvays-alvvays-10th-anniversary-edition",
+      "second": "https://alvvays.bandcamp.com/album/antisocialites",
+      "third": "https://alvvays.bandcamp.com/album/blue-rev",
+      "bio": "https://www.allmusic.com/artist/alvvays-mn0003190902",
+      "label": "https://transgressiverecords.com/artist/alvvays/",
+      "nme": "https://www.nme.com/features/music-features/alvvays-interview-molly-rankin-blue-rev-2022-3321693",
+      "rough": "https://blog.roughtrade.com/album-of-the-month-october-2022/",
+      "gram": "https://www.grammy.com/songs/belinda-says/",
+      "pol": "https://polarismusicprize.ca/past-album-prize-winners-and-nominees/",
+      "pol18": "https://polarismusicprize.ca/blog/jeremy-dutcher-has-won-the-2018-polaris-music-prize-for-the-album-wolastoqiyik-lintuwakonawa/",
+      "pol23": "https://polarismusicprize.ca/blog/debby-friday-has-won-the-2023-polaris-music-prize-for-the-album-good-luck/",
+      "chart": "https://www.officialcharts.com/artist/32619/alvvays/",
+      "juno": "https://en.wikipedia.org/wiki/Alvvays",
+      "new": "https://www.polyvinylrecords.com/products/alvvays-blue-rev?goal=0_1236e41aa2-f82eec21bd-80100073",
+      "father": "https://www.sfgate.com/local/article/alvvays-san-francisco-outside-lands-molly-rankin-18293740.php"
+    },
+    "internal": "Unique normalised prompts and four distinct options. Existing ten performer questions retained. Grammy and Polaris official sources inspected; Juno wins supported by secondary source pending direct official result check."
+  },
+  "outstanding": [
+    "Further track, singles, B-sides, solo and personnel history; international chart and certification checks; direct Juno verification, lesser awards.",
+    "Public-domain lyric review, pictures and bank-wide wording/ID checks.",
+    "No live connection until Neon permits."
+  ]
+}
