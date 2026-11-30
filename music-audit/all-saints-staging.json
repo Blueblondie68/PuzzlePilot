@@ -1,0 +1,870 @@
+{
+  "artist": "All Saints",
+  "proposedPack": 814,
+  "status": "HELD — first written draft, no IDs, no live connection",
+  "originalPacks": [
+    21,
+    82
+  ],
+  "originalQuestionIds": [
+    "music_0233",
+    "music_6327",
+    "music_6328",
+    "music_6329",
+    "music_6330",
+    "music_6331"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the original name of the group that became All Saints?",
+      "answers": [
+        "All Saints 1.9.7.5.",
+        "Saints 2000",
+        "Saints & Sinners",
+        "The Four Saints"
+      ],
+      "correctAnswer": "All Saints 1.9.7.5.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "In which year did the original All Saints trio form?",
+      "answers": [
+        "1995",
+        "1997",
+        "1990",
+        "1993"
+      ],
+      "correctAnswer": "1993",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many singers were in the original All Saints line-up?",
+      "answers": [
+        "Five",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What inspired the name All Saints?",
+      "answers": [
+        "A film title",
+        "A west London street",
+        "A church choir",
+        "A Canadian school"
+      ],
+      "correctAnswer": "A west London street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which early All Saints single reached No. 92 in the UK according to Official Charts?",
+      "answers": [
+        "Silver Shadow",
+        "Let's Get Started",
+        "One Strike",
+        "Rock Steady"
+      ],
+      "correctAnswer": "Silver Shadow",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "History",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which future All Saints member had been at school with Melanie Blatt?",
+      "answers": [
+        "Shaznay Lewis",
+        "Natalie Appleton",
+        "Emma Bunton",
+        "Nicole Appleton"
+      ],
+      "correctAnswer": "Nicole Appleton",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Members",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which two members of the classic All Saints quartet are sisters?",
+      "answers": [
+        "Nicole Appleton and Melanie Blatt",
+        "Natalie Appleton and Shaznay Lewis",
+        "Natalie and Nicole Appleton",
+        "Melanie Blatt and Shaznay Lewis"
+      ],
+      "correctAnswer": "Natalie and Nicole Appleton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Members",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK singles chart peak of All Saints' I Know Where It's At?",
+      "answers": [
+        "10",
+        "4",
+        "2",
+        "7"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single first reached No. 1 in the UK?",
+      "answers": [
+        "Never Ever",
+        "Bootie Call",
+        "Pure Shores",
+        "Black Coffee"
+      ],
+      "correctAnswer": "Never Ever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "In which month and year did Never Ever first top the UK singles chart?",
+      "answers": [
+        "November 1997",
+        "March 1998",
+        "July 1998",
+        "January 1998"
+      ],
+      "correctAnswer": "January 1998",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many UK No. 1 singles had All Saints achieved by the release of Testament?",
+      "answers": [
+        "Four",
+        "Six",
+        "Five",
+        "Three"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which band originally recorded Under the Bridge, later covered by All Saints?",
+      "answers": [
+        "R.E.M.",
+        "Red Hot Chili Peppers",
+        "Nirvana",
+        "Pearl Jam"
+      ],
+      "correctAnswer": "Red Hot Chili Peppers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Covers",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which group originally had a hit with Lady Marmalade before All Saints covered it?",
+      "answers": [
+        "Labelle",
+        "Sister Sledge",
+        "The Pointer Sisters",
+        "The Supremes"
+      ],
+      "correctAnswer": "Labelle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Covers",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK singles chart peak of All Saints' War of Nerves?",
+      "answers": [
+        "4",
+        "2",
+        "12",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did All Saints' Pure Shores spend at No. 1 on the UK singles chart?",
+      "answers": [
+        "Three",
+        "Four",
+        "Two",
+        "One"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which record outsold Pure Shores to become the UK's best-selling single of 2000?",
+      "answers": [
+        "Groovejet (If This Ain't Love)",
+        "Can We Fix It?",
+        "Black Coffee",
+        "Spinning Around"
+      ],
+      "correctAnswer": "Can We Fix It?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK singles chart peak of All Saints' All Hooked Up?",
+      "answers": [
+        "7",
+        "3",
+        "5",
+        "11"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK singles chart peak of All Saints' Rock Steady?",
+      "answers": [
+        "1",
+        "5",
+        "8",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK albums chart peak of All Saints' self-titled debut?",
+      "answers": [
+        "4",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints studio album topped the UK albums chart?",
+      "answers": [
+        "Testament",
+        "Saints & Sinners",
+        "Studio 1",
+        "Red Flag"
+      ],
+      "correctAnswer": "Saints & Sinners",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK albums chart peak of Studio 1?",
+      "answers": [
+        "40",
+        "15",
+        "18",
+        "3"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK albums chart peak of Red Flag?",
+      "answers": [
+        "6",
+        "10",
+        "15",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK albums chart peak of Testament?",
+      "answers": [
+        "18",
+        "40",
+        "15",
+        "3"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the UK albums chart peak of the All Saints compilation All Hits?",
+      "answers": [
+        "12",
+        "18",
+        "8",
+        "20"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which record label originally released the self-titled All Saints debut album?",
+      "answers": [
+        "London Records",
+        "Parlophone",
+        "Polydor",
+        "Virgin"
+      ],
+      "correctAnswer": "London Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "On what date was the debut All Saints album released in the UK according to the group?",
+      "answers": [
+        "24 November 1998",
+        "18 October 2000",
+        "10 November 2006",
+        "24 November 1997"
+      ],
+      "correctAnswer": "24 November 1997",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which two BRIT categories did All Saints win in 1998 for Never Ever?",
+      "answers": [
+        "British Breakthrough and British Dance Act",
+        "British Album and British Video",
+        "British Single and British Video",
+        "British Group and British Album"
+      ],
+      "correctAnswer": "British Single and British Video",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which film featured All Saints' Pure Shores on its soundtrack?",
+      "answers": [
+        "Sliding Doors",
+        "The Beach",
+        "Honest",
+        "Notting Hill"
+      ],
+      "correctAnswer": "The Beach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Film",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints member co-wrote Pure Shores with William Orbit?",
+      "answers": [
+        "Shaznay Lewis",
+        "Melanie Blatt",
+        "Nicole Appleton",
+        "Natalie Appleton"
+      ],
+      "correctAnswer": "Shaznay Lewis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which songwriting award did Pure Shores receive according to All Saints' official biography?",
+      "answers": [
+        "Mercury Prize",
+        "Grammy",
+        "Classic BRIT",
+        "Ivor Novello"
+      ],
+      "correctAnswer": "Ivor Novello",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which American producer collaborated with All Saints on their 2006 comeback single Rock Steady?",
+      "answers": [
+        "Pharrell Williams",
+        "Mark Ronson",
+        "Greg Kurstin",
+        "Timbaland"
+      ],
+      "correctAnswer": "Greg Kurstin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.allsaintsofficial.co.uk/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which member of All Saints did not appear alongside the other three in the 2000 film Honest?",
+      "answers": [
+        "Natalie Appleton",
+        "Shaznay Lewis",
+        "Melanie Blatt",
+        "Nicole Appleton"
+      ],
+      "correctAnswer": "Shaznay Lewis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Film",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who directed Honest, starring three members of All Saints?",
+      "answers": [
+        "Dave Stewart",
+        "Danny Boyle",
+        "Guy Ritchie",
+        "Richard Curtis"
+      ],
+      "correctAnswer": "Dave Stewart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Film",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which garage act collaborated with Melanie Blatt on Twenty4Seven?",
+      "answers": [
+        "DJ Luck & MC Neat",
+        "So Solid Crew",
+        "Oxide & Neutrino",
+        "Artful Dodger"
+      ],
+      "correctAnswer": "Artful Dodger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints compilation included Melanie Blatt's Twenty4Seven collaboration?",
+      "answers": [
+        "Red Flag",
+        "Testament",
+        "All Hits",
+        "The Remix Album"
+      ],
+      "correctAnswer": "All Hits",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Albums",
+        "Source: https://www.allsaintsofficial.co.uk/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which group did All Saints support on UK and Irish tour dates in 2014?",
+      "answers": [
+        "Boyzone",
+        "Backstreet Boys",
+        "Take That",
+        "Westlife"
+      ],
+      "correctAnswer": "Backstreet Boys",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Tours",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which song led the promotional campaign for All Saints' 2018 album Testament?",
+      "answers": [
+        "Love Lasts Forever",
+        "One Strike",
+        "Rock Steady",
+        "All Hooked Up"
+      ],
+      "correctAnswer": "Love Lasts Forever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Complete the All Saints title: One Woman ___.",
+      "answers": [
+        "Heart",
+        "World",
+        "Love",
+        "Man"
+      ],
+      "correctAnswer": "Man",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Complete the All Saints title: War of ___.",
+      "answers": [
+        "Hearts",
+        "Dreams",
+        "Nerves",
+        "Words"
+      ],
+      "correctAnswer": "Nerves",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Complete the All Saints title: All Hooked ___.",
+      "answers": [
+        "Out",
+        "Up",
+        "On",
+        "In"
+      ],
+      "correctAnswer": "Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/3467/all-saints/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "scope": "Artist index and loaded ZIP 81,965 questions show six existing performer questions; retained without repeating performer facts. First research pass based on official chart archive, 2018 Official Charts retrospective and artist official biography/discography. Internal format checked. Bank-wide duplicate comparisons, semantic overlap and IDs pending.",
+    "packNumber": "814 absent on master, music-audit-index and neon-transfer-optimisation trees."
+  },
+  "outstanding": [
+    "Detailed track lists and production/songwriting credits for five studio albums; early releases, B-sides, remixes, reissues, collaborations and later singles.",
+    "Complete line-up and career history, international charts, near-misses, BPI and other certifications, primary award and nomination research.",
+    "Picture candidates, cover masking and lawful reuse, public-domain missing lyric research, further missing-title questions.",
+    "Full duplicate/ID check and held pack creation; no live integration while Neon blocked."
+  ]
+}
