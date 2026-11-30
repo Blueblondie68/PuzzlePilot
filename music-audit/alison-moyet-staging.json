@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 200 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
+  "status": "HELD — 200 written questions with provisional IDs; not connected",
   "originalPacks": [
     19,
     24,
@@ -43,7 +43,8 @@
         "Source: https://www.officialcharts.com/artist/12673/alison-moyet/",
         "Source: https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F6&src=CalmView.Persons"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16761"
     },
     {
       "category": "Music",
@@ -64,7 +65,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16762"
     },
     {
       "category": "Music",
@@ -85,7 +87,8 @@
         "History",
         "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16763"
     },
     {
       "category": "Music",
@@ -106,7 +109,8 @@
         "History",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16764"
     },
     {
       "category": "Music",
@@ -127,7 +131,8 @@
         "History",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16765"
     },
     {
       "category": "Music",
@@ -148,7 +153,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16766"
     },
     {
       "category": "Music",
@@ -169,7 +175,8 @@
         "Production",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16767"
     },
     {
       "category": "Music",
@@ -190,7 +197,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16768"
     },
     {
       "category": "Music",
@@ -211,7 +219,8 @@
         "Singles",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16769"
     },
     {
       "category": "Music",
@@ -232,7 +241,8 @@
         "Labels",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16770"
     },
     {
       "category": "Music",
@@ -253,7 +263,8 @@
         "Live Aid",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16771"
     },
     {
       "category": "Music",
@@ -274,7 +285,8 @@
         "Live Aid",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16772"
     },
     {
       "category": "Music",
@@ -295,7 +307,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16773"
     },
     {
       "category": "Music",
@@ -316,7 +329,8 @@
         "Covers",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16774"
     },
     {
       "category": "Music",
@@ -337,7 +351,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16775"
     },
     {
       "category": "Music",
@@ -358,7 +373,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16776"
     },
     {
       "category": "Music",
@@ -379,7 +395,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16777"
     },
     {
       "category": "Music",
@@ -400,7 +417,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16778"
     },
     {
       "category": "Music",
@@ -421,7 +439,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16779"
     },
     {
       "category": "Music",
@@ -442,7 +461,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16780"
     },
     {
       "category": "Music",
@@ -463,7 +483,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16781"
     },
     {
       "category": "Music",
@@ -484,7 +505,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16782"
     },
     {
       "category": "Music",
@@ -505,7 +527,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16783"
     },
     {
       "category": "Music",
@@ -526,7 +549,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16784"
     },
     {
       "category": "Music",
@@ -547,7 +571,8 @@
         "Compilations",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16785"
     },
     {
       "category": "Music",
@@ -568,7 +593,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16786"
     },
     {
       "category": "Music",
@@ -589,7 +615,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16787"
     },
     {
       "category": "Music",
@@ -610,7 +637,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16788"
     },
     {
       "category": "Music",
@@ -631,7 +659,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16789"
     },
     {
       "category": "Music",
@@ -652,7 +681,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16790"
     },
     {
       "category": "Music",
@@ -673,7 +703,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16791"
     },
     {
       "category": "Music",
@@ -694,7 +725,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16792"
     },
     {
       "category": "Music",
@@ -715,7 +747,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16793"
     },
     {
       "category": "Music",
@@ -736,7 +769,8 @@
         "International charts",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16794"
     },
     {
       "category": "Music",
@@ -757,7 +791,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/alison-moyet/17121/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16795"
     },
     {
       "category": "Music",
@@ -778,7 +813,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/alison-moyet/17121/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16796"
     },
     {
       "category": "Music",
@@ -799,7 +835,8 @@
         "Awards",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16797"
     },
     {
       "category": "Music",
@@ -820,7 +857,8 @@
         "Awards",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16798"
     },
     {
       "category": "Music",
@@ -841,7 +879,8 @@
         "Awards",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16799"
     },
     {
       "category": "Music",
@@ -862,7 +901,8 @@
         "Labels",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16800"
     },
     {
       "category": "Music",
@@ -883,7 +923,8 @@
         "Labels",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16801"
     },
     {
       "category": "Music",
@@ -904,7 +945,8 @@
         "Production",
         "Source: https://www.opry.com/artists/alison-moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16802"
     },
     {
       "category": "Music",
@@ -925,7 +967,8 @@
         "Singles",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16803"
     },
     {
       "category": "Music",
@@ -946,7 +989,8 @@
         "Title completion",
         "Source: https://www.alisonmoyetmusic.com/discography/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16804"
     },
     {
       "category": "Music",
@@ -967,7 +1011,8 @@
         "Live releases",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16805"
     },
     {
       "category": "Music",
@@ -988,7 +1033,8 @@
         "Collaborations",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16806"
     },
     {
       "category": "Music",
@@ -1009,7 +1055,8 @@
         "Live releases",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16807"
     },
     {
       "category": "Music",
@@ -1030,7 +1077,8 @@
         "Albums",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16808"
     },
     {
       "category": "Music",
@@ -1051,7 +1099,8 @@
         "Albums",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16809"
     },
     {
       "category": "Music",
@@ -1072,7 +1121,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16810"
     },
     {
       "category": "Music",
@@ -1093,7 +1143,8 @@
         "Artwork",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16811"
     },
     {
       "category": "Music",
@@ -1114,7 +1165,8 @@
         "Singles",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16812"
     },
     {
       "category": "Music",
@@ -1135,7 +1187,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16813"
     },
     {
       "category": "Music",
@@ -1156,7 +1209,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16814"
     },
     {
       "category": "Music",
@@ -1177,7 +1231,8 @@
         "Career",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16815"
     },
     {
       "category": "Music",
@@ -1198,7 +1253,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/reissues/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16816"
     },
     {
       "category": "Music",
@@ -1219,7 +1275,8 @@
         "Tours",
         "Source: https://www.brightonandhovenews.org/2026/10/12/thankewwww-alison-moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16817"
     },
     {
       "category": "Music",
@@ -1240,7 +1297,8 @@
         "Film and TV",
         "Source: https://www.opry.com/artists/alison-moyet"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16818"
     },
     {
       "category": "Music",
@@ -1261,7 +1319,8 @@
         "Collaborations",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16819"
     },
     {
       "category": "Music",
@@ -1282,7 +1341,8 @@
         "Title completion",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16820"
     },
     {
       "category": "Music",
@@ -1303,7 +1363,8 @@
         "Title completion",
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16821"
     },
     {
       "category": "Music",
@@ -1324,7 +1385,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-deluxe-reissues-win-critical-praise/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16822"
     },
     {
       "category": "Music",
@@ -1345,7 +1407,8 @@
         "Covers",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16823"
     },
     {
       "category": "Music",
@@ -1366,7 +1429,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16824"
     },
     {
       "category": "Music",
@@ -1387,7 +1451,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16825"
     },
     {
       "category": "Music",
@@ -1408,7 +1473,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16826"
     },
     {
       "category": "Music",
@@ -1429,7 +1495,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16827"
     },
     {
       "category": "Music",
@@ -1450,7 +1517,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16828"
     },
     {
       "category": "Music",
@@ -1472,7 +1540,8 @@
         "christmas",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16829"
     },
     {
       "category": "Music",
@@ -1493,7 +1562,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16830"
     },
     {
       "category": "Music",
@@ -1514,7 +1584,8 @@
         "Live releases",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16831"
     },
     {
       "category": "Music",
@@ -1535,7 +1606,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16832"
     },
     {
       "category": "Music",
@@ -1556,7 +1628,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16833"
     },
     {
       "category": "Music",
@@ -1577,7 +1650,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16834"
     },
     {
       "category": "Music",
@@ -1598,7 +1672,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16835"
     },
     {
       "category": "Music",
@@ -1619,7 +1694,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16836"
     },
     {
       "category": "Music",
@@ -1640,7 +1716,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16837"
     },
     {
       "category": "Music",
@@ -1661,7 +1738,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16838"
     },
     {
       "category": "Music",
@@ -1682,7 +1760,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16839"
     },
     {
       "category": "Music",
@@ -1703,7 +1782,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16840"
     },
     {
       "category": "Music",
@@ -1724,7 +1804,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16841"
     },
     {
       "category": "Music",
@@ -1745,7 +1826,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16842"
     },
     {
       "category": "Music",
@@ -1766,7 +1848,8 @@
         "Production",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16843"
     },
     {
       "category": "Music",
@@ -1787,7 +1870,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16844"
     },
     {
       "category": "Music",
@@ -1808,7 +1892,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16845"
     },
     {
       "category": "Music",
@@ -1829,7 +1914,8 @@
         "Classical crossover",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16846"
     },
     {
       "category": "Music",
@@ -1850,7 +1936,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16847"
     },
     {
       "category": "Music",
@@ -1871,7 +1958,8 @@
         "Classical crossover",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16848"
     },
     {
       "category": "Music",
@@ -1892,7 +1980,8 @@
         "Covers",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16849"
     },
     {
       "category": "Music",
@@ -1913,7 +2002,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16850"
     },
     {
       "category": "Music",
@@ -1934,7 +2024,8 @@
         "Album variants",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16851"
     },
     {
       "category": "Music",
@@ -1955,7 +2046,8 @@
         "Live releases",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16852"
     },
     {
       "category": "Music",
@@ -1976,7 +2068,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16853"
     },
     {
       "category": "Music",
@@ -1997,7 +2090,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16854"
     },
     {
       "category": "Music",
@@ -2018,7 +2112,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16855"
     },
     {
       "category": "Music",
@@ -2039,7 +2134,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16856"
     },
     {
       "category": "Music",
@@ -2060,7 +2156,8 @@
         "Live releases",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16857"
     },
     {
       "category": "Music",
@@ -2084,7 +2181,8 @@
         "Source: https://en.wikisource.org/wiki/Coventry_Carol",
         "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16858"
     },
     {
       "category": "Music",
@@ -2107,7 +2205,8 @@
         "Source: https://www.lieder.net/lieder/get_text.html?SettingId=17449&TextId=15622",
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16859"
     },
     {
       "category": "Music",
@@ -2128,7 +2227,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alf/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16860"
     },
     {
       "category": "Music",
@@ -2149,7 +2249,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alf/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16861"
     },
     {
       "category": "Music",
@@ -2170,7 +2271,8 @@
         "Title completion",
         "Source: https://www.alisonmoyetmusic.com/alf/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16862"
     },
     {
       "category": "Music",
@@ -2191,7 +2293,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/alf/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16863"
     },
     {
       "category": "Music",
@@ -2212,7 +2315,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/alf/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16864"
     },
     {
       "category": "Music",
@@ -2233,7 +2337,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16865"
     },
     {
       "category": "Music",
@@ -2254,7 +2359,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16866"
     },
     {
       "category": "Music",
@@ -2275,7 +2381,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16867"
     },
     {
       "category": "Music",
@@ -2296,7 +2403,8 @@
         "Title completion",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16868"
     },
     {
       "category": "Music",
@@ -2317,7 +2425,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16869"
     },
     {
       "category": "Music",
@@ -2339,7 +2448,8 @@
         "christmas",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16870"
     },
     {
       "category": "Music",
@@ -2360,7 +2470,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16871"
     },
     {
       "category": "Music",
@@ -2381,7 +2492,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16872"
     },
     {
       "category": "Music",
@@ -2402,7 +2514,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16873"
     },
     {
       "category": "Music",
@@ -2423,7 +2536,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16874"
     },
     {
       "category": "Music",
@@ -2444,7 +2558,8 @@
         "Artwork",
         "Source: https://www.alisonmoyetmusic.com/ask-alison-2007/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16875"
     },
     {
       "category": "Music",
@@ -2465,7 +2580,8 @@
         "Personnel",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16876"
     },
     {
       "category": "Music",
@@ -2486,7 +2602,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/the-minutes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16877"
     },
     {
       "category": "Music",
@@ -2507,7 +2624,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/the-minutes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16878"
     },
     {
       "category": "Music",
@@ -2528,7 +2646,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/the-minutes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16879"
     },
     {
       "category": "Music",
@@ -2549,7 +2668,8 @@
         "Album history",
         "Source: https://www.alisonmoyetmusic.com/the-minutes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16880"
     },
     {
       "category": "Music",
@@ -2570,7 +2690,8 @@
         "Labels",
         "Source: https://www.alisonmoyetmusic.com/the-minutes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16881"
     },
     {
       "category": "Music",
@@ -2591,7 +2712,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/other-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16882"
     },
     {
       "category": "Music",
@@ -2612,7 +2734,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/other-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16883"
     },
     {
       "category": "Music",
@@ -2633,7 +2756,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/other-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16884"
     },
     {
       "category": "Music",
@@ -2654,7 +2778,8 @@
         "Career",
         "Source: https://www.alisonmoyetmusic.com/other-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16885"
     },
     {
       "category": "Music",
@@ -2675,7 +2800,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/12673/Alison-Moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16886"
     },
     {
       "category": "Music",
@@ -2696,7 +2822,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/12673/Alison-Moyet/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16887"
     },
     {
       "category": "Music",
@@ -2717,7 +2844,8 @@
         "Tours",
         "Source: https://www.alisonmoyetmusic.com/live-dates/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16888"
     },
     {
       "category": "Music",
@@ -2738,7 +2866,8 @@
         "Personnel",
         "Source: https://www.alisonmoyetmusic.com/live-dates/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16889"
     },
     {
       "category": "Music",
@@ -2759,7 +2888,8 @@
         "Tours",
         "Source: https://www.alisonmoyetmusic.com/live-dates/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16890"
     },
     {
       "category": "Music",
@@ -2781,7 +2911,8 @@
         "Source: https://www.brits.co.uk/history/the-brits-1985/",
         "Source: https://www.brits.co.uk/history/the-brits-1988/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16891"
     },
     {
       "category": "Music",
@@ -2803,7 +2934,8 @@
         "Source: https://www.brits.co.uk/history/the-brits-1985/",
         "Source: https://www.brits.co.uk/history/the-brits-1988/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16892"
     },
     {
       "category": "Music",
@@ -2826,7 +2958,8 @@
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet",
         "Source: https://www.alisonmoyetmusic.com/alison-moyet-hosts-a-hometime-listening-party/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16893"
     },
     {
       "category": "Music",
@@ -2847,7 +2980,8 @@
         "Awards",
         "Source: https://independentmusicawards.co.uk/2025/09/04/osey-fanni-tutti-shed-seven-to-be-honoured/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16894"
     },
     {
       "category": "Music",
@@ -2868,7 +3002,8 @@
         "Awards",
         "Source: https://independentmusicawards.co.uk/2025/09/04/osey-fanni-tutti-shed-seven-to-be-honoured/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16895"
     },
     {
       "category": "Music",
@@ -2889,7 +3024,8 @@
         "Awards",
         "Source: https://ivorsacademy.com/news/gold-badge-awards-2014-recipients/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16896"
     },
     {
       "category": "Music",
@@ -2910,7 +3046,8 @@
         "Awards",
         "Source: https://www.independent.co.uk/arts-entertainment/music/news/one-direction-beat-the-rolling-stones-to-win-silver-clef-award-8678924.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16897"
     },
     {
       "category": "Music",
@@ -2932,7 +3069,8 @@
         "Source: https://www.officialcharts.com/charts/singles-chart/19850317/7501/",
         "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19850324/750140/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16898"
     },
     {
       "category": "Music",
@@ -2955,7 +3093,8 @@
         "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19850324/750140/",
         "Source: https://www.charttimemachine.com/?title_id=10941&view=title"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16899"
     },
     {
       "category": "Music",
@@ -2977,7 +3116,8 @@
         "Source: https://www.thenationalnews.com/arts-culture/alison-moyet-on-the-other-side-1.92658",
         "Source: https://www.electricityclub.co.uk/alison-moyet-interview/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16900"
     },
     {
       "category": "Music",
@@ -2998,7 +3138,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16901"
     },
     {
       "category": "Music",
@@ -3019,7 +3160,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16902"
     },
     {
       "category": "Music",
@@ -3040,7 +3182,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16903"
     },
     {
       "category": "Music",
@@ -3061,7 +3204,8 @@
         "Songwriting",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16904"
     },
     {
       "category": "Music",
@@ -3082,7 +3226,8 @@
         "Rarities",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16905"
     },
     {
       "category": "Music",
@@ -3103,7 +3248,8 @@
         "Remixes",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16906"
     },
     {
       "category": "Music",
@@ -3124,7 +3270,8 @@
         "Personnel",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16907"
     },
     {
       "category": "Music",
@@ -3145,7 +3292,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16908"
     },
     {
       "category": "Music",
@@ -3166,7 +3314,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/essex/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16909"
     },
     {
       "category": "Music",
@@ -3187,7 +3336,8 @@
         "Songwriting",
         "Source: https://www.alisonmoyetmusic.com/whispering-your-name-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16910"
     },
     {
       "category": "Music",
@@ -3208,7 +3358,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/whispering-your-name-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16911"
     },
     {
       "category": "Music",
@@ -3229,7 +3380,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/getting-into-something/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16912"
     },
     {
       "category": "Music",
@@ -3250,7 +3402,8 @@
         "Charts",
         "Source: https://www.alisonmoyetmusic.com/getting-into-something/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16913"
     },
     {
       "category": "Music",
@@ -3271,7 +3424,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/love-resurrection/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16914"
     },
     {
       "category": "Music",
@@ -3292,7 +3446,8 @@
         "Album tracks",
         "Source: https://www.alisonmoyetmusic.com/voice/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16915"
     },
     {
       "category": "Music",
@@ -3313,7 +3468,8 @@
         "Album history",
         "Source: https://www.alisonmoyetmusic.com/voice/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16916"
     },
     {
       "category": "Music",
@@ -3335,7 +3491,8 @@
         "Source: https://www.alisonmoyetmusic.com/voice/",
         "Source: https://www.alfred.com/products/pecheurs-de-perles-les-the-pearl-fishers-act-i-romance-je-crois-entendre-encore-36-a305701"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16917"
     },
     {
       "category": "Music",
@@ -3358,7 +3515,8 @@
         "Source: https://www.alisonmoyetmusic.com/voice/",
         "Source: https://folkinfo.mainlynorfolk.info/songs/195.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16918"
     },
     {
       "category": "Music",
@@ -3382,7 +3540,8 @@
         "Source: https://www.old.phonobase.org/advanced_search.php?GETCompaut=&GETDate=&GETFormat=&GETInstru=&GETInterprete=&GETLieu=&GETTitre=Romance",
         "Source: https://www.nosenchanteurs.eu/index.php/2021/03/06/david-gilmour-je-crois-entendre-encore/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16919"
     },
     {
       "category": "Music",
@@ -3403,7 +3562,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/all-cried-out-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16920"
     },
     {
       "category": "Music",
@@ -3424,7 +3584,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/invisible/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16921"
     },
     {
       "category": "Music",
@@ -3445,7 +3606,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/for-you-only/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16922"
     },
     {
       "category": "Music",
@@ -3466,7 +3628,8 @@
         "International charts",
         "Source: https://www.alisonmoyetmusic.com/for-you-only/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16923"
     },
     {
       "category": "Music",
@@ -3487,7 +3650,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/that-ole-devil-called-love-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16924"
     },
     {
       "category": "Music",
@@ -3508,7 +3672,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/is-this-love-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16925"
     },
     {
       "category": "Music",
@@ -3529,7 +3694,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16926"
     },
     {
       "category": "Music",
@@ -3550,7 +3716,8 @@
         "Songwriting",
         "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16927"
     },
     {
       "category": "Music",
@@ -3571,7 +3738,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16928"
     },
     {
       "category": "Music",
@@ -3592,7 +3760,8 @@
         "Songwriting",
         "Source: https://www.alisonmoyetmusic.com/ordinary-girl/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16929"
     },
     {
       "category": "Music",
@@ -3613,7 +3782,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/sleep-like-breathing/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16930"
     },
     {
       "category": "Music",
@@ -3634,7 +3804,8 @@
         "Songwriting",
         "Source: https://www.alisonmoyetmusic.com/sleep-like-breathing/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16931"
     },
     {
       "category": "Music",
@@ -3655,7 +3826,8 @@
         "Album history",
         "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16932"
     },
     {
       "category": "Music",
@@ -3676,7 +3848,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/love-letters/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16933"
     },
     {
       "category": "Music",
@@ -3697,7 +3870,8 @@
         "Production",
         "Source: https://www.alisonmoyetmusic.com/love-letters/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16934"
     },
     {
       "category": "Music",
@@ -3718,7 +3892,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/it-wont-be-long-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16935"
     },
     {
       "category": "Music",
@@ -3739,7 +3914,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/this-house/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16936"
     },
     {
       "category": "Music",
@@ -3760,7 +3936,8 @@
         "Singles",
         "Source: https://www.alisonmoyetmusic.com/hoodoo-single-2/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16937"
     },
     {
       "category": "Music",
@@ -3781,7 +3958,8 @@
         "B-sides",
         "Source: https://www.alisonmoyetmusic.com/ode-to-boy/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16938"
     },
     {
       "category": "Music",
@@ -3802,7 +3980,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/collaborations-dusty-springfield/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16939"
     },
     {
       "category": "Music",
@@ -3823,7 +4002,8 @@
         "Theatre",
         "Source: https://playbill.com/article/dawn-french-and-alison-moyet-to-star-in-london-smaller-com-129351"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16940"
     },
     {
       "category": "Music",
@@ -3844,7 +4024,8 @@
         "Theatre",
         "Source: https://playbill.com/article/dawn-french-and-alison-moyet-to-star-in-london-smaller-com-129351"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16941"
     },
     {
       "category": "Music",
@@ -3865,7 +4046,8 @@
         "Theatre",
         "Source: https://www.londontheatre.co.uk/theatre-news/news/smaller-by-carmel-morgan-starring-dawn-french-alison-moyet-at-lyric-from-28-mar"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16942"
     },
     {
       "category": "Music",
@@ -3886,7 +4068,8 @@
         "Theatre",
         "Source: https://officiallondontheatre.com/news/smaller-71614/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16943"
     },
     {
       "category": "Music",
@@ -3907,7 +4090,8 @@
         "Theatre",
         "Source: https://officiallondontheatre.com/news/smaller-71614/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16944"
     },
     {
       "category": "Music",
@@ -3928,7 +4112,8 @@
         "Theatre",
         "Source: https://officiallondontheatre.com/news/smaller-71614/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16945"
     },
     {
       "category": "Music",
@@ -3949,7 +4134,8 @@
         "Theatre",
         "Source: https://www.londontheatre.co.uk/theatre-news/news/smaller-by-carmel-morgan-starring-dawn-french-alison-moyet-at-lyric-from-28-mar"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16946"
     },
     {
       "category": "Music",
@@ -3970,7 +4156,8 @@
         "Theatre",
         "Source: https://www.allmusic.com/album/the-turn-mw0000781145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16947"
     },
     {
       "category": "Music",
@@ -3991,7 +4178,8 @@
         "Songwriting",
         "Source: https://www.allmusic.com/album/the-turn-mw0000781145"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16948"
     },
     {
       "category": "Music",
@@ -4012,7 +4200,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/collaborations-ocean-colour-scene/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16949"
     },
     {
       "category": "Music",
@@ -4033,7 +4222,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/collaborations-michel-legrand/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16950"
     },
     {
       "category": "Music",
@@ -4054,7 +4244,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/collaborations-maria-mckee/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16951"
     },
     {
       "category": "Music",
@@ -4075,7 +4266,8 @@
         "Live Aid",
         "Source: https://www.alisonmoyetmusic.com/collaborations-paul-young/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16952"
     },
     {
       "category": "Music",
@@ -4096,7 +4288,8 @@
         "Collaborations",
         "Source: https://www.alisonmoyetmusic.com/collaborations-jools-holland/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16953"
     },
     {
       "category": "Music",
@@ -4117,7 +4310,8 @@
         "Live performances",
         "Source: https://www.alisonmoyetmusic.com/collaborations-jools-holland/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16954"
     },
     {
       "category": "Music",
@@ -4138,7 +4332,8 @@
         "Covers",
         "Source: https://www.alisonmoyetmusic.com/the-first-time-ever-i-saw-your-face/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16955"
     },
     {
       "category": "Music",
@@ -4159,7 +4354,8 @@
         "Singles",
         "Source: https://www.alisonmoyetmusic.com/the-first-time-ever-i-saw-your-face/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16956"
     },
     {
       "category": "Music",
@@ -4180,7 +4376,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/reissues/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16957"
     },
     {
       "category": "Music",
@@ -4201,7 +4398,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/reissues/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16958"
     },
     {
       "category": "Music",
@@ -4222,7 +4420,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/reissues/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16959"
     },
     {
       "category": "Music",
@@ -4243,7 +4442,8 @@
         "Reissues",
         "Source: https://www.alisonmoyetmusic.com/reissues/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16960"
     }
   ],
   "checks": {
@@ -4631,8 +4831,32 @@
           "maxMusicId": 0,
           "matches": [],
           "artistRefs": []
+        },
+        {
+          "path": "music-audit/tourists-staging.json",
+          "count": 86,
+          "maxMusicId": 16323,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/weather-girls-staging.json",
+          "count": 121,
+          "maxMusicId": 15723,
+          "matches": [],
+          "artistRefs": []
         }
-      ]
+      ],
+      "status": "All listed exact wording comparisons passed"
+    },
+    "idReservation": {
+      "range": [
+        "music_16761",
+        "music_16960"
+      ],
+      "count": 200,
+      "highestExistingOrReservedMusicId": 16760,
+      "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     }
   },
   "outstanding": [
@@ -4654,5 +4878,207 @@
       "The Man I Love (UK lyricist term requires care)"
     ],
     "notes": "Only public-domain original wording used; no modern recording or arrangement copied."
-  }
+  },
+  "reservedIDs": [
+    "music_16761",
+    "music_16762",
+    "music_16763",
+    "music_16764",
+    "music_16765",
+    "music_16766",
+    "music_16767",
+    "music_16768",
+    "music_16769",
+    "music_16770",
+    "music_16771",
+    "music_16772",
+    "music_16773",
+    "music_16774",
+    "music_16775",
+    "music_16776",
+    "music_16777",
+    "music_16778",
+    "music_16779",
+    "music_16780",
+    "music_16781",
+    "music_16782",
+    "music_16783",
+    "music_16784",
+    "music_16785",
+    "music_16786",
+    "music_16787",
+    "music_16788",
+    "music_16789",
+    "music_16790",
+    "music_16791",
+    "music_16792",
+    "music_16793",
+    "music_16794",
+    "music_16795",
+    "music_16796",
+    "music_16797",
+    "music_16798",
+    "music_16799",
+    "music_16800",
+    "music_16801",
+    "music_16802",
+    "music_16803",
+    "music_16804",
+    "music_16805",
+    "music_16806",
+    "music_16807",
+    "music_16808",
+    "music_16809",
+    "music_16810",
+    "music_16811",
+    "music_16812",
+    "music_16813",
+    "music_16814",
+    "music_16815",
+    "music_16816",
+    "music_16817",
+    "music_16818",
+    "music_16819",
+    "music_16820",
+    "music_16821",
+    "music_16822",
+    "music_16823",
+    "music_16824",
+    "music_16825",
+    "music_16826",
+    "music_16827",
+    "music_16828",
+    "music_16829",
+    "music_16830",
+    "music_16831",
+    "music_16832",
+    "music_16833",
+    "music_16834",
+    "music_16835",
+    "music_16836",
+    "music_16837",
+    "music_16838",
+    "music_16839",
+    "music_16840",
+    "music_16841",
+    "music_16842",
+    "music_16843",
+    "music_16844",
+    "music_16845",
+    "music_16846",
+    "music_16847",
+    "music_16848",
+    "music_16849",
+    "music_16850",
+    "music_16851",
+    "music_16852",
+    "music_16853",
+    "music_16854",
+    "music_16855",
+    "music_16856",
+    "music_16857",
+    "music_16858",
+    "music_16859",
+    "music_16860",
+    "music_16861",
+    "music_16862",
+    "music_16863",
+    "music_16864",
+    "music_16865",
+    "music_16866",
+    "music_16867",
+    "music_16868",
+    "music_16869",
+    "music_16870",
+    "music_16871",
+    "music_16872",
+    "music_16873",
+    "music_16874",
+    "music_16875",
+    "music_16876",
+    "music_16877",
+    "music_16878",
+    "music_16879",
+    "music_16880",
+    "music_16881",
+    "music_16882",
+    "music_16883",
+    "music_16884",
+    "music_16885",
+    "music_16886",
+    "music_16887",
+    "music_16888",
+    "music_16889",
+    "music_16890",
+    "music_16891",
+    "music_16892",
+    "music_16893",
+    "music_16894",
+    "music_16895",
+    "music_16896",
+    "music_16897",
+    "music_16898",
+    "music_16899",
+    "music_16900",
+    "music_16901",
+    "music_16902",
+    "music_16903",
+    "music_16904",
+    "music_16905",
+    "music_16906",
+    "music_16907",
+    "music_16908",
+    "music_16909",
+    "music_16910",
+    "music_16911",
+    "music_16912",
+    "music_16913",
+    "music_16914",
+    "music_16915",
+    "music_16916",
+    "music_16917",
+    "music_16918",
+    "music_16919",
+    "music_16920",
+    "music_16921",
+    "music_16922",
+    "music_16923",
+    "music_16924",
+    "music_16925",
+    "music_16926",
+    "music_16927",
+    "music_16928",
+    "music_16929",
+    "music_16930",
+    "music_16931",
+    "music_16932",
+    "music_16933",
+    "music_16934",
+    "music_16935",
+    "music_16936",
+    "music_16937",
+    "music_16938",
+    "music_16939",
+    "music_16940",
+    "music_16941",
+    "music_16942",
+    "music_16943",
+    "music_16944",
+    "music_16945",
+    "music_16946",
+    "music_16947",
+    "music_16948",
+    "music_16949",
+    "music_16950",
+    "music_16951",
+    "music_16952",
+    "music_16953",
+    "music_16954",
+    "music_16955",
+    "music_16956",
+    "music_16957",
+    "music_16958",
+    "music_16959",
+    "music_16960"
+  ]
 }
