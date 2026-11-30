@@ -1,7 +1,7 @@
 {
   "artist": "Alto Reed",
   "proposedPack": 826,
-  "status": "HELD — 41 written drafts; no IDs or live connection",
+  "status": "HELD — 45 written drafts; no IDs or live connection",
   "originalPacks": [
     152
   ],
@@ -579,27 +579,6 @@
     {
       "category": "Music",
       "topic": "Alto Reed",
-      "question": "Which Alto Reed album is listed as a 2003 release on Motor City Records?",
-      "answers": [
-        "Tonight We Ride",
-        "Hot Rock",
-        "Cool Breeze",
-        "RockHits"
-      ],
-      "correctAnswer": "Hot Rock",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Alto Reed",
-        "Artist: Alto Reed",
-        "Albums",
-        "Source: https://musicbase.net/alto-reed"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Alto Reed",
       "question": "Which Ted Nugent album credits Alto Reed among its songwriters?",
       "answers": [
         "Craveman",
@@ -869,6 +848,111 @@
         "Source: https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "With which instrumental rock group did Alto Reed perform at its 2008 Rock & Roll Hall of Fame induction?",
+      "answers": [
+        "The Ventures",
+        "The Shadows",
+        "The Tornados",
+        "The Surfaris"
+      ],
+      "correctAnswer": "The Ventures",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Awards",
+        "Source: https://www.musicconnection.com/family-bob-seger-mourn-alto-reed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which television theme did Alto Reed perform with The Ventures at their 2008 induction?",
+      "answers": [
+        "Peter Gunn",
+        "The Munsters",
+        "Batman",
+        "Hawaii Five-O"
+      ],
+      "correctAnswer": "Hawaii Five-O",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "TV",
+        "Source: https://www.fox9.com/news/alto-reed-detroit-musician-and-longtime-saxophone-player-with-bob-segers-silver-bullet-band-dies-at-72.amp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Police hit did Alto Reed cover on RockHits?",
+      "answers": [
+        "Walking on the Moon",
+        "Message in a Bottle",
+        "Every Breath You Take",
+        "Roxanne"
+      ],
+      "correctAnswer": "Every Breath You Take",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Covers",
+        "Source: https://music.amazon.com/albums/B003BMT58M"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Complete the title of the song Alto Reed covered on RockHits: You Can Leave Your _____ On.",
+      "answers": [
+        "Gloves",
+        "Hat",
+        "Coat",
+        "Shoes"
+      ],
+      "correctAnswer": "Hat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Missing words: titles",
+        "Source: https://music.amazon.com/tracks/B003BMT5ZA"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which song did Alto Reed perform with Jeff Daniels at a 2010 Thanksgiving-weekend concert?",
+      "answers": [
+        "Detroit Train",
+        "Grandfather's Hat",
+        "Allen Parkway Inn",
+        "The Michigan in Me"
+      ],
+      "correctAnswer": "Detroit Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Collaborations",
+        "Source: https://www.annarbor.com/entertainment/jeff-daniels-friends-review-2010/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -917,11 +1001,41 @@
         "https://quarterdetroit.com/person/?lang=en&slug=alto-reed"
       ],
       "notes": "Apple Music confirms both solo digital album credits. AllMusic directly lists Enchantment alto sax credit. Contemporary obituary confirms stage percussion; 2026 Detroit Free Press report confirms museum donation. Original Hot Rock release remains uncorroborated; full bank comparisons pending."
+    },
+    "targetedVerification": {
+      "date": "2026-11-30",
+      "added": 5,
+      "held": 1,
+      "notes": "Contemporary FOX/Music Connection reports, live review and digital release track list support new questions. Hot Rock moved to pending until corroborated. No bank-wide comparison claimed yet."
     }
   },
   "outstanding": [
     "Complete solo discography and track credits, individual session credits, sports and charity appearances, awards and certifications review, public-domain song opportunities.",
     "Full bank and branch duplicate checks, ID allocation, picture sources and assets.",
     "No live connection until Neon permits."
+  ],
+  "pendingVerifiedQuestions": [
+    {
+      "category": "Music",
+      "topic": "Alto Reed",
+      "question": "Which Alto Reed album is listed as a 2003 release on Motor City Records?",
+      "answers": [
+        "Tonight We Ride",
+        "Hot Rock",
+        "Cool Breeze",
+        "RockHits"
+      ],
+      "correctAnswer": "Hot Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alto Reed",
+        "Artist: Alto Reed",
+        "Albums",
+        "Source: https://musicbase.net/alto-reed"
+      ],
+      "dailyEligible": true,
+      "reason": "Only secondary discography located; original release uncorroborated."
+    }
   ]
 }
