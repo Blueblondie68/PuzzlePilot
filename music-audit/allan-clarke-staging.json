@@ -1,0 +1,802 @@
+{
+  "artist": "Allan Clarke",
+  "proposedPack": 818,
+  "status": "HELD — initial 34 written questions, no IDs or live connection",
+  "originalPacks": [
+    155
+  ],
+  "originalQuestions": [
+    "Existing lead singer / Hollies association in pack 155; do not repeat."
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which childhood friend of Allan Clarke helped him found the Hollies?",
+      "answers": [
+        "Graham Nash",
+        "Eric Burdon",
+        "Peter Noone",
+        "Steve Marriott"
+      ],
+      "correctAnswer": "Graham Nash",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "In which year did Allan Clarke first leave the Hollies to pursue solo work?",
+      "answers": [
+        "1965",
+        "1976",
+        "1983",
+        "1971"
+      ],
+      "correctAnswer": "1971",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was Allan Clarke's debut solo album called?",
+      "answers": [
+        "I've Got Time",
+        "Resurgence",
+        "My Real Name Is 'Arold",
+        "Headroom"
+      ],
+      "correctAnswer": "My Real Name Is 'Arold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which record label issued Clarke's debut solo album in 1972?",
+      "answers": [
+        "Decca",
+        "Epic",
+        "Motown",
+        "Island"
+      ],
+      "correctAnswer": "Epic",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo album followed his debut in 1973?",
+      "answers": [
+        "Headroom",
+        "I've Got Time",
+        "The Only One",
+        "Legendary Heroes"
+      ],
+      "correctAnswer": "Headroom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Swedish singer took Clarke's place in the Hollies during his first departure?",
+      "answers": [
+        "Björn Ulvaeus",
+        "Benny Andersson",
+        "Tommy Körberg",
+        "Mikael Rickfors"
+      ],
+      "correctAnswer": "Mikael Rickfors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "In which year did Allan Clarke return to the Hollies after his first solo departure?",
+      "answers": [
+        "1976",
+        "1980",
+        "1973",
+        "1971"
+      ],
+      "correctAnswer": "1973",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo album released in 1974 bore his own name?",
+      "answers": [
+        "Reasons to Believe",
+        "Allan Clarke",
+        "Headroom",
+        "Legendary Heroes"
+      ],
+      "correctAnswer": "Allan Clarke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which songwriter was heavily involved in Allan Clarke's self-titled 1974 album?",
+      "answers": [
+        "Roger Cook",
+        "Paul McCartney",
+        "Elton John",
+        "Jeff Lynne"
+      ],
+      "correctAnswer": "Roger Cook",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Blue Mink bassist played on Clarke's 1974 self-titled album?",
+      "answers": [
+        "John Deacon",
+        "John Entwistle",
+        "Jack Bruce",
+        "Herbie Flowers"
+      ],
+      "correctAnswer": "Herbie Flowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Personnel",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which singer from Blue Mink contributed to Allan Clarke's 1974 album?",
+      "answers": [
+        "Dusty Springfield",
+        "Cilla Black",
+        "Madeline Bell",
+        "Lulu"
+      ],
+      "correctAnswer": "Madeline Bell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Bruce Springsteen composition did Clarke record for his 1974 self-titled album?",
+      "answers": [
+        "The River",
+        "If I Were the Priest",
+        "Thunder Road",
+        "Badlands"
+      ],
+      "correctAnswer": "If I Were the Priest",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Bruce Springsteen song did Allan Clarke release as a solo single in 1975?",
+      "answers": [
+        "Born to Run",
+        "Hungry Heart",
+        "Dancing in the Dark",
+        "Glory Days"
+      ],
+      "correctAnswer": "Born to Run",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the B-side of Clarke's 1975 single Born to Run?",
+      "answers": [
+        "I'll Be Home",
+        "Drift Away",
+        "Someone Else Will",
+        "Why Don't You Call"
+      ],
+      "correctAnswer": "Why Don't You Call",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "B-sides",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo album opens with Blinded by the Light?",
+      "answers": [
+        "The Only One",
+        "Resurgence",
+        "I've Got Time",
+        "Headroom"
+      ],
+      "correctAnswer": "I've Got Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which duo wrote the song We've Got Time, which inspired the title of Clarke's 1976 album?",
+      "answers": [
+        "Roger Cook and Roger Greenaway",
+        "Melissa Manchester and Carole Bayer Sager",
+        "Burt Bacharach and Hal David",
+        "Barry Mann and Cynthia Weil"
+      ],
+      "correctAnswer": "Melissa Manchester and Carole Bayer Sager",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Songwriting",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo album from 1978 was largely written with Gary Benson?",
+      "answers": [
+        "I Wasn't Born Yesterday",
+        "Headroom",
+        "Reasons to Believe",
+        "The Only One"
+      ],
+      "correctAnswer": "I Wasn't Born Yesterday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Complete the Allan Clarke single title: (I Will Be Your) Shadow in the _____.",
+      "answers": [
+        "Night",
+        "Sun",
+        "Rain",
+        "Street"
+      ],
+      "correctAnswer": "Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the alternative title of Allan Clarke's album The Only One?",
+      "answers": [
+        "Heroes and Survivors",
+        "Sideshow",
+        "Legendary Heroes",
+        "Reasons to Believe"
+      ],
+      "correctAnswer": "Legendary Heroes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Album editions",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "In which country was Clarke's 1990 album Reasons to Believe originally released?",
+      "answers": [
+        "United States",
+        "Germany",
+        "Canada",
+        "Australia"
+      ],
+      "correctAnswer": "Germany",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which 1982 Allan Clarke single was released on Forever Records?",
+      "answers": [
+        "Someone Else Will",
+        "Born to Run",
+        "Living in Love",
+        "Long Cool Woman's Back in Town"
+      ],
+      "correctAnswer": "Someone Else Will",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Alan Parsons Project song features Allan Clarke on lead vocals?",
+      "answers": [
+        "Time",
+        "Eye in the Sky",
+        "Don't Answer Me",
+        "Breakdown"
+      ],
+      "correctAnswer": "Breakdown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.the-alan-parsons-project.com/i-robot"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "On which Alan Parsons Project album does Clarke's recording of Breakdown appear?",
+      "answers": [
+        "Eve",
+        "Turn of a Friendly Card",
+        "I Robot",
+        "Pyramid"
+      ],
+      "correctAnswer": "I Robot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://www.the-alan-parsons-project.com/i-robot"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which 2014 collection brought together Clarke's three solo albums from 1973 to 1976?",
+      "answers": [
+        "Reasons to Believe",
+        "Sideshow",
+        "Resurgence",
+        "The Only One"
+      ],
+      "correctAnswer": "Sideshow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Compilations",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the name of Clarke's 2019 comeback album after a long retirement?",
+      "answers": [
+        "Resurgence",
+        "Revival",
+        "Reunion",
+        "Rediscovery"
+      ],
+      "correctAnswer": "Resurgence",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://music.apple.com/us/album/resurgence/1468121821"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which label issued Allan Clarke's comeback album Resurgence?",
+      "answers": [
+        "Epic",
+        "Decca",
+        "Island",
+        "BMG"
+      ],
+      "correctAnswer": "BMG",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://music.apple.com/us/album/resurgence/1468121821"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which instrument, besides guitar, is Allan Clarke credited with playing on Resurgence?",
+      "answers": [
+        "Trumpet",
+        "Violin",
+        "Harmonica",
+        "Saxophone"
+      ],
+      "correctAnswer": "Harmonica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Instruments",
+        "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the title of Clarke's solo album released in April 2023?",
+      "answers": [
+        "Headroom",
+        "I'll Never Forget",
+        "I've Got Time",
+        "Reasons to Believe"
+      ],
+      "correctAnswer": "I'll Never Forget",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://music.apple.com/us/album/ill-never-forget/1667338895"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which former Hollies bandmate supplied harmony vocals on I'll Never Forget?",
+      "answers": [
+        "Graham Nash",
+        "Tony Hicks",
+        "Bobby Elliott",
+        "Eric Haydock"
+      ],
+      "correctAnswer": "Graham Nash",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which rock and roll pioneer is celebrated in Buddy's Back, recorded by Clarke and Nash?",
+      "answers": [
+        "Chuck Berry",
+        "Little Richard",
+        "Eddie Cochran",
+        "Buddy Holly"
+      ],
+      "correctAnswer": "Buddy Holly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Songwriting",
+        "Source: https://grahamnash.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the peak of I'll Never Forget on the UK Official Independent Albums Chart?",
+      "answers": [
+        "23",
+        "42",
+        "6",
+        "1"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/albums/allan-clarke-ill-never-forget/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "In which year was Allan Clarke inducted into the Rock & Roll Hall of Fame as a member of the Hollies?",
+      "answers": [
+        "2020",
+        "2010",
+        "1995",
+        "2001"
+      ],
+      "correctAnswer": "2010",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Awards",
+        "Source: https://rockhall.com/inductees/hollies/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Complete the title of the 2023 Allan Clarke song You Shine a _____.",
+      "answers": [
+        "Light",
+        "Star",
+        "Love",
+        "Smile"
+      ],
+      "correctAnswer": "Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Missing words: titles",
+        "Source: https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song opens Allan Clarke's 2023 album I'll Never Forget?",
+      "answers": [
+        "Buddy's Back",
+        "Who Am I?",
+        "Movin' On",
+        "You Need Someone to Save You"
+      ],
+      "correctAnswer": "You Need Someone to Save You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "bio": "https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography",
+      "wiki": "https://en.wikipedia.org/wiki/Allan_Clarke_(singer)",
+      "sideshow": "https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+      "interview": "https://thestrangebrew.co.uk/interviews/would-you-believe/",
+      "res": "https://music.apple.com/us/album/resurgence/1468121821",
+      "rescredits": "https://www.allmusic.com/album/resurgence-mw0003298908/credits",
+      "forget": "https://music.apple.com/us/album/ill-never-forget/1667338895",
+      "mb": "https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d",
+      "chart": "https://www.officialcharts.com/albums/allan-clarke-ill-never-forget/",
+      "hall": "https://rockhall.com/inductees/hollies/",
+      "parsons": "https://www.the-alan-parsons-project.com/i-robot",
+      "nash": "https://grahamnash.com/bio/",
+      "gold": "https://shop.goldminemag.com/blogs/articles/allan-clarke-of-hollies-fame-returns-with-solo-album",
+      "comeback": "https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
+    },
+    "internal": "34 unique normalised prompts, four distinct choices and correct answer present. Pack 818 absent on three branch trees. Bank-wide checks and full catalogue verification pending."
+  },
+  "pictures": {
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Allan_Clarke_-_TopPop_1974_4.png",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Allan_Clarke_-_TopPop_1974_4.png",
+        "credit": "AVRO / Netherlands Institute for Sound and Vision",
+        "license": "CC BY-SA 3.0 NL",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+        "date": "1974-05-03",
+        "status": "Licence and caption verified; image not transferred or tested."
+      }
+    ],
+    "covers": [
+      {
+        "title": "My Real Name Is 'Arold",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "Headroom",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "Allan Clarke",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "I've Got Time",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "I Wasn't Born Yesterday",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "The Only One",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "Reasons to Believe",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "Resurgence",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      },
+      {
+        "title": "I'll Never Forget",
+        "status": "Artwork permission, masking and asset preparation outstanding"
+      }
+    ]
+  },
+  "outstanding": [
+    "Detailed singles and B-side discography, early solo catalogue tracks and credits, current releases, chart and award verification, copyright-permitted lyrics research.",
+    "Full bank-wide duplicate and ID checks; actual picture preparation and testing; no live connection until Neon available."
+  ]
+}
