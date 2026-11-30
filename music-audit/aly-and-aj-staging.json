@@ -1,7 +1,7 @@
 {
   "artist": "Aly & AJ",
   "proposedPack": null,
-  "status": "STAGING — 116 written questions; unallocated IDs; no live connection",
+  "status": "STAGING — 127 written questions; unallocated IDs; no live connection",
   "originalPacks": [],
   "questions": [
     {
@@ -2457,6 +2457,243 @@
         "Source: https://www.allmusic.com/artist/aly-aj-mn0000390185"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Who won the 2006 American Music Award for Favourite Contemporary Inspirational Artist, for which Aly & AJ were nominated?",
+      "answers": [
+        "Casting Crowns",
+        "TobyMac",
+        "Michael W. Smith",
+        "Kirk Franklin"
+      ],
+      "correctAnswer": "Kirk Franklin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Awards",
+        "Source: https://www.bmi.com/news/20061122_black_eyed_peas_lead_ama_winners"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ song reached number one on the Radio & Records Christian CHR chart?",
+      "answers": [
+        "No One",
+        "Shine",
+        "Never Far Behind",
+        "Rush"
+      ],
+      "correctAnswer": "Never Far Behind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.bmi.com/advice/aly_and_aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the traditional carol recorded by Aly & AJ, The First Noel: 'The first Noel the angel did ___'.",
+      "answers": [
+        "see",
+        "say",
+        "sing",
+        "hear"
+      ],
+      "correctAnswer": "say",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing lyrics",
+        "Source: https://hymnary.org/hymn/NBPB1914/461",
+        "christmas",
+        "Recording source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115",
+        "Public domain original text"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the original traditional lyric of Deck the Halls, recorded by Aly & AJ: 'Deck the halls with boughs of ___'.",
+      "answers": [
+        "holly",
+        "ivy",
+        "laurel",
+        "mistletoe"
+      ],
+      "correctAnswer": "holly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Missing lyrics",
+        "Source: https://hymnary.org/text/deck_the_halls_with_boughs_of_holly",
+        "christmas",
+        "Recording source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115",
+        "Public domain original text"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Heart guitarist contributed to Aly & AJ's 2021 single Listen!!!?",
+      "answers": [
+        "Ann Wilson",
+        "Lita Ford",
+        "Joan Jett",
+        "Nancy Wilson"
+      ],
+      "correctAnswer": "Nancy Wilson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Collaborations",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which indie music act contributed to Aly & AJ's single Listen!!! alongside Nancy Wilson?",
+      "answers": [
+        "The National",
+        "The War on Drugs",
+        "Wild Nothing",
+        "Beach House"
+      ],
+      "correctAnswer": "Wild Nothing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Collaborations",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Who directed Aly & AJ's music video for Church?",
+      "answers": [
+        "Sofia Coppola",
+        "Alex Ross Perry",
+        "Spike Jonze",
+        "Michel Gondry"
+      ],
+      "correctAnswer": "Alex Ross Perry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Videos",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which band originally recorded I Need My Girl, covered by Aly & AJ in their December 2020 charity livestream?",
+      "answers": [
+        "The National",
+        "The Killers",
+        "The Strokes",
+        "The Shins"
+      ],
+      "correctAnswer": "The National",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Cover versions",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ song was released in an explicit re-recorded version on 29 December 2020?",
+      "answers": [
+        "Rush",
+        "Like Woah",
+        "Chemicals React",
+        "Potential Breakup Song"
+      ],
+      "correctAnswer": "Potential Breakup Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "History",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which musician is credited with keyboards, piano and Wurlitzer on Aly & AJ's Acoustic Hearts of Winter?",
+      "answers": [
+        "Billy Preston",
+        "Chuck Leavell",
+        "Jamie Muhoberac",
+        "Benmont Tench"
+      ],
+      "correctAnswer": "Jamie Muhoberac",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What position did Aly & AJ's Potential Breakup Song reach on the UK Official Singles Sales Chart in January 2021?",
+      "answers": [
+        "40",
+        "66",
+        "22",
+        "17"
+      ],
+      "correctAnswer": "66",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2497,6 +2734,11 @@
       "date": "2026-11-30",
       "added": 16,
       "notes": "Official artist store and Disney Music Emporium track lists, 2025 EP press report, 2006 contemporary nomination report and AllMusic biography checked. Actual uploaded repository ZIP independently scanned across 851 JavaScript/JSON files: zero alias matches (Aly & AJ, Aly and AJ, 78violet, Michalka); highest music ID 14453, highest quiz pack 821. Exact prompt comparisons across newer and held packs pending. Direct RIAA confirmation and Radio Disney award outcomes unresolved."
+    },
+    "awardsAndCarols": {
+      "date": "2026-11-30",
+      "added": 11,
+      "notes": "Directly inspected BMI nomination and result reports, official UK chart run, official artist news archive, and AllMusic holiday album credits. Two additional traditional carol lyrics use original public-domain texts. Six lyric items total. ZIP alias search independently rerun: 851 JS/JSON files, no matches. Exact bank-wide comparison still pending. Direct RIAA and other awards results unresolved."
     }
   },
   "outstanding": [
