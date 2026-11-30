@@ -1,7 +1,7 @@
 {
   "artist": "Allan Clarke",
   "proposedPack": 818,
-  "status": "HELD — initial 34 written questions, no IDs or live connection",
+  "status": "HELD — 56 written drafts; no allocated IDs or live connection",
   "originalPacks": [
     155
   ],
@@ -75,7 +75,7 @@
     {
       "category": "Music",
       "topic": "Allan Clarke",
-      "question": "Which record label issued Clarke's debut solo album in 1972?",
+      "question": "Which record label issued Clarke's debut solo album in the United States in 1972?",
       "answers": [
         "Decca",
         "Epic",
@@ -89,7 +89,8 @@
         "Allan Clarke",
         "Artist: Allan Clarke",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
+        "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
       "dailyEligible": true
     },
@@ -722,6 +723,468 @@
         "Source: https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which label issued Allan Clarke's debut solo album in the UK?",
+      "answers": [
+        "EMI",
+        "Aura",
+        "RCA",
+        "Epic"
+      ],
+      "correctAnswer": "RCA",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Scottish singer-songwriter wrote Mary Skeffington, recorded on Clarke's debut album?",
+      "answers": [
+        "John Martyn",
+        "Gerry Rafferty",
+        "Donovan",
+        "Al Stewart"
+      ],
+      "correctAnswer": "Gerry Rafferty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which member of Procol Harum played on Allan Clarke's debut solo album?",
+      "answers": [
+        "Gary Brooker",
+        "Robin Trower",
+        "Keith Reid",
+        "Matthew Fisher"
+      ],
+      "correctAnswer": "Gary Brooker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which guitarist co-wrote much of the album Headroom with Allan Clarke?",
+      "answers": [
+        "Tony Hicks",
+        "Eric Clapton",
+        "Peter Green",
+        "Ray Glynn"
+      ],
+      "correctAnswer": "Ray Glynn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Songwriting",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which member of Elton John's band played bass on Headroom?",
+      "answers": [
+        "Davey Johnstone",
+        "Ray Cooper",
+        "Dee Murray",
+        "Nigel Olsson"
+      ],
+      "correctAnswer": "Dee Murray",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Personnel",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which song from the Hollies' Butterfly album did Clarke revisit on Headroom?",
+      "answers": [
+        "Wishyouawish",
+        "Would You Believe",
+        "King Midas in Reverse",
+        "Dear Eloise"
+      ],
+      "correctAnswer": "Would You Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Re-recordings",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Dobie Gray hit did Allan Clarke also record for Headroom?",
+      "answers": [
+        "Drift Away",
+        "The In Crowd",
+        "Loving Arms",
+        "You Can Do It"
+      ],
+      "correctAnswer": "Drift Away",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which duo originally recorded Don't Let Me Down Again, covered on Clarke's 1974 solo album?",
+      "answers": [
+        "Simon and Garfunkel",
+        "Hall and Oates",
+        "Seals and Crofts",
+        "Buckingham Nicks"
+      ],
+      "correctAnswer": "Buckingham Nicks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which album by Clarke contains a cover of Randy Newman's I'll Be Home?",
+      "answers": [
+        "Resurgence",
+        "I've Got Time",
+        "Allan Clarke",
+        "Headroom"
+      ],
+      "correctAnswer": "Allan Clarke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Who produced Clarke's 1976 album I've Got Time?",
+      "answers": [
+        "Jeff Lynne",
+        "Spencer Proffer",
+        "Ron Richards",
+        "George Martin"
+      ],
+      "correctAnswer": "Spencer Proffer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Production",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Janis Ian song was covered on Clarke's I've Got Time?",
+      "answers": [
+        "Light a Light",
+        "At Seventeen",
+        "Society's Child",
+        "Jesse"
+      ],
+      "correctAnswer": "Light a Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Dan Fogelberg song did Clarke record on I've Got Time?",
+      "answers": [
+        "Longer",
+        "Same Old Lang Syne",
+        "Leader of the Band",
+        "The Long Way"
+      ],
+      "correctAnswer": "The Long Way",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Covers",
+        "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What US Billboard Hot 100 peak did (I Will Be Your) Shadow in the Street reach?",
+      "answers": [
+        "15",
+        "78",
+        "41",
+        "2"
+      ],
+      "correctAnswer": "41",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "US Charts",
+        "Source: https://hitslist.fyi/artist/allan-clarke-c3ntfmycpat2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which Allan Clarke solo single charted in the US in 1980?",
+      "answers": [
+        "Drift Away",
+        "Slipstream",
+        "Born to Run",
+        "Who?"
+      ],
+      "correctAnswer": "Slipstream",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "US Charts",
+        "Source: https://www.musicvf.com/Allan%2BClarke.songs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which album contains Clarke's song The Survivor?",
+      "answers": [
+        "Legendary Heroes",
+        "Headroom",
+        "Resurgence",
+        "Allan Clarke"
+      ],
+      "correctAnswer": "Legendary Heroes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://sessiondays.com/2017/05/06/1980-allan-clarke-legendary-heroes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What was the title of the 2004 anthology of Clarke's late 1970s and early 1980s solo recordings?",
+      "answers": [
+        "Sideshow",
+        "Resurgence",
+        "Reasons to Believe",
+        "Heroes & Survivors"
+      ],
+      "correctAnswer": "Heroes & Survivors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Compilations",
+        "Source: https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "How many years had Clarke been retired when Resurgence was released in 2019?",
+      "answers": [
+        "10",
+        "30",
+        "20",
+        "5"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "History",
+        "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which roots-rock musician helped turn one of Clarke's poems into a song before his comeback?",
+      "answers": [
+        "Emmylou Harris",
+        "Carla Olson",
+        "Bonnie Raitt",
+        "Lucinda Williams"
+      ],
+      "correctAnswer": "Carla Olson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Collaborations",
+        "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Complete the title of Clarke's 2019 song Long Cool Woman's Back in _____.",
+      "answers": [
+        "Town",
+        "Black",
+        "Love",
+        "London"
+      ],
+      "correctAnswer": "Town",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Missing words: titles",
+        "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which 2019 Allan Clarke album contains Heart of Stone and You Broke My Heart?",
+      "answers": [
+        "I'll Never Forget",
+        "The Only One",
+        "Headroom",
+        "Resurgence"
+      ],
+      "correctAnswer": "Resurgence",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "Albums",
+        "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "What UK Official Independent Albums Chart peak did Resurgence achieve?",
+      "answers": [
+        "70",
+        "92",
+        "26",
+        "6"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Allan Clarke",
+      "question": "Which of Clarke's comeback albums reached number three on the UK Independent Album Breakers Chart?",
+      "answers": [
+        "Legendary Heroes",
+        "I'll Never Forget",
+        "Resurgence",
+        "Headroom"
+      ],
+      "correctAnswer": "I'll Never Forget",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Allan Clarke",
+        "Artist: Allan Clarke",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -742,7 +1205,25 @@
       "gold": "https://shop.goldminemag.com/blogs/articles/allan-clarke-of-hollies-fame-returns-with-solo-album",
       "comeback": "https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
     },
-    "internal": "34 unique normalised prompts, four distinct choices and correct answer present. Pack 818 absent on three branch trees. Bank-wide checks and full catalogue verification pending."
+    "internal": "34 unique normalised prompts, four distinct choices and correct answer present. Pack 818 absent on three branch trees. Bank-wide checks and full catalogue verification pending.",
+    "cataloguePass": {
+      "date": "2026-11-30",
+      "added": 22,
+      "correction": "Debut album label question restricted to US (Epic); UK RCA release separately covered.",
+      "sources": [
+        "https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+        "https://thestrangebrew.co.uk/interviews/would-you-believe/",
+        "https://www.officialcharts.com/artist/56365/allan-clarke/",
+        "https://hitslist.fyi/artist/allan-clarke-c3ntfmycpat2",
+        "https://sessiondays.com/2017/05/06/1980-allan-clarke-legendary-heroes/",
+        "https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/",
+        "https://www.allmusic.com/album/resurgence-mw0003298908/credits",
+        "https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/",
+        "https://www.musicvf.com/Allan%2BClarke.songs",
+        "https://easkey.com/hipgnoart/index.php/allan-clarke-my-real-name-is-arold/"
+      ],
+      "remaining": "Original singles variants and later album track credits, factual review, full duplicate screening, images."
+    }
   },
   "pictures": {
     "photos": [
