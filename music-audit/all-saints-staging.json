@@ -4285,6 +4285,89 @@
         "id": "music_17102",
         "question": "Which Studio 1 track has vocal production credits for Amanda Ghost, Ian Dench and Natalie Appleton?",
         "source": "https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
+      },
+      "duplicatePass": {
+        "archiveCount": 81965,
+        "archiveExactMatches": 0,
+        "checkedStems": 9,
+        "passed": [
+          {
+            "path": "quiz_pack823.js",
+            "ref": "master"
+          },
+          {
+            "path": "quiz_pack825.js",
+            "ref": "master"
+          },
+          {
+            "path": "quiz_pack827.js",
+            "ref": "master"
+          },
+          {
+            "path": "quiz_pack829.js",
+            "ref": "master"
+          },
+          {
+            "path": "quiz_pack831.js",
+            "ref": "master"
+          },
+          {
+            "path": "quiz_pack788.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack790.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack792.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack794.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack796.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack798.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack800.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack810.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack812.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack833.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack835.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack837.js",
+            "ref": "music-audit-index"
+          },
+          {
+            "path": "quiz_pack839.js",
+            "ref": "music-audit-index"
+          }
+        ],
+        "failed": [],
+        "matches": [],
+        "maxMusicId": 16991,
+        "stagingFilesPending": 24
       }
     }
   },
