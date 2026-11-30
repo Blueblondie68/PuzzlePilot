@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 137 written questions, two public-domain lyric items, one licensed photo source; not connected",
+  "status": "HELD — 146 written candidates including 8 verification holds; two public-domain lyrics and one licensed photo candidate; not connected",
   "questions": [
     {
       "category": "Music",
@@ -74,7 +74,7 @@
         "Career history",
         "Source: https://www.lanceastonmusicpublishing.com/bio"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -996,7 +996,8 @@
         "Marcy Levy",
         "1994",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography",
+        "Source: https://townsendmusic.store/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -1088,7 +1089,8 @@
         "Marcy Levy",
         "2024",
         "Live recordings",
-        "Source: https://recordstore.co.uk/products/jewel-2cd"
+        "Source: https://recordstore.co.uk/products/jewel-2cd",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -1111,7 +1113,8 @@
         "Marcy Levy",
         "2024",
         "Remixes",
-        "Source: https://recordstore.co.uk/products/jewel-2cd"
+        "Source: https://recordstore.co.uk/products/jewel-2cd",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -1134,7 +1137,8 @@
         "Marcy Levy",
         "2024",
         "Reissues",
-        "Source: https://recordstore.co.uk/products/jewel-2cd"
+        "Source: https://recordstore.co.uk/products/jewel-2cd",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -1389,7 +1393,7 @@
         "Collaborations",
         "Source: https://chihsuan.bandcamp.com/track/what-do-you-see"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -1878,7 +1882,8 @@
         "Marcy Levy",
         "2024",
         "Rarities",
-        "Source: https://www.roughtrade.com/product/marcella-detroit/jewel-2"
+        "Source: https://www.roughtrade.com/product/marcella-detroit/jewel-2",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -2063,7 +2068,7 @@
         "Cover versions",
         "Source: https://en.wikipedia.org/wiki/Marcella_(album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -2087,7 +2092,7 @@
         "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
         "Source: https://eil.com/shop/moreinfo.asp?catalogid=29151"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -2111,7 +2116,7 @@
         "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
         "Source: https://en.wikipedia.org/wiki/I'm_No_Angel_(Marcella_Detroit_song)"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -2181,7 +2186,7 @@
         "B-sides",
         "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -2202,7 +2207,8 @@
         "Marcy Levy",
         "2024",
         "Remixes",
-        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790"
+        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -2225,7 +2231,8 @@
         "Marcy Levy",
         "2024",
         "Remixes",
-        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790"
+        "Source: https://uk.rarevinyl.com/products/marcella-detroit-jewel-30th-anniversary-sealed-uk-2-cd-album-double-set-lms1725108-844790",
+        "Source: https://store.londonrecords.co.uk/product/jewel-1"
       ],
       "dailyEligible": true
     },
@@ -3113,7 +3120,7 @@
         "Songwriting",
         "Source: https://catalog.afi.com/Film/58827-MAC-AND-ME"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -3136,7 +3143,7 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
       ],
-      "dailyEligible": true
+      "dailyEligible": false
     },
     {
       "category": "Music",
@@ -3184,14 +3191,222 @@
         "Source: https://whereseric.com/faq/levy-marcy/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which singer featured Marcy Levy on the song Where Do I Go from the album Sunrise?",
+      "answers": [
+        "David Ruffin",
+        "Smokey Robinson",
+        "Marvin Gaye",
+        "Jimmy Ruffin"
+      ],
+      "correctAnswer": "Jimmy Ruffin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1980",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which animated film features Marcy Levy's recording of Somebody to Love?",
+      "answers": [
+        "Rock & Rule",
+        "The Last Unicorn",
+        "American Pop",
+        "Heavy Metal"
+      ],
+      "correctAnswer": "American Pop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1981",
+        "Film soundtracks",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "With which singer did Marcy Levy record Come and Follow Me?",
+      "answers": [
+        "Elton John",
+        "Max Carl",
+        "Robin Gibb",
+        "Alice Cooper"
+      ],
+      "correctAnswer": "Max Carl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1986",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which dance act featured Marcella Detroit on If You Could Read My Mind?",
+      "answers": [
+        "Aurora",
+        "Faithless",
+        "Moloko",
+        "Basement Jaxx"
+      ],
+      "correctAnswer": "Aurora",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2002",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Swedish group featured Marcella Detroit on My Friend Misery?",
+      "answers": [
+        "Roxette",
+        "Ace of Base",
+        "The Cardigans",
+        "Vacuum"
+      ],
+      "correctAnswer": "Vacuum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2008",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which electronic music act featured Marcella Detroit on Paradise?",
+      "answers": [
+        "Goldfrapp",
+        "Pet Shop Boys",
+        "Parralox",
+        "Erasure"
+      ],
+      "correctAnswer": "Parralox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2018",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit song from Gray Matterz was released as a single in 2015?",
+      "answers": [
+        "Gold",
+        "England Calling",
+        "Digital Age",
+        "Drag Queen"
+      ],
+      "correctAnswer": "England Calling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2015",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which independent single by Marcella Detroit has a title beginning While We Are?",
+      "answers": [
+        "While We Are Sleeping",
+        "While We Are Dancing",
+        "While We Are Dreaming",
+        "While We Are Waiting"
+      ],
+      "correctAnswer": "While We Are Sleeping",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2014",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit single followed Madison's Light in 2012?",
+      "answers": [
+        "Good Girl Down",
+        "The Vehicle",
+        "England Calling",
+        "Love, Faith and Hope"
+      ],
+      "correctAnswer": "Love, Faith and Hope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2012",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "137 distinct normalized stems; four distinct answers and correct answer present. No permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).",
+    "internal": "146 distinct normalized stems; four unique answers and correct answer included. 8 questions flagged on verification hold; no permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).; independently opened original label reissue listing, published personnel/track tables, specialist Clapton biography, Amazon Gold listing, festive track listing, Commons licence and BMI award records, contemporary BRIT report. Added nine catalogue/collaboration facts. Unresolved specific earlier claims flagged for verification hold.",
     "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
-    "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks."
+    "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks.",
+    "archive": "Executed all 804 pack modules in isolated Node VM from original master ZIP; 81,965 question records loaded, zero failed modules. Targeted search across all records for aliases, related group, key songs and carol titles found group/legacy overlap and no solo question or carol title hits; not an exhaustive semantic duplicate comparison. ZIP dated earlier than current branch."
   },
   "pictures": {
     "status": "CC BY 2.0 historical photo verified; candidate metadata staged only. Actual image file, asset preparation, album artwork permissions and game tests outstanding.",
@@ -3238,14 +3453,48 @@
           "Live performances",
           "Eric Clapton"
         ],
-        "licenseEvidence": "Commons licensing section confirms CC BY 2.0, Flickr licence review dated 4 November 2009; metadata dated 15 August 1975. Actual asset not yet prepared.",
+        "licenseEvidence": "Commons file page and full JPEG opened; photographer Matt Gibbons, 15 August 1975; Flickr review verifies CC BY 2.0.",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Marcy_Levy.jpg"
       }
     ]
   },
   "outstanding": [
-    "Full current bank and other staged artists fact-level duplicate and permanent ID verification.",
-    "Remaining source-by-source checks for lesser-known session credits, singles and collaborations; written audit not yet certified complete.",
-    "Actual picture asset and gameplay; album artwork permissions/masking; integration after Neon available."
+    "Resolve flagged verification holds and further late catalogue coverage if supported by reliable evidence.",
+    "Current bank and all staged packs complete exact/fact-level duplicate and permanent ID checks; 81,965-record ZIP targeted scan completed.",
+    "Actual photo preparation, album artwork rights/masking and game testing; integration after Neon available."
+  ],
+  "verificationHold": [
+    {
+      "question": "Which singer toured with Marcella Detroit before she joined Eric Clapton's band, after her time with Bob Seger?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which musician co-wrote What Do You See with Marcella Detroit in 2026?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which singer covered Love Side from Marcy Levy's debut album under the title Hit Me on the Loveside?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which song appeared alongside I Believe on Marcella Detroit's original UK CD single?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which track appears alongside I'm No Angel on its UK CD single?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which song appears on the UK two-track CD single of I Hate You Now...?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Who co-wrote You Knew What You Were Doing (Every Inch of the Way) with Marcy Levy?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    },
+    {
+      "question": "Which Marcella Detroit single was written as a tribute to her niece?",
+      "reason": "Specific claim not independently resolved in this pass; verify before release."
+    }
   ]
 }
