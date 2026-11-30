@@ -4908,7 +4908,39 @@
           "matches": []
         }
       ],
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "held": [
+        {
+          "p": 788,
+          "count": 56,
+          "matches": []
+        },
+        {
+          "p": 790,
+          "count": 109,
+          "matches": []
+        },
+        {
+          "p": 792,
+          "count": 217,
+          "matches": []
+        },
+        {
+          "p": 794,
+          "count": 119,
+          "matches": []
+        },
+        {
+          "p": 796,
+          "count": 197,
+          "matches": []
+        },
+        {
+          "p": 798,
+          "count": 67,
+          "matches": []
+        }
+      ]
     }
   },
   "pictures": {
