@@ -1,7 +1,7 @@
 {
   "artist": "All Time Low",
   "proposedPack": null,
-  "status": "HELD — initial verified written draft; no IDs or live connection",
+  "status": "HELD — 73 written draft questions; no allocated IDs or live connection",
   "originalPacks": [
     109
   ],
@@ -751,6 +751,804 @@
         "Source: https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was All Time Low's debut studio album?",
+      "answers": [
+        "Dirty Work",
+        "The Party Scene",
+        "Nothing Personal",
+        "So Wrong, It's Right"
+      ],
+      "correctAnswer": "The Party Scene",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which early All Time Low EP mostly re-recorded songs from The Party Scene?",
+      "answers": [
+        "Put Up or Shut Up",
+        "Straight to DVD",
+        "Don't Panic",
+        "Forever Sessions Vol. 1"
+      ],
+      "correctAnswer": "Put Up or Shut Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "EPs",
+        "Source: https://www.allmusic.com/album/r842110"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which record label released the EP Put Up or Shut Up?",
+      "answers": [
+        "Interscope Records",
+        "Atlantic Records",
+        "Fueled by Ramen",
+        "Hopeless Records"
+      ],
+      "correctAnswer": "Hopeless Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "EPs",
+        "Source: https://www.allmusic.com/album/r842110"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album contains the original recording of Lullabies?",
+      "answers": [
+        "Nothing Personal",
+        "Dirty Work",
+        "The Party Scene",
+        "Future Hearts"
+      ],
+      "correctAnswer": "The Party Scene",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album features Dear Maria, Count Me In and Remembering Sunday?",
+      "answers": [
+        "Don't Panic",
+        "So Wrong, It's Right",
+        "The Party Scene",
+        "Nothing Personal"
+      ],
+      "correctAnswer": "So Wrong, It's Right",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album opens with Weightless?",
+      "answers": [
+        "Nothing Personal",
+        "Dirty Work",
+        "Future Hearts",
+        "The Party Scene"
+      ],
+      "correctAnswer": "Nothing Personal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album contains All Time Low's song Therapy?",
+      "answers": [
+        "Don't Panic",
+        "Last Young Renegade",
+        "Wake Up, Sunshine",
+        "Nothing Personal"
+      ],
+      "correctAnswer": "Nothing Personal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the title of the All Time Low song Hello, _____.",
+      "answers": [
+        "Boston",
+        "Chicago",
+        "Brooklyn",
+        "Baltimore"
+      ],
+      "correctAnswer": "Brooklyn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which record label released All Time Low's 2011 major-label album Dirty Work?",
+      "answers": [
+        "Basement Noise",
+        "Interscope",
+        "Hopeless",
+        "Emerald Moon"
+      ],
+      "correctAnswer": "Interscope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Production",
+        "Source: https://www.allmusic.com/album/dirty-work-mw0002125955"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Weezer member co-wrote I Feel Like Dancin' with Alex Gaskarth?",
+      "answers": [
+        "Rivers Cuomo",
+        "Patrick Wilson",
+        "Brian Bell",
+        "Scott Shriner"
+      ],
+      "correctAnswer": "Rivers Cuomo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which Swedish band provided guest vocalist Maja Ivarsson for Guts?",
+      "answers": [
+        "The Cardigans",
+        "The Hives",
+        "The Knife",
+        "The Sounds"
+      ],
+      "correctAnswer": "The Sounds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which producer worked on All Time Low's early albums So Wrong, It's Right and Nothing Personal?",
+      "answers": [
+        "Rob Cavallo",
+        "Butch Vig",
+        "Matt Squire",
+        "Rick Rubin"
+      ],
+      "correctAnswer": "Matt Squire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Production",
+        "Source: https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album features Somewhere in Neverland and For Baltimore?",
+      "answers": [
+        "Nothing Personal",
+        "Don't Panic",
+        "Dirty Work",
+        "Future Hearts"
+      ],
+      "correctAnswer": "Don't Panic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the title of the song The Irony of Choking on a _____.",
+      "answers": [
+        "Lifesaver",
+        "Sandwich",
+        "Promise",
+        "Microphone"
+      ],
+      "correctAnswer": "Lifesaver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album topped the UK independent record shops chart in October 2012?",
+      "answers": [
+        "Dirty Work",
+        "Nothing Personal",
+        "Future Hearts",
+        "Don't Panic"
+      ],
+      "correctAnswer": "Don't Panic",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/all-time-low-top-official-record-store-chart__2460/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album features Kids in the Dark and Something's Gotta Give?",
+      "answers": [
+        "Don't Panic",
+        "Dirty Work",
+        "Future Hearts",
+        "Last Young Renegade"
+      ],
+      "correctAnswer": "Future Hearts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the All Time Low song title Cinderblock _____.",
+      "answers": [
+        "Road",
+        "Garden",
+        "House",
+        "City"
+      ],
+      "correctAnswer": "Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which song opens the album Future Hearts?",
+      "answers": [
+        "Satellite",
+        "Kids in the Dark",
+        "Runaways",
+        "Missing You"
+      ],
+      "correctAnswer": "Satellite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album contains Dirty Laundry and Good Times?",
+      "answers": [
+        "Future Hearts",
+        "Tell Me I'm Alive",
+        "Nothing Personal",
+        "Last Young Renegade"
+      ],
+      "correctAnswer": "Last Young Renegade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which duo feature on Ground Control by All Time Low?",
+      "answers": [
+        "Icona Pop",
+        "The Ting Tings",
+        "Tegan and Sara",
+        "The Veronicas"
+      ],
+      "correctAnswer": "Tegan and Sara",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.spirit-of-rock.com/en/discography/All_Time_Low/1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What position did Last Young Renegade reach on the UK Albums Chart?",
+      "answers": [
+        "20",
+        "7",
+        "1",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What UK Albums Chart peak did Wake Up, Sunshine achieve?",
+      "answers": [
+        "3",
+        "9",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which band appear on All Time Low's Favorite Place?",
+      "answers": [
+        "The Maine",
+        "Mayday Parade",
+        "The Cab",
+        "The Band CAMINO"
+      ],
+      "correctAnswer": "The Band CAMINO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.kerrang.com/all-time-low-alex-gaskarths-track-by-track-guide-to-wake-up-sunshine"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which album pairs January Gloom with Summer Daze?",
+      "answers": [
+        "Last Young Renegade",
+        "Tell Me I'm Alive",
+        "Wake Up, Sunshine",
+        "Future Hearts"
+      ],
+      "correctAnswer": "Wake Up, Sunshine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which song closes the standard edition of Wake Up, Sunshine?",
+      "answers": [
+        "Getaway Green",
+        "Basement Noise",
+        "Monsters",
+        "Clumsy"
+      ],
+      "correctAnswer": "Basement Noise",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which singer features on New Religion from Tell Me I'm Alive?",
+      "answers": [
+        "Teddy Swims",
+        "Lewis Capaldi",
+        "Noah Kahan",
+        "James Bay"
+      ],
+      "correctAnswer": "Teddy Swims",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://rock-atlas.com/charts/bands/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was the UK Albums Chart peak of Tell Me I'm Alive?",
+      "answers": [
+        "3",
+        "7",
+        "68",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Complete the All Time Low title English Blood // American _____.",
+      "answers": [
+        "Sunshine",
+        "Summer",
+        "Heartache",
+        "Dream"
+      ],
+      "correctAnswer": "Heartache",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Missing words: titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which singer collaborates with All Time Low on Sugar from Everyone's Talking!?",
+      "answers": [
+        "P!nk",
+        "JoJo",
+        "Demi Lovato",
+        "Avril Lavigne"
+      ],
+      "correctAnswer": "JoJo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "In which month of 2025 was Everyone's Talking! released?",
+      "answers": [
+        "October",
+        "March",
+        "June",
+        "December"
+      ],
+      "correctAnswer": "October",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Albums",
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low song released in 2025 has a title referring to atmospheric conditions?",
+      "answers": [
+        "The Storm",
+        "The Wind",
+        "The Rain",
+        "The Weather"
+      ],
+      "correctAnswer": "The Weather",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Singles",
+        "Source: https://music.apple.com/us/album/everyones-talking/1833559145"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was the UK Albums Chart peak of Everyone's Talking!?",
+      "answers": [
+        "12",
+        "20",
+        "68",
+        "3"
+      ],
+      "correctAnswer": "68",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What was the name of All Time Low's 2010 live CD and DVD release?",
+      "answers": [
+        "Live in London",
+        "Straight to DVD",
+        "Forever Sessions",
+        "Future Hearts Live"
+      ],
+      "correctAnswer": "Straight to DVD",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Live releases",
+        "Source: https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which London venue is featured in Straight to DVD II: Past, Present and Future Hearts?",
+      "answers": [
+        "Wembley Arena",
+        "Royal Albert Hall",
+        "The O2 Arena",
+        "Alexandra Palace"
+      ],
+      "correctAnswer": "Wembley Arena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Live releases",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Who performs Remembering Sunday with All Time Low on Straight to DVD II?",
+      "answers": [
+        "Hayley Williams",
+        "Avril Lavigne",
+        "Tegan Quin",
+        "Cassadee Pope"
+      ],
+      "correctAnswer": "Cassadee Pope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which You Me at Six singer guests on Outlines on Straight to DVD II?",
+      "answers": [
+        "Max Helyer",
+        "Chris Miller",
+        "Josh Franceschi",
+        "Dan Flint"
+      ],
+      "correctAnswer": "Josh Franceschi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Collaborations",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "What is the title of the B-side included at the end of the audio disc of Straight to DVD II?",
+      "answers": [
+        "Holly",
+        "Caroline",
+        "Stella",
+        "Noel"
+      ],
+      "correctAnswer": "Caroline",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "B-sides",
+        "Source: https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Time Low",
+      "question": "Which All Time Low album was promoted by their January 2026 UK arena tour?",
+      "answers": [
+        "Everyone's Talking!",
+        "Tell Me I'm Alive",
+        "Future Hearts",
+        "Dirty Work"
+      ],
+      "correctAnswer": "Everyone's Talking!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "All Time Low",
+        "Artist: All Time Low",
+        "Tours",
+        "Source: https://discover.ticketmaster.co.uk/news/all-time-low-announce-major-uk-arena-dates-for-2026-65957/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -765,6 +1563,25 @@
       "top": "https://www.officialcharts.com/chart-news/all-time-low-score-first-ever-uk-number-1-album__8913/",
       "tour": "https://news.livenationentertainment.com/news/all-time-low-announce-fall-tour",
       "albums": "https://www.allmusic.com/artist/all-time-low-mn0000736318/discography"
+    },
+    "cataloguePass": {
+      "date": "2026-11-30",
+      "added": 38,
+      "sources": [
+        "https://www.classicrockhistory.com/complete-list-of-all-time-low-albums-and-discography/",
+        "https://www.officialcharts.com/artist/6201/all-time-low/",
+        "https://music.apple.com/us/album/everyones-talking/1833559145",
+        "https://www.allmusic.com/album/r842110",
+        "https://www.allmusic.com/artist/all-time-low-mn0000736318/discography",
+        "https://www.4ni.co.uk/northern-ireland-news/130245/all-time-low-for-belfast",
+        "https://www.kerrang.com/all-time-low-alex-gaskarths-track-by-track-guide-to-wake-up-sunshine",
+        "https://www.spirit-of-rock.com/en/discography/All_Time_Low/1",
+        "https://discover.ticketmaster.co.uk/news/all-time-low-announce-major-uk-arena-dates-for-2026-65957/",
+        "https://rock-atlas.com/charts/bands/all-time-low/",
+        "https://www.officialcharts.com/chart-news/all-time-low-top-official-record-store-chart__2460/",
+        "https://www.allmusic.com/album/dirty-work-mw0002125955"
+      ],
+      "internal": "All 73 prompts unique after normalisation; all new items have four distinct options. Prior draft factual verification and bank-wide checks remain pending."
     }
   },
   "outstanding": [
