@@ -1,7 +1,7 @@
 {
   "artist": "Aloe Blacc",
   "proposedPack": 822,
-  "status": "HELD — 77 written drafts; no IDs or live connection",
+  "status": "HELD — 96 written drafts; no IDs or live connection",
   "originalPacks": [
     159
   ],
@@ -1412,7 +1412,8 @@
         "Aloe Blacc",
         "Artist: Aloe Blacc",
         "US Charts",
-        "Source: https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc"
+        "Source: https://australian-charts.com/showinterpret.asp?interpret=Aloe+Blacc",
+        "Source: https://musicchartsarchive.com/singles/aloe-blacc/the-man"
       ],
       "dailyEligible": true
     },
@@ -1625,6 +1626,405 @@
         "Source: https://americasmusicaljourney.com/about-the-film"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was the title of Aloe Blacc's two-part rock covers EP project released in 2024?",
+      "answers": [
+        "Soul Revival",
+        "Rock Your Spirit",
+        "Soul Together",
+        "Rock My Soul"
+      ],
+      "correctAnswer": "Rock My Soul",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "EPs",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which No Doubt hit did Aloe Blacc reinterpret for Rock My Soul Volume I?",
+      "answers": [
+        "Spiderwebs",
+        "Sunday Morning",
+        "Don't Speak",
+        "Just a Girl"
+      ],
+      "correctAnswer": "Don't Speak",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Soundgarden song appears on Aloe Blacc's first Rock My Soul EP?",
+      "answers": [
+        "Burden in My Hand",
+        "Black Hole Sun",
+        "Spoonman",
+        "Fell on Black Days"
+      ],
+      "correctAnswer": "Black Hole Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Oasis song did Aloe Blacc cover on Rock My Soul Volume II?",
+      "answers": [
+        "Wonderwall",
+        "Live Forever",
+        "Don't Look Back in Anger",
+        "Champagne Supernova"
+      ],
+      "correctAnswer": "Wonderwall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which White Stripes hit appears on Rock My Soul Volume II?",
+      "answers": [
+        "Fell in Love with a Girl",
+        "Blue Orchid",
+        "Icky Thump",
+        "Seven Nation Army"
+      ],
+      "correctAnswer": "Seven Nation Army",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Blur single did Aloe Blacc cover for Rock My Soul Volume II?",
+      "answers": [
+        "Girls & Boys",
+        "Country House",
+        "Song 2",
+        "Parklife"
+      ],
+      "correctAnswer": "Song 2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Covers",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Wham! song did Aloe Blacc cover for Christmas Funk?",
+      "answers": [
+        "Everything She Wants",
+        "Last Christmas",
+        "Wake Me Up Before You Go-Go",
+        "Freedom"
+      ],
+      "correctAnswer": "Last Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "christmas",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Aloe-Blacc-Announces-Christmas-Album-20181101"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Mariah Carey Christmas hit did Aloe Blacc reinterpret on Christmas Funk?",
+      "answers": [
+        "All I Want for Christmas Is You",
+        "Miss You Most (At Christmas Time)",
+        "Oh Santa!",
+        "Christmas Time Is in the Air Again"
+      ],
+      "correctAnswer": "All I Want for Christmas Is You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "christmas",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Aloe-Blacc-Announces-Christmas-Album-20181101"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which original festive single preceded Aloe Blacc's Christmas Funk album in November 2018?",
+      "answers": [
+        "Tell Your Mama",
+        "At Christmas",
+        "Love Come Home",
+        "I Got Your Christmas Right Here"
+      ],
+      "correctAnswer": "I Got Your Christmas Right Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "christmas",
+        "Source: https://www.broadwayworld.com/bwwmusic/article/Aloe-Blacc-Announces-Christmas-Album-20181101"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which certification did I Need a Dollar receive from Music Canada in August 2020?",
+      "answers": [
+        "Diamond",
+        "Double platinum",
+        "Gold",
+        "Platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which Canadian dance duo received a gold certification for Better Day featuring Aloe Blacc in 2022?",
+      "answers": [
+        "Loud Luxury",
+        "Young Bombs",
+        "Adventure Club",
+        "DVBBS"
+      ],
+      "correctAnswer": "Young Bombs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aloe+Blacc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "What was the title of Aloe Blacc's single released on 20 November 2026?",
+      "answers": [
+        "First Round",
+        "Follow Me",
+        "Superhero",
+        "In My World"
+      ],
+      "correctAnswer": "First Round",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Singles",
+        "Source: https://music.apple.com/us/artist/aloe-blacc/4750752"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which former UFC welterweight champion contributed to Aloe Blacc's 2026 single First Round?",
+      "answers": [
+        "Georges St-Pierre",
+        "Kamaru Usman",
+        "Matt Hughes",
+        "Tyron Woodley"
+      ],
+      "correctAnswer": "Tyron Woodley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "sport",
+        "Source: https://www.mmafighting.com/ufc/523273/former-ufc-champ-tyron-woodley-reacts-to-being-selected-as-featured-artist-in-new-aloe-blacc-song-first-round"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Complete the title of Aloe Blacc's November 2026 single Superman (Don't Call Me _____).",
+      "answers": [
+        "Lucky",
+        "Baby",
+        "Crazy",
+        "Lonely"
+      ],
+      "correctAnswer": "Crazy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Missing words: titles",
+        "Source: https://music.apple.com/us/artist/aloe-blacc/4750752"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Besides International Male Solo Artist, in which category was Aloe Blacc nominated at the 2012 BRIT Awards?",
+      "answers": [
+        "British Album",
+        "International Breakthrough",
+        "International Group",
+        "British Single"
+      ],
+      "correctAnswer": "International Breakthrough",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2012/2012-nominees-international-breakthrough/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which James Brown biopic marked Aloe Blacc's acting debut in 2014?",
+      "answers": [
+        "Get on Up",
+        "Ray",
+        "Respect",
+        "Cadillac Records"
+      ],
+      "correctAnswer": "Get on Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://www.essence.com/celebrity/aloe-blacc-get-on-up-james-brown-nafloyd-scott/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which member of James Brown's group did Aloe Blacc portray in Get on Up?",
+      "answers": [
+        "Bobby Byrd",
+        "Maceo Parker",
+        "Pee Wee Ellis",
+        "Nafloyd Scott"
+      ],
+      "correctAnswer": "Nafloyd Scott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Film",
+        "Source: https://www.rottentomatoes.com/m/get_on_up/cast-and-crew"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which fellow Masked Singer contestant joined Aloe Blacc on the deluxe edition of All Love Everything for I Do?",
+      "answers": [
+        "Nick Carter",
+        "Taylor Dayne",
+        "LeAnn Rimes",
+        "Tori Kelly"
+      ],
+      "correctAnswer": "LeAnn Rimes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/aloe-blacc-mn0000015856"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Which single earned Aloe Blacc a nomination for Best Video of the Year at the 2014 Soul Train Awards?",
+      "answers": [
+        "My Way",
+        "The Man",
+        "Green Lights",
+        "I Need a Dollar"
+      ],
+      "correctAnswer": "The Man",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Soul_Train_Music_Award_for_Best_Video_of_the_Year"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1696,6 +2096,24 @@
         "https://www.officialcharts.com/chart-news/aloe-blacc-debuts-at-number-1-with-the-man__3942/"
       ],
       "notes": "Direct Roseaux release credits, BET nominations and Grammy winners checked, with dance collaborations from chart discographies and Masked Singer finale confirmed by contemporary interview. Remaining targeted checks, catalogue, certification and picture preparation."
+    },
+    "additionalCatalogue": {
+      "date": "2026-11-30",
+      "added": 19,
+      "sources": [
+        "https://shorefire.com/releases/entry/aloe-blacc-covers-the-white-stripes-rage-against-the-machine-oasis-more-rock-my-soul-volume-2-out-today",
+        "https://www.broadwayworld.com/bwwmusic/article/Aloe-Blacc-Announces-Christmas-Album-20181101",
+        "https://musiccanada.com/gold-platinum/?_gp_search=Aloe+Blacc",
+        "https://music.apple.com/us/artist/aloe-blacc/4750752",
+        "https://www.mmafighting.com/ufc/523273/former-ufc-champ-tyron-woodley-reacts-to-being-selected-as-featured-artist-in-new-aloe-blacc-song-first-round",
+        "https://www.brits.co.uk/news/2012/2012-nominees-international-breakthrough/",
+        "https://www.essence.com/celebrity/aloe-blacc-get-on-up-james-brown-nafloyd-scott/",
+        "https://www.rottentomatoes.com/m/get_on_up/cast-and-crew",
+        "https://www.allmusic.com/artist/aloe-blacc-mn0000015856",
+        "https://musicchartsarchive.com/singles/aloe-blacc/the-man",
+        "https://en.wikipedia.org/wiki/Soul_Train_Music_Award_for_Best_Video_of_the_Year"
+      ],
+      "notes": "Artist press release confirms both Rock My Soul track lists; Music Canada confirms two dated gold certifications; Apple Music and November 25 contemporary report confirm First Round. RIAA 2014 PDF page 20 inspected and lists The Man dated 25 February 2014 but the platinum level field is blank on that page, so no certification level question added without clearer evidence. Earlier question factual checks and bank-wide validation pending."
     }
   },
   "outstanding": [
