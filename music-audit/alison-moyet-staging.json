@@ -5689,7 +5689,11 @@
       "certifications": {
         "Alf": {
           "status": "secondary corroboration, BPI not directly retrieved",
-          "source": "https://www.tsort.info/music/038zbq.htm"
+          "source": "https://www.tsort.info/music/038zbq.htm",
+          "sources": [
+            "https://www.bestsellingalbums.org/album/1984",
+            "https://www.tsort.info/music/038zbq.htm"
+          ]
         },
         "Hoodoo": {
           "status": "secondary corroboration, BPI not directly retrieved",
@@ -5717,9 +5721,10 @@
           ]
         },
         "directBPI": {
-          "status": "Former official Brit Certified URL returned 404 on 2026-11-30; no individual BPI record retrieved.",
-          "source": "https://www.bpi.co.uk/brit-certified/",
-          "currentSite": "Current BPI homepage is accessible but does not expose a public certification search in retrieved navigation: https://www.bpi.co.uk/"
+          "status": "Official replacement database identified and search form accessible; individual artist search results cannot be retrieved by available web reader. Search and q URL attempts returned inaccessible. Individual records remain unverified.",
+          "source": "https://www.bpi.co.uk/page/certified-awards",
+          "database": "https://certified-awards.bpi.co.uk/",
+          "date": "2026-11-30"
         }
       },
       "mercury": {
@@ -5745,7 +5750,8 @@
             "https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/",
             "https://shop.classicpopmag.com/classic-pop/single-issues/print.htm",
             "https://en.wikipedia.org/wiki/Alison_Moyet"
-          ]
+          ],
+          "note": "Spanish Wikipedia lists nomination rather than win, unlike English Wikipedia; original issue required before asserting result."
         },
         "virginMedia": {
           "status": "Secondary table specifically reports Best Comeback nomination in 2004, citing Virgin.net Music Awards archived 5 May 2005; original nominee list still not recovered. No question added.",
