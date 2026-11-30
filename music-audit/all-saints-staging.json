@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 168 written drafts, no IDs, no live connection",
+  "status": "HELD — 168 written questions with reserved IDs; factual/catalogue review and pictures open; no live connection",
   "originalPacks": [
     21,
     82
@@ -34,7 +34,8 @@
         "History",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16992"
     },
     {
       "category": "Music",
@@ -55,7 +56,8 @@
         "History",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16993"
     },
     {
       "category": "Music",
@@ -76,7 +78,8 @@
         "History",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16994"
     },
     {
       "category": "Music",
@@ -98,7 +101,8 @@
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
         "Source: https://www.theguardian.com/music/2016/mar/13/all-saints-interview-album-red-flag-one-strike"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16995"
     },
     {
       "category": "Music",
@@ -120,7 +124,8 @@
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
         "Source: https://www.officialcharts.com/artist/35611/all-saints-1-9-7-5/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16996"
     },
     {
       "category": "Music",
@@ -141,7 +146,8 @@
         "Members",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16997"
     },
     {
       "category": "Music",
@@ -162,7 +168,8 @@
         "Members",
         "Source: https://www.allsaintsofficial.co.uk/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16998"
     },
     {
       "category": "Music",
@@ -183,7 +190,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_16999"
     },
     {
       "category": "Music",
@@ -204,7 +212,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17000"
     },
     {
       "category": "Music",
@@ -225,7 +234,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17001"
     },
     {
       "category": "Music",
@@ -246,7 +256,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17002"
     },
     {
       "category": "Music",
@@ -267,7 +278,8 @@
         "Covers",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17003"
     },
     {
       "category": "Music",
@@ -288,7 +300,8 @@
         "Covers",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17004"
     },
     {
       "category": "Music",
@@ -309,7 +322,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17005"
     },
     {
       "category": "Music",
@@ -330,7 +344,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17006"
     },
     {
       "category": "Music",
@@ -351,7 +366,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17007"
     },
     {
       "category": "Music",
@@ -372,7 +388,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17008"
     },
     {
       "category": "Music",
@@ -393,7 +410,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17009"
     },
     {
       "category": "Music",
@@ -414,7 +432,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17010"
     },
     {
       "category": "Music",
@@ -435,7 +454,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17011"
     },
     {
       "category": "Music",
@@ -456,7 +476,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17012"
     },
     {
       "category": "Music",
@@ -477,7 +498,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17013"
     },
     {
       "category": "Music",
@@ -498,7 +520,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17014"
     },
     {
       "category": "Music",
@@ -519,7 +542,8 @@
         "Albums",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17015"
     },
     {
       "category": "Music",
@@ -540,7 +564,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17016"
     },
     {
       "category": "Music",
@@ -561,7 +586,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17017"
     },
     {
       "category": "Music",
@@ -582,7 +608,8 @@
         "Awards",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17018"
     },
     {
       "category": "Music",
@@ -603,7 +630,8 @@
         "Film",
         "Source: https://www.allsaintsofficial.co.uk/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17019"
     },
     {
       "category": "Music",
@@ -624,7 +652,8 @@
         "Songwriting",
         "Source: https://www.allsaintsofficial.co.uk/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17020"
     },
     {
       "category": "Music",
@@ -646,7 +675,8 @@
         "Source: https://www.allsaintsofficial.co.uk/about",
         "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17021"
     },
     {
       "category": "Music",
@@ -667,7 +697,8 @@
         "Production",
         "Source: https://www.allsaintsofficial.co.uk/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17022"
     },
     {
       "category": "Music",
@@ -688,7 +719,8 @@
         "Film",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17023"
     },
     {
       "category": "Music",
@@ -709,7 +741,8 @@
         "Film",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17024"
     },
     {
       "category": "Music",
@@ -730,7 +763,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17025"
     },
     {
       "category": "Music",
@@ -751,7 +785,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17026"
     },
     {
       "category": "Music",
@@ -772,7 +807,8 @@
         "Tours",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17027"
     },
     {
       "category": "Music",
@@ -793,7 +829,8 @@
         "Singles",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17028"
     },
     {
       "category": "Music",
@@ -814,7 +851,8 @@
         "Singles",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17029"
     },
     {
       "category": "Music",
@@ -835,7 +873,8 @@
         "Singles",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17030"
     },
     {
       "category": "Music",
@@ -856,7 +895,8 @@
         "Singles",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17031"
     },
     {
       "category": "Music",
@@ -878,7 +918,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17032"
     },
     {
       "category": "Music",
@@ -900,7 +941,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17033"
     },
     {
       "category": "Music",
@@ -922,7 +964,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17034"
     },
     {
       "category": "Music",
@@ -944,7 +987,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17035"
     },
     {
       "category": "Music",
@@ -966,7 +1010,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17036"
     },
     {
       "category": "Music",
@@ -988,7 +1033,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17037"
     },
     {
       "category": "Music",
@@ -1010,7 +1056,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17038"
     },
     {
       "category": "Music",
@@ -1032,7 +1079,8 @@
         "Certifications",
         "Source: https://certified-awards.bpi.co.uk/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17039"
     },
     {
       "category": "Music",
@@ -1053,7 +1101,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17040"
     },
     {
       "category": "Music",
@@ -1074,7 +1123,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17041"
     },
     {
       "category": "Music",
@@ -1095,7 +1145,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17042"
     },
     {
       "category": "Music",
@@ -1116,7 +1167,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17043"
     },
     {
       "category": "Music",
@@ -1137,7 +1189,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17044"
     },
     {
       "category": "Music",
@@ -1158,7 +1211,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17045"
     },
     {
       "category": "Music",
@@ -1179,7 +1233,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17046"
     },
     {
       "category": "Music",
@@ -1200,7 +1255,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17047"
     },
     {
       "category": "Music",
@@ -1221,7 +1277,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17048"
     },
     {
       "category": "Music",
@@ -1242,7 +1299,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17049"
     },
     {
       "category": "Music",
@@ -1263,7 +1321,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17050"
     },
     {
       "category": "Music",
@@ -1284,7 +1343,8 @@
         "Singles",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17051"
     },
     {
       "category": "Music",
@@ -1305,7 +1365,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17052"
     },
     {
       "category": "Music",
@@ -1326,7 +1387,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-saints-all-saints/0639842913669"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17053"
     },
     {
       "category": "Music",
@@ -1347,7 +1409,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17054"
     },
     {
       "category": "Music",
@@ -1368,7 +1431,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17055"
     },
     {
       "category": "Music",
@@ -1389,7 +1453,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17056"
     },
     {
       "category": "Music",
@@ -1410,7 +1475,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17057"
     },
     {
       "category": "Music",
@@ -1431,7 +1497,8 @@
         "Production",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17058"
     },
     {
       "category": "Music",
@@ -1452,7 +1519,8 @@
         "Singles",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17059"
     },
     {
       "category": "Music",
@@ -1473,7 +1541,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17060"
     },
     {
       "category": "Music",
@@ -1494,7 +1563,8 @@
         "Singles",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17061"
     },
     {
       "category": "Music",
@@ -1515,7 +1585,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17062"
     },
     {
       "category": "Music",
@@ -1536,7 +1607,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17063"
     },
     {
       "category": "Music",
@@ -1557,7 +1629,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17064"
     },
     {
       "category": "Music",
@@ -1578,7 +1651,8 @@
         "Albums",
         "Source: https://www.allsaintsofficial.co.uk/music"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17065"
     },
     {
       "category": "Music",
@@ -1599,7 +1673,8 @@
         "Production",
         "Source: https://www.allsaintsofficial.co.uk/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17066"
     },
     {
       "category": "Music",
@@ -1620,7 +1695,8 @@
         "Awards",
         "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17067"
     },
     {
       "category": "Music",
@@ -1641,7 +1717,8 @@
         "Charts",
         "Source: https://www.chartvault.fm/artist/1429/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17068"
     },
     {
       "category": "Music",
@@ -1662,7 +1739,8 @@
         "Charts",
         "Source: https://www.chartvault.fm/artist/1429/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17069"
     },
     {
       "category": "Music",
@@ -1683,7 +1761,8 @@
         "Charts",
         "Source: https://www.chartvault.fm/artist/1429/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17070"
     },
     {
       "category": "Music",
@@ -1704,7 +1783,8 @@
         "Charts",
         "Source: https://www.chartvault.fm/artist/1429/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17071"
     },
     {
       "category": "Music",
@@ -1725,7 +1805,8 @@
         "Certifications",
         "Source: https://www.chartvault.fm/artist/1429/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17072"
     },
     {
       "category": "Music",
@@ -1747,7 +1828,8 @@
         "Source: https://australian-charts.com/artist/all-saints-97",
         "Source: https://charts.nz/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17073"
     },
     {
       "category": "Music",
@@ -1768,7 +1850,8 @@
         "Charts",
         "Source: https://australian-charts.com/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17074"
     },
     {
       "category": "Music",
@@ -1789,7 +1872,8 @@
         "Charts",
         "Source: https://australian-charts.com/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17075"
     },
     {
       "category": "Music",
@@ -1810,7 +1894,8 @@
         "Charts",
         "Source: https://australian-charts.com/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17076"
     },
     {
       "category": "Music",
@@ -1831,7 +1916,8 @@
         "Charts",
         "Source: https://australian-charts.com/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17077"
     },
     {
       "category": "Music",
@@ -1852,7 +1938,8 @@
         "Charts",
         "Source: https://australian-charts.com/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17078"
     },
     {
       "category": "Music",
@@ -1873,7 +1960,8 @@
         "Charts",
         "Source: https://charts.nz/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17079"
     },
     {
       "category": "Music",
@@ -1894,7 +1982,8 @@
         "Charts",
         "Source: https://charts.nz/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17080"
     },
     {
       "category": "Music",
@@ -1915,7 +2004,8 @@
         "Charts",
         "Source: https://charts.nz/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17081"
     },
     {
       "category": "Music",
@@ -1936,7 +2026,8 @@
         "Charts",
         "Source: https://charts.nz/artist/all-saints-97"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17082"
     },
     {
       "category": "Music",
@@ -1958,7 +2049,8 @@
         "Source: https://www.digitalspy.com/tv/a1398/in-depth-mtv-europe-music-awards/",
         "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17083"
     },
     {
       "category": "Music",
@@ -1979,7 +2071,8 @@
         "Awards",
         "Source: https://www.nme.com/news/music/backstreet-boys-9-1307392"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17084"
     },
     {
       "category": "Music",
@@ -2001,7 +2094,8 @@
         "Source: https://www.mobo.com/history/1998",
         "Source: https://www.everyhit.com/awardmobo.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17085"
     },
     {
       "category": "Music",
@@ -2023,7 +2117,8 @@
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999",
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-2001"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17086"
     },
     {
       "category": "Music",
@@ -2044,7 +2139,8 @@
         "Awards",
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17087"
     },
     {
       "category": "Music",
@@ -2065,7 +2161,8 @@
         "Awards",
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-2001"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17088"
     },
     {
       "category": "Music",
@@ -2086,7 +2183,8 @@
         "Songwriting",
         "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17089"
     },
     {
       "category": "Music",
@@ -2107,7 +2205,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17090"
     },
     {
       "category": "Music",
@@ -2128,7 +2227,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17091"
     },
     {
       "category": "Music",
@@ -2149,7 +2249,8 @@
         "B-sides",
         "Source: https://www.45cat.com/artist/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17092"
     },
     {
       "category": "Music",
@@ -2170,7 +2271,8 @@
         "Early releases",
         "Source: https://www.45cat.com/artist/all-saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17093"
     },
     {
       "category": "Music",
@@ -2191,7 +2293,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17094"
     },
     {
       "category": "Music",
@@ -2212,7 +2315,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17095"
     },
     {
       "category": "Music",
@@ -2233,7 +2337,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17096"
     },
     {
       "category": "Music",
@@ -2254,7 +2359,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17097"
     },
     {
       "category": "Music",
@@ -2275,7 +2381,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17098"
     },
     {
       "category": "Music",
@@ -2296,7 +2403,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/all-hits-all-saints/0809274215161"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17099"
     },
     {
       "category": "Music",
@@ -2317,7 +2425,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17100"
     },
     {
       "category": "Music",
@@ -2338,7 +2447,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17101"
     },
     {
       "category": "Music",
@@ -2359,7 +2469,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17102"
     },
     {
       "category": "Music",
@@ -2380,7 +2491,8 @@
         "Instruments",
         "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17103"
     },
     {
       "category": "Music",
@@ -2401,7 +2513,8 @@
         "Collaborations",
         "Source: https://sting.com/blogs/news/all-saints-sting-message-in-a-bottle-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17104"
     },
     {
       "category": "Music",
@@ -2422,7 +2535,8 @@
         "Collaborations",
         "Source: https://sting.com/blogs/news/all-saints-sting-message-in-a-bottle-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17105"
     },
     {
       "category": "Music",
@@ -2443,7 +2557,8 @@
         "Remixes",
         "Source: https://www.allsaintsofficial.co.uk/news"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17106"
     },
     {
       "category": "Music",
@@ -2465,7 +2580,8 @@
         "Source: https://media.rhino.com/release-info/saints-sinners-25th-anniversary-edition",
         "Source: https://www.roughtrade.com/product/all-saints/saints-and-sinners"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17107"
     },
     {
       "category": "Music",
@@ -2487,7 +2603,8 @@
         "Source: https://www.theguardian.com/music/2016/mar/13/all-saints-interview-album-red-flag-one-strike",
         "Source: https://www.allmusic.com/artist/all-saints-mn0000000534"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17108"
     },
     {
       "category": "Music",
@@ -2508,7 +2625,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/all-saints-mn0000000534"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17109"
     },
     {
       "category": "Music",
@@ -2529,7 +2647,8 @@
         "History",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17110"
     },
     {
       "category": "Music",
@@ -2550,7 +2669,8 @@
         "Members",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17111"
     },
     {
       "category": "Music",
@@ -2571,7 +2691,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17112"
     },
     {
       "category": "Music",
@@ -2592,7 +2713,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17113"
     },
     {
       "category": "Music",
@@ -2614,7 +2736,8 @@
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
         "Source: https://www.officialcharts.com/songs/all-saints-never-ever/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17114"
     },
     {
       "category": "Music",
@@ -2635,7 +2758,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17115"
     },
     {
       "category": "Music",
@@ -2656,7 +2780,8 @@
         "Awards",
         "Source: https://www.nme.com/news/music/gomez-34-1396193"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17116"
     },
     {
       "category": "Music",
@@ -2678,7 +2803,8 @@
         "Source: https://www.nme.com/news/music/coldplay-743-1399063",
         "Source: https://www.capitalfm.com/events/brits/best-british-single-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17117"
     },
     {
       "category": "Music",
@@ -2699,7 +2825,8 @@
         "Awards",
         "Source: https://www.capitalfm.com/events/brits/best-british-single-winners/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17118"
     },
     {
       "category": "Music",
@@ -2720,7 +2847,8 @@
         "Awards",
         "Source: https://en.wikipedia.org/wiki/Brit_Awards_2001"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17119"
     },
     {
       "category": "Music",
@@ -2742,7 +2870,8 @@
         "Source: https://en.wikipedia.org/wiki/Brit_Awards_1998",
         "Source: https://www.brits.co.uk/history/the-brits-1998/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17120"
     },
     {
       "category": "Music",
@@ -2763,7 +2892,8 @@
         "Awards",
         "Source: https://www.edisons.nl/pop/edities/1999/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17121"
     },
     {
       "category": "Music",
@@ -2785,7 +2915,8 @@
         "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards",
         "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17122"
     },
     {
       "category": "Music",
@@ -2807,7 +2938,8 @@
         "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards",
         "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17123"
     },
     {
       "category": "Music",
@@ -2828,7 +2960,8 @@
         "B-sides",
         "Source: https://eil.com/shop/artistlist.asp?artistname=all-saints&page=2&sort=6&view=list"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17124"
     },
     {
       "category": "Music",
@@ -2849,7 +2982,8 @@
         "Production",
         "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17125"
     },
     {
       "category": "Music",
@@ -2870,7 +3004,8 @@
         "Production",
         "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17126"
     },
     {
       "category": "Music",
@@ -2891,7 +3026,8 @@
         "Songwriting",
         "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17127"
     },
     {
       "category": "Music",
@@ -2912,7 +3048,8 @@
         "Production",
         "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17128"
     },
     {
       "category": "Music",
@@ -2933,7 +3070,8 @@
         "Instruments",
         "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17129"
     },
     {
       "category": "Music",
@@ -2954,7 +3092,8 @@
         "Production",
         "Source: https://www.hotpress.com/music/saints-alive-an-interview-with-all-saints-17219849"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17130"
     },
     {
       "category": "Music",
@@ -2975,7 +3114,8 @@
         "Songwriting",
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17131"
     },
     {
       "category": "Music",
@@ -2996,7 +3136,8 @@
         "Songwriting",
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17132"
     },
     {
       "category": "Music",
@@ -3018,7 +3159,8 @@
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
         "Source: https://www.classicpopmag.com/features/all-saints-testament-interview/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17133"
     },
     {
       "category": "Music",
@@ -3039,7 +3181,8 @@
         "Songwriting",
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17134"
     },
     {
       "category": "Music",
@@ -3060,7 +3203,8 @@
         "Production",
         "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17135"
     },
     {
       "category": "Music",
@@ -3082,7 +3226,8 @@
         "Source: https://www.nme.com/news/music/u2-612-1396550",
         "Source: https://www.nme.com/nme-awards/awards-history/2001-606148"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17136"
     },
     {
       "category": "Music",
@@ -3103,7 +3248,8 @@
         "Awards",
         "Source: https://www.classicpopmag.com/magazine/2018-reader-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17137"
     },
     {
       "category": "Music",
@@ -3124,7 +3270,8 @@
         "Awards",
         "Source: https://www.classicpopmag.com/magazine/2018-reader-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17138"
     },
     {
       "category": "Music",
@@ -3145,7 +3292,8 @@
         "Awards",
         "Source: https://www.thelineofbestfit.com/News/latest-news/lets-eat-grandma-all-saints-rita-ora-popjustice-twenty-quid-prize"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17139"
     },
     {
       "category": "Music",
@@ -3166,7 +3314,8 @@
         "Awards",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-12-23.pdf#page=82"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17140"
     },
     {
       "category": "Music",
@@ -3187,7 +3336,8 @@
         "Awards",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-12-23.pdf#page=82"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17141"
     },
     {
       "category": "Music",
@@ -3208,7 +3358,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/20061112/750140/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17142"
     },
     {
       "category": "Music",
@@ -3229,7 +3380,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/albums-chart/19980111/7502/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17143"
     },
     {
       "category": "Music",
@@ -3250,7 +3402,8 @@
         "Certifications",
         "Source: https://musiccanada.com/gold-platinum/?_gp_search=All+Saints+All+Saints"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17144"
     },
     {
       "category": "Music",
@@ -3271,7 +3424,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17145"
     },
     {
       "category": "Music",
@@ -3292,7 +3446,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17146"
     },
     {
       "category": "Music",
@@ -3313,7 +3468,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17147"
     },
     {
       "category": "Music",
@@ -3334,7 +3490,8 @@
         "Remixes",
         "Source: https://www.qobuz.com/gb-en/album/the-remix-album-all-saints/0731455606362"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17148"
     },
     {
       "category": "Music",
@@ -3355,7 +3512,8 @@
         "B-sides",
         "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17149"
     },
     {
       "category": "Music",
@@ -3376,7 +3534,8 @@
         "B-sides",
         "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17150"
     },
     {
       "category": "Music",
@@ -3397,7 +3556,8 @@
         "Compilations",
         "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17151"
     },
     {
       "category": "Music",
@@ -3418,7 +3578,8 @@
         "Remixes",
         "Source: https://theseconddisc.wordpress.com/2010/09/28/u-k-comps-from-en-vogue-faith-no-more-arrive-from-music-club-deluxe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17152"
     },
     {
       "category": "Music",
@@ -3439,7 +3600,8 @@
         "Songwriting",
         "Source: https://www.musicweek.com/interviews/read/hitmakers-shaznay-lewis-shares-the-secrets-behind-all-saints-never-ever/080319"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17153"
     },
     {
       "category": "Music",
@@ -3461,7 +3623,8 @@
         "Source: https://www.vogue.co.uk/article/sean-again",
         "Source: https://mubi.com/en/us/films/all-saints-never-ever-mv"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17154"
     },
     {
       "category": "Music",
@@ -3483,7 +3646,8 @@
         "Source: https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-10-10-S-OCR.pdf#page=5",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-11-10.pdf#page=50"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17155"
     },
     {
       "category": "Music",
@@ -3504,7 +3668,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17156"
     },
     {
       "category": "Music",
@@ -3525,7 +3690,8 @@
         "Songwriting",
         "Source: https://www.officialcharts.com/chart-news/all-saints-return-with-first-single-in-nine-years-one-strike-listen__13903/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17157"
     },
     {
       "category": "Music",
@@ -3548,7 +3714,8 @@
         "Source: https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
         "Source: https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17158"
     },
     {
       "category": "Music",
@@ -3571,7 +3738,8 @@
         "Source: https://www.radioactu.com/nrj-music-awards-le-palmares-complet/",
         "Source: https://www.nrj.fr/music-awards/actualites/nrj-music-awards-2001-236039"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17159"
     }
   ],
   "checks": {
@@ -3819,13 +3987,58 @@
     "factualReview": {
       "date": "2026-11-30",
       "status": "Corrected anniversary vinyl question: label Rhino announcement dated 19 September 2025, release retailer lists 10 October 2025; artist blog post carries 2026 date but not relied upon. Added official chart record for Never Ever total top-ten weeks and Guardian interview for group name. Other source checks remain pending."
+    },
+    "bankPass": {
+      "date": "2026-11-30",
+      "archive": {
+        "count": 81965,
+        "compared": 168,
+        "method": "Loaded getQuestionBank() from uploaded ZIP with Node; compared FNV-1a hashes of all 168 punctuation-stripped NFKD stems to every bank stem; zero matches.",
+        "maxMusicId": 14453,
+        "existingArtistQuestions": [
+          "music_0233",
+          "music_6327",
+          "music_6328",
+          "music_6329",
+          "music_6330",
+          "music_6331"
+        ]
+      },
+      "newerPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "heldPacks": [
+        788,
+        790,
+        792,
+        794,
+        796,
+        798,
+        800,
+        810,
+        812,
+        833,
+        835,
+        837,
+        839
+      ],
+      "stagingFiles": 24,
+      "method": "Compared each normalized stem against normalized entire text of each named newer master and held pack and all 24 other artist staging files; no matches or literal All Saints references. Checked maximum music ID in each; highest 16991. Reserved 16992–17159. This establishes exact-wording and ID checks within these sources, not universal semantic uniqueness. Revalidate before live integration."
+    },
+    "heldPackFile": {
+      "path": "quiz_pack814.js",
+      "count": 168,
+      "commit": "7e8a8374e0cd1fd7365d3937c78d8c83f27876de"
     }
   },
   "outstanding": [
-    "Detailed track lists and production/songwriting credits for five studio albums; early releases, B-sides, remixes, reissues, collaborations and later singles.",
-    "Complete line-up and career history, international charts, near-misses, other international certifications (12 UK BPI records verified from supplied screenshots), primary award and nomination research.",
-    "Picture candidates, cover masking and lawful reuse, public-domain missing lyric research, further missing-title questions.",
-    "Full duplicate/ID check and held pack creation; no live integration while Neon blocked."
+    "Remaining factual and catalogue verification, especially credits and less common singles/release variants; direct RIAA/other international certifications and unresolved award results including Classic Pop 2018.",
+    "Photo files and actual picture testing, lawful cover reuse and masking; no confirmed copyright-permitted performed lyrics yet.",
+    "Recheck any changes and IDs before connecting to live bank; Neon block remains."
   ],
   "pictures": {
     "status": "Candidates staged, no binaries or IDs; not app-tested.",
@@ -4053,5 +4266,175 @@
         "instructions": "Use original edition, mask all answer-revealing text, inspect recognisability; neutral asset filename; clear reuse rights before release."
       }
     ]
-  }
+  },
+  "reservedIDs": [
+    "music_16992",
+    "music_16993",
+    "music_16994",
+    "music_16995",
+    "music_16996",
+    "music_16997",
+    "music_16998",
+    "music_16999",
+    "music_17000",
+    "music_17001",
+    "music_17002",
+    "music_17003",
+    "music_17004",
+    "music_17005",
+    "music_17006",
+    "music_17007",
+    "music_17008",
+    "music_17009",
+    "music_17010",
+    "music_17011",
+    "music_17012",
+    "music_17013",
+    "music_17014",
+    "music_17015",
+    "music_17016",
+    "music_17017",
+    "music_17018",
+    "music_17019",
+    "music_17020",
+    "music_17021",
+    "music_17022",
+    "music_17023",
+    "music_17024",
+    "music_17025",
+    "music_17026",
+    "music_17027",
+    "music_17028",
+    "music_17029",
+    "music_17030",
+    "music_17031",
+    "music_17032",
+    "music_17033",
+    "music_17034",
+    "music_17035",
+    "music_17036",
+    "music_17037",
+    "music_17038",
+    "music_17039",
+    "music_17040",
+    "music_17041",
+    "music_17042",
+    "music_17043",
+    "music_17044",
+    "music_17045",
+    "music_17046",
+    "music_17047",
+    "music_17048",
+    "music_17049",
+    "music_17050",
+    "music_17051",
+    "music_17052",
+    "music_17053",
+    "music_17054",
+    "music_17055",
+    "music_17056",
+    "music_17057",
+    "music_17058",
+    "music_17059",
+    "music_17060",
+    "music_17061",
+    "music_17062",
+    "music_17063",
+    "music_17064",
+    "music_17065",
+    "music_17066",
+    "music_17067",
+    "music_17068",
+    "music_17069",
+    "music_17070",
+    "music_17071",
+    "music_17072",
+    "music_17073",
+    "music_17074",
+    "music_17075",
+    "music_17076",
+    "music_17077",
+    "music_17078",
+    "music_17079",
+    "music_17080",
+    "music_17081",
+    "music_17082",
+    "music_17083",
+    "music_17084",
+    "music_17085",
+    "music_17086",
+    "music_17087",
+    "music_17088",
+    "music_17089",
+    "music_17090",
+    "music_17091",
+    "music_17092",
+    "music_17093",
+    "music_17094",
+    "music_17095",
+    "music_17096",
+    "music_17097",
+    "music_17098",
+    "music_17099",
+    "music_17100",
+    "music_17101",
+    "music_17102",
+    "music_17103",
+    "music_17104",
+    "music_17105",
+    "music_17106",
+    "music_17107",
+    "music_17108",
+    "music_17109",
+    "music_17110",
+    "music_17111",
+    "music_17112",
+    "music_17113",
+    "music_17114",
+    "music_17115",
+    "music_17116",
+    "music_17117",
+    "music_17118",
+    "music_17119",
+    "music_17120",
+    "music_17121",
+    "music_17122",
+    "music_17123",
+    "music_17124",
+    "music_17125",
+    "music_17126",
+    "music_17127",
+    "music_17128",
+    "music_17129",
+    "music_17130",
+    "music_17131",
+    "music_17132",
+    "music_17133",
+    "music_17134",
+    "music_17135",
+    "music_17136",
+    "music_17137",
+    "music_17138",
+    "music_17139",
+    "music_17140",
+    "music_17141",
+    "music_17142",
+    "music_17143",
+    "music_17144",
+    "music_17145",
+    "music_17146",
+    "music_17147",
+    "music_17148",
+    "music_17149",
+    "music_17150",
+    "music_17151",
+    "music_17152",
+    "music_17153",
+    "music_17154",
+    "music_17155",
+    "music_17156",
+    "music_17157",
+    "music_17158",
+    "music_17159"
+  ]
 }
