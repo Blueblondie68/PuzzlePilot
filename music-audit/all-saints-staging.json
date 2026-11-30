@@ -4367,7 +4367,10 @@
         "failed": [],
         "matches": [],
         "maxMusicId": 16991,
-        "stagingFilesPending": 24
+        "stagingFilesPending": 0,
+        "stagingFilesChecked": 24,
+        "stagingExactMatches": 0,
+        "stagingMaximumMusicId": 16991
       }
     }
   },
