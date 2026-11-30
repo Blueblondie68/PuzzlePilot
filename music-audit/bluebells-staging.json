@@ -1,7 +1,7 @@
 {
   "artist": "The Bluebells",
   "proposedPack": 808,
-  "status": "HELD — 97 written candidates; not connected",
+  "status": "HELD — 97 written candidates, remaining deployment/picture and coverage checks pending; not connected",
   "questions": [
     {
       "category": "Music",
@@ -175,7 +175,8 @@
         "The Bluebells",
         "Artist: The Bluebells",
         "Side projects",
-        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells",
+        "Source: https://www.crailfestival.org/event-details/the-bluebells"
       ],
       "dailyEligible": true
     },
@@ -196,14 +197,15 @@
         "The Bluebells",
         "Artist: The Bluebells",
         "Side projects",
-        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700",
+        "Source: https://www.crailfestival.org/event-details/the-bluebells"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "What was the title of the Poems album mentioned in Ken McCluskey's 2023 Pennyblackmusic interview?",
+      "question": "What is the title of the Poems album released in September 2006?",
       "answers": [
         "Young Scotland",
         "Young at Heart",
@@ -217,8 +219,9 @@
         "The Bluebells",
         "Artist: The Bluebells",
         "Side projects",
-        "2000s",
-        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700"
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=27700",
+        "Source: https://shop.lastnightfromglasgow.com/collections/the-poems",
+        "2006"
       ],
       "dailyEligible": true
     },
@@ -286,7 +289,8 @@
         "Artist: The Bluebells",
         "Labels",
         "1980s",
-        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl",
+        "Source: https://www.crailfestival.org/event-details/the-bluebells"
       ],
       "dailyEligible": true
     },
@@ -626,14 +630,15 @@
         "Artist: The Bluebells",
         "Cover versions",
         "1984",
-        "Source: https://www.qobuz.com/ie-en/album/sisters-the-bluebells/lxni14ntvxceb"
+        "Source: https://www.qobuz.com/ie-en/album/sisters-the-bluebells/lxni14ntvxceb",
+        "Source: https://londonrecords.co.uk/features/sleeve-notes-the-bluebells-young-at-heart/"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "Which country originally saw the release of the Bluebells' album Second in 1992?",
+      "question": "According to Ken McCluskey, the Bluebells' collection Second was issued on a label associated with which country?",
       "answers": [
         "Japan",
         "Canada",
@@ -648,7 +653,8 @@
         "Artist: The Bluebells",
         "Albums",
         "1992",
-        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells",
+        "Source: https://www.on-magazine.co.uk/arts/arts-interviews/ken-mccluskey-of-the-bluebells/"
       ],
       "dailyEligible": true
     },
@@ -701,21 +707,21 @@
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "Who co-wrote Everybody's Somebody's Fool alongside Jack Keller?",
+      "question": "Which Bluebells member is credited as the writer of their song Everybody's Somebody's Fool in the song copyright listing?",
       "answers": [
-        "Neil Sedaka",
-        "Howard Greenfield",
-        "Carole King",
-        "Burt Bacharach"
+        "Robert Hodgens",
+        "David McCluskey",
+        "Ken McCluskey",
+        "Russell Irvine"
       ],
-      "correctAnswer": "Howard Greenfield",
+      "correctAnswer": "Robert Hodgens",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "The Bluebells",
         "Artist: The Bluebells",
         "Songwriting",
-        "Source: https://pennyblackmusic.co.uk/Home/Details?id=22432"
+        "Source: https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=416284"
       ],
       "dailyEligible": true
     },
@@ -988,11 +994,11 @@
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "Which song from This Is the Bluebells was promoted in a Last Night From Glasgow video in January 2026?",
+      "question": "Which Bluebells single was released on 16 January 2026?",
       "answers": [
         "A Monochrome Set",
-        "Red Guitars",
-        "Cath",
+        "Blue Train",
+        "Gone Tomorrow",
         "Forevermore"
       ],
       "correctAnswer": "A Monochrome Set",
@@ -1003,7 +1009,7 @@
         "Artist: The Bluebells",
         "Singles",
         "2026",
-        "Source: https://www.youtube.com/watch?v=bwayAmlAGLo"
+        "Source: https://www.qobuz.com/ie-en/album/a-monochrome-set-the-bluebells/cuwuy1qjz0kmb"
       ],
       "dailyEligible": true
     },
@@ -1025,7 +1031,8 @@
         "Artist: The Bluebells",
         "Personnel",
         "2026",
-        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells",
+        "Source: https://www.withguitars.com/16-jan-todays-releases-the-bluebells-autoleisureland-plus-new-cartel-intro-releases/"
       ],
       "dailyEligible": true
     },
@@ -1135,7 +1142,8 @@
         "Artist: The Bluebells",
         "Television",
         "2019",
-        "Source: https://en.wikipedia.org/wiki/The_Bluebells"
+        "Source: https://en.wikipedia.org/wiki/The_Bluebells",
+        "Source: https://www.inkl.com/news/still-game-loves-glasgow-tribute-to-city-s-iconic-venues-in-second-last-ever-episode"
       ],
       "dailyEligible": true
     },
@@ -1444,7 +1452,8 @@
         "Artist: The Bluebells",
         "2023",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/",
+        "Source: https://www.officialcharts.com/albums/bluebells-in-the-21st-century/"
       ],
       "dailyEligible": true
     },
@@ -1488,7 +1497,8 @@
         "Artist: The Bluebells",
         "2003",
         "Songwriting",
-        "Source: https://www.bobbyvalentino.co.uk/bluebells-court-case-press-bbc.htm"
+        "Source: https://www.bobbyvalentino.co.uk/bluebells-court-case-press-bbc.htm",
+        "Source: https://www.bailii.org/ew/cases/EWCA/Civ/2003/143.html"
       ],
       "dailyEligible": true
     },
@@ -1715,14 +1725,14 @@
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "Which song opens In the 21st Century?",
+      "question": "Which song opens the 2023 album In the 21st Century?",
       "answers": [
-        "Gone Tomorrow",
-        "Orienteering",
+        "She Rises",
+        "Daddy Was an Engineer",
         "Blue Train",
-        "Daddy Was an Engineer"
+        "Gone Tomorrow"
       ],
-      "correctAnswer": "Daddy Was an Engineer",
+      "correctAnswer": "She Rises",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -1730,14 +1740,14 @@
         "Artist: The Bluebells",
         "2023",
         "Album tracks",
-        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "The Bluebells",
-      "question": "Which punk band's name appears in a Bluebells song title on In the 21st Century?",
+      "question": "Which punk band's name is referenced in the title Anyone Could Be a Buzzcock?",
       "answers": [
         "Sex Pistols",
         "The Damned",
@@ -1752,7 +1762,8 @@
         "Artist: The Bluebells",
         "2023",
         "Album tracks",
-        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
       ],
       "dailyEligible": true
     },
@@ -1774,7 +1785,8 @@
         "Artist: The Bluebells",
         "2023",
         "Missing title word",
-        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
       ],
       "dailyEligible": true
     },
@@ -1796,7 +1808,8 @@
         "Artist: The Bluebells",
         "2023",
         "Album tracks",
-        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W",
+        "Source: https://propermusic.com/collections/the-bluebells/products/thebluebells-inthe21stcentury"
       ],
       "dailyEligible": true
     },
@@ -2150,13 +2163,14 @@
         "Artist: The Bluebells",
         "2025",
         "Live performances",
-        "Source: https://www.glastonburyfestivals.co.uk/news/the-acoustic-stage-announces-its-2025-festival-line-up/"
+        "Source: https://www.glastonburyfestivals.co.uk/news/the-acoustic-stage-announces-its-2025-festival-line-up/",
+        "Source: https://glastonburyfestivals.co.uk/line-up/line-up-2025/"
       ],
       "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "97 distinct normalized stems, four unique choices and correct answer present. Permanent IDs unassigned.",
+    "internal": "97 distinct normalized stems, four unique answers and correct answer included; permanent IDs unassigned.",
     "related": "Compared exact stems against 272 questions from Siobhan Fahey and Bananarama staged packs; deliberately omitted Volkswagen advertising and Fahey/Hodgens co-writing facts already covered in 806. Full-bank semantic check not yet performed.",
     "pack": "808 absent on master, music-audit-index and neon-transfer-optimisation in earlier branch check.",
     "research": "Directly consulted Official Charts, London Records 2025 box-set track listing, Proper Music 2023 and 2026 release notes, Cherry Red archival compilation, interviews, council and museum announcements, Scottish Music Awards coverage and artist agency. Some biography and older chart details rely on secondary sources; additional individual checks required.; directly checked Official Charts artist page, original 12-inch listings on 45cat, AllMusic Second track list, Banquet 2023 album listing, Proper Music 2026 release track list, London Records 2025 box track listing, Bobby Valentino court coverage and Scottish Music Awards reporting. Added missing original singles peaks, B-sides, Second, newer album tracks and award context.",
@@ -2227,7 +2241,52 @@
         89,
         90
       ],
-      "notes": "Cross-checked London Records sleeve notes and 2025 box track listing, Cherry Red catalogue, official chart history, Proper Music 2026 album, AllMusic Second tracks, Qobuz personnel, STV 2021 awards and agency 2011 award. Remaining questions outside this set still need individual source checks; do not claim exhaustive verification."
+      "notes": "Cross-checked London Records sleeve notes and 2025 box track listing, Cherry Red catalogue, official chart history, Proper Music 2026 album, AllMusic Second tracks, Qobuz personnel, STV 2021 awards and agency 2011 award. Remaining questions outside this set still need individual source checks; do not claim exhaustive verification.",
+      "secondPass": {
+        "ordinals": [
+          8,
+          9,
+          10,
+          13,
+          16,
+          17,
+          28,
+          29,
+          32,
+          35,
+          36,
+          37,
+          38,
+          39,
+          45,
+          46,
+          51,
+          53,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          78,
+          79,
+          80,
+          81,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97
+        ],
+        "count": 37,
+        "notes": "Compared against current web results: Official Charts, UK 12-inch catalogue, original label sleeve notes, distributor's 2023 track list, Cherry Red archive release, festival and venue pages, court judgment, songwriter copyright listing, artist interview and label's Poems catalogue. Corrected opening track and song credit; rephrased Second to avoid inconsistent territory descriptions, and 2026 single date directly supported by digital release listing."
+      },
+      "totalRecordedReviewed": 97,
+      "remainingOrdinals": []
     }
   },
   "pictures": {
@@ -2260,8 +2319,8 @@
     ]
   },
   "outstanding": [
-    "Individual verification of earlier candidates outside the recorded review set, including B-side specifics, rare credits and 2023 album.",
-    "Full current bank and other held packs fact-level duplicate and ID checks.",
-    "Licensed picture source, album artwork permissions and masking; no live integration until Neon available."
+    "Current-bank and all held-pack fact-level duplicates and permanent IDs before integration.",
+    "Licensed photo source and artwork permissions/masking; no live integration until Neon available.",
+    "Source-review records cover staged items but cannot certify an exhaustive catalogue; do not claim comprehensive completion without final coverage check."
   ]
 }
