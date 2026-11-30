@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — 119 numbered and 21 supplementary written questions (two existing award questions on verification hold; not live)",
+  "status": "HELD — 119 numbered and 27 supplementary written questions (two existing award questions on verification hold; not live)",
   "originalQuestions": [
     {
       "pack": 21,
@@ -3313,6 +3313,145 @@
         "Source: https://eil.com/shop/moreinfo.asp?catalogid=307697"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "In which city did Siobhan Fahey and Marcella Detroit meet in 2018 to reconcile before their Shakespears Sister reunion?",
+      "answers": [
+        "London",
+        "New York",
+        "Los Angeles",
+        "Dublin"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2018",
+        "Reunion",
+        "Source: https://www.classicpopmag.com/features/shakespears-sister-interview-sister-act-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Russian singer did Shakespears Sister travel to the Soviet Union to work with in 1988?",
+      "answers": [
+        "Boris Grebenshchikov",
+        "Viktor Tsoi",
+        "Yuri Shevchuk",
+        "Alexander Gradsky"
+      ],
+      "correctAnswer": "Boris Grebenshchikov",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1988",
+        "Career history",
+        "Source: https://www.classicpopmag.com/features/shakespears-sister-interview-sister-act-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which major music festival did Shakespears Sister headline in June 1992?",
+      "answers": [
+        "Reading",
+        "Glastonbury",
+        "Monsters of Rock",
+        "Isle of Wight"
+      ],
+      "correctAnswer": "Glastonbury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "Tours",
+        "Source: https://www.classicpopmag.com/features/shakespears-sister-interview-sister-act-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which singer did Shakespears Sister support at Glasgow's Celtic Park in 1992?",
+      "answers": [
+        "David Bowie",
+        "George Michael",
+        "Prince",
+        "Elton John"
+      ],
+      "correctAnswer": "Prince",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "Tours",
+        "Source: https://www.classicpopmag.com/features/shakespears-sister-interview-sister-act-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "At which awards ceremony was Marcella Detroit's departure from Shakespears Sister announced in 1993?",
+      "answers": [
+        "BRIT Awards",
+        "MTV Video Music Awards",
+        "Ivor Novello Awards",
+        "Grammy Awards"
+      ],
+      "correctAnswer": "Ivor Novello Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1993",
+        "Career history",
+        "Source: https://www.classicpopmag.com/features/shakespears-sister-interview-sister-act-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What was the title of Sophie Muller's short film featuring Shakespears Sister performing in Leningrad in 1988?",
+      "answers": [
+        "The Russian Film",
+        "The Red Room",
+        "Sister Act",
+        "The Sacred Tour"
+      ],
+      "correctAnswer": "The Russian Film",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1988",
+        "Music films",
+        "Source: https://townsendmusic.store/product/ride-again-our-history-dvd",
+        "Source: https://superdeluxeedition.com/news/shakespears-sister-our-history/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3389,7 +3528,7 @@
   "checks": {
     "pack": "794 absent from all three branches",
     "index": "six unique legacy IDs across 21, 86, 92, 159",
-    "internal": "140 distinct normalized stems, four distinct answer choices and correct answer present; 21 supplements without permanent IDs; two existing questions on verification hold.",
+    "internal": "146 unique normalized prompts; four distinct choices and correct answer; 27 supplementary questions without IDs; two award questions on hold.",
     "bankWide": "Checked all 119 normalized prompt hashes and reserved IDs against local index of 81,965 archived questions; zero matches. Directly compared 1,487 newer and held questions, zero exact wording or ID matches. Six original Shakespears Sister entries retained; inverse founder question omitted because Bananarama pack tests same fact. Recheck current head before connection.",
     "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified. Further review of 45cat UK releases, London Records' Bandcamp and official store, Official Charts' reunion-tour announcement, 2020 Music Week finalist listing and available recording credits; added 16 sourced questions. Obscure variants and minor credits not exhaustively established.",
     "followUp": {
@@ -3444,11 +3583,16 @@
         }
       ],
       "limitations": "RSH and Smash Hits award entries held from deployment pending original evidence. No full semantic review of all current branch records or complete older catalogue-source verification."
+    },
+    "interviewFollowUp": {
+      "date": "2026-11-30",
+      "added": 6,
+      "verification": "Opened Classic Pop interview with both members, confirming 2018 meeting, 1988 Russian collaboration, Glastonbury headline appearance, Prince support slot, and Ivor Novello split announcement. The Russian Film title is corroborated by Townsend Music store and SuperDeluxeEdition indexed listings; direct pages returned errors. Executed all 804 archived modules with Node: 81,965 questions, zero failed modules, zero exact normalized matches for all six new stems. Inspected six archived artist/performer hits; distinct facts. Checked three related staging files for exact new stems: none. All 146 staging records passed structural validation. RSH and Smash Hits award entries remain on verification hold."
     }
   },
   "outstanding": [
-    "Verify or exclude two flagged award entries; resolve other older minor credits and international variants; refreshed cross-branch fact-level and ID checks.",
-    "Pictures and rights; no copyright-cleared missing lyrics identified; 21 supplements need IDs and 1990 BRIT category answer must be synchronised to numbered pack before deployment. Live bank untouched."
+    "Verify or exclude the two flagged historical award entries; remaining obscure credits and international variants, final bank-wide fact-level and ID checks.",
+    "Pictures and rights; no copyright-cleared missing lyrics identified; 27 supplements require IDs, and 1990 BRIT category answer must be synchronised to numbered pack before deployment."
   ],
   "reservedIDs": [
     "music_15941",
