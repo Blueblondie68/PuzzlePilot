@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 159 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
+  "status": "HELD — 179 written candidates including four public-domain missing-lyrics questions; IDs pending; not connected",
   "originalPacks": [
     19,
     24,
@@ -3383,6 +3383,426 @@
         "Source: https://www.nosenchanteurs.eu/index.php/2021/03/06/david-gilmour-je-crois-entendre-encore/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song backed All Cried Out on its original single?",
+      "answers": [
+        "Money Mile",
+        "Baby I Do",
+        "Twisting the Knife",
+        "Steal Me Blind"
+      ],
+      "correctAnswer": "Steal Me Blind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/all-cried-out-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Motown cover backed Alison Moyet's Invisible single?",
+      "answers": [
+        "Hitch Hike",
+        "I Heard It Through the Grapevine",
+        "You Can't Hurry Love",
+        "Dancing in the Street"
+      ],
+      "correctAnswer": "Hitch Hike",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/invisible/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song backed the international single For You Only?",
+      "answers": [
+        "Honey for the Bees",
+        "Twisting the Knife",
+        "Where Hides Sleep",
+        "Money Mile"
+      ],
+      "correctAnswer": "Twisting the Knife",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/for-you-only/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the German singles chart peak of For You Only?",
+      "answers": [
+        "3",
+        "12",
+        "7",
+        "19"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "International charts",
+        "Source: https://www.alisonmoyetmusic.com/for-you-only/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which cover recording backed That Ole Devil Called Love?",
+      "answers": [
+        "Chain of Fools",
+        "Cry Me a River",
+        "Love Letters",
+        "Don't Burn Down the Bridge"
+      ],
+      "correctAnswer": "Don't Burn Down the Bridge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/that-ole-devil-called-love-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which track backed Is This Love? on its original single?",
+      "answers": [
+        "Blow Wind Blow",
+        "Glorious Love",
+        "Stay",
+        "Without You"
+      ],
+      "correctAnswer": "Blow Wind Blow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/is-this-love-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song backed Weak in the Presence of Beauty?",
+      "answers": [
+        "Palm of Your Hand",
+        "To Work on You",
+        "This House",
+        "You Got Me Wrong"
+      ],
+      "correctAnswer": "To Work on You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who co-wrote To Work on You with Alison Moyet?",
+      "answers": [
+        "Dan Hartman",
+        "Pete Glenister",
+        "Robbie Nevil",
+        "Lamont Dozier"
+      ],
+      "correctAnswer": "Robbie Nevil",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who produced Alison Moyet's recording of Weak in the Presence of Beauty?",
+      "answers": [
+        "Steve Brown",
+        "Dave Stewart",
+        "Guy Sigsworth",
+        "Jimmy Iovine"
+      ],
+      "correctAnswer": "Jimmy Iovine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which musician wrote Palm of Your Hand, the B-side of Ordinary Girl?",
+      "answers": [
+        "Dan Hartman",
+        "David Freeman",
+        "Robbie Nevil",
+        "Jimmy Iovine"
+      ],
+      "correctAnswer": "Dan Hartman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.alisonmoyetmusic.com/ordinary-girl/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which earlier hit appeared in a live version on the B-side of Sleep Like Breathing?",
+      "answers": [
+        "All Cried Out",
+        "Love Resurrection",
+        "Invisible",
+        "Is This Love?"
+      ],
+      "correctAnswer": "Love Resurrection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/sleep-like-breathing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which band supplied the songwriters of Sleep Like Breathing?",
+      "answers": [
+        "Floy Joy",
+        "The Lightning Seeds",
+        "The Lover Speaks",
+        "Ocean Colour Scene"
+      ],
+      "correctAnswer": "The Lover Speaks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://www.alisonmoyetmusic.com/sleep-like-breathing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What title was originally planned for Raindancing?",
+      "answers": [
+        "Dancing in the Rain",
+        "Without You",
+        "Glorious Love",
+        "Chasing Rain"
+      ],
+      "correctAnswer": "Chasing Rain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album history",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which later Hoodoo album track originally appeared on the B-side of Love Letters?",
+      "answers": [
+        "This House",
+        "Footsteps",
+        "Rise",
+        "Find Me"
+      ],
+      "correctAnswer": "This House",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/love-letters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who co-produced Love Letters with Alison Moyet?",
+      "answers": [
+        "Pete Glenister",
+        "Steve Brown",
+        "Jimmy Iovine",
+        "Anne Dudley"
+      ],
+      "correctAnswer": "Steve Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/love-letters/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song backed It Won't Be Long?",
+      "answers": [
+        "Find Me",
+        "Rise",
+        "My Right A.R.M.",
+        "Footsteps"
+      ],
+      "correctAnswer": "My Right A.R.M.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/it-wont-be-long-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song backed the 1991 single This House?",
+      "answers": [
+        "Take of Me",
+        "Find Me",
+        "Never Too Late",
+        "Come Back Home"
+      ],
+      "correctAnswer": "Come Back Home",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/this-house/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Hoodoo track was issued as a promotional single in the United States but not as a UK single?",
+      "answers": [
+        "Hoodoo",
+        "This House",
+        "Wishing You Were Here",
+        "It Won't Be Long"
+      ],
+      "correctAnswer": "Hoodoo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Singles",
+        "Source: https://www.alisonmoyetmusic.com/hoodoo-single-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two non-album tracks appeared on the CD single of Ode to Boy in 1994?",
+      "answers": [
+        "Baby I Do and F.O.S.",
+        "Life in a Hole and Sunderland Glynn",
+        "Bilan and Tongue Tied",
+        "Sea Child and How Long"
+      ],
+      "correctAnswer": "Life in a Hole and Sunderland Glynn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/ode-to-boy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which singer performed Where's a Woman to Go with backing vocals from Alison Moyet and Sinéad O'Connor on Later... with Jools Holland in 1996?",
+      "answers": [
+        "Annie Lennox",
+        "Lulu",
+        "Dusty Springfield",
+        "Chrissie Hynde"
+      ],
+      "correctAnswer": "Dusty Springfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/collaborations-dusty-springfield/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -3446,6 +3866,28 @@
         "https://folkinfo.mainlynorfolk.info/songs/195.html"
       ],
       "scope": "Artist discography and dated public-domain sources. No final external duplicate or ID check."
+    },
+    "originalSinglesPass": {
+      "date": "2026-11-30",
+      "added": 20,
+      "sources": [
+        "https://www.alisonmoyetmusic.com/all-cried-out-2/",
+        "https://www.alisonmoyetmusic.com/invisible/",
+        "https://www.alisonmoyetmusic.com/for-you-only/",
+        "https://www.alisonmoyetmusic.com/that-ole-devil-called-love-2/",
+        "https://www.alisonmoyetmusic.com/is-this-love-2/",
+        "https://www.alisonmoyetmusic.com/weak-in-the-presence-of-beauty-2/",
+        "https://www.alisonmoyetmusic.com/ordinary-girl/",
+        "https://www.alisonmoyetmusic.com/sleep-like-breathing/",
+        "https://www.alisonmoyetmusic.com/raindancing-2/",
+        "https://www.alisonmoyetmusic.com/love-letters/",
+        "https://www.alisonmoyetmusic.com/it-wont-be-long-2/",
+        "https://www.alisonmoyetmusic.com/this-house/",
+        "https://www.alisonmoyetmusic.com/hoodoo-single-2/",
+        "https://www.alisonmoyetmusic.com/ode-to-boy/",
+        "https://www.alisonmoyetmusic.com/collaborations-dusty-springfield/"
+      ],
+      "scope": "Official artist individual single pages and collaboration archive, retrieved directly; internal format and distinct wording checked; bank-wide checks and IDs pending."
     }
   },
   "outstanding": [
