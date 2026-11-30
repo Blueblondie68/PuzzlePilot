@@ -4820,6 +4820,51 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16978"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "In which subject did Alison Moyet earn a first-class degree in 2023 at the University of Brighton?",
+    "answers": [
+      "Music Technology",
+      "Fine Art Printmaking",
+      "Fashion Design",
+      "Photography"
+    ],
+    "correctAnswer": "Fine Art Printmaking",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "History",
+      "Source: https://www.reybee.com/alison-moyet/",
+      "Source: https://au.rollingstone.com/music/music-features/alison-moyet-interview-key-67809/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16979"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which Essex college lists Alison Moyet among its honorary degree holders in its 2013 higher education prospectus?",
+    "answers": [
+      "Colchester Institute",
+      "Chelmsford College",
+      "South Essex College",
+      "Harlow College"
+    ],
+    "correctAnswer": "South Essex College",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "History",
+      "Source: https://www.southessex.ac.uk/sites/default/files/downloads/HE_prospectus_2013.pdf"
+    ],
+    "dailyEligible": true,
+    "id": "music_16980"
   }
 ];
 const ids=new Set(),texts=new Set();
