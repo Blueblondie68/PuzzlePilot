@@ -4582,6 +4582,55 @@
           "maxMusicId": 0,
           "matches": [],
           "artistRefs": []
+        },
+        {
+          "path": "music-audit/cilla-black-written-staging.json",
+          "count": 24,
+          "maxMusicId": 14526,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/dave-stewart-staging.json",
+          "count": 140,
+          "maxMusicId": 13069,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/eurythmics-staging.json",
+          "count": 257,
+          "maxMusicId": 16256,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/liberty-x-staging.json",
+          "count": 10,
+          "maxMusicId": 8643,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/marcella-detroit-staging.json",
+          "count": 161,
+          "maxMusicId": 0,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/shakespears-sister-staging.json",
+          "count": 152,
+          "maxMusicId": 16059,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "path": "music-audit/siobhan-fahey-staging.json",
+          "count": 56,
+          "maxMusicId": 0,
+          "matches": [],
+          "artistRefs": []
         }
       ]
     }
