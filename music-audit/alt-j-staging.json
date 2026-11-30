@@ -1,7 +1,7 @@
 {
   "artist": "alt-J",
   "proposedPack": 824,
-  "status": "HELD — 63 written drafts; no IDs or live connection",
+  "status": "HELD — 78 written drafts; no IDs or live connection",
   "originalPacks": [
     121,
     125,
@@ -1342,6 +1342,321 @@
         "Source: https://riffmagazine.com/interview/alt-j-having-fun-in-america/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album received the Album Award at the 2013 Ivor Novello Awards?",
+      "answers": [
+        "This Is All Yours",
+        "An Awesome Wave",
+        "Relaxer",
+        "The Dream"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.itv.com/news/london/update/2013-05-16/ivor-novello-awards-the-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song was nominated for Best Contemporary Song at the 2013 Ivor Novello Awards?",
+      "answers": [
+        "Fitzpleasure",
+        "Tessellate",
+        "Matilda",
+        "Breezeblocks"
+      ],
+      "correctAnswer": "Fitzpleasure",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.nme.com/news/music/various-artists-3141-1250556"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which award did alt-J win at the 2012 AIM Independent Music Awards?",
+      "answers": [
+        "Best Live Act",
+        "Independent Album of the Year",
+        "Most Played Independent Act",
+        "Independent Breakthrough of the Year"
+      ],
+      "correctAnswer": "Independent Breakthrough of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.theguardian.com/music/2012/oct/30/aim-award-winners-2012"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which award did alt-J win at the 2018 NME Awards?",
+      "answers": [
+        "Best New Artist",
+        "Best Festival Headliner",
+        "Best British Band",
+        "Best International Band"
+      ],
+      "correctAnswer": "Best British Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.nme.com/news/music/alt-j-win-best-british-band-supported-zig-zag-vo5-nme-awards-2018-2241581"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "How many BRIT nominations did alt-J receive at the 2013 ceremony?",
+      "answers": [
+        "7",
+        "3",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.nme.com/news/music/alt-j-61-1250329"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album was nominated for British Album of the Year at the 2015 BRIT Awards?",
+      "answers": [
+        "This Is All Yours",
+        "An Awesome Wave",
+        "Relaxer",
+        "The Dream"
+      ],
+      "correctAnswer": "This Is All Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2015/mastercard-british-album-of-the-year-nominations-announced/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which band beat alt-J to British Group at the 2015 BRIT Awards?",
+      "answers": [
+        "Coldplay",
+        "One Direction",
+        "Clean Bandit",
+        "Royal Blood"
+      ],
+      "correctAnswer": "Royal Blood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.officialcharts.com/chart-news/brit-awards-2015-the-full-list-of-winners-and-nominees__18094/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which artist won Best Alternative Music Album at the 2015 Grammys, ahead of alt-J?",
+      "answers": [
+        "Arcade Fire",
+        "Cage the Elephant",
+        "St. Vincent",
+        "Jack White"
+      ],
+      "correctAnswer": "St. Vincent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-alternative-music-album/2015/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which 2016 Marvel film features alt-J's Left Hand Free?",
+      "answers": [
+        "X-Men: Apocalypse",
+        "Captain America: Civil War",
+        "Doctor Strange",
+        "Deadpool"
+      ],
+      "correctAnswer": "Captain America: Civil War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Film",
+        "Source: https://www.allmusic.com/album/captain-america-civil-war-mw0002939297"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Who directed alt-J's award-winning Breezeblocks music video?",
+      "answers": [
+        "Ellis Bahl",
+        "Michel Gondry",
+        "Spike Jonze",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "Ellis Bahl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Production",
+        "Source: https://www.ellisbahl.com/portfolio/alt-j-breezeblocks"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song won Best Alternative Video at the 2012 UK Music Video Awards?",
+      "answers": [
+        "Tessellate",
+        "Matilda",
+        "Something Good",
+        "Breezeblocks"
+      ],
+      "correctAnswer": "Breezeblocks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.ellisbahl.com/portfolio/alt-j-breezeblocks"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J single reached number 58 on the UK Singles Chart in 2014, their highest peak as of November 2026?",
+      "answers": [
+        "Hunger of the Pine",
+        "Breezeblocks",
+        "Every Other Freckle",
+        "Left Hand Free"
+      ],
+      "correctAnswer": "Every Other Freckle",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7455/alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the UK Singles Chart peak of Breezeblocks?",
+      "answers": [
+        "55",
+        "75",
+        "15",
+        "35"
+      ],
+      "correctAnswer": "75",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7455/alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the UK Singles Chart peak of Left Hand Free?",
+      "answers": [
+        "85",
+        "5",
+        "25",
+        "45"
+      ],
+      "correctAnswer": "85",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7455/alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "In what year did alt-J's original members meet at Leeds University?",
+      "answers": [
+        "2002",
+        "2012",
+        "2017",
+        "2007"
+      ],
+      "correctAnswer": "2007",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "History",
+        "Source: https://www.itv.com/news/calendar/story/2012-11-02/alt-j-win-mercury-music-prize/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1390,10 +1705,30 @@
         "https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
       ],
       "notes": "Official Reduxer track list directly inspected and checked against AllMusic for Pusha T spelling. Second album credits, Mercury shortlist and contemporary interviews consulted. Traditional lyric bank overlap not yet checked; no bank-wide validation claimed."
+    },
+    "awardsChartPass": {
+      "date": "2026-11-30",
+      "added": 15,
+      "sources": [
+        "https://www.officialcharts.com/artist/7455/alt-j/",
+        "https://www.itv.com/news/london/update/2013-05-16/ivor-novello-awards-the-winners/",
+        "https://www.nme.com/news/music/various-artists-3141-1250556",
+        "https://www.theguardian.com/music/2012/oct/30/aim-award-winners-2012",
+        "https://www.nme.com/news/music/alt-j-win-best-british-band-supported-zig-zag-vo5-nme-awards-2018-2241581",
+        "https://www.nme.com/news/music/alt-j-61-1250329",
+        "https://www.brits.co.uk/news/2015/mastercard-british-album-of-the-year-nominations-announced/",
+        "https://www.brits.co.uk/news/2015/british-group-nominations-announced/",
+        "https://www.grammy.com/awards/categories/best-alternative-music-album/2015/",
+        "https://www.allmusic.com/album/captain-america-civil-war-mw0002939297",
+        "https://www.ellisbahl.com/portfolio/alt-j-breezeblocks",
+        "https://www.itv.com/news/calendar/story/2012-11-02/alt-j-win-mercury-music-prize/"
+      ],
+      "notes": "Official Charts main singles and albums entries inspected; Grammy official result, BRIT 2015 nominations, contemporary Ivors, AIM and NME results corroborate additions. ZIP bank.json contains 81,965 questions; search for rising sun and house in new orleans yielded only music_0373, existing Animals performer question. Traditional lyric retained; full normalised bank comparison not yet done."
     }
   },
   "outstanding": [
-    "Expand second album tracks, B-sides, collaborations, samples, international charts, significant awards, 2026 releases and production details.",
-    "Check lyric semantic overlap, full bank-wide wording and IDs, licensed pictures and masked covers; no live connection until Neon permits."
+    "Further targeted factual verification of previous drafts and additional releases, production and certifications; direct BPI/RIAA levels not yet established.",
+    "Full bank-wide wording and ID checks; licensed photos and masked covers.",
+    "No live integration until Neon permits."
   ]
 }
