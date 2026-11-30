@@ -4347,6 +4347,57 @@
         "https://www.alisonmoyetmusic.com/reissues/"
       ],
       "scope": "Retrieved theatre archive, artist collaboration pages, AllMusic and artist reissue announcement. Classic Pop 2018 and Goldene Europa 1985 appear in secondary listings; award category/primary records remain unresolved and not added. Artist site gives inconsistent dates for Dusty Springfield appearance (1995 vs 1996); individual Dusty page supports 1996."
+    },
+    "bankPass": {
+      "date": "2026-11-30",
+      "archive": {
+        "count": 81965,
+        "questionCount": 200,
+        "normalizedHashMatches": 0,
+        "highestMusicId": 14453,
+        "method": "Loaded quiz_bank.js using Node from extracted uploaded ZIP, compared all 200 normalized FNV-1a question hashes; direct artist references reviewed. No hash matches.",
+        "legacyDuplicate": [
+          "music_0148",
+          "music_0478"
+        ]
+      },
+      "newer": [
+        {
+          "pack": 823,
+          "count": 187,
+          "maxMusicId": 14640,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 825,
+          "count": 100,
+          "maxMusicId": 14740,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 827,
+          "count": 169,
+          "maxMusicId": 14909,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 829,
+          "count": 159,
+          "maxMusicId": 15068,
+          "matches": [],
+          "artistRefs": []
+        },
+        {
+          "pack": 831,
+          "count": 121,
+          "maxMusicId": 15189,
+          "matches": [],
+          "artistRefs": []
+        }
+      ]
     }
   },
   "outstanding": [
