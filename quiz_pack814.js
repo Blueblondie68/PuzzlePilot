@@ -4544,6 +4544,29 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17196"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which Rita Ora single won the 2018 Popjustice Twenty Quid Music Prize, ahead of All Saints' Love Lasts Forever?",
+    "answers": [
+      "Your Song",
+      "Anywhere",
+      "Let You Love Me",
+      "Girls"
+    ],
+    "correctAnswer": "Anywhere",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Awards",
+      "Source: https://www.irishtimes.com/culture/rita-ora-our-new-vbf-1.3720843",
+      "Source: https://www.thelineofbestfit.com/News/latest-news/lets-eat-grandma-all-saints-rita-ora-popjustice-twenty-quid-prize"
+    ],
+    "dailyEligible": true,
+    "id": "music_17197"
   }
 ];
 const ids=new Set(),texts=new Set();
