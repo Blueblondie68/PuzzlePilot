@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 133 written questions, two public-domain lyric items, one licensed photo candidate; not connected",
+  "status": "HELD — 137 written questions, two public-domain lyric items, one licensed photo source; not connected",
   "questions": [
     {
       "category": "Music",
@@ -980,7 +980,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "What UK sales certification did Jewel receive?",
+      "question": "What UK sales certification did Marcella Detroit's Jewel receive?",
       "answers": [
         "Platinum",
         "Double platinum",
@@ -996,7 +996,7 @@
         "Marcy Levy",
         "1994",
         "Certifications",
-        "Source: https://marcelladetroit.tmstor.es/product/142812"
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
       ],
       "dailyEligible": true
     },
@@ -1347,7 +1347,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which original festive song appears on Marcella Detroit's Happy Holiday! EP?",
+      "question": "Which Marcella Detroit festive song, first released as a single in 2009, appears on Happy Holiday!?",
       "answers": [
         "Santa Baby",
         "Step Into Christmas",
@@ -1364,7 +1364,7 @@
         "2011",
         "Christmas songs",
         "christmas",
-        "Source: https://whereseric.com/eric-clapton-news/303-out-now-marcella-detroits-new-holiday-ep/"
+        "Source: https://en.wikipedia.org/wiki/Happy_Holiday_(EP)"
       ],
       "dailyEligible": true
     },
@@ -1435,7 +1435,8 @@
         "Awards",
         "Source: https://musicforstowaways.wordpress.com/tag/nellee-hooper/",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-01-21.pdf",
-        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-02-18.pdf"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-02-18.pdf",
+        "Source: https://musicforstowaways.wordpress.com/2014/01/30/the-brit-awards-1995/"
       ],
       "dailyEligible": true
     },
@@ -1908,7 +1909,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "What was the title of the three-track EP that preceded Dancing Madly Sideways?",
+      "question": "What was the title of the three-track sampler EP preceding Dancing Madly Sideways?",
       "answers": [
         "Button Fly Blues",
         "Demoz",
@@ -2270,7 +2271,8 @@
         "Marcy Levy",
         "2015",
         "Songwriting",
-        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=23909"
       ],
       "dailyEligible": true
     },
@@ -2294,7 +2296,8 @@
         "2015",
         "Songwriting",
         "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909",
-        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909"
+        "Source: https://pennyblackmusic.co.uk/Home/Details?id=23909",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=23909"
       ],
       "dailyEligible": true
     },
@@ -2748,7 +2751,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which Eric Clapton track whose title is a synonym for commitments was co-written by Marcy Levy?",
+      "question": "Which Eric Clapton recording from Backless features Marcy Levy on vocals and was written by Richard Feldman and Roger Linn?",
       "answers": [
         "Cocaine",
         "Let It Grow",
@@ -2763,8 +2766,8 @@
         "Artist: Marcella Detroit",
         "Marcy Levy",
         "1978",
-        "Songwriting",
-        "Source: https://wisemusiccreative.com/us/writers/marcella-detroit/"
+        "Source: https://music.apple.com/us/song/1440654610",
+        "Session credits"
       ],
       "dailyEligible": true
     },
@@ -2793,7 +2796,7 @@
     {
       "category": "Music",
       "topic": "Marcella Detroit",
-      "question": "Which film soundtrack features Marcy Levy's song You Knew What You Were Doing?",
+      "question": "Which film soundtrack features Marcy Levy's You Knew What You Were Doing (Every Inch of the Way)?",
       "answers": [
         "Mac and Me",
         "E.T. the Extra-Terrestrial",
@@ -2809,7 +2812,7 @@
         "Marcy Levy",
         "1988",
         "Film soundtracks",
-        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+        "Source: https://catalog.afi.com/Film/58827-MAC-AND-ME"
       ],
       "dailyEligible": true
     },
@@ -3088,11 +3091,104 @@
         "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Who co-wrote You Knew What You Were Doing (Every Inch of the Way) with Marcy Levy?",
+      "answers": [
+        "Jeff Barry",
+        "Burt Bacharach",
+        "Alan Silvestri",
+        "David Foster"
+      ],
+      "correctAnswer": "Jeff Barry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1988",
+        "Songwriting",
+        "Source: https://catalog.afi.com/Film/58827-MAC-AND-ME"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Marcella Detroit single was written as a tribute to her niece?",
+      "answers": [
+        "Madison's Light",
+        "Good Girl Down",
+        "Flower",
+        "Alien 2 Me"
+      ],
+      "correctAnswer": "Madison's Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2012",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which label released Marcella Detroit's festive album For the Holidays?",
+      "answers": [
+        "Make Zee Records",
+        "Epic Records",
+        "AAA Records",
+        "London Records"
+      ],
+      "correctAnswer": "Make Zee Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2013",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/For_the_Holidays",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton album released in 1976 features Marcy Levy?",
+      "answers": [
+        "No Reason to Cry",
+        "August",
+        "Journeyman",
+        "Money and Cigarettes"
+      ],
+      "correctAnswer": "No Reason to Cry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1976",
+        "Session credits",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "133 distinct normalized stems, four distinct choices, correct answer included. No permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.",
+    "internal": "137 distinct normalized stems; four distinct answers and correct answer present. No permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).",
     "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
     "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks."
@@ -3134,7 +3230,7 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "credit": "Matt Gibbons, CC BY 2.0, via Wikimedia Commons; no changes planned.",
-        "assetStatus": "Source verified; actual file and gameplay pending.",
+        "assetStatus": "Original JPEG URL and Commons licence verified and inspected; local asset and game schema integration pending. Display attribution after answer.",
         "tags": [
           "Music",
           "Marcella Detroit",
@@ -3142,13 +3238,14 @@
           "Live performances",
           "Eric Clapton"
         ],
-        "licenseEvidence": "Commons licensing section confirms CC BY 2.0, Flickr licence review dated 4 November 2009; metadata dated 15 August 1975. Actual asset not yet prepared."
+        "licenseEvidence": "Commons licensing section confirms CC BY 2.0, Flickr licence review dated 4 November 2009; metadata dated 15 August 1975. Actual asset not yet prepared.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Marcy_Levy.jpg"
       }
     ]
   },
   "outstanding": [
-    "Current full bank and all staged questions fact-level duplicate and permanent ID validation; legacy snapshot and ZIP keyword scan plus related main-array check only.",
-    "Remaining individual source verification, particularly previous less-documented session/late-career questions; not certified complete.",
-    "Photo file preparation and permission-cleared masked album artwork; no live integration before Neon available."
+    "Full current bank and other staged artists fact-level duplicate and permanent ID verification.",
+    "Remaining source-by-source checks for lesser-known session credits, singles and collaborations; written audit not yet certified complete.",
+    "Actual picture asset and gameplay; album artwork permissions/masking; integration after Neon available."
   ]
 }
