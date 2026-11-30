@@ -484,7 +484,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "UK Charts",
-      "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      "Source: https://www.officialcharts.com/artist/6201/all-time-low/",
+      "Source: https://www.officialcharts.com/songs/all-time-low-lost-in-stereo/"
     ],
     "dailyEligible": true,
     "id": "music_17219"
@@ -1628,7 +1629,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Awards",
-      "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/"
+      "Source: https://www.bauermedia.co.uk/news/three-generations-of-rockers-honoured-in-kerrangs-35th-year/",
+      "Source: https://www.kerrang.com/kerrang-awards-2016-the-winners"
     ],
     "dailyEligible": true,
     "id": "music_17271"
@@ -1650,7 +1652,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Awards",
-      "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+      "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
+      "Source: https://www.musicweek.com/news/read/alice-cooper-marilyn-manson-among-winners-at-relentless-kerrang-awards-2015/062042"
     ],
     "dailyEligible": true,
     "id": "music_17272"
@@ -1672,7 +1675,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Awards",
-      "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/"
+      "Source: https://entertainment-focus.com/2015/06/12/royal-blood-all-time-low-amongst-relentless-kerrang-awards-winners/",
+      "Source: https://www.theprp.com/2015/06/11/news/marilyn-manson-babymetal-more-take-home-awards-at-2015-kerrang-awards/"
     ],
     "dailyEligible": true,
     "id": "music_17273"
@@ -1763,7 +1767,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Awards",
-      "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/"
+      "Source: https://www.theprp.com/2016/07/18/news/heres-winners-2016-alternative-press-music-awards/",
+      "Source: https://shop.altpress.com/blogs/news/and_the_nominees_for_the_2016_apmas_are"
     ],
     "dailyEligible": true,
     "id": "music_17277"
@@ -2489,7 +2494,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "Covers",
-      "Source: https://secondhandsongs.com/artist/31136/all"
+      "Source: https://secondhandsongs.com/artist/31136/all",
+      "Source: https://hopelessrecords.bandcamp.com/track/true-colors-cyndi-lauper-cover"
     ],
     "dailyEligible": true,
     "id": "music_17310"
@@ -2732,7 +2738,8 @@ const questions = [
       "All Time Low",
       "Artist: All Time Low",
       "birthday",
-      "Source: https://www.officialcharts.com/artist/6201/all-time-low/"
+      "Source: https://www.officialcharts.com/artist/6201/all-time-low/",
+      "Source: https://www.officialcharts.com/songs/all-time-low-birthday/"
     ],
     "dailyEligible": true,
     "id": "music_17321"
