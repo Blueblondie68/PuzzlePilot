@@ -1789,7 +1789,8 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Certifications",
-      "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      "Source: https://www.chartvault.fm/artist/1429/all-saints",
+      "Source: https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/1990s/1999/RR-1999-02-05.pdf#page=33"
     ],
     "dailyEligible": true,
     "id": "music_17072"
