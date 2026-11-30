@@ -2439,7 +2439,7 @@ const questions = [
   {
     "category": "Music",
     "topic": "All Saints",
-    "question": "Which Studio 1 track has production credits for Amanda Ghost, Ian Dench and Natalie Appleton?",
+    "question": "Which Studio 1 track has vocal production credits for Amanda Ghost, Ian Dench and Natalie Appleton?",
     "answers": [
       "Flashback",
       "Chick Fit",
@@ -2453,7 +2453,8 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Production",
-      "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458"
+      "Source: https://www.qobuz.com/gb-en/album/studio-1-all-saints/0094637844458",
+      "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
     ],
     "dailyEligible": true,
     "id": "music_17102"
@@ -3836,6 +3837,182 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17164"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which two previously unreleased songs appeared across the two UK Rock Steady CD singles?",
+    "answers": [
+      "Dope Noize and Do Me",
+      "Sexy and Scar",
+      "Hell No and Headlock",
+      "Beg and Alone"
+    ],
+    "correctAnswer": "Dope Noize and Do Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://uk.rarevinyl.com/products/all-saints-rock-steady-uk-2-cd-single-double-set-cdr-cdrs6726-379194"
+    ],
+    "dailyEligible": true,
+    "id": "music_17165"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which Scottish musician supplied a remix of Rock Steady on the second UK CD single?",
+    "answers": [
+      "William Orbit",
+      "Calvin Harris",
+      "Fatboy Slim",
+      "Mark Ronson"
+    ],
+    "correctAnswer": "Calvin Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://uk.rarevinyl.com/products/all-saints-rock-steady-uk-2-cd-single-double-set-cdr-cdrs6726-379194"
+    ],
+    "dailyEligible": true,
+    "id": "music_17166"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which recording appears on the withdrawn UK seven-inch edition of Chick Fit?",
+    "answers": [
+      "I Remember",
+      "Get Down",
+      "You Don't Know Me",
+      "No More Lies"
+    ],
+    "correctAnswer": "You Don't Know Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=389710"
+    ],
+    "dailyEligible": true,
+    "id": "music_17167"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which two earlier All Saints hits appeared on the first UK All Hooked Up CD single?",
+    "answers": [
+      "Pure Shores and Bootie Call",
+      "War of Nerves and Lady Marmalade",
+      "Under the Bridge and I Know Where It's At",
+      "Black Coffee and Never Ever"
+    ],
+    "correctAnswer": "Black Coffee and Never Ever",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://www.allmusic.com/album/all-hooked-up-cd-1--mw0001034580"
+    ],
+    "dailyEligible": true,
+    "id": "music_17168"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which exclusive audio track appeared on the DVD of the special edition of Studio 1?",
+    "answers": [
+      "Sexy",
+      "Do Me",
+      "Dope Noize",
+      "Get Down"
+    ],
+    "correctAnswer": "Sexy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_17169"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Who photographed All Saints for the Studio 1 album credits?",
+    "answers": [
+      "Anton Corbijn",
+      "Rankin",
+      "David LaChapelle",
+      "Nick Knight"
+    ],
+    "correctAnswer": "Rankin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_17170"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which two performers are credited as sampled on Too Nasty from Studio 1?",
+    "answers": [
+      "Ella Fitzgerald and Louis Armstrong",
+      "Duke Ellington and Count Basie",
+      "Frank Sinatra and Tommy Dorsey",
+      "Bing Crosby and Bob Hope"
+    ],
+    "correctAnswer": "Frank Sinatra and Tommy Dorsey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_17171"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which act is credited as sampled on Flashback from Studio 1?",
+    "answers": [
+      "Booker T. & the M.G.'s",
+      "The Spencer Davis Group",
+      "The Style Council",
+      "Brian Auger & The Trinity"
+    ],
+    "correctAnswer": "Brian Auger & The Trinity",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Catalogue",
+      "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_17172"
   }
 ];
 const ids=new Set(),texts=new Set();
