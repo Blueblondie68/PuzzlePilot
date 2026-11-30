@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 76 written drafts, no IDs, no live connection",
+  "status": "HELD — 98 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -1620,6 +1620,471 @@
         "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the US Billboard Hot 100 peak of All Saints' Never Ever?",
+      "answers": [
+        "4",
+        "1",
+        "13",
+        "36"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the US Billboard Hot 100 peak of I Know Where It's At?",
+      "answers": [
+        "12",
+        "8",
+        "4",
+        "36"
+      ],
+      "correctAnswer": "36",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the US Billboard 200 peak of All Saints' debut album?",
+      "answers": [
+        "15",
+        "4",
+        "40",
+        "2"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "How many weeks did the debut All Saints album spend on the Billboard 200?",
+      "answers": [
+        "19",
+        "49",
+        "22",
+        "18"
+      ],
+      "correctAnswer": "49",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which US sales certification is recorded for the debut All Saints album in ChartVault's Billboard archive?",
+      "answers": [
+        "Platinum",
+        "Gold",
+        "Diamond",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Certifications",
+        "Source: https://www.chartvault.fm/artist/1429/all-saints"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single reached No. 1 in both Australia and New Zealand?",
+      "answers": [
+        "Pure Shores",
+        "Black Coffee",
+        "Under the Bridge",
+        "Never Ever"
+      ],
+      "correctAnswer": "Never Ever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97",
+        "Source: https://charts.nz/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the Australian singles chart peak of Pure Shores?",
+      "answers": [
+        "2",
+        "20",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the Australian singles chart peak of Black Coffee?",
+      "answers": [
+        "12",
+        "20",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the Australian singles chart peak of Under the Bridge?",
+      "answers": [
+        "5",
+        "1",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the Australian singles chart peak of I Know Where It's At?",
+      "answers": [
+        "4",
+        "8",
+        "36",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the Australian albums chart peak of Saints & Sinners?",
+      "answers": [
+        "8",
+        "4",
+        "20",
+        "1"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://australian-charts.com/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single reached No. 2 in New Zealand in 2000?",
+      "answers": [
+        "Rock Steady",
+        "Pure Shores",
+        "Black Coffee",
+        "All Hooked Up"
+      ],
+      "correctAnswer": "Pure Shores",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://charts.nz/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the New Zealand singles chart peak of Black Coffee?",
+      "answers": [
+        "7",
+        "2",
+        "20",
+        "1"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://charts.nz/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the New Zealand singles chart peak of Rock Steady?",
+      "answers": [
+        "3",
+        "8",
+        "50",
+        "38"
+      ],
+      "correctAnswer": "38",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://charts.nz/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What was the New Zealand albums chart peak of All Hits?",
+      "answers": [
+        "8",
+        "2",
+        "24",
+        "18"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Source: https://charts.nz/artist/all-saints-97"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which category did All Saints win at the 1998 MTV Europe Music Awards in Milan?",
+      "answers": [
+        "Best Album",
+        "Breakthrough Artist",
+        "Best Pop",
+        "Best Group"
+      ],
+      "correctAnswer": "Breakthrough Artist",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.digitalspy.com/tv/a1398/in-depth-mtv-europe-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which category did All Saints win at the 2000 MTV Europe Music Awards in Stockholm?",
+      "answers": [
+        "Best Pop",
+        "Best Dance",
+        "Best Album",
+        "Best Rock"
+      ],
+      "correctAnswer": "Best Pop",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.nme.com/news/music/backstreet-boys-9-1307392"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints music video won Best Video at the 1998 MOBO Awards?",
+      "answers": [
+        "Never Ever",
+        "Bootie Call",
+        "I Know Where It's At",
+        "Under the Bridge"
+      ],
+      "correctAnswer": "Under the Bridge",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.mobo.com/history/1998",
+        "Source: https://www.everyhit.com/awardmobo.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Australian songwriting awards nominated Never Ever in 1999 and Pure Shores in 2001 for Most Performed Foreign Work?",
+      "answers": [
+        "MTV Australia Awards",
+        "Countdown Awards",
+        "APRA Music Awards",
+        "ARIA Music Awards"
+      ],
+      "correctAnswer": "APRA Music Awards",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999",
+        "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-2001"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Shania Twain song won Most Performed Foreign Work at the 1999 APRA Awards, ahead of Never Ever?",
+      "answers": [
+        "Man! I Feel Like a Woman!",
+        "You're Still the One",
+        "That Don't Impress Me Much",
+        "From This Moment On"
+      ],
+      "correctAnswer": "You're Still the One",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Matchbox Twenty song won the 2001 APRA award for Most Performed Foreign Work, ahead of Pure Shores?",
+      "answers": [
+        "Bent",
+        "Push",
+        "Unwell",
+        "If You're Gone"
+      ],
+      "correctAnswer": "Bent",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-2001"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which two writers share credit with Shaznay Lewis on Never Ever in the official APRA archive?",
+      "answers": [
+        "William Orbit and Karl Gordon",
+        "Cameron McVey and Magnus Fiennes",
+        "Greg Kurstin and Johnny Douglas",
+        "Esmail Jazayeri and Sean Mather"
+      ],
+      "correctAnswer": "Esmail Jazayeri and Sean Mather",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -1753,6 +2218,21 @@
         "https://www.allsaintsofficial.co.uk/about"
       ],
       "scope": "Main chart peaks directly checked, separate original trio chart verified, album track lists for all five albums directly retrieved on artist site, debut production credits checked against label metadata. Ivor category from secondary award table corroborated by contemporary Billboard report; primary award archive pending. More detailed credits, international charts, award nominations, B-sides and remixes pending. No bank-wide duplicate or IDs yet."
+    },
+    "internationalAwardsPass": {
+      "date": "2026-11-30",
+      "added": 22,
+      "sources": [
+        "https://australian-charts.com/artist/all-saints-97",
+        "https://charts.nz/artist/all-saints-97",
+        "https://www.chartvault.fm/artist/1429/all-saints",
+        "https://www.digitalspy.com/tv/a1398/in-depth-mtv-europe-music-awards/",
+        "https://www.nme.com/news/music/backstreet-boys-9-1307392",
+        "https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-1999",
+        "https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-awards-2001",
+        "https://www.mobo.com/history/1998"
+      ],
+      "notes": "Australian and NZ chart tables opened directly; US chart archive accessed, RIAA individual record not yet independently retrieved. MTV wins confirmed by contemporary reporting. APRA original archives directly confirm both nominations and winners. MOBO official indexed result specifies Under the Bridge, corroborated by Royal Albert Hall catalogue and everyHit; direct MOBO page returned 403. Do not repeat incorrect secondary claim of Never Ever winning MOBO. Other nominations and international certifications still pending. External duplicate and ID checks pending."
     }
   },
   "outstanding": [
