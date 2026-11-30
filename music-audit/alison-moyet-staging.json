@@ -1,0 +1,1317 @@
+{
+  "artist": "Alison Moyet",
+  "proposedPack": 812,
+  "status": "HELD — initial written research; not integrated; IDs pending current bank comparison",
+  "originalPacks": [
+    19,
+    24,
+    27,
+    37,
+    38,
+    155
+  ],
+  "originalQuestionIds": [
+    "music_0148",
+    "music_0478",
+    "music_0812",
+    "music_0813",
+    "music_1791",
+    "music_1892",
+    "music_1893",
+    "music_1894",
+    "music_13551"
+  ],
+  "legacyNote": "music_0148 and music_0478 test the same Love Resurrection performer fact; flag for later review; no deletion authorised.",
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which Essex town was Alison Moyet born?",
+      "answers": [
+        "Billericay",
+        "Basildon",
+        "Chelmsford",
+        "Brentwood"
+      ],
+      "correctAnswer": "Billericay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which year was Alison Moyet born?",
+      "answers": [
+        "1959",
+        "1961",
+        "1963",
+        "1965"
+      ],
+      "correctAnswer": "1961",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was Alison Moyet's first given name at birth?",
+      "answers": [
+        "Jacqueline",
+        "Michelle",
+        "Geneviève",
+        "Françoise"
+      ],
+      "correctAnswer": "Geneviève",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which trade did Alison Moyet train in after leaving school?",
+      "answers": [
+        "Watchmaking",
+        "Tailoring",
+        "Bookbinding",
+        "Piano tuning"
+      ],
+      "correctAnswer": "Piano tuning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which of these punk bands featured Alison Moyet before her mainstream pop career?",
+      "answers": [
+        "The Vandals",
+        "The Slits",
+        "The Raincoats",
+        "The Adverts"
+      ],
+      "correctAnswer": "The Vandals",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which of her punk-era nicknames became the title of Alison Moyet's debut solo album?",
+      "answers": [
+        "Mo",
+        "Alf",
+        "Ally",
+        "Moy"
+      ],
+      "correctAnswer": "Alf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which songwriting and production duo produced Alf?",
+      "answers": [
+        "Stock & Aitken",
+        "Holland & Dozier",
+        "Jolley & Swain",
+        "Gamble & Huff"
+      ],
+      "correctAnswer": "Jolley & Swain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who wrote Alison Moyet's 1984 recording Invisible?",
+      "answers": [
+        "Holly Knight",
+        "Diane Warren",
+        "Desmond Child",
+        "Lamont Dozier"
+      ],
+      "correctAnswer": "Lamont Dozier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which track from Alf was issued as a single in Germany in 1985 but not as a UK single?",
+      "answers": [
+        "For You Only",
+        "Honey for the Bees",
+        "Steal Me Blind",
+        "Where Hides Sleep"
+      ],
+      "correctAnswer": "For You Only",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which label released Alison Moyet's first four solo studio albums?",
+      "answers": [
+        "Virgin",
+        "Columbia",
+        "Island",
+        "Polydor"
+      ],
+      "correctAnswer": "Columbia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which singer performed alongside Alison Moyet at Live Aid in 1985?",
+      "answers": [
+        "George Michael",
+        "Phil Collins",
+        "Paul Young",
+        "Sting"
+      ],
+      "correctAnswer": "Paul Young",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live Aid",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Beatles song did Alison Moyet help sing during Paul McCartney's performance at Live Aid?",
+      "answers": [
+        "Hey Jude",
+        "Yesterday",
+        "All You Need Is Love",
+        "Let It Be"
+      ],
+      "correctAnswer": "Let It Be",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live Aid",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which name did Dave Stewart use in the songwriting credits for Is This Love?",
+      "answers": [
+        "Jean Guiot",
+        "Thomas Dolby",
+        "John Smith",
+        "Eric Stewart"
+      ],
+      "correctAnswer": "Jean Guiot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which group originally recorded Weak in the Presence of Beauty before Alison Moyet covered it?",
+      "answers": [
+        "The Bluebells",
+        "Floy Joy",
+        "The Lotus Eaters",
+        "The Kane Gang"
+      ],
+      "correctAnswer": "Floy Joy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Covers",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet solo album first reached the top of the UK Albums Chart?",
+      "answers": [
+        "Raindancing",
+        "Hoodoo",
+        "Alf",
+        "Essex"
+      ],
+      "correctAnswer": "Alf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Raindancing?",
+      "answers": [
+        "3",
+        "5",
+        "7",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Hoodoo?",
+      "answers": [
+        "11",
+        "5",
+        "18",
+        "24"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Essex?",
+      "answers": [
+        "12",
+        "24",
+        "18",
+        "32"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Hometime?",
+      "answers": [
+        "7",
+        "12",
+        "18",
+        "21"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Voice?",
+      "answers": [
+        "3",
+        "12",
+        "18",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of The Turn?",
+      "answers": [
+        "21",
+        "11",
+        "15",
+        "28"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of the minutes?",
+      "answers": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Other?",
+      "answers": [
+        "5",
+        "8",
+        "12",
+        "21"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of Key?",
+      "answers": [
+        "3",
+        "5",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 1995 Alison Moyet compilation topped the UK Albums Chart?",
+      "answers": [
+        "Singles",
+        "The Essential",
+        "The Best of Alison Moyet",
+        "Key"
+      ],
+      "correctAnswer": "Singles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet single reached No. 2 in the UK in 1985?",
+      "answers": [
+        "Love Resurrection",
+        "That Ole Devil Called Love",
+        "Invisible",
+        "All Cried Out"
+      ],
+      "correctAnswer": "That Ole Devil Called Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of Is This Love?",
+      "answers": [
+        "2",
+        "6",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of Love Letters?",
+      "answers": [
+        "2",
+        "7",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of Weak in the Presence of Beauty?",
+      "answers": [
+        "6",
+        "3",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of Love Resurrection?",
+      "answers": [
+        "3",
+        "10",
+        "6",
+        "21"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK singles chart peak of All Cried Out?",
+      "answers": [
+        "2",
+        "10",
+        "8",
+        "21"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet recording reached No. 31 on the US Billboard Hot 100?",
+      "answers": [
+        "Love Letters",
+        "All Cried Out",
+        "Is This Love?",
+        "Invisible"
+      ],
+      "correctAnswer": "Invisible",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet single reached No. 1 in New Zealand in 1985?",
+      "answers": [
+        "That Ole Devil Called Love",
+        "Invisible",
+        "All Cried Out",
+        "Love Resurrection"
+      ],
+      "correctAnswer": "That Ole Devil Called Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 1987 Alison Moyet album topped the charts in both Norway and New Zealand?",
+      "answers": [
+        "Alf",
+        "Raindancing",
+        "Hoodoo",
+        "Essex"
+      ],
+      "correctAnswer": "Raindancing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet single earned a Grammy nomination in 1993?",
+      "answers": [
+        "This House",
+        "Falling",
+        "It Won't Be Long",
+        "Wishing You Were Here"
+      ],
+      "correctAnswer": "It Won't Be Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alison-moyet/17121/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "In which Grammy category was Alison Moyet nominated for It Won't Be Long?",
+      "answers": [
+        "Best Female Pop Vocal Performance",
+        "Best New Artist",
+        "Best Rock Song",
+        "Best Female Rock Vocal Performance"
+      ],
+      "correctAnswer": "Best Female Rock Vocal Performance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alison-moyet/17121/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which honour was Alison Moyet awarded in the Queen's Birthday Honours in 2021?",
+      "answers": [
+        "MBE",
+        "OBE",
+        "CBE",
+        "DBE"
+      ],
+      "correctAnswer": "MBE",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which award did Alison Moyet receive at the Nordoff Robbins Silver Clef Awards?",
+      "answers": [
+        "Best Newcomer",
+        "Icon Award",
+        "Best Album",
+        "Best Live Act"
+      ],
+      "correctAnswer": "Icon Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which honour from the music writers' professional association recognised Alison Moyet's contribution to music?",
+      "answers": [
+        "Mercury Prize",
+        "Polar Music Prize",
+        "Gold Badge Award",
+        "MOBO Lifetime Achievement Award"
+      ],
+      "correctAnswer": "Gold Badge Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-receive-an-mbe/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which record label released Alison Moyet's 2002 album Hometime?",
+      "answers": [
+        "Cooking Vinyl",
+        "Columbia",
+        "W14 Music",
+        "Sanctuary"
+      ],
+      "correctAnswer": "Sanctuary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet studio album was released by W14 Music in 2007?",
+      "answers": [
+        "The Turn",
+        "Voice",
+        "Other",
+        "Hometime"
+      ],
+      "correctAnswer": "The Turn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which producer worked with Alison Moyet on both the minutes and Other?",
+      "answers": [
+        "Trevor Horn",
+        "Guy Sigsworth",
+        "Stephen Street",
+        "Steve Lillywhite"
+      ],
+      "correctAnswer": "Guy Sigsworth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.opry.com/artists/alison-moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which was the first single from the minutes in 2013?",
+      "answers": [
+        "Changeling",
+        "Love Reign Supreme",
+        "When I Was Your Girl",
+        "Reassuring Pinches"
+      ],
+      "correctAnswer": "When I Was Your Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the Alison Moyet live album title: Minutes and Seconds: ___.",
+      "answers": [
+        "Acoustic",
+        "Remixed",
+        "Unplugged",
+        "Live"
+      ],
+      "correctAnswer": "Live",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Title completion",
+        "Source: https://www.alisonmoyetmusic.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which fashion house commissioned a performance later released as an Alison Moyet live EP in 2015?",
+      "answers": [
+        "Burberry",
+        "Gucci",
+        "Chanel",
+        "Prada"
+      ],
+      "correctAnswer": "Burberry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live releases",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Norwegian band recorded Summer Moved On with Alison Moyet for an MTV Unplugged album?",
+      "answers": [
+        "Röyksopp",
+        "A-ha",
+        "Kings of Convenience",
+        "Aqua"
+      ],
+      "correctAnswer": "A-ha",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 2018 Alison Moyet live album documents her tour for Other?",
+      "answers": [
+        "Minutes and Seconds: Live",
+        "One Blue Voice",
+        "The Other Live Collection",
+        "Live at Bush Hall"
+      ],
+      "correctAnswer": "The Other Live Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live releases",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "How many tracks appear on the standard edition of Key?",
+      "answers": [
+        "12",
+        "14",
+        "20",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Albums",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "How many newly written songs appeared on Key alongside the reworked catalogue tracks?",
+      "answers": [
+        "Two",
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "correctAnswer": "Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Albums",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who produced the 2024 album Key?",
+      "answers": [
+        "Guy Sigsworth",
+        "Sean McGhee",
+        "Martin Rushent",
+        "Steve Jolley"
+      ],
+      "correctAnswer": "Sean McGhee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who designed the artwork for Alison Moyet's Key album?",
+      "answers": [
+        "Peter Saville",
+        "Anton Corbijn",
+        "Alison Moyet herself",
+        "Storm Thorgerson"
+      ],
+      "correctAnswer": "Alison Moyet herself",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Artwork",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which newly written song from Key was released when the album was announced in June 2024?",
+      "answers": [
+        "Filigree",
+        "Fire",
+        "This House",
+        "Such Small Ale"
+      ],
+      "correctAnswer": "Such Small Ale",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Singles",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Key?",
+      "answers": [
+        "Where Hides Sleep",
+        "All Cried Out",
+        "Such Small Ale",
+        "Love Resurrection"
+      ],
+      "correctAnswer": "Where Hides Sleep",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes Key?",
+      "answers": [
+        "This House",
+        "You Don't Have to Go",
+        "Love Resurrection",
+        "World Without End"
+      ],
+      "correctAnswer": "You Don't Have to Go",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-new-solo-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the original title of Alison Moyet's 2024 career-retrospective podcast?",
+      "answers": [
+        "The Key Sessions",
+        "Alf at Forty",
+        "40 Moyet Moments",
+        "Moyet Unplugged"
+      ],
+      "correctAnswer": "40 Moyet Moments",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Career",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which record label announced the five-album Alison Moyet reissue series in 2026?",
+      "answers": [
+        "Columbia",
+        "Sanctuary",
+        "W14 Music",
+        "Cooking Vinyl"
+      ],
+      "correctAnswer": "Cooking Vinyl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/reissues/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two solo albums feature in the title of Alison Moyet's 2026 tour alongside Yazoo material?",
+      "answers": [
+        "the minutes and Other",
+        "Alf and Raindancing",
+        "Hoodoo and Essex",
+        "Voice and Key"
+      ],
+      "correctAnswer": "the minutes and Other",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Tours",
+        "Source: https://www.brightonandhovenews.org/2026/10/12/thankewwww-alison-moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet single is heard in the film All of Us Strangers?",
+      "answers": [
+        "Love Letters",
+        "Is This Love?",
+        "Invisible",
+        "All Cried Out"
+      ],
+      "correctAnswer": "Is This Love?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Film and TV",
+        "Source: https://www.opry.com/artists/alison-moyet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which artist did Alison Moyet collaborate with on Slipping Away in 2006?",
+      "answers": [
+        "Tricky",
+        "Fatboy Slim",
+        "Moby",
+        "William Orbit"
+      ],
+      "correctAnswer": "Moby",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the title of Alison Moyet's 2017 single: Reassuring ___.",
+      "answers": [
+        "Words",
+        "Signs",
+        "Promises",
+        "Pinches"
+      ],
+      "correctAnswer": "Pinches",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Title completion",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the title of the Alison Moyet single from the minutes: Love Reign ___.",
+      "answers": [
+        "Supreme",
+        "Forever",
+        "Again",
+        "Tonight"
+      ],
+      "correctAnswer": "Supreme",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Title completion",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "internal": "Unique normalised stems; four distinct answers, correct answer present; no final bank-wide check yet.",
+    "scope": "First pass based on official discography, charts, Grammy archive, official news and secondary discography. Yazoo catalogue separate."
+  },
+  "outstanding": [
+    "All ten solo albums track-by-track, original and deluxe credits, singles B-sides and rare recordings, international charts and near misses, full awards nominations, collaborations, stage and film/TV work, touring and updates through November 2026.",
+    "Pictures, public-domain lyric candidates (including Voice standards; check individual rights), title completion, bank-wide duplicate and ID checks.",
+    "Do not connect to live bank until authorised."
+  ]
+}
