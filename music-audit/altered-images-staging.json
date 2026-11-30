@@ -3918,6 +3918,28 @@
       "explicitArtistAndMemberReferenceMatches": 0,
       "checkedAgainst": 181,
       "method": "Fetched each current default-branch pack and parsed its JSON question array; loader confirms all 23 are approved. No deployment changes."
+    },
+    "fullBankSnapshot": {
+      "archive": "PuzzlePilot-master.zip",
+      "commit": "6bc508f68aafa1dc6f083b6df035e99d926af0c4",
+      "packs": 804,
+      "questions": 81965,
+      "uniqueIds": 81965,
+      "questionsChecked": 181,
+      "normalizedStemHashMatches": 0,
+      "artistReferenceReview": "Seven original Altered Images recording questions and TV question tv_7337 (Clare Grogan as Ros Thorne); no repeated fact found in these direct references.",
+      "additionalConnectedPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "additionalQuestions": 736,
+      "combinedSnapshotQuestions": 82701,
+      "additionalExactStemMatches": 0,
+      "latestMusicIdInSnapshot": 15189,
+      "note": "Archive parsed successfully across all 804 exported packs; 181 normalized question hashes compared, no matches. Five additional packs compared in previous current-branch pass. Older pack edits after ZIP snapshot not excluded; compare changes and ID reservations at integration."
     }
   },
   "pictures": {
@@ -4005,9 +4027,9 @@
     "status": "No cleared lyric candidate identified. The identified covers Little Town Flirt (1962), Song Sung Blue (1972) and Jeepster (1971) are modern copyrighted songs; title-completion questions retained. Other rare recordings still require rights review; no unlicensed lyrics added."
   },
   "outstanding": [
-    "Remaining current bank packs 161–786 and nonmusic records in original packs 1–160; other held packs and permanent IDs. Do not repeat the completed original music index, 20 staging files or 23 newer connected pack comparisons unless data changes.",
-    "Residual individual factual verification and BPI direct record retrieval.",
-    "Picture binary transfer and rendering; album cover artwork permission and masking.",
+    "Residual individual factual verification and direct BPI record retrieval.",
+    "Check any older bank changes since ZIP snapshot and other held pack ID reservations before allocating permanent IDs; full archive and five newer packs now screened, plus 20 staging files. Do not repeat unchanged comparison.",
+    "Picture binary transfer/rendering; album artwork permissions and masking.",
     "No live integration until Neon available."
   ]
 }
