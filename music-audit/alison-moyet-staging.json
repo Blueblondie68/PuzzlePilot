@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 231 written questions; four public-domain lyric questions; not connected",
+  "status": "HELD — 231 written questions; four public-domain lyric questions; user-approved deferred Virgin Media nomination and pictures; not connected",
   "originalPacks": [
     19,
     24,
@@ -6016,7 +6016,11 @@
         "virginMedia": {
           "status": "UNRESOLVED: 2004 Best Comeback nomination listed by English Wikipedia, citing Virgin.net Music Awards archive dated 5 May 2005. Search on 30 November 2026 for original award and contemporary corroboration found only derivative copies, not an independent source. Do not treat copies as independent confirmation. No question added. Hold for original nomination list or independent contemporary source.",
           "source": "https://en.wikipedia.org/wiki/Alison_Moyet",
-          "checked": "2026-11-30"
+          "checked": "2026-11-30",
+          "userException": {
+            "date": "2026-11-30",
+            "decision": "User expressly agreed to defer this single unconfirmed nomination alongside pictures and move to next artist. Do not assert nomination or mark fully complete."
+          }
         }
       },
       "contemporaryTradePress": {
@@ -6059,7 +6063,7 @@
     }
   },
   "outstanding": [
-    "One identifiable award lead remains unresolved: Virgin Media Best Comeback nomination (2004); independent or original evidence needed. Classic Pop and BPI resolved. Do not repeat identical searches or mark completed without agreed exception.",
+    "User-approved deferred exception: Virgin Media Best Comeback nomination (2004), pending independent evidence. Do not repeat identical searches.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
