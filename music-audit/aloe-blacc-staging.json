@@ -1,12 +1,14 @@
 {
   "artist": "Aloe Blacc",
   "proposedPack": 822,
-  "status": "HELD — 96 written drafts; no IDs or live connection",
+  "status": "HELD — 97 written drafts, including one public-domain missing lyric; IDs and full duplicate review pending; no live connection",
   "originalPacks": [
+    116,
+    119,
     159
   ],
   "originalQuestions": [
-    "Wake Me Up — existing featured vocalist question, retain."
+    "Pack 116: Avicii Wake Me Up questions with Aloe Blacc guest-vocalist tags; Pack 119: Avicii SOS questions with Aloe Blacc guest-vocalist tags; Pack 159: Wake Me Up featured vocalist. Retain all."
   ],
   "questions": [
     {
@@ -761,7 +763,8 @@
         "Aloe Blacc",
         "Artist: Aloe Blacc",
         "Production",
-        "Source: https://www.allmusic.com/album/r828592"
+        "Source: https://www.allmusic.com/album/r828592",
+        "Source: https://kaffeinebuzz.com/reviews/music-reviews/aloeblacc-shinethrough/"
       ],
       "dailyEligible": true
     },
@@ -2001,7 +2004,8 @@
         "Aloe Blacc",
         "Artist: Aloe Blacc",
         "Collaborations",
-        "Source: https://www.allmusic.com/artist/aloe-blacc-mn0000015856"
+        "Source: https://www.allmusic.com/artist/aloe-blacc-mn0000015856",
+        "Source: https://shorefire.com/releases/entry/aloe-blacc-all-love-everything-deluxe-album-available-now-bmg"
       ],
       "dailyEligible": true
     },
@@ -2023,6 +2027,29 @@
         "Artist: Aloe Blacc",
         "Awards",
         "Source: https://en.wikipedia.org/wiki/Soul_Train_Music_Award_for_Best_Video_of_the_Year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aloe Blacc",
+      "question": "Complete the original public-domain lyric from The Star-Spangled Banner, performed by Aloe Blacc for the Smithsonian in 2014: 'by the dawn's early _____'.",
+      "answers": [
+        "Light",
+        "Glow",
+        "Sun",
+        "Hours"
+      ],
+      "correctAnswer": "Light",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aloe Blacc",
+        "Artist: Aloe Blacc",
+        "Missing words: lyrics",
+        "Public domain",
+        "Source: https://americanhistory.si.edu/explore/stories/aloe-blacc-performs-star-spangled-banner",
+        "Source: https://amhistory.si.edu/starspangledbanner/the-lyrics.aspx"
       ],
       "dailyEligible": true
     }
@@ -2114,6 +2141,10 @@
         "https://en.wikipedia.org/wiki/Soul_Train_Music_Award_for_Best_Video_of_the_Year"
       ],
       "notes": "Artist press release confirms both Rock My Soul track lists; Music Canada confirms two dated gold certifications; Apple Music and November 25 contemporary report confirm First Round. RIAA 2014 PDF page 20 inspected and lists The Man dated 25 February 2014 but the platinum level field is blank on that page, so no certification level question added without clearer evidence. Earlier question factual checks and bank-wide validation pending."
+    },
+    "lyricsAndIndex": {
+      "date": "2026-11-30",
+      "notes": "Smithsonian confirms performance of the anthem in 2014; original 1814 lyrics independently confirmed by museum. ZIP text search found no Star-Spangled Banner or dawn's early light literal match in quiz pack JS. ZIP also identifies Aloe Blacc tags in packs 116 and 119, not originally indexed; pack 159 retains featured vocalist question. Full bank-wide comparison still pending. User supplied two images, not readable in current file view; no certification data assumed from them."
     }
   },
   "outstanding": [
