@@ -1,7 +1,7 @@
 {
   "artist": "Allan Clarke",
   "proposedPack": 818,
-  "status": "HELD — 74 written drafts; no IDs or live connection",
+  "status": "HELD — 74 written questions, Pack 818; picture preparation and outstanding factual uncertainties remain; no live connection",
   "originalPacks": [
     155
   ],
@@ -28,7 +28,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17322"
     },
     {
       "category": "Music",
@@ -49,7 +50,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17323"
     },
     {
       "category": "Music",
@@ -70,7 +72,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17324"
     },
     {
       "category": "Music",
@@ -93,7 +96,8 @@
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
         "Source: https://www.45cat.com/vinyl/album/sf8283"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17325"
     },
     {
       "category": "Music",
@@ -114,7 +118,8 @@
         "Albums",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17326"
     },
     {
       "category": "Music",
@@ -135,7 +140,8 @@
         "History",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17327"
     },
     {
       "category": "Music",
@@ -156,7 +162,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17328"
     },
     {
       "category": "Music",
@@ -177,7 +184,8 @@
         "Albums",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17329"
     },
     {
       "category": "Music",
@@ -198,7 +206,8 @@
         "Production",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17330"
     },
     {
       "category": "Music",
@@ -219,7 +228,8 @@
         "Personnel",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17331"
     },
     {
       "category": "Music",
@@ -240,7 +250,8 @@
         "Collaborations",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17332"
     },
     {
       "category": "Music",
@@ -261,7 +272,8 @@
         "Covers",
         "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17333"
     },
     {
       "category": "Music",
@@ -282,7 +294,8 @@
         "Covers",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17334"
     },
     {
       "category": "Music",
@@ -303,7 +316,8 @@
         "B-sides",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17335"
     },
     {
       "category": "Music",
@@ -325,7 +339,8 @@
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
         "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17336"
     },
     {
       "category": "Music",
@@ -346,7 +361,8 @@
         "Songwriting",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17337"
     },
     {
       "category": "Music",
@@ -368,7 +384,8 @@
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)",
         "Source: https://eil.com/shop/moreinfo.asp?catalogid=199513"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17338"
     },
     {
       "category": "Music",
@@ -389,7 +406,8 @@
         "Missing words: titles",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17339"
     },
     {
       "category": "Music",
@@ -410,7 +428,8 @@
         "Album editions",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17340"
     },
     {
       "category": "Music",
@@ -431,7 +450,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17341"
     },
     {
       "category": "Music",
@@ -452,7 +472,8 @@
         "Singles",
         "Source: https://en.wikipedia.org/wiki/Allan_Clarke_(singer)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17342"
     },
     {
       "category": "Music",
@@ -473,7 +494,8 @@
         "Collaborations",
         "Source: https://www.the-alan-parsons-project.com/i-robot"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17343"
     },
     {
       "category": "Music",
@@ -494,7 +516,8 @@
         "Albums",
         "Source: https://www.the-alan-parsons-project.com/i-robot"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17344"
     },
     {
       "category": "Music",
@@ -515,7 +538,8 @@
         "Compilations",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17345"
     },
     {
       "category": "Music",
@@ -536,7 +560,8 @@
         "Albums",
         "Source: https://music.apple.com/us/album/resurgence/1468121821"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17346"
     },
     {
       "category": "Music",
@@ -557,7 +582,8 @@
         "Production",
         "Source: https://music.apple.com/us/album/resurgence/1468121821"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17347"
     },
     {
       "category": "Music",
@@ -578,7 +604,8 @@
         "Instruments",
         "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17348"
     },
     {
       "category": "Music",
@@ -600,7 +627,8 @@
         "Source: https://music.apple.com/us/album/ill-never-forget/1667338895",
         "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17349"
     },
     {
       "category": "Music",
@@ -621,7 +649,8 @@
         "Collaborations",
         "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17350"
     },
     {
       "category": "Music",
@@ -642,7 +671,8 @@
         "Songwriting",
         "Source: https://grahamnash.com/bio/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17351"
     },
     {
       "category": "Music",
@@ -664,7 +694,8 @@
         "Source: https://www.officialcharts.com/albums/allan-clarke-ill-never-forget/",
         "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17352"
     },
     {
       "category": "Music",
@@ -685,7 +716,8 @@
         "Awards",
         "Source: https://rockhall.com/inductees/hollies/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17353"
     },
     {
       "category": "Music",
@@ -706,7 +738,8 @@
         "Missing words: titles",
         "Source: https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17354"
     },
     {
       "category": "Music",
@@ -727,7 +760,8 @@
         "Albums",
         "Source: https://musicbrainz.org/release/42974cb9-2592-4f55-9ae1-7ab0c806284d"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17355"
     },
     {
       "category": "Music",
@@ -749,7 +783,8 @@
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
         "Source: https://www.45cat.com/vinyl/album/sf8283"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17356"
     },
     {
       "category": "Music",
@@ -770,7 +805,8 @@
         "Covers",
         "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17357"
     },
     {
       "category": "Music",
@@ -792,7 +828,8 @@
         "Source: https://thestrangebrew.co.uk/interviews/would-you-believe/",
         "Source: https://www.allmusic.com/album/my-real-name-is-arold-mw0000836253"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17358"
     },
     {
       "category": "Music",
@@ -813,7 +850,8 @@
         "Songwriting",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17359"
     },
     {
       "category": "Music",
@@ -834,7 +872,8 @@
         "Personnel",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17360"
     },
     {
       "category": "Music",
@@ -855,7 +894,8 @@
         "Re-recordings",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17361"
     },
     {
       "category": "Music",
@@ -876,7 +916,8 @@
         "Covers",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17362"
     },
     {
       "category": "Music",
@@ -898,7 +939,8 @@
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
         "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17363"
     },
     {
       "category": "Music",
@@ -919,7 +961,8 @@
         "Albums",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17364"
     },
     {
       "category": "Music",
@@ -940,7 +983,8 @@
         "Production",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17365"
     },
     {
       "category": "Music",
@@ -961,7 +1005,8 @@
         "Covers",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17366"
     },
     {
       "category": "Music",
@@ -982,7 +1027,8 @@
         "Covers",
         "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17367"
     },
     {
       "category": "Music",
@@ -1003,7 +1049,8 @@
         "US Charts",
         "Source: https://hitslist.fyi/artist/allan-clarke-c3ntfmycpat2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17368"
     },
     {
       "category": "Music",
@@ -1025,7 +1072,8 @@
         "Source: https://www.musicvf.com/Allan%2BClarke.songs",
         "Source: https://hitslist.fyi/artist/allan-clarke-c3ntfmycpat2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17369"
     },
     {
       "category": "Music",
@@ -1046,7 +1094,8 @@
         "Albums",
         "Source: https://sessiondays.com/2017/05/06/1980-allan-clarke-legendary-heroes/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17370"
     },
     {
       "category": "Music",
@@ -1067,7 +1116,8 @@
         "Compilations",
         "Source: https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17371"
     },
     {
       "category": "Music",
@@ -1088,7 +1138,8 @@
         "History",
         "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17372"
     },
     {
       "category": "Music",
@@ -1109,7 +1160,8 @@
         "Collaborations",
         "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17373"
     },
     {
       "category": "Music",
@@ -1131,7 +1183,8 @@
         "Source: https://www.allmusic.com/album/resurgence-mw0003298908/credits",
         "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17374"
     },
     {
       "category": "Music",
@@ -1154,7 +1207,8 @@
         "Source: https://www.broadwayworld.com/bwwmusic/article/Allan-Clarke-Releases-First-New-Studio-Album-in-20-Years-20190921",
         "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17375"
     },
     {
       "category": "Music",
@@ -1175,7 +1229,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17376"
     },
     {
       "category": "Music",
@@ -1196,7 +1251,8 @@
         "UK Charts",
         "Source: https://www.officialcharts.com/artist/56365/allan-clarke/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17377"
     },
     {
       "category": "Music",
@@ -1217,7 +1273,8 @@
         "History",
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17378"
     },
     {
       "category": "Music",
@@ -1239,7 +1296,8 @@
         "Source: https://thestrangebrew.co.uk/interviews/allan-clarke/",
         "Source: https://www.977theriver.com/2019/09/20/founding-hollies-singer-allan-clarke-returns-with-new-solo-album-resurgence-20-years-after-retiring/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17379"
     },
     {
       "category": "Music",
@@ -1261,7 +1319,8 @@
         "Source: https://www.broadwayworld.com/bwwmusic/article/Allan-Clarke-Releases-First-New-Studio-Album-in-20-Years-20190921",
         "Source: https://thestrangebrew.co.uk/allan-clarke-new-single-and-album-coming-soon/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17380"
     },
     {
       "category": "Music",
@@ -1283,7 +1342,8 @@
         "Source: https://www.allmusic.com/artist/allan-clarke-mn0000001607/biography",
         "Source: https://www.makingascene.org/the-textones-old-stone-gang/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17381"
     },
     {
       "category": "Music",
@@ -1304,7 +1364,8 @@
         "Collaborations",
         "Source: https://www.goldminemag.com/columns/fabulous-flip-sides/fabulous-flip-sides-interview-with-carla-olson-of-the-textones/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17382"
     },
     {
       "category": "Music",
@@ -1325,7 +1386,8 @@
         "Songwriting",
         "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17383"
     },
     {
       "category": "Music",
@@ -1346,7 +1408,8 @@
         "Songwriting",
         "Source: https://thestrangebrew.co.uk/interviews/allan-clarke/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17384"
     },
     {
       "category": "Music",
@@ -1368,7 +1431,8 @@
         "Source: https://www.goldminemag.com/columns/fabulous-flip-sides/allan-clarke-on-reuniting-with-hollies-co-founder-graham-nash-on-solo-lp/",
         "Source: https://www.goldminemag.com/columns/allan-clarke-on-reuniting-with-hollies-co-founder-graham-nash-on-solo-lp/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17385"
     },
     {
       "category": "Music",
@@ -1389,7 +1453,8 @@
         "Albums",
         "Source: https://www.jumborecords.co.uk/music-single.asp?product_id=4050538867169"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17386"
     },
     {
       "category": "Music",
@@ -1410,7 +1475,8 @@
         "Albums",
         "Source: https://sessiondays.com/2018/11/06/1979-allan-clarke-i-wasnt-born-yesterday/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17387"
     },
     {
       "category": "Music",
@@ -1431,7 +1497,8 @@
         "Missing words: titles",
         "Source: https://www.musik-sammler.de/release/allan-clarke-heroes-survivors-the-aura-anthology-1978-1981-2-cd-1397999/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17388"
     },
     {
       "category": "Music",
@@ -1452,7 +1519,8 @@
         "B-sides",
         "Source: https://umdmusic.com/default.asp?Lang=English&Umd=H8583"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17389"
     },
     {
       "category": "Music",
@@ -1473,7 +1541,8 @@
         "Albums",
         "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17390"
     },
     {
       "category": "Music",
@@ -1494,7 +1563,8 @@
         "Albums",
         "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17391"
     },
     {
       "category": "Music",
@@ -1516,7 +1586,8 @@
         "Source: https://theseconddisc.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
         "Source: https://www.anthony-murphy.co.uk/the-hollies-two-lads-from-ordsall/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17392"
     },
     {
       "category": "Music",
@@ -1537,7 +1608,8 @@
         "Singles",
         "Source: https://music.apple.com/us/album/walking-on-still-waters-single/6793293250"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17393"
     },
     {
       "category": "Music",
@@ -1558,7 +1630,8 @@
         "Singles",
         "Source: https://music.apple.com/us/album/it-makes-me-cry-single-version/1716220468"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17394"
     },
     {
       "category": "Music",
@@ -1579,7 +1652,8 @@
         "Singles",
         "Source: https://music.apple.com/us/album/he-aint-heavy-hes-my-brother-2020-version-single/1509919585"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_17395"
     }
   ],
   "checks": {
@@ -1641,6 +1715,37 @@
       "date": "2026-11-30",
       "notes": "Verified early album track lists in Second Disc, original release metadata for 1972 and 1978 albums, artist interview on 2023 collaboration, 2019 contemporary coverage and 2018 Textones interview. Revised ambiguous Heart(s) of Stone title to unambiguous Journey of Regret. Added three overlooked 2020, 2023 and 2026 singles. ZIP loaded 81,965 questions in 804 packs; Allan Clarke artist credit search confirms one direct existing question music_13508. Full wording comparison still pending.",
       "current": "2026 single confirmed directly from Apple Music metadata and September artist interview https://thestrangebrew.co.uk/allan-clarke-2/; ongoing artist."
+    },
+    "duplicateReview": {
+      "date": "2026-11-30",
+      "snapshotQuestions": 81965,
+      "snapshotPacks": 804,
+      "snapshotMaxMusicID": 14453,
+      "newerConnectedPacks": [
+        823,
+        825,
+        827,
+        829,
+        831
+      ],
+      "newerConnectedQuestions": 736,
+      "heldNumberedPacks": [
+        800,
+        810,
+        812,
+        814,
+        816,
+        833,
+        835,
+        837,
+        839
+      ],
+      "otherAuditFilesChecked": 26,
+      "normalisedWordingMatches": 0,
+      "highestHeldMusicID": 17321,
+      "allocatedIDs": "music_17322–music_17395",
+      "internal": "74 unique prompts and IDs; four distinct answers; correct answer and artist tag present",
+      "limitations": "Exact normalised wording screening, not exhaustive semantic equivalence or factual validation. Three branch pack paths checked for availability, no live changes."
     }
   },
   "pictures": {
@@ -1695,7 +1800,84 @@
     ]
   },
   "outstanding": [
-    "Detailed singles and B-side discography, early solo catalogue tracks and credits, current releases, chart and award verification, copyright-permitted lyrics research.",
-    "Full bank-wide duplicate and ID checks; actual picture preparation and testing; no live connection until Neon available."
+    "Retain any remaining factual uncertainties for targeted verification rather than repeated searches.",
+    "Actual licensed picture assets, artwork rights and masking, app testing; no eligible missing lyrics identified.",
+    "Recheck new additions and IDs before live integration once Neon available."
+  ],
+  "reservedIDs": [
+    "music_17322",
+    "music_17323",
+    "music_17324",
+    "music_17325",
+    "music_17326",
+    "music_17327",
+    "music_17328",
+    "music_17329",
+    "music_17330",
+    "music_17331",
+    "music_17332",
+    "music_17333",
+    "music_17334",
+    "music_17335",
+    "music_17336",
+    "music_17337",
+    "music_17338",
+    "music_17339",
+    "music_17340",
+    "music_17341",
+    "music_17342",
+    "music_17343",
+    "music_17344",
+    "music_17345",
+    "music_17346",
+    "music_17347",
+    "music_17348",
+    "music_17349",
+    "music_17350",
+    "music_17351",
+    "music_17352",
+    "music_17353",
+    "music_17354",
+    "music_17355",
+    "music_17356",
+    "music_17357",
+    "music_17358",
+    "music_17359",
+    "music_17360",
+    "music_17361",
+    "music_17362",
+    "music_17363",
+    "music_17364",
+    "music_17365",
+    "music_17366",
+    "music_17367",
+    "music_17368",
+    "music_17369",
+    "music_17370",
+    "music_17371",
+    "music_17372",
+    "music_17373",
+    "music_17374",
+    "music_17375",
+    "music_17376",
+    "music_17377",
+    "music_17378",
+    "music_17379",
+    "music_17380",
+    "music_17381",
+    "music_17382",
+    "music_17383",
+    "music_17384",
+    "music_17385",
+    "music_17386",
+    "music_17387",
+    "music_17388",
+    "music_17389",
+    "music_17390",
+    "music_17391",
+    "music_17392",
+    "music_17393",
+    "music_17394",
+    "music_17395"
   ]
 }
