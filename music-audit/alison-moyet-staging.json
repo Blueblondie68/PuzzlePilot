@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 99 written candidates, including two public-domain missing-lyrics questions; IDs pending; not connected",
+  "status": "HELD — 130 written candidates, IDs pending, not connected",
   "originalPacks": [
     19,
     24,
@@ -2107,6 +2107,658 @@
         "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Alf?",
+      "answers": [
+        "Honey for the Bees",
+        "Invisible",
+        "All Cried Out",
+        "Love Resurrection"
+      ],
+      "correctAnswer": "Love Resurrection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes Alf?",
+      "answers": [
+        "Where Hides Sleep",
+        "Money Mile",
+        "Steal Me Blind",
+        "Twisting the Knife"
+      ],
+      "correctAnswer": "Where Hides Sleep",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the Alf album track title: Honey for the ___.",
+      "answers": [
+        "Birds",
+        "Bees",
+        "Flowers",
+        "Soul"
+      ],
+      "correctAnswer": "Bees",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Title completion",
+        "Source: https://www.alisonmoyetmusic.com/alf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album features Steal Me Blind and Money Mile?",
+      "answers": [
+        "Raindancing",
+        "Hoodoo",
+        "Alf",
+        "Essex"
+      ],
+      "correctAnswer": "Alf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which recording appears on Alf Deluxe in both standard and jazz versions?",
+      "answers": [
+        "Love Resurrection",
+        "For You Only",
+        "Invisible",
+        "That Ole Devil Called Love"
+      ],
+      "correctAnswer": "That Ole Devil Called Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alf/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Raindancing?",
+      "answers": [
+        "Weak in the Presence of Beauty",
+        "Ordinary Girl",
+        "Is This Love?",
+        "Sleep Like Breathing"
+      ],
+      "correctAnswer": "Weak in the Presence of Beauty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes Raindancing?",
+      "answers": [
+        "Glorious Love",
+        "Stay",
+        "Blow Wind Blow",
+        "Without You"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album contains You Got Me Wrong and Glorious Love?",
+      "answers": [
+        "Alf",
+        "Hoodoo",
+        "Raindancing",
+        "Essex"
+      ],
+      "correctAnswer": "Raindancing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the Raindancing album track title: Sleep Like ___.",
+      "answers": [
+        "Dreaming",
+        "Dancing",
+        "Thunder",
+        "Breathing"
+      ],
+      "correctAnswer": "Breathing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Title completion",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Raindancing single appears as an L.A. Mix produced by Dave Stewart on the deluxe edition?",
+      "answers": [
+        "Is This Love?",
+        "Ordinary Girl",
+        "Love Letters",
+        "Weak in the Presence of Beauty"
+      ],
+      "correctAnswer": "Is This Love?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 1987 charity album originally featured Alison Moyet's Coventry Carol?",
+      "answers": [
+        "Christmas with the Stars",
+        "A Very Special Christmas",
+        "The Christmas Album",
+        "Now That's What I Call Christmas"
+      ],
+      "correctAnswer": "A Very Special Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charity",
+        "christmas",
+        "Source: https://www.alisonmoyetmusic.com/raindancing-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Hoodoo?",
+      "answers": [
+        "It Won't Be Long",
+        "This House",
+        "Footsteps",
+        "Rise"
+      ],
+      "correctAnswer": "Footsteps",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes Hoodoo?",
+      "answers": [
+        "Never Too Late",
+        "Back Where I Belong",
+        "My Right A.R.M.",
+        "Find Me"
+      ],
+      "correctAnswer": "Find Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album contains Rise and (Meeting With My) Main Man?",
+      "answers": [
+        "Hoodoo",
+        "Alf",
+        "Raindancing",
+        "Essex"
+      ],
+      "correctAnswer": "Hoodoo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Hoodoo track appears in both Polite and Soft mixes on its deluxe edition?",
+      "answers": [
+        "Footsteps",
+        "Back Where I Belong",
+        "This House",
+        "Find Me"
+      ],
+      "correctAnswer": "Back Where I Belong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/hoodoo-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet album's sleeve design was inspired by her homesickness and an idea involving a postage stamp?",
+      "answers": [
+        "Alf",
+        "Raindancing",
+        "Essex",
+        "Hoodoo"
+      ],
+      "correctAnswer": "Essex",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Artwork",
+        "Source: https://www.alisonmoyetmusic.com/ask-alison-2007/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which instrument did David Ballard play on Alison Moyet's solo recording of Ode to Boy?",
+      "answers": [
+        "Bass guitar",
+        "Piano",
+        "Saxophone",
+        "Bongos"
+      ],
+      "correctAnswer": "Bongos",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Personnel",
+        "Source: https://www.alisonmoyetmusic.com/essex/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens the minutes?",
+      "answers": [
+        "Horizon Flame",
+        "Changeling",
+        "When I Was Your Girl",
+        "Apple Kisses"
+      ],
+      "correctAnswer": "Horizon Flame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/the-minutes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes the minutes?",
+      "answers": [
+        "All Signs of Life",
+        "Rung by the Tide",
+        "Filigree",
+        "A Place to Stay"
+      ],
+      "correctAnswer": "Rung by the Tide",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/the-minutes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album features Apple Kisses and Right as Rain?",
+      "answers": [
+        "Other",
+        "The Turn",
+        "the minutes",
+        "Hometime"
+      ],
+      "correctAnswer": "the minutes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/the-minutes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which word did Alison Moyet consider using as the title of the minutes before her manager misheard it?",
+      "answers": [
+        "Minutes",
+        "Horizon",
+        "Letters",
+        "Vowels"
+      ],
+      "correctAnswer": "Vowels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album history",
+        "Source: https://www.alisonmoyetmusic.com/the-minutes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which label issued both the minutes and Other?",
+      "answers": [
+        "Cooking Vinyl",
+        "Columbia",
+        "W14 Music",
+        "Sanctuary"
+      ],
+      "correctAnswer": "Cooking Vinyl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Labels",
+        "Source: https://www.alisonmoyetmusic.com/the-minutes/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Other?",
+      "answers": [
+        "Lover, Go",
+        "I Germinate",
+        "The English U",
+        "Beautiful Gun"
+      ],
+      "correctAnswer": "I Germinate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/other-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes Other?",
+      "answers": [
+        "Happy Giddy",
+        "April 10th",
+        "Alive",
+        "The Rarest Birds"
+      ],
+      "correctAnswer": "Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/other-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which spoken-word piece appears on Other?",
+      "answers": [
+        "Beautiful Gun",
+        "Happy Giddy",
+        "Lover, Go",
+        "April 10th"
+      ],
+      "correctAnswer": "April 10th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/other-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which London venue hosted the exclusive fan listening party for Other?",
+      "answers": [
+        "The Hospital Club",
+        "The Roundhouse",
+        "The Jazz Cafe",
+        "The Borderline"
+      ],
+      "correctAnswer": "The Hospital Club",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Career",
+        "Source: https://www.alisonmoyetmusic.com/other-2/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of The Essential?",
+      "answers": [
+        "8",
+        "16",
+        "12",
+        "21"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/Alison-Moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Albums Chart peak of The Best Of in 2009?",
+      "answers": [
+        "5",
+        "10",
+        "17",
+        "24"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/Alison-Moyet/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two acts joined Alison Moyet on the announced 2026 North American Generations Tour?",
+      "answers": [
+        "OMD and Erasure",
+        "Pet Shop Boys and New Order",
+        "ABC and Heaven 17",
+        "The Human League and Soft Cell"
+      ],
+      "correctAnswer": "The Human League and Soft Cell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Tours",
+        "Source: https://www.alisonmoyetmusic.com/live-dates/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which three musicians were listed as Alison Moyet's band for her 2026 headline tour?",
+      "answers": [
+        "Sean McGhee, Brendan Cox and Paul Jones",
+        "Guy Sigsworth, Pete Glenister and Anne Dudley",
+        "Vince Clarke, Dave Gahan and Martin Gore",
+        "David Ballard, Steve Jolley and Tony Swain"
+      ],
+      "correctAnswer": "Sean McGhee, Brendan Cox and Paul Jones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Personnel",
+        "Source: https://www.alisonmoyetmusic.com/live-dates/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "How many dates were announced for the 2026 Songs of Yazoo, the minutes & Other headline tour?",
+      "answers": [
+        "18",
+        "34",
+        "24",
+        "42"
+      ],
+      "correctAnswer": "34",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Tours",
+        "Source: https://www.alisonmoyetmusic.com/live-dates/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2123,6 +2775,22 @@
         "https://www.lieder.net/lieder/get_text.html?SettingId=17449&TextId=15622"
       ],
       "scope": "Selected questions verified against official reissue announcements and Voice credits; no final external duplicates or IDs yet."
+    },
+    "albumTrackPass": {
+      "date": "2026-11-30",
+      "added": 31,
+      "sources": [
+        "https://www.alisonmoyetmusic.com/alf/",
+        "https://www.alisonmoyetmusic.com/raindancing-2/",
+        "https://www.alisonmoyetmusic.com/hoodoo-2/",
+        "https://www.alisonmoyetmusic.com/essex/",
+        "https://www.alisonmoyetmusic.com/the-minutes/",
+        "https://www.alisonmoyetmusic.com/other-2/",
+        "https://www.officialcharts.com/artist/12673/Alison-Moyet/",
+        "https://www.alisonmoyetmusic.com/live-dates/",
+        "https://www.alisonmoyetmusic.com/ask-alison-2007/"
+      ],
+      "note": "Direct artist discography tracklists and chart archive used; all ten album UK peaks cross-checked. No final bank-wide duplicate check yet."
     }
   },
   "outstanding": [
