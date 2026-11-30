@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 129 written drafts, no IDs, no live connection",
+  "status": "HELD — 144 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -2738,6 +2738,322 @@
         "Source: https://en.wikipedia.org/wiki/Brit_Awards_1998"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Dutch music award did All Saints win in the international newcomer category in 1999?",
+      "answers": [
+        "Edison Award",
+        "TMF Award",
+        "Golden Harp",
+        "Gouden Notekraker"
+      ],
+      "correctAnswer": "Edison Award",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://www.edisons.nl/pop/edities/1999/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which Natalie Imbruglia recording won Best Song at the 1998 MTV Europe Music Awards, ahead of Never Ever?",
+      "answers": [
+        "Big Mistake",
+        "Wishing I Was There",
+        "Smoke",
+        "Torn"
+      ],
+      "correctAnswer": "Torn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which girl group won Best Group at the 1998 MTV Europe Music Awards, ahead of All Saints?",
+      "answers": [
+        "B*Witched",
+        "Eternal",
+        "Spice Girls",
+        "Destiny's Child"
+      ],
+      "correctAnswer": "Spice Girls",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which original All Saints song appeared alongside the Nice Hat remix on the UK Never Ever CD single?",
+      "answers": [
+        "Heaven",
+        "I Remember",
+        "Get Down",
+        "Inside"
+      ],
+      "correctAnswer": "I Remember",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "B-sides",
+        "Source: https://eil.com/shop/artistlist.asp?artistname=all-saints&page=2&sort=6&view=list"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who co-wrote and produced One Strike with songwriting credit shared by Shaznay Lewis?",
+      "answers": [
+        "Pete Hutchings",
+        "William Orbit",
+        "Rick Nowels",
+        "Nellee Hooper"
+      ],
+      "correctAnswer": "Pete Hutchings",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer worked with K-Gee on Summer Rain and also produced Puppet on a String?",
+      "answers": [
+        "Greg Kurstin",
+        "Karl Jenkins",
+        "Cameron McVey",
+        "Fred Ball"
+      ],
+      "correctAnswer": "Fred Ball",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which other All Saints member has a songwriting credit on Who Hurt Who, rather than Shaznay Lewis?",
+      "answers": [
+        "Nicole Appleton",
+        "Simone Rainford",
+        "Melanie Blatt",
+        "Natalie Appleton"
+      ],
+      "correctAnswer": "Melanie Blatt",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which production trio is credited alongside James Draper on Fear from Red Flag?",
+      "answers": [
+        "The Matrix",
+        "The Invisible Men",
+        "The Neptunes",
+        "Stock Aitken Waterman"
+      ],
+      "correctAnswer": "The Invisible Men",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which instrument does Tim Hutton play on Pieces from Red Flag?",
+      "answers": [
+        "Horn",
+        "Drums",
+        "Bass guitar",
+        "Cello"
+      ],
+      "correctAnswer": "Horn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Instruments",
+        "Source: https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Who was the executive producer of Red Flag according to the group's Hot Press interview?",
+      "answers": [
+        "William Orbit",
+        "Rick Nowels",
+        "Magnus Fiennes",
+        "Karl Gordon"
+      ],
+      "correctAnswer": "Karl Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.hotpress.com/music/saints-alive-an-interview-with-all-saints-17219849"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which songwriting partnership shares a credit on Don't Look Over Your Shoulder from Testament?",
+      "answers": [
+        "Mick Jagger and Keith Richards",
+        "Neil Tennant and Chris Lowe",
+        "Elton John and Bernie Taupin",
+        "Benny Andersson and Björn Ulvaeus"
+      ],
+      "correctAnswer": "Elton John and Bernie Taupin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which poet shares a writing credit on Who Do You Love? from Testament?",
+      "answers": [
+        "Rupi Kaur",
+        "Lang Leav",
+        "Carol Ann Duffy",
+        "Wendy Cope"
+      ],
+      "correctAnswer": "Lang Leav",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Apart from After All, which Testament track was co-written and produced by William Orbit?",
+      "answers": [
+        "Testament in Motion",
+        "Three Four",
+        "Glorious",
+        "Fumes"
+      ],
+      "correctAnswer": "Testament in Motion",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
+        "Source: https://www.classicpopmag.com/features/all-saints-testament-interview/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which guitarist and songwriter shares a writing credit on Three Four from Testament?",
+      "answers": [
+        "John Benson",
+        "Stuart Zender",
+        "Cameron McVey",
+        "Ben Cullum"
+      ],
+      "correctAnswer": "Ben Cullum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which producer co-wrote and co-produced No Issues and also produced I Would on Testament?",
+      "answers": [
+        "Johnny Douglas",
+        "Greg Kurstin",
+        "George Moore",
+        "Fred Ball"
+      ],
+      "correctAnswer": "George Moore",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2913,6 +3229,20 @@
         "https://en.wikipedia.org/wiki/Brit_Awards_2001"
       ],
       "notes": "Official Charts retrospective opened and checked. Guardian interview and AllMusic confirm original trio. NME contemporary nominee reports indexed but direct opening returned 403. Capital confirms 2001 single shortlist and winner. 1998 breakthrough and 2001 group nominees/winners secondary award tables corroborated by indexed trade reports; original award archives still pending. No bank-wide checks or IDs yet."
+    },
+    "laterCreditsPass": {
+      "date": "2026-11-30",
+      "added": 15,
+      "sources": [
+        "https://www.qobuz.com/us-en/album/red-flag-all-saints/0060254781607",
+        "https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
+        "https://www.hotpress.com/music/saints-alive-an-interview-with-all-saints-17219849",
+        "https://www.edisons.nl/pop/edities/1999/",
+        "https://en.wikipedia.org/wiki/1998_MTV_Europe_Music_Awards",
+        "https://eil.com/shop/artistlist.asp?artistname=all-saints&page=2&sort=6&view=list",
+        "https://www.classicpopmag.com/features/all-saints-testament-interview/"
+      ],
+      "notes": "Edison awarding body's original 1999 winners archive confirms international newcomer win. Label-supplied Qobuz full track credits directly inspected for Red Flag and Testament; interview corroborates executive producer. Original single listing supports I Remember B-side. MTV 1998 nominee tables supported by contemporary indexed reports; primary nominee announcement still to locate. Other award leads include Classic Pop 2018 reader awards issue 49 (publisher announcement confirms issue but not shortlist), Popjustice, NRJ, NME and Record of the Year. No external duplicate/ID checks yet."
     }
   },
   "outstanding": [
