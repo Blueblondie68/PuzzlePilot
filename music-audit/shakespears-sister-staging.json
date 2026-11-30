@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — 119 numbered and 12 supplementary written questions; not live",
+  "status": "HELD — 119 numbered and 18 supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 21,
@@ -3101,6 +3101,145 @@
         "Source: https://music.apple.com/us/album/singles-party-1988-2019/1462797129"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "In which city was the 2019 live footage included on Shakespears Sister's 2022 Hormonally Yours anniversary DVD filmed?",
+      "answers": [
+        "Brighton",
+        "Manchester",
+        "Glasgow",
+        "Bristol"
+      ],
+      "correctAnswer": "Brighton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2019",
+        "2022",
+        "Live performances",
+        "Source: https://shakespearssister.bandcamp.com/album/hormonally-yours"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What position did Stay by Shakespears Sister occupy in the UK year-end singles sales chart of 1992?",
+      "answers": [
+        "2",
+        "4",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1992__33244/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which metal band covered Shakespears Sister's Stay for the deluxe edition of Thornography?",
+      "answers": [
+        "Cradle of Filth",
+        "Paradise Lost",
+        "Dimmu Borgir",
+        "Type O Negative"
+      ],
+      "correctAnswer": "Cradle of Filth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2008",
+        "Cover versions",
+        "Source: https://www.metal-archives.com/albums/Cradle_of_Filth/Thornography/619066"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "How many CDs were included in the 2022 Hormonally Yours singles box set?",
+      "answers": [
+        "Three",
+        "Five",
+        "Seven",
+        "Nine"
+      ],
+      "correctAnswer": "Seven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2022",
+        "Reissues",
+        "Source: https://superdeluxeedition.com/news/shakespears-sister-hormonally-yours-30th-anniversary/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Shakespears Sister album received a pink vinyl reissue in 2021?",
+      "answers": [
+        "Sacred Heart",
+        "Hormonally Yours",
+        "#3",
+        "Songs from the Red Room"
+      ],
+      "correctAnswer": "Sacred Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2021",
+        "Reissues",
+        "Source: https://superdeluxeedition.com/news/shakespears-sister-sacred-heart-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "What shared personal circumstance inspired the title of Shakespears Sister's album Hormonally Yours?",
+      "answers": [
+        "Both members were pregnant",
+        "Both members had moved to France",
+        "Both members were studying psychology",
+        "Both members had recently married"
+      ],
+      "correctAnswer": "Both members were pregnant",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "1992",
+        "Album history",
+        "Source: https://www.allmusic.com/album/release/hormonally-yours-mr0001066406"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3177,7 +3316,7 @@
   "checks": {
     "pack": "794 absent from all three branches",
     "index": "six unique legacy IDs across 21, 86, 92, 159",
-    "internal": "119 unique IDs and normalized prompts, four distinct answers, correct answer and artist tag",
+    "internal": "137 distinct normalized stems, four distinct choices and correct answer; 18 supplementary entries without IDs.",
     "bankWide": "Checked all 119 normalized prompt hashes and reserved IDs against local index of 81,965 archived questions; zero matches. Directly compared 1,487 newer and held questions, zero exact wording or ID matches. Six original Shakespears Sister entries retained; inverse founder question omitted because Bananarama pack tests same fact. Recheck current head before connection.",
     "research": "Reviewed London Records, Official Charts, album credits, 45cat, 1993 award categories, 2019 EP and 2026 label reissue. Corrected initial chart peak and Ivor award wording. Some later release variations and tour dates remain unverified. Further review of 45cat UK releases, London Records' Bandcamp and official store, Official Charts' reunion-tour announcement, 2020 Music Week finalist listing and available recording credits; added 16 sourced questions. Obscure variants and minor credits not exhaustively established.",
     "followUp": {
@@ -3195,6 +3334,11 @@
       "date": "2026-11-29",
       "added": 4,
       "verification": "Opened official label Bandcamp Singles Party 32-track listing and Qobuz Cosmic Dancer track listing; contemporary Pennyblackmusic review identifies Patti Smith and Marc Bolan cover recordings. London Records biography reconfirmed 1993 songwriting award and post-split album releases. Executed all 804 archived pack modules in Node, 81,965 records, zero failed modules; four new normalized stems returned zero exact matches. Reviewed eight archive title/artist keyword hits; no repeated tested facts among additions. All 131 staged stems distinct, four unique options and correct answer. Final cross-branch semantic check and full original award-organiser records still outstanding."
+    },
+    "historyAndReissues": {
+      "date": "2026-11-30",
+      "added": 6,
+      "verification": "Official Charts year-end sales list, London Records Bandcamp DVD listing and contemporary review, Metal Archives deluxe Thornography listing, SuperDeluxeEdition anniversary coverage and AllMusic album review support the six additions. Executed all 804 archived quiz pack modules using Node, yielding 81,965 records with no failures; exact normalized comparison of the six final stems returned zero matches; reviewed five archive records matching Shakespears Sister, Hormonally Yours or Thornography. Brighton concert city is already covered in the context of the tour finale; new question tests the source of the anniversary DVD footage. Internal structural validation of all 137 passed. Current master/held cross-branch comparison and full original award/source verification outstanding."
     }
   },
   "outstanding": [
