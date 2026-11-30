@@ -1,6 +1,6 @@
 {
   "artist": "All Time Low",
-  "proposedPack": null,
+  "proposedPack": 816,
   "status": "HELD — 124 written drafts; no IDs or live connection",
   "originalPacks": [
     109
@@ -1630,7 +1630,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
+        "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
       "dailyEligible": true
     },
@@ -1651,7 +1652,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Awards",
-        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
+        "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
       "dailyEligible": true
     },
@@ -1672,7 +1674,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Fanbase",
-        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/"
+        "Source: https://www.theprp.com/2015/07/22/news/black-veil-brides-issues-more-win-at-2015-alt-press-music-awards/",
+        "Source: https://shop.altpress.com/blogs/news/here_are_the_winners_of_the_2015_apmas"
       ],
       "dailyEligible": true
     },
@@ -2519,7 +2522,7 @@
     {
       "category": "Music",
       "topic": "All Time Low",
-      "question": "Which album did All Time Low announce a 20th anniversary concert series for in September 2026?",
+      "question": "Which album did All Time Low announce a special 20th anniversary concert for in September 2026?",
       "answers": [
         "The Party Scene",
         "So Wrong, It's Right",
@@ -2540,7 +2543,7 @@
     {
       "category": "Music",
       "topic": "All Time Low",
-      "question": "Which New York venue was announced in September 2026 for the band's 2027 anniversary concerts?",
+      "question": "Which New York venue was announced in September 2026 for All Time Low's February 2027 anniversary concert?",
       "answers": [
         "Radio City Music Hall",
         "Madison Square Garden",
@@ -2554,7 +2557,8 @@
         "All Time Low",
         "Artist: All Time Low",
         "Tours",
-        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/"
+        "Source: https://news.pollstar.com/2026/09/25/all-time-low-announces-20th-anniversary-so-wrong-its-right-radio-city-show/",
+        "Source: https://www.youtube.com/watch?v=iORUCwmLyPk"
       ],
       "dailyEligible": true
     },
@@ -2703,6 +2707,20 @@
         "https://www.classicrockhistory.com/complete-list-of-all-time-low-songs-from-a-to-z/",
         "https://www.officialcharts.com/artist/6201/all-time-low/"
       ]
+    },
+    "allocation": {
+      "date": "2026-11-30",
+      "pack": 816,
+      "checkedBranches": [
+        "master",
+        "music-audit-index",
+        "neon-transfer-optimisation"
+      ],
+      "status": "No quiz_pack816.js on any of the three branch trees at time of check. IDs not allocated."
+    },
+    "targetedReview": {
+      "date": "2026-11-30",
+      "notes": "Corrected two questions describing the announced 2027 anniversary concert as a series/plural. Added official Alternative Press award results to three existing questions. Official Charts, artist biography and 2026 tour sources checked. Bank ZIP not accessible in current runtime or located in Library search; full duplicate screening not yet claimed."
     }
   },
   "outstanding": [
