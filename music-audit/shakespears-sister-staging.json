@@ -1,7 +1,7 @@
 {
   "artist": "Shakespears Sister",
   "proposedPack": 794,
-  "status": "HELD — 119 numbered and eight supplementary written questions; not live",
+  "status": "HELD — 119 numbered and 12 supplementary written questions; not live",
   "originalQuestions": [
     {
       "pack": 21,
@@ -3006,6 +3006,101 @@
         "Source: https://swedishcharts.com/song/shakespears-sister/stay-2412"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which Patti Smith song did Shakespears Sister cover for Cosmic Dancer?",
+      "answers": [
+        "Because the Night",
+        "Dancing Barefoot",
+        "People Have the Power",
+        "Gloria"
+      ],
+      "correctAnswer": "Dancing Barefoot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2012",
+        "Cover versions",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=20609",
+        "Source: https://www.qobuz.com/us-en/album/cosmic-dancer-shakespears-sister/epqn4vzzijzkc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which T. Rex song gave Shakespears Sister's 2012 rarities collection its title?",
+      "answers": [
+        "Metal Guru",
+        "Children of the Revolution",
+        "Cosmic Dancer",
+        "Telegram Sam"
+      ],
+      "correctAnswer": "Cosmic Dancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2012",
+        "Cover versions",
+        "Source: https://pennyblackmusic.co.uk/Home/DetailsMobile?id=20609",
+        "Source: https://www.qobuz.com/us-en/album/cosmic-dancer-shakespears-sister/epqn4vzzijzkc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "Which American remixer is credited with the dub of Break My Heart on Shakespears Sister's Singles Party compilation?",
+      "answers": [
+        "Shep Pettibone",
+        "David Morales",
+        "Todd Terry",
+        "Junior Vasquez"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2019",
+        "Remixes",
+        "Source: https://shakespearssister.bandcamp.com/album/singles-party-1988-2019"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Shakespears Sister",
+      "question": "How many tracks appear on the deluxe digital edition of Shakespears Sister's Singles Party (1988–2019)?",
+      "answers": [
+        "17",
+        "24",
+        "32",
+        "40"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Shakespears Sister",
+        "Artist: Shakespears Sister",
+        "British music",
+        "2019",
+        "Compilations",
+        "Source: https://shakespearssister.bandcamp.com/album/singles-party-1988-2019",
+        "Source: https://music.apple.com/us/album/singles-party-1988-2019/1462797129"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictures": {
@@ -3095,6 +3190,11 @@
       "added": 3,
       "corrected": 1,
       "verification": "Official Charts album record shows 55 total weeks across two runs of 33 and 22 weeks; clarified question. Official Charts 2022 reissue peak 37 confirmed. Record Store Day official 2025 Black Sky release page confirms Underworld remix and glow-in-the-dark vinyl; Swedish chart archive confirms Stay reached number one. London Records confirms 1993 songwriting award and double platinum; independent historical nomination listing supports four Ivor nominations, but original award-organiser records not fully verified. Executed all 804 archived pack modules: 81,965 records, zero failures; exact normalized checks for three additions and revised question found no matches. Relevant archive records inspected. All 127 staged stems and options validated. Current branch-wide checks and permanent IDs remain outstanding."
+    },
+    "catalogueFollowUp": {
+      "date": "2026-11-29",
+      "added": 4,
+      "verification": "Opened official label Bandcamp Singles Party 32-track listing and Qobuz Cosmic Dancer track listing; contemporary Pennyblackmusic review identifies Patti Smith and Marc Bolan cover recordings. London Records biography reconfirmed 1993 songwriting award and post-split album releases. Executed all 804 archived pack modules in Node, 81,965 records, zero failed modules; four new normalized stems returned zero exact matches. Reviewed eight archive title/artist keyword hits; no repeated tested facts among additions. All 131 staged stems distinct, four unique options and correct answer. Final cross-branch semantic check and full original award-organiser records still outstanding."
     }
   },
   "outstanding": [
