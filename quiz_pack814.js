@@ -4478,6 +4478,72 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17193"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What certification did All Saints' debut album receive in Switzerland in 1998?",
+    "answers": [
+      "Gold",
+      "Platinum",
+      "2x Platinum",
+      "3x Platinum"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Certification",
+      "Source: https://hitparade.ch/edelmetall/1998"
+    ],
+    "dailyEligible": true,
+    "id": "music_17194"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which All Saints single received a Swiss gold certification in 1998?",
+    "answers": [
+      "Bootie Call",
+      "War of Nerves",
+      "Never Ever",
+      "I Know Where It's At"
+    ],
+    "correctAnswer": "Never Ever",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Certification",
+      "Source: https://hitparade.ch/edelmetall/1998"
+    ],
+    "dailyEligible": true,
+    "id": "music_17195"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What certification did All Saints' debut album receive in Poland on 10 November 1999?",
+    "answers": [
+      "Platinum",
+      "2x Platinum",
+      "Diamond",
+      "Gold"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Certification",
+      "Source: https://zpav.pl/pliki/dopobrania/Zlote_CD_w_kolejnosci_alfabetycznej_wykonawcow_w_podziale_na_lata.pdf#page=57"
+    ],
+    "dailyEligible": true,
+    "id": "music_17196"
   }
 ];
 const ids=new Set(),texts=new Set();
