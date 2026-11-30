@@ -1,0 +1,999 @@
+{
+  "artist": "Aly & AJ",
+  "proposedPack": null,
+  "status": "STAGING — initial written questions; unallocated IDs; no live connection",
+  "originalPacks": [],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is the surname of both members of Aly & AJ?",
+      "answers": [
+        "Mendel",
+        "Michaels",
+        "Mitchell",
+        "Michalka"
+      ],
+      "correctAnswer": "Michalka",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "How are the members of Aly & AJ related?",
+      "answers": [
+        "Sisters",
+        "Cousins",
+        "Mother and daughter",
+        "Aunt and niece"
+      ],
+      "correctAnswer": "Sisters",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is Aly's full first name in Aly & AJ?",
+      "answers": [
+        "Alana",
+        "Alyson",
+        "Alexandra",
+        "Alice"
+      ],
+      "correctAnswer": "Alyson",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What does AJ's first initial stand for in Aly & AJ?",
+      "answers": [
+        "Abigail",
+        "Andrea",
+        "Amanda",
+        "Amy"
+      ],
+      "correctAnswer": "Amanda",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is AJ Michalka's middle name?",
+      "answers": [
+        "Jane",
+        "Jean",
+        "Jade",
+        "Joy"
+      ],
+      "correctAnswer": "Joy",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Personnel",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Under what alternative name did Aly & AJ release music in 2013?",
+      "answers": [
+        "78violet",
+        "Violet Seven",
+        "Purple 78",
+        "Violet Sky"
+      ],
+      "correctAnswer": "78violet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "History",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the title of Aly & AJ's debut studio album?",
+      "answers": [
+        "Silver Deliverer",
+        "Into the Rush",
+        "Insomniatic",
+        "With Love From"
+      ],
+      "correctAnswer": "Into the Rush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://www.allmusic.com/album/mw0000211181"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "In which year did Aly & AJ release Into the Rush?",
+      "answers": [
+        "2007",
+        "2009",
+        "2005",
+        "2003"
+      ],
+      "correctAnswer": "2005",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://www.allmusic.com/album/mw0000211181"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which single from Aly & AJ's debut album shares a word with its title?",
+      "answers": [
+        "Hothouse",
+        "Take Me",
+        "Dandelions",
+        "Rush"
+      ],
+      "correctAnswer": "Rush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is the title of Aly & AJ's Christmas album?",
+      "answers": [
+        "Acoustic Hearts of Winter",
+        "A Winter's Tale",
+        "Christmas in the Sun",
+        "December Nights"
+      ],
+      "correctAnswer": "Acoustic Hearts of Winter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "In which year did Aly & AJ release Acoustic Hearts of Winter?",
+      "answers": [
+        "2010",
+        "2006",
+        "2004",
+        "2008"
+      ],
+      "correctAnswer": "2006",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which original seasonal song opens Aly & AJ's Acoustic Hearts of Winter?",
+      "answers": [
+        "Joy to the World",
+        "Silent Night",
+        "Greatest Time of Year",
+        "Winter Wonderland"
+      ],
+      "correctAnswer": "Greatest Time of Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Christmas",
+        "christmas",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which traditional carol follows Greatest Time of Year on Aly & AJ's Christmas album?",
+      "answers": [
+        "O Holy Night",
+        "Once in Royal David's City",
+        "Away in a Manger",
+        "Joy to the World"
+      ],
+      "correctAnswer": "Joy to the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Christmas",
+        "christmas",
+        "Source: https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which 2007 Aly & AJ album followed Acoustic Hearts of Winter?",
+      "answers": [
+        "Insomniatic",
+        "Silver Deliverer",
+        "Into the Rush",
+        "With Love From"
+      ],
+      "correctAnswer": "Insomniatic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://www.allmusic.com/album/r1075406"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ hit opens Insomniatic?",
+      "answers": [
+        "Dandelions",
+        "Potential Breakup Song",
+        "Rush",
+        "Take Me"
+      ],
+      "correctAnswer": "Potential Breakup Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://www.allmusic.com/album/r1075406"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the UK Official Singles Chart peak of Potential Breakup Song by Aly & AJ?",
+      "answers": [
+        "17",
+        "32",
+        "22",
+        "12"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "How many weeks did Potential Breakup Song by Aly & AJ spend in the UK Top 100 in 2007?",
+      "answers": [
+        "3",
+        "10",
+        "15",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the US Billboard Hot 100 peak of Aly & AJ's original Potential Breakup Song?",
+      "answers": [
+        "17",
+        "22",
+        "8",
+        "35"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.nylon.com/entertainment/aly-aj-interview"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which record label issued Potential Breakup Song in the UK in 2007?",
+      "answers": [
+        "Island",
+        "Hollywood",
+        "Atlantic",
+        "Columbia"
+      ],
+      "correctAnswer": "Hollywood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Labels",
+        "Source: https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ single from Insomniatic was used to promote the Disney film Minutemen?",
+      "answers": [
+        "Hothouse",
+        "Take Me",
+        "Like Whoa",
+        "Rush"
+      ],
+      "correctAnswer": "Like Whoa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Aly_%26_AJ"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which television series used Belong Here by 78violet as its theme song?",
+      "answers": [
+        "Glee",
+        "Fame",
+        "The O.C.",
+        "Hellcats"
+      ],
+      "correctAnswer": "Hellcats",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Soundtracks",
+        "Source: https://en.wikipedia.org/wiki/Aly_%26_AJ"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the title of the single released by Aly & AJ as 78violet in 2013?",
+      "answers": [
+        "Hothouse",
+        "Sanctuary",
+        "Slow Dancing",
+        "Blue Dress"
+      ],
+      "correctAnswer": "Hothouse",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the title of the fan club through which Aly & AJ issued their previously unreleased 78violet album in 2020?",
+      "answers": [
+        "Silver Circle",
+        "Sanctuary",
+        "Hothouse",
+        "The Rush Club"
+      ],
+      "correctAnswer": "Sanctuary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Rarities",
+        "Source: https://musicbrainz.org/release/2e184a2d-abe5-444a-bc00-2e108ddc63e4"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the title of Aly & AJ's 2017 comeback EP?",
+      "answers": [
+        "More Silver",
+        "Even More Silver",
+        "Ten Years",
+        "Sanctuary"
+      ],
+      "correctAnswer": "Ten Years",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://time.com/5603546/aly-aj-sanctuary-activism/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which single led Aly & AJ's Ten Years EP?",
+      "answers": [
+        "Like Whoa",
+        "Rush",
+        "Next to Nothing",
+        "Take Me"
+      ],
+      "correctAnswer": "Take Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Aly_%26_AJ"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which EP followed Ten Years in 2019?",
+      "answers": [
+        "Sanctuary",
+        "Hothouse",
+        "More Silver",
+        "Acoustic Hearts of Winter"
+      ],
+      "correctAnswer": "Sanctuary",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://www.nts.live/artists/137743-aly-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which social media platform helped revive Aly & AJ's Potential Breakup Song during the pandemic?",
+      "answers": [
+        "Myspace",
+        "TikTok",
+        "LinkedIn",
+        "Flickr"
+      ],
+      "correctAnswer": "TikTok",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "History",
+        "Source: https://www.nylon.com/entertainment/aly-aj-interview"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "In which year did Aly & AJ return to studio albums with A Touch of the Beat?",
+      "answers": [
+        "2019",
+        "2023",
+        "2021",
+        "2017"
+      ],
+      "correctAnswer": "2021",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Who produced Aly & AJ's 2021 album A Touch of the Beat?",
+      "answers": [
+        "Max Martin",
+        "Jack Antonoff",
+        "Rick Rubin",
+        "Yves Rothman"
+      ],
+      "correctAnswer": "Yves Rothman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Production",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "How many years elapsed between Aly & AJ's studio albums Insomniatic and A Touch of the Beat?",
+      "answers": [
+        "14",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "History",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ album title: A Touch of the Beat Gets You Up on Your Feet Gets You Out and Then into the ...",
+      "answers": [
+        "Street",
+        "Sun",
+        "Night",
+        "Sea"
+      ],
+      "correctAnswer": "Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which studio album did Aly & AJ release in 2023?",
+      "answers": [
+        "Insomniatic",
+        "Into the Rush",
+        "With Love From",
+        "Silver Deliverer"
+      ],
+      "correctAnswer": "With Love From",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which song opens Aly & AJ's With Love From album?",
+      "answers": [
+        "After Hours",
+        "Blue Dress",
+        "Talking in My Sleep",
+        "Open to Something and That Something Is You"
+      ],
+      "correctAnswer": "Open to Something and That Something Is You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title from With Love From: Blue ...",
+      "answers": [
+        "Dress",
+        "Moon",
+        "Sky",
+        "Eyes"
+      ],
+      "correctAnswer": "Dress",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ album contains the track Sunchoke?",
+      "answers": [
+        "Acoustic Hearts of Winter",
+        "With Love From",
+        "Into the Rush",
+        "Insomniatic"
+      ],
+      "correctAnswer": "With Love From",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ song title: 6 Months of Staring Into the ...",
+      "answers": [
+        "Dark",
+        "Sea",
+        "Sun",
+        "Sky"
+      ],
+      "correctAnswer": "Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Album tracks",
+        "Source: https://shop.alyandaj.com/products/with-love-from-cd-aaj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What is the title of the Aly & AJ album released in May 2025?",
+      "answers": [
+        "With Love From",
+        "Ten Years",
+        "Sanctuary",
+        "Silver Deliverer"
+      ],
+      "correctAnswer": "Silver Deliverer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Albums",
+        "Source: https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which song was the lead single from Aly & AJ's Silver Deliverer?",
+      "answers": [
+        "What It Feels Like",
+        "Dandelions",
+        "Next to Nothing",
+        "If You Get Lonely"
+      ],
+      "correctAnswer": "What It Feels Like",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Complete the Aly & AJ 2025 single title: If You Get ...",
+      "answers": [
+        "Lucky",
+        "Lonely",
+        "Lost",
+        "Tired"
+      ],
+      "correctAnswer": "Lonely",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which flower gives its name to an Aly & AJ single from Silver Deliverer?",
+      "answers": [
+        "Tulips",
+        "Roses",
+        "Dandelions",
+        "Daisies"
+      ],
+      "correctAnswer": "Dandelions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Singles",
+        "Source: https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which earlier Aly & AJ song did the duo describe as a spiritual predecessor to Next to Nothing?",
+      "answers": [
+        "Take Me",
+        "Hothouse",
+        "Rush",
+        "Don't Need Nothing"
+      ],
+      "correctAnswer": "Don't Need Nothing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Videos",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ debut album was celebrated with a 20th-anniversary live release in 2025?",
+      "answers": [
+        "Into the Rush",
+        "Insomniatic",
+        "Acoustic Hearts of Winter",
+        "With Love From"
+      ],
+      "correctAnswer": "Into the Rush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Live albums",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What was the title of Aly & AJ's September 2025 EP of additional Silver Deliverer recordings?",
+      "answers": [
+        "Silver Moon",
+        "More Silver",
+        "More Gold",
+        "Silver Lining"
+      ],
+      "correctAnswer": "More Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "EPs",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "What name did Aly & AJ give their 2026 tour announced in December 2025?",
+      "answers": [
+        "Ten Years",
+        "Winter Hearts",
+        "Places To Run",
+        "Into the Rush"
+      ],
+      "correctAnswer": "Places To Run",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Tours",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which band collaborated with Aly & AJ on a reworking of Clueless in April 2026?",
+      "answers": [
+        "HAIM",
+        "MUNA",
+        "The Aces",
+        "Beach Bunny"
+      ],
+      "correctAnswer": "Beach Bunny",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Collaborations",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "In which city did Aly & AJ's official website announce a Summerfest appearance for 2025?",
+      "answers": [
+        "Milwaukee",
+        "Seattle",
+        "Boston",
+        "Denver"
+      ],
+      "correctAnswer": "Milwaukee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Concerts",
+        "Source: https://alyandaj.com/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "bio": "https://www.nts.live/artists/137743-aly-aj",
+      "disc": "https://en.wikipedia.org/wiki/Aly_%26_AJ_discography",
+      "history": "https://en.wikipedia.org/wiki/Aly_%26_AJ",
+      "uk": "https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/",
+      "winter": "https://www.allmusic.com/album/acoustic-hearts-of-winter-mw0000427115",
+      "rush": "https://www.allmusic.com/album/mw0000211181",
+      "ins": "https://www.allmusic.com/album/r1075406",
+      "touch": "https://alyandajmusic.bandcamp.com/album/a-touch-of-the-beat-gets-you-up-on-your-feet-gets-you-out-and-then-into-the-sun",
+      "love": "https://shop.alyandaj.com/products/with-love-from-cd-aaj",
+      "silver": "https://aegworldwide.com/press-center/press-releases/aly-aj-release-transcendent-new-album-silver-deliverer",
+      "site": "https://alyandaj.com/",
+      "rare": "https://musicbrainz.org/release/2e184a2d-abe5-444a-bc00-2e108ddc63e4",
+      "revival": "https://www.nylon.com/entertainment/aly-aj-interview",
+      "ep": "https://time.com/5603546/aly-aj-sanctuary-activism/"
+    },
+    "internal": "Unique normalised prompts, four distinct options, correct answer present. ZIP artist alias search reported zero matches; exact bank-wide and held-pack comparisons pending."
+  },
+  "outstanding": [
+    "Full catalogue and international chart research; awards and certifications; film and television tie-ins; rarities and personnel; missing titles and public-domain lyric verification; pictures; bank-wide duplicate and ID allocation; no live connection."
+  ]
+}
