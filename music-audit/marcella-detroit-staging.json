@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 146 written candidates (eight specified holds resolved), two public-domain lyric questions and one licensed picture candidate; not connected",
+  "status": "HELD — 152 written candidates including two public-domain lyrics, one licensed photo candidate; no live integration",
   "questions": [
     {
       "category": "Music",
@@ -3398,16 +3398,156 @@
         "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which digital-only collection of previously unreleased and live-performed material preceded Marcella Detroit's Gold?",
+      "answers": [
+        "Detroit Gold",
+        "Back to Detroit",
+        "Made in Detroit",
+        "The Detroit Sessions"
+      ],
+      "correctAnswer": "Made in Detroit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Compilations",
+        "Source: https://retropopmagazine.com/marcella-detroit-gold-solo-album-50-years-music/?noamp=available"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Philip Bailey single did Marcella Detroit co-write with Billie Hughes and Roxanne Seeman?",
+      "answers": [
+        "Children of the Ghetto",
+        "Walking on the Chinese Wall",
+        "Easy Lover",
+        "I Know"
+      ],
+      "correctAnswer": "Walking on the Chinese Wall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1985",
+        "Songwriting",
+        "Source: https://mn2s.com/booking-agency/talent-roster/marcella-detroit-aka-marcy-levy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Belinda Carlisle single did Marcella Detroit co-write with Richard Feldman and Carlisle?",
+      "answers": [
+        "Little Black Book",
+        "Heaven Is a Place on Earth",
+        "Circle in the Sand",
+        "Leave a Light On"
+      ],
+      "correctAnswer": "Little Black Book",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1992",
+        "Songwriting",
+        "Source: https://www.uspto.report/copyright/registration/PA0000558838"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which rock band had a UK hit with Love Made Me, co-written by Marcy Levy?",
+      "answers": [
+        "Heart",
+        "The Bangles",
+        "The Go-Go's",
+        "Vixen"
+      ],
+      "correctAnswer": "Vixen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1989",
+        "Songwriting",
+        "Source: https://mn2s.com/booking-agency/talent-roster/marcella-detroit-aka-marcy-levy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which dance act featured Marcella Detroit on Mystery to Me?",
+      "answers": [
+        "Faithless",
+        "Moloko",
+        "Loverush U.K.",
+        "Aurora"
+      ],
+      "correctAnswer": "Loverush U.K.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2007",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Robbie Williams song did Marcella Detroit record for charity in 2021?",
+      "answers": [
+        "Millennium",
+        "Angels",
+        "Feel",
+        "Rock DJ"
+      ],
+      "correctAnswer": "Angels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2021",
+        "Charity recordings",
+        "charity",
+        "Source: https://retropopmagazine.com/marcella-detroit-gold-solo-album-50-years-music/?noamp=available"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "146 distinct normalized stems; 4 distinct answers with exactly one correct choice; all 8 specifically flagged claims resolved by verification or rewrite.",
+    "internal": "152 distinct normalized stems; four distinct options with correct answer present. No permanent IDs.",
     "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.; direct independent recheck of Official Charts, BMI 2004 and 2011 award lists, AFI film catalogue, Where's Eric bio, Apple Music recording credits, retailer Jewel reissue track list, Amazon Gold track list, Feeler credits, holiday EP source and Commons JPEG/licence. Corrected Promises songwriting claim to vocal credit (official artist bio conflicts with record credits).; independently opened original label reissue listing, published personnel/track tables, specialist Clapton biography, Amazon Gold listing, festive track listing, Commons licence and BMI award records, contemporary BRIT report. Added nine catalogue/collaboration facts. Unresolved specific earlier claims flagged for verification hold.",
     "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
     "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks.",
-    "archive": "Re-executed 804 original ZIP quiz pack modules in isolated Node VM; 81,965 records, zero load failures. Search across serialized records for Marcella Detroit/Marcy Levy/Marcella Levy and both carol titles/phrases returned five group-related records only (Packs 86, 92, 159), no solo or carol matches. Snapshot only, not full current-bank semantic verification.",
-    "holdResolution": "Seven held questions confirmed directly in artist publisher, Bandcamp writer credit, session discography, physical CD catalogues and AFI soundtrack credits. Eighth rewritten as a title completion using the documented 2012 single; dedication not independently established."
+    "archive": "Independently reran all 804 pack modules from PuzzlePilot-master.zip in isolated Node VM: 81,965 questions; zero failures. Search of serialized questions for all three artist names, O Holy Night, Silent Night and relevant lyric phrases found five group-related records (Packs 86, 92, 159) and no solo or carol matches. Snapshot not current master; semantic comparison not complete.",
+    "holdResolution": "Seven held questions confirmed directly in artist publisher, Bandcamp writer credit, session discography, physical CD catalogues and AFI soundtrack credits. Eighth rewritten as a title completion using the documented 2012 single; dedication not independently established.",
+    "finalPass": "Directly consulted Official Charts artist history, Feeler and Jewel track/personnel tables, Dancing Madly Sideways track list, published discography, Where's Eric career and holiday EP, interview with Marcella, publisher/agent bio, Little Black Book copyright registration, and RETROPOP Gold report. Added missing songwriting and collaboration facts; earlier claims not all individually reverified in this pass."
   },
   "pictures": {
     "status": "CC BY 2.0 historical photo verified; candidate metadata staged only. Actual image file, asset preparation, album artwork permissions and game tests outstanding.",
@@ -3454,14 +3594,20 @@
           "Live performances",
           "Eric Clapton"
         ],
-        "licenseEvidence": "Commons file page and full JPEG opened; photographer Matt Gibbons, 15 August 1975; Flickr review verifies CC BY 2.0.",
+        "licenseEvidence": "Commons description and licensing directly checked, original JPEG opened. Matt Gibbons, 15 Aug 1975, CC BY 2.0 verified by Flickr review. URL correct; local asset and actual game test still outstanding.",
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Marcy_Levy.jpg"
       }
     ]
   },
   "outstanding": [
-    "Before integration: current-bank and all staged packs duplicate and permanent ID verification; source review of other earlier claims not individually reverified.",
-    "Prepare actual photo asset in game schema and test; album art rights and masking still pending; no live integration until Neon available."
+    "Check remaining individual claims against primary credits where available; no outstanding specific verification holds from previous pass, but written audit not certified comprehensively complete.",
+    "Current-bank and other staged packs semantic duplicate and permanent-ID validation before integration; archive scan complete.",
+    "Licensed photo asset/game schema and test, album art permissions and masking; do not connect to live bank until Neon available."
   ],
-  "verificationHold": []
+  "verificationHold": [],
+  "handover": {
+    "next": "Do not restart the artist or repeat broad research. Resolve only documented outstanding checks and picture work, then integrate when Neon available. No new artist tonight.",
+    "spreadsheet": "804 — white until comprehensive completion",
+    "liveBank": "untouched"
+  }
 }
