@@ -3588,6 +3588,16 @@
       "date": "2026-11-30",
       "added": 6,
       "verification": "Opened Classic Pop interview with both members, confirming 2018 meeting, 1988 Russian collaboration, Glastonbury headline appearance, Prince support slot, and Ivor Novello split announcement. The Russian Film title is corroborated by Townsend Music store and SuperDeluxeEdition indexed listings; direct pages returned errors. Executed all 804 archived modules with Node: 81,965 questions, zero failed modules, zero exact normalized matches for all six new stems. Inspected six archived artist/performer hits; distinct facts. Checked three related staging files for exact new stems: none. All 146 staging records passed structural validation. RSH and Smash Hits award entries remain on verification hold."
+    },
+    "awardEvidenceReview": {
+      "date": "2026-11-30",
+      "result": "Further searches for RSH Gold 1993 and Smash Hits 1989 returned predominantly copies of the same Wikipedia awards table, not independent evidence. Neither claim is released from verification hold. Official Charts artist history independently confirms eight consecutive UK number-one weeks for Stay, and AllMusic biography corroborates the BRIT video win and gold/double platinum album certifications.",
+      "sources": [
+        "https://www.officialcharts.com/artist/25568/shakespears-sister/",
+        "https://www.allmusic.com/artist/shakespears-sister-mn0000156876/biography",
+        "https://en.wikipedia.org/wiki/Shakespears_Sister"
+      ],
+      "deployment": "Both award prompts remain excluded pending independent evidence. No new questions or IDs allocated; numbered pack not changed."
     }
   },
   "outstanding": [
