@@ -1,0 +1,915 @@
+{
+  "artist": "alt-J",
+  "proposedPack": 824,
+  "status": "HELD — initial 41 written drafts including traditional missing lyric; no IDs or live connection",
+  "originalPacks": [
+    121,
+    125,
+    131
+  ],
+  "originalSongs": [
+    "Breezeblocks",
+    "Tessellate",
+    "Left Hand Free",
+    "Every Other Freckle",
+    "Hunger of the Pine",
+    "Something Good",
+    "Fitzpleasure"
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Greek letter is represented by alt-J's band logo?",
+      "answers": [
+        "Delta",
+        "Alpha",
+        "Omega",
+        "Sigma"
+      ],
+      "correctAnswer": "Delta",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "History",
+        "Source: https://www.allmusic.com/artist/alt-j-mn0002867436"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which university did the original members of alt-J attend?",
+      "answers": [
+        "University of Bristol",
+        "University of Manchester",
+        "University of York",
+        "University of Leeds"
+      ],
+      "correctAnswer": "University of Leeds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/Alt-J"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Who is alt-J's lead singer and guitarist?",
+      "answers": [
+        "Gus Unger-Hamilton",
+        "Gwil Sainsbury",
+        "Joe Newman",
+        "Thom Sonny Green"
+      ],
+      "correctAnswer": "Joe Newman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Personnel",
+        "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J member plays keyboards and sings?",
+      "answers": [
+        "Gwil Sainsbury",
+        "Gus Unger-Hamilton",
+        "Thom Sonny Green",
+        "Joe Newman"
+      ],
+      "correctAnswer": "Gus Unger-Hamilton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Personnel",
+        "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Who plays drums in alt-J?",
+      "answers": [
+        "Thom Sonny Green",
+        "Gus Unger-Hamilton",
+        "Joe Newman",
+        "Gwil Sainsbury"
+      ],
+      "correctAnswer": "Thom Sonny Green",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Personnel",
+        "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which original member left alt-J in 2014?",
+      "answers": [
+        "Joe Newman",
+        "Thom Sonny Green",
+        "Gus Unger-Hamilton",
+        "Gwil Sainsbury"
+      ],
+      "correctAnswer": "Gwil Sainsbury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Personnel",
+        "Source: https://en.wikipedia.org/wiki/Alt-J"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which record label released alt-J's debut album in the UK?",
+      "answers": [
+        "Domino",
+        "Warp",
+        "Infectious Music",
+        "Rough Trade"
+      ],
+      "correctAnswer": "Infectious Music",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Production",
+        "Source: https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album won the 2012 Mercury Prize?",
+      "answers": [
+        "The Dream",
+        "An Awesome Wave",
+        "This Is All Yours",
+        "Relaxer"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alt-j/18794/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What UK Albums Chart peak did An Awesome Wave achieve?",
+      "answers": [
+        "13",
+        "1",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album was their first UK number one?",
+      "answers": [
+        "An Awesome Wave",
+        "Relaxer",
+        "The Dream",
+        "This Is All Yours"
+      ],
+      "correctAnswer": "This Is All Yours",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which electronic musician's album did This Is All Yours beat to UK number one in September 2014?",
+      "answers": [
+        "Four Tet",
+        "Bonobo",
+        "Aphex Twin",
+        "Jon Hopkins"
+      ],
+      "correctAnswer": "Aphex Twin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.nme.com/news/music/alt-j-23-1246124"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the UK Albums Chart peak of Relaxer?",
+      "answers": [
+        "13",
+        "6",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7455/alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What UK Albums Chart peak did The Dream achieve?",
+      "answers": [
+        "3",
+        "1",
+        "6",
+        "13"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7455/alt-j/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "In which Grammy category was This Is All Yours nominated?",
+      "answers": [
+        "Best Rock Album",
+        "Best Pop Vocal Album",
+        "Best Dance/Electronic Album",
+        "Best Alternative Music Album"
+      ],
+      "correctAnswer": "Best Alternative Music Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.grammy.com/artists/alt-j/18794/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which of these BRIT Award categories featured alt-J among its 2013 nominees?",
+      "answers": [
+        "British Single",
+        "British Male Solo Artist",
+        "British Breakthrough Act",
+        "International Group"
+      ],
+      "correctAnswer": "British Breakthrough Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J song shares a triangular seven-inch single with Fitzpleasure?",
+      "answers": [
+        "Dissolve Me",
+        "Matilda",
+        "Taro",
+        "Bloodflood"
+      ],
+      "correctAnswer": "Matilda",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Singles",
+        "Source: https://www.banquetrecords.com/alt-j/an-awesome-wave/altjwave"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Complete the title of the hidden track on An Awesome Wave: Hand _____.",
+      "answers": [
+        "Made",
+        "Held",
+        "Drawn",
+        "Written"
+      ],
+      "correctAnswer": "Made",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Missing words: titles",
+        "Source: https://www.banquetrecords.com/alt-j/an-awesome-wave/altjwave"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album features Matilda and Bloodflood?",
+      "answers": [
+        "This Is All Yours",
+        "Relaxer",
+        "The Dream",
+        "An Awesome Wave"
+      ],
+      "correctAnswer": "An Awesome Wave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://store.warnermusic.com/products/an-awesome-wave-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which song is the final listed track on the standard An Awesome Wave CD?",
+      "answers": [
+        "Bloodflood",
+        "Ms",
+        "Taro",
+        "Matilda"
+      ],
+      "correctAnswer": "Taro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://store.warnermusic.com/products/an-awesome-wave-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album includes the bonus recording Lovely Day?",
+      "answers": [
+        "An Awesome Wave",
+        "This Is All Yours",
+        "Relaxer",
+        "The Dream"
+      ],
+      "correctAnswer": "This Is All Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Album editions",
+        "Source: https://open.spotify.com/album/5GijmnuzQJgJOiL5BpL9Tu"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which 2017 alt-J album contains 3WW and In Cold Blood?",
+      "answers": [
+        "Relaxer",
+        "The Dream",
+        "An Awesome Wave",
+        "This Is All Yours"
+      ],
+      "correctAnswer": "Relaxer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/relaxer-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which writer's book inspired the title In Cold Blood?",
+      "answers": [
+        "John Steinbeck",
+        "Ernest Hemingway",
+        "Jack Kerouac",
+        "Truman Capote"
+      ],
+      "correctAnswer": "Truman Capote",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Literature",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "At which London studio did alt-J record brass for In Cold Blood?",
+      "answers": [
+        "Olympic Studios",
+        "Sarm West Studios",
+        "Abbey Road Studios",
+        "Trident Studios"
+      ],
+      "correctAnswer": "Abbey Road Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Production",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which traditional folk song did alt-J reinterpret on Relaxer?",
+      "answers": [
+        "Danny Boy",
+        "House of the Rising Sun",
+        "Scarborough Fair",
+        "Greensleeves"
+      ],
+      "correctAnswer": "House of the Rising Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Covers",
+        "Source: https://www.wbur.org/npr/530746851/alt-j-talk-chasing-excitement-and-magic-on-a-confident-new-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J track on Relaxer refers to Lee Miller and Anne Boleyn?",
+      "answers": [
+        "Deadcrush",
+        "Adeline",
+        "Pleader",
+        "Last Year"
+      ],
+      "correctAnswer": "Deadcrush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Songwriting",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Australian animal features in the story behind Adeline?",
+      "answers": [
+        "Koala",
+        "Wombat",
+        "Kangaroo",
+        "Tasmanian devil"
+      ],
+      "correctAnswer": "Tasmanian devil",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "animals",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which Irish song is referenced in Adeline?",
+      "answers": [
+        "Molly Malone",
+        "Danny Boy",
+        "The Auld Triangle",
+        "The Wild Rover"
+      ],
+      "correctAnswer": "The Auld Triangle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Songwriting",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which singer contributed guest vocals to Last Year and Warm Foothills?",
+      "answers": [
+        "Florence Welch",
+        "Marika Hackman",
+        "Ellie Goulding",
+        "Laura Marling"
+      ],
+      "correctAnswer": "Marika Hackman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Collaborations",
+        "Source: https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which song closes Relaxer?",
+      "answers": [
+        "Pleader",
+        "Last Year",
+        "3WW",
+        "Deadcrush"
+      ],
+      "correctAnswer": "Pleader",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/relaxer-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the title of alt-J's 2018 Relaxer remix album?",
+      "answers": [
+        "Reworked",
+        "Remixed",
+        "Replayed",
+        "Reduxer"
+      ],
+      "correctAnswer": "Reduxer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Remixes",
+        "Source: https://www.allmusic.com/artist/alt-j-mn0002867436"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What was the name of alt-J's 2016 live album recorded in Colorado?",
+      "answers": [
+        "Live at Wembley",
+        "Live at Leeds",
+        "Live at Red Rocks",
+        "Live at Glastonbury"
+      ],
+      "correctAnswer": "Live at Red Rocks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Live releases",
+        "Source: https://musicbrainz.org/artist/fc7bbf00-fbaa-4736-986b-b3ac0266ca9b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which alt-J album features U&ME and Hard Drive Gold?",
+      "answers": [
+        "An Awesome Wave",
+        "The Dream",
+        "Relaxer",
+        "This Is All Yours"
+      ],
+      "correctAnswer": "The Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/the-dream-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which track opens The Dream?",
+      "answers": [
+        "Bane",
+        "U&ME",
+        "The Actor",
+        "Get Better"
+      ],
+      "correctAnswer": "Bane",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/the-dream-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which two US cities have tracks named after them on The Dream?",
+      "answers": [
+        "Boston and Detroit",
+        "New York and Miami",
+        "Seattle and Portland",
+        "Chicago and Philadelphia"
+      ],
+      "correctAnswer": "Chicago and Philadelphia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/the-dream-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Complete the alt-J song title Hard Drive _____.",
+      "answers": [
+        "Platinum",
+        "Bronze",
+        "Gold",
+        "Silver"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Missing words: titles",
+        "Source: https://altjband.com/products/the-dream-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which track closes The Dream?",
+      "answers": [
+        "Walk a Mile",
+        "Powders",
+        "Delta",
+        "Losing My Mind"
+      ],
+      "correctAnswer": "Powders",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Albums",
+        "Source: https://altjband.com/products/the-dream-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Under which alias did Joe Newman release his first solo album in 2026?",
+      "answers": [
+        "JJerome87",
+        "JJNewman",
+        "Joe Delta",
+        "Newman87"
+      ],
+      "correctAnswer": "JJerome87",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Solo projects",
+        "Source: https://www.nme.com/news/music/alt-j-announce-first-uk-tour-in-five-years-london-o2-date-buy-tickets-3975854"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What is the title of Joe Newman's 2026 solo debut?",
+      "answers": [
+        "The Dream",
+        "The Valley",
+        "The Mountain",
+        "The Canyon"
+      ],
+      "correctAnswer": "The Canyon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Solo projects",
+        "Source: https://www.nme.com/news/music/alt-j-announce-first-uk-tour-in-five-years-london-o2-date-buy-tickets-3975854"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "What is the name of alt-J's 2027 tour announced in November 2026?",
+      "answers": [
+        "Reduxer",
+        "An Awesome Wave",
+        "Then Again",
+        "The Dream"
+      ],
+      "correctAnswer": "Then Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Tours",
+        "Source: https://www.axs.com/uk/artists/592/alt-j-tickets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Which London arena is alt-J scheduled to play in July 2027?",
+      "answers": [
+        "Alexandra Palace",
+        "The O2",
+        "Wembley Arena",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "The O2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Tours",
+        "Source: https://www.axs.com/uk/artists/592/alt-j-tickets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alt-J",
+      "question": "Complete this traditional public-domain line from House of the Rising Sun, a folk song recorded by alt-J: 'There is a house in New _____'.",
+      "answers": [
+        "Orleans",
+        "York",
+        "Jersey",
+        "Hampshire"
+      ],
+      "correctAnswer": "Orleans",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alt-J",
+        "Artist: alt-J",
+        "Missing words: lyrics",
+        "Source: https://en.wikipedia.org/wiki/The_House_of_the_Rising_Sun",
+        "Public domain",
+        "Source: https://www.wbur.org/npr/530746851/alt-j-talk-chasing-excitement-and-magic-on-a-confident-new-album",
+        "Source: https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Kronos-Quartet-April18-program.pdf#page=5"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "date": "2026-11-30",
+    "sources": {
+      "bio": "https://www.allmusic.com/artist/alt-j-mn0002867436",
+      "chart": "https://www.officialcharts.com/artist/7455/alt-j/",
+      "oc": "https://www.officialcharts.com/chart-news/alt-j-score-first-number-1-album-with-this-is-all-yours__5957/",
+      "gram": "https://www.grammy.com/artists/alt-j/18794/",
+      "brit": "https://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced/",
+      "first": "https://store.warnermusic.com/products/an-awesome-wave-cd",
+      "hidden": "https://www.banquetrecords.com/alt-j/an-awesome-wave/altjwave",
+      "second": "https://open.spotify.com/album/5GijmnuzQJgJOiL5BpL9Tu",
+      "relax": "https://altjband.com/products/relaxer-vinyl",
+      "dream": "https://altjband.com/products/the-dream-cd",
+      "interview": "https://www.wgbh.org/news/2017-06-02/alt-js-relaxer-track-by-track",
+      "folk": "https://www.wbur.org/npr/530746851/alt-j-talk-chasing-excitement-and-magic-on-a-confident-new-album",
+      "trad": "https://en.wikipedia.org/wiki/The_House_of_the_Rising_Sun",
+      "tour": "https://www.nme.com/news/music/alt-j-announce-first-uk-tour-in-five-years-london-o2-date-buy-tickets-3975854",
+      "axs": "https://www.axs.com/uk/artists/592/alt-j-tickets",
+      "mb": "https://musicbrainz.org/artist/fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+      "name": "https://en.wikipedia.org/wiki/Alt-J",
+      "nme": "https://www.nme.com/news/music/alt-j-23-1246124"
+    },
+    "internal": "41 unique normalised prompts and four distinct answers. Existing performer prompts retained. Pack 824 absent in three branch trees; bank-wide checks pending.",
+    "lyrics": "Traditional phrase appears in 1925 published version and in 2017 NPR performance excerpt. Only traditional words used, no newly written alt-J verse. Confirm no existing equivalent in bank before inclusion.",
+    "scope": "Core albums, official UK chart peaks, major awards, 2027 announced tour (not completed), track lists and artist interviews. Formation year omitted for now because sources disagree."
+  },
+  "outstanding": [
+    "Expand second album tracks, B-sides, collaborations, samples, international charts, significant awards, 2026 releases and production details.",
+    "Check lyric semantic overlap, full bank-wide wording and IDs, licensed pictures and masked covers; no live connection until Neon permits."
+  ]
+}
