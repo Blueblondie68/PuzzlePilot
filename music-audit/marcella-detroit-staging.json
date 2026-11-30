@@ -6,7 +6,7 @@
     "Marcy Levy Band"
   ],
   "proposedPack": 804,
-  "status": "HELD — 117 written questions, two public-domain lyrics, one licensed photo candidate; not connected",
+  "status": "HELD — 133 written questions, two public-domain lyric items, one licensed photo candidate; not connected",
   "questions": [
     {
       "category": "Music",
@@ -1434,7 +1434,8 @@
         "1995",
         "Awards",
         "Source: https://musicforstowaways.wordpress.com/tag/nellee-hooper/",
-        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-01-21.pdf"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-01-21.pdf",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-02-18.pdf"
       ],
       "dailyEligible": true
     },
@@ -2082,7 +2083,8 @@
         "Marcy Levy",
         "1994",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=29151"
       ],
       "dailyEligible": true
     },
@@ -2105,7 +2107,8 @@
         "Marcy Levy",
         "1994",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
+        "Source: https://en.wikipedia.org/wiki/I'm_No_Angel_(Marcella_Detroit_song)"
       ],
       "dailyEligible": true
     },
@@ -2128,7 +2131,8 @@
         "Marcy Levy",
         "1994",
         "B-sides",
-        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html"
+        "Source: https://www.mattscdsingles.com/acatalog/marcelladetroitcds.html",
+        "Source: https://en.wikipedia.org/wiki/I'm_No_Angel_(Marcella_Detroit_song)"
       ],
       "dailyEligible": true
     },
@@ -2521,7 +2525,8 @@
         "Marcy Levy",
         "2006",
         "Band members",
-        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
       ],
       "dailyEligible": true
     },
@@ -2544,7 +2549,8 @@
         "Marcy Levy",
         "2006",
         "Band members",
-        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
       ],
       "dailyEligible": true
     },
@@ -2567,7 +2573,8 @@
         "Marcy Levy",
         "2006",
         "Band members",
-        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
       ],
       "dailyEligible": true
     },
@@ -2590,7 +2597,8 @@
         "Marcy Levy",
         "2006",
         "Band members",
-        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
       ],
       "dailyEligible": true
     },
@@ -2613,7 +2621,8 @@
         "Marcy Levy",
         "2006",
         "Labels",
-        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down"
+        "Source: https://en.wikipedia.org/wiki/The_Upside_of_Being_Down",
+        "Source: https://guitargirlmag.com/interviews/interview-with-marcella-detroit-four-decades-of-music-and-still-going-strong/"
       ],
       "dailyEligible": true
     },
@@ -2712,12 +2721,379 @@
         "Source: https://en.wikipedia.org/wiki/For_the_Holidays"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton studio album released in 1978 features Marcy Levy as a vocalist?",
+      "answers": [
+        "August",
+        "Money and Cigarettes",
+        "Journeyman",
+        "Backless"
+      ],
+      "correctAnswer": "Backless",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1978",
+        "Session credits",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Eric Clapton track whose title is a synonym for commitments was co-written by Marcy Levy?",
+      "answers": [
+        "Cocaine",
+        "Let It Grow",
+        "Promises",
+        "Wonderful Tonight"
+      ],
+      "correctAnswer": "Promises",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1978",
+        "Songwriting",
+        "Source: https://wisemusiccreative.com/us/writers/marcella-detroit/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which American jazz singer recorded songs written by Marcy Levy after her first spell in Eric Clapton's band?",
+      "answers": [
+        "Tony Bennett",
+        "Al Jarreau",
+        "Bobby McFerrin",
+        "George Benson"
+      ],
+      "correctAnswer": "Al Jarreau",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "Songwriting",
+        "Source: https://whereseric.com/faq/levy-marcy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which film soundtrack features Marcy Levy's song You Knew What You Were Doing?",
+      "answers": [
+        "Mac and Me",
+        "E.T. the Extra-Terrestrial",
+        "Flight of the Navigator",
+        "The NeverEnding Story"
+      ],
+      "correctAnswer": "Mac and Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1988",
+        "Film soundtracks",
+        "Source: https://en.wikipedia.org/wiki/Marcella_Detroit"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Roxy Music guitarist played on Marcella Detroit's Jewel album?",
+      "answers": [
+        "Andy Summers",
+        "Robert Fripp",
+        "Johnny Marr",
+        "Phil Manzanera"
+      ],
+      "correctAnswer": "Phil Manzanera",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which bassist played on Jewel and contributed guitar to its title track?",
+      "answers": [
+        "Tony Levin",
+        "Nathan East",
+        "Phil Spalding",
+        "Pino Palladino"
+      ],
+      "correctAnswer": "Phil Spalding",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which drummer played on Marcella Detroit's Jewel?",
+      "answers": [
+        "Roger Taylor",
+        "Chuck Sabo",
+        "Steve Gadd",
+        "Phil Collins"
+      ],
+      "correctAnswer": "Chuck Sabo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which instrument did producer Chris Thomas play on I Believe?",
+      "answers": [
+        "Flute",
+        "Saxophone",
+        "Trumpet",
+        "Clarinet"
+      ],
+      "correctAnswer": "Flute",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which musician played oboe on Marcella Detroit's Art of Melancholy?",
+      "answers": [
+        "Tom Scott",
+        "Jools Holland",
+        "Gavyn Wright",
+        "David Theodore"
+      ],
+      "correctAnswer": "David Theodore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song on Jewel features the Grange Junior Choir?",
+      "answers": [
+        "Perfect World",
+        "Prima Donna",
+        "I'm No Angel",
+        "I Believe"
+      ],
+      "correctAnswer": "I'm No Angel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Session credits",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song by Sly and the Family Stone was covered on Jewel?",
+      "answers": [
+        "Family Affair",
+        "I Want to Take You Higher",
+        "Everyday People",
+        "Dance to the Music"
+      ],
+      "correctAnswer": "I Want to Take You Higher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Who wrote the song Out of My Mind on Jewel?",
+      "answers": [
+        "Lance Aston",
+        "Chris Thomas",
+        "Phil Manzanera",
+        "Jools Holland"
+      ],
+      "correctAnswer": "Lance Aston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which song was previously unreleased when it appeared on Jewel: The Original Demo Recordings?",
+      "answers": [
+        "I Believe",
+        "I'm No Angel",
+        "Perfect World",
+        "Love and Destruction"
+      ],
+      "correctAnswer": "Love and Destruction",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "2014",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which country gave I Believe a top-ten singles chart placing in 1994?",
+      "answers": [
+        "Ireland",
+        "Switzerland",
+        "Australia",
+        "United Kingdom"
+      ],
+      "correctAnswer": "Australia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1994",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Feeler track was co-written with Michael Graves?",
+      "answers": [
+        "Scared Silent",
+        "The Same Father",
+        "Sunday",
+        "Kidd"
+      ],
+      "correctAnswer": "The Same Father",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Marcella Detroit",
+      "question": "Which Feeler track was co-written by Michael Moran as well as Boy?",
+      "answers": [
+        "Without Medication",
+        "Flower",
+        "Gasoline",
+        "Sunday"
+      ],
+      "correctAnswer": "Without Medication",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Marcella Detroit",
+        "Artist: Marcella Detroit",
+        "Marcy Levy",
+        "1996",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Feeler_(Marcella_Detroit_album)"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "117 distinct normalized stems, four distinct answers, correct answer included; no permanent IDs.",
-    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.",
-    "pack": "804 absent on master, music-audit-index and neon-transfer-optimisation; all three branches listed by connector; audit-only provisional allocation. Original ZIP contains odd numbers through 821 and even gaps 788–820.",
+    "internal": "133 distinct normalized stems, four distinct choices, correct answer included. No permanent IDs.",
+    "research": "Official Charts, artist and publisher biography, 1982 session credits, Jewel album credits, BMI 2004 award record, holiday EP listing, TV reporting. Initial pass only; archive and cross-branch duplicate screening not yet performed.; further pass added early collaborations, 2024 Jewel reissue, silver certification, BRIT nomination (secondary list), later career and 2026 co-write, one public-domain Christmas lyric.; checked Feeler, Dancing Madly Sideways, Abfab Songs, festive album, discography and historical CC BY photo. Corrected single title, EP classification and BRIT category wording; primary BRIT record still desired.; verified contemporary BRIT nominee list in Billboard January 1995, 2011 BMI Four Million performances award, original single configurations, Gold track list, Gray Matterz interview and early Clapton credits. Corrected Drag Queen song title.; independent web recheck of Official Charts, original discography, Jewel expanded tracks, Gold track listing, Feeler, Christmas catalogue, Clapton biography and Commons licence. BBC listing has conflicting Ballerina year, so year removed. Christmas album chronology clarified. Second public-domain carol added.; this pass directly opened and checked Where’s Eric biography, Jewel retailer track listing and personnel list, Feeler track/credit list, catalogue and original CD single sources; corroborated official UK chart and BRIT nomination/BMI record. Added film soundtrack and session credits. Some previously staged claims still need direct corroboration.",
+    "pack": "Original ZIP independently enumerated: 804 pack files, maximum 821, only gaps even 788–820; allocations 788–802 already used in audit staging. Pack 804 absent on all three named GitHub branches.",
     "legacy": "All 14,100 rows in original Packs 1–160 snapshot searched for Marcella/Marcy aliases and selected related titles; one direct solo-credit index hit music_13941 (Stay collaboration, Pack 159, retain under Shakespears Sister), four other group-tagged hits. No O Holy Night hit in original snapshot. This is not a bank-wide fact-level duplicate certification.; actual original master ZIP (804 pack files through 821) independently searched for artist aliases and both carol titles. Matches only in packs 86, 92, 159; no carol title hits in pack source files. This is a keyword scan, not a parsed full-bank duplicate check.",
     "related": "Exact normalized stems compared against 146 Shakespears Sister questions: 0 matches before additions. Group material retained separately. Supplementary sections and other artists still require fact-level checks."
   },
@@ -2771,8 +3147,8 @@
     ]
   },
   "outstanding": [
-    "Current full bank and all staged questions fact-level duplicate and permanent ID validation (snapshot keyword scan and Shakespears Sister main-array exact-stem check done).",
-    "Verify remaining earlier claims and full catalogue/session credits; do not mark written audit complete while outstanding.",
-    "Actual picture asset and game test; licensed/permission-cleared masked album art; integration after Neon available."
+    "Current full bank and all staged questions fact-level duplicate and permanent ID validation; legacy snapshot and ZIP keyword scan plus related main-array check only.",
+    "Remaining individual source verification, particularly previous less-documented session/late-career questions; not certified complete.",
+    "Photo file preparation and permission-cleared masked album artwork; no live integration before Neon available."
   ]
 }
