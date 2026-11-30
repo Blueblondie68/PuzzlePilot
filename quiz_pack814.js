@@ -4059,6 +4059,117 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17174"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which former Jamiroquai bassist is credited as a producer and co-writer of All Saints' I Feel You?",
+    "answers": [
+      "Paul Turner",
+      "Nick Fyffe",
+      "Stuart Zender",
+      "Stuart Clayton"
+    ],
+    "correctAnswer": "Stuart Zender",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Production credits",
+      "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb",
+      "Source: https://www.guitarworld.com/artists/bassists/when-stuart-zender-met-stevie-wonder"
+    ],
+    "dailyEligible": true,
+    "id": "music_17175"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which All Saints member co-wrote Ha Ha with Jonny Douglas?",
+    "answers": [
+      "Shaznay Lewis",
+      "Natalie Appleton",
+      "Nicole Appleton",
+      "Melanie Blatt"
+    ],
+    "correctAnswer": "Melanie Blatt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Production credits",
+      "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+    ],
+    "dailyEligible": true,
+    "id": "music_17176"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Who played guitar on Love Is Love from All Saints' Saints & Sinners?",
+    "answers": [
+      "Alan Ross",
+      "Ben Cullum",
+      "Andrew Smith",
+      "John Benson"
+    ],
+    "correctAnswer": "Alan Ross",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Production credits",
+      "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+    ],
+    "dailyEligible": true,
+    "id": "music_17177"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which producer is credited on both Distance and the title track of Saints & Sinners?",
+    "answers": [
+      "William Orbit",
+      "Karl Gordon",
+      "Greg Kurstin",
+      "Cameron McVey"
+    ],
+    "correctAnswer": "Karl Gordon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Production credits",
+      "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+    ],
+    "dailyEligible": true,
+    "id": "music_17178"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Which three songwriters are credited on All Saints' Black Coffee?",
+    "answers": [
+      "Shaznay Lewis, William Orbit and Karl Gordon",
+      "Melanie Blatt, Jonny Douglas and Stuart Zender",
+      "Tom Nichols, Alexander von Soos and Kirsty Elizabeth",
+      "Cameron McVey, Magnus Fiennes and Paul Simm"
+    ],
+    "correctAnswer": "Tom Nichols, Alexander von Soos and Kirsty Elizabeth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Production credits",
+      "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
+    ],
+    "dailyEligible": true,
+    "id": "music_17179"
   }
 ];
 const ids=new Set(),texts=new Set();
