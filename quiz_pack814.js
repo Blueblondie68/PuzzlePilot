@@ -4302,6 +4302,182 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17185"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Testament: Don't Look Over Your ___.",
+    "answers": [
+      "Shoulder",
+      "Head",
+      "Window",
+      "Back"
+    ],
+    "correctAnswer": "Shoulder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17186"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Saints & Sinners: Ready, Willing and ___.",
+    "answers": [
+      "Waiting",
+      "Able",
+      "Free",
+      "Steady"
+    ],
+    "correctAnswer": "Able",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17187"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Saints & Sinners: Whoopin' Over ___.",
+    "answers": [
+      "Me",
+      "Us",
+      "You",
+      "Them"
+    ],
+    "correctAnswer": "You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17188"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Red Flag: Puppet on a ___.",
+    "answers": [
+      "Wire",
+      "Thread",
+      "Stage",
+      "String"
+    ],
+    "correctAnswer": "String",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17189"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Red Flag: Make U Love ___.",
+    "answers": [
+      "Me",
+      "Life",
+      "Again",
+      "More"
+    ],
+    "correctAnswer": "Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17190"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "Complete the All Saints title from Testament: Love Lasts ___.",
+    "answers": [
+      "Tonight",
+      "Forever",
+      "Always",
+      "Longer"
+    ],
+    "correctAnswer": "Forever",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Missing title",
+      "Source: https://www.allsaintsofficial.co.uk/music"
+    ],
+    "dailyEligible": true,
+    "id": "music_17191"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What was the name of All Saints' 1999 concert tour?",
+    "answers": [
+      "The Red Flag Tour",
+      "The Wonderland Tour",
+      "The U Tour",
+      "The Studio 1 Tour"
+    ],
+    "correctAnswer": "The U Tour",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Tours",
+      "Source: https://www.setlist.fm/setlist/all-saints/1999/shepherds-bush-empire-london-england-4383ab53.html"
+    ],
+    "dailyEligible": true,
+    "id": "music_17192"
+  },
+  {
+    "category": "Music",
+    "topic": "All Saints",
+    "question": "What IFPI Platinum Europe award level had All Saints' debut album reached by August 2000?",
+    "answers": [
+      "Platinum",
+      "3x Platinum",
+      "5x Platinum",
+      "2x Platinum"
+    ],
+    "correctAnswer": "2x Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "All Saints",
+      "Artist: All Saints",
+      "Awards",
+      "Source: https://www.worldradiohistory.com/UK/Music-and-Media/00s/2000/MM-2000-08-05.pdf#page=51"
+    ],
+    "dailyEligible": true,
+    "id": "music_17193"
   }
 ];
 const ids=new Set(),texts=new Set();
