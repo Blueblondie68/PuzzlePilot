@@ -4939,6 +4939,31 @@
           "p": 798,
           "count": 67,
           "matches": []
+        },
+        {
+          "p": 800,
+          "count": 242,
+          "matches": []
+        },
+        {
+          "p": 833,
+          "count": 84,
+          "matches": []
+        },
+        {
+          "p": 835,
+          "count": 68,
+          "matches": []
+        },
+        {
+          "p": 837,
+          "count": 69,
+          "matches": []
+        },
+        {
+          "p": 839,
+          "count": 148,
+          "matches": []
         }
       ]
     }
@@ -5029,9 +5054,9 @@
   },
   "outstanding": [
     "Any track-level claims not directly confirmed by grouped sources; direct BPI records not retrieved.",
-    "Four previously revised stems rechecked against 81,965-question ZIP; newer and held-pack edit checks outstanding. Newly qualified stem music_16700 also requires bank-wide wording check.",
     "Photo binary transfer and application rendering; artwork permission and masking.",
-    "No live integration until Neon available."
+    "No live integration until Neon available.",
+    "Revalidate against any future branch changes immediately before integration."
   ],
   "reservedIDs": [
     "music_16566",
