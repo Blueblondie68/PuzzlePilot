@@ -1,7 +1,7 @@
 {
   "artist": "The Bluebells",
   "proposedPack": 808,
-  "status": "HELD — 61 written candidates, initial catalogue audit, not connected",
+  "status": "HELD — 90 written candidates, not connected",
   "questions": [
     {
       "category": "Music",
@@ -1331,13 +1331,651 @@
         "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the UK chart peak of the 1984 reissue of Cath?",
+      "answers": [
+        "62",
+        "11",
+        "72",
+        "38"
+      ],
+      "correctAnswer": "38",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1984",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells single peaked at No. 58 in the UK in 1985?",
+      "answers": [
+        "Cath",
+        "Sugar Bridge (It Will Stand)",
+        "All I Am (Is Loving You)",
+        "Forevermore"
+      ],
+      "correctAnswer": "All I Am (Is Loving You)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1985",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells song reached No. 23 on the UK Physical Singles Chart in 2022?",
+      "answers": [
+        "I'm Falling",
+        "Everybody's Somebody's Fool",
+        "Young at Heart",
+        "Cath"
+      ],
+      "correctAnswer": "Everybody's Somebody's Fool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2022",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was the main UK Albums Chart peak of In the 21st Century?",
+      "answers": [
+        "97",
+        "2",
+        "14",
+        "9"
+      ],
+      "correctAnswer": "97",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2023",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells album reached No. 8 on the Scottish Albums Chart following its 2025 reissue?",
+      "answers": [
+        "Second",
+        "In the 21st Century",
+        "This Is the Bluebells",
+        "Sisters"
+      ],
+      "correctAnswer": "Sisters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2025",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/20141/bluebells/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which violinist successfully established his joint authorship of the Bluebells' recording of Young at Heart?",
+      "answers": [
+        "Dave Swarbrick",
+        "Ric Sanders",
+        "Bobby Valentino",
+        "Nigel Kennedy"
+      ],
+      "correctAnswer": "Bobby Valentino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2003",
+        "Songwriting",
+        "Source: https://www.bobbyvalentino.co.uk/bluebells-court-case-press-bbc.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which track appears on the B-side of the original Forevermore UK 12-inch single alongside Everybody's Somebody's Fool?",
+      "answers": [
+        "South Atlantic Way",
+        "Aim in Life",
+        "Smalltown Martyr",
+        "Tender Mercy"
+      ],
+      "correctAnswer": "Aim in Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1982",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/the-bluebells/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells recording appears alongside Fall from Grace on the B-side of the original Cath UK 12-inch single?",
+      "answers": [
+        "All I Ever Said",
+        "Tender Mercy",
+        "Happy Birthday",
+        "Aim in Life"
+      ],
+      "correctAnswer": "All I Ever Said",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1983",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/the-bluebells/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song appears alongside a remix of Cath on the B-side of the original UK I'm Falling 12-inch single?",
+      "answers": [
+        "Red Guitars",
+        "Smalltown Martyr",
+        "Forevermore",
+        "H.O.L.L.A.N.D."
+      ],
+      "correctAnswer": "H.O.L.L.A.N.D.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/the-bluebells/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which track appears alongside Some Sweet Day on the B-side of the 1984 UK Young at Heart 12-inch single?",
+      "answers": [
+        "Smalltown Martyr",
+        "All I Ever Said",
+        "Tender Mercy",
+        "Fall from Grace"
+      ],
+      "correctAnswer": "Tender Mercy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1984",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/the-bluebells/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which track appears alongside The Ballad of Joe Hill on the B-side of the 1985 UK All I Am (Is Loving You) 12-inch single?",
+      "answers": [
+        "Tender Mercy",
+        "South Atlantic Way",
+        "Red Guitars",
+        "Aim in Life"
+      ],
+      "correctAnswer": "South Atlantic Way",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1985",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/the-bluebells/all"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which record label issued the Bluebells' collection Second?",
+      "answers": [
+        "Vinyl Japan",
+        "London Records",
+        "Sire Records",
+        "Cherry Red"
+      ],
+      "correctAnswer": "Vinyl Japan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1992",
+        "Labels",
+        "Source: https://www.allmusic.com/album/second-mw0000060023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which track opens the Bluebells' album Second?",
+      "answers": [
+        "Mr Joyce",
+        "Orange County",
+        "Scared",
+        "Sweet Jesus"
+      ],
+      "correctAnswer": "Sweet Jesus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1992",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/second-mw0000060023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which album contains the Bluebells' songs Jimmy Wonderful and Callander Green?",
+      "answers": [
+        "In the 21st Century",
+        "This Is the Bluebells",
+        "Second",
+        "Sisters"
+      ],
+      "correctAnswer": "Second",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1992",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/second-mw0000060023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Complete the Bluebells song title from Second: A Thousand ___.",
+      "answers": [
+        "Miles",
+        "Times",
+        "Days",
+        "Years"
+      ],
+      "correctAnswer": "Times",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1992",
+        "Missing title word",
+        "Source: https://www.allmusic.com/album/second-mw0000060023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song closes the Bluebells' album Second?",
+      "answers": [
+        "Three Sisters",
+        "Better Days",
+        "Any Day Now",
+        "Scared"
+      ],
+      "correctAnswer": "Three Sisters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1992",
+        "Album tracks",
+        "Source: https://www.allmusic.com/album/second-mw0000060023"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song opens In the 21st Century?",
+      "answers": [
+        "Gone Tomorrow",
+        "Orienteering",
+        "Blue Train",
+        "Daddy Was an Engineer"
+      ],
+      "correctAnswer": "Daddy Was an Engineer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2023",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which punk band's name appears in a Bluebells song title on In the 21st Century?",
+      "answers": [
+        "Sex Pistols",
+        "The Damned",
+        "Buzzcocks",
+        "The Clash"
+      ],
+      "correctAnswer": "Buzzcocks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2023",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Complete the Bluebells song title from In the 21st Century: Stonehouse ___.",
+      "answers": [
+        "Lilies",
+        "Violets",
+        "Roses",
+        "Daisies"
+      ],
+      "correctAnswer": "Violets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2023",
+        "Missing title word",
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which album features the songs Orienteering and Beautiful Mess?",
+      "answers": [
+        "In the 21st Century",
+        "Second",
+        "Sisters",
+        "This Is the Bluebells"
+      ],
+      "correctAnswer": "In the 21st Century",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2023",
+        "Album tracks",
+        "Source: https://www.banquetrecords.com/the-bluebells/in-the-21st-century/LNFG119W"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song opens This Is the Bluebells?",
+      "answers": [
+        "No Pasaran!",
+        "Indian Summer",
+        "Art School",
+        "Sing Like Little Birds Sing"
+      ],
+      "correctAnswer": "Sing Like Little Birds Sing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2026",
+        "Album tracks",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Bluebells album includes The Fishing Song and Trouble Talking?",
+      "answers": [
+        "Sisters",
+        "In the 21st Century",
+        "This Is the Bluebells",
+        "Second"
+      ],
+      "correctAnswer": "This Is the Bluebells",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2026",
+        "Album tracks",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song closes the 16-track album This Is the Bluebells?",
+      "answers": [
+        "Dream On",
+        "One More Day",
+        "In Our Time",
+        "Jaine"
+      ],
+      "correctAnswer": "One More Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2026",
+        "Album tracks",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which record label issued This Is the Bluebells?",
+      "answers": [
+        "Last Night From Glasgow",
+        "London Records",
+        "Sire Records",
+        "Vinyl Japan"
+      ],
+      "correctAnswer": "Last Night From Glasgow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2026",
+        "Labels",
+        "Source: https://propermusic.com/products/thebluebells-thisisthebluebells"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which London venue hosted the 1985 Bluebells concert excerpted on the 2025 Sisters box set?",
+      "answers": [
+        "Hammersmith Odeon",
+        "Royal Albert Hall",
+        "Brixton Academy",
+        "Camden Palace"
+      ],
+      "correctAnswer": "Camden Palace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1985",
+        "Live recordings",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which song on the live sessions disc of the 2025 Sisters box set is listed as an early 1981 version?",
+      "answers": [
+        "Honest John",
+        "Red Guitars",
+        "East Green",
+        "Lifeboat"
+      ],
+      "correctAnswer": "East Green",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2025",
+        "Rarities",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which BBC television music programme features performances of Forevermore and Red Guitars on the 2025 Sisters DVD?",
+      "answers": [
+        "The Tube",
+        "The Old Grey Whistle Test",
+        "Top of the Pops",
+        "Later... with Jools Holland"
+      ],
+      "correctAnswer": "The Old Grey Whistle Test",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2025",
+        "Television",
+        "Source: https://store.londonrecords.co.uk/product/sisters-remastered-expanded-3cddvd-boxset?overrideLanguage=nl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "Which Glasgow venue hosted the 2021 Scottish Music Awards at which the Bluebells won the Legends Award?",
+      "answers": [
+        "Barrowland Ballroom",
+        "King Tut's Wah Wah Hut",
+        "SEC Armadillo",
+        "Glasgow Royal Concert Hall"
+      ],
+      "correctAnswer": "Barrowland Ballroom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "2021",
+        "Awards",
+        "Source: https://www.scotsman.com/whats-on/arts-and-entertainment/amy-macdonald-kt-tunstall-biffy-clyro-the-snuts-honoured-at-music-awards-3456929"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "The Bluebells",
+      "question": "What was Bobby Bluebell's publishing activity before his music career, according to the band's agency biography?",
+      "answers": [
+        "Editing a national newspaper",
+        "Publishing sheet music",
+        "Writing travel guides",
+        "Publishing a fanzine"
+      ],
+      "correctAnswer": "Publishing a fanzine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The Bluebells",
+        "Artist: The Bluebells",
+        "1980s",
+        "Career history",
+        "Source: https://selective.agency/the-bluebells/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
-    "internal": "Distinct normalised stems, four unique answers, correct answer included. No permanent IDs.",
+    "internal": "90 distinct normalized stems, four distinct options, correct answer included; no permanent IDs.",
     "related": "Compared exact stems against 272 questions from Siobhan Fahey and Bananarama staged packs; deliberately omitted Volkswagen advertising and Fahey/Hodgens co-writing facts already covered in 806. Full-bank semantic check not yet performed.",
     "pack": "808 absent on master, music-audit-index and neon-transfer-optimisation in earlier branch check.",
-    "research": "Directly consulted Official Charts, London Records 2025 box-set track listing, Proper Music 2023 and 2026 release notes, Cherry Red archival compilation, interviews, council and museum announcements, Scottish Music Awards coverage and artist agency. Some biography and older chart details rely on secondary sources; additional individual checks required.",
+    "research": "Directly consulted Official Charts, London Records 2025 box-set track listing, Proper Music 2023 and 2026 release notes, Cherry Red archival compilation, interviews, council and museum announcements, Scottish Music Awards coverage and artist agency. Some biography and older chart details rely on secondary sources; additional individual checks required.; directly checked Official Charts artist page, original 12-inch listings on 45cat, AllMusic Second track list, Banquet 2023 album listing, Proper Music 2026 release track list, London Records 2025 box track listing, Bobby Valentino court coverage and Scottish Music Awards reporting. Added missing original singles peaks, B-sides, Second, newer album tracks and award context.",
     "awards": "2011 Tartan Clef songwriting award (agency), 2021 Legends Award (STV) included; further award research pending."
   },
   "pictures": {
@@ -1362,11 +2000,16 @@
     ]
   },
   "lyrics": {
-    "status": "No verified public-domain lyric candidate yet. Research The Ballad of Joe Hill rights and exact version before any use; do not assume eligible."
+    "status": "No eligible missing-lyrics material established. The Ballad of Joe Hill lyrics by Alfred Hayes (died 1985), music by Earl Robinson; 1938 copyright notice, not cleared for use. The Patriot Game also not cleared.",
+    "sources": [
+      "https://drloritaylor.com/articles/dont-mourn-organize/joe-hill-robinson/",
+      "https://www.latimes.com/archives/la-xpm-1985-08-17-fi-2271-story.html",
+      "https://www.gov.uk/copyright/how-long-copyright-lasts"
+    ]
   },
   "outstanding": [
-    "Expand original singles, B-sides and album track coverage, Second, 2026 catalogue, awards and verify individual personnel claims.",
-    "Full bank and held-pack fact/ID duplicate checks.",
-    "Picture rights, asset preparation and masking; public-domain lyric research; no live integration until Neon available."
+    "Verify remaining earlier biography, original credits and Exile on Twee Street track details; no comprehensive certification yet.",
+    "Full current bank and held pack duplicate and ID checks.",
+    "Picture permissions, suitable licensed photo and masking; no live integration before Neon available."
   ]
 }
