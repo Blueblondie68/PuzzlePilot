@@ -5143,6 +5143,86 @@
         "scope": "Reviewed pack files and staging files only; revalidate before live integration."
       },
       "integration": "Eight additions integrated into held pack; duplicate and format checks passed."
+    },
+    "targetedFinalVerification": {
+      "date": "2026-11-30",
+      "verified": [
+        {
+          "ids": [
+            "music_17046",
+            "music_17114"
+          ],
+          "source": "https://www.officialcharts.com/chart-news/all-saints-biggest-singles-on-the-official-chart-revealed__13875/",
+          "result": "Eight weeks in top ten before No. 1 and 15 total top-ten weeks explicitly confirmed."
+        },
+        {
+          "ids": [
+            "music_17057",
+            "music_17187",
+            "music_17188"
+          ],
+          "source": "https://www.allsaintsofficial.co.uk/saints-sinners",
+          "result": "Official track list confirms One More Tequila, Ready Willing and Able, and Whoopin' Over You. One More Tequila is a bonus track on certain editions, not on every pressing; current wording does not specify standard edition."
+        },
+        {
+          "ids": [
+            "music_17167"
+          ],
+          "source": "https://eil.com/shop/moreinfo.asp?catalogid=389710",
+          "result": "UK seven-inch R6735 listing directly confirms withdrawn status and You Don't Know Me."
+        },
+        {
+          "ids": [
+            "music_17171",
+            "music_17172"
+          ],
+          "source": "https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html",
+          "result": "Sample performer credits confirmed by physical edition transcription."
+        },
+        {
+          "ids": [
+            "music_17173"
+          ],
+          "sources": [
+            "https://www.theguardian.com/uk/1999/jan/12/2",
+            "https://www.brits.co.uk/history/the-brits-1999/"
+          ],
+          "result": "Nomination and winner corroborated."
+        },
+        {
+          "ids": [
+            "music_17174"
+          ],
+          "sources": [
+            "https://www.nme.com/news/music/bob-the-builder-10-1395592",
+            "https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
+          ],
+          "result": "2001 award table confirms both categories; contemporary NME indexed but direct access 403."
+        },
+        {
+          "ids": [
+            "music_17180"
+          ],
+          "source": "https://www.allsaintsofficial.co.uk/blog/2016/10/6/red-flag-tour-begins-today",
+          "result": "Opening date and venue confirmed."
+        },
+        {
+          "ids": [
+            "music_17192"
+          ],
+          "sources": [
+            "https://www.setlist.fm/setlist/all-saints/1999/shepherds-bush-empire-london-england-4383ab53.html",
+            "https://www.concertarchives.org/bands/all-saints?year=1999"
+          ],
+          "result": "Tour name corroborated by concert listings."
+        }
+      ],
+      "unresolved": [
+        "Classic Pop issue 49 final outcomes: nominations confirmed by publisher, no independently accessible results.",
+        "Direct RIAA record unavailable; current question explicitly attributes certification to ChartVault.",
+        "Picture binaries and cover permission not secured; no app testing."
+      ],
+      "note": "Targeted verification only, not a new claim of complete factual audit. No wording or IDs changed."
     }
   },
   "outstanding": [
