@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — first written draft, no IDs, no live connection",
+  "status": "HELD — 48 written drafts, no IDs, no live connection",
   "originalPacks": [
     21,
     82
@@ -854,16 +854,307 @@
         "Source: https://www.officialcharts.com/artist/3467/all-saints/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What UK BPI certification is listed for All Saints' self-titled debut studio album?",
+      "answers": [
+        "3x Platinum",
+        "5x Platinum",
+        "2x Platinum",
+        "4x Platinum"
+      ],
+      "correctAnswer": "5x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What UK BPI certification is listed for All Saints' Never Ever, awarded in September 2024?",
+      "answers": [
+        "Gold",
+        "2x Platinum",
+        "3x Platinum",
+        "Silver"
+      ],
+      "correctAnswer": "3x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which All Saints single received a two-times platinum BPI certification in May 2021?",
+      "answers": [
+        "Black Coffee",
+        "Pure Shores",
+        "Bootie Call",
+        "War of Nerves"
+      ],
+      "correctAnswer": "Pure Shores",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "What UK BPI certification is listed for All Saints' second studio album Saints & Sinners?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "2x Platinum"
+      ],
+      "correctAnswer": "2x Platinum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which UK BPI certification is listed for both Studio 1 and the compilation All Hits?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which BPI certification is listed for the 1998 All Saints music DVD?",
+      "answers": [
+        "Silver",
+        "Platinum",
+        "Gold",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which BPI certification is listed for All Saints' double A-side Under the Bridge / Lady Marmalade?",
+      "answers": [
+        "Platinum",
+        "Gold",
+        "Silver",
+        "2x Platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "All Saints",
+      "question": "Which UK BPI certification is listed for all four All Saints singles I Know Where It's At, Bootie Call, Black Coffee and War of Nerves?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "2x Platinum",
+        "Silver"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "All Saints",
+        "Artist: All Saints",
+        "Charts",
+        "Certifications",
+        "Source: https://certified-awards.bpi.co.uk/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "date": "2026-11-30",
     "scope": "Artist index and loaded ZIP 81,965 questions show six existing performer questions; retained without repeating performer facts. First research pass based on official chart archive, 2018 Official Charts retrospective and artist official biography/discography. Internal format checked. Bank-wide duplicate comparisons, semantic overlap and IDs pending.",
-    "packNumber": "814 absent on master, music-audit-index and neon-transfer-optimisation trees."
+    "packNumber": "814 absent on master, music-audit-index and neon-transfer-optimisation trees.",
+    "bpiScreenshotPass": {
+      "date": "2026-11-30",
+      "source": "https://certified-awards.bpi.co.uk/",
+      "status": "Twelve official records confirmed directly from six user-supplied screenshots. Eight additional question drafts. External duplicate and ID checks pending. Database release dates recorded as displayed only; not used as original release dates. Music DVD and studio album separate records.",
+      "records": [
+        {
+          "title": "Never Ever",
+          "format": "Single",
+          "label": "Rhino",
+          "award": "3x Platinum",
+          "latestCertification": "2024-09-05",
+          "released": "2007-12-04",
+          "evidence": "Screenshot 2026-11-30 185611.png"
+        },
+        {
+          "title": "Pure Shores",
+          "format": "Single",
+          "label": "Rhino",
+          "award": "2x Platinum",
+          "latestCertification": "2021-05-27",
+          "released": "2004-11-14",
+          "evidence": "Screenshot 2026-11-30 185611.png"
+        },
+        {
+          "title": "I Know Where It's At",
+          "format": "Single",
+          "label": "Rhino",
+          "award": "Silver",
+          "latestCertification": "2019-11-15",
+          "released": "2004-11-16",
+          "evidence": "Screenshot 2026-11-30 185623.png"
+        },
+        {
+          "title": "Bootie Call",
+          "format": "Single",
+          "label": "London",
+          "award": "Silver",
+          "latestCertification": "2013-07-22",
+          "released": "1998-08-31",
+          "evidence": "Screenshot 2026-11-30 185623.png"
+        },
+        {
+          "title": "All Saints",
+          "format": "Music DVDs",
+          "label": "Universal Pictures",
+          "award": "Gold",
+          "latestCertification": "2013-07-21",
+          "released": "1998-10-26",
+          "evidence": "Screenshot 2026-11-30 185636.png"
+        },
+        {
+          "title": "Studio 1",
+          "format": "Album",
+          "label": "Parlophone",
+          "award": "Gold",
+          "latestCertification": "2006-12-08",
+          "released": "2006-11-13",
+          "evidence": "Screenshot 2026-11-30 185636.png"
+        },
+        {
+          "title": "All Hits",
+          "format": "Album",
+          "label": "London",
+          "award": "Gold",
+          "latestCertification": "2001-11-02",
+          "released": "2001-11-05",
+          "evidence": "Screenshot 2026-11-30 185648.png"
+        },
+        {
+          "title": "Saints and Sinners",
+          "format": "Album",
+          "label": "London",
+          "award": "2x Platinum",
+          "latestCertification": "2000-12-08",
+          "released": "2000-10-15",
+          "evidence": "Screenshot 2026-11-30 185648.png"
+        },
+        {
+          "title": "Black Coffee",
+          "format": "Single",
+          "label": "London",
+          "award": "Silver",
+          "latestCertification": "2000-10-19",
+          "released": "2000-10-01",
+          "evidence": "Screenshot 2026-11-30 185701.png"
+        },
+        {
+          "title": "War of Nerves",
+          "format": "Single",
+          "label": "London",
+          "award": "Silver",
+          "latestCertification": "1998-11-27",
+          "released": "1998-11-23",
+          "evidence": "Screenshot 2026-11-30 185701.png"
+        },
+        {
+          "title": "All Saints",
+          "format": "Album",
+          "label": "London",
+          "award": "5x Platinum",
+          "latestCertification": "1998-08-20",
+          "released": "1997-11-24",
+          "evidence": "Screenshot 2026-11-30 185712.png"
+        },
+        {
+          "title": "Under the Bridge/Lady Marmalade",
+          "format": "Single",
+          "label": "London",
+          "award": "Gold",
+          "latestCertification": "1998-05-15",
+          "released": "1998-04-27",
+          "evidence": "Screenshot 2026-11-30 185712.png"
+        }
+      ]
+    }
   },
   "outstanding": [
     "Detailed track lists and production/songwriting credits for five studio albums; early releases, B-sides, remixes, reissues, collaborations and later singles.",
-    "Complete line-up and career history, international charts, near-misses, BPI and other certifications, primary award and nomination research.",
+    "Complete line-up and career history, international charts, near-misses, other international certifications (12 UK BPI records verified from supplied screenshots), primary award and nomination research.",
     "Picture candidates, cover masking and lawful reuse, public-domain missing lyric research, further missing-title questions.",
     "Full duplicate/ID check and held pack creation; no live integration while Neon blocked."
   ]
