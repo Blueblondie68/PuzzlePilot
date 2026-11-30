@@ -5072,6 +5072,52 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16989"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which individual award did Alison Moyet win in the Classic Pop readers' poll for 2017, announced in 2018?",
+    "answers": [
+      "Best Live Act",
+      "Solo Artist of the Year",
+      "Best New Artist",
+      "Lifetime Achievement"
+    ],
+    "correctAnswer": "Solo Artist of the Year",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Awards",
+      "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+      "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16990"
+  },
+  {
+    "category": "Music",
+    "topic": "Alison Moyet",
+    "question": "Which Alison Moyet album was runner-up for Album of the Year in the Classic Pop readers' poll for 2017?",
+    "answers": [
+      "the minutes",
+      "Key",
+      "Other",
+      "Hometime"
+    ],
+    "correctAnswer": "Other",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alison Moyet",
+      "Artist: Alison Moyet",
+      "Awards",
+      "Source: https://www.scribd.com/document/380155384/Classic-Pop-May-2018",
+      "Source: https://www.classicpopmag.com/magazine/classic-pop-issue-37-sale-now/"
+    ],
+    "dailyEligible": true,
+    "id": "music_16991"
   }
 ];
 const ids=new Set(),texts=new Set();
