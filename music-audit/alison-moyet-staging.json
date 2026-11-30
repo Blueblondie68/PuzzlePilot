@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — initial written research; not integrated; IDs pending current bank comparison",
+  "status": "HELD — 99 written candidates, including two public-domain missing-lyrics questions; IDs pending; not connected",
   "originalPacks": [
     19,
     24,
@@ -1303,15 +1303,847 @@
         "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which company issued the 2016 deluxe editions of Alison Moyet's first four albums?",
+      "answers": [
+        "Cooking Vinyl",
+        "BMG",
+        "Sanctuary",
+        "Island"
+      ],
+      "correctAnswer": "BMG",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Reissues",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-deluxe-reissues-win-critical-praise/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Marvin Gaye song appears on the 2016 deluxe edition of Alf?",
+      "answers": [
+        "I Heard It Through the Grapevine",
+        "Too Busy Thinking About My Baby",
+        "Hitch Hike",
+        "How Sweet It Is"
+      ],
+      "correctAnswer": "Hitch Hike",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Covers",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alf single appears in a Transparent Mix on the 2016 deluxe edition?",
+      "answers": [
+        "All Cried Out",
+        "Love Resurrection",
+        "For You Only",
+        "Invisible"
+      ],
+      "correctAnswer": "Invisible",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alf single appears in the Love Injected Remix on the deluxe edition?",
+      "answers": [
+        "Love Resurrection",
+        "Invisible",
+        "Honey for the Bees",
+        "All Cried Out"
+      ],
+      "correctAnswer": "Love Resurrection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which soul singer collaborated with Alison Moyet on Let's Get Personal?",
+      "answers": [
+        "Marvin Gaye",
+        "James Brown",
+        "Lionel Richie",
+        "Smokey Robinson"
+      ],
+      "correctAnswer": "James Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which previously unreleased demo was included on the 2016 Raindancing deluxe edition?",
+      "answers": [
+        "Sea Child",
+        "How Long",
+        "You and Me",
+        "Dig a Hole"
+      ],
+      "correctAnswer": "You and Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song is represented by the Cloak & Dagger version on Raindancing Deluxe?",
+      "answers": [
+        "Ordinary Girl",
+        "Sleep Like Breathing",
+        "Is This Love?",
+        "Palm of Your Hand"
+      ],
+      "correctAnswer": "Palm of Your Hand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which traditional Christmas carol appeared on Raindancing Deluxe?",
+      "answers": [
+        "Coventry Carol",
+        "The Holly and the Ivy",
+        "God Rest Ye Merry, Gentlemen",
+        "In the Bleak Midwinter"
+      ],
+      "correctAnswer": "Coventry Carol",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Covers",
+        "christmas",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which remixer produced the extended version of Hoodoo on the 2016 deluxe edition?",
+      "answers": [
+        "Shep Pettibone",
+        "François Kevorkian",
+        "Arthur Baker",
+        "Paul Oakenfold"
+      ],
+      "correctAnswer": "François Kevorkian",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Remixes",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "At which London venue were the previously unreleased 1991 Hoodoo Deluxe live tracks recorded?",
+      "answers": [
+        "Royal Albert Hall",
+        "Wembley Arena",
+        "Town & Country Club",
+        "Hammersmith Apollo"
+      ],
+      "correctAnswer": "Town & Country Club",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live releases",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which previously unheard demo was included on Hoodoo Deluxe?",
+      "answers": [
+        "Sea Child",
+        "You and Me",
+        "How Long",
+        "Dig a Hole"
+      ],
+      "correctAnswer": "Dig a Hole",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which pair of acts collaborated with Alison Moyet on material included on Essex Deluxe?",
+      "answers": [
+        "Lightning Seeds and Tricky",
+        "Pet Shop Boys and Moby",
+        "Erasure and Massive Attack",
+        "The Human League and New Order"
+      ],
+      "correctAnswer": "Lightning Seeds and Tricky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who produced Alison Moyet's Hometime album?",
+      "answers": [
+        "Guy Sigsworth",
+        "The Insects",
+        "Anne Dudley",
+        "Jolley & Swain"
+      ],
+      "correctAnswer": "The Insects",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens Hometime?",
+      "answers": [
+        "Ski",
+        "More",
+        "Yesterday's Flame",
+        "Hometime"
+      ],
+      "correctAnswer": "Yesterday's Flame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes the original Hometime album?",
+      "answers": [
+        "The Train I Ride",
+        "Do You Ever Wonder",
+        "Say It",
+        "You Don't Have to Go"
+      ],
+      "correctAnswer": "You Don't Have to Go",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which pair of songs appeared as B-sides of Should I Feel That It's Over?",
+      "answers": [
+        "Tongue Tied and Nobody's Darling",
+        "Bilan and Sea Child",
+        "More and Ski",
+        "Home and Smaller"
+      ],
+      "correctAnswer": "Tongue Tied and Nobody's Darling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song was a B-side of Do You Ever Wonder?",
+      "answers": [
+        "Tongue Tied",
+        "Bilan",
+        "Nobody's Darling",
+        "How Long"
+      ],
+      "correctAnswer": "Bilan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two previously unheard song demos appeared on Hometime Deluxe in 2015?",
+      "answers": [
+        "More and Ski",
+        "Fire and Home",
+        "Sea Child and How Long",
+        "Dig a Hole and You and Me"
+      ],
+      "correctAnswer": "Sea Child and How Long",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which King Britt project recorded Skipping Stones with Alison Moyet?",
+      "answers": [
+        "Jazzanova",
+        "Kruder & Dorfmeister",
+        "Thievery Corporation",
+        "Sylk130"
+      ],
+      "correctAnswer": "Sylk130",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Collaborations",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which album features the French-language bonus recording Si Tu Ne Me Reviens Pas?",
+      "answers": [
+        "Hometime",
+        "Voice",
+        "Essex",
+        "The Turn"
+      ],
+      "correctAnswer": "Hometime",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who produced and arranged Alison Moyet's 2004 covers album Voice?",
+      "answers": [
+        "Guy Sigsworth",
+        "Anne Dudley",
+        "Pete Glenister",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Anne Dudley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "At which London recording studio was Voice recorded?",
+      "answers": [
+        "Abbey Road Studios",
+        "AIR Studios",
+        "Angel Studios",
+        "RAK Studios"
+      ],
+      "correctAnswer": "Angel Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens the original CD edition of Voice?",
+      "answers": [
+        "Almost Blue",
+        "The Man I Love",
+        "Cry Me a River",
+        "Windmills of Your Mind"
+      ],
+      "correctAnswer": "Windmills of Your Mind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who wrote Almost Blue, covered on Voice?",
+      "answers": [
+        "Elvis Costello",
+        "Burt Bacharach",
+        "Paul McCartney",
+        "Tom Waits"
+      ],
+      "correctAnswer": "Elvis Costello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which composer wrote the music for Je crois entendre encore, recorded by Alison Moyet?",
+      "answers": [
+        "Gabriel Fauré",
+        "Georges Bizet",
+        "Giacomo Puccini",
+        "Claude Debussy"
+      ],
+      "correctAnswer": "Georges Bizet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Classical crossover",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which songwriting partnership wrote God Give Me Strength, covered on Voice?",
+      "answers": [
+        "George and Ira Gershwin",
+        "John Lennon and Paul McCartney",
+        "Burt Bacharach and Elvis Costello",
+        "Elton John and Bernie Taupin"
+      ],
+      "correctAnswer": "Burt Bacharach and Elvis Costello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Henry Purcell aria did Alison Moyet record on Voice?",
+      "answers": [
+        "Music for a While",
+        "Fairest Isle",
+        "The Cold Song",
+        "Dido's Lament"
+      ],
+      "correctAnswer": "Dido's Lament",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Classical crossover",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which French-language Jacques Brel song features on Voice?",
+      "answers": [
+        "La Chanson des vieux amants",
+        "Ne me quitte pas",
+        "Amsterdam",
+        "Le Moribond"
+      ],
+      "correctAnswer": "La Chanson des vieux amants",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Covers",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Who wrote Cry Me a River, covered on Voice?",
+      "answers": [
+        "Cole Porter",
+        "Arthur Hamilton",
+        "Irving Berlin",
+        "Johnny Mercer"
+      ],
+      "correctAnswer": "Arthur Hamilton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song was added as a bonus track to several international editions of Voice?",
+      "answers": [
+        "Satellite",
+        "Home",
+        "Alfie",
+        "Fire"
+      ],
+      "correctAnswer": "Alfie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album variants",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which concert DVD supplied the live audio for the second disc of Voice Deluxe?",
+      "answers": [
+        "Live at Bush Hall",
+        "Minutes and Seconds",
+        "The Other Live Collection",
+        "One Blue Voice"
+      ],
+      "correctAnswer": "One Blue Voice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live releases",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song opens The Turn?",
+      "answers": [
+        "One More Time",
+        "A Guy Like You",
+        "Fire",
+        "Smaller"
+      ],
+      "correctAnswer": "One More Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song closes the original eleven-track edition of The Turn?",
+      "answers": [
+        "Senses",
+        "A Guy Like You",
+        "Fire",
+        "Home"
+      ],
+      "correctAnswer": "A Guy Like You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Album tracks",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which song became an additional studio track on The Turn Deluxe?",
+      "answers": [
+        "Dorothy",
+        "Head",
+        "Senses",
+        "Momma Momma"
+      ],
+      "correctAnswer": "Senses",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Rarities",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which two songs were B-sides of One More Time?",
+      "answers": [
+        "Fire and Home",
+        "Bilan and Tongue Tied",
+        "Sea Child and How Long",
+        "Fool, Reconsider Me and Momma Momma"
+      ],
+      "correctAnswer": "Fool, Reconsider Me and Momma Momma",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "B-sides",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which concert tribute album supplied the live recording of Head on The Turn Deluxe?",
+      "answers": [
+        "A Concert for Kirsty MacColl",
+        "The Freddie Mercury Tribute Concert",
+        "Concert for George",
+        "The Concert for Bangladesh"
+      ],
+      "correctAnswer": "A Concert for Kirsty MacColl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Live releases",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the traditional Coventry Carol, recorded by Alison Moyet: 'Thou little tiny ___'.",
+      "answers": [
+        "bird",
+        "child",
+        "star",
+        "lamb"
+      ],
+      "correctAnswer": "child",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Missing lyrics",
+        "Public domain original text",
+        "christmas",
+        "Source: https://en.wikisource.org/wiki/Coventry_Carol",
+        "Source: https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Complete the original text of Dido's Lament, recorded by Alison Moyet: 'Remember me, but ah! forget my ___'.",
+      "answers": [
+        "name",
+        "face",
+        "fate",
+        "pain"
+      ],
+      "correctAnswer": "fate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Missing lyrics",
+        "Public domain original text",
+        "Source: https://www.lieder.net/lieder/get_text.html?SettingId=17449&TextId=15622",
+        "Source: https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "internal": "Unique normalised stems; four distinct answers, correct answer present; no final bank-wide check yet.",
-    "scope": "First pass based on official discography, charts, Grammy archive, official news and secondary discography. Yazoo catalogue separate."
+    "scope": "First pass based on official discography, charts, Grammy archive, official news and secondary discography. Yazoo catalogue separate.",
+    "deluxePass": {
+      "date": "2026-11-30",
+      "added": 38,
+      "sources": [
+        "https://www.alisonmoyetmusic.com/alison-moyets-sony-albums-to-be-reissued-as-deluxe-editions/",
+        "https://www.alisonmoyetmusic.com/alison-moyet-to-release-deluxe-editions-of-hometime-voice-and-the-turn/",
+        "https://en.wikipedia.org/wiki/Voice_(Alison_Moyet_album)",
+        "https://en.wikisource.org/wiki/Coventry_Carol",
+        "https://www.lieder.net/lieder/get_text.html?SettingId=17449&TextId=15622"
+      ],
+      "scope": "Selected questions verified against official reissue announcements and Voice credits; no final external duplicates or IDs yet."
+    }
   },
   "outstanding": [
     "All ten solo albums track-by-track, original and deluxe credits, singles B-sides and rare recordings, international charts and near misses, full awards nominations, collaborations, stage and film/TV work, touring and updates through November 2026.",
     "Pictures, public-domain lyric candidates (including Voice standards; check individual rights), title completion, bank-wide duplicate and ID checks.",
     "Do not connect to live bank until authorised."
-  ]
+  ],
+  "lyrics": {
+    "added": 2,
+    "cleared": [
+      "Coventry Carol (traditional original text)",
+      "Dido's Lament (Nahum Tate died 1715)"
+    ],
+    "leads": [
+      "The Wraggle-Taggle Gypsies-O! (traditional; verify exact original text and variant)",
+      "Je crois entendre encore (original French text; verify)"
+    ],
+    "held": [
+      "Bye Bye Blackbird (1926; composer died 1970, UK status requires care)",
+      "The Man I Love (UK lyricist term requires care)"
+    ],
+    "notes": "Only public-domain original wording used; no modern recording or arrangement copied."
+  }
 }
