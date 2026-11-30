@@ -1,7 +1,7 @@
 {
   "artist": "Alison Moyet",
   "proposedPack": 812,
-  "status": "HELD — 200 written questions with provisional IDs, four public-domain missing-lyrics questions; held pack file prepared, not live",
+  "status": "HELD — 217 written questions; four public-domain lyric questions; not connected",
   "originalPacks": [
     19,
     24,
@@ -4444,6 +4444,382 @@
       ],
       "dailyEligible": true,
       "id": "music_16960"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Invisible?",
+      "answers": [
+        "21",
+        "11",
+        "17",
+        "31"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16961"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Ordinary Girl?",
+      "answers": [
+        "23",
+        "43",
+        "33",
+        "53"
+      ],
+      "correctAnswer": "43",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16962"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Sleep Like Breathing?",
+      "answers": [
+        "40",
+        "60",
+        "80",
+        "90"
+      ],
+      "correctAnswer": "80",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16963"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's It Won't Be Long?",
+      "answers": [
+        "20",
+        "35",
+        "70",
+        "50"
+      ],
+      "correctAnswer": "50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16964"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Wishing You Were Here?",
+      "answers": [
+        "72",
+        "32",
+        "42",
+        "52"
+      ],
+      "correctAnswer": "72",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16965"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's This House?",
+      "answers": [
+        "20",
+        "40",
+        "30",
+        "50"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16966"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Falling?",
+      "answers": [
+        "22",
+        "32",
+        "42",
+        "62"
+      ],
+      "correctAnswer": "42",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16967"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Whispering Your Name?",
+      "answers": [
+        "8",
+        "12",
+        "28",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16968"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Ode to Boy?",
+      "answers": [
+        "59",
+        "19",
+        "39",
+        "79"
+      ],
+      "correctAnswer": "59",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16969"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Solid Wood?",
+      "answers": [
+        "24",
+        "44",
+        "34",
+        "64"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16970"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the UK Singles Chart peak of Alison Moyet's Almost Blue / Alfie?",
+      "answers": [
+        "39",
+        "59",
+        "99",
+        "79"
+      ],
+      "correctAnswer": "99",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16971"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which singer won the British Female Solo Artist BRIT Award in both 1984 and 1986, years in which Alison Moyet is listed among the nominees?",
+      "answers": [
+        "Kate Bush",
+        "Kim Wilde",
+        "Sade",
+        "Annie Lennox"
+      ],
+      "correctAnswer": "Annie Lennox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Brit_Award_for_British_Female_Solo_Artist",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet"
+      ],
+      "dailyEligible": true,
+      "id": "music_16972"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet album reached No. 1 in New Zealand and No. 45 on the US Billboard 200?",
+      "answers": [
+        "Alf",
+        "Raindancing",
+        "Hoodoo",
+        "Essex"
+      ],
+      "correctAnswer": "Alf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "International charts",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true,
+      "id": "music_16973"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which Alison Moyet solo studio album is listed as having achieved four-times platinum certification in the UK?",
+      "answers": [
+        "Raindancing",
+        "Alf",
+        "Hometime",
+        "Voice"
+      ],
+      "correctAnswer": "Alf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true,
+      "id": "music_16974"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which 1991 Alison Moyet studio album is listed as certified silver in the UK?",
+      "answers": [
+        "Alf",
+        "Raindancing",
+        "Hoodoo",
+        "Essex"
+      ],
+      "correctAnswer": "Hoodoo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography"
+      ],
+      "dailyEligible": true,
+      "id": "music_16975"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "Which certification did both Hometime and Voice achieve in the UK?",
+      "answers": [
+        "Silver",
+        "Platinum",
+        "Double platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Alison_Moyet_discography",
+        "Source: https://metropolis-records.com/artist/alison-moyet"
+      ],
+      "dailyEligible": true,
+      "id": "music_16976"
+    },
+    {
+      "category": "Music",
+      "topic": "Alison Moyet",
+      "question": "What was the peak of Key on the Official UK Vinyl Albums Chart?",
+      "answers": [
+        "6",
+        "2",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Alison Moyet",
+        "Artist: Alison Moyet",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12673/alison-moyet/"
+      ],
+      "dailyEligible": true,
+      "id": "music_16977"
     }
   ],
   "checks": {
@@ -4852,23 +5228,53 @@
     "idReservation": {
       "range": [
         "music_16761",
-        "music_16960"
+        "music_16977"
       ],
-      "count": 200,
+      "count": 217,
       "highestExistingOrReservedMusicId": 16760,
       "scope": "ZIP and listed connected, held and staged files; revalidate before integration."
     },
     "heldPackFile": {
       "path": "quiz_pack812.js",
-      "count": 200,
-      "commit": "b0df23baba0004b0e00ed5d6a45dda9adde7746d"
+      "count": 217,
+      "commit": "2fcf421e8a5db196333b827917a21ef76faea7f3"
+    },
+    "closingChartPass": {
+      "date": "2026-11-30",
+      "addedIds": [
+        "music_16961",
+        "music_16962",
+        "music_16963",
+        "music_16964",
+        "music_16965",
+        "music_16966",
+        "music_16967",
+        "music_16968",
+        "music_16969",
+        "music_16970",
+        "music_16971",
+        "music_16972",
+        "music_16973",
+        "music_16974",
+        "music_16975",
+        "music_16976",
+        "music_16977"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/12673/alison-moyet/",
+        "https://en.wikipedia.org/wiki/Alison_Moyet_discography",
+        "https://en.wikipedia.org/wiki/Brit_Award_for_British_Female_Solo_Artist",
+        "https://metropolis-records.com/artist/alison-moyet"
+      ],
+      "notes": "Eleven omitted main UK chart peaks and Key vinyl chart peak directly checked in Official Charts. BRIT 1984/1986 nominee lists supported by secondary award tables; certification statements supported by secondary discography and label biography, not direct BPI records. New IDs provisional, exact external duplicate check outstanding. Classic Pop, Goldene Europa, Virgin Media awards still lack reliable primary category confirmation."
     }
   },
   "outstanding": [
     "Complete remaining catalogue and award checks, especially UK singles peaks not yet covered, individual certifications, minor awards and nominations; factual review remains open.",
     "Picture file transfer, app rendering, artwork permission and masking; contextual drafts held separately.",
     "Revalidate IDs and any new or revised stems against the bank and both branches before integration.",
-    "Do not connect to live bank until authorised."
+    "Do not connect to live bank until authorised.",
+    "Seventeen additional chart/award/certification questions and provisional IDs need external duplicate checks; direct BPI confirmation and lesser awards still open."
   ],
   "lyrics": {
     "added": 4,
@@ -5085,7 +5491,24 @@
     "music_16957",
     "music_16958",
     "music_16959",
-    "music_16960"
+    "music_16960",
+    "music_16961",
+    "music_16962",
+    "music_16963",
+    "music_16964",
+    "music_16965",
+    "music_16966",
+    "music_16967",
+    "music_16968",
+    "music_16969",
+    "music_16970",
+    "music_16971",
+    "music_16972",
+    "music_16973",
+    "music_16974",
+    "music_16975",
+    "music_16976",
+    "music_16977"
   ],
   "pictures": {
     "photos": [
