@@ -6014,8 +6014,9 @@
           ]
         },
         "virginMedia": {
-          "status": "Secondary table specifically reports Best Comeback nomination in 2004, citing Virgin.net Music Awards archived 5 May 2005; original nominee list still not recovered. No question added.",
-          "source": "https://en.wikipedia.org/wiki/Alison_Moyet"
+          "status": "UNRESOLVED: 2004 Best Comeback nomination listed by English Wikipedia, citing Virgin.net Music Awards archive dated 5 May 2005. Search on 30 November 2026 for original award and contemporary corroboration found only derivative copies, not an independent source. Do not treat copies as independent confirmation. No question added. Hold for original nomination list or independent contemporary source.",
+          "source": "https://en.wikipedia.org/wiki/Alison_Moyet",
+          "checked": "2026-11-30"
         }
       },
       "contemporaryTradePress": {
@@ -6058,7 +6059,7 @@
     }
   },
   "outstanding": [
-    "Virgin Media Best Comeback nomination original evidence remains outstanding. Classic Pop award and runner-up questions added and checked; BPI verification resolved.",
+    "One identifiable award lead remains unresolved: Virgin Media Best Comeback nomination (2004); independent or original evidence needed. Classic Pop and BPI resolved. Do not repeat identical searches or mark completed without agreed exception.",
     "Picture assets: four licensed contextual photo drafts and ten cover drafts; downloads and cover rights unresolved.",
     "Final integration and bank-wide ID check before connecting when Neon permits."
   ],
