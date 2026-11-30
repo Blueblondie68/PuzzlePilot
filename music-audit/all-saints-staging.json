@@ -1,7 +1,7 @@
 {
   "artist": "All Saints",
   "proposedPack": 814,
-  "status": "HELD — 206 written questions; named evidence and picture blockers remain; no live connection",
+  "status": "HELD — 206 written questions; move to next artist, unresolved evidence and pictures recorded for later; no live connection",
   "originalPacks": [
     21,
     82
@@ -5326,12 +5326,13 @@
       "classicPop": "Publisher confirms 2018 reader poll results published in issue 49, 30 January 2019; results not visible in public announcement. https://www.classicpopmag.com/news/issue-49-classic-pop-on-sale/",
       "viva": "German awards list agrees with English group entry on 1998 international newcomer, but no independent contemporary or primary report retrieved. No question added.",
       "validation": "Only source tag changed; no new question text or IDs."
-    }
+    },
+    "handover": "2026-11-30: prioritise meaningful quiz coverage; stop repeated checks of inaccessible obscure award sources. Retain 206 validated written questions, do not mark complete or connect."
   },
   "outstanding": [
-    "Remaining factual and catalogue verification, especially credits and less common singles/release variants; direct RIAA/other international certifications and unresolved award results including Classic Pop 2018.",
-    "Photo files and actual picture testing, lawful cover reuse and masking; no confirmed copyright-permitted performed lyrics yet.",
-    "Recheck any changes and IDs before connecting to live bank; Neon block remains."
+    "Deferred evidence: Classic Pop 2018 results (issue 49), direct RIAA record (platinum corroborated by contemporary trade report), VIVA Comet primary corroboration; do not repeatedly chase obscure results.",
+    "Photo files, picture testing, lawful cover reuse and masking remain outstanding. No confirmed eligible missing lyrics identified.",
+    "One optional Music Week award draft remains unnumbered and outside pack, pending bank-wide checks if retained. Recheck current bank and IDs before deployment; Neon block remains."
   ],
   "pictures": {
     "status": "Candidate questions staged; Wikimedia original URL retried in local container, DNS resolution failed (curl 6); no binaries or IDs; no app testing. Cover permission unresolved.",
