@@ -10182,5 +10182,105 @@ module.exports = [
             "Cast",
             "Source: https://www.007.com/page/47/?cat=missions&id=drno"
         ]
+    },
+    {
+        "id": "film_5831",
+        "question": "In which BAFTA category were Chris Corbould and Kevin Tod Haug nominated for Quantum of Solace?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Special Visual Effects",
+            "Editing"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Quantum of Solace",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Quantum of Solace",
+            "2008",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2009"
+        ]
+    },
+    {
+        "id": "film_5832",
+        "question": "Which BAFTA category nominated Stuart Wilson and his colleagues for Skyfall?",
+        "answers": [
+            "Production Design",
+            "Special Visual Effects",
+            "Editing",
+            "Sound"
+        ],
+        "correctAnswer": "Sound",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2013"
+        ]
+    },
+    {
+        "id": "film_5833",
+        "question": "Which category did Thomas Newman win at the 2014 Grammys for Skyfall?",
+        "answers": [
+            "Best Score Soundtrack for Visual Media",
+            "Best Compilation Soundtrack for Visual Media",
+            "Best Song Written for Visual Media",
+            "Best Instrumental Composition"
+        ],
+        "correctAnswer": "Best Score Soundtrack for Visual Media",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-for-visual-media/2014/"
+        ]
+    },
+    {
+        "id": "film_5834",
+        "question": "Which film beat No Time to Die to the 2022 BAFTA for Sound?",
+        "answers": [
+            "A Quiet Place Part II",
+            "Dune",
+            "West Side Story",
+            "Last Night in Soho"
+        ],
+        "correctAnswer": "Dune",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2022"
+        ]
     }
 ];

@@ -7353,14 +7353,14 @@ module.exports = [
     },
     {
         "id": "film_5421",
-        "question": "In Live and Let Die, how does Bond manage to make the Lovers card appear when Solitaire offers him a reading?",
+        "question": "Which henchman does Sheriff J. W. Pepper apprehend during the Louisiana boat chase in Live and Let Die?",
         "answers": [
-            "He takes the card from her first reading",
-            "He uses a magnetic table to bring it to the top",
-            "He gives her a deck made up entirely of Lovers cards",
-            "He gets Quarrel Jr. to replace the chosen card behind her back"
+            "Tee Hee",
+            "Whisper",
+            "Baron Samedi",
+            "Adam"
         ],
-        "correctAnswer": "He gives her a deck made up entirely of Lovers cards",
+        "correctAnswer": "Adam",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Live and Let Die",
@@ -7373,19 +7373,19 @@ module.exports = [
             "Storyline",
             "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+            "Source: https://www.007.com/focus-week-sheriff-j-w-pepper/"
         ]
     },
     {
         "id": "film_5422",
-        "question": "In The Man with the Golden Gun, how does Bond fool Scaramanga during the duel in the funhouse?",
+        "question": "Who plays Rodney, the gangster brought to Scaramanga’s island in the opening of The Man with the Golden Gun?",
         "answers": [
-            "He leaves his watch playing a recording of his footsteps",
-            "He takes the place of the wax figure of himself",
-            "He poses as Nick Nack",
-            "He hides in the observation booth and speaks over a microphone"
+            "Richard Loo",
+            "Soon-Tek Oh",
+            "Clifton James",
+            "Marc Lawrence"
         ],
-        "correctAnswer": "He takes the place of the wax figure of himself",
+        "correctAnswer": "Marc Lawrence",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Man with the Golden Gun",
@@ -7395,10 +7395,10 @@ module.exports = [
             "Film: The Man with the Golden Gun",
             "1974",
             "Action",
-            "Storyline",
+            "Cast",
             "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+            "Source: https://www.007.com/page/2/?cat=missions&id=tnd"
         ]
     },
     {
@@ -8707,6 +8707,31 @@ module.exports = [
             "Spy Films",
             "Music",
             "Source: https://www.007magazine.co.uk/factfiles/factfiles_cr67.htm"
+        ]
+    },
+    {
+        "id": "film_5830",
+        "question": "For which film did Gordon K. McCallum win the 1972 Oscar for Sound when he was also nominated for Diamonds Are Forever?",
+        "answers": [
+            "The French Connection",
+            "Fiddler on the Roof",
+            "Kotch",
+            "Mary, Queen of Scots"
+        ],
+        "correctAnswer": "Fiddler on the Roof",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1972"
         ]
     }
 ];
