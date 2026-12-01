@@ -1611,5 +1611,2443 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt5164214/awards/"
         ]
+    },
+    {
+        "id": "film_8855",
+        "question": "In Ocean's 11 (1960), which member of the eleven provides the voice-over at the beginning?",
+        "answers": [
+            "Sam Harmon",
+            "Mushy O'Connors",
+            "Jimmy Foster",
+            "Josh Howard"
+        ],
+        "correctAnswer": "Mushy O'Connors",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8856",
+        "question": "In Ocean's 11 (1960), who is involved with Jimmy Foster's mother and becomes suspicious of the group?",
+        "answers": [
+            "Spyros Acebos",
+            "Sam Harmon",
+            "Duke Santos",
+            "Roger Corneal"
+        ],
+        "correctAnswer": "Duke Santos",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8857",
+        "question": "In Ocean's 11 (1960), who dies shortly after the robbery, forcing the gang to change its plans?",
+        "answers": [
+            "Josh Howard",
+            "Sam Harmon",
+            "Jimmy Foster",
+            "Tony Bergdorf"
+        ],
+        "correctAnswer": "Tony Bergdorf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8858",
+        "question": "In Ocean's 11 (1960), what serves as the gang's collection vehicle during the robbery?",
+        "answers": [
+            "A rubbish lorry",
+            "A laundry van",
+            "A taxi",
+            "A casino shuttle bus"
+        ],
+        "correctAnswer": "A rubbish lorry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8859",
+        "question": "In Ocean's 11 (1960), what is Tony Bergdorf's former trade?",
+        "answers": [
+            "Accountant",
+            "Electrician",
+            "Mechanic",
+            "Photographer"
+        ],
+        "correctAnswer": "Electrician",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8860",
+        "question": "In Ocean's 11 (1960), what does Duke offer the group in exchange for keeping their part in the robbery quiet?",
+        "answers": [
+            "Safe passage to Los Angeles",
+            "Jobs in his casinos",
+            "His silence for a share of the money",
+            "A chance to place the blame on Acebos"
+        ],
+        "correctAnswer": "His silence for a share of the money",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8861",
+        "question": "In Ocean's 11 (1960), who plays Sam Harmon?",
+        "answers": [
+            "Peter Lawford",
+            "Joey Bishop",
+            "Richard Conte",
+            "Dean Martin"
+        ],
+        "correctAnswer": "Dean Martin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8862",
+        "question": "In Ocean's 11 (1960), who plays Jimmy Foster?",
+        "answers": [
+            "Peter Lawford",
+            "Joey Bishop",
+            "Dean Martin",
+            "Henry Silva"
+        ],
+        "correctAnswer": "Peter Lawford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8863",
+        "question": "In Ocean's 11 (1960), who plays Mushy O'Connors?",
+        "answers": [
+            "Sammy Davis Jr.",
+            "Joey Bishop",
+            "Peter Lawford",
+            "Buddy Lester"
+        ],
+        "correctAnswer": "Joey Bishop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8864",
+        "question": "In Ocean's 11 (1960), who plays Tony Bergdorf?",
+        "answers": [
+            "Cesar Romero",
+            "Akim Tamiroff",
+            "Richard Conte",
+            "Norman Fell"
+        ],
+        "correctAnswer": "Richard Conte",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8865",
+        "question": "In Ocean's 11 (1960), who plays Spyros Acebos?",
+        "answers": [
+            "Cesar Romero",
+            "Richard Conte",
+            "Akim Tamiroff",
+            "Henry Silva"
+        ],
+        "correctAnswer": "Akim Tamiroff",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8866",
+        "question": "In Ocean's 11 (1960), which character is played by Patrice Wymore?",
+        "answers": [
+            "Beatrice Ocean",
+            "Mrs Bergdorf",
+            "Violet Foster",
+            "Adele Ekstrom"
+        ],
+        "correctAnswer": "Adele Ekstrom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8867",
+        "question": "In Ocean's 11 (1960), which two writers are credited with the screenplay?",
+        "answers": [
+            "Harry Brown and Charles Lederer",
+            "Jack Golden Russell and George Clayton Johnson",
+            "Ted Griffin and George Nolfi",
+            "Brian Koppelman and David Levien"
+        ],
+        "correctAnswer": "Harry Brown and Charles Lederer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Production",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8868",
+        "question": "In Ocean's 11 (1960), who was the director of photography?",
+        "answers": [
+            "Joseph Ruttenberg",
+            "William H. Daniels",
+            "Robert Surtees",
+            "Charles Lang"
+        ],
+        "correctAnswer": "William H. Daniels",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Production",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8869",
+        "question": "In Ocean's 11 (1960), which song does Sammy Davis Jr. perform as Josh Howard?",
+        "answers": [
+            "Luck Be a Lady",
+            "The Lady Is a Tramp",
+            "Eee-O Eleven",
+            "I've Got You Under My Skin"
+        ],
+        "correctAnswer": "Eee-O Eleven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Music",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8870",
+        "question": "In Ocean's Eleven, what kind of hearing is Danny attending when he is first seen in prison?",
+        "answers": [
+            "A trial for a second offence",
+            "A prison disciplinary hearing",
+            "A bail hearing",
+            "A parole hearing"
+        ],
+        "correctAnswer": "A parole hearing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8871",
+        "question": "In Ocean's Eleven, what is Rusty doing for a group of young actors when Danny finds him in Los Angeles?",
+        "answers": [
+            "Teaching them to play poker",
+            "Training them to be stunt drivers",
+            "Managing a casting call",
+            "Giving them a tour of a film studio"
+        ],
+        "correctAnswer": "Teaching them to play poker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8872",
+        "question": "In Ocean's Eleven, for what skill does Danny recruit Linus Caldwell?",
+        "answers": [
+            "Driving",
+            "Pickpocketing",
+            "Acrobatics",
+            "Surveillance"
+        ],
+        "correctAnswer": "Pickpocketing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8873",
+        "question": "In Ocean's Eleven, where does Danny go to find Linus Caldwell?",
+        "answers": [
+            "Reno",
+            "Atlantic City",
+            "Chicago",
+            "Miami"
+        ],
+        "correctAnswer": "Chicago",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8874",
+        "question": "In Ocean's Eleven, what is Basher Tarr's speciality?",
+        "answers": [
+            "Forgery",
+            "Acrobatics",
+            "Disguises",
+            "Explosives"
+        ],
+        "correctAnswer": "Explosives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8875",
+        "question": "In Ocean's Eleven, which recruit is responsible for the team's surveillance equipment?",
+        "answers": [
+            "Livingston Dell",
+            "Basher Tarr",
+            "Reuben Tishkoff",
+            "Saul Bloom"
+        ],
+        "correctAnswer": "Livingston Dell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8876",
+        "question": "In Ocean's Eleven, what public event leaves the vault especially full on the night of the robbery?",
+        "answers": [
+            "A film premiere",
+            "A boxing match",
+            "A blackjack championship",
+            "A charity auction"
+        ],
+        "correctAnswer": "A boxing match",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8877",
+        "question": "In Ocean's Eleven, under what guise does Linus confront Frank Catton in the casino?",
+        "answers": [
+            "A hotel doctor",
+            "A boxing promoter",
+            "A gaming commission officer",
+            "A casino security guard"
+        ],
+        "correctAnswer": "A gaming commission officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8878",
+        "question": "In Ocean's Eleven, what happens to Danny after the robbery when Benedict cannot prove the theft?",
+        "answers": [
+            "He is extradited to Europe",
+            "He is placed in witness protection",
+            "He is arrested for impersonating a policeman",
+            "He is returned to prison for breaking parole"
+        ],
+        "correctAnswer": "He is returned to prison for breaking parole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8879",
+        "question": "In Ocean's Eleven, where does the crew share a quiet moment together after the heist?",
+        "answers": [
+            "At the Bellagio fountains",
+            "Outside the boxing ring",
+            "At Reuben's house",
+            "On the airport runway"
+        ],
+        "correctAnswer": "At the Bellagio fountains",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8880",
+        "question": "In Ocean's Eleven, who plays Linus Caldwell?",
+        "answers": [
+            "Casey Affleck",
+            "Matt Damon",
+            "Scott Caan",
+            "Eddie Jemison"
+        ],
+        "correctAnswer": "Matt Damon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8881",
+        "question": "In Ocean's Eleven, who plays Reuben Tishkoff?",
+        "answers": [
+            "Carl Reiner",
+            "Bernie Mac",
+            "Elliott Gould",
+            "Andy García"
+        ],
+        "correctAnswer": "Elliott Gould",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8882",
+        "question": "In Ocean's Eleven, who plays Saul Bloom?",
+        "answers": [
+            "Elliott Gould",
+            "Don Cheadle",
+            "Eddie Jemison",
+            "Carl Reiner"
+        ],
+        "correctAnswer": "Carl Reiner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8883",
+        "question": "In Ocean's Eleven, who plays Basher Tarr?",
+        "answers": [
+            "Bernie Mac",
+            "Shaobo Qin",
+            "Scott Caan",
+            "Don Cheadle"
+        ],
+        "correctAnswer": "Don Cheadle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8884",
+        "question": "In Ocean's Eleven, who plays Livingston Dell?",
+        "answers": [
+            "Eddie Jemison",
+            "Casey Affleck",
+            "Scott Caan",
+            "Carl Reiner"
+        ],
+        "correctAnswer": "Eddie Jemison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8885",
+        "question": "In Ocean's Eleven, which actors play the Malloy brothers?",
+        "answers": [
+            "Matt Damon and Casey Affleck",
+            "Casey Affleck and Scott Caan",
+            "Eddie Jemison and Scott Caan",
+            "Elliott Gould and Carl Reiner"
+        ],
+        "correctAnswer": "Casey Affleck and Scott Caan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8886",
+        "question": "In Ocean's Eleven, which performer plays the Amazing Yen?",
+        "answers": [
+            "Don Cheadle",
+            "Eddie Jemison",
+            "Shaobo Qin",
+            "Casey Affleck"
+        ],
+        "correctAnswer": "Shaobo Qin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8887",
+        "question": "In Ocean's Eleven, under what name does Steven Soderbergh take his cinematography credit?",
+        "answers": [
+            "Sam Lowry",
+            "Alan Smithee",
+            "John H. Watson",
+            "Peter Andrews"
+        ],
+        "correctAnswer": "Peter Andrews",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8888",
+        "question": "In Ocean's Eleven, which piece by Claude Debussy accompanies the scene at the Bellagio fountains?",
+        "answers": [
+            "Clair de lune",
+            "Arabesque No. 1",
+            "Rêverie",
+            "La fille aux cheveux de lin"
+        ],
+        "correctAnswer": "Clair de lune",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Music",
+            "Source: https://www.rte.ie/entertainment/music-reviews/2002/0220/448648-oceans11/"
+        ]
+    },
+    {
+        "id": "film_8889",
+        "question": "In Ocean's Eleven, which singer's recording of A Little Less Conversation appears on the soundtrack?",
+        "answers": [
+            "Dean Martin",
+            "Elvis Presley",
+            "Perry Como",
+            "Bobby Darin"
+        ],
+        "correctAnswer": "Elvis Presley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Music",
+            "Source: https://www.rte.ie/entertainment/music-reviews/2002/0220/448648-oceans11/"
+        ]
+    },
+    {
+        "id": "film_8890",
+        "question": "In Ocean's Eleven, who performs Papa Loves Mambo on the soundtrack?",
+        "answers": [
+            "Dean Martin",
+            "Frank Sinatra",
+            "Perry Como",
+            "Bobby Darin"
+        ],
+        "correctAnswer": "Perry Como",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Music",
+            "Source: https://www.rte.ie/entertainment/music-reviews/2002/0220/448648-oceans11/"
+        ]
+    },
+    {
+        "id": "film_8891",
+        "question": "In Ocean's Twelve, what kind of business does Rusty run after the first film's robbery?",
+        "answers": [
+            "A nightclub",
+            "A car dealership",
+            "A television studio",
+            "A hotel"
+        ],
+        "correctAnswer": "A hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8892",
+        "question": "In Ocean's Twelve, why is the crew still short of the amount Benedict demands even after pooling their remaining money?",
+        "answers": [
+            "Some of them have already spent much of their shares",
+            "Their money is frozen in a Dutch bank",
+            "Roman police have seized all their cash",
+            "The Night Fox has stolen the money from Reuben"
+        ],
+        "correctAnswer": "Some of them have already spent much of their shares",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8893",
+        "question": "In Ocean's Twelve, who exposed the team's identities to Benedict?",
+        "answers": [
+            "Gaspar LeMarc",
+            "The Night Fox",
+            "Matsui",
+            "Isabel Lahiri"
+        ],
+        "correctAnswer": "The Night Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8894",
+        "question": "In Ocean's Twelve, where is the Night Fox's villa?",
+        "answers": [
+            "On Lake Geneva",
+            "On Lake Garda",
+            "On Lake Como",
+            "On Lake Maggiore"
+        ],
+        "correctAnswer": "On Lake Como",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8895",
+        "question": "In Ocean's Twelve, what does Danny take from the Night Fox's villa?",
+        "answers": [
+            "A jewellery case",
+            "A collection of rare watches",
+            "A suitcase of cash",
+            "Paintings"
+        ],
+        "correctAnswer": "Paintings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8896",
+        "question": "In Ocean's Twelve, why is the Night Fox determined to beat Danny?",
+        "answers": [
+            "He resents his mentor treating Danny as the better thief",
+            "He wants Benedict to finance a casino for him",
+            "He hopes to join Isabel's investigative team",
+            "He wants to inherit Danny's name"
+        ],
+        "correctAnswer": "He resents his mentor treating Danny as the better thief",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8897",
+        "question": "In Ocean's Twelve, what does the Night Fox do in the museum's laser sequence?",
+        "answers": [
+            "He switches off the lights and walks straight through",
+            "He moves through the beams in a dance-like routine",
+            "He hides in an exhibit crate",
+            "He persuades the curator to take him to the display"
+        ],
+        "correctAnswer": "He moves through the beams in a dance-like routine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8898",
+        "question": "In Ocean's Twelve, who comes to get the crew out after the Rome arrests?",
+        "answers": [
+            "Benedict",
+            "Toulour",
+            "Linus's mother",
+            "Reuben's lawyer"
+        ],
+        "correctAnswer": "Linus's mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8899",
+        "question": "In Ocean's Twelve, what game is the group playing when Rusty and Isabel arrive together at the end?",
+        "answers": [
+            "Blackjack",
+            "Baccarat",
+            "Bridge",
+            "Poker"
+        ],
+        "correctAnswer": "Poker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8900",
+        "question": "In Ocean's Twelve, who plays master thief Gaspar LeMarc?",
+        "answers": [
+            "Albert Finney",
+            "Vincent Cassel",
+            "Robbie Coltrane",
+            "Eddie Izzard"
+        ],
+        "correctAnswer": "Albert Finney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8901",
+        "question": "In Ocean's Twelve, who plays Linus's mother, Molly Star?",
+        "answers": [
+            "Cherry Jones",
+            "Catherine Zeta-Jones",
+            "Julia Roberts",
+            "Ellen Barkin"
+        ],
+        "correctAnswer": "Cherry Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8902",
+        "question": "In Ocean's Twelve, who plays Roman Nagel, the crew's specialist contact?",
+        "answers": [
+            "Albert Finney",
+            "Eddie Izzard",
+            "Robbie Coltrane",
+            "Topher Grace"
+        ],
+        "correctAnswer": "Eddie Izzard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8903",
+        "question": "In Ocean's Twelve, which actor playing himself describes having lost his television job when Rusty finds him?",
+        "answers": [
+            "Bruce Willis",
+            "Matt Damon",
+            "Topher Grace",
+            "Joshua Jackson"
+        ],
+        "correctAnswer": "Topher Grace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Twelve"
+        ]
+    },
+    {
+        "id": "film_8904",
+        "question": "In Ocean's Twelve, which act is associated with the track used for the Night Fox's dance through the security lasers?",
+        "answers": [
+            "Air",
+            "Daft Punk",
+            "Cassius",
+            "La Caution"
+        ],
+        "correctAnswer": "La Caution",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Music",
+            "Source: https://www.imdb.com/title/tt0349903/faq/"
+        ]
+    },
+    {
+        "id": "film_8905",
+        "question": "In Ocean's Twelve, which member of the ensemble received a 2005 BET Best Actor nomination that also recognised Hotel Rwanda and After the Sunset?",
+        "answers": [
+            "Don Cheadle",
+            "Bernie Mac",
+            "Brad Pitt",
+            "Matt Damon"
+        ],
+        "correctAnswer": "Don Cheadle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0349903/awards"
+        ]
+    },
+    {
+        "id": "film_8906",
+        "question": "In Ocean's Thirteen, what happens to Reuben when he loses his share of the hotel?",
+        "answers": [
+            "He is taken into police custody",
+            "He suffers a heart attack",
+            "He is forced to leave the country",
+            "He buys out a rival casino"
+        ],
+        "correctAnswer": "He suffers a heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8907",
+        "question": "In Ocean's Thirteen, what name does Willy Bank give his new casino hotel?",
+        "answers": [
+            "The Greco",
+            "The Bellagio",
+            "The Bank",
+            "The Riviera"
+        ],
+        "correctAnswer": "The Bank",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8908",
+        "question": "In Ocean's Thirteen, why do the crew need Benedict to provide more money?",
+        "answers": [
+            "They have to pay off Bank's security staff",
+            "They lose a case of diamonds in transit",
+            "Reuben demands his original stake back",
+            "Their drilling machine breaks down"
+        ],
+        "correctAnswer": "Their drilling machine breaks down",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8909",
+        "question": "In Ocean's Thirteen, what earlier project was the original drilling machine built for?",
+        "answers": [
+            "The Channel Tunnel",
+            "The Panama Canal",
+            "The Hoover Dam",
+            "The Las Vegas Monorail"
+        ],
+        "correctAnswer": "The Channel Tunnel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8910",
+        "question": "In Ocean's Thirteen, why does Linus pose as a man named Lenny Pepperidge?",
+        "answers": [
+            "To convince the genuine reviewer to leave",
+            "To get close to Abigail Sponder",
+            "To take Livingston's place at the tables",
+            "To raise the money they need from Benedict"
+        ],
+        "correctAnswer": "To get close to Abigail Sponder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8911",
+        "question": "In Ocean's Thirteen, who intercepts the crew on the roof while they are trying to leave with the diamonds?",
+        "answers": [
+            "Terry Benedict",
+            "Willy Bank",
+            "François Toulour",
+            "Roman Nagel"
+        ],
+        "correctAnswer": "François Toulour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8912",
+        "question": "In Ocean's Thirteen, on which television show does Benedict have to talk about the charity donation?",
+        "answers": [
+            "The Tonight Show",
+            "Late Show with David Letterman",
+            "Larry King Live",
+            "The Oprah Winfrey Show"
+        ],
+        "correctAnswer": "The Oprah Winfrey Show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8913",
+        "question": "In Ocean's Thirteen, who plays FBI agent Robert Caldwell?",
+        "answers": [
+            "Bob Einstein",
+            "Eddie Izzard",
+            "Elliott Gould",
+            "Andy García"
+        ],
+        "correctAnswer": "Bob Einstein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8914",
+        "question": "In Ocean's Thirteen, who plays the genuine hotel reviewer?",
+        "answers": [
+            "Bob Einstein",
+            "David Paymer",
+            "Eddie Jemison",
+            "Carl Reiner"
+        ],
+        "correctAnswer": "David Paymer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8915",
+        "question": "In Ocean's Thirteen, which writing partners are credited with the screenplay?",
+        "answers": [
+            "Ted Griffin and George Nolfi",
+            "Steven Soderbergh and Ted Griffin",
+            "Brian Koppelman and David Levien",
+            "Gary Ross and Olivia Milch"
+        ],
+        "correctAnswer": "Brian Koppelman and David Levien",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8916",
+        "question": "In Ocean's Thirteen, which film festival screened the film out of competition?",
+        "answers": [
+            "Venice",
+            "Berlin",
+            "Toronto",
+            "Cannes"
+        ],
+        "correctAnswer": "Cannes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen"
+        ]
+    },
+    {
+        "id": "film_8917",
+        "question": "In Ocean's 8, what special skill does Debbie need from Amita?",
+        "answers": [
+            "Working with fine jewellery",
+            "Designing evening gowns",
+            "Valuing paintings",
+            "Managing the kitchen"
+        ],
+        "correctAnswer": "Working with fine jewellery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8918",
+        "question": "In Ocean's 8, what special skill does Constance bring to the team?",
+        "answers": [
+            "Acting",
+            "Pickpocketing",
+            "Jewellery appraisal",
+            "Photography"
+        ],
+        "correctAnswer": "Pickpocketing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8919",
+        "question": "In Ocean's 8, why is Rose Weil willing to join the team?",
+        "answers": [
+            "She has lost her invitation to the gala",
+            "She faces a large tax debt",
+            "She wants a new job at Cartier",
+            "She hopes to buy back a painting"
+        ],
+        "correctAnswer": "She faces a large tax debt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8920",
+        "question": "In Ocean's 8, what job does Lou pose as doing inside the gala?",
+        "answers": [
+            "Photographer",
+            "Security officer",
+            "Nutritionist",
+            "Jewellery appraiser"
+        ],
+        "correctAnswer": "Nutritionist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8921",
+        "question": "In Ocean's 8, who appears to find the missing necklace and thereby helps end the search?",
+        "answers": [
+            "Constance",
+            "Amita",
+            "Rose",
+            "Tammy"
+        ],
+        "correctAnswer": "Tammy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8922",
+        "question": "In Ocean's 8, in which room does Daphne go to be ill after eating at the gala?",
+        "answers": [
+            "A bathroom",
+            "The museum café",
+            "A changing room",
+            "A first-aid room"
+        ],
+        "correctAnswer": "A bathroom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8923",
+        "question": "In Ocean's 8, why does Debbie want Claude Becker implicated in the theft?",
+        "answers": [
+            "He owes Danny money",
+            "He betrayed her and was responsible for her imprisonment",
+            "He is trying to sell stolen jewels from Rose",
+            "He has threatened to expose Lou's identity"
+        ],
+        "correctAnswer": "He betrayed her and was responsible for her imprisonment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8924",
+        "question": "In Ocean's 8, who is Nine Ball's younger sister, whom she calls for help?",
+        "answers": [
+            "Penelope",
+            "Rose",
+            "Veronica",
+            "Amita"
+        ],
+        "correctAnswer": "Veronica",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8925",
+        "question": "In Ocean's 8, what does Debbie do at the very end after the team has divided the proceeds?",
+        "answers": [
+            "She takes Rose to Cartier",
+            "She opens a gallery with Claude",
+            "She goes back to prison",
+            "She visits Danny's grave"
+        ],
+        "correctAnswer": "She visits Danny's grave",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8926",
+        "question": "In Ocean's 8, who plays Lou Miller?",
+        "answers": [
+            "Cate Blanchett",
+            "Sarah Paulson",
+            "Anne Hathaway",
+            "Sandra Bullock"
+        ],
+        "correctAnswer": "Cate Blanchett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8927",
+        "question": "In Ocean's 8, who plays Daphne Kluger?",
+        "answers": [
+            "Cate Blanchett",
+            "Anne Hathaway",
+            "Mindy Kaling",
+            "Sarah Paulson"
+        ],
+        "correctAnswer": "Anne Hathaway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8928",
+        "question": "In Ocean's 8, who plays the jeweller Amita?",
+        "answers": [
+            "Awkwafina",
+            "Sarah Paulson",
+            "Mindy Kaling",
+            "Rihanna"
+        ],
+        "correctAnswer": "Mindy Kaling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8929",
+        "question": "In Ocean's 8, who plays Constance?",
+        "answers": [
+            "Mindy Kaling",
+            "Rihanna",
+            "Helena Bonham Carter",
+            "Awkwafina"
+        ],
+        "correctAnswer": "Awkwafina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8930",
+        "question": "In Ocean's 8, who plays Tammy?",
+        "answers": [
+            "Sarah Paulson",
+            "Cate Blanchett",
+            "Anne Hathaway",
+            "Mindy Kaling"
+        ],
+        "correctAnswer": "Sarah Paulson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8931",
+        "question": "In Ocean's 8, who plays Claude Becker?",
+        "answers": [
+            "James Corden",
+            "Richard Armitage",
+            "Damian Lewis",
+            "Matt Damon"
+        ],
+        "correctAnswer": "Richard Armitage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8932",
+        "question": "In Ocean's 8, which editor-in-chief appears as herself at the gala?",
+        "answers": [
+            "Grace Coddington",
+            "Carine Roitfeld",
+            "Anna Wintour",
+            "Diana Vreeland"
+        ],
+        "correctAnswer": "Anna Wintour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8933",
+        "question": "In Ocean's 8, who co-wrote the screenplay with Gary Ross?",
+        "answers": [
+            "Sarah Edwards",
+            "Ted Griffin",
+            "George Nolfi",
+            "Olivia Milch"
+        ],
+        "correctAnswer": "Olivia Milch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8934",
+        "question": "In Ocean's 8, who was the director of photography?",
+        "answers": [
+            "Eigil Bryld",
+            "Steven Soderbergh",
+            "Barry Ackroyd",
+            "Roger Deakins"
+        ],
+        "correctAnswer": "Eigil Bryld",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8935",
+        "question": "In Ocean's 8, at which Lincoln Center hall did the film premiere?",
+        "answers": [
+            "David Geffen Hall",
+            "Alice Tully Hall",
+            "David H. Koch Theater",
+            "The Metropolitan Opera House"
+        ],
+        "correctAnswer": "Alice Tully Hall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8936",
+        "question": "In Ocean's 11 (1960), why does Tony agree to take part after initially refusing?",
+        "answers": [
+            "He learns Jimmy has lost the group’s money",
+            "He hopes to buy a casino with Sam Harmon",
+            "He learns he has a fatal heart condition and wants to provide for his son",
+            "He is told he will be sent back to prison if he refuses"
+        ],
+        "correctAnswer": "He learns he has a fatal heart condition and wants to provide for his son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8937",
+        "question": "In Ocean's 11 (1960), which former member of the unit wants to stop relying on his wealthy mother?",
+        "answers": [
+            "Josh Howard",
+            "Mushy O'Connors",
+            "Jimmy Foster",
+            "Tony Bergdorf"
+        ],
+        "correctAnswer": "Jimmy Foster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8938",
+        "question": "In Ocean's 11 (1960), what kind of work does Sam Harmon do in Las Vegas?",
+        "answers": [
+            "He drives a rubbish lorry",
+            "He handles security at a casino",
+            "He is an electrician",
+            "He is a lounge singer"
+        ],
+        "correctAnswer": "He is a lounge singer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8939",
+        "question": "In Ocean's Eleven, who plays Danny Ocean in the remake?",
+        "answers": [
+            "George Clooney",
+            "Brad Pitt",
+            "Matt Damon",
+            "Andy García"
+        ],
+        "correctAnswer": "George Clooney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Eleven"
+        ]
+    },
+    {
+        "id": "film_8940",
+        "question": "In Ocean's Eleven, which two actors from the 1960 original appear uncredited in the remake?",
+        "answers": [
+            "Joey Bishop and Peter Lawford",
+            "Angie Dickinson and Henry Silva",
+            "Cesar Romero and Richard Conte",
+            "Dean Martin and Sammy Davis Jr."
+        ],
+        "correctAnswer": "Angie Dickinson and Henry Silva",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Production",
+            "Source: https://catalog.afi.com/Film/53237-OCEANS-ELEVEN"
+        ]
+    },
+    {
+        "id": "film_8941",
+        "question": "In Ocean's Twelve, which Italian villa beside Lake Como was used in the film for the Night Fox's estate?",
+        "answers": [
+            "Villa del Balbianello",
+            "Villa Carlotta",
+            "Villa Erba",
+            "Villa Melzi"
+        ],
+        "correctAnswer": "Villa Erba",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Production",
+            "Source: https://www.villaerba.it/en/mice/film-sets/"
+        ]
+    },
+    {
+        "id": "film_8942",
+        "question": "In Ocean's Twelve, which Ornella Vanoni song is featured on the soundtrack?",
+        "answers": [
+            "Senza fine",
+            "Domani è un altro giorno",
+            "Una ragione di più",
+            "L'appuntamento"
+        ],
+        "correctAnswer": "L'appuntamento",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Music",
+            "Source: https://www.soundtrackinfo.com/OST/oceanstwelve/"
+        ]
+    },
+    {
+        "id": "film_8943",
+        "question": "In Ocean's 11 (1960), which Writers Guild of America category nominated Harry Brown and Charles Lederer's screenplay?",
+        "answers": [
+            "Best Written American Comedy",
+            "Best Written American Musical",
+            "Best Written American Drama",
+            "Best Written American Western"
+        ],
+        "correctAnswer": "Best Written American Comedy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 11 (1960)",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 11 (1960)",
+            "1960",
+            "Heist films",
+            "Awards",
+            "Source: https://www.tvguide.com/movies/oceans-eleven/2000044487/"
+        ]
+    },
+    {
+        "id": "film_8944",
+        "question": "In Ocean's Eleven, which costume designer also makes a brief appearance as one of Saul's tailors?",
+        "answers": [
+            "Milena Canonero",
+            "Jeffrey Kurland",
+            "Sandy Powell",
+            "Sarah Edwards"
+        ],
+        "correctAnswer": "Jeffrey Kurland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Heist films",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0240772/trivia/?item=tr0744977"
+        ]
+    },
+    {
+        "id": "film_8945",
+        "question": "In Ocean's Twelve, which category recognised the group of performers rather than an individual at the 2005 Critics Choice Awards?",
+        "answers": [
+            "Best Comedy Film",
+            "Best Action Movie",
+            "Best Acting Ensemble",
+            "Best Original Screenplay"
+        ],
+        "correctAnswer": "Best Acting Ensemble",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Twelve",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Twelve",
+            "2004",
+            "Heist films",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0349903/awards"
+        ]
+    },
+    {
+        "id": "film_8946",
+        "question": "In Ocean's Thirteen, which category did the film win at the 2008 People's Choice Awards?",
+        "answers": [
+            "Favourite Movie Drama",
+            "Favourite Family Movie",
+            "Favourite Movie Comedy",
+            "Favourite On-Screen Match-Up"
+        ],
+        "correctAnswer": "Favourite On-Screen Match-Up",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0496806/awards/"
+        ]
+    },
+    {
+        "id": "film_8947",
+        "question": "In Ocean's Thirteen, what is the title of the opening track on David Holmes's soundtrack album?",
+        "answers": [
+            "Not Their Fight",
+            "Trapdoor Man",
+            "Snake Eyes",
+            "Benedict Returns"
+        ],
+        "correctAnswer": "Not Their Fight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_Thirteen_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_8948",
+        "question": "In Ocean's 8, which overall film category nominated Ocean's 8 at the 2018 Teen Choice Awards?",
+        "answers": [
+            "Choice Fantasy Movie",
+            "Choice Summer Movie",
+            "Choice Animated Movie",
+            "Choice Horror Movie"
+        ],
+        "correctAnswer": "Choice Summer Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt5164214/awards/"
+        ]
+    },
+    {
+        "id": "film_8949",
+        "question": "In Ocean's 8, which jeweller created the film prop using a historic design for the Maharaja of Nawanagar as its model?",
+        "answers": [
+            "Bulgari",
+            "Van Cleef & Arpels",
+            "Cartier",
+            "Tiffany & Co."
+        ],
+        "correctAnswer": "Cartier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Production",
+            "Source: https://news.artnet.com/art-world/oceans-8-met-gala-heist-1297880"
+        ]
+    },
+    {
+        "id": "film_8950",
+        "question": "In Ocean's 8, which label released Daniel Pemberton's original score?",
+        "answers": [
+            "Back Lot Music",
+            "Varèse Sarabande",
+            "Lakeshore Records",
+            "WaterTower Music"
+        ],
+        "correctAnswer": "WaterTower Music",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Music",
+            "Source: https://www.watertower-music.com/release/oceans-8-original-motion-picture-soundtrack/"
+        ]
+    },
+    {
+        "id": "film_8951",
+        "question": "In Ocean's 8, which Daniel Pemberton cue is named for Debbie's full first name?",
+        "answers": [
+            "Deborah Ocean",
+            "NYC Larceny",
+            "Taking Out the Trash",
+            "The Actual Heist"
+        ],
+        "correctAnswer": "Deborah Ocean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Music",
+            "Source: https://www.watertower-music.com/release/oceans-8-original-motion-picture-soundtrack/"
+        ]
+    },
+    {
+        "id": "film_8952",
+        "question": "In Ocean's Thirteen, what does Danny mean when he offers Bank a Billy Martin?",
+        "answers": [
+            "A loan from Terry Benedict",
+            "A second chance to make things right",
+            "A spot in the team's next job",
+            "A buyout of the casino"
+        ],
+        "correctAnswer": "A second chance to make things right",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://www.emol.org/film/archives/oceansthirteen/productionnotes.html"
+        ]
+    },
+    {
+        "id": "film_8953",
+        "question": "In Ocean's Thirteen, who writes Reuben letters of encouragement while he recovers?",
+        "answers": [
+            "Livingston",
+            "Saul",
+            "Basher",
+            "Linus"
+        ],
+        "correctAnswer": "Basher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://www.emol.org/film/archives/oceansthirteen/productionnotes.html"
+        ]
+    },
+    {
+        "id": "film_8954",
+        "question": "In Ocean's Thirteen, what kind of business does Yen pretend to be in when Linus brings him to The Bank?",
+        "answers": [
+            "Film distribution",
+            "Luxury jewellery",
+            "International shipping",
+            "Property development"
+        ],
+        "correctAnswer": "Property development",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://www.emol.org/film/archives/oceansthirteen/productionnotes.html"
+        ]
+    },
+    {
+        "id": "film_8955",
+        "question": "In Ocean's Thirteen, which Malloy brother is first sent to the factory in Mexico?",
+        "answers": [
+            "Turk",
+            "Linus Caldwell",
+            "Livingston Dell",
+            "Virgil"
+        ],
+        "correctAnswer": "Virgil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Storyline",
+            "Source: https://www.emol.org/film/archives/oceansthirteen/productionnotes.html"
+        ]
+    },
+    {
+        "id": "film_8956",
+        "question": "In Ocean's Thirteen, what distinctive facial prosthetic does Matt Damon wear as Lenny Pepperidge?",
+        "answers": [
+            "An oversized nose",
+            "A false chin",
+            "A fake moustache",
+            "A scarred cheek"
+        ],
+        "correctAnswer": "An oversized nose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Production",
+            "Source: https://www.emol.org/film/archives/oceansthirteen/productionnotes.html"
+        ]
+    },
+    {
+        "id": "film_8957",
+        "question": "In Ocean's Thirteen, who earned the Costume Designers Guild nomination for contemporary film?",
+        "answers": [
+            "Milena Canonero",
+            "Louise Frogley",
+            "Jeffrey Kurland",
+            "Sarah Edwards"
+        ],
+        "correctAnswer": "Louise Frogley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's Thirteen",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Thirteen",
+            "2007",
+            "Heist films",
+            "Awards",
+            "Source: https://costumedesignersguild.com/awards-archives/10th-cdga-2008/"
+        ]
+    },
+    {
+        "id": "film_8958",
+        "question": "In Ocean's 8, what does Constance become after the heist?",
+        "answers": [
+            "A film director",
+            "A fashion editor",
+            "A YouTuber",
+            "A jewellery retailer"
+        ],
+        "correctAnswer": "A YouTuber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8959",
+        "question": "In Ocean's 8, where does Amita move after receiving her share of the money?",
+        "answers": [
+            "New York",
+            "London",
+            "Rome",
+            "Paris"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
+    },
+    {
+        "id": "film_8960",
+        "question": "In Ocean's 8, what does Daphne do professionally after leaving the group?",
+        "answers": [
+            "Directs films",
+            "Opens a cocktail bar",
+            "Runs a jewellery shop",
+            "Becomes an art dealer"
+        ],
+        "correctAnswer": "Directs films",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ocean's 8",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's 8",
+            "2018",
+            "Heist films",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
+        ]
     }
 ];
