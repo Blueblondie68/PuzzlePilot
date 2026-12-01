@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 613 written questions; latest 12 additions/revisions passed ZIP and 22 newer pack exact checks. Other staging comparison, semantic and factual review, IDs and pictures outstanding.",
+  "status": "STAGING — 613 written questions; all latest additions/revisions checked for exact wording against ZIP, 22 newer packs and 35 staging files. Additional tribute event corroboration recorded. Wider semantic/factual review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12748,7 +12748,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
       "dailyEligible": true
     },
@@ -12769,7 +12770,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/live/1992-present"
+        "Source: https://www.queenonline.com/live/1992-present",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
       "dailyEligible": true
     },
@@ -12832,7 +12834,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
       "dailyEligible": true
     },
@@ -12874,7 +12877,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
       "dailyEligible": true
     },
@@ -12916,7 +12920,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
       "dailyEligible": true
     }
@@ -13902,6 +13907,75 @@
         "invalid": []
       },
       "remaining": "Compare 12 additions/revisions with other staging files; semantic and factual review, IDs and pictures."
+    },
+    "crossStaging613": {
+      "stagingQuestions": 613,
+      "files": [
+        "4-non-blondes-staging.json",
+        "abba-written-verification.json",
+        "ace-staging.json",
+        "alison-moyet-staging.json",
+        "all-saints-staging.json",
+        "all-time-low-staging.json",
+        "allan-clarke-staging.json",
+        "almost-alone-staging.json",
+        "aloe-blacc-staging.json",
+        "alt-j-staging.json",
+        "altered-images-staging.json",
+        "althea-donna-staging.json",
+        "alto-reed-staging.json",
+        "alvin-lee-staging.json",
+        "alvvays-staging.json",
+        "aly-and-aj-staging.json",
+        "alyona-alyona-staging.json",
+        "annie-lennox-staging.json",
+        "bananarama-staging.json",
+        "bangles-staging.json",
+        "bluebells-staging.json",
+        "brotherhood-of-man-staging.json",
+        "bucks-fizz-staging.json",
+        "carpenters-staging.json",
+        "cilla-black-picture-staging.json",
+        "cilla-black-written-staging.json",
+        "dave-stewart-staging.json",
+        "eurythmics-staging.json",
+        "liberty-x-staging.json",
+        "marcella-detroit-staging.json",
+        "shakespears-sister-staging.json",
+        "siobhan-fahey-staging.json",
+        "tourists-staging.json",
+        "weather-girls-staging.json",
+        "buggles-picture-and-handover.json"
+      ],
+      "questions": 3822,
+      "exactMatches": [],
+      "errors": [],
+      "method": "All 613 question fingerprints compared with question arrays in 35 other staging/hand-over files using NFKC lowercase letter/number normalization."
+    },
+    "tributeAdditionalCorroboration": {
+      "addedSources": [
+        {
+          "question": "Which actress delivered a speech at the 1992 Freddie Mercury Tribute Concert?",
+          "source": "https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+        },
+        {
+          "question": "At which awards ceremony was the Freddie Mercury Tribute Concert formally announced?",
+          "source": "https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+        },
+        {
+          "question": "Which former Mott the Hoople singer performed All the Young Dudes at the Freddie Mercury Tribute Concert?",
+          "source": "https://www.ultimatequeen.co.uk/queen/live-4.htm"
+        },
+        {
+          "question": "Which Queen acoustic song did George Michael perform at the Freddie Mercury Tribute Concert besides his performances of Somebody to Love and These Are the Days of Our Lives?",
+          "source": "https://www.ultimatequeen.co.uk/queen/live-4.htm"
+        },
+        {
+          "question": "Which song opened the main Queen set at the Freddie Mercury Tribute Concert?",
+          "source": "https://www.ultimatequeen.co.uk/queen/live-4.htm"
+        }
+      ],
+      "notes": "Queen official archivist article indexed extract confirms Elizabeth Taylor speech and BRIT announcement; concertography extract confirms Ian Hunter, George Michael '39 and opening track. Definitive edition URL returned 403 on direct access."
     }
   }
 }
