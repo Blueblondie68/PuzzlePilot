@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 603 written questions; internal, original ZIP, 22 newer-pack and 35 other staging-file exact wording checks recorded. Semantic and factual review, IDs and pictures outstanding.",
+  "status": "STAGING — 603 written questions; exact wording checks recorded; targeted semantic screening internally and against original index complete, wider semantic review, final factual verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -13380,6 +13380,17 @@
       "exactMatches": [],
       "errors": [],
       "method": "All 603 staging question fingerprints compared against question arrays in 34 prior staging files plus Buggles handover; NFKC lower-case letters and numbers."
+    },
+    "semantic603": {
+      "stagingQuestions": 603,
+      "internalPairsScreened": 181503,
+      "internalCandidatePairsReviewed": 33,
+      "originalIndexRowsScreened": 14100,
+      "originalIndexQueenKeywordRows": 58,
+      "originalIndexCandidatePairsReviewed": 1,
+      "confirmedDuplicates": [],
+      "method": "Same normalised correct answer, at least two shared non-generic tokens and overlap >= 0.5 internally or >= 0.6 for original index rows containing Queen or named associated performers. Manual review found distinct facts or tracks for every displayed candidate.",
+      "remaining": "Screen for reversed question/answer formulations and paraphrases with lower token overlap; wider-bank semantic and factual review, IDs and pictures."
     }
   }
 }
