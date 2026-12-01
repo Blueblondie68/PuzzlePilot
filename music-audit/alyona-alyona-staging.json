@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 106 written questions; primary label, chart, awards and Eurovision sources rechecked; all seven music-index files checked for normalised wording; held and full-bank checks not completed, no IDs or live connection",
+  "status": "STAGING — 106 questions; wording checked against 7 music-index files, 34 staging/handover files and 18 numbered audit-branch packs; no matches. Full master/live bank and cross-branch ID check outstanding; no live connection.",
   "originalPacks": [
     138
   ],
@@ -572,7 +572,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -594,7 +594,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -891,7 +891,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://arktide.com/artist/alyona-alyona"
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -2269,5 +2269,24 @@
       "dailyEligible": true,
       "reason": "Label credit on exact release requires corroboration"
     }
-  ]
+  ],
+  "lastAudit": {
+    "normalisedWording": {
+      "musicIndexFiles": 7,
+      "stagingAndHandoverFiles": 34,
+      "numberedAuditBranchPacks": 18,
+      "matches": 0
+    },
+    "primarySourcesReviewed": [
+      "https://www.enkomusic.com/en/alyona-alyona",
+      "https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/",
+      "https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+    ],
+    "limitations": [
+      "Full master/live-bank and cross-branch ID check not completed",
+      "No claim that every remaining catalogue detail has been independently verified",
+      "One question held for label corroboration",
+      "Pictures outstanding"
+    ]
+  }
 }
