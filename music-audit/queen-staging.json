@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 575 written questions; latest additions checked against the original music index and internal staging; newer additions/revised wording still require wider-bank comparisons. Semantic review, factual verification, IDs and pictures remain outstanding.",
+  "status": "STAGING — 575 written questions; post-ZIP follow-up exact wording comparison: 22 packs, 2209 questions, 0 matches, 0 packs outstanding. Cross-staging, ZIP follow-up, semantic review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12214,12 +12214,7 @@
         "quiz_pack829.js",
         "quiz_pack830.js",
         "quiz_pack831.js",
-        "quiz_pack832.js"
-      ],
-      "counts": 1294,
-      "errors": [],
-      "matches": [],
-      "remaining": [
+        "quiz_pack832.js",
         "quiz_pack833.js",
         "quiz_pack835.js",
         "quiz_pack837.js",
@@ -12232,6 +12227,10 @@
         "quiz_pack851.js",
         "quiz_pack853.js"
       ],
+      "counts": 2209,
+      "errors": [],
+      "matches": [],
+      "remaining": [],
       "method": "Normalised exact wording extracted from JS question fields."
     }
   }
