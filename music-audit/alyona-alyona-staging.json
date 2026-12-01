@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 115 questions; provisional Pack 853. Primary label, Official Charts, Eurovision, Suspilne and catalogue references refreshed; remaining exact release and video credits and revised wording/ID validation must precede deployment.",
+  "status": "STAGING — 115 questions; provisional Pack 853. Direct sources checked for label biography, UK charts, Eurovision, Galas track count and 2019 YUNA nomination. Remaining individual release credits, final duplicates and IDs not certified; no live connection.",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -893,7 +893,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
       ],
       "dailyEligible": true
     },
@@ -1103,7 +1103,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.youtube.com/watch?v=B7cG7IgXK94"
       ],
       "dailyEligible": true
     },
@@ -1632,7 +1632,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
       ],
       "dailyEligible": true
     },
@@ -1654,7 +1654,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
       ],
       "dailyEligible": true
     },
@@ -1829,7 +1829,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which early alyona alyona track was nominated for Best Hip-Hop Hit at the 2019 YUNA awards?",
+      "question": "Which alyona alyona track was nominated at the 2019 YUNA ceremony for best hip-hop hit of 2018?",
       "answers": [
         "Gory",
         "Shalom",
@@ -1843,7 +1843,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.kyivpost.com/post/8512"
       ],
       "dailyEligible": true
     },
@@ -2263,7 +2263,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc"
       ],
       "dailyEligible": true
     },
@@ -2479,6 +2479,51 @@
         "https://suspilne.media/culture/133542-skoda-so-ukraini-miznarodne-zuri-postavilo-lise-97-baliv-alyona-alyona-pro-final-evrobacenna/"
       ],
       "correctedQuestions": 3,
+      "individualVerificationIncomplete": true
+    },
+    "latestDirectSourceChecks": {
+      "questionIndices": [
+        86,
+        51,
+        41,
+        106,
+        76,
+        77,
+        0,
+        21,
+        59,
+        75,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        33,
+        34,
+        37,
+        38,
+        39,
+        40,
+        50,
+        60,
+        61,
+        74,
+        101,
+        107,
+        108
+      ],
+      "awardYearClarification": "2019 ceremony, nominated for best hip-hop hit of 2018",
       "individualVerificationIncomplete": true
     }
   },
