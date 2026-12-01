@@ -2301,5 +2301,2650 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt14824600/awards/"
         ]
+    },
+    {
+        "id": "film_9813",
+        "question": "In The Lord of the Rings (1978), what visual approach distinguishes the historical prologue from parts of the main story?",
+        "answers": [
+            "Everything is drawn as illuminated text",
+            "The story is shown with marionettes",
+            "Figures are presented in silhouette",
+            "The opening is presented as an unaided stage performance"
+        ],
+        "correctAnswer": "Figures are presented in silhouette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9814",
+        "question": "In The Lord of the Rings (1978), what does the Ring cause Frodo to do in front of the crowd at the inn?",
+        "answers": [
+            "Speak the Black Speech",
+            "Attack the innkeeper",
+            "Lose the ability to see",
+            "Disappear"
+        ],
+        "correctAnswer": "Disappear",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9815",
+        "question": "In The Lord of the Rings (1978), what strange event at the river prevents the Black Riders from capturing Frodo?",
+        "answers": [
+            "The river rises and sweeps them away",
+            "Gandalf closes the bridge behind them",
+            "The Eagles carry Frodo across",
+            "Legolas sends them down a different road"
+        ],
+        "correctAnswer": "The river rises and sweeps them away",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9816",
+        "question": "In The Lord of the Rings (1978), what happens at the end after the battle has been decided?",
+        "answers": [
+            "The film closes with the struggle against Sauron still unfinished",
+            "Frodo returns the Ring to Bilbo",
+            "Aragorn is crowned at Minas Tirith",
+            "Sam returns alone to the Shire"
+        ],
+        "correctAnswer": "The film closes with the struggle against Sauron still unfinished",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9817",
+        "question": "In The Lord of the Rings (1978), who voices Frodo in Ralph Bakshi's adaptation?",
+        "answers": [
+            "Michael Scholes",
+            "Christopher Guard",
+            "Dominic Guard",
+            "David Buck"
+        ],
+        "correctAnswer": "Christopher Guard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9818",
+        "question": "In The Lord of the Rings (1978), who voices Sam?",
+        "answers": [
+            "Christopher Guard",
+            "Peter Woodthorpe",
+            "Michael Scholes",
+            "Simon Chandler"
+        ],
+        "correctAnswer": "Michael Scholes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9819",
+        "question": "In The Lord of the Rings (1978), who voices Gollum?",
+        "answers": [
+            "Michael Scholes",
+            "John Hurt",
+            "William Squire",
+            "Peter Woodthorpe"
+        ],
+        "correctAnswer": "Peter Woodthorpe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9820",
+        "question": "In The Lord of the Rings (1978), who voices Boromir?",
+        "answers": [
+            "Michael Graham Cox",
+            "John Hurt",
+            "David Buck",
+            "André Morell"
+        ],
+        "correctAnswer": "Michael Graham Cox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9821",
+        "question": "In The Lord of the Rings (1978), which two writers share the screenplay credit?",
+        "answers": [
+            "Arthur Rankin Jr. and Jules Bass",
+            "Peter S. Beagle and Chris Conkling",
+            "Romeo Muller and Peter S. Beagle",
+            "Ralph Bakshi and John Boorman"
+        ],
+        "correctAnswer": "Peter S. Beagle and Chris Conkling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://catalog.afi.com/Film/56603-THE-LORDOFTHERINGS"
+        ]
+    },
+    {
+        "id": "film_9822",
+        "question": "In The Lord of the Rings (1978), which Golden Globe category nominated Leonard Rosenman's work?",
+        "answers": [
+            "Best Original Song",
+            "Best Director",
+            "Best Original Score",
+            "Best Supporting Actor"
+        ],
+        "correctAnswer": "Best Original Score",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings (1978)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings (1978)",
+            "1978",
+            "Fantasy adventure",
+            "Awards",
+            "Source: https://goldenglobes.com/film/lord-of-the-rings-the/"
+        ]
+    },
+    {
+        "id": "film_9823",
+        "question": "In The Return of the King (1980), which character begins to tell the story during Bilbo's birthday celebration?",
+        "answers": [
+            "Gandalf",
+            "Sam",
+            "Elrond",
+            "The minstrel"
+        ],
+        "correctAnswer": "The minstrel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9824",
+        "question": "In The Return of the King (1980), which creature delivers news that the battle has turned when the forces of the West are at the Black Gate?",
+        "answers": [
+            "An Eagle",
+            "A thrush",
+            "A raven",
+            "An owl"
+        ],
+        "correctAnswer": "An Eagle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9825",
+        "question": "In The Return of the King (1980), what does Sam resist when the Ring tempts him as he approaches the tower?",
+        "answers": [
+            "The chance to leave Middle-earth with Gandalf",
+            "A vision of power and a vast garden",
+            "An offer to become an Elf",
+            "The temptation to return to the Shire immediately"
+        ],
+        "correctAnswer": "A vision of power and a vast garden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9826",
+        "question": "In The Return of the King (1980), which character recognises that Faramir is still alive before his father's plans can be carried out?",
+        "answers": [
+            "Frodo",
+            "Sam",
+            "Pippin",
+            "Elrond"
+        ],
+        "correctAnswer": "Pippin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9827",
+        "question": "In The Return of the King (1980), who voices Elrond in the Rankin/Bass film?",
+        "answers": [
+            "John Huston",
+            "John Stephenson",
+            "Theodore Gottlieb",
+            "Paul Frees"
+        ],
+        "correctAnswer": "Paul Frees",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9828",
+        "question": "In The Return of the King (1980), who voices the Witch-king?",
+        "answers": [
+            "John Stephenson",
+            "Paul Frees",
+            "Orson Bean",
+            "Roddy McDowall"
+        ],
+        "correctAnswer": "John Stephenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9829",
+        "question": "In The Return of the King (1980), who directed the animated television film?",
+        "answers": [
+            "Ralph Bakshi and Peter S. Beagle",
+            "Arthur Rankin Jr. and Jules Bass",
+            "Gene Deitch and William Snyder",
+            "Chuck Jones and Maurice Noble"
+        ],
+        "correctAnswer": "Arthur Rankin Jr. and Jules Bass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://www.paleycenter.org/collection/item/?q=the+return+of+the+king"
+        ]
+    },
+    {
+        "id": "film_9830",
+        "question": "In The Return of the King (1980), who supplied the film's score with Jules Bass contributing lyrics?",
+        "answers": [
+            "Leonard Rosenman",
+            "Howard Shore",
+            "Maury Laws",
+            "Stephen Gallagher"
+        ],
+        "correctAnswer": "Maury Laws",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Return_of_the_King_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_9831",
+        "question": "In The Return of the King (1980), which singer performs Frodo of the Nine Fingers?",
+        "answers": [
+            "Orson Bean",
+            "John Huston",
+            "Roddy McDowall",
+            "Glenn Yarbrough"
+        ],
+        "correctAnswer": "Glenn Yarbrough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Return of the King (1980)",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Return of the King (1980)",
+            "1980",
+            "Fantasy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Return_of_the_King_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_9832",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who narrates the prologue about the history of the Rings?",
+        "answers": [
+            "Galadriel",
+            "Elrond",
+            "Gandalf",
+            "Bilbo"
+        ],
+        "correctAnswer": "Galadriel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9833",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which king leads the forces of Men before Isildur takes the Ring?",
+        "answers": [
+            "Théoden",
+            "Elendil",
+            "Elessar",
+            "Earnur"
+        ],
+        "correctAnswer": "Elendil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9834",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what does Gandalf find Bilbo struggling to leave behind when he departs Bag End?",
+        "answers": [
+            "His family sword",
+            "The Ring",
+            "His book of maps",
+            "A letter to Elrond"
+        ],
+        "correctAnswer": "The Ring",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9835",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which two Hobbits let off the dragon firework at Bilbo's party?",
+        "answers": [
+            "Frodo and Sam",
+            "Merry and Sam",
+            "Merry and Pippin",
+            "Frodo and Pippin"
+        ],
+        "correctAnswer": "Merry and Pippin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9836",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, why does Gandalf make Sam go with Frodo out of the Shire?",
+        "answers": [
+            "Sam has accidentally taken the Ring",
+            "Bilbo asks Sam to take his book to Elrond",
+            "Elrond asks Gandalf to send a gardener",
+            "He catches Sam listening to their conversation"
+        ],
+        "correctAnswer": "He catches Sam listening to their conversation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9837",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what do the Hobbits do when they first hear a Ringwraith coming along the path in the Shire?",
+        "answers": [
+            "They hide under an overhanging bank beside the road",
+            "They return to Bag End",
+            "They hail the rider for directions",
+            "They climb onto the roofs of nearby houses"
+        ],
+        "correctAnswer": "They hide under an overhanging bank beside the road",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9838",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what carries the four Hobbits over the river when a Black Rider is close behind?",
+        "answers": [
+            "A wagon",
+            "The Bucklebury Ferry",
+            "An Elven boat from Rivendell",
+            "A raft made by Aragorn"
+        ],
+        "correctAnswer": "The Bucklebury Ferry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9839",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what do the Nazgûl attack at the inn after Aragorn moves the Hobbits elsewhere?",
+        "answers": [
+            "The innkeeper's desk",
+            "A packed coach",
+            "Pillows arranged to resemble sleeping Hobbits",
+            "The Hobbits' ponies"
+        ],
+        "correctAnswer": "Pillows arranged to resemble sleeping Hobbits",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9840",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, why do the Ringwraiths find the Hobbits' camp on Weathertop?",
+        "answers": [
+            "Bill the Pony runs towards them",
+            "Gandalf is riding near the hill",
+            "Aragorn is wearing the Ring",
+            "A fire gives away their position"
+        ],
+        "correctAnswer": "A fire gives away their position",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9841",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who arrives to take the wounded Frodo from Aragorn and the other Hobbits?",
+        "answers": [
+            "Arwen",
+            "Galadriel",
+            "Haldir",
+            "Elrond"
+        ],
+        "correctAnswer": "Arwen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9842",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what animal carries Gandalf to safety after he leaves the top of Orthanc?",
+        "answers": [
+            "A horse",
+            "An Eagle",
+            "A giant moth",
+            "A swan"
+        ],
+        "correctAnswer": "An Eagle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9843",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what causes the company to turn back from the pass of Caradhras?",
+        "answers": [
+            "Elrond sends a messenger to recall them",
+            "The Ring falls down the mountainside",
+            "Saruman brings a storm down on them",
+            "The bridge across the pass is burned"
+        ],
+        "correctAnswer": "Saruman brings a storm down on them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9844",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, why does the Fellowship flee deeper into Moria once it is inside?",
+        "answers": [
+            "Gandalf has lost the Ring",
+            "A flood is coming from Lothlórien",
+            "The company is told the other exit is blocked",
+            "The creature outside wrecks the entrance behind them"
+        ],
+        "correctAnswer": "The creature outside wrecks the entrance behind them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9845",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what falls into the well in the chamber where the Fellowship finds Balin's tomb?",
+        "answers": [
+            "A skeleton and the equipment attached to it",
+            "Frodo's sword",
+            "An Orc helmet thrown by Gimli",
+            "Sam's lantern"
+        ],
+        "correctAnswer": "A skeleton and the equipment attached to it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9846",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who realises they are being followed through Moria and tells Frodo about Gollum?",
+        "answers": [
+            "Aragorn",
+            "Gandalf",
+            "Boromir",
+            "Gimli"
+        ],
+        "correctAnswer": "Gandalf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9847",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, how does Galadriel react when Frodo offers her the Ring?",
+        "answers": [
+            "She hands it to Celeborn",
+            "She asks Elrond to take it back",
+            "She withstands the temptation and refuses it",
+            "She tells Frodo to give it to Boromir"
+        ],
+        "correctAnswer": "She withstands the temptation and refuses it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9848",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which river carries the company past the enormous statues of the Argonath?",
+        "answers": [
+            "The Isen",
+            "The Bruinen",
+            "The Brandywine",
+            "The Anduin"
+        ],
+        "correctAnswer": "The Anduin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9849",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which Orc leader is sent after the Fellowship by Saruman?",
+        "answers": [
+            "Lurtz",
+            "Uglúk",
+            "Gothmog",
+            "Grishnákh"
+        ],
+        "correctAnswer": "Lurtz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9850",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which two members does Boromir try to defend in his last battle?",
+        "answers": [
+            "Frodo and Sam",
+            "Merry and Pippin",
+            "Legolas and Gimli",
+            "Aragorn and Frodo"
+        ],
+        "correctAnswer": "Merry and Pippin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9851",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what do Aragorn, Legolas and Gimli decide to do after Frodo and Sam leave?",
+        "answers": [
+            "Return to Rivendell and ask for help",
+            "Follow Frodo and Sam in another boat",
+            "Follow the Orcs who captured Merry and Pippin",
+            "Wait for Gandalf to join them"
+        ],
+        "correctAnswer": "Follow the Orcs who captured Merry and Pippin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9852",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what does the extended Shire prologue show Bilbo doing at his desk?",
+        "answers": [
+            "Sketching a map of Gondor",
+            "Preparing his will for Frodo",
+            "Writing about Hobbits for his book",
+            "Writing to Saruman in Isengard"
+        ],
+        "correctAnswer": "Writing about Hobbits for his book",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9853",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which gift does Galadriel give Sam when the company leaves Lothlórien?",
+        "answers": [
+            "A shield",
+            "A silver belt",
+            "A horn",
+            "Elven rope"
+        ],
+        "correctAnswer": "Elven rope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9854",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, what unusual gift does Gimli ask from Galadriel?",
+        "answers": [
+            "A strand of her hair",
+            "A piece of mithril",
+            "A jewel from her mirror",
+            "A silver arrow"
+        ],
+        "correctAnswer": "A strand of her hair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9855",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which Elven group do Frodo and Sam see leaving Middle-earth in the added Shire scene?",
+        "answers": [
+            "Elves riding to Helm's Deep",
+            "Elves travelling to the Grey Havens",
+            "Elves travelling south to Gondor",
+            "Elves returning to Mirkwood"
+        ],
+        "correctAnswer": "Elves travelling to the Grey Havens",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9856",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Aragorn?",
+        "answers": [
+            "Sean Bean",
+            "Orlando Bloom",
+            "Viggo Mortensen",
+            "Karl Urban"
+        ],
+        "correctAnswer": "Viggo Mortensen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9857",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Samwise Gamgee?",
+        "answers": [
+            "Dominic Monaghan",
+            "Billy Boyd",
+            "Elijah Wood",
+            "Sean Astin"
+        ],
+        "correctAnswer": "Sean Astin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9858",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Merry?",
+        "answers": [
+            "Dominic Monaghan",
+            "Sean Astin",
+            "Billy Boyd",
+            "Ian Holm"
+        ],
+        "correctAnswer": "Dominic Monaghan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9859",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Pippin?",
+        "answers": [
+            "Dominic Monaghan",
+            "Billy Boyd",
+            "Sean Astin",
+            "Elijah Wood"
+        ],
+        "correctAnswer": "Billy Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9860",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Gimli?",
+        "answers": [
+            "Orlando Bloom",
+            "Sala Baker",
+            "John Rhys-Davies",
+            "Marton Csokas"
+        ],
+        "correctAnswer": "John Rhys-Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9861",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Legolas?",
+        "answers": [
+            "Viggo Mortensen",
+            "Hugo Weaving",
+            "Lawrence Makoare",
+            "Orlando Bloom"
+        ],
+        "correctAnswer": "Orlando Bloom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9862",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Arwen?",
+        "answers": [
+            "Liv Tyler",
+            "Cate Blanchett",
+            "Miranda Otto",
+            "Sarah McLeod"
+        ],
+        "correctAnswer": "Liv Tyler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9863",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who plays Celeborn?",
+        "answers": [
+            "Hugo Weaving",
+            "Marton Csokas",
+            "Sala Baker",
+            "Lawrence Makoare"
+        ],
+        "correctAnswer": "Marton Csokas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9864",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, who portrays Lurtz?",
+        "answers": [
+            "Sala Baker",
+            "Jed Brophy",
+            "Lawrence Makoare",
+            "Marton Csokas"
+        ],
+        "correctAnswer": "Lawrence Makoare",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+        ]
+    },
+    {
+        "id": "film_9865",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which park near Wellington became the principal setting for Rivendell?",
+        "answers": [
+            "Queen Elizabeth Park",
+            "Belmont Regional Park",
+            "Battle Hill Forest Park",
+            "Kaitoke Regional Park"
+        ],
+        "correctAnswer": "Kaitoke Regional Park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://newzealandfilmmap.com/films/the-lord-of-the-rings/"
+        ]
+    },
+    {
+        "id": "film_9866",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which cinematographer won an Oscar for the first film?",
+        "answers": [
+            "Andrew Lesnie",
+            "Leslie Shatz",
+            "Richard Taylor",
+            "Grant Major"
+        ],
+        "correctAnswer": "Andrew Lesnie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://www.oscars.org/oscars/ceremonies/2002"
+        ]
+    },
+    {
+        "id": "film_9867",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which company built the original practical props and costumes for the Fellowship?",
+        "answers": [
+            "Industrial Light & Magic",
+            "Wētā Workshop",
+            "Double Negative",
+            "Framestore"
+        ],
+        "correctAnswer": "Wētā Workshop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://www.wetaworkshop.com/projects/the-lord-of-the-rings-trilogy"
+        ]
+    },
+    {
+        "id": "film_9868",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which BAFTA award recognised the film as the top film of its year?",
+        "answers": [
+            "Outstanding British Film",
+            "Best Film Not in the English Language",
+            "Best Film",
+            "Outstanding Debut"
+        ],
+        "correctAnswer": "Best Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2002"
+        ]
+    },
+    {
+        "id": "film_9869",
+        "question": "In The Lord of the Rings: The Fellowship of the Ring, which category did the film win at the Oscars for the work of the team led by Jim Rygiel?",
+        "answers": [
+            "Sound Mixing",
+            "Film Editing",
+            "Art Direction",
+            "Visual Effects"
+        ],
+        "correctAnswer": "Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Fantasy adventure",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2002"
+        ]
+    },
+    {
+        "id": "film_9870",
+        "question": "In The Lord of the Rings: The Two Towers, what earlier event is shown from Gandalf's point of view at the start?",
+        "answers": [
+            "His escape from Orthanc",
+            "His arrival at Bilbo's birthday party",
+            "His meeting with Elrond before the council",
+            "His fall with the Balrog into Moria"
+        ],
+        "correctAnswer": "His fall with the Balrog into Moria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9871",
+        "question": "In The Lord of the Rings: The Two Towers, what promise does Frodo ask Gollum to make before trusting him as a guide?",
+        "answers": [
+            "To serve the master of the Ring",
+            "To return to Rivendell with Sam",
+            "To stay away from the Black Gate",
+            "To tell Aragorn where they are going"
+        ],
+        "correctAnswer": "To serve the master of the Ring",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9872",
+        "question": "In The Lord of the Rings: The Two Towers, what convinces Aragorn that Merry and Pippin escaped the Orcs after the riders' attack?",
+        "answers": [
+            "An Elven cloak described by Éomer",
+            "Tracks and discarded bonds at the camp",
+            "A message carved into a tree",
+            "A letter dropped by a wounded Orc"
+        ],
+        "correctAnswer": "Tracks and discarded bonds at the camp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9873",
+        "question": "In The Lord of the Rings: The Two Towers, what name does Gandalf use after reappearing before Aragorn, Legolas and Gimli?",
+        "answers": [
+            "Gandalf the Brown",
+            "Gandalf the Blue",
+            "Gandalf the White",
+            "Gandalf the Green"
+        ],
+        "correctAnswer": "Gandalf the White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9874",
+        "question": "In The Lord of the Rings: The Two Towers, which horse comes when Gandalf calls in Rohan?",
+        "answers": [
+            "Brego",
+            "Arod",
+            "Hasufel",
+            "Shadowfax"
+        ],
+        "correctAnswer": "Shadowfax",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9875",
+        "question": "In The Lord of the Rings: The Two Towers, who is Théodred in relation to Théoden?",
+        "answers": [
+            "His son",
+            "His nephew",
+            "His brother",
+            "His cousin"
+        ],
+        "correctAnswer": "His son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9876",
+        "question": "In The Lord of the Rings: The Two Towers, what does Théoden choose to do with Gríma after Gandalf frees him?",
+        "answers": [
+            "Send him to Gondor as an ambassador",
+            "Let him leave alive",
+            "Appoint him captain of the riders",
+            "Keep him at Edoras as an adviser"
+        ],
+        "correctAnswer": "Let him leave alive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9877",
+        "question": "In The Lord of the Rings: The Two Towers, why does Théoden decide to take the people of Edoras to Helm's Deep?",
+        "answers": [
+            "To join the Elves on their journey to the West",
+            "To keep them away from the Ents at Isengard",
+            "To shelter them in a stronghold against Saruman's army",
+            "To surprise Denethor by moving his court"
+        ],
+        "correctAnswer": "To shelter them in a stronghold against Saruman's army",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9878",
+        "question": "In The Lord of the Rings: The Two Towers, what animal does Aragorn's group have to fight on the way to Helm's Deep?",
+        "answers": [
+            "Giant spiders",
+            "Cave trolls",
+            "Mûmakil",
+            "Wargs"
+        ],
+        "correctAnswer": "Wargs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9879",
+        "question": "In The Lord of the Rings: The Two Towers, which horse reaches Aragorn after he falls during the journey to Helm's Deep?",
+        "answers": [
+            "Brego",
+            "Shadowfax",
+            "Arod",
+            "Snowmane"
+        ],
+        "correctAnswer": "Brego",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9880",
+        "question": "In The Lord of the Rings: The Two Towers, what choice does Aragorn urge Théoden to make when the defenders are forced back inside the fortress?",
+        "answers": [
+            "Surrender to Saruman and save what remains",
+            "Ride out with him to meet their attackers",
+            "Go after Gríma alone",
+            "Ask Gimli to take over the defence"
+        ],
+        "correctAnswer": "Ride out with him to meet their attackers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9881",
+        "question": "In The Lord of the Rings: The Two Towers, what do Frodo and Sam see at the Black Gate that makes direct entry seem hopeless?",
+        "answers": [
+            "Gandalf waiting for them with Éomer",
+            "Aragorn leading the dead out of the gate",
+            "A large force passing through the heavily guarded gate",
+            "The Eagles carrying Gollum away"
+        ],
+        "correctAnswer": "A large force passing through the heavily guarded gate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9882",
+        "question": "In The Lord of the Rings: The Two Towers, what route does Gollum offer after persuading Frodo to turn away from the Black Gate?",
+        "answers": [
+            "A way back through the Mines of Moria",
+            "A route over the sea into Gondor",
+            "A passage through Isengard",
+            "A hidden way into Mordor"
+        ],
+        "correctAnswer": "A hidden way into Mordor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9883",
+        "question": "In The Lord of the Rings: The Two Towers, whose memory leads Faramir to take an interest in what Frodo says about the Fellowship?",
+        "answers": [
+            "His brother Boromir's",
+            "His father Denethor's",
+            "His sister Éowyn's",
+            "Gandalf's"
+        ],
+        "correctAnswer": "His brother Boromir's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9884",
+        "question": "In The Lord of the Rings: The Two Towers, where do the Ents gather to decide whether to act against Saruman?",
+        "answers": [
+            "At Edoras",
+            "At the Entmoot",
+            "At the Black Gate",
+            "At the Hornburg"
+        ],
+        "correctAnswer": "At the Entmoot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9885",
+        "question": "In The Lord of the Rings: The Two Towers, what does Sam say makes the struggle worth continuing near the end?",
+        "answers": [
+            "Gandalf has promised them a new home",
+            "The Ring will lose its power by itself",
+            "There is good in the world worth fighting for",
+            "Faramir will take the Ring from them"
+        ],
+        "correctAnswer": "There is good in the world worth fighting for",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9886",
+        "question": "In The Lord of the Rings: The Two Towers, who sings a lament at Théodred's funeral?",
+        "answers": [
+            "Arwen",
+            "Galadriel",
+            "Haldir",
+            "Éowyn"
+        ],
+        "correctAnswer": "Éowyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9887",
+        "question": "In The Lord of the Rings: The Two Towers, what does Aragorn reveal about his age to Éowyn during the journey to Helm's Deep?",
+        "answers": [
+            "He is eighty-seven",
+            "He is fifty",
+            "He is a hundred and one",
+            "He is forty"
+        ],
+        "correctAnswer": "He is eighty-seven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9888",
+        "question": "In The Lord of the Rings: The Two Towers, what event is Boromir celebrating with Faramir in the added flashback?",
+        "answers": [
+            "The recapture of Osgiliath",
+            "His promotion to Steward",
+            "The return of Aragorn to Gondor",
+            "His appointment to command the Rohirrim"
+        ],
+        "correctAnswer": "The recapture of Osgiliath",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9889",
+        "question": "In The Lord of the Rings: The Two Towers, what does Denethor ask Boromir to do in the Osgiliath flashback?",
+        "answers": [
+            "Stay in Osgiliath with Faramir",
+            "Bring the Ring to Gondor",
+            "Take Faramir to Rivendell",
+            "Ask Théoden to send the Rohirrim"
+        ],
+        "correctAnswer": "Bring the Ring to Gondor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9890",
+        "question": "In The Lord of the Rings: The Two Towers, who plays Haldir of Lothlórien?",
+        "answers": [
+            "David Wenham",
+            "Bruce Hopkins",
+            "Craig Parker",
+            "John Leigh"
+        ],
+        "correctAnswer": "Craig Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9891",
+        "question": "In The Lord of the Rings: The Two Towers, who plays Gamling, Théoden's officer?",
+        "answers": [
+            "Craig Parker",
+            "David Wenham",
+            "Brad Dourif",
+            "Bruce Hopkins"
+        ],
+        "correctAnswer": "Bruce Hopkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9892",
+        "question": "In The Lord of the Rings: The Two Towers, which actor performs the voice of Treebeard as well as playing Gimli?",
+        "answers": [
+            "John Rhys-Davies",
+            "Ian McKellen",
+            "Bernard Hill",
+            "Andy Serkis"
+        ],
+        "correctAnswer": "John Rhys-Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers"
+        ]
+    },
+    {
+        "id": "film_9893",
+        "question": "In The Lord of the Rings: The Two Towers, which New Zealand hill became the setting for Edoras?",
+        "answers": [
+            "Mount Owen",
+            "Mount Sunday",
+            "Mount Ruapehu",
+            "Mount Taranaki"
+        ],
+        "correctAnswer": "Mount Sunday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Production",
+            "Source: https://newzealandfilmmap.com/films/the-lord-of-the-rings/"
+        ]
+    },
+    {
+        "id": "film_9894",
+        "question": "In The Lord of the Rings: The Two Towers, which other Oscar did the second film win alongside Sound Editing?",
+        "answers": [
+            "Cinematography",
+            "Art Direction",
+            "Visual Effects",
+            "Original Score"
+        ],
+        "correctAnswer": "Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Two Towers",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Two Towers",
+            "2002",
+            "Fantasy adventure",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2003"
+        ]
+    },
+    {
+        "id": "film_9895",
+        "question": "In The Lord of the Rings: The Return of the King, what does Pippin see when he looks into the palantír?",
+        "answers": [
+            "Frodo destroying the Ring",
+            "Boromir escaping from Amon Hen",
+            "Saruman being crowned in Gondor",
+            "A vision of Sauron and the White Tree burning"
+        ],
+        "correctAnswer": "A vision of Sauron and the White Tree burning",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9896",
+        "question": "In The Lord of the Rings: The Return of the King, what does Pippin offer Denethor in gratitude for Boromir's actions?",
+        "answers": [
+            "His service",
+            "A sword from Rohan",
+            "The palantír",
+            "The cloak Galadriel gave him"
+        ],
+        "correctAnswer": "His service",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9897",
+        "question": "In The Lord of the Rings: The Return of the King, what is Denethor's role in Gondor when Gandalf comes to Minas Tirith?",
+        "answers": [
+            "King",
+            "Steward",
+            "Captain of the city guard",
+            "Ambassador from Rohan"
+        ],
+        "correctAnswer": "Steward",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9898",
+        "question": "In The Lord of the Rings: The Return of the King, why does Denethor send Faramir back to Osgiliath despite the danger?",
+        "answers": [
+            "He expects to meet Faramir there in person",
+            "He has asked the Rohirrim to escort him",
+            "He wants the city retaken",
+            "He wants Faramir to take Pippin to safety"
+        ],
+        "correctAnswer": "He wants the city retaken",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9899",
+        "question": "In The Lord of the Rings: The Return of the King, what news about Gondor prompts Théoden to send his riders to Minas Tirith?",
+        "answers": [
+            "Denethor has already joined the riders",
+            "Aragorn has been crowned in Gondor",
+            "The Ents have joined Sauron",
+            "Gondor has lit its beacons to ask for aid"
+        ],
+        "correctAnswer": "Gondor has lit its beacons to ask for aid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9900",
+        "question": "In The Lord of the Rings: The Return of the King, which item does Gollum use to make Frodo believe Sam has betrayed his trust?",
+        "answers": [
+            "Lembas crumbs",
+            "A stolen map",
+            "A broken sword",
+            "A rope"
+        ],
+        "correctAnswer": "Lembas crumbs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9901",
+        "question": "In The Lord of the Rings: The Return of the King, what makes Sam decide to turn back to help Frodo?",
+        "answers": [
+            "He sees the Beacons of Gondor",
+            "He discovers the bread Gollum threw away",
+            "Faramir catches him with the Ring",
+            "Gollum leaves him a note"
+        ],
+        "correctAnswer": "He discovers the bread Gollum threw away",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9902",
+        "question": "In The Lord of the Rings: The Return of the King, what creature does Gollum lead Frodo to encounter in the tunnels?",
+        "answers": [
+            "A Balrog",
+            "The Watcher in the Water",
+            "Shelob",
+            "A Winged Nazgûl"
+        ],
+        "correctAnswer": "Shelob",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9903",
+        "question": "In The Lord of the Rings: The Return of the King, why does Sam believe he must take the Ring after finding Frodo in Shelob's lair?",
+        "answers": [
+            "Frodo asks him to take it to Gandalf",
+            "Gollum offers him the Ring in exchange for food",
+            "He has already seen the Ring's power disappear",
+            "He thinks Frodo is dead"
+        ],
+        "correctAnswer": "He thinks Frodo is dead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9904",
+        "question": "In The Lord of the Rings: The Return of the King, where does Sam reach Frodo after discovering that he is still alive?",
+        "answers": [
+            "The Tower of Cirith Ungol",
+            "Mount Doom",
+            "Barad-dûr",
+            "The lower gate of Minas Tirith"
+        ],
+        "correctAnswer": "The Tower of Cirith Ungol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9905",
+        "question": "In The Lord of the Rings: The Return of the King, who rides with Éowyn when she leaves for the battle at Minas Tirith?",
+        "answers": [
+            "Pippin",
+            "Merry",
+            "Faramir",
+            "Arwen"
+        ],
+        "correctAnswer": "Merry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9906",
+        "question": "In The Lord of the Rings: The Return of the King, what do the victors see happen to Sauron's tower after the Ring is destroyed?",
+        "answers": [
+            "It vanishes into the sea",
+            "It falls apart",
+            "It becomes an Elven stronghold",
+            "It is taken by the Army of the Dead"
+        ],
+        "correctAnswer": "It falls apart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9907",
+        "question": "In The Lord of the Rings: The Return of the King, who rescues Frodo and Sam from the slopes after Mount Doom erupts?",
+        "answers": [
+            "The Army of the Dead",
+            "The Rohirrim",
+            "The Eagles",
+            "The people of Gondor"
+        ],
+        "correctAnswer": "The Eagles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9908",
+        "question": "In The Lord of the Rings: The Return of the King, what does Aragorn do when the four Hobbits start to bow at his coronation?",
+        "answers": [
+            "He hands them the sword of Gondor",
+            "He asks them to introduce him to the crowd",
+            "He offers them a seat behind Denethor",
+            "He tells them they do not need to bow"
+        ],
+        "correctAnswer": "He tells them they do not need to bow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9909",
+        "question": "In The Lord of the Rings: The Return of the King, whom does Sam marry after returning to the Shire?",
+        "answers": [
+            "Rosie Cotton",
+            "Lobelia Sackville-Baggins",
+            "Estella Bolger",
+            "Elanor Gamgee"
+        ],
+        "correctAnswer": "Rosie Cotton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9910",
+        "question": "In The Lord of the Rings: The Return of the King, who causes Saruman to fall from the top of Orthanc?",
+        "answers": [
+            "Gandalf",
+            "Gríma Wormtongue",
+            "Aragorn",
+            "Treebeard"
+        ],
+        "correctAnswer": "Gríma Wormtongue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9911",
+        "question": "In The Lord of the Rings: The Return of the King, what object falls from Saruman's clothing into the water during the confrontation at Orthanc?",
+        "answers": [
+            "The Ring of Barahir",
+            "Saruman's staff",
+            "The palantír",
+            "A map of Mordor"
+        ],
+        "correctAnswer": "The palantír",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9912",
+        "question": "In The Lord of the Rings: The Return of the King, what does the Mouth of Sauron show Aragorn's party outside the Black Gate?",
+        "answers": [
+            "The One Ring",
+            "Gollum's ring finger",
+            "Gandalf's white staff",
+            "Frodo's mithril shirt"
+        ],
+        "correctAnswer": "Frodo's mithril shirt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9913",
+        "question": "In The Lord of the Rings: The Return of the King, where do Faramir and Éowyn grow close in the extra scenes?",
+        "answers": [
+            "The Houses of Healing",
+            "The Paths of the Dead",
+            "The White Tower",
+            "Isengard"
+        ],
+        "correctAnswer": "The Houses of Healing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9914",
+        "question": "In The Lord of the Rings: The Return of the King, who plays the Mouth of Sauron in the extended cut?",
+        "answers": [
+            "Lawrence Makoare",
+            "Bruce Spence",
+            "John Noble",
+            "Sala Baker"
+        ],
+        "correctAnswer": "Bruce Spence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9915",
+        "question": "In The Lord of the Rings: The Return of the King, who plays the pirate captain in Jackson's cameo in the extended cut?",
+        "answers": [
+            "Fran Walsh",
+            "Barrie M. Osborne",
+            "Peter Jackson",
+            "Andrew Lesnie"
+        ],
+        "correctAnswer": "Peter Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9916",
+        "question": "In The Lord of the Rings: The Return of the King, which production design category went to Grant Major and the set decoration team at the Oscars?",
+        "answers": [
+            "Cinematography",
+            "Visual Effects",
+            "Costume Design",
+            "Art Direction"
+        ],
+        "correctAnswer": "Art Direction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2004"
+        ]
+    },
+    {
+        "id": "film_9917",
+        "question": "In The Lord of the Rings: The Return of the King, who performs Into the West in the closing credits?",
+        "answers": [
+            "Annie Lennox",
+            "Enya",
+            "Emilíana Torrini",
+            "Sinéad O'Connor"
+        ],
+        "correctAnswer": "Annie Lennox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Fantasy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+        ]
+    },
+    {
+        "id": "film_9918",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, which relation to Helm is Fréaláf?",
+        "answers": [
+            "His younger brother",
+            "His nephew",
+            "His grandson",
+            "His uncle"
+        ],
+        "correctAnswer": "His nephew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9919",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, how does Helm leave the Hornburg on his nocturnal raids?",
+        "answers": [
+            "Over the battlements by rope",
+            "Via the main gate on horseback",
+            "Through a secret passage",
+            "Through a drain leading to the river"
+        ],
+        "correctAnswer": "Through a secret passage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9920",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, what are the Orcs taking from the dead near the Hornburg?",
+        "answers": [
+            "Horseshoes",
+            "Sword hilts",
+            "Arrowheads",
+            "Rings"
+        ],
+        "correctAnswer": "Rings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9921",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, how does Héra get word of the siege to Fréaláf?",
+        "answers": [
+            "She sends an eagle carrying Helm's armour",
+            "She sends a rider through Wulf's camp",
+            "She lights a beacon atop the Hornburg",
+            "She passes a letter through Targg"
+        ],
+        "correctAnswer": "She sends an eagle carrying Helm's armour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9922",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, where does Héra challenge Wulf to fight at the climax?",
+        "answers": [
+            "Inside the throne room at Edoras",
+            "On the lowered bridge of his siege tower",
+            "At the river crossing on the road to Gondor",
+            "Atop the outer wall of Isengard"
+        ],
+        "correctAnswer": "On the lowered bridge of his siege tower",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9923",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, what does Wulf do to Targg after Targg urges him to accept defeat?",
+        "answers": [
+            "He sends him to parley with Fréaláf",
+            "He orders him to burn the siege tower",
+            "He kills him",
+            "He charges him with holding the bridge"
+        ],
+        "correctAnswer": "He kills him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9924",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, how does Fréaláf convince Wulf's men that Helm has returned?",
+        "answers": [
+            "He returns with Helm's surviving son",
+            "He sends an eagle carrying Helm's banner",
+            "He wears Helm's armour and uses his horn",
+            "He sets a decoy in the Hornburg's gate"
+        ],
+        "correctAnswer": "He wears Helm's armour and uses his horn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9925",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, what does Héra use to kill Wulf during their final fight?",
+        "answers": [
+            "A spear",
+            "A dagger",
+            "A bow",
+            "A shield"
+        ],
+        "correctAnswer": "A shield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9926",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, who wants to speak with Héra about the Orcs she encountered?",
+        "answers": [
+            "Gandalf",
+            "Galadriel",
+            "Elrond",
+            "Radagast"
+        ],
+        "correctAnswer": "Gandalf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"
+        ]
+    },
+    {
+        "id": "film_9927",
+        "question": "In The Lord of the Rings: The War of the Rohirrim, who performs the end-credit song The Rider?",
+        "answers": [
+            "Annie Lennox",
+            "Paris Paloma",
+            "Florence Welch",
+            "Aurora"
+        ],
+        "correctAnswer": "Paris Paloma",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The War of the Rohirrim",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The War of the Rohirrim",
+            "2024",
+            "Fantasy adventure",
+            "Music",
+            "Source: https://www.warnerbros.com/movies/lord-rings-war-rohirrim"
+        ]
     }
 ];
