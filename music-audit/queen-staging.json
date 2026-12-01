@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 576 written questions; ZIP, post-ZIP and cross-staging exact wording checks passed; two overlapping release-date questions consolidated. Detailed factual and semantic verification, IDs and pictures outstanding.",
+  "status": "STAGING — 583 written questions; new charity, ballet and remix additions checked against original music index and internal wording; wider checks outstanding. 31 UK chart facts confirmed in targeted review. IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12117,6 +12117,155 @@
         "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Under what revised title did Queen + Adam Lambert release We Are the Champions as a 2020 lockdown charity single?",
+      "answers": [
+        "You Are the Champions",
+        "We Can Be Champions",
+        "All the Champions",
+        "Together We Are Champions"
+      ],
+      "correctAnswer": "You Are the Champions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charity",
+        "charity",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-release-you-are-the-champions-for-the-world-health-organization"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which organisation's COVID-19 Solidarity Response Fund benefited from Queen + Adam Lambert's You Are the Champions?",
+      "answers": [
+        "UNICEF",
+        "World Health Organization",
+        "British Red Cross",
+        "Save the Children"
+      ],
+      "correctAnswer": "World Health Organization",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charity",
+        "charity",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-release-you-are-the-champions-for-the-world-health-organization"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which choreographer created Ballet for Life using music by Queen and Mozart?",
+      "answers": [
+        "Matthew Bourne",
+        "Kenneth MacMillan",
+        "Maurice Béjart",
+        "Roland Petit"
+      ],
+      "correctAnswer": "Maurice Béjart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Stage",
+        "Source: https://www.queenonline.com/news/ballet-for-life-new-dates-for-japan-shows-october-2021"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which classical composer's music accompanies Queen's songs in Ballet for Life?",
+      "answers": [
+        "Beethoven",
+        "Tchaikovsky",
+        "Chopin",
+        "Mozart"
+      ],
+      "correctAnswer": "Mozart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Stage",
+        "Source: https://www.queenonline.com/news/ballet-for-life-new-dates-for-japan-shows-october-2021"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which fashion designer created the costumes for Ballet for Life, featuring Queen's music?",
+      "answers": [
+        "Gianni Versace",
+        "Giorgio Armani",
+        "Jean Paul Gaultier",
+        "Valentino"
+      ],
+      "correctAnswer": "Gianni Versace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Stage",
+        "Source: https://www.queenonline.com/news/ballet-for-life-new-dates-for-japan-shows-october-2021"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which ballet marked John Deacon's final live appearance with Queen in 1997?",
+      "answers": [
+        "Swan Lake",
+        "Ballet for Life",
+        "The Nutcracker",
+        "The Red Shoes"
+      ],
+      "correctAnswer": "Ballet for Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.queenonline.com/john_deacon"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which remix act was credited with Queen on the 2006 version of Another One Bites the Dust?",
+      "answers": [
+        "Vanguard",
+        "The Shapeshifters",
+        "The Miami Project",
+        "Freemasons"
+      ],
+      "correctAnswer": "The Miami Project",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Catalogue",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-another-one-bites-the-dust-top-of-the-world-episode-19"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -12124,11 +12273,9 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 13,
-      "exactOriginalIndexQuestions": 14100,
-      "internalExactDuplicates": 0,
-      "answerFormatErrors": 0,
-      "remaining": "Cross-staging and full-bank comparison for additions, semantic review, ID allocation, pictures and eligible missing lyrics."
+      "added": 7,
+      "originalIndexQuestions": 14100,
+      "remaining": "New questions require ZIP and newer/staging comparison, further semantic/factual checks, IDs, pictures."
     },
     "fullBankZip": {
       "packFiles": 804,
@@ -12424,6 +12571,136 @@
       ],
       "notes": "2019 Billboard Top Soundtrack distractors replaced with actual fellow nominees; American Music Award source switched to awarding body's own result. No question wording changed.",
       "remaining": "Other individual source checks, semantic review, ID allocation, pictures."
+    },
+    "chartVerification": {
+      "source": "https://www.officialcharts.com/artist/21275/queen/",
+      "verified": [
+        {
+          "question": "What position did Seven Seas of Rhye reach on the UK singles chart in 1974?",
+          "answer": "10"
+        },
+        {
+          "question": "What was the UK chart peak of Killer Queen in 1974?",
+          "answer": "2"
+        },
+        {
+          "question": "What was the UK chart peak of Now I'm Here in 1975?",
+          "answer": "11"
+        },
+        {
+          "question": "What was the original UK singles chart peak of Queen's You're My Best Friend?",
+          "answer": "7"
+        },
+        {
+          "question": "What was the UK singles chart peak of We Are the Champions in 1977?",
+          "answer": "2"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's Spread Your Wings in 1978?",
+          "answer": "34"
+        },
+        {
+          "question": "What was the UK chart peak of the original Bicycle Race/Fat Bottomed Girls single?",
+          "answer": "11"
+        },
+        {
+          "question": "What position did Don't Stop Me Now originally reach on the UK singles chart in 1979?",
+          "answer": "9"
+        },
+        {
+          "question": "What was the UK singles chart peak of Play the Game?",
+          "answer": "14"
+        },
+        {
+          "question": "What was the original UK singles chart peak of Another One Bites the Dust?",
+          "answer": "7"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's 1980 single Flash?",
+          "answer": "10"
+        },
+        {
+          "question": "What was the UK singles chart peak of I Want to Break Free?",
+          "answer": "3"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's It's a Hard Life?",
+          "answer": "6"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's Hammer to Fall?",
+          "answer": "13"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's original Thank God It's Christmas single in 1984?",
+          "answer": "21"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's One Vision?",
+          "answer": "7"
+        },
+        {
+          "question": "What position did A Kind of Magic reach in the UK singles chart?",
+          "answer": "3"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's Friends Will Be Friends?",
+          "answer": "14"
+        },
+        {
+          "question": "What was the original UK singles chart peak of Who Wants to Live Forever?",
+          "answer": "24"
+        },
+        {
+          "question": "What was the UK singles chart peak of I Want It All?",
+          "answer": "3"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's Breakthru in 1989?",
+          "answer": "7"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's The Invisible Man?",
+          "answer": "12"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's Scandal in 1989?",
+          "answer": "25"
+        },
+        {
+          "question": "What was the UK singles chart peak of the title track from Queen's 1989 album The Miracle?",
+          "answer": "21"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's Headlong in 1991?",
+          "answer": "14"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's The Show Must Go On on its original 1991 release?",
+          "answer": "16"
+        },
+        {
+          "question": "What was the original UK chart peak of Queen's Heaven for Everyone?",
+          "answer": "2"
+        },
+        {
+          "question": "What was the original UK singles chart peak of Queen's A Winter's Tale?",
+          "answer": "6"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's 1996 version of Too Much Love Will Kill You?",
+          "answer": "15"
+        },
+        {
+          "question": "What was the UK singles chart peak of Queen's Let Me Live in 1996?",
+          "answer": "9"
+        },
+        {
+          "question": "What was the UK chart peak of Queen's 1996 You Don't Fool Me remix single?",
+          "answer": "17"
+        }
+      ],
+      "scope": "Original UK singles chart entries as displayed by Official Charts; excludes other charts, reissues with different peaks and unverified entries."
     }
   }
 }
