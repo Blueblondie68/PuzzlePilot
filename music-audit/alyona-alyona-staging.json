@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 124 written questions, provisional pack 853. Latest held-file wording comparison and ZIP fingerprints passed before final Galas clarification. Full factual certification, latest additions versus master, final ID allocation and pictures outstanding; no live connection.",
+  "status": "STAGING — 124 written questions; YUNA 2021 award corrected to Best Female Artist; official UK chart figures and 2020 award wins confirmed. Remaining individual verification and final ID checks outstanding; no live connection.",
   "originalPacks": [
     138
   ],
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -732,21 +732,21 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "In addition to Best Hip-Hop Hit, which YUNA award did alyona alyona win in 2021 according to ENKO?",
+      "question": "In addition to Best Hip-Hop Hit, which award did alyona alyona win at YUNA 2021?",
       "answers": [
         "Best Concert",
-        "Best Artist",
+        "Best Female Artist",
         "Best Video",
         "Best Album"
       ],
-      "correctAnswer": "Best Artist",
+      "correctAnswer": "Best Female Artist",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "alyona alyona",
         "Artist: alyona alyona",
         "Awards",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://yuna.ua/post/yuna2021-winners/"
       ],
       "dailyEligible": true
     },
@@ -1271,7 +1271,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1610,7 +1610,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
