@@ -10282,5 +10282,80 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2022"
         ]
+    },
+    {
+        "id": "film_5838",
+        "question": "Who was the production designer on A View to a Kill?",
+        "answers": [
+            "Ken Adam",
+            "Peter Lamont",
+            "Dennis Gassner",
+            "Syd Cain"
+        ],
+        "correctAnswer": "Peter Lamont",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A View to a Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: A View to a Kill",
+            "1985",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_avtak.htm"
+        ]
+    },
+    {
+        "id": "film_5839",
+        "question": "Who directed Timothy Dalton’s first Bond film, The Living Daylights?",
+        "answers": [
+            "Guy Hamilton",
+            "Lewis Gilbert",
+            "John Glen",
+            "Martin Campbell"
+        ],
+        "correctAnswer": "John Glen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Living Daylights",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Living Daylights",
+            "1987",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_tld.htm"
+        ]
+    },
+    {
+        "id": "film_5840",
+        "question": "Who was the credited film editor on Licence to Kill?",
+        "answers": [
+            "Peter Hunt",
+            "Terry Rawlings",
+            "Stuart Baird",
+            "John Grover"
+        ],
+        "correctAnswer": "John Grover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Licence to Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Licence to Kill",
+            "1989",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_ltk.htm"
+        ]
     }
 ];

@@ -8733,5 +8733,80 @@ module.exports = [
             "Awards",
             "Source: https://www.oscars.org/oscars/ceremonies/1972"
         ]
+    },
+    {
+        "id": "film_5835",
+        "question": "Who directed Diamonds Are Forever, Sean Connery’s last Bond film for Eon?",
+        "answers": [
+            "Terence Young",
+            "Lewis Gilbert",
+            "Guy Hamilton",
+            "Peter Hunt"
+        ],
+        "correctAnswer": "Guy Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_daf.htm"
+        ]
+    },
+    {
+        "id": "film_5836",
+        "question": "Who directed Roger Moore’s first Bond film, Live and Let Die?",
+        "answers": [
+            "John Glen",
+            "Lewis Gilbert",
+            "Peter Hunt",
+            "Guy Hamilton"
+        ],
+        "correctAnswer": "Guy Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_lald.htm"
+        ]
+    },
+    {
+        "id": "film_5837",
+        "question": "Who directed Moonraker, his third and final Bond film?",
+        "answers": [
+            "Lewis Gilbert",
+            "Guy Hamilton",
+            "John Glen",
+            "Terence Young"
+        ],
+        "correctAnswer": "Lewis Gilbert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Moonraker",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Moonraker",
+            "1979",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_mr.htm"
+        ]
     }
 ];
