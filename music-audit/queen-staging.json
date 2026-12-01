@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 written questions with IDs music_18966–music_19580; recovered ZIP and missing-snapshot pack ID checks passed; exact/targeted semantic comparisons recorded. Outstanding final factual review, live-only/concurrent ID check before connection, and picture preparation.",
+  "status": "WRITTEN PACK PREPARED FOR RENDER — 615 validated format/ID/wording questions; targeted factual and semantic checks documented. Pictures and live-only verification pending; not connected.",
   "originalPacks": [
     1,
     4,
@@ -4208,7 +4208,8 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610"
       ],
       "dailyEligible": true,
       "id": "music_19155"
@@ -8362,7 +8363,8 @@
         "Queen",
         "Artist: Queen",
         "Radio",
-        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/",
+        "Source: https://brianmay.com/queen-news/2016/11/press-release-queen-relive-first-bbc-radio-performance-my-fairy-king/"
       ],
       "dailyEligible": true,
       "id": "music_19343"
@@ -8962,7 +8964,8 @@
         "Queen",
         "Artist: Queen",
         "Tours",
-        "Source: https://www.queenonline.com/live/1970"
+        "Source: https://www.queenonline.com/live/1970",
+        "Source: https://queenonline.com/live"
       ],
       "dailyEligible": true,
       "id": "music_19370"
@@ -9028,7 +9031,8 @@
         "Queen",
         "Artist: Queen",
         "Tours",
-        "Source: https://www.queenonline.com/live/1973"
+        "Source: https://www.queenonline.com/live/1973",
+        "Source: https://www.queenconcerts.com/live/search.html?filter%5Btyp%5D%5B1%5D=on"
       ],
       "dailyEligible": true,
       "id": "music_19373"
@@ -9997,7 +10001,8 @@
         "Queen",
         "Artist: Queen",
         "Reissues",
-        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610"
       ],
       "dailyEligible": true,
       "id": "music_19417"
@@ -10019,7 +10024,8 @@
         "Queen",
         "Artist: Queen",
         "B-sides",
-        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day",
+        "Source: https://recordstoreday.com/SpecialRelease/17610"
       ],
       "dailyEligible": true,
       "id": "music_19418"
@@ -10684,7 +10690,8 @@
         "Queen",
         "Artist: Queen",
         "Live",
-        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46",
+        "Source: https://www.queenconcerts.com/detail/live/1985/queen-adam-lambert-live-30-06-2012-maidan-nezalezhnosti-kiev-ukraine.html"
       ],
       "dailyEligible": true,
       "id": "music_19448"
@@ -12098,7 +12105,8 @@
         "Queen",
         "Artist: Queen",
         "Personnel",
-        "Source: https://www.queenonline.com/live/1970"
+        "Source: https://www.queenonline.com/live/1970",
+        "Source: https://www.queenonline.com/live"
       ],
       "dailyEligible": true,
       "id": "music_19512"
@@ -12870,7 +12878,8 @@
         "Queen",
         "Artist: Queen",
         "Career",
-        "Source: https://www.bejart.ch/en/dvd-queen-bejart-ballet-for-life/"
+        "Source: https://www.bejart.ch/en/dvd-queen-bejart-ballet-for-life/",
+        "Source: https://ultimatequeen.net/queen/live-4.htm"
       ],
       "dailyEligible": true,
       "id": "music_19547"
@@ -15156,6 +15165,21 @@
     "zipNonIndexSemanticReview": {
       "method": "Loaded all 804 modules, screened questions beyond original music index for Queen performer names, major recording titles, musical and Live Aid references, and inspected 14 narrow keyword candidates. TV questions concern distinct television facts or unrelated names; ABBA question is about Dancing Queen. Broader paraphrases not guaranteed to be found by keyword screening.",
       "confirmedDuplicates": 0
+    },
+    "finalTargetedFacts": {
+      "reviewed": [
+        "music_19155",
+        "music_19202",
+        "music_19343",
+        "music_19370",
+        "music_19373",
+        "music_19417",
+        "music_19418",
+        "music_19448",
+        "music_19512",
+        "music_19547"
+      ],
+      "notes": "Official archive, official release notes and Record Store Day confirm selected high-risk first/last, collective credit, concert and release facts. No wording or answer changes. Not a new independent verification of every source."
     }
   },
   "picturePreparation": {
