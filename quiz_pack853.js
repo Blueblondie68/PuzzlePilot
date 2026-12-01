@@ -1,5 +1,5 @@
-// Pack 853 — alyona alyona written audit; staging only, not approved for live integration.
-// ID range provisional until final cross-branch comparison; remaining individual source and latest master wording checks outstanding. Pictures outstanding.
+// Pack 853 — alyona alyona written audit, held on music-audit-index.
+// Official YUNA, Eurovision, Universal Music, Sony Music and release sources checked; live-only rows and pictures remain outstanding.
 const questions = [
   {
     "category": "Music",
@@ -238,7 +238,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18852"
@@ -260,7 +260,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18853"
@@ -282,7 +282,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18854"
@@ -370,7 +370,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Awards",
-      "Source: https://yuna.ua/post/yuna-2020/"
+      "Source: https://yuna.ua/post/yuna-2020-all-winners/"
     ],
     "dailyEligible": true,
     "id": "music_18858"
@@ -392,7 +392,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Awards",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://yuna.ua/post/yuna2021-winners/"
     ],
     "dailyEligible": true,
     "id": "music_18859"
@@ -436,7 +436,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18861"
@@ -481,7 +481,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Charts",
-      "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
     ],
     "dailyEligible": true,
     "id": "music_18863"
@@ -527,7 +527,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Singles",
-      "Source: https://www.musicclubukraine.online/koly-lyudy-znimayut-masky-khayat-ta-alyona-alyona-z-novym-fitom-lyut/"
+      "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
     ],
     "dailyEligible": true,
     "id": "music_18865"
@@ -863,7 +863,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18880"
@@ -885,7 +885,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18881"
@@ -907,7 +907,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://www.enkomusic.com/en/alyona-alyona"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18882"
@@ -951,7 +951,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Albums",
-      "Source: https://muzazaa.com/album/4bFlMEuyoixY2TYPfEL4N6?locale=en"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18884"
@@ -1171,7 +1171,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18894"
@@ -1215,7 +1215,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18896"
@@ -1259,7 +1259,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://music.apple.com/us/album/shalom-single/1553380895"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18898"
@@ -1325,7 +1325,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Charts",
-      "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
     ],
     "dailyEligible": true,
     "id": "music_18901"
@@ -1489,7 +1489,7 @@ const questions = [
   {
     "category": "Music",
     "topic": "alyona alyona",
-    "question": "Which of these singles did alyona alyona release in 2018 rather than 2019?",
+    "question": "Which of these alyona alyona music videos was released in 2018 rather than 2019?",
     "answers": [
       "Zabyrai",
       "Vidchyniai",
@@ -1680,7 +1680,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Charts",
-      "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
     ],
     "dailyEligible": true,
     "id": "music_18917"
@@ -1748,7 +1748,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18920"
@@ -1770,7 +1770,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18921"
@@ -1792,7 +1792,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      "Source: https://newsroom.sonymusic.pl/203720-sila-ukrainskich-kobiet-jerry-heil-i-alyona-alyona"
     ],
     "dailyEligible": true,
     "id": "music_18922"
@@ -2364,7 +2364,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Albums",
-      "Source: https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc"
+      "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
     ],
     "dailyEligible": true,
     "id": "music_18948"
@@ -2505,7 +2505,7 @@ const questions = [
   {
     "category": "Music",
     "topic": "alyona alyona",
-    "question": "Who composed the music for alyona alyona's 2026 single Kholodnyi doshch?",
+    "question": "Who is credited with music and arrangement for alyona alyona's 2026 single Kholodnyi doshch in ONE//FM's release report?",
     "answers": [
       "Artem Pivovarov",
       "Andriy Vdovychenko",
@@ -2519,7 +2519,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Songwriting",
-      "Source: https://www.1fm.cn.ua/news/alyona-alyona-kholodnyy-doshch-klip"
+      "Source: https://1fm.cn.ua/en/news/alyona-alyona-kholodnyi-doshch-video"
     ],
     "dailyEligible": true,
     "id": "music_18955"
@@ -2563,7 +2563,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Awards",
-      "Source: https://yuna.ua/post/yuna-2020/"
+      "Source: https://yuna.ua/post/yuna-2020-all-winners/"
     ],
     "dailyEligible": true,
     "id": "music_18957"
@@ -2585,7 +2585,7 @@ const questions = [
       "alyona alyona",
       "Artist: alyona alyona",
       "Awards",
-      "Source: https://yuna.ua/post/yuna-2020/"
+      "Source: https://yuna.ua/post/yuna-2020-all-winners/"
     ],
     "dailyEligible": true,
     "id": "music_18958"
@@ -2696,7 +2696,7 @@ const questions = [
       "Artist: alyona alyona",
       "Collaborations",
       "christmas",
-      "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+      "Source: https://www.youtube.com/watch?v=87vgkkeHgyw"
     ],
     "dailyEligible": true,
     "id": "music_18963"
@@ -2719,7 +2719,7 @@ const questions = [
       "Artist: alyona alyona",
       "Collaborations",
       "christmas",
-      "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+      "Source: https://www.youtube.com/watch?v=tpxWj86q0ho"
     ],
     "dailyEligible": true,
     "id": "music_18964"
