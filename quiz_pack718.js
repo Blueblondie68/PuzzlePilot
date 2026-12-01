@@ -8712,5 +8712,189 @@ module.exports = [
             "Spy Films",
             "Source: https://www.imdb.com/title/tt0120755/locations/?item=lc0213522"
         ]
+    },
+    {
+        "id": "film_5841",
+        "question": "Who shares the story credit with David Koepp on the first Mission: Impossible film?",
+        "answers": [
+            "Steven Zaillian",
+            "Robert Towne",
+            "Ronald D. Moore",
+            "Christopher McQuarrie"
+        ],
+        "correctAnswer": "Steven Zaillian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible",
+            "1996",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0117060/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_5842",
+        "question": "Which Star Trek writer shares the story credit for Mission: Impossible 2 with Ronald D. Moore?",
+        "answers": [
+            "Michael Piller",
+            "Brannon Braga",
+            "Jeri Taylor",
+            "Kenneth Biller"
+        ],
+        "correctAnswer": "Brannon Braga",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible 2",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible 2",
+            "2000",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Sean Ambrose",
+            "Actor: Dougray Scott",
+            "Character: Vladimir Nekhorvich",
+            "Actor: Rade Šerbedžija",
+            "Production",
+            "Source: https://www.paramount.com/movies/mission-impossible-ii"
+        ]
+    },
+    {
+        "id": "film_5843",
+        "question": "Who edited Brad Bird’s Mission: Impossible – Ghost Protocol?",
+        "answers": [
+            "Eddie Hamilton",
+            "Maryann Brandon",
+            "Paul Hirsch",
+            "Christian Wagner"
+        ],
+        "correctAnswer": "Paul Hirsch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Ghost Protocol",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Ghost Protocol",
+            "2011",
+            "Action",
+            "Spy Films",
+            "Character: Trevor Hanaway",
+            "Actor: Josh Holloway",
+            "Character: Sabine Moreau",
+            "Actor: Léa Seydoux",
+            "Production",
+            "Source: https://watch.afi.com/movie/mission-impossible-ghost-protocol"
+        ]
+    },
+    {
+        "id": "film_5844",
+        "question": "Who plays the John Lark decoy who fights Ethan and Walker in a Paris bathroom in Mission: Impossible – Fallout?",
+        "answers": [
+            "Joe Egan",
+            "Alix Bénézech",
+            "Wes Bentley",
+            "Liang Yang"
+        ],
+        "correctAnswer": "Liang Yang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://comicbook.com/movies/news/mission-impossible-fallout-fight-scene-tom-cruise-henry-cavill/"
+        ]
+    },
+    {
+        "id": "film_5845",
+        "question": "Which film won the 2019 BAFTA for Sound ahead of Mission: Impossible – Fallout?",
+        "answers": [
+            "Bohemian Rhapsody",
+            "First Man",
+            "A Quiet Place",
+            "A Star Is Born"
+        ],
+        "correctAnswer": "Bohemian Rhapsody",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2019"
+        ]
+    },
+    {
+        "id": "film_5846",
+        "question": "Complete the title of Lorne Balfe’s soundtrack cue for Mission: Impossible – Dead Reckoning Part One. Rush Hour in _____.",
+        "answers": [
+            "Venice",
+            "Rome",
+            "Vienna",
+            "Abu Dhabi"
+        ],
+        "correctAnswer": "Rome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Dead Reckoning Part One",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Dead Reckoning Part One",
+            "2023",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://music.paramount.com/albums/mission-impossible-dead-reckoning-part-one/"
+        ]
+    },
+    {
+        "id": "film_5847",
+        "question": "Who designed the costumes for Mission: Impossible – The Final Reckoning?",
+        "answers": [
+            "Joanna Johnston",
+            "Penny Rose",
+            "April Ferry",
+            "Jill Taylor"
+        ],
+        "correctAnswer": "Jill Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Erika Sloane",
+            "Actor: Angela Bassett",
+            "Production",
+            "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+        ]
     }
 ];
