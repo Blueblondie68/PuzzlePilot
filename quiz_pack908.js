@@ -2853,5 +2853,1086 @@ module.exports = [
             "Production",
             "Source: https://residentevil.fandom.com/wiki/Evil_Has_Always_Had_A_Name"
         ]
+    },
+    {
+        "id": "film_10505",
+        "question": "In Resident Evil (2002), where does Alice awaken with no memory at the beginning?",
+        "answers": [
+            "In a hospital ward",
+            "In a police van",
+            "In the Hive's control room",
+            "In the shower of a mansion"
+        ],
+        "correctAnswer": "In the shower of a mansion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10506",
+        "question": "In Resident Evil (2002), how does the Red Queen kill the commandos attempting to reach her chamber?",
+        "answers": [
+            "With lasers in the corridor",
+            "By flooding the corridor",
+            "By releasing a Licker",
+            "By shutting off the lights"
+        ],
+        "correctAnswer": "With lasers in the corridor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10507",
+        "question": "In Resident Evil (2002), which commando operates the computer used to reach the Red Queen?",
+        "answers": [
+            "One",
+            "Kaplan",
+            "Rain",
+            "J.D."
+        ],
+        "correctAnswer": "Kaplan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10508",
+        "question": "In Resident Evil (2002), what happens to Rain after the survivors give her the antidote?",
+        "answers": [
+            "She recovers and escapes with Matt",
+            "She stays behind to reset the Red Queen",
+            "She is taken away for the Nemesis programme",
+            "She later turns into a zombie"
+        ],
+        "correctAnswer": "She later turns into a zombie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10509",
+        "question": "In Resident Evil (2002), who plays Kaplan?",
+        "answers": [
+            "Colin Salmon",
+            "James Purefoy",
+            "Martin Crewes",
+            "Pasquale Aleardi"
+        ],
+        "correctAnswer": "Martin Crewes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10510",
+        "question": "In Resident Evil (2002), who plays the commando leader known as One?",
+        "answers": [
+            "Martin Crewes",
+            "Colin Salmon",
+            "Eric Mabius",
+            "Ryan McCluskey"
+        ],
+        "correctAnswer": "Colin Salmon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10511",
+        "question": "In Resident Evil (2002), who plays Spence Parks?",
+        "answers": [
+            "James Purefoy",
+            "Eric Mabius",
+            "Martin Crewes",
+            "Colin Salmon"
+        ],
+        "correctAnswer": "James Purefoy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10512",
+        "question": "In Resident Evil (2002), which German capital hosted much of the first film's shoot?",
+        "answers": [
+            "Berlin",
+            "Vienna",
+            "Prague",
+            "Warsaw"
+        ],
+        "correctAnswer": "Berlin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil_(film)"
+        ]
+    },
+    {
+        "id": "film_10513",
+        "question": "In Resident Evil: Apocalypse, why does Dr Ashford contact survivors inside the city?",
+        "answers": [
+            "He wants them to escort Nemesis to a laboratory",
+            "He wants them to rescue Angela before Umbrella destroys the city",
+            "He needs them to disable Jill's tracker",
+            "He wants them to find a missing Umbrella aircraft"
+        ],
+        "correctAnswer": "He wants them to rescue Angela before Umbrella destroys the city",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Apocalypse",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Apocalypse",
+            "2004",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+        ]
+    },
+    {
+        "id": "film_10514",
+        "question": "In Resident Evil: Apocalypse, what are the survivors trying to reach before Umbrella's strike?",
+        "answers": [
+            "An underground train",
+            "An armoured ambulance",
+            "An Umbrella helicopter",
+            "A boat on the river"
+        ],
+        "correctAnswer": "An Umbrella helicopter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Apocalypse",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Apocalypse",
+            "2004",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+        ]
+    },
+    {
+        "id": "film_10515",
+        "question": "In Resident Evil: Apocalypse, who plays L.J., the civilian who joins the survivors?",
+        "answers": [
+            "Oded Fehr",
+            "Razaaq Adoti",
+            "Sandrine Holt",
+            "Mike Epps"
+        ],
+        "correctAnswer": "Mike Epps",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Apocalypse",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Apocalypse",
+            "2004",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+        ]
+    },
+    {
+        "id": "film_10516",
+        "question": "In Resident Evil: Apocalypse, who plays Umbrella officer Timothy Cain?",
+        "answers": [
+            "Jared Harris",
+            "Thomas Kretschmann",
+            "Iain Glen",
+            "Eric Mabius"
+        ],
+        "correctAnswer": "Thomas Kretschmann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Apocalypse",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Apocalypse",
+            "2004",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+        ]
+    },
+    {
+        "id": "film_10517",
+        "question": "In Resident Evil: Apocalypse, which Canadian city doubled for Raccoon City?",
+        "answers": [
+            "Toronto",
+            "Winnipeg",
+            "Vancouver",
+            "Ottawa"
+        ],
+        "correctAnswer": "Toronto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Apocalypse",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Apocalypse",
+            "2004",
+            "Survival horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+        ]
+    },
+    {
+        "id": "film_10518",
+        "question": "In Resident Evil: Extinction, which destination does Alice propose after finding a notebook describing a place free from infection?",
+        "answers": [
+            "Hawaii",
+            "Florida",
+            "Colorado",
+            "Alaska"
+        ],
+        "correctAnswer": "Alaska",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Extinction",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Extinction",
+            "2007",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+        ]
+    },
+    {
+        "id": "film_10519",
+        "question": "In Resident Evil: Extinction, what happens to Carlos that leads him to volunteer to clear the entrance to the Umbrella base?",
+        "answers": [
+            "He is blinded by the crows",
+            "He loses contact with the convoy",
+            "He is bitten by the infected L.J.",
+            "He discovers that Alice has left the convoy"
+        ],
+        "correctAnswer": "He is bitten by the infected L.J.",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Extinction",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Extinction",
+            "2007",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+        ]
+    },
+    {
+        "id": "film_10520",
+        "question": "In Resident Evil: Extinction, what kills the mutated Isaacs in the replica of the Hive's corridor?",
+        "answers": [
+            "The Red Queen's antidote",
+            "A helicopter crash",
+            "The laser defence system",
+            "The crows"
+        ],
+        "correctAnswer": "The laser defence system",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Extinction",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Extinction",
+            "2007",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+        ]
+    },
+    {
+        "id": "film_10521",
+        "question": "In Resident Evil: Extinction, who plays Umbrella executive Albert Wesker?",
+        "answers": [
+            "Shawn Roberts",
+            "Iain Glen",
+            "Thomas Kretschmann",
+            "Jason O'Mara"
+        ],
+        "correctAnswer": "Jason O'Mara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Extinction",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Extinction",
+            "2007",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+        ]
+    },
+    {
+        "id": "film_10522",
+        "question": "In Resident Evil: Extinction, who plays convoy member Betty?",
+        "answers": [
+            "Ashanti",
+            "Ali Larter",
+            "Spencer Locke",
+            "Sienna Guillory"
+        ],
+        "correctAnswer": "Ashanti",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Extinction",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Extinction",
+            "2007",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+        ]
+    },
+    {
+        "id": "film_10523",
+        "question": "In Resident Evil: Afterlife, where is the Umbrella complex attacked by Alice and her clones at the start?",
+        "answers": [
+            "Los Angeles",
+            "Tokyo",
+            "Toronto",
+            "Raccoon City"
+        ],
+        "correctAnswer": "Tokyo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Afterlife",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Afterlife",
+            "2010",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+        ]
+    },
+    {
+        "id": "film_10524",
+        "question": "In Resident Evil: Afterlife, what does Wesker do to Alice before their aircraft crashes?",
+        "answers": [
+            "Fits her with a mind-control device",
+            "Hands her a vial of the antidote",
+            "Places her in cryogenic suspension",
+            "Injects her with a serum that removes her powers"
+        ],
+        "correctAnswer": "Injects her with a serum that removes her powers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Afterlife",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Afterlife",
+            "2010",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+        ]
+    },
+    {
+        "id": "film_10525",
+        "question": "In Resident Evil: Afterlife, who plays Albert Wesker in the fourth film?",
+        "answers": [
+            "Jason O'Mara",
+            "Boris Kodjoe",
+            "Shawn Roberts",
+            "Wentworth Miller"
+        ],
+        "correctAnswer": "Shawn Roberts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Afterlife",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Afterlife",
+            "2010",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+        ]
+    },
+    {
+        "id": "film_10526",
+        "question": "In Resident Evil: Afterlife, who plays producer Bennett in the prison?",
+        "answers": [
+            "Boris Kodjoe",
+            "Kim Coates",
+            "Shawn Roberts",
+            "Sergio Peris-Mencheta"
+        ],
+        "correctAnswer": "Kim Coates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Afterlife",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Afterlife",
+            "2010",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+        ]
+    },
+    {
+        "id": "film_10527",
+        "question": "In Resident Evil: Retribution, where is the underwater Umbrella facility located?",
+        "answers": [
+            "In Russia's far north",
+            "Off the coast of Japan",
+            "Below Raccoon City",
+            "In the Gulf of Mexico"
+        ],
+        "correctAnswer": "In Russia's far north",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Retribution",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Retribution",
+            "2012",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Retribution"
+        ]
+    },
+    {
+        "id": "film_10528",
+        "question": "In Resident Evil: Retribution, who plays Barry Burton?",
+        "answers": [
+            "Kevin Durand",
+            "Johann Urb",
+            "Oded Fehr",
+            "Colin Salmon"
+        ],
+        "correctAnswer": "Kevin Durand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Retribution",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Retribution",
+            "2012",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Retribution"
+        ]
+    },
+    {
+        "id": "film_10529",
+        "question": "In Resident Evil: Retribution, which collaborator joins Bassnectar on the end-credit song Hexes?",
+        "answers": [
+            "Corey Taylor",
+            "Chino Moreno",
+            "Jonathan Davis",
+            "Maynard James Keenan"
+        ],
+        "correctAnswer": "Chino Moreno",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Retribution",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Retribution",
+            "2012",
+            "Survival horror",
+            "Music",
+            "Source: https://www.imdb.com/title/tt1855325/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_10530",
+        "question": "In Resident Evil: Retribution, which performer was nominated for Worst Actress at the Golden Raspberry Awards for the fifth film?",
+        "answers": [
+            "Michelle Rodriguez",
+            "Sienna Guillory",
+            "Milla Jovovich",
+            "Li Bingbing"
+        ],
+        "correctAnswer": "Milla Jovovich",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Retribution",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Retribution",
+            "2012",
+            "Survival horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1855325/awards/"
+        ]
+    },
+    {
+        "id": "film_10531",
+        "question": "In Resident Evil: The Final Chapter, why does the Red Queen ask Alice to return to the Hive?",
+        "answers": [
+            "To create another clone of Alicia",
+            "To evacuate Umbrella executives",
+            "To recover the missing control device",
+            "To release the airborne cure"
+        ],
+        "correctAnswer": "To release the airborne cure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10532",
+        "question": "In Resident Evil: The Final Chapter, what does Alicia do to Wesker that enables the Red Queen to injure him?",
+        "answers": [
+            "She orders him to release the antidote",
+            "She fires him from Umbrella",
+            "She takes away his serum",
+            "She dismisses him from the security room"
+        ],
+        "correctAnswer": "She fires him from Umbrella",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10533",
+        "question": "In Resident Evil: The Final Chapter, why does Alice survive when she releases the cure?",
+        "answers": [
+            "It destroys the virus without killing the healthy cells in her body",
+            "Claire gives her the original strain",
+            "She takes refuge in a sealed stasis pod",
+            "The Red Queen provides a serum that blocks the cure"
+        ],
+        "correctAnswer": "It destroys the virus without killing the healthy cells in her body",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10534",
+        "question": "In Resident Evil: The Final Chapter, who plays the adult Alicia Marcus?",
+        "answers": [
+            "Ever Anderson",
+            "Ali Larter",
+            "Ruby Rose",
+            "Milla Jovovich"
+        ],
+        "correctAnswer": "Milla Jovovich",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10535",
+        "question": "In Resident Evil: The Final Chapter, who plays the survivor Doc?",
+        "answers": [
+            "Fraser James",
+            "William Levy",
+            "Eoin Macken",
+            "Shawn Roberts"
+        ],
+        "correctAnswer": "Eoin Macken",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10536",
+        "question": "In Resident Evil: The Final Chapter, which country hosted filming around Cape Town?",
+        "answers": [
+            "Namibia",
+            "Australia",
+            "South Africa",
+            "Canada"
+        ],
+        "correctAnswer": "South Africa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: The Final Chapter",
+            "2016",
+            "Survival horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10537",
+        "question": "In Resident Evil: Welcome to Raccoon City, what is Wesker offered in exchange for retrieving Umbrella's research?",
+        "answers": [
+            "Control of the orphanage",
+            "A cure for Jill",
+            "A position on the police force",
+            "A way out of the city"
+        ],
+        "correctAnswer": "A way out of the city",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10538",
+        "question": "In Resident Evil: Welcome to Raccoon City, which police chief decides to leave the city before it is destroyed?",
+        "answers": [
+            "Brian Irons",
+            "Albert Wesker",
+            "Chris Redfield",
+            "Leon Kennedy"
+        ],
+        "correctAnswer": "Brian Irons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10539",
+        "question": "In Resident Evil: Welcome to Raccoon City, who injects himself with an experimental virus after being shot?",
+        "answers": [
+            "Albert Wesker",
+            "William Birkin",
+            "Chris Redfield",
+            "Brian Irons"
+        ],
+        "correctAnswer": "William Birkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10540",
+        "question": "In Resident Evil: Welcome to Raccoon City, who plays Chris Redfield?",
+        "answers": [
+            "Avan Jogia",
+            "Tom Hopper",
+            "Donal Logue",
+            "Robbie Amell"
+        ],
+        "correctAnswer": "Robbie Amell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10541",
+        "question": "In Resident Evil: Welcome to Raccoon City, who plays Albert Wesker?",
+        "answers": [
+            "Robbie Amell",
+            "Avan Jogia",
+            "Tom Hopper",
+            "Chad Rook"
+        ],
+        "correctAnswer": "Tom Hopper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10542",
+        "question": "In Resident Evil: Welcome to Raccoon City, who plays police chief Brian Irons?",
+        "answers": [
+            "Neal McDonough",
+            "Donal Logue",
+            "Tom Hopper",
+            "Robbie Amell"
+        ],
+        "correctAnswer": "Donal Logue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Welcome to Raccoon City",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Welcome to Raccoon City",
+            "2021",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City"
+        ]
+    },
+    {
+        "id": "film_10543",
+        "question": "In Resident Evil (2026), who directed the 2026 film after making Weapons?",
+        "answers": [
+            "Zach Cregger",
+            "Johannes Roberts",
+            "Paul W. S. Anderson",
+            "Alex Garland"
+        ],
+        "correctAnswer": "Zach Cregger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2026)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2026)",
+            "2026",
+            "Survival horror",
+            "Production",
+            "Source: https://www.sonypictures.com/movies/residentevil8"
+        ]
+    },
+    {
+        "id": "film_10544",
+        "question": "In Resident Evil: Degeneration, which senator is among the people trapped at the airport?",
+        "answers": [
+            "Ron Davis",
+            "Frederic Downing",
+            "Curtis Miller",
+            "Derek Simmons"
+        ],
+        "correctAnswer": "Ron Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Degeneration",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Degeneration",
+            "2008",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Degeneration"
+        ]
+    },
+    {
+        "id": "film_10545",
+        "question": "In Resident Evil: Degeneration, which virus does Curtis Miller use on himself?",
+        "answers": [
+            "The C-virus",
+            "The G-virus",
+            "The T-Abyss virus",
+            "The A-virus"
+        ],
+        "correctAnswer": "The G-virus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Degeneration",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Degeneration",
+            "2008",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Degeneration"
+        ]
+    },
+    {
+        "id": "film_10546",
+        "question": "In Resident Evil: Degeneration, who voices Leon in the English-language version?",
+        "answers": [
+            "Matthew Mercer",
+            "Roger Craig Smith",
+            "Paul Mercier",
+            "Steve Blum"
+        ],
+        "correctAnswer": "Paul Mercier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Degeneration",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Degeneration",
+            "2008",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Degeneration"
+        ]
+    },
+    {
+        "id": "film_10547",
+        "question": "In Resident Evil: Damnation, why does Ada claim to be in the Eastern Slav Republic when she meets the president?",
+        "answers": [
+            "She is escorting a journalist out of the country",
+            "She is arranging a truce with the rebels",
+            "She is searching for a missing child",
+            "She is investigating as a representative of the BSAA"
+        ],
+        "correctAnswer": "She is investigating as a representative of the BSAA",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Damnation",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Damnation",
+            "2012",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Damnation"
+        ]
+    },
+    {
+        "id": "film_10548",
+        "question": "In Resident Evil: Vendetta, what is the name of the virus linked to Arias's attacks?",
+        "answers": [
+            "The G-virus",
+            "The A-virus",
+            "The C-virus",
+            "The T-Veronica virus"
+        ],
+        "correctAnswer": "The A-virus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Vendetta",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Vendetta",
+            "2017",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Vendetta"
+        ]
+    },
+    {
+        "id": "film_10549",
+        "question": "In Resident Evil: Vendetta, who voices Chris Redfield in the English-language version?",
+        "answers": [
+            "Kevin Dorman",
+            "Matthew Mercer",
+            "John DeMita",
+            "Fred Tatasciore"
+        ],
+        "correctAnswer": "Kevin Dorman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Vendetta",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Vendetta",
+            "2017",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Vendetta"
+        ]
+    },
+    {
+        "id": "film_10550",
+        "question": "In Resident Evil: Death Island, how is the virus delivered to victims in San Francisco?",
+        "answers": [
+            "Through the city's water supply",
+            "By a contaminated vaccine",
+            "Through modified phones",
+            "By mosquito-like drones"
+        ],
+        "correctAnswer": "By mosquito-like drones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Death Island",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Death Island",
+            "2023",
+            "Survival horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Death_Island"
+        ]
+    },
+    {
+        "id": "film_10551",
+        "question": "In Resident Evil: Death Island, who voices Leon Kennedy in the English-language version?",
+        "answers": [
+            "Paul Mercier",
+            "Kevin Dorman",
+            "Matthew Mercer",
+            "Daman Mills"
+        ],
+        "correctAnswer": "Matthew Mercer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Resident Evil: Death Island",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil: Death Island",
+            "2023",
+            "Survival horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Death_Island"
+        ]
     }
 ];
