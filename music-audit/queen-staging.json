@@ -2492,7 +2492,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2513,7 +2514,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2534,7 +2536,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2597,7 +2600,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2660,7 +2664,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2681,7 +2686,8 @@
         "Queen",
         "Artist: Queen",
         "Vocals",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://www.queenpedia.com/index.php?title=News_Of_The_World"
       ],
       "dailyEligible": true
     },
@@ -2702,7 +2708,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
+        "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
       "dailyEligible": true
     },
@@ -2892,7 +2899,8 @@
         "Queen",
         "Artist: Queen",
         "Production",
-        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
       "dailyEligible": true
     },
@@ -2935,7 +2943,8 @@
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
       "dailyEligible": true
     },
@@ -3124,7 +3133,8 @@
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
+        "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
       "dailyEligible": true
     },
@@ -3292,7 +3302,8 @@
         "Queen",
         "Artist: Queen",
         "Instruments",
-        "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
       "dailyEligible": true
     },
@@ -3313,7 +3324,8 @@
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
       "dailyEligible": true
     },
@@ -3439,7 +3451,8 @@
         "Queen",
         "Artist: Queen",
         "B-sides",
-        "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
+        "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
+        "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
       "dailyEligible": true
     },
@@ -14173,6 +14186,76 @@
       "method": "Normalised exact prompts, answer format and source-tag presence; internal same-answer token containment (at least two shared non-generic tokens and 60% of shorter prompt); reciprocal answer references excluding general band/member names for internal comparison; original-index Queen/associated-performer keyword screening across all ten original source JSON files, same-answer token overlap or reciprocal answer references. Displayed candidates test distinct facts.",
       "limitations": "Threshold methods can miss paraphrases. Not an exhaustive semantic verification against the full ZIP, newer connected packs or other staging files. Source-tag presence does not establish factual verification. IDs not yet allocated.",
       "remaining": "Targeted factual checks by source group, wider-bank semantic review, collision-free ID reservation, actual picture preparation."
+    },
+    "closingCatalogueSources": {
+      "verified": [
+        {
+          "question": "Which producer reunited with Queen for the Jazz album?",
+          "answer": "Roy Thomas Baker",
+          "source": "https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
+        },
+        {
+          "question": "Which song opens Queen's Jazz album?",
+          "answer": "Mustapha",
+          "source": "https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
+        },
+        {
+          "question": "Which song closes Queen's Jazz album?",
+          "answer": "More of That Jazz",
+          "source": "https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
+        },
+        {
+          "question": "Which Queen member wrote We Will Rock You?",
+          "answer": "Brian May",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Which Queen member wrote We Are the Champions?",
+          "answer": "Freddie Mercury",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Which song was the original UK B-side of We Are the Champions?",
+          "answer": "We Will Rock You",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Who wrote Spread Your Wings for Queen?",
+          "answer": "John Deacon",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Who wrote the Queen song Sheer Heart Attack?",
+          "answer": "Roger Taylor",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Which member of Queen wrote Who Needs You?",
+          "answer": "John Deacon",
+          "source": "https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
+        },
+        {
+          "question": "Which Queen member sang lead on Sleeping on the Sidewalk?",
+          "answer": "Brian May",
+          "source": "https://www.queenpedia.com/index.php?title=News_Of_The_World"
+        },
+        {
+          "question": "Which model of synthesiser was first used by Queen on The Game?",
+          "answer": "Oberheim OB-X",
+          "source": "https://www.shanesqueensite.com/project/play-the-game-single"
+        },
+        {
+          "question": "Which song opens Queen's 1980 album The Game?",
+          "answer": "Play the Game",
+          "source": "https://www.shanesqueensite.com/project/play-the-game-single"
+        },
+        {
+          "question": "Which non-album Roger Taylor composition was the UK B-side of Play the Game?",
+          "answer": "A Human Body",
+          "source": "https://www.shanesqueensite.com/project/play-the-game-single"
+        }
+      ],
+      "notes": "Corroborated producer, track order, songwriting, vocal and B-side facts using indexed source extracts. Ultimate Queen domain variants are indexed mirrors, not necessarily broken links; direct fetches returned 502, so original source tags retained. No changes to question wording, answers or count."
     }
   }
 }
