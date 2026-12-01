@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 383 written questions; added B-sides, videos, BBC sessions and archival releases; full-bank semantic/ID checks and remaining individual verification pending.",
+  "status": "STAGING — 406 written questions; additional tracks, charts, 2026 festive release and correction. Full-bank semantic/ID checks and remaining individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -7536,7 +7536,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which John Deacon song was the original UK B-side of Queen's Flash?",
+      "question": "Which Freddie Mercury composition was the original UK B-side of Queen's Flash?",
       "answers": [
         "The Hero",
         "Battle Theme",
@@ -7550,7 +7550,7 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
       "dailyEligible": true
     },
@@ -8057,11 +8057,497 @@
         "Source: https://www.queenconcerts.com/queenzone/1385995.html"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Sweet Lady for A Night at the Opera?",
+      "answers": [
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Seaside Rendezvous?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who composed Lazing on a Sunday Afternoon?",
+      "answers": [
+        "John Deacon",
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which A Night at the Opera song follows Sweet Lady on the original UK LP?",
+      "answers": [
+        "Good Company",
+        "Love of My Life",
+        "Seaside Rendezvous",
+        "The Prophet's Song"
+      ],
+      "correctAnswer": "Seaside Rendezvous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://store.queenonline.com/products/a-night-at-the-opera-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote the ballad Jealousy?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Dreamer's Ball?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Freddie Mercury",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Fun It on Queen's Jazz album?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "Brian May",
+        "John Deacon"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote More of That Jazz?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song accompanied Jealousy on its original North American single?",
+      "answers": [
+        "Dreamer's Ball",
+        "Mustapha",
+        "Leaving Home Ain't Easy",
+        "Fun It"
+      ],
+      "correctAnswer": "Fun It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.uq1.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Tear It Up for Queen's The Works?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Man on the Prowl?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-produced The Works alongside Queen?",
+      "answers": [
+        "David Richards",
+        "John Anthony",
+        "Mack",
+        "Roy Thomas Baker"
+      ],
+      "correctAnswer": "Mack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Canadian musician played the synthesiser solo on the single version of I Want to Break Free?",
+      "answers": [
+        "Spike Edney",
+        "Mike Moran",
+        "Morgan Fisher",
+        "Fred Mandel"
+      ],
+      "correctAnswer": "Fred Mandel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's original Thank God It's Christmas single in 1984?",
+      "answers": [
+        "21",
+        "1",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen release the reimagined single Thank God It's Christmas… Again!?",
+      "answers": [
+        "2020",
+        "2026",
+        "2019",
+        "2024"
+      ],
+      "correctAnswer": "2026",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Christmas",
+        "christmas",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen members contributed additional chorus vocals to the 2026 remake of Thank God It's Christmas?",
+      "answers": [
+        "Freddie Mercury and John Deacon",
+        "Brian May and John Deacon",
+        "Brian May and Roger Taylor",
+        "Roger Taylor and John Deacon"
+      ],
+      "correctAnswer": "Brian May and Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Christmas",
+        "christmas",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was the original Thank God It's Christmas single released in 1984?",
+      "answers": [
+        "18 December",
+        "1 December",
+        "24 November",
+        "26 November"
+      ],
+      "correctAnswer": "26 November",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Christmas",
+        "christmas",
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many weeks did the 1991 reissue of Bohemian Rhapsody with These Are the Days of Our Lives spend at UK number one?",
+      "answers": [
+        "5",
+        "3",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/queen-bohemian-rhapsodythese-are-the-days-of-our-lives/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which two years was Bohemian Rhapsody the UK Christmas number one?",
+      "answers": [
+        "1975 and 1976",
+        "1975 and 1991",
+        "1991 and 1992",
+        "1981 and 1991"
+      ],
+      "correctAnswer": "1975 and 1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of I Want It All?",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of I Want to Break Free?",
+      "answers": [
+        "1",
+        "2",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was the expanded Queen II Collector's Edition released in 2026?",
+      "answers": [
+        "27 March",
+        "25 October",
+        "16 November",
+        "18 December"
+      ],
+      "correctAnswer": "27 March",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member played bass guitar on the tracks Sheer Heart Attack and Fight from the Inside?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/songs.htm"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Complete outstanding track credits, videos, touring history, awards and near misses; validate each question, full bank, pictures and permitted lyrics."
+    "remaining": "Complete outstanding track credits, touring history, awards and near misses; validate each question, full bank, pictures and permitted lyrics."
   }
 }
