@@ -15035,36 +15035,56 @@
     }
   },
   "picturePreparation": {
-    "status": "Source candidates only, not downloaded or approved for use. Album cover reproduction and masking rights unconfirmed.",
+    "status": "Five photo source pages verified for attribution and Creative Commons license; image files and picture questions not prepared. Album artwork rights unconfirmed.",
     "officialAlbumCatalogue": "https://www.queenonline.com/music",
     "coverScope": "15 original Queen studio albums, subject to rights and inspection; separate Queen + Paul Rodgers release if appropriate.",
     "photoSourceCandidates": [
       {
+        "subject": "Queen",
         "source": "https://commons.wikimedia.org/wiki/File:Queen_Concert_Oakland_1.jpg",
+        "credit": "Mark James Miller",
         "license": "CC BY-SA 3.0",
-        "purpose": "Group concert photograph; check image clarity, authorship and attribution before use."
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "1980-07-14",
+        "status": "Source page attribution and license verified; binary download, visual inspection, crop and asset staging not performed."
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:FreddieMercurySinging1978.jpg",
+        "subject": "Freddie Mercury",
+        "source": "https://commons.wikimedia.org/wiki/File:FreddieMercurySinging1977.jpg",
+        "credit": "Carl Lender",
         "license": "CC BY-SA 3.0",
-        "purpose": "Archive performer photograph; source caption and attribution to be reviewed."
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "1977-11-16",
+        "status": "Source page attribution and license verified; binary download, visual inspection, crop and asset staging not performed."
       },
       {
+        "subject": "Brian May",
         "source": "https://commons.wikimedia.org/wiki/File:Brian_May_2015.jpg",
+        "credit": "See Li",
         "license": "CC BY 2.0",
-        "purpose": "Individual performer photograph; attribution to be reviewed."
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "date": "2015-03-24",
+        "status": "Source page attribution and license verified; binary download, visual inspection, crop and asset staging not performed."
       },
       {
+        "subject": "Roger Taylor",
         "source": "https://commons.wikimedia.org/wiki/File:Roger_Taylor_(born_1949).JPG",
+        "credit": "Mark Kent",
         "license": "CC BY-SA 2.0",
-        "purpose": "Individual performer photograph; attribution to be reviewed."
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "date": "2013-05-25",
+        "status": "Source page attribution and license verified; binary download, visual inspection, crop and asset staging not performed."
       },
       {
+        "subject": "John Deacon",
         "source": "https://commons.wikimedia.org/wiki/File:John_Deacon_(1977).jpg",
+        "credit": "Carl Lender",
         "license": "CC BY-SA 3.0",
-        "purpose": "Individual performer photograph; original authorship and source require further checking."
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "1977-11-16",
+        "status": "Source page attribution and license verified; binary download, visual inspection, crop and asset staging not performed."
       }
     ],
-    "notes": "No reliance on US-only public-domain press-kit photographs for a UK app. No picture IDs assigned; no image files committed."
+    "notes": "Photographs must retain appropriate attribution, source and license links; modified BY-SA photographs must comply with share-alike. Original 1978 Freddie Mercury filename redirects to corrected 1977 date. John Deacon image is 303 x 481 pixels; inspect suitability. No binary committed."
   }
 }
