@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 469 written questions; expanded Hot Space, The Cosmos Rocks and awards. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 483 written questions; expanded The Miracle, Innuendo, Made in Heaven and songwriting awards. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -9866,6 +9866,300 @@
         "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which guitarist conceived Queen's instrumental bonus track Chinese Torture?",
+      "answers": [
+        "John Deacon",
+        "Brian May",
+        "Steve Howe",
+        "Jeff Beck"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album originally included Chinese Torture as a CD bonus track?",
+      "answers": [
+        "Innuendo",
+        "The Works",
+        "The Miracle",
+        "A Kind of Magic"
+      ],
+      "correctAnswer": "The Miracle",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Bonus tracks",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member originally developed Headlong for a possible solo album?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song from Innuendo, besides Headlong, did Brian May originally consider for his solo album?",
+      "answers": [
+        "I Can't Live With You",
+        "Delilah",
+        "Ride the Wild Wind",
+        "All God's People"
+      ],
+      "correctAnswer": "I Can't Live With You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two London recording studios were used for Queen's The Miracle alongside Mountain Studios in Switzerland?",
+      "answers": [
+        "Trident and Abbey Road",
+        "Olympic and The Town House",
+        "AIR and Metropolis",
+        "Wessex and Advision"
+      ],
+      "correctAnswer": "Olympic and The Town House",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which London studio was used alongside Mountain Studios for Queen's Innuendo?",
+      "answers": [
+        "Trident",
+        "Abbey Road",
+        "Metropolis",
+        "Sarm West"
+      ],
+      "correctAnswer": "Metropolis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/innuendo-33-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which sculptor created the Freddie Mercury statue featured in Queen's Made in Heaven artwork?",
+      "answers": [
+        "Barbara Hepworth",
+        "Elisabeth Frink",
+        "Maggi Hambling",
+        "Irena Sedlecká"
+      ],
+      "correctAnswer": "Irena Sedlecká",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which lake is depicted in the background of Queen's Made in Heaven cover?",
+      "answers": [
+        "Lake Geneva",
+        "Lake Como",
+        "Lake Lucerne",
+        "Lake Garda"
+      ],
+      "correctAnswer": "Lake Geneva",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who designed the Made in Heaven sleeve with Queen?",
+      "answers": [
+        "Mick Rock",
+        "Richard Gray",
+        "Roger Dean",
+        "Storm Thorgerson"
+      ],
+      "correctAnswer": "Richard Gray",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What is the title of the very short twelfth track on the original Made in Heaven CD?",
+      "answers": [
+        "Yes",
+        "Amen",
+        "Yeah",
+        "Heaven"
+      ],
+      "correctAnswer": "Yeah",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which British singer recorded an early version of Let Me Live with Freddie Mercury before Queen completed the song?",
+      "answers": [
+        "Elton John",
+        "David Bowie",
+        "George Michael",
+        "Rod Stewart"
+      ],
+      "correctAnswer": "Rod Stewart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/made-in-heaven.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two songwriters co-wrote Too Much Love Will Kill You with Brian May?",
+      "answers": [
+        "Frank Musker and Elizabeth Lamers",
+        "Bernie Taupin and Tim Rice",
+        "Roger Taylor and John Deacon",
+        "Mike Batt and Don Black"
+      ],
+      "correctAnswer": "Frank Musker and Elizabeth Lamers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen recording earned an Ivor Novello Award for Best Song Musically and Lyrically in 1996?",
+      "answers": [
+        "A Winter's Tale",
+        "Too Much Love Will Kill You",
+        "Heaven for Everyone",
+        "Let Me Live"
+      ],
+      "correctAnswer": "Too Much Love Will Kill You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song won the Ivor Novello award for Best Selling A-Side following its 1991 reissue?",
+      "answers": [
+        "Innuendo",
+        "Headlong",
+        "Bohemian Rhapsody",
+        "The Show Must Go On"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -9873,10 +10167,10 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 19,
+      "added": 14,
       "exactOriginalIndexQuestions": 14100,
       "exactMatchesRemoved": 0,
-      "remaining": "Cross-staging and full-bank checks outstanding. Ivor Novello archive direct verification remains pending; secondary source attached."
+      "remaining": "Cross-staging and full-bank checks outstanding; Ivors Academy year archive does not expose results in retrieved pages. Secondary corroboration for 1975, 1987 and 2005; Brian May official release confirms 1996 award."
     }
   }
 }
