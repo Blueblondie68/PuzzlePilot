@@ -34,7 +34,7 @@ const ADDITIONAL_APPROVED_PACKS = Object.freeze([
     814, 815, 816, 817, 818, 819, 820, 821, 822,
     823, 824, 825, 826, 827, 828, 829, 830, 831,
     832, 833, 835, 837, 839, 841, 843, 845, 847,
-    849, 851
+    849, 851, 853, 855
 ]);
 const APPROVED_QUIZ_PACKS = [
     ...Array.from({ length: LAST_CONTIGUOUS_QUIZ_PACK - FIRST_QUIZ_PACK + 1 },
