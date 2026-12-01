@@ -8367,5 +8367,163 @@ module.exports = [
             "Actor: Don Omar",
             "Source: https://watch.plex.tv/en-GB/movie/los-bandoleros-2009?context.unit=H"
         ]
+    },
+    {
+        "id": "film_5893",
+        "question": "Who was the cinematographer of the original The Fast and the Furious?",
+        "answers": [
+            "Ericson Core",
+            "Stephen F. Windon",
+            "Amir Mokri",
+            "Matthew F. Leonetti"
+        ],
+        "correctAnswer": "Ericson Core",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fast and the Furious",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: The Fast and the Furious",
+            "2001",
+            "Action",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/62011"
+        ]
+    },
+    {
+        "id": "film_5894",
+        "question": "Who photographed The Fast and the Furious: Tokyo Drift?",
+        "answers": [
+            "Ericson Core",
+            "Stephen F. Windon",
+            "Amir Mokri",
+            "Salvatore Totino"
+        ],
+        "correctAnswer": "Stephen F. Windon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fast and the Furious: Tokyo Drift",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: The Fast and the Furious: Tokyo Drift",
+            "2006",
+            "Action",
+            "Character: Sean Boswell",
+            "Actor: Lucas Black",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/63808"
+        ]
+    },
+    {
+        "id": "film_5895",
+        "question": "Who wrote the screenplay for Fast & Furious 5: Rio Heist?",
+        "answers": [
+            "Gary Scott Thompson",
+            "Justin Lin",
+            "Chris Morgan",
+            "David Ayer"
+        ],
+        "correctAnswer": "Chris Morgan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fast & Furious 5: Rio Heist",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: Fast & Furious 5: Rio Heist",
+            "2011",
+            "Action",
+            "Character: Dominic Toretto",
+            "Actor: Vin Diesel",
+            "Character: Brian O'Conner",
+            "Actor: Paul Walker",
+            "Character: Mia Toretto",
+            "Actor: Jordana Brewster",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67179"
+        ]
+    },
+    {
+        "id": "film_5896",
+        "question": "Which award nominated See You Again from Fast & Furious 7 for Best Original Song in a Motion Picture?",
+        "answers": [
+            "Academy Award",
+            "BAFTA Film Award",
+            "Saturn Award",
+            "Golden Globe"
+        ],
+        "correctAnswer": "Golden Globe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fast & Furious 7",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: Fast & Furious 7",
+            "2015",
+            "Action",
+            "Character: Deckard Shaw",
+            "Actor: Jason Statham",
+            "Character: Owen Shaw",
+            "Actor: Luke Evans",
+            "Awards",
+            "Source: https://goldenglobes.com/film/furious-7/"
+        ]
+    },
+    {
+        "id": "film_5897",
+        "question": "Who composed the score for Fast & Furious 9?",
+        "answers": [
+            "Brian Tyler",
+            "Lucas Vidal",
+            "David Arnold",
+            "Tyler Bates"
+        ],
+        "correctAnswer": "Brian Tyler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fast & Furious 9",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: Fast & Furious 9",
+            "2021",
+            "Action",
+            "Character: Dominic Toretto",
+            "Actor: Vin Diesel",
+            "Character: Jakob Toretto",
+            "Actor: John Cena",
+            "Music",
+            "Source: https://www.universalpicturesathome.com/press-release/f9-the-fast-saga-press-release"
+        ]
+    },
+    {
+        "id": "film_5898",
+        "question": "Who was the director of photography on Fast X?",
+        "answers": [
+            "Ericson Core",
+            "Stephen F. Windon",
+            "Salvatore Totino",
+            "Amir Mokri"
+        ],
+        "correctAnswer": "Stephen F. Windon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fast X",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: Fast X",
+            "2023",
+            "Action",
+            "Character: Hernan Reyes",
+            "Actor: Joaquim de Almeida",
+            "Character: Dante Reyes",
+            "Actor: Jason Momoa",
+            "Production",
+            "Source: https://www.universalpicturesathome.com/press-release/fast-x-press-release"
+        ]
     }
 ];
