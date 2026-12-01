@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 109 retained; 6 held for corroboration. Previous 106-question wording comparisons do not cover the eight additions; full live-bank, cross-branch ID checks and pictures outstanding.",
+  "status": "STAGING — 114 written questions; five held items corroborated and restored; all seven index files checked. Remaining held item and newer additions' held/master/live-bank comparisons and ID allocation outstanding.",
   "originalPacks": [
     138
   ],
@@ -1250,7 +1250,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://novy.tv/ua/g-space/showbiznes/2025/12/05/alyona-alyona-prezentuye-albom-do-konczertu-najmuzychnisha-yalynka-krayiny/"
       ],
       "dailyEligible": true
     },
@@ -2308,6 +2308,112 @@
         "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who remixed alyona alyona's Chomu? featuring Jerry Heil in January 2023?",
+      "answers": [
+        "Trill Pem",
+        "BEZOODA",
+        "Olexesh",
+        "Dax"
+      ],
+      "correctAnswer": "BEZOODA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Remixes",
+        "Source: https://music.apple.com/us/album/chomu-feat-jerry-heil-bezooda-remix-single/1664788675"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer featured alyona alyona on the 2023 single Nashe zloto (Наше злото)?",
+      "answers": [
+        "TARABAROVA",
+        "SKYLERR",
+        "FIÏNKA",
+        "Jamala"
+      ],
+      "correctAnswer": "FIÏNKA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.universalmusic.it/popular-music/album/nashe-zloto_36474058093/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which programme is named in the official music video title of alyona alyona's song A khto kheityt (А хто хейтить)?",
+      "answers": [
+        "Vidbir",
+        "The Voice of Ukraine",
+        "The Best Weekend",
+        "10 Блогерят"
+      ],
+      "correctAnswer": "10 Блогерят",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Film and television",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many songs are on alyona alyona's 2025 Christmas album Наймузичніша ялинка країни?",
+      "answers": [
+        "7",
+        "13",
+        "15",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "christmas",
+        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who composed the music for alyona alyona's 2026 single Kholodnyi doshch?",
+      "answers": [
+        "Artem Pivovarov",
+        "Andriy Vdovychenko",
+        "Ivan Klymenko",
+        "Anton Chilibi"
+      ],
+      "correctAnswer": "Andriy Vdovychenko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://www.1fm.cn.ua/news/alyona-alyona-kholodnyy-doshch-klip"
+      ],
+      "dailyEligible": true
     }
   ],
   "pendingVerification": [
@@ -2332,117 +2438,6 @@
       ],
       "dailyEligible": true,
       "reason": "Label credit on exact release requires corroboration"
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "Who remixed alyona alyona's Chomu? featuring Jerry Heil in January 2023?",
-      "answers": [
-        "Trill Pem",
-        "BEZOODA",
-        "Olexesh",
-        "Dax"
-      ],
-      "correctAnswer": "BEZOODA",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Remixes",
-        "Source: https://arktide.com/artist/alyona-alyona"
-      ],
-      "dailyEligible": true,
-      "reason": "Exact fact needs direct corroboration before deployment"
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "Which singer featured alyona alyona on the 2023 single Nashe zloto (Наше злото)?",
-      "answers": [
-        "TARABAROVA",
-        "SKYLERR",
-        "FIÏNKA",
-        "Jamala"
-      ],
-      "correctAnswer": "FIÏNKA",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Collaborations",
-        "Source: https://www.universalmusic.it/popular-music/album/nashe-zloto_36474058093/"
-      ],
-      "dailyEligible": true,
-      "reason": "Exact fact needs direct corroboration before deployment"
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "Which programme used alyona alyona's A khto kheityt (А хто хейтить) as a soundtrack song?",
-      "answers": [
-        "Vidbir",
-        "The Voice of Ukraine",
-        "The Best Weekend",
-        "10 Блогерят"
-      ],
-      "correctAnswer": "10 Блогерят",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Film and television",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
-      ],
-      "dailyEligible": true,
-      "reason": "Exact fact needs direct corroboration before deployment"
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "How many songs are on alyona alyona's 2025 Christmas album Наймузичніша ялинка країни?",
-      "answers": [
-        "7",
-        "13",
-        "15",
-        "9"
-      ],
-      "correctAnswer": "9",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Albums",
-        "christmas",
-        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
-      ],
-      "dailyEligible": true,
-      "reason": "Exact fact needs direct corroboration before deployment"
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "Who composed the music for alyona alyona's 2026 single Kholodnyi doshch?",
-      "answers": [
-        "Artem Pivovarov",
-        "Andriy Vdovychenko",
-        "Ivan Klymenko",
-        "Anton Chilibi"
-      ],
-      "correctAnswer": "Andriy Vdovychenko",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Songwriting",
-        "Source: https://www.youtube.com/watch?v=tWPgB12IJiI"
-      ],
-      "dailyEligible": true,
-      "reason": "Exact fact needs direct corroboration before deployment"
     }
   ],
   "lastAudit": {
