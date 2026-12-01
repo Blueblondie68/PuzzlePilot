@@ -1036,5 +1036,1109 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt6856242/awards/"
         ]
+    },
+    {
+        "id": "film_9674",
+        "question": "In Kingsman: The Secret Service, what is Eggsy's father's name?",
+        "answers": [
+            "Harry Hart",
+            "James Arnold",
+            "Lee Unwin",
+            "Chester King"
+        ],
+        "correctAnswer": "Lee Unwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9675",
+        "question": "In Kingsman: The Secret Service, what prompts Eggsy to call the number Harry gave him as a child?",
+        "answers": [
+            "He has lost his passport",
+            "He has been expelled from training",
+            "He has been invited to meet Valentine",
+            "He is arrested after taking a car"
+        ],
+        "correctAnswer": "He is arrested after taking a car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9676",
+        "question": "In Kingsman: The Secret Service, how do Eggsy and the other recruits first meet their assigned dogs?",
+        "answers": [
+            "They are allowed to select a puppy each",
+            "They are given dogs by Valentine",
+            "They find the dogs in a training exercise abroad",
+            "They are assigned retired police dogs"
+        ],
+        "correctAnswer": "They are allowed to select a puppy each",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9677",
+        "question": "In Kingsman: The Secret Service, what name does Eggsy give the pug he chooses during training?",
+        "answers": [
+            "Hamish",
+            "JB",
+            "Rufus",
+            "Arthur"
+        ],
+        "correctAnswer": "JB",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9678",
+        "question": "In Kingsman: The Secret Service, what does Eggsy discover about the gun used for the final recruitment test?",
+        "answers": [
+            "It belonged to his father",
+            "It had been tampered with by Valentine",
+            "It was loaded with a blank",
+            "It was a toy replica that never fired"
+        ],
+        "correctAnswer": "It was loaded with a blank",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9679",
+        "question": "In Kingsman: The Secret Service, which Kingsman leader turns out to have sided with Valentine?",
+        "answers": [
+            "Merlin",
+            "Lancelot",
+            "Galahad",
+            "Arthur"
+        ],
+        "correctAnswer": "Arthur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9680",
+        "question": "In Kingsman: The Secret Service, what worry does Valentine claim his plans are intended to address?",
+        "answers": [
+            "Climate change",
+            "A threat to his satellites",
+            "The collapse of the royal family",
+            "A war between Kingsman and Statesman"
+        ],
+        "correctAnswer": "Climate change",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9681",
+        "question": "In Kingsman: The Secret Service, what does Valentine have an aversion to despite ordering other people to commit violence?",
+        "answers": [
+            "The sound of gunfire",
+            "The sight of blood",
+            "Crowds",
+            "Flying"
+        ],
+        "correctAnswer": "The sight of blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9682",
+        "question": "In Kingsman: The Secret Service, what does Eggsy offer his mother when he returns at the end?",
+        "answers": [
+            "He invites him to join Kingsman",
+            "He asks him to look after JB",
+            "He offers to get his mother and sister away from him",
+            "He offers him a place on Valentine's team"
+        ],
+        "correctAnswer": "He offers to get his mother and sister away from him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9683",
+        "question": "In Kingsman: The Secret Service, who plays Gary Eggsy Unwin?",
+        "answers": [
+            "Edward Holcroft",
+            "Jack Davenport",
+            "Nicholas Banks",
+            "Taron Egerton"
+        ],
+        "correctAnswer": "Taron Egerton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9684",
+        "question": "In Kingsman: The Secret Service, who plays Harry Hart?",
+        "answers": [
+            "Colin Firth",
+            "Mark Strong",
+            "Michael Caine",
+            "Jack Davenport"
+        ],
+        "correctAnswer": "Colin Firth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9685",
+        "question": "In Kingsman: The Secret Service, who plays the Kingsman trainer Merlin?",
+        "answers": [
+            "Colin Firth",
+            "Mark Strong",
+            "Michael Caine",
+            "Jack Davenport"
+        ],
+        "correctAnswer": "Mark Strong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9686",
+        "question": "In Kingsman: The Secret Service, who plays Chester King, code-named Arthur?",
+        "answers": [
+            "Colin Firth",
+            "Mark Strong",
+            "Michael Caine",
+            "Samuel L. Jackson"
+        ],
+        "correctAnswer": "Michael Caine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9687",
+        "question": "In Kingsman: The Secret Service, who plays Eggsy's mother Michelle?",
+        "answers": [
+            "Sophie Cookson",
+            "Hanna Alström",
+            "Sofia Boutella",
+            "Samantha Womack"
+        ],
+        "correctAnswer": "Samantha Womack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9688",
+        "question": "In Kingsman: The Secret Service, which Savile Row tailor supplied the shop exterior?",
+        "answers": [
+            "Huntsman",
+            "Anderson & Sheppard",
+            "Gieves & Hawkes",
+            "Henry Poole & Co."
+        ],
+        "correctAnswer": "Huntsman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9689",
+        "question": "In Kingsman: The Secret Service, which group performs Get Ready for It over the end credits?",
+        "answers": [
+            "McFly",
+            "Take That",
+            "Westlife",
+            "Blue"
+        ],
+        "correctAnswer": "Take That",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9690",
+        "question": "In Kingsman: The Secret Service, which band performs Free Bird, heard during the Kentucky church sequence?",
+        "answers": [
+            "The Allman Brothers Band",
+            "Lynyrd Skynyrd",
+            "The Doobie Brothers",
+            "ZZ Top"
+        ],
+        "correctAnswer": "Lynyrd Skynyrd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9691",
+        "question": "In Kingsman: The Golden Circle, where do Eggsy and Merlin find the bottle that points them towards the Statesman organisation?",
+        "answers": [
+            "In Eggsy's car",
+            "At Clara's apartment",
+            "In the emergency safe",
+            "Inside Harry's umbrella"
+        ],
+        "correctAnswer": "In the emergency safe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9692",
+        "question": "In Kingsman: The Golden Circle, which US state do Eggsy and Merlin visit to meet Statesman?",
+        "answers": [
+            "Tennessee",
+            "Texas",
+            "Virginia",
+            "Kentucky"
+        ],
+        "correctAnswer": "Kentucky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9693",
+        "question": "In Kingsman: The Golden Circle, what subject does Harry pursue while he cannot remember his days as an agent?",
+        "answers": [
+            "Butterflies",
+            "Birds",
+            "Antiques",
+            "Wine"
+        ],
+        "correctAnswer": "Butterflies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9694",
+        "question": "In Kingsman: The Golden Circle, what reminder of the Kingsman recruitment test helps Harry remember who he is?",
+        "answers": [
+            "The sight of a fountain pen",
+            "The threat to shoot a puppy",
+            "The sound of a parachute opening",
+            "The taste of a glass of bourbon"
+        ],
+        "correctAnswer": "The threat to shoot a puppy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9695",
+        "question": "In Kingsman: The Golden Circle, why does the US President secretly decide against helping those affected by Poppy's scheme?",
+        "answers": [
+            "He wants Poppy to become an adviser",
+            "He plans to ask Statesman to arrest his own staff",
+            "He wants to let drug users die",
+            "He believes none of his staff have been affected"
+        ],
+        "correctAnswer": "He wants to let drug users die",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9696",
+        "question": "In Kingsman: The Golden Circle, what past loss drives Whiskey's objection to saving the people affected by Poppy's scheme?",
+        "answers": [
+            "His parents were killed during an earlier mission",
+            "His daughter was injured by Eggsy",
+            "His brother died while guarding the President",
+            "His wife and unborn child were killed in a robbery"
+        ],
+        "correctAnswer": "His wife and unborn child were killed in a robbery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9697",
+        "question": "In Kingsman: The Golden Circle, who plays Statesman agent Tequila?",
+        "answers": [
+            "Channing Tatum",
+            "Pedro Pascal",
+            "Jeff Bridges",
+            "Halle Berry"
+        ],
+        "correctAnswer": "Channing Tatum",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9698",
+        "question": "In Kingsman: The Golden Circle, who plays the Statesman leader Champagne?",
+        "answers": [
+            "Channing Tatum",
+            "Jeff Bridges",
+            "Bruce Greenwood",
+            "Pedro Pascal"
+        ],
+        "correctAnswer": "Jeff Bridges",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9699",
+        "question": "In Kingsman: The Golden Circle, who plays the US President?",
+        "answers": [
+            "Jeff Bridges",
+            "Michael Gambon",
+            "Bruce Greenwood",
+            "Mark Strong"
+        ],
+        "correctAnswer": "Bruce Greenwood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9700",
+        "question": "In Kingsman: The Golden Circle, who plays Clara, who used to be in a relationship with Charlie?",
+        "answers": [
+            "Hanna Alström",
+            "Julianne Moore",
+            "Emily Watson",
+            "Poppy Delevingne"
+        ],
+        "correctAnswer": "Poppy Delevingne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9701",
+        "question": "In Kingsman: The Golden Circle, which Elton John song featured in the soundtrack is also heard in the film's action at Poppy's compound?",
+        "answers": [
+            "Saturday Night's Alright for Fighting",
+            "Tiny Dancer",
+            "Goodbye Yellow Brick Road",
+            "Rocket Man"
+        ],
+        "correctAnswer": "Saturday Night's Alright for Fighting",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_9702",
+        "question": "In The King's Man, why does the group want Rasputin removed from the Tsar's circle?",
+        "answers": [
+            "He is trying to send Conrad to Scotland",
+            "His influence is encouraging Russia to leave the war",
+            "He has intercepted Polly's letter to King George",
+            "He has arrested Archie in Britain"
+        ],
+        "correctAnswer": "His influence is encouraging Russia to leave the war",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9703",
+        "question": "In The King's Man, what is Orlando's reason for trying to keep Conrad out of active service?",
+        "answers": [
+            "He suspects Conrad works for the Shepherd",
+            "He wants Conrad to take over the tailoring shop first",
+            "He promised Emily that their son would be kept safe",
+            "He thinks Conrad is trying to travel to Russia"
+        ],
+        "correctAnswer": "He promised Emily that their son would be kept safe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9704",
+        "question": "In The King's Man, what happens when Conrad is mistaken for an enemy spy after returning from a mission?",
+        "answers": [
+            "He escapes and takes Archie's place permanently",
+            "He is brought back to Orlando",
+            "He is recruited into the Flock",
+            "He is killed by a soldier on his own side"
+        ],
+        "correctAnswer": "He is killed by a soldier on his own side",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9705",
+        "question": "In The King's Man, which member of Kitchener's staff is revealed as the Shepherd?",
+        "answers": [
+            "Morton",
+            "Archie Reid",
+            "Erik Jan Hanussen",
+            "Shola"
+        ],
+        "correctAnswer": "Morton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9706",
+        "question": "In The King's Man, which figure does Hanussen introduce to Lenin in the mid-credits scene?",
+        "answers": [
+            "Gavrilo Princip",
+            "Adolf Hitler",
+            "Woodrow Wilson",
+            "William Pitt"
+        ],
+        "correctAnswer": "Adolf Hitler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9707",
+        "question": "In The King's Man, who plays Conrad Oxford?",
+        "answers": [
+            "Aaron Taylor-Johnson",
+            "Matthew Goode",
+            "Harris Dickinson",
+            "Tom Hollander"
+        ],
+        "correctAnswer": "Harris Dickinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9708",
+        "question": "In The King's Man, who plays Captain Morton?",
+        "answers": [
+            "Harris Dickinson",
+            "Charles Dance",
+            "Matthew Goode",
+            "Daniel Brühl"
+        ],
+        "correctAnswer": "Matthew Goode",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9709",
+        "question": "In The King's Man, who plays Lord Kitchener?",
+        "answers": [
+            "Ralph Fiennes",
+            "Matthew Goode",
+            "Rhys Ifans",
+            "Charles Dance"
+        ],
+        "correctAnswer": "Charles Dance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9710",
+        "question": "In The King's Man, who plays Archie Reid?",
+        "answers": [
+            "Aaron Taylor-Johnson",
+            "Harris Dickinson",
+            "Matthew Goode",
+            "Daniel Brühl"
+        ],
+        "correctAnswer": "Aaron Taylor-Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9711",
+        "question": "In The King's Man, who plays Mata Hari?",
+        "answers": [
+            "Gemma Arterton",
+            "Valerie Pachner",
+            "Alexandra Maria Lara",
+            "Alison Steadman"
+        ],
+        "correctAnswer": "Valerie Pachner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9712",
+        "question": "In The King's Man, which Italian city supplied palace locations for the film's historical interiors?",
+        "answers": [
+            "Rome",
+            "Venice",
+            "Turin",
+            "Florence"
+        ],
+        "correctAnswer": "Turin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Production",
+            "Source: https://assets.adg.org/media/submissions/2021-12-27_08-39-23/TheKingsMan-DarrenGilford-Presentation.pdf"
+        ]
+    },
+    {
+        "id": "film_9713",
+        "question": "In Kingsman: The Secret Service, who directed the first Kingsman film?",
+        "answers": [
+            "Guy Ritchie",
+            "Dexter Fletcher",
+            "Paul Greengrass",
+            "Matthew Vaughn"
+        ],
+        "correctAnswer": "Matthew Vaughn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Secret_Service"
+        ]
+    },
+    {
+        "id": "film_9714",
+        "question": "In Kingsman: The Secret Service, which lead actor was nominated for Choice Movie Breakout Star at the Teen Choice Awards?",
+        "answers": [
+            "Taron Egerton",
+            "Colin Firth",
+            "Samuel L. Jackson",
+            "Mark Strong"
+        ],
+        "correctAnswer": "Taron Egerton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Secret Service",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Secret Service",
+            "2014",
+            "Spy adventure",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt2802144/awards/"
+        ]
+    },
+    {
+        "id": "film_9715",
+        "question": "In Kingsman: The Golden Circle, which member of the Kingsman team sacrifices himself outside Poppy's headquarters?",
+        "answers": [
+            "Eggsy",
+            "Merlin",
+            "Harry",
+            "Charlie"
+        ],
+        "correctAnswer": "Merlin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle"
+        ]
+    },
+    {
+        "id": "film_9716",
+        "question": "In Kingsman: The Golden Circle, which Italian ski resort provided locations for the snow sequence?",
+        "answers": [
+            "Cortina d'Ampezzo",
+            "Livigno",
+            "Courmayeur",
+            "Madonna di Campiglio"
+        ],
+        "correctAnswer": "Courmayeur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Production",
+            "Source: https://grant-armstrong.com/kingsmangolden-circle/"
+        ]
+    },
+    {
+        "id": "film_9717",
+        "question": "In Kingsman: The Golden Circle, which studio housed the large composite set for Poppyland?",
+        "answers": [
+            "Pinewood Studios",
+            "Shepperton Studios",
+            "Three Mills Studios",
+            "Longcross Studios"
+        ],
+        "correctAnswer": "Longcross Studios",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingsman: The Golden Circle",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: Kingsman: The Golden Circle",
+            "2017",
+            "Spy adventure",
+            "Production",
+            "Source: https://grant-armstrong.com/kingsmangolden-circle/"
+        ]
+    },
+    {
+        "id": "film_9718",
+        "question": "In The King's Man, which monarch becomes one of the new agency's founding members?",
+        "answers": [
+            "George V",
+            "Wilhelm II",
+            "Nicholas II",
+            "Edward VII"
+        ],
+        "correctAnswer": "George V",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9719",
+        "question": "In The King's Man, what kind of service has Polly been building for Orlando using the household staff of powerful people?",
+        "answers": [
+            "A military hospital",
+            "An intelligence network",
+            "A recruiting office",
+            "A diplomatic language school"
+        ],
+        "correctAnswer": "An intelligence network",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_King%27s_Man"
+        ]
+    },
+    {
+        "id": "film_9720",
+        "question": "In The King's Man, who designed the period costumes for the prequel?",
+        "answers": [
+            "Arianne Phillips",
+            "Paco Delgado",
+            "Michele Clapton",
+            "Jenny Beavan"
+        ],
+        "correctAnswer": "Michele Clapton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Production",
+            "Source: https://jephmann.com/movies/film.php?id=476669"
+        ]
+    },
+    {
+        "id": "film_9721",
+        "question": "In The King's Man, what song is heard in the cinematic version credited to FKA twigs for the prequel?",
+        "answers": [
+            "Cellophane",
+            "Two Weeks",
+            "Tears in the Club",
+            "Measure of a Man"
+        ],
+        "correctAnswer": "Measure of a Man",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The King's Man",
+        "category": "Film",
+        "tags": [
+            "Kingsman franchise",
+            "Film: The King's Man",
+            "2021",
+            "Spy adventure",
+            "Music",
+            "Source: https://www.imdb.com/title/tt6856242/soundtrack/"
+        ]
     }
 ];
