@@ -12767,7 +12767,36 @@
         "matches": [],
         "errors": []
       },
-      "remaining": "Remaining post-ZIP and other staging checks, broader semantic/factual verification, IDs, pictures."
+      "remaining": "Remaining post-ZIP and other staging checks, broader semantic/factual verification, IDs, pictures.",
+      "postZipFollowup": {
+        "files": [
+          "quiz_pack835.js",
+          "quiz_pack837.js",
+          "quiz_pack839.js",
+          "quiz_pack841.js",
+          "quiz_pack843.js",
+          "quiz_pack845.js",
+          "quiz_pack847.js",
+          "quiz_pack849.js",
+          "quiz_pack851.js",
+          "quiz_pack853.js"
+        ],
+        "questions": 831,
+        "matches": [],
+        "errors": []
+      },
+      "stagingFollowup": {
+        "files": [
+          "music-audit/4-non-blondes-staging.json",
+          "music-audit/abba-written-verification.json",
+          "music-audit/ace-staging.json",
+          "music-audit/alison-moyet-staging.json",
+          "music-audit/all-saints-staging.json"
+        ],
+        "questions": 922,
+        "matches": [],
+        "errors": []
+      }
     }
   }
 }
