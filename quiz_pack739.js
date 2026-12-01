@@ -4086,14 +4086,14 @@ module.exports = [
     },
     {
         "id": "film_5889",
-        "question": "Who supervised the visual effects for Fantastic Beasts: The Secrets of Dumbledore?",
+        "question": "Which member of the screenwriting team also produced Fantastic Beasts: The Secrets of Dumbledore with David Heyman, J. K. Rowling, Lionel Wigram and Tim Lewis?",
         "answers": [
-            "Tim Burke",
-            "Christian Mänz",
-            "David Vickery",
-            "Joe Letteri"
+            "Josh Berger",
+            "Neil Blair",
+            "Steve Kloves",
+            "Michael Sharp"
         ],
-        "correctAnswer": "Christian Mänz",
+        "correctAnswer": "Steve Kloves",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Fantastic Beasts: The Secrets of Dumbledore",

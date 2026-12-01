@@ -5714,14 +5714,14 @@ module.exports = [
     },
     {
         "id": "film_5906",
-        "question": "Who photographed Terminator 3: Rise of the Machines?",
+        "question": "Who designed the production for Terminator 3: Rise of the Machines?",
         "answers": [
-            "Adam Greenberg",
-            "Don Burgess",
-            "Shane Hurlbut",
-            "Kramer Morgenthau"
+            "Joseph Nemec III",
+            "Neil Spisak",
+            "Martin Laing",
+            "Jeff Mann"
         ],
-        "correctAnswer": "Don Burgess",
+        "correctAnswer": "Jeff Mann",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Terminator 3: Rise of the Machines",

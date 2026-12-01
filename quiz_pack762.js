@@ -7130,14 +7130,14 @@ module.exports = [
     },
     {
         "id": "film_5542",
-        "question": "Who photographed Rocky II?",
+        "question": "Who was the film editor on Rocky II?",
         "answers": [
-            "James Crabe",
-            "Steven Poster",
-            "Bill Butler",
-            "Clark Mathis"
+            "Janice Hampton",
+            "Don Zimmerman",
+            "Scott Conrad",
+            "Trevor Jolly"
         ],
-        "correctAnswer": "Bill Butler",
+        "correctAnswer": "Janice Hampton",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Rocky II",

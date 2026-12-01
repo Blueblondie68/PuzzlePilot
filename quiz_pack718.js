@@ -7791,14 +7791,14 @@ module.exports = [
         },
         {
             "id": "film_1409",
-            "question": "Who hands Ethan the trapped Entity after the team reconvenes in London in Mission: Impossible – The Final Reckoning?",
+            "question": "Who plays General Sydney in Mission: Impossible – The Final Reckoning?",
             "answers": [
-                "Paris",
-                "Tapeesa",
-                "Grace",
-                "Theo Degas"
+                "Mark Gatiss",
+                "Nick Offerman",
+                "Shea Whigham",
+                "Holt McCallany"
             ],
-            "correctAnswer": "Grace",
+            "correctAnswer": "Nick Offerman",
             "difficulty": "Medium",
             "dailyEligible": true,
             "topic": "Mission: Impossible – The Final Reckoning",
@@ -7809,12 +7809,12 @@ module.exports = [
                 "2025",
                 "Action",
                 "Spy Films",
-                "Storyline",
                 "Character: Ethan Hunt",
                 "Actor: Tom Cruise",
                 "Character: Grace",
                 "Actor: Hayley Atwell",
-                "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_The_Final_Reckoning"
+                "Cast",
+                "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
             ]
         },
         {

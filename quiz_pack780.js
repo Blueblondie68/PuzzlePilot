@@ -3496,14 +3496,14 @@ module.exports = [
         },
         {
             "id": "film_4497",
-            "question": "Which craft earned Predator: Killer of Killers a 2026 Emmy nomination?",
+            "question": "Who wrote the screenplay for the animated Predator: Killer of Killers?",
             "answers": [
-                "Original score",
-                "Costume design",
-                "Sound editing",
-                "Production design"
+                "Josh Wassung",
+                "Jim Thomas",
+                "Micho Robert Rutare",
+                "Fred Dekker"
             ],
-            "correctAnswer": "Sound editing",
+            "correctAnswer": "Micho Robert Rutare",
             "difficulty": "Hard",
             "dailyEligible": true,
             "topic": "Predator: Killer of Killers",
@@ -3513,9 +3513,8 @@ module.exports = [
                 "Film: Predator: Killer of Killers",
                 "2025",
                 "Science Fiction",
-                "Awards",
-                "Source: https://www.disneyplus.com/en-au/explore/articles/emmy-awards-guide-2026",
-                "Source: https://en.wikipedia.org/wiki/Predator:_Killer_of_Killers"
+                "Production",
+                "Source: https://www.20thcenturystudios.com/movies/predator-killer-of-killers"
             ]
         },
         {
