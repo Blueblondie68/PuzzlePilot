@@ -5632,14 +5632,14 @@ module.exports = [
     },
     {
         "id": "film_5479",
-        "question": "In Indiana Jones and the Last Crusade, what does young Indy acquire after falling into a train car with a lion?",
+        "question": "Who plays the treasure hunter credited as Fedora in the opening of Indiana Jones and the Last Crusade?",
         "answers": [
-            "A scar on his shoulder",
-            "A broken tooth",
-            "A scar on his chin",
-            "A cut across his forehead"
+            "River Phoenix",
+            "Paul Maxwell",
+            "Alexei Sayle",
+            "Richard Young"
         ],
-        "correctAnswer": "A scar on his chin",
+        "correctAnswer": "Richard Young",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Indiana Jones and the Last Crusade",
@@ -5649,8 +5649,12 @@ module.exports = [
             "Film: Indiana Jones and the Last Crusade",
             "1989",
             "Action",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONES-AND-THE-LAST-CRUSADE-"
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONESANDTHELASTCRUSADE"
         ]
     },
     {
@@ -5678,14 +5682,14 @@ module.exports = [
     },
     {
         "id": "film_5481",
-        "question": "In Indiana Jones and the Last Crusade, how does Henry persuade Indy to give up reaching for the Grail while hanging over the chasm?",
+        "question": "What modern name does Indy give for Alexandretta after Marcus reads the two clues in Indiana Jones and the Last Crusade?",
         "answers": [
-            "He tells him Marcus has found another exit",
-            "He calls him Indiana and asks him to let it go",
-            "He throws the diary into the gap",
-            "He offers to climb down for the Grail himself"
+            "Iskenderun",
+            "Antakya",
+            "Alexandria",
+            "Istanbul"
         ],
-        "correctAnswer": "He calls him Indiana and asks him to let it go",
+        "correctAnswer": "Iskenderun",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Indiana Jones and the Last Crusade",
@@ -5695,20 +5699,24 @@ module.exports = [
             "Film: Indiana Jones and the Last Crusade",
             "1989",
             "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
             "Storyline",
-            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONES-AND-THE-LAST-CRUSADE-"
+            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONESANDTHELASTCRUSADE"
         ]
     },
     {
         "id": "film_5482",
-        "question": "In Indiana Jones and the Last Crusade, who plays the Nazi officer Colonel Vogel?",
+        "question": "Near which California town was the motorcycle chase added after principal photography on Indiana Jones and the Last Crusade?",
         "answers": [
-            "Michael Byrne",
-            "Julian Glover",
-            "Vernon Dobtcheff",
-            "Kevork Malikyan"
+            "Petaluma",
+            "Fairfax",
+            "San Rafael",
+            "Mill Valley"
         ],
-        "correctAnswer": "Michael Byrne",
+        "correctAnswer": "Fairfax",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Indiana Jones and the Last Crusade",
@@ -5718,22 +5726,24 @@ module.exports = [
             "Film: Indiana Jones and the Last Crusade",
             "1989",
             "Action",
-            "Cast",
-            "Character: Colonel Vogel",
-            "Actor: Michael Byrne",
-            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONES-AND-THE-LAST-CRUSADE-"
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Production",
+            "Source: https://www.lucasfilm.com/news/inside-the-world-of-indiana-jones/"
         ]
     },
     {
         "id": "film_5483",
-        "question": "In Indiana Jones and the Kingdom of the Crystal Skull, what do the Soviets demand Indy find in the warehouse at Hangar 51?",
+        "question": "Who edited Indiana Jones and the Kingdom of the Crystal Skull?",
         "answers": [
-            "An early American space capsule",
-            "A tank carrying nuclear fuel",
-            "A golden idol from Peru",
-            "A crate holding remains recovered at Roswell"
+            "Arthur Schmidt",
+            "Paul Hirsch",
+            "Michael Kahn",
+            "Michael McCusker"
         ],
-        "correctAnswer": "A crate holding remains recovered at Roswell",
+        "correctAnswer": "Michael Kahn",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Indiana Jones and the Kingdom of the Crystal Skull",
@@ -5743,8 +5753,13 @@ module.exports = [
             "Film: Indiana Jones and the Kingdom of the Crystal Skull",
             "2008",
             "Action",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull"
+            "Adventure",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Character: Irina Spalko",
+            "Actor: Cate Blanchett",
+            "Production",
+            "Source: https://www.festival-cannes.com/en/f/indiana-jones-and-the-kingdom-of-the-crystal-skull/"
         ]
     },
     {
@@ -5820,14 +5835,14 @@ module.exports = [
     },
     {
         "id": "film_5487",
-        "question": "In Indiana Jones and the Dial of Destiny, what ancient object is Indy and Basil's original target in the wartime opening?",
+        "question": "Who served as production visual effects supervisor for Indiana Jones and the Dial of Destiny?",
         "answers": [
-            "The Lance of Longinus",
-            "The Ark of the Covenant",
-            "The Spear of Achilles",
-            "The Cross of Coronado"
+            "Robert Weaver",
+            "John Knoll",
+            "Dennis Muren",
+            "Andrew Whitehurst"
         ],
-        "correctAnswer": "The Lance of Longinus",
+        "correctAnswer": "Andrew Whitehurst",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Indiana Jones and the Dial of Destiny",
@@ -5837,8 +5852,389 @@ module.exports = [
             "Film: Indiana Jones and the Dial of Destiny",
             "2023",
             "Action",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Dial_of_Destiny"
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Character: Basil Shaw",
+            "Actor: Toby Jones",
+            "Production",
+            "Source: https://www.ilm.com/vfx/indiana-jones-and-the-dial-of-destiny/"
+        ]
+    },
+    {
+        "id": "film_5851",
+        "question": "Which film won the Directing Oscar ahead of Steven Spielberg’s Raiders of the Lost Ark?",
+        "answers": [
+            "Chariots of Fire",
+            "On Golden Pond",
+            "Reds",
+            "Atlantic City"
+        ],
+        "correctAnswer": "Reds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1982"
+        ]
+    },
+    {
+        "id": "film_5852",
+        "question": "Which Oscar did Bill Varney, Steve Maslow, Gregg Landaker and Roy Charman win together for Raiders of the Lost Ark?",
+        "answers": [
+            "Film Editing",
+            "Visual Effects",
+            "Art Direction",
+            "Sound"
+        ],
+        "correctAnswer": "Sound",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1982"
+        ]
+    },
+    {
+        "id": "film_5853",
+        "question": "Which BAFTA did Norman Reynolds win for Raiders of the Lost Ark?",
+        "answers": [
+            "Production Design",
+            "Film Editing",
+            "Sound",
+            "Cinematography"
+        ],
+        "correctAnswer": "Production Design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1982"
+        ]
+    },
+    {
+        "id": "film_5854",
+        "question": "Which film won the 1982 BAFTA for Cinematography ahead of Raiders of the Lost Ark?",
+        "answers": [
+            "Chariots of Fire",
+            "Tess",
+            "The French Lieutenant’s Woman",
+            "Raging Bull"
+        ],
+        "correctAnswer": "Tess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1982"
+        ]
+    },
+    {
+        "id": "film_5855",
+        "question": "Which film beat the Raiders of the Lost Ark score to the 1982 BAFTA for Original Film Music?",
+        "answers": [
+            "Chariots of Fire",
+            "Tess",
+            "The French Lieutenant’s Woman",
+            "Reds"
+        ],
+        "correctAnswer": "The French Lieutenant’s Woman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1982"
+        ]
+    },
+    {
+        "id": "film_5856",
+        "question": "Which craft category did Indiana Jones and the Temple of Doom win at the BAFTAs?",
+        "answers": [
+            "Editing",
+            "Sound",
+            "Cinematography",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Temple of Doom",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Temple of Doom",
+            "1984",
+            "Action",
+            "Adventure",
+            "Locations",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1985"
+        ]
+    },
+    {
+        "id": "film_5857",
+        "question": "Who received an Editing nomination at the BAFTAs for Indiana Jones and the Temple of Doom?",
+        "answers": [
+            "Michael Kahn",
+            "Stuart Baird",
+            "Terry Rawlings",
+            "Paul Hirsch"
+        ],
+        "correctAnswer": "Michael Kahn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Temple of Doom",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Temple of Doom",
+            "1984",
+            "Action",
+            "Adventure",
+            "Locations",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1985"
+        ]
+    },
+    {
+        "id": "film_5858",
+        "question": "Which film beat Indiana Jones and the Last Crusade to the 1990 BAFTA for Sound?",
+        "answers": [
+            "Batman",
+            "Mississippi Burning",
+            "The Adventures of Baron Munchausen",
+            "Dead Poets Society"
+        ],
+        "correctAnswer": "Mississippi Burning",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1990"
+        ]
+    },
+    {
+        "id": "film_5859",
+        "question": "In which Golden Globe category was Sean Connery nominated for Indiana Jones and the Last Crusade?",
+        "answers": [
+            "Lead Actor in a Motion Picture – Drama",
+            "Lead Actor in a Motion Picture – Musical or Comedy",
+            "Supporting Actor in a Motion Picture",
+            "Director of a Motion Picture"
+        ],
+        "correctAnswer": "Supporting Actor in a Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://goldenglobes.com/film/indiana-jones-and-the-last-crusade/"
+        ]
+    },
+    {
+        "id": "film_5860",
+        "question": "In which BAFTA category were Pablo Helman, Marshall Krasser and Steve Rawlins nominated for Indiana Jones and the Kingdom of the Crystal Skull?",
+        "answers": [
+            "Production Design",
+            "Sound",
+            "Editing",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Kingdom of the Crystal Skull",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Kingdom of the Crystal Skull",
+            "2008",
+            "Action",
+            "Adventure",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Character: Irina Spalko",
+            "Actor: Cate Blanchett",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2009"
+        ]
+    },
+    {
+        "id": "film_5861",
+        "question": "Who produced Indiana Jones and the Dial of Destiny with Kathleen Kennedy and Frank Marshall?",
+        "answers": [
+            "Simon Emanuel",
+            "George Lucas",
+            "Steven Spielberg",
+            "James Mangold"
+        ],
+        "correctAnswer": "Simon Emanuel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Dial of Destiny",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Dial of Destiny",
+            "2023",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Character: Basil Shaw",
+            "Actor: Toby Jones",
+            "Production",
+            "Source: https://www.lucasfilm.com/productions/indiana-jones-and-the-dial-of-destiny/"
+        ]
+    },
+    {
+        "id": "film_5862",
+        "question": "Which sequel won the 1990 BAFTA for Special Visual Effects ahead of Indiana Jones and the Last Crusade?",
+        "answers": [
+            "Lethal Weapon 2",
+            "Back to the Future Part II",
+            "Ghostbusters II",
+            "Star Trek V: The Final Frontier"
+        ],
+        "correctAnswer": "Back to the Future Part II",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1990"
+        ]
+    },
+    {
+        "id": "film_5863",
+        "question": "Alongside Editing and Sound, in which category was Indiana Jones and the Temple of Doom nominated at the 1985 BAFTAs?",
+        "answers": [
+            "Costume Design",
+            "Production Design",
+            "Cinematography",
+            "Make-up"
+        ],
+        "correctAnswer": "Cinematography",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Temple of Doom",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Temple of Doom",
+            "1984",
+            "Action",
+            "Adventure",
+            "Locations",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1985"
+        ]
+    },
+    {
+        "id": "film_5864",
+        "question": "Who shared the story credit with George Lucas on Indiana Jones and the Last Crusade?",
+        "answers": [
+            "Menno Meyjes",
+            "Jeffrey Boam",
+            "Lawrence Kasdan",
+            "Willard Huyck"
+        ],
+        "correctAnswer": "Menno Meyjes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Action",
+            "Adventure",
+            "Artefacts",
+            "Character: Indiana Jones",
+            "Actor: Harrison Ford",
+            "Production",
+            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONESANDTHELASTCRUSADE"
         ]
     }
 ];
