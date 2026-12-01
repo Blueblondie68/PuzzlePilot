@@ -4361,5 +4361,78 @@ module.exports = [
             "Short Film",
             "Source: https://en.wikipedia.org/wiki/The_Predator_Holiday_Special"
         ]
+    },
+    {
+        "id": "film_5926",
+        "question": "Which film beat Predator to the 1988 Oscar for Visual Effects?",
+        "answers": [
+            "The Princess Bride",
+            "Innerspace",
+            "RoboCop",
+            "The Last Emperor"
+        ],
+        "correctAnswer": "Innerspace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Predator",
+        "category": "Film",
+        "tags": [
+            "Predator franchise",
+            "Film: Predator",
+            "1987",
+            "Science Fiction",
+            "Character: Dutch Schaefer",
+            "Actor: Arnold Schwarzenegger",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1988"
+        ]
+    },
+    {
+        "id": "film_5927",
+        "question": "Which writing partnership returned from Predator to write Predator 2?",
+        "answers": [
+            "Shane Black and Fred Dekker",
+            "Lawrence Gordon and Joel Silver",
+            "Jim Thomas and John Thomas",
+            "Paul W. S. Anderson and Dan O’Bannon"
+        ],
+        "correctAnswer": "Jim Thomas and John Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Predator 2",
+        "category": "Film",
+        "tags": [
+            "Predator franchise",
+            "Film: Predator 2",
+            "1990",
+            "Science Fiction",
+            "Production",
+            "Source: https://www.20thcenturystudios.com/movies/predator-2"
+        ]
+    },
+    {
+        "id": "film_5928",
+        "question": "Which aspect of Prey earned Sarah Schachner a Primetime Emmy nomination?",
+        "answers": [
+            "Sound mixing",
+            "Music supervision",
+            "Main title design",
+            "Original dramatic score"
+        ],
+        "correctAnswer": "Original dramatic score",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Prey",
+        "category": "Film",
+        "tags": [
+            "Predator franchise",
+            "Film: Prey",
+            "2022",
+            "Science Fiction",
+            "Character: Naru",
+            "Actor: Amber Midthunder",
+            "Awards",
+            "Source: https://www.televisionacademy.com/shows/prey"
+        ]
     }
 ];
