@@ -4270,5 +4270,109 @@ module.exports = [
             "Production",
             "Source: https://amblin.com/movie/men-in-black-international/"
         ]
+    },
+    {
+        "id": "film_5907",
+        "question": "Which sci-fi film won the BAFTA for Special Visual Effects ahead of Men in Black?",
+        "answers": [
+            "Contact",
+            "The Lost World: Jurassic Park",
+            "The Fifth Element",
+            "Starship Troopers"
+        ],
+        "correctAnswer": "The Fifth Element",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Men in Black",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black",
+            "1997",
+            "Science Fiction",
+            "Comedy",
+            "Character: Agent K",
+            "Actor: Tommy Lee Jones",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1998"
+        ]
+    },
+    {
+        "id": "film_5908",
+        "question": "Who edited Men in Black II?",
+        "answers": [
+            "Jim Miller",
+            "Wayne Wahrman",
+            "Craig Wood",
+            "Steven Weisberg"
+        ],
+        "correctAnswer": "Steven Weisberg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Men in Black II",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black II",
+            "2002",
+            "Science Fiction",
+            "Comedy",
+            "Character: Agent J",
+            "Actor: Will Smith",
+            "Production",
+            "Source: https://amblin.com/movie/men-in-black-ii/"
+        ]
+    },
+    {
+        "id": "film_5909",
+        "question": "Who received the screenplay credit for Men in Black 3?",
+        "answers": [
+            "Etan Cohen",
+            "David Koepp",
+            "Lowell Cunningham",
+            "Walter F. Parkes"
+        ],
+        "correctAnswer": "Etan Cohen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Men in Black 3",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black 3",
+            "2012",
+            "Science Fiction",
+            "Comedy",
+            "Character: Boris the Animal",
+            "Actor: Jemaine Clement",
+            "Production",
+            "Source: https://amblin.com/movie/men-in-black-3/"
+        ]
+    },
+    {
+        "id": "film_5910",
+        "question": "Who was the production designer for Men in Black: International?",
+        "answers": [
+            "Bo Welch",
+            "Charles Wood",
+            "Rick Heinrichs",
+            "Dennis Gassner"
+        ],
+        "correctAnswer": "Charles Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Men in Black: International",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black: International",
+            "2019",
+            "Science Fiction",
+            "Comedy",
+            "Character: Agent M",
+            "Actor: Tessa Thompson",
+            "Production",
+            "Source: https://amblin.com/movie/men-in-black-international/"
+        ]
     }
 ];
