@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 562 written questions; prior ZIP, newer master packs and other staging exact-wording comparisons passed before one factual revision; revised wording needs cross-bank check. Semantic review, factual verification, IDs and pictures remain outstanding.",
+  "status": "STAGING — 575 written questions; latest additions checked against the original music index and internal staging; newer additions/revised wording still require wider-bank comparisons. Semantic review, factual verification, IDs and pictures remain outstanding.",
   "originalPacks": [
     1,
     4,
@@ -11823,6 +11823,279 @@
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which film studio's musical fanfare did Queen re-record for the Bohemian Rhapsody soundtrack?",
+      "answers": [
+        "Warner Bros.",
+        "Universal Pictures",
+        "20th Century Fox",
+        "Paramount Pictures"
+      ],
+      "correctAnswer": "20th Century Fox",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which recording studio did Smile reunite to re-record Doing All Right for the Bohemian Rhapsody soundtrack?",
+      "answers": [
+        "Trident Studios",
+        "Olympic Studios",
+        "Mountain Studios",
+        "Abbey Road Studios"
+      ],
+      "correctAnswer": "Abbey Road Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song on the Bohemian Rhapsody soundtrack combines a studio recording and a live performance?",
+      "answers": [
+        "We Will Rock You",
+        "Radio Ga Ga",
+        "Under Pressure",
+        "Somebody to Love"
+      ],
+      "correctAnswer": "We Will Rock You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song was given newly recorded Brian May guitar parts for the 2018 Bohemian Rhapsody soundtrack?",
+      "answers": [
+        "Killer Queen",
+        "Don't Stop Me Now",
+        "I Want to Break Free",
+        "Hammer to Fall"
+      ],
+      "correctAnswer": "Don't Stop Me Now",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which city was the 1979 live recording of Fat Bottomed Girls used on Queen's Bohemian Rhapsody soundtrack made?",
+      "answers": [
+        "London",
+        "Tokyo",
+        "Paris",
+        "Montreal"
+      ],
+      "correctAnswer": "Paris",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which festival was the live version of Love of My Life on Queen's Bohemian Rhapsody soundtrack recorded?",
+      "answers": [
+        "Live Aid",
+        "Sunbury",
+        "Knebworth",
+        "Rock in Rio"
+      ],
+      "correctAnswer": "Rock in Rio",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen members produced the 2018 Bohemian Rhapsody soundtrack album?",
+      "answers": [
+        "Brian May and Roger Taylor",
+        "Freddie Mercury and John Deacon",
+        "Brian May and John Deacon",
+        "Roger Taylor and John Deacon"
+      ],
+      "correctAnswer": "Brian May and Roger Taylor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song closes the 2018 Bohemian Rhapsody soundtrack album?",
+      "answers": [
+        "Bohemian Rhapsody",
+        "The Show Must Go On",
+        "We Are the Champions",
+        "Don't Stop Me Now"
+      ],
+      "correctAnswer": "The Show Must Go On",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Soundtracks",
+        "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On which British television programme did Queen + Paul Rodgers first perform C-lebrity in 2008?",
+      "answers": [
+        "Later... with Jools Holland",
+        "The Graham Norton Show",
+        "Al Murray's Happy Hour",
+        "Friday Night with Jonathan Ross"
+      ],
+      "correctAnswer": "Al Murray's Happy Hour",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Television",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Japanese venue hosted the concert included on the special-edition DVD of Queen + Paul Rodgers' The Cosmos Rocks?",
+      "answers": [
+        "Nippon Budokan",
+        "Tokyo Dome",
+        "Yokohama Arena",
+        "Saitama Super Arena"
+      ],
+      "correctAnswer": "Saitama Super Arena",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Del Shannon hit was an exclusive download bonus track for Queen + Paul Rodgers' The Cosmos Rocks?",
+      "answers": [
+        "Runaway",
+        "Little Town Flirt",
+        "Hats Off to Larry",
+        "Keep Searchin'"
+      ],
+      "correctAnswer": "Runaway",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Catalogue",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/discography.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen + Paul Rodgers song title: Time to ___.",
+      "answers": [
+        "Fly",
+        "Shine",
+        "Dream",
+        "Dance"
+      ],
+      "correctAnswer": "Shine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Missing words",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen + Paul Rodgers song title: Through the ___.",
+      "answers": [
+        "Rain",
+        "Fire",
+        "Night",
+        "Storm"
+      ],
+      "correctAnswer": "Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Missing words",
+        "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -11830,12 +12103,11 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 14,
-      "revised": 1,
+      "added": 13,
       "exactOriginalIndexQuestions": 14100,
       "internalExactDuplicates": 0,
       "answerFormatErrors": 0,
-      "remaining": "Cross-staging, full-bank, semantic and picture checks outstanding."
+      "remaining": "Cross-staging and full-bank comparison for additions, semantic review, ID allocation, pictures and eligible missing lyrics."
     },
     "fullBankZip": {
       "packFiles": 804,
