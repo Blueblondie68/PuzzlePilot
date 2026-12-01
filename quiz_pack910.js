@@ -1358,5 +1358,833 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt10327252/awards/"
         ]
+    },
+    {
+        "id": "film_10552",
+        "question": "In The Purge, what do the masked visitors demand the Sandins hand over?",
+        "answers": [
+            "The controls for the alarms",
+            "James's sales records",
+            "The man Charlie sheltered",
+            "Henry's car keys"
+        ],
+        "correctAnswer": "The man Charlie sheltered",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10553",
+        "question": "In The Purge, why do the neighbours resent the Sandins?",
+        "answers": [
+            "They blame Mary for reporting them to the police",
+            "They believe Charlie damaged their houses",
+            "They think Zoey told Henry to rob them",
+            "They believe James profited from selling security systems to them"
+        ],
+        "correctAnswer": "They believe James profited from selling security systems to them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10554",
+        "question": "In The Purge, who intervenes to protect the family after the neighbours turn against them?",
+        "answers": [
+            "The stranger Charlie let in",
+            "Henry",
+            "James's business partner",
+            "A police officer"
+        ],
+        "correctAnswer": "The stranger Charlie let in",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10555",
+        "question": "In The Purge, who plays Charlie Sandin?",
+        "answers": [
+            "Tony Oller",
+            "Max Burkholder",
+            "Edwin Hodge",
+            "Rhys Wakefield"
+        ],
+        "correctAnswer": "Max Burkholder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10556",
+        "question": "In The Purge, who plays Henry?",
+        "answers": [
+            "Max Burkholder",
+            "Edwin Hodge",
+            "Rhys Wakefield",
+            "Tony Oller"
+        ],
+        "correctAnswer": "Tony Oller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10557",
+        "question": "In The Purge, who plays neighbour Grace Ferrin?",
+        "answers": [
+            "Dana Bunch",
+            "Lena Headey",
+            "Arija Bareikis",
+            "Adelaide Kane"
+        ],
+        "correctAnswer": "Arija Bareikis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10558",
+        "question": "In The Purge, who plays the stranger Charlie shelters?",
+        "answers": [
+            "Tony Oller",
+            "Edwin Hodge",
+            "Rhys Wakefield",
+            "Dana Bunch"
+        ],
+        "correctAnswer": "Edwin Hodge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_10559",
+        "question": "In The Purge: Anarchy, why does Leo stop outside Eva and Cali's building?",
+        "answers": [
+            "He sees them being taken by armed men",
+            "His own car breaks down outside it",
+            "He is looking for Warren Grass in the building",
+            "He has arranged to meet Carmelo there"
+        ],
+        "correctAnswer": "He sees them being taken by armed men",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10560",
+        "question": "In The Purge: Anarchy, whom does Eva say can provide the group with a replacement car?",
+        "answers": [
+            "Her colleague Tanya",
+            "Her father Rico",
+            "Carmelo Johns",
+            "Warren Grass"
+        ],
+        "correctAnswer": "Her colleague Tanya",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10561",
+        "question": "In The Purge: Anarchy, what are the wealthy guests bidding for when the captives are brought into the club?",
+        "answers": [
+            "Their car and weapons",
+            "The chance to hunt them",
+            "A private security contract",
+            "A way out of Los Angeles"
+        ],
+        "correctAnswer": "The chance to hunt them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10562",
+        "question": "In The Purge: Anarchy, who intervenes when Big Daddy attacks Leo after Leo spares Warren?",
+        "answers": [
+            "Carmelo Johns",
+            "Shane",
+            "Warren Grass",
+            "Liz"
+        ],
+        "correctAnswer": "Warren Grass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10563",
+        "question": "In The Purge: Anarchy, who plays Liz?",
+        "answers": [
+            "Carmen Ejogo",
+            "Justina Machado",
+            "Zoë Soul",
+            "Kiele Sanchez"
+        ],
+        "correctAnswer": "Kiele Sanchez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10564",
+        "question": "In The Purge: Anarchy, who plays Eva's daughter Cali?",
+        "answers": [
+            "Kiele Sanchez",
+            "Zoë Soul",
+            "Carmen Ejogo",
+            "Justina Machado"
+        ],
+        "correctAnswer": "Zoë Soul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10565",
+        "question": "In The Purge: Anarchy, who plays Big Daddy?",
+        "answers": [
+            "Jack Conley",
+            "Frank Grillo",
+            "John Beasley",
+            "Michael K. Williams"
+        ],
+        "correctAnswer": "Jack Conley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10566",
+        "question": "In The Purge: Anarchy, which California city was the primary filming location?",
+        "answers": [
+            "San Diego",
+            "Sacramento",
+            "San Francisco",
+            "Los Angeles"
+        ],
+        "correctAnswer": "Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Anarchy",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Anarchy",
+            "2014",
+            "Dystopian horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Anarchy"
+        ]
+    },
+    {
+        "id": "film_10567",
+        "question": "In The Purge: Election Year, what job does Leo Barnes hold for Roan during the campaign?",
+        "answers": [
+            "Campaign manager",
+            "Press secretary",
+            "Head of security",
+            "Personal driver"
+        ],
+        "correctAnswer": "Head of security",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10568",
+        "question": "In The Purge: Election Year, why does Joe decide to guard his deli himself?",
+        "answers": [
+            "He has lost the keys to the security shutters",
+            "Marcos has left the country",
+            "A last-minute increase makes his Purge insurance unaffordable",
+            "He has agreed to shelter Minister Owens"
+        ],
+        "correctAnswer": "A last-minute increase makes his Purge insurance unaffordable",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10569",
+        "question": "In The Purge: Election Year, why does the girl known as Candy Girl return to Joe's deli on Purge Night?",
+        "answers": [
+            "She thinks Roan is hiding there",
+            "She wants to return Laney's ambulance",
+            "She has come to collect protection money",
+            "He stopped her shoplifting earlier"
+        ],
+        "correctAnswer": "He stopped her shoplifting earlier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10570",
+        "question": "In The Purge: Election Year, what work does Laney do on Purge Night?",
+        "answers": [
+            "She drives an ambulance to help people in need",
+            "She broadcasts Roan's election speeches",
+            "She guards the church for the NFFA",
+            "She runs the resistance's radio station"
+        ],
+        "correctAnswer": "She drives an ambulance to help people in need",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10571",
+        "question": "In The Purge: Election Year, what is the NFFA planning to do to Roan during its church service?",
+        "answers": [
+            "Force her to nominate Owens as her running mate",
+            "Kill her as a ritual sacrifice",
+            "Send her into exile",
+            "Make her announce her retirement on television"
+        ],
+        "correctAnswer": "Kill her as a ritual sacrifice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10572",
+        "question": "In The Purge: Election Year, who plays Marcos, Joe's employee at the deli?",
+        "answers": [
+            "Edwin Hodge",
+            "Kyle Secor",
+            "Frank Grillo",
+            "Joseph Julian Soria"
+        ],
+        "correctAnswer": "Joseph Julian Soria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10573",
+        "question": "In The Purge: Election Year, who plays Minister Edwidge Owens?",
+        "answers": [
+            "Mykelti Williamson",
+            "Terry Serpico",
+            "Kyle Secor",
+            "Edwin Hodge"
+        ],
+        "correctAnswer": "Kyle Secor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Purge: Election Year",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge: Election Year",
+            "2016",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+        ]
+    },
+    {
+        "id": "film_10574",
+        "question": "In The First Purge, what is the relationship between Isaiah and Nya?",
+        "answers": [
+            "They are cousins",
+            "They are siblings",
+            "They are former spouses",
+            "They are neighbours who have just met"
+        ],
+        "correctAnswer": "They are siblings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10575",
+        "question": "In The First Purge, who is responsible for the first recorded killing during the experiment?",
+        "answers": [
+            "Skeletor",
+            "Dmitri",
+            "Isaiah",
+            "Arlo Sabian"
+        ],
+        "correctAnswer": "Skeletor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10576",
+        "question": "In The First Purge, what purpose do the glowing contact lenses worn by participants serve?",
+        "answers": [
+            "They record what participants see",
+            "They let participants see in the dark",
+            "They conceal participants' identities",
+            "They signal the end of the trial"
+        ],
+        "correctAnswer": "They record what participants see",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10577",
+        "question": "In The First Purge, who plays Isaiah?",
+        "answers": [
+            "Y'lan Noel",
+            "Joivan Wade",
+            "Rotimi Paul",
+            "Mugga"
+        ],
+        "correctAnswer": "Joivan Wade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10578",
+        "question": "In The First Purge, who plays Skeletor?",
+        "answers": [
+            "Joivan Wade",
+            "Y'lan Noel",
+            "Rotimi Paul",
+            "Patch Darragh"
+        ],
+        "correctAnswer": "Rotimi Paul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10579",
+        "question": "In The First Purge, who plays NFFA official Arlo Sabian?",
+        "answers": [
+            "Steve Harris",
+            "Joivan Wade",
+            "Rotimi Paul",
+            "Patch Darragh"
+        ],
+        "correctAnswer": "Patch Darragh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10580",
+        "question": "In The First Purge, which city in New York state hosted much of the shoot?",
+        "answers": [
+            "Rochester",
+            "Buffalo",
+            "Albany",
+            "Syracuse"
+        ],
+        "correctAnswer": "Buffalo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The First Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The First Purge",
+            "2018",
+            "Dystopian horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_First_Purge"
+        ]
+    },
+    {
+        "id": "film_10581",
+        "question": "In The Forever Purge, what work does Adela find in Texas?",
+        "answers": [
+            "Working at a meatpacking plant",
+            "Working in a hospital",
+            "Teaching at a school",
+            "Driving a lorry for the Tuckers"
+        ],
+        "correctAnswer": "Working at a meatpacking plant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10582",
+        "question": "In The Forever Purge, why do the survivors have to reach the border quickly?",
+        "answers": [
+            "The Tuckers' passports are about to expire",
+            "Juan has to report to his former employer",
+            "The authorities are about to reopen the ranch",
+            "Mexico has opened it to refugees for a limited time"
+        ],
+        "correctAnswer": "Mexico has opened it to refugees for a limited time",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10583",
+        "question": "In The Forever Purge, who guides the survivors towards the Mexican border?",
+        "answers": [
+            "Caleb Tucker",
+            "Kirk",
+            "Chiago",
+            "T.T."
+        ],
+        "correctAnswer": "Chiago",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10584",
+        "question": "In The Forever Purge, who plays Caleb Tucker, the owner of the ranch?",
+        "answers": [
+            "Josh Lucas",
+            "Will Brittain",
+            "Will Patton",
+            "Alejandro Edda"
+        ],
+        "correctAnswer": "Will Patton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10585",
+        "question": "In The Forever Purge, who plays Cassie Tucker?",
+        "answers": [
+            "Leven Rambin",
+            "Ana de la Reguera",
+            "Susie Abromeit",
+            "Cassidy Freeman"
+        ],
+        "correctAnswer": "Cassidy Freeman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10586",
+        "question": "In The Forever Purge, who plays Harper Tucker?",
+        "answers": [
+            "Leven Rambin",
+            "Cassidy Freeman",
+            "Ana de la Reguera",
+            "Susie Abromeit"
+        ],
+        "correctAnswer": "Leven Rambin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
+    },
+    {
+        "id": "film_10587",
+        "question": "In The Forever Purge, who plays Juan's friend T.T.?",
+        "answers": [
+            "Tenoch Huerta",
+            "Alejandro Edda",
+            "Will Brittain",
+            "Gregory Zaragoza"
+        ],
+        "correctAnswer": "Alejandro Edda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Forever Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Forever Purge",
+            "2021",
+            "Dystopian horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
+        ]
     }
 ];
