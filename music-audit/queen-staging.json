@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 613 written questions; nine further tribute-concert questions sourced from Queen's official archive. New and revised wording requires wider-bank comparison; remaining verification, IDs and pictures outstanding.",
+  "status": "STAGING — 613 written questions; latest 12 additions/revisions passed ZIP and 22 newer pack exact checks. Other staging comparison, semantic and factual review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -13845,6 +13845,63 @@
         "https://www.queenonline.com/live/1992-present"
       ],
       "notes": "Compared with existing tribute questions and previous screening of all 14,100 original index rows for tribute-concert wording, Elizabeth Taylor, All the Young Dudes and Mick Ronson. Wider exact and semantic checks for these additions remain open."
+    },
+    "latest613Bank": {
+      "targets": [
+        "Which pairing of Queen songs was inducted into the Grammy Hall of Fame in 2009?",
+        "Which actress delivered a speech at the 1992 Freddie Mercury Tribute Concert?",
+        "At which awards ceremony was the Freddie Mercury Tribute Concert formally announced?",
+        "Which band performed Now I'm Here with Brian May during the opening sets of the Freddie Mercury Tribute Concert?",
+        "Which band performed a medley of Queen songs during the opening sets of the Freddie Mercury Tribute Concert?",
+        "Which former Mott the Hoople singer performed All the Young Dudes at the Freddie Mercury Tribute Concert?",
+        "Which guitarist joined David Bowie and Queen for Heroes at the Freddie Mercury Tribute Concert?",
+        "Which Queen acoustic song did George Michael perform at the Freddie Mercury Tribute Concert besides his performances of Somebody to Love and These Are the Days of Our Lives?",
+        "Who sang The Show Must Go On with Queen and Tony Iommi at the Freddie Mercury Tribute Concert?",
+        "Which song opened the main Queen set at the Freddie Mercury Tribute Concert?",
+        "Which Queen song shared the 1992 Ivor Novello award for Best Selling A-Side with These Are the Days of Our Lives?",
+        "Which film contained Brian May's 1981 Ivor Novello-nominated song Flash and the score nominated for a BAFTA?"
+      ],
+      "zip": {
+        "packFiles": 804,
+        "questions": 81965,
+        "errors": [],
+        "matches": []
+      },
+      "postZip": {
+        "files": [
+          "quiz_pack822.js",
+          "quiz_pack823.js",
+          "quiz_pack824.js",
+          "quiz_pack825.js",
+          "quiz_pack826.js",
+          "quiz_pack827.js",
+          "quiz_pack828.js",
+          "quiz_pack829.js",
+          "quiz_pack830.js",
+          "quiz_pack831.js",
+          "quiz_pack832.js",
+          "quiz_pack833.js",
+          "quiz_pack835.js",
+          "quiz_pack837.js",
+          "quiz_pack839.js",
+          "quiz_pack841.js",
+          "quiz_pack843.js",
+          "quiz_pack845.js",
+          "quiz_pack847.js",
+          "quiz_pack849.js",
+          "quiz_pack851.js",
+          "quiz_pack853.js"
+        ],
+        "questions": 2209,
+        "errors": [],
+        "matches": []
+      },
+      "internal": {
+        "questions": 613,
+        "exactDuplicates": 0,
+        "invalid": []
+      },
+      "remaining": "Compare 12 additions/revisions with other staging files; semantic and factual review, IDs and pictures."
     }
   }
 }
