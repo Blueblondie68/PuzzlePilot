@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 562 written questions; expanded early personnel, later collaborations and chart gaps. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 562 written questions; full 81,965-question ZIP exact-wording screen passed; cross-staging and post-ZIP checks, semantic review, factual verification and pictures remain outstanding.",
   "originalPacks": [
     1,
     4,
@@ -11835,6 +11835,34 @@
       "internalExactDuplicates": 0,
       "answerFormatErrors": 0,
       "remaining": "Cross-staging, full-bank, semantic and picture checks outstanding."
+    },
+    "fullBankZip": {
+      "packFiles": 804,
+      "questions": 81965,
+      "method": "All pack modules loaded without error; candidate wording filtered by a keyword pattern proven to cover every Queen staging question, then normalised question fingerprints compared.",
+      "candidateQuestions": 458,
+      "exactMatches": 0,
+      "stagingQuestions": 562,
+      "coverage": "ZIP through pack 821 only; newer connected packs and semantic/ID checks outstanding."
+    },
+    "crossStagingPartial": {
+      "files": [
+        "4-non-blondes-staging.json",
+        "abba-written-verification.json",
+        "ace-staging.json",
+        "alison-moyet-staging.json",
+        "all-saints-staging.json",
+        "all-time-low-staging.json",
+        "allan-clarke-staging.json",
+        "almost-alone-staging.json",
+        "aloe-blacc-staging.json",
+        "alt-j-staging.json",
+        "altered-images-staging.json",
+        "althea-donna-staging.json"
+      ],
+      "questions": 1612,
+      "exactMatches": [],
+      "errors": []
     }
   }
 }
