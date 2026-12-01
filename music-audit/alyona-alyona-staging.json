@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 99 written questions; normalised wording checked against seven artist-index files; targeted source verification completed this pass; comprehensive factual and live/held-bank checks still outstanding; no IDs or live connection",
+  "status": "STAGING — 106 written questions; primary label, chart, awards and Eurovision sources rechecked; all seven music-index files checked for normalised wording; held and full-bank checks not completed, no IDs or live connection",
   "originalPacks": [
     138
   ],
@@ -401,7 +401,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Awards",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://culture.ec.europa.eu/whats-new/news/these-are-the-2021-winners-of-the-music-moves-europe-talent-awards"
       ],
       "dailyEligible": true
     },
@@ -507,7 +507,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -572,7 +572,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1482,7 +1482,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://music.amazon.in/albums/B0G4SBQP7S"
+        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
       ],
       "dailyEligible": true
     },
@@ -2094,6 +2094,153 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which year was alyona alyona an honorary jury member of the Music Moves Europe Awards?",
+      "answers": [
+        "2024",
+        "2022",
+        "2019",
+        "2020"
+      ],
+      "correctAnswer": "2022",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://mmeawards.eu/en/news/these-are-the-winners-of-the-2022-music-moves-europe-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Ukrainian Eurovision performer collaborated with alyona alyona on Ne skhozhi in 2025?",
+      "answers": [
+        "MELOVIN",
+        "KHAYAT",
+        "Jamala",
+        "Verka Serduchka"
+      ],
+      "correctAnswer": "MELOVIN",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who recorded Smereky oseni ne znayut with alyona alyona in 2026?",
+      "answers": [
+        "Maksym Borodin",
+        "Artem Pivovarov",
+        "Gedz",
+        "Stepan Hiha Jr."
+      ],
+      "correctAnswer": "Stepan Hiha Jr.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist collaborated with alyona alyona on Stantsiya osin?",
+      "answers": [
+        "Dax",
+        "Brosko",
+        "Steblyuk",
+        "Krechet"
+      ],
+      "correctAnswer": "Steblyuk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who composed the music for alyona alyona's 2026 single Kholodnyi doshch?",
+      "answers": [
+        "Artem Pivovarov",
+        "Andriy Vdovychenko",
+        "Ivan Klymenko",
+        "Anton Chilibi"
+      ],
+      "correctAnswer": "Andriy Vdovychenko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://www.youtube.com/watch?v=tWPgB12IJiI"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which label released the 2019 debut album Pushka?",
+      "answers": [
+        "Hitwonder",
+        "ENKO",
+        "Columbia",
+        "Def Jam Polska"
+      ],
+      "correctAnswer": "Hitwonder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which song's music video from 2018 depicts alyona alyona leaving Baryshivka?",
+      "answers": [
+        "Obitsianky",
+        "Padlo",
+        "Holovy",
+        "Zalyshaiu svii dim"
+      ],
+      "correctAnswer": "Zalyshaiu svii dim",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Music videos",
         "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
