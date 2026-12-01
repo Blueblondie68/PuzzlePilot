@@ -1588,5 +1588,1063 @@ module.exports = [
             "Awards",
             "Source: https://coolmusicltd.com/wp-content/uploads/2024/08/Pedro-Bromfman.pdf#page=2"
         ]
+    },
+    {
+        "id": "film_10373",
+        "question": "In RoboCop (1987), which television character inspires Murphy to twirl his pistol before holstering it?",
+        "answers": [
+            "T. J. Lazer",
+            "Captain Freedom",
+            "Sergeant Rock",
+            "Johnny Cab"
+        ],
+        "correctAnswer": "T. J. Lazer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10374",
+        "question": "In RoboCop (1987), where does Lewis recognise Murphy by the way he handles his gun?",
+        "answers": [
+            "At the OCP board meeting",
+            "At his former home",
+            "At the steel mill",
+            "At the police station"
+        ],
+        "correctAnswer": "At the police station",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10375",
+        "question": "In RoboCop (1987), which member of Boddicker's gang is disfigured after crashing into a vat of toxic waste?",
+        "answers": [
+            "Leon",
+            "Joe",
+            "Emil",
+            "Steve"
+        ],
+        "correctAnswer": "Emil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10376",
+        "question": "In RoboCop (1987), what obstacle stops the ED-209 chasing RoboCop through OCP headquarters?",
+        "answers": [
+            "A revolving door",
+            "A freight lift",
+            "A flight of stairs",
+            "A security gate"
+        ],
+        "correctAnswer": "A flight of stairs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10377",
+        "question": "In RoboCop (1987), who plays Bob Morton?",
+        "answers": [
+            "Dan O'Herlihy",
+            "Ronny Cox",
+            "Ray Wise",
+            "Miguel Ferrer"
+        ],
+        "correctAnswer": "Miguel Ferrer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10378",
+        "question": "In RoboCop (1987), who plays OCP's chairman, known as the Old Man?",
+        "answers": [
+            "Dan O'Herlihy",
+            "Miguel Ferrer",
+            "Ronny Cox",
+            "Robert DoQui"
+        ],
+        "correctAnswer": "Dan O'Herlihy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10379",
+        "question": "In RoboCop (1987), who plays Sergeant Reed?",
+        "answers": [
+            "Paul McCrane",
+            "Robert DoQui",
+            "Ray Wise",
+            "Jesse D. Goins"
+        ],
+        "correctAnswer": "Robert DoQui",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10380",
+        "question": "In RoboCop (1987), who plays Emil Antonowsky?",
+        "answers": [
+            "Ray Wise",
+            "Calvin Jung",
+            "Jesse D. Goins",
+            "Paul McCrane"
+        ],
+        "correctAnswer": "Paul McCrane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10381",
+        "question": "In RoboCop (1987), which Texas city supplied much of the film's Detroit streetscape?",
+        "answers": [
+            "Houston",
+            "Austin",
+            "Dallas",
+            "San Antonio"
+        ],
+        "correctAnswer": "Dallas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10382",
+        "question": "In RoboCop (1987), who designed the original RoboCop suit?",
+        "answers": [
+            "Stan Winston",
+            "Rob Bottin",
+            "Rick Baker",
+            "Greg Cannom"
+        ],
+        "correctAnswer": "Rob Bottin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop"
+        ]
+    },
+    {
+        "id": "film_10383",
+        "question": "In RoboCop (1987), alongside its Special Achievement Award, which post-production category earned the film an Oscar nomination for Frank J. Urioste?",
+        "answers": [
+            "Film Editing",
+            "Visual Effects",
+            "Cinematography",
+            "Original Score"
+        ],
+        "correctAnswer": "Film Editing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1988"
+        ]
+    },
+    {
+        "id": "film_10384",
+        "question": "In RoboCop 2, what does RoboCop do to clear the mass of new directives imposed on him after his repair?",
+        "answers": [
+            "He shocks himself using an electrical supply",
+            "He asks Faxx to delete them",
+            "He reconnects to the police computer",
+            "He removes his armoured helmet"
+        ],
+        "correctAnswer": "He shocks himself using an electrical supply",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10385",
+        "question": "In RoboCop 2, what is offered to Mayor Kuzak by the cartel in return for leaving its business alone?",
+        "answers": [
+            "A share in OCP",
+            "Enough money to cover the city's debt",
+            "Control of the second cyborg",
+            "A private police force"
+        ],
+        "correctAnswer": "Enough money to cover the city's debt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10386",
+        "question": "In RoboCop 2, what does Cain see at the Delta City presentation that draws his attention?",
+        "answers": [
+            "His old gang's flag",
+            "An image of Hob",
+            "A canister of Nuke",
+            "Murphy's police badge"
+        ],
+        "correctAnswer": "A canister of Nuke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10387",
+        "question": "In RoboCop 2, what does RoboCop destroy after pulling it out of Cain's cyborg body?",
+        "answers": [
+            "Its power supply",
+            "Its radio receiver",
+            "Its guidance computer",
+            "Cain's brain"
+        ],
+        "correctAnswer": "Cain's brain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10388",
+        "question": "In RoboCop 2, who plays Dr Juliette Faxx?",
+        "answers": [
+            "Nancy Allen",
+            "Belinda Bauer",
+            "Galyn Görg",
+            "Felton Perry"
+        ],
+        "correctAnswer": "Belinda Bauer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10389",
+        "question": "In RoboCop 2, who plays Cain's associate Angie?",
+        "answers": [
+            "Galyn Görg",
+            "Belinda Bauer",
+            "Nancy Allen",
+            "Leeza Gibbons"
+        ],
+        "correctAnswer": "Galyn Görg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10390",
+        "question": "In RoboCop 2, which Texas city doubled for much of Detroit in the second film?",
+        "answers": [
+            "Dallas",
+            "El Paso",
+            "Fort Worth",
+            "Houston"
+        ],
+        "correctAnswer": "Houston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10391",
+        "question": "In RoboCop 2, which effects artist supervised the stop-motion work for Cain's cyborg?",
+        "answers": [
+            "Rob Bottin",
+            "Dennis Muren",
+            "Phil Tippett",
+            "John Dykstra"
+        ],
+        "correctAnswer": "Phil Tippett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 2",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 2",
+            "1990",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_2"
+        ]
+    },
+    {
+        "id": "film_10392",
+        "question": "In RoboCop 3, what does Nikko do to an ED-209 when she encounters it during the eviction?",
+        "answers": [
+            "Steals its power supply",
+            "Entices it into an abandoned lift",
+            "Reprograms it to obey her",
+            "Reports it to Sergeant Reed"
+        ],
+        "correctAnswer": "Reprograms it to obey her",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10393",
+        "question": "In RoboCop 3, who repairs RoboCop after the resistance takes him to its hideout?",
+        "answers": [
+            "Paul McDaggett",
+            "Sergeant Reed",
+            "The OCP chief executive",
+            "Dr Marie Lazarus"
+        ],
+        "correctAnswer": "Dr Marie Lazarus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10394",
+        "question": "In RoboCop 3, what do Reed and other officers do when ordered to back the Rehabs against the resistance?",
+        "answers": [
+            "They quit and join the resistance",
+            "They go on strike and stay at the station",
+            "They try to evacuate the Rehabs",
+            "They help the Rehabs seize the hideout"
+        ],
+        "correctAnswer": "They quit and join the resistance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10395",
+        "question": "In RoboCop 3, what equipment allows RoboCop to escape the explosion in the final confrontation?",
+        "answers": [
+            "A parachute",
+            "A jetpack",
+            "A cable launcher",
+            "A glider"
+        ],
+        "correctAnswer": "A jetpack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10396",
+        "question": "In RoboCop 3, who plays resistance leader Bertha?",
+        "answers": [
+            "Jill Hennessy",
+            "Nancy Allen",
+            "Eva LaRue",
+            "CCH Pounder"
+        ],
+        "correctAnswer": "CCH Pounder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10397",
+        "question": "In RoboCop 3, who plays Nikko Halloran?",
+        "answers": [
+            "Jill Hennessy",
+            "Eva LaRue",
+            "Remy Ryan",
+            "CCH Pounder"
+        ],
+        "correctAnswer": "Remy Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10398",
+        "question": "In RoboCop 3, who plays the Otomo androids?",
+        "answers": [
+            "Mako",
+            "Bruce Locke",
+            "John Castle",
+            "Rip Torn"
+        ],
+        "correctAnswer": "Bruce Locke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10399",
+        "question": "In RoboCop 3, who plays the OCP chief executive?",
+        "answers": [
+            "Rip Torn",
+            "Mako",
+            "Felton Perry",
+            "Robert DoQui"
+        ],
+        "correctAnswer": "Rip Torn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10400",
+        "question": "In RoboCop 3, who shares screenplay credit with director Fred Dekker?",
+        "answers": [
+            "Frank Miller",
+            "Edward Neumeier",
+            "Michael Miner",
+            "Walon Green"
+        ],
+        "correctAnswer": "Frank Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10401",
+        "question": "In RoboCop 3, which Georgia city was the principal filming location?",
+        "answers": [
+            "Savannah",
+            "Atlanta",
+            "Macon",
+            "Augusta"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10402",
+        "question": "In RoboCop 3, which composer returned after scoring the 1987 original?",
+        "answers": [
+            "Leonard Rosenman",
+            "Jerry Goldsmith",
+            "Basil Poledouris",
+            "Brad Fiedel"
+        ],
+        "correctAnswer": "Basil Poledouris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop 3",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop 3",
+            "1993",
+            "Science fiction action",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_3"
+        ]
+    },
+    {
+        "id": "film_10403",
+        "question": "In RoboCop: Prime Directives – Dark Justice, what post brings John Cable back to Delta City?",
+        "answers": [
+            "Mayor",
+            "Chief Executive of OCP",
+            "Head of the medical division",
+            "Security Commander"
+        ],
+        "correctAnswer": "Security Commander",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Dark Justice",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Dark Justice",
+            "2001",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://tv.apple.com/us/show/robocop-prime-directives/umc.cmc.bken16w4pr13o758ysdkqvmd"
+        ]
+    },
+    {
+        "id": "film_10404",
+        "question": "In RoboCop: Prime Directives – Dark Justice, which two writers are credited on the four-part production?",
+        "answers": [
+            "Edward Neumeier and Michael Miner",
+            "Brad Abraham and Joseph O'Brien",
+            "Frank Miller and Walon Green",
+            "Fred Dekker and Michael Miner"
+        ],
+        "correctAnswer": "Brad Abraham and Joseph O'Brien",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Dark Justice",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Dark Justice",
+            "2001",
+            "Science fiction action",
+            "Production",
+            "Source: https://tv.apple.com/us/show/robocop-prime-directives/umc.cmc.bken16w4pr13o758ysdkqvmd"
+        ]
+    },
+    {
+        "id": "film_10405",
+        "question": "In RoboCop: Prime Directives – Resurrection, how does Kaydick enforce his control of RoboCable?",
+        "answers": [
+            "He implants a chip that lets him inflict pain",
+            "He threatens to destroy the police headquarters",
+            "He holds RoboCop hostage",
+            "He shuts down Delta City's power"
+        ],
+        "correctAnswer": "He implants a chip that lets him inflict pain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Resurrection",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Resurrection",
+            "2001",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop:_Prime_Directives"
+        ]
+    },
+    {
+        "id": "film_10406",
+        "question": "In RoboCop: Prime Directives – Crash and Burn, what is the name of the virus Kaydick plans to use against SAINT?",
+        "answers": [
+            "Bone Machine",
+            "Dark Justice",
+            "Meltdown",
+            "Legion"
+        ],
+        "correctAnswer": "Legion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Crash and Burn",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Crash and Burn",
+            "2001",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop:_Prime_Directives"
+        ]
+    },
+    {
+        "id": "film_10407",
+        "question": "In RoboCop: Prime Directives – Crash and Burn, what device does James use to disable Legion and RoboCable?",
+        "answers": [
+            "A laser cutter",
+            "An emergency radio beacon",
+            "An electromagnetic pulse device",
+            "A magnetic tracker"
+        ],
+        "correctAnswer": "An electromagnetic pulse device",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Crash and Burn",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Crash and Burn",
+            "2001",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop:_Prime_Directives"
+        ]
+    },
+    {
+        "id": "film_10408",
+        "question": "In RoboCop: Prime Directives – Crash and Burn, what does Murphy choose to follow after rebooting without OCP's restrictions?",
+        "answers": [
+            "The orders of the Trust",
+            "Instructions left by Kaydick",
+            "His original three prime directives",
+            "Cable's security protocols"
+        ],
+        "correctAnswer": "His original three prime directives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop: Prime Directives – Crash and Burn",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop: Prime Directives – Crash and Burn",
+            "2001",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop:_Prime_Directives"
+        ]
+    },
+    {
+        "id": "film_10409",
+        "question": "In RoboCop (2014), which city features in Novak's opening report on military robots abroad?",
+        "answers": [
+            "Baghdad",
+            "Kabul",
+            "Damascus",
+            "Tehran"
+        ],
+        "correctAnswer": "Tehran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10410",
+        "question": "In RoboCop (2014), what is the name of the criminal responsible for the attack on Murphy?",
+        "answers": [
+            "Antoine Vallon",
+            "Rick Mattox",
+            "Jack Lewis",
+            "Raymond Sellars"
+        ],
+        "correctAnswer": "Antoine Vallon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10411",
+        "question": "In RoboCop (2014), why does Norton reduce Murphy's dopamine levels before the public unveiling?",
+        "answers": [
+            "Murphy has forgotten his own name",
+            "The volume of police data causes severe distress",
+            "Sellars wants him to remember his injury",
+            "The training simulator will not load"
+        ],
+        "correctAnswer": "The volume of police data causes severe distress",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10412",
+        "question": "In RoboCop (2014), who kills Mattox after he subdues Murphy?",
+        "answers": [
+            "Clara Murphy",
+            "Dennett Norton",
+            "Antoine Vallon",
+            "Jack Lewis"
+        ],
+        "correctAnswer": "Jack Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10413",
+        "question": "In RoboCop (2014), who reveals OmniCorp's manipulation of Murphy to the public?",
+        "answers": [
+            "Pat Novak",
+            "Jack Lewis",
+            "Dennett Norton",
+            "Clara Murphy"
+        ],
+        "correctAnswer": "Dennett Norton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10414",
+        "question": "In RoboCop (2014), who plays Murphy's police partner Jack Lewis?",
+        "answers": [
+            "Jackie Earle Haley",
+            "Michael K. Williams",
+            "Jay Baruchel",
+            "Patrick Garrow"
+        ],
+        "correctAnswer": "Michael K. Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10415",
+        "question": "In RoboCop (2014), who plays military trainer Rick Mattox?",
+        "answers": [
+            "Jackie Earle Haley",
+            "Michael K. Williams",
+            "Jay Baruchel",
+            "Michael Keaton"
+        ],
+        "correctAnswer": "Jackie Earle Haley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10416",
+        "question": "In RoboCop (2014), who plays OmniCorp marketing executive Tom Pope?",
+        "answers": [
+            "Jay Baruchel",
+            "Jackie Earle Haley",
+            "Patrick Garrow",
+            "Gary Oldman"
+        ],
+        "correctAnswer": "Jay Baruchel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10417",
+        "question": "In RoboCop (2014), which Canadian city hosted much of the remake's principal photography?",
+        "answers": [
+            "Vancouver",
+            "Toronto",
+            "Montréal",
+            "Calgary"
+        ],
+        "correctAnswer": "Toronto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
+    },
+    {
+        "id": "film_10418",
+        "question": "In RoboCop (2014), who was director of photography on the remake?",
+        "answers": [
+            "Jost Vacano",
+            "Mark Irwin",
+            "Lula Carvalho",
+            "Gary B. Kibbe"
+        ],
+        "correctAnswer": "Lula Carvalho",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "RoboCop (2014)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (2014)",
+            "2014",
+            "Science fiction action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
+        ]
     }
 ];
