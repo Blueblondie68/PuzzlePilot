@@ -6912,5 +6912,186 @@ module.exports = [
             "Production",
             "Source: https://www.universalpicturesathome.com/press-release/jurassic-world-dominion-press-release"
         ]
+    },
+    {
+        "id": "film_5872",
+        "question": "Which award did the public vote for Jurassic Park to receive at the 1994 BAFTAs?",
+        "answers": [
+            "Outstanding British Film",
+            "Outstanding British Contribution to Cinema",
+            "Best Film",
+            "People’s Vote for the Most Popular Film"
+        ],
+        "correctAnswer": "People’s Vote for the Most Popular Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic Park",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic Park",
+            "1993",
+            "Science Fiction",
+            "Adventure",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1994"
+        ]
+    },
+    {
+        "id": "film_5873",
+        "question": "Who was the production designer on The Lost World: Jurassic Park?",
+        "answers": [
+            "Rick Carter",
+            "Ed Verreaux",
+            "Andy Nicholson",
+            "James Clyne"
+        ],
+        "correctAnswer": "Rick Carter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Lost World: Jurassic Park",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: The Lost World: Jurassic Park",
+            "1997",
+            "Science Fiction",
+            "Adventure",
+            "Creatures",
+            "Production",
+            "Source: https://amblin.com/movie/lost-world-the-jurassic-park/"
+        ]
+    },
+    {
+        "id": "film_5874",
+        "question": "Who edited Jurassic Park III, the first film in the franchise directed by Joe Johnston?",
+        "answers": [
+            "Michael Kahn",
+            "Robert Dalva",
+            "Kevin Stitt",
+            "Bernat Vilaplana"
+        ],
+        "correctAnswer": "Robert Dalva",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic Park III",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic Park III",
+            "2001",
+            "Science Fiction",
+            "Adventure",
+            "Character: Eric Kirby",
+            "Actor: Trevor Morgan",
+            "Production",
+            "Source: https://amblin.com/movie/jurassic-park-iii/"
+        ]
+    },
+    {
+        "id": "film_5875",
+        "question": "Who edited the 2015 film Jurassic World?",
+        "answers": [
+            "Robert Dalva",
+            "Michael Kahn",
+            "Kevin Stitt",
+            "Jabez Olssen"
+        ],
+        "correctAnswer": "Kevin Stitt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic World",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World",
+            "2015",
+            "Science Fiction",
+            "Adventure",
+            "Character: Claire Dearing",
+            "Actor: Bryce Dallas Howard",
+            "Character: Gray Mitchell",
+            "Actor: Ty Simpkins",
+            "Character: Zach Mitchell",
+            "Actor: Nick Robinson",
+            "Production",
+            "Source: https://amblin.com/movie/jurassic-world/"
+        ]
+    },
+    {
+        "id": "film_5876",
+        "question": "Who was the cinematographer on Jurassic World: Fallen Kingdom?",
+        "answers": [
+            "John Mathieson",
+            "John Schwartzman",
+            "Shelly Johnson",
+            "Óscar Faura"
+        ],
+        "correctAnswer": "Óscar Faura",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic World: Fallen Kingdom",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World: Fallen Kingdom",
+            "2018",
+            "Science Fiction",
+            "Adventure",
+            "Production",
+            "Source: https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+        ]
+    },
+    {
+        "id": "film_5877",
+        "question": "Who joined Steven Spielberg and Colin Trevorrow as an executive producer of Jurassic World Dominion?",
+        "answers": [
+            "Alexandra Derbyshire",
+            "Kathleen Kennedy",
+            "Belén Atienza",
+            "Gerald R. Molen"
+        ],
+        "correctAnswer": "Alexandra Derbyshire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic World Dominion",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World Dominion",
+            "2022",
+            "Science Fiction",
+            "Adventure",
+            "Creatures",
+            "Character: Maisie Lockwood",
+            "Actor: Isabella Sermon",
+            "Production",
+            "Source: https://amblin.com/movie/jurassic-world-dominion/"
+        ]
+    },
+    {
+        "id": "film_5878",
+        "question": "Who designed the sets for Jurassic World Rebirth as the film’s production designer?",
+        "answers": [
+            "Rick Carter",
+            "James Clyne",
+            "Ed Verreaux",
+            "Andy Nicholson"
+        ],
+        "correctAnswer": "James Clyne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jurassic World Rebirth",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World Rebirth",
+            "2025",
+            "Science Fiction",
+            "Adventure",
+            "Locations",
+            "Production",
+            "Source: https://www.universalpicturesathome.com/press-release/jurassic-world-rebirth-press-release"
+        ]
     }
 ];
