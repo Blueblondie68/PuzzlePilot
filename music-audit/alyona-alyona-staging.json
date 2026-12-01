@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 124 questions; direct award and release sources checked, final additions and revised wordings await full comparison. No live connection.",
+  "status": "STAGING — 124 written questions, provisional pack 853. Latest held-file wording comparison and ZIP fingerprints passed before final Galas clarification. Full factual certification, latest additions versus master, final ID allocation and pictures outstanding; no live connection.",
   "originalPacks": [
     138
   ],
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
       ],
       "dailyEligible": true
     },
@@ -509,7 +509,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
+        "Source: https://www.musicclubukraine.online/koly-lyudy-znimayut-masky-khayat-ta-alyona-alyona-z-novym-fitom-lyut/"
       ],
       "dailyEligible": true
     },
@@ -879,7 +879,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "How many tracks were on the original 2021 edition of alyona alyona's album Galas?",
+      "question": "How many numbered main tracks, excluding the bonus track, did Universal Music list for alyona alyona's 2021 album Galas?",
       "answers": [
         "10",
         "21",
@@ -893,7 +893,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://www.village.com.ua/village/culture/culture-news/309933-sluhayte-noviy-albom-alyona-alyona-galas"
+        "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
       ],
       "dailyEligible": true
     },
@@ -1271,7 +1271,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
       ],
       "dailyEligible": true
     },
@@ -1610,7 +1610,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyona/"
       ],
       "dailyEligible": true
     },
@@ -2727,6 +2727,27 @@
       ],
       "verifiedFacts": "2020 YUNA awards and nomination, track credits, official Eurovision category and recent releases",
       "limitations": "Some earlier individual catalogue facts remain supported only by secondary sources; live-only rows inaccessible."
+    },
+    "zipLatest": {
+      "rows": 81965,
+      "packExports": 804,
+      "hashMatches": 0,
+      "executionErrors": 0,
+      "qualification": "124-question version before final clarification of Galas bonus-track wording"
+    },
+    "heldLatest": {
+      "files": 52,
+      "wordingMatches": 0,
+      "qualification": "Earlier batches used version before final clarification"
+    },
+    "sourcePass": {
+      "primary": [
+        "https://www.enkomusic.com/en/alyona-alyona",
+        "https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas",
+        "https://www.officialcharts.com/artist/alyona-alyona/",
+        "https://yuna.ua/post/yuna-2020/"
+      ],
+      "individualVerificationIncomplete": true
     }
   },
   "proposedIds": {
