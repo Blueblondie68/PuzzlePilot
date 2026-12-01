@@ -1427,5 +1427,1017 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
         ]
+    },
+    {
+        "id": "film_10461",
+        "question": "In Underworld, where does the opening confrontation between vampires and Lycans take place?",
+        "answers": [
+            "In the vampire council chamber",
+            "At Michael's hospital",
+            "At an underground railway station",
+            "In a cemetery"
+        ],
+        "correctAnswer": "At an underground railway station",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10462",
+        "question": "In Underworld, what do the Lycans use in their ammunition to kill vampires?",
+        "answers": [
+            "Silver nitrate",
+            "Ultraviolet light",
+            "Concentrated garlic oil",
+            "Holy water"
+        ],
+        "correctAnswer": "Ultraviolet light",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10463",
+        "question": "In Underworld, what did Kraven bring back as supposed proof that he had killed Lucian?",
+        "answers": [
+            "A piece of skin bearing Lucian's brand",
+            "Lucian's sword",
+            "Sonja's necklace",
+            "A lock of Lucian's hair"
+        ],
+        "correctAnswer": "A piece of skin bearing Lucian's brand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10464",
+        "question": "In Underworld, who attacks Amelia and the vampire council on their train?",
+        "answers": [
+            "The Lycans",
+            "Selene's Death Dealers",
+            "Kraven's vampire guards",
+            "The human police"
+        ],
+        "correctAnswer": "The Lycans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10465",
+        "question": "In Underworld, what does Lucian ask Selene to do to save Michael after Kraven shoots him?",
+        "answers": [
+            "Take him to his hospital",
+            "Bite him",
+            "Give him Viktor's blood",
+            "Find Singe's antidote"
+        ],
+        "correctAnswer": "Bite him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10466",
+        "question": "In Underworld, who plays Erika, the vampire who wants Kraven's attention?",
+        "answers": [
+            "Kate Beckinsale",
+            "Zita Görög",
+            "Sophia Myles",
+            "Rhona Mitra"
+        ],
+        "correctAnswer": "Sophia Myles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10467",
+        "question": "In Underworld, who plays the Lycan scientist Singe?",
+        "answers": [
+            "Shane Brolly",
+            "Kevin Grevioux",
+            "Michael Sheen",
+            "Erwin Leder"
+        ],
+        "correctAnswer": "Erwin Leder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10468",
+        "question": "In Underworld, who plays vampire Elder Amelia?",
+        "answers": [
+            "Sophia Myles",
+            "Zita Görög",
+            "Kate Beckinsale",
+            "Rhona Mitra"
+        ],
+        "correctAnswer": "Zita Görög",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10469",
+        "question": "In Underworld, which Hungarian city hosted the shoot for the first film?",
+        "answers": [
+            "Budapest",
+            "Szeged",
+            "Pécs",
+            "Debrecen"
+        ],
+        "correctAnswer": "Budapest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+        ]
+    },
+    {
+        "id": "film_10470",
+        "question": "In Underworld, which act contributes REV 22:20 to the soundtrack album?",
+        "answers": [
+            "A Perfect Circle",
+            "Tool",
+            "Skinny Puppy",
+            "Puscifer"
+        ],
+        "correctAnswer": "Puscifer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Music",
+            "Source: https://www.gothicmusicarchive.com/underworld-motion-picture-soundtrack.html"
+        ]
+    },
+    {
+        "id": "film_10471",
+        "question": "In Underworld: Evolution, why does Markus kill Kraven soon after waking?",
+        "answers": [
+            "Kraven has destroyed the key to William's prison",
+            "Kraven has poisoned Alexander Corvinus",
+            "Kraven comes to kill him in his tomb",
+            "Kraven has vowed allegiance to Michael"
+        ],
+        "correctAnswer": "Kraven comes to kill him in his tomb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10472",
+        "question": "In Underworld: Evolution, what alias does Alexander Corvinus use while directing the clean-up team?",
+        "answers": [
+            "Andreas Tanis",
+            "Thomas Corvinus",
+            "Lorenz Macaro",
+            "Singe"
+        ],
+        "correctAnswer": "Lorenz Macaro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10473",
+        "question": "In Underworld: Evolution, why does Markus need the two halves of the pendant?",
+        "answers": [
+            "Together they cure William of his condition",
+            "Together they show where Viktor hid his army",
+            "Together they identify Alexander's ship",
+            "Together they unlock William's prison"
+        ],
+        "correctAnswer": "Together they unlock William's prison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10474",
+        "question": "In Underworld: Evolution, what kills Markus in the final fight with Selene?",
+        "answers": [
+            "The blades of a crashed helicopter",
+            "William's bite",
+            "A wall of sunlight",
+            "A shot from Alexander's guards"
+        ],
+        "correctAnswer": "The blades of a crashed helicopter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10475",
+        "question": "In Underworld: Evolution, who plays William Corvinus?",
+        "answers": [
+            "Tony Curran",
+            "Brian Steele",
+            "Derek Jacobi",
+            "Scott Speedman"
+        ],
+        "correctAnswer": "Brian Steele",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10476",
+        "question": "In Underworld: Evolution, who was the cinematographer on the sequel?",
+        "answers": [
+            "Tony Pierce-Roberts",
+            "Ross Emery",
+            "Scott Kevan",
+            "Simon Duggan"
+        ],
+        "correctAnswer": "Simon Duggan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Evolution"
+        ]
+    },
+    {
+        "id": "film_10477",
+        "question": "In Underworld: Evolution, which Puscifer song appears in a Renholdër mix on the soundtrack album?",
+        "answers": [
+            "REV 22:20",
+            "Lighten Up Francis",
+            "The Undertaker",
+            "The Mission"
+        ],
+        "correctAnswer": "The Undertaker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Evolution",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Evolution",
+            "2006",
+            "Supernatural action",
+            "Music",
+            "Source: https://www.soundtrackinfo.com/OST/underworldevolution/"
+        ]
+    },
+    {
+        "id": "film_10478",
+        "question": "In Underworld: Rise of the Lycans, what prevents the enslaved Lycans from transforming while they work for Viktor?",
+        "answers": [
+            "Silver anklets",
+            "Spiked collars",
+            "Enchanted helmet visors",
+            "Chains soaked in vampire blood"
+        ],
+        "correctAnswer": "Spiked collars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans"
+        ]
+    },
+    {
+        "id": "film_10479",
+        "question": "In Underworld: Rise of the Lycans, why does Lucian remove his collar while Sonja is outside the fortress?",
+        "answers": [
+            "To transform and save her from werewolves",
+            "To challenge Viktor in front of the council",
+            "To free Tanis from a cell",
+            "To keep her from recognising him"
+        ],
+        "correctAnswer": "To transform and save her from werewolves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans"
+        ]
+    },
+    {
+        "id": "film_10480",
+        "question": "In Underworld: Rise of the Lycans, how does Viktor have Sonja executed?",
+        "answers": [
+            "She is exposed to sunlight",
+            "She is thrown to the wolves",
+            "She is stabbed with a silver sword",
+            "She is pushed from the fortress wall"
+        ],
+        "correctAnswer": "She is exposed to sunlight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans"
+        ]
+    },
+    {
+        "id": "film_10481",
+        "question": "In Underworld: Rise of the Lycans, what does Lucian take from Sonja after their final encounter?",
+        "answers": [
+            "Her sword",
+            "Her pendant",
+            "Her council ring",
+            "Her riding cloak"
+        ],
+        "correctAnswer": "Her pendant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans"
+        ]
+    },
+    {
+        "id": "film_10482",
+        "question": "In Underworld: Rise of the Lycans, who plays the vampire nobleman Sabas?",
+        "answers": [
+            "Steven Mackintosh",
+            "David Aston",
+            "Craig Parker",
+            "Jared Turner"
+        ],
+        "correctAnswer": "Craig Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Cast",
+            "Source: https://www.nzfilm.co.nz/films/underworld-rise-of-the-lycans"
+        ]
+    },
+    {
+        "id": "film_10483",
+        "question": "In Underworld: Rise of the Lycans, who designed the sets for the prequel?",
+        "answers": [
+            "Patrick Tatopoulos",
+            "Gary Lucchesi",
+            "Tom Rosenberg",
+            "Dan Hennah"
+        ],
+        "correctAnswer": "Dan Hennah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Production",
+            "Source: https://www.nzfilm.co.nz/films/underworld-rise-of-the-lycans"
+        ]
+    },
+    {
+        "id": "film_10484",
+        "question": "In Underworld: Rise of the Lycans, which composer returned from the first film for the prequel?",
+        "answers": [
+            "Marco Beltrami",
+            "Paul Haslinger",
+            "Michael Wandmacher",
+            "Tyler Bates"
+        ],
+        "correctAnswer": "Paul Haslinger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans"
+        ]
+    },
+    {
+        "id": "film_10485",
+        "question": "In Underworld: Rise of the Lycans, which act contributes Lighten Up Francis in a JLE Dub Mix?",
+        "answers": [
+            "Puscifer",
+            "Black Light Burns",
+            "The Cure",
+            "A Perfect Circle"
+        ],
+        "correctAnswer": "Puscifer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Rise of the Lycans",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Rise of the Lycans",
+            "2009",
+            "Supernatural action",
+            "Music",
+            "Source: https://www.gothicmusicarchive.com/underworld-motion-picture-soundtrack.html"
+        ]
+    },
+    {
+        "id": "film_10486",
+        "question": "In Underworld: Endless War, which brother dies shielding the other two from Selene in the first short?",
+        "answers": [
+            "Vregis",
+            "Krandrill",
+            "Lucian",
+            "Darius"
+        ],
+        "correctAnswer": "Darius",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Endless War",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Endless War",
+            "2011",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Endless_War"
+        ]
+    },
+    {
+        "id": "film_10487",
+        "question": "In Underworld: Endless War, which ceremony do the surviving brothers target in the second short?",
+        "answers": [
+            "The Covenant of Blood",
+            "The Changing of the Guard",
+            "The Crimson Moon ceremony",
+            "The Coronation of Viktor"
+        ],
+        "correctAnswer": "The Crimson Moon ceremony",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Endless War",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Endless War",
+            "2011",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Endless_War"
+        ]
+    },
+    {
+        "id": "film_10488",
+        "question": "In Underworld: Endless War, where do Selene and Michael find their quarry in the third short?",
+        "answers": [
+            "The Paris Métro",
+            "The catacombs",
+            "The Tati Hotel",
+            "The old railway station"
+        ],
+        "correctAnswer": "The Tati Hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Endless War",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Endless War",
+            "2011",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Endless_War"
+        ]
+    },
+    {
+        "id": "film_10489",
+        "question": "In Underworld: Endless War, what home-video release first included the three shorts?",
+        "answers": [
+            "Underworld: The Legacy Collection",
+            "Underworld: Evolution Special Edition",
+            "Underworld: Blood Wars Collector's Edition",
+            "Underworld Trilogy: The Essential Collection"
+        ],
+        "correctAnswer": "Underworld Trilogy: The Essential Collection",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Endless War",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Endless War",
+            "2011",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Endless_War"
+        ]
+    },
+    {
+        "id": "film_10490",
+        "question": "In Underworld: Awakening, how long has Selene been frozen when she wakes at Antigen?",
+        "answers": [
+            "Twelve years",
+            "Six months",
+            "Three years",
+            "Twenty years"
+        ],
+        "correctAnswer": "Twelve years",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10491",
+        "question": "In Underworld: Awakening, how does Selene revive David after the attack on the vampire refuge?",
+        "answers": [
+            "She places him in a cryogenic tank",
+            "She gives him her blood",
+            "She takes him to Sebastian's wife",
+            "She uses a dose of Jacob Quint's serum"
+        ],
+        "correctAnswer": "She gives him her blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10492",
+        "question": "In Underworld: Awakening, what is Quint’s relationship to the scientist running Antigen?",
+        "answers": [
+            "He is his father",
+            "He is his brother",
+            "He is his uncle",
+            "He is his son"
+        ],
+        "correctAnswer": "He is his son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10493",
+        "question": "In Underworld: Awakening, who plays Dr Lane, the head of Antigen?",
+        "answers": [
+            "Michael Ealy",
+            "Kris Holden-Ried",
+            "Stephen Rea",
+            "Charles Dance"
+        ],
+        "correctAnswer": "Stephen Rea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10494",
+        "question": "In Underworld: Awakening, who plays the enhanced Lycan Quint?",
+        "answers": [
+            "Stephen Rea",
+            "Kris Holden-Ried",
+            "Theo James",
+            "Michael Ealy"
+        ],
+        "correctAnswer": "Kris Holden-Ried",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10495",
+        "question": "In Underworld: Awakening, which Canadian city hosted production for Awakening?",
+        "answers": [
+            "Vancouver",
+            "Toronto",
+            "Calgary",
+            "Montréal"
+        ],
+        "correctAnswer": "Vancouver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Awakening",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Awakening",
+            "2012",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Awakening"
+        ]
+    },
+    {
+        "id": "film_10496",
+        "question": "In Underworld: Blood Wars, what assignment is used to lure Selene into the Eastern Coven's stronghold?",
+        "answers": [
+            "Training new Death Dealers",
+            "Guarding the Elder's tomb",
+            "Negotiating with the Nordic Coven",
+            "Tracking Eve through Paris"
+        ],
+        "correctAnswer": "Training new Death Dealers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10497",
+        "question": "In Underworld: Blood Wars, what does Semira want to gain by taking Selene's blood?",
+        "answers": [
+            "The ability to track Eve through visions",
+            "Selene's enhanced powers",
+            "A cure for a wound inflicted by Marius",
+            "The right to command the Nordic Coven"
+        ],
+        "correctAnswer": "Selene's enhanced powers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10498",
+        "question": "In Underworld: Blood Wars, what secret connection does Alexia have with Marius?",
+        "answers": [
+            "She is his sister and raised him among vampires",
+            "She is his daughter and helps hunt Eve",
+            "She is his lover and supplies information to him",
+            "She is his former doctor and treats his injuries"
+        ],
+        "correctAnswer": "She is his lover and supplies information to him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10499",
+        "question": "In Underworld: Blood Wars, what has Marius been using to increase his strength?",
+        "answers": [
+            "Amelia's blood",
+            "Selene's serum",
+            "Viktor's ashes",
+            "Michael Corvin's blood"
+        ],
+        "correctAnswer": "Michael Corvin's blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10500",
+        "question": "In Underworld: Blood Wars, who plays Alexia?",
+        "answers": [
+            "Clementine Nicholson",
+            "Daisy Head",
+            "Lara Pulver",
+            "India Eisley"
+        ],
+        "correctAnswer": "Daisy Head",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10501",
+        "question": "In Underworld: Blood Wars, who plays the Nordic vampire Lena?",
+        "answers": [
+            "Clementine Nicholson",
+            "Daisy Head",
+            "Lara Pulver",
+            "Zita Görög"
+        ],
+        "correctAnswer": "Clementine Nicholson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10502",
+        "question": "In Underworld: Blood Wars, who plays Varga?",
+        "answers": [
+            "James Faulkner",
+            "Theo James",
+            "Tobias Menzies",
+            "Bradley James"
+        ],
+        "correctAnswer": "Bradley James",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10503",
+        "question": "In Underworld: Blood Wars, in which European capital was principal photography based?",
+        "answers": [
+            "Budapest",
+            "Vienna",
+            "Prague",
+            "Warsaw"
+        ],
+        "correctAnswer": "Prague",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
+    },
+    {
+        "id": "film_10504",
+        "question": "In Underworld: Blood Wars, who wrote the screenplay for the fifth live-action film?",
+        "answers": [
+            "Danny McBride",
+            "John Hlavin",
+            "Cory Goodman",
+            "Allison Burnett"
+        ],
+        "correctAnswer": "Cory Goodman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Underworld: Blood Wars",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld: Blood Wars",
+            "2016",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
+        ]
     }
 ];
