@@ -1,0 +1,780 @@
+{
+  "artist": "Queen",
+  "proposedPack": 855,
+  "status": "STAGING — initial early-era pass, not complete. Individual verification, semantic duplicate review and full bank checks pending. No live connection or IDs allocated.",
+  "originalPacks": [
+    1,
+    4,
+    22,
+    23,
+    54,
+    143,
+    144,
+    149,
+    155,
+    158
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of the band from which Queen developed?",
+      "answers": [
+        "Smile",
+        "The Cross",
+        "Ibex",
+        "Free"
+      ],
+      "correctAnswer": "Smile",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen formed?",
+      "answers": [
+        "1967",
+        "1970",
+        "1973",
+        "1975"
+      ],
+      "correctAnswer": "1970",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two future Queen members played together in Smile?",
+      "answers": [
+        "Freddie Mercury and John Deacon",
+        "Brian May and John Deacon",
+        "Brian May and Roger Taylor",
+        "Freddie Mercury and Roger Taylor"
+      ],
+      "correctAnswer": "Brian May and Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did John Deacon join Queen?",
+      "answers": [
+        "1969",
+        "1973",
+        "1975",
+        "1971"
+      ],
+      "correctAnswer": "1971",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.queenonline.com/john_deacon"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's original self-titled debut album released?",
+      "answers": [
+        "1973",
+        "1970",
+        "1975",
+        "1977"
+      ],
+      "correctAnswer": "1973",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was Queen's debut UK single?",
+      "answers": [
+        "Seven Seas of Rhye",
+        "Keep Yourself Alive",
+        "Liar",
+        "Now I'm Here"
+      ],
+      "correctAnswer": "Keep Yourself Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track opens Queen's original 1973 debut album?",
+      "answers": [
+        "Liar",
+        "Jesus",
+        "Keep Yourself Alive",
+        "My Fairy King"
+      ],
+      "correctAnswer": "Keep Yourself Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the title of the Queen debut album track: Great King ___.",
+      "answers": [
+        "Lion",
+        "Crow",
+        "Fox",
+        "Rat"
+      ],
+      "correctAnswer": "Rat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the title of the Queen track: My Fairy ___.",
+      "answers": [
+        "King",
+        "Queen",
+        "Tale",
+        "Land"
+      ],
+      "correctAnswer": "King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which previously omitted song was restored to its intended position on Queen's 2024 Queen I reissue?",
+      "answers": [
+        "See What a Fool I've Been",
+        "Mad the Swine",
+        "Soul Brother",
+        "A Human Body"
+      ],
+      "correctAnswer": "Mad the Swine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queeniofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many tracks are included in the 2024 Queen I collector's box set?",
+      "answers": [
+        "41",
+        "52",
+        "63",
+        "79"
+      ],
+      "correctAnswer": "63",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queeniofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which London studio was Queen's debut album principally recorded?",
+      "answers": [
+        "Abbey Road Studios",
+        "Olympic Studios",
+        "AIR Studios",
+        "Trident Studios"
+      ],
+      "correctAnswer": "Trident Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which studio did Queen record their early five-song demo before making their debut album?",
+      "answers": [
+        "De Lane Lea Studios",
+        "Rockfield Studios",
+        "AIR Studios",
+        "Sarm West Studios"
+      ],
+      "correctAnswer": "De Lane Lea Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which label signed Queen for their first UK album release?",
+      "answers": [
+        "Island",
+        "EMI",
+        "Decca",
+        "Virgin"
+      ],
+      "correctAnswer": "EMI",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Record labels",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which label signed Queen for their first US album release?",
+      "answers": [
+        "Motown",
+        "Capitol",
+        "Elektra",
+        "Atlantic"
+      ],
+      "correctAnswer": "Elektra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Record labels",
+        "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which broadcaster's sessions feature on the fifth CD of the 2024 Queen I box set?",
+      "answers": [
+        "ITV",
+        "CBS",
+        "NBC",
+        "BBC"
+      ],
+      "correctAnswer": "BBC",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queeniofficial.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen II originally released?",
+      "answers": [
+        "1974",
+        "1972",
+        "1976",
+        "1978"
+      ],
+      "correctAnswer": "1974",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What names were given to the two sides of the original Queen II album?",
+      "answers": [
+        "Gold and Silver",
+        "White and Black",
+        "Day and Night",
+        "Fire and Ice"
+      ],
+      "correctAnswer": "White and Black",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen II track title: Father to ___.",
+      "answers": [
+        "Daughter",
+        "Mother",
+        "Son",
+        "Brother"
+      ],
+      "correctAnswer": "Son",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen II track has the subtitle As It Began?",
+      "answers": [
+        "Ogre Battle",
+        "Nevermore",
+        "Procession",
+        "White Queen"
+      ],
+      "correctAnswer": "White Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote The Loser in the End on Queen II?",
+      "answers": [
+        "Roger Taylor",
+        "Brian May",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote most of the songs on the White side of Queen II?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote all the tracks on the Black side of the original Queen II album?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On which Queen studio album did Ogre Battle first appear?",
+      "answers": [
+        "Queen",
+        "Sheer Heart Attack",
+        "A Day at the Races",
+        "Queen II"
+      ],
+      "correctAnswer": "Queen II",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen II track title: The Fairy Feller's ___.",
+      "answers": [
+        "Master-Stroke",
+        "Dream",
+        "Secret",
+        "Garden"
+      ],
+      "correctAnswer": "Master-Stroke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen II track title: The March of the Black ___.",
+      "answers": [
+        "Knight",
+        "Queen",
+        "King",
+        "Rose"
+      ],
+      "correctAnswer": "Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which non-album song was the original UK B-side of Seven Seas of Rhye?",
+      "answers": [
+        "Mad the Swine",
+        "A Human Body",
+        "See What a Fool I've Been",
+        "Soul Brother"
+      ],
+      "correctAnswer": "See What a Fool I've Been",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which single gave Queen their first UK Top 10 hit?",
+      "answers": [
+        "Keep Yourself Alive",
+        "Killer Queen",
+        "Now I'm Here",
+        "Seven Seas of Rhye"
+      ],
+      "correctAnswer": "Seven Seas of Rhye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Seven Seas of Rhye reach on the UK singles chart in 1974?",
+      "answers": [
+        "10",
+        "2",
+        "5",
+        "17"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Killer Queen in 1974?",
+      "answers": [
+        "1",
+        "2",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which David Essex single kept Killer Queen off the UK number one spot in November 1974?",
+      "answers": [
+        "Hold Me Close",
+        "Rock On",
+        "Gonna Make You a Star",
+        "Lamplight"
+      ],
+      "correctAnswer": "Gonna Make You a Star",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19741110/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Now I'm Here in 1975?",
+      "answers": [
+        "3",
+        "8",
+        "19",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens Queen's Sheer Heart Attack album?",
+      "answers": [
+        "Brighton Rock",
+        "Killer Queen",
+        "Tenement Funster",
+        "Now I'm Here"
+      ],
+      "correctAnswer": "Brighton Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song has the subtitle Stormtrooper in Stilettos?",
+      "answers": [
+        "Dear Friends",
+        "She Makes Me",
+        "Brighton Rock",
+        "Misfire"
+      ],
+      "correctAnswer": "She Makes Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song closes the original Sheer Heart Attack album?",
+      "answers": [
+        "Stone Cold Crazy",
+        "Now I'm Here",
+        "In the Lap of the Gods... Revisited",
+        "Dear Friends"
+      ],
+      "correctAnswer": "In the Lap of the Gods... Revisited",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: Bring Back That Leroy ___.",
+      "answers": [
+        "Black",
+        "Green",
+        "White",
+        "Brown"
+      ],
+      "correctAnswer": "Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "checks": {
+    "exactOriginalIndexQuestions": 14100,
+    "exactMatchesRemoved": 0,
+    "remaining": "Complete debut, Queen II and Sheer Heart Attack depth, then A Night at the Opera onward; awards, pictures and copyright-permitted lyrics, full bank and ID checks."
+  }
+}
