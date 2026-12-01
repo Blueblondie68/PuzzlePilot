@@ -8091,14 +8091,14 @@ module.exports = [
     },
     {
         "id": "film_5462",
-        "question": "In Mission: Impossible – Ghost Protocol, what does Brandt discover about Julia when Ethan explains the Croatia operation?",
+        "question": "Which Vancouver location doubles for the Seattle pier where the team reunites at the end of Mission: Impossible – Ghost Protocol?",
         "answers": [
-            "She is living under arrest in Russia",
-            "She was the CIA officer who recruited Ethan",
-            "She worked as Moreau's handler",
-            "Her death was staged to protect her"
+            "Granville Island Public Market",
+            "Lonsdale Quay Market",
+            "Canada Place",
+            "Ambleside Park"
         ],
-        "correctAnswer": "Her death was staged to protect her",
+        "correctAnswer": "Granville Island Public Market",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Mission: Impossible – Ghost Protocol",
@@ -8108,9 +8108,13 @@ module.exports = [
             "Film: Mission: Impossible – Ghost Protocol",
             "2011",
             "Action",
-            "Storyline",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
+            "Character: Trevor Hanaway",
+            "Actor: Josh Holloway",
+            "Character: Sabine Moreau",
+            "Actor: Léa Seydoux",
+            "Production",
+            "Source: https://www.moviemaps.org/movies/7e"
         ]
     },
     {
@@ -8895,6 +8899,88 @@ module.exports = [
             "Actor: Angela Bassett",
             "Production",
             "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+        ]
+    },
+    {
+        "id": "film_5848",
+        "question": "Who plays Brownway in Mission: Impossible III?",
+        "answers": [
+            "Billy Crudup",
+            "Simon Pegg",
+            "Jonathan Rhys Meyers",
+            "Eddie Marsan"
+        ],
+        "correctAnswer": "Eddie Marsan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible III",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible III",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Julia Meade",
+            "Actor: Michelle Monaghan",
+            "Cast",
+            "Source: https://www.the-numbers.com/movie/Mission-Impossible-III"
+        ]
+    },
+    {
+        "id": "film_5849",
+        "question": "Who was the production designer for Mission: Impossible – Rogue Nation?",
+        "answers": [
+            "Scott Chambliss",
+            "James Bissell",
+            "Gary Freeman",
+            "Nathan Crowley"
+        ],
+        "correctAnswer": "James Bissell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Vehicles",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
+        ]
+    },
+    {
+        "id": "film_5850",
+        "question": "Who edited Mission: Impossible – Rogue Nation, the first of Christopher McQuarrie’s films in the series?",
+        "answers": [
+            "Paul Hirsch",
+            "Mary Jo Markey",
+            "Eddie Hamilton",
+            "Christian Wagner"
+        ],
+        "correctAnswer": "Eddie Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Vehicles",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
         ]
     }
 ];
