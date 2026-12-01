@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — factual/source revision, 2025 album and award gaps addressed; further catalogue, full bank checks, pictures and eligible lyrics outstanding",
+  "status": "STAGING — 92 written questions; source-supported catalogue, UK charts and Eurovision additions; full bank and outstanding factual verification pending; no live connection",
   "originalPacks": [
     138
   ],
@@ -594,7 +594,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
       ],
       "dailyEligible": true
     },
@@ -1673,6 +1673,281 @@
         "Artist: alyona alyona",
         "Film",
         "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "At what position did Teresa & Maria peak on the UK Official Singles Downloads Chart in 2024?",
+      "answers": [
+        "68",
+        "49",
+        "100",
+        "14"
+      ],
+      "correctAnswer": "49",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many points did alyona alyona and Jerry Heil score in the Eurovision 2024 grand final?",
+      "answers": [
+        "453",
+        "173",
+        "445",
+        "591"
+      ],
+      "correctAnswer": "453",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.ebu.ch/news/2024/05/country-ebu-member-member-has-won-the-68th-eurovision-song-contest-with-the-song--performed-by-artist"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many points did Ukraine receive in the first semi-final of Eurovision 2024?",
+      "answers": [
+        "453",
+        "116",
+        "337",
+        "173"
+      ],
+      "correctAnswer": "173",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Lithuanian Eurovision singer joined alyona alyona and Jerry Heil on Dai Boh?",
+      "answers": [
+        "Ieva Zasimauskaitė",
+        "Vilija Matačiūnaitė",
+        "Monika Liu",
+        "Monika Linkytė"
+      ],
+      "correctAnswer": "Monika Liu",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who joined alyona alyona and Jerry Heil on Viter viie?",
+      "answers": [
+        "Krechet",
+        "Gedz",
+        "Ginger Mane",
+        "Trill Pem"
+      ],
+      "correctAnswer": "Gedz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist joined alyona alyona and Jerry Heil on Zozulia?",
+      "answers": [
+        "Ginger Mane",
+        "Gedz",
+        "Trill Pem",
+        "Dax"
+      ],
+      "correctAnswer": "Ginger Mane",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who collaborated with alyona alyona on Dolja?",
+      "answers": [
+        "Santorin",
+        "Olexesh",
+        "Vyshebaba",
+        "Krechet"
+      ],
+      "correctAnswer": "Krechet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist recorded Palaj with alyona alyona?",
+      "answers": [
+        "Kler",
+        "Gedz",
+        "Santorin",
+        "Krechet"
+      ],
+      "correctAnswer": "Santorin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who recorded Moye pokolinnya with alyona alyona?",
+      "answers": [
+        "Dax",
+        "Vyshebaba",
+        "Krechet",
+        "Gedz"
+      ],
+      "correctAnswer": "Vyshebaba",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which act featured alyona alyona on Rozdam spovna?",
+      "answers": [
+        "ProBass and Hardi",
+        "Tvorchi",
+        "ONUKA",
+        "Go_A"
+      ],
+      "correctAnswer": "ProBass and Hardi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who directed alyona alyona's Mamyn sup video?",
+      "answers": [
+        "Delta Arthur",
+        "Nathan Daisy",
+        "Sasha Prylutskyi",
+        "Yan Bolotov"
+      ],
+      "correctAnswer": "Yan Bolotov",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which early alyona alyona track was nominated for Best Hip-Hop Hit at YUNA in 2018?",
+      "answers": [
+        "Gory",
+        "Shalom",
+        "Rybky",
+        "Voda"
+      ],
+      "correctAnswer": "Rybky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which of these alyona alyona singles was released in 2019?",
+      "answers": [
+        "Kupala",
+        "Bulinh (Булінг)",
+        "Dancer",
+        "Shalom"
+      ],
+      "correctAnswer": "Bulinh (Булінг)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
       ],
       "dailyEligible": true
     }
