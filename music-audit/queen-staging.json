@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 71 written questions; expanded 1970–74, including 2026 Queen II reissue. Original index exact wording checked; remaining semantic/full-bank checks and individual verification required.",
+  "status": "STAGING — 113 written questions; initial coverage through A Day at the Races. Full bank semantic/ID checks and individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -1505,11 +1505,893 @@
         "Source: https://www.queenonline.com/live/1974"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's Great King Rat?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Modern Times Rock 'n' Roll for Queen's debut album?",
+      "answers": [
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead on Modern Times Rock 'n' Roll?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen debut album track appears in a 1975 retake on the 2011 bonus EP?",
+      "answers": [
+        "Liar",
+        "Jesus",
+        "Keep Yourself Alive",
+        "Doing All Right"
+      ],
+      "correctAnswer": "Keep Yourself Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Tenement Funster?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Dear Friends on Sheer Heart Attack?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Sheer Heart Attack track comes between Tenement Funster and Lily of the Valley?",
+      "answers": [
+        "Misfire",
+        "Flick of the Wrist",
+        "Stone Cold Crazy",
+        "Dear Friends"
+      ],
+      "correctAnswer": "Flick of the Wrist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://musicbrainz.org/release/8b75d351-e511-42af-b0f4-ee10b2663469"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Sheer Heart Attack song was credited to all four Queen members?",
+      "answers": [
+        "Killer Queen",
+        "Brighton Rock",
+        "Stone Cold Crazy",
+        "Misfire"
+      ],
+      "correctAnswer": "Stone Cold Crazy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: Lily of the ___.",
+      "answers": [
+        "Lake",
+        "Fields",
+        "Garden",
+        "Valley"
+      ],
+      "correctAnswer": "Valley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was the band's first to reach number one in the UK?",
+      "answers": [
+        "A Night at the Opera",
+        "Queen II",
+        "Sheer Heart Attack",
+        "A Day at the Races"
+      ],
+      "correctAnswer": "A Night at the Opera",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://store-au.queenonline.com/collections/a-night-at-the-opera"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens A Night at the Opera?",
+      "answers": [
+        "Bohemian Rhapsody",
+        "Death on Two Legs",
+        "Sweet Lady",
+        "'39"
+      ],
+      "correctAnswer": "Death on Two Legs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which instrumental arrangement closes A Night at the Opera?",
+      "answers": [
+        "The British Grenadiers",
+        "Rule, Britannia!",
+        "God Save the Queen",
+        "Jerusalem"
+      ],
+      "correctAnswer": "God Save the Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote You're My Best Friend for Queen?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote the science fiction-themed song '39?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Freddie Mercury",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote I'm in Love with My Car?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK B-side of Bohemian Rhapsody?",
+      "answers": [
+        "'39",
+        "Sweet Lady",
+        "I'm in Love with My Car",
+        "Good Company"
+      ],
+      "correctAnswer": "I'm in Love with My Car",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK B-side of You're My Best Friend?",
+      "answers": [
+        "Love of My Life",
+        "Seaside Rendezvous",
+        "Good Company",
+        "'39"
+      ],
+      "correctAnswer": "'39",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which electric piano did John Deacon play on You're My Best Friend?",
+      "answers": [
+        "Wurlitzer",
+        "Mellotron",
+        "Yamaha CP-70",
+        "Hammond B3"
+      ],
+      "correctAnswer": "Wurlitzer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead vocals on Good Company?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track on A Night at the Opera lasts more than eight minutes?",
+      "answers": [
+        "Bohemian Rhapsody",
+        "Sweet Lady",
+        "The Prophet's Song",
+        "Death on Two Legs"
+      ],
+      "correctAnswer": "The Prophet's Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: Lazing on a Sunday ___.",
+      "answers": [
+        "Morning",
+        "Evening",
+        "Night",
+        "Afternoon"
+      ],
+      "correctAnswer": "Afternoon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: Seaside ___.",
+      "answers": [
+        "Rendezvous",
+        "Holiday",
+        "Serenade",
+        "Romance"
+      ],
+      "correctAnswer": "Rendezvous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed the original promotional video for Bohemian Rhapsody?",
+      "answers": [
+        "David Mallet",
+        "Bruce Gowers",
+        "Russell Mulcahy",
+        "Tim Pope"
+      ],
+      "correctAnswer": "Bruce Gowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How much did the original Bohemian Rhapsody promotional video cost to make, according to Queen's official website?",
+      "answers": [
+        "£15,000",
+        "£25,000",
+        "£4,500",
+        "£100,000"
+      ],
+      "correctAnswer": "£4,500",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many consecutive weeks did Bohemian Rhapsody spend at UK number one on its original release?",
+      "answers": [
+        "5",
+        "7",
+        "14",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did the official Bohemian Rhapsody video reach one billion YouTube views?",
+      "answers": [
+        "2019",
+        "2015",
+        "2021",
+        "2024"
+      ],
+      "correctAnswer": "2019",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which radio DJ famously played Bohemian Rhapsody repeatedly before its official release?",
+      "answers": [
+        "John Peel",
+        "Kenny Everett",
+        "Tony Blackburn",
+        "Mike Read"
+      ],
+      "correctAnswer": "Kenny Everett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://queenonline.com/features/bohemian-rhapsody-at-40-a-little-silhouetto-of-bohemian-rhapsody-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which London venue did Queen perform their televised Christmas Eve concert in 1975?",
+      "answers": [
+        "Rainbow Theatre",
+        "Royal Albert Hall",
+        "Hammersmith Odeon",
+        "Wembley Arena"
+      ],
+      "correctAnswer": "Hammersmith Odeon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Under what title was Queen's 1975 Christmas Eve concert officially released in 2015?",
+      "answers": [
+        "Live at the Rainbow '74",
+        "Live Killers",
+        "On Fire: Live at the Bowl",
+        "A Night at the Odeon"
+      ],
+      "correctAnswer": "A Night at the Odeon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which was the first Queen studio album produced by the band without an outside producer?",
+      "answers": [
+        "A Day at the Races",
+        "A Night at the Opera",
+        "News of the World",
+        "Queen II"
+      ],
+      "correctAnswer": "A Day at the Races",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who engineered Queen's A Day at the Races?",
+      "answers": [
+        "Roy Thomas Baker",
+        "Mike Stone",
+        "Alan Parsons",
+        "Geoff Emerick"
+      ],
+      "correctAnswer": "Mike Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's A Day at the Races originally released?",
+      "answers": [
+        "1974",
+        "1978",
+        "1976",
+        "1980"
+      ],
+      "correctAnswer": "1976",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/a-day-at-the-races48-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track opens A Day at the Races?",
+      "answers": [
+        "Somebody to Love",
+        "Long Away",
+        "White Man",
+        "Tie Your Mother Down"
+      ],
+      "correctAnswer": "Tie Your Mother Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's You and I?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "Brian May"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's Drowse?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sings lead on Long Away?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "Brian May",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song from A Day at the Races was released as a single in Japan and partly sung in Japanese?",
+      "answers": [
+        "Long Away",
+        "Millionaire Waltz",
+        "White Man",
+        "Teo Torriatte (Let Us Cling Together)"
+      ],
+      "correctAnswer": "Teo Torriatte (Let Us Cling Together)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's tribute to their Japanese fans, Teo Torriatte?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-in-japan-part-1-queenmania-episode-14"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: The Millionaire ___.",
+      "answers": [
+        "Tango",
+        "Waltz",
+        "Foxtrot",
+        "Polka"
+      ],
+      "correctAnswer": "Waltz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: Good Old-Fashioned Lover ___.",
+      "answers": [
+        "Girl",
+        "Man",
+        "Boy",
+        "Heart"
+      ],
+      "correctAnswer": "Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the lead track on Queen's First EP, released in 1977?",
+      "answers": [
+        "Tenement Funster",
+        "Death on Two Legs",
+        "White Queen",
+        "Good Old-Fashioned Lover Boy"
+      ],
+      "correctAnswer": "Good Old-Fashioned Lover Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Showaddywaddy single was at number one when Queen's Somebody to Love reached number two in December 1976?",
+      "answers": [
+        "Under the Moon of Love",
+        "Three Steps to Heaven",
+        "When",
+        "Hey Rock and Roll"
+      ],
+      "correctAnswer": "Under the Moon of Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Finish outstanding early-era credits, track coverage and awards; then A Night at the Opera onward. Pictures and permitted lyrics pending."
+    "remaining": "Continue 1975–76 album detail, awards and tours, then News of the World onward; full-bank checks, pictures, permitted lyrics."
   }
 }
