@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 562 written questions; full 81,965-question ZIP exact-wording screen passed; cross-staging and post-ZIP checks, semantic review, factual verification and pictures remain outstanding.",
+  "status": "STAGING — 562 written questions; ZIP, newer master packs and other artist staging exact-wording screen passed; semantic review, factual verification, ID assignment and pictures remain outstanding.",
   "originalPacks": [
     1,
     4,
@@ -11901,12 +11901,7 @@
         "quiz_pack831.js",
         "quiz_pack832.js",
         "quiz_pack833.js",
-        "quiz_pack835.js"
-      ],
-      "questions": 1446,
-      "matches": [],
-      "errors": [],
-      "remaining": [
+        "quiz_pack835.js",
         "quiz_pack837.js",
         "quiz_pack839.js",
         "quiz_pack841.js",
@@ -11916,7 +11911,11 @@
         "quiz_pack849.js",
         "quiz_pack851.js",
         "quiz_pack853.js"
-      ]
+      ],
+      "questions": 2209,
+      "matches": [],
+      "errors": [],
+      "remaining": []
     }
   }
 }
