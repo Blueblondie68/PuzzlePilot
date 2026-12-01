@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 92 written questions; source-supported catalogue, UK charts and Eurovision additions; full bank and outstanding factual verification pending; no live connection",
+  "status": "STAGING — 99 written questions; normalised wording checked against seven artist-index files; targeted source verification completed this pass; comprehensive factual and live/held-bank checks still outstanding; no IDs or live connection",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -486,7 +486,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://www.youtube.com/watch?v=aT647PVXax0"
+        "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892"
       ],
       "dailyEligible": true
     },
@@ -507,7 +507,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://www.musicclubukraine.online/koly-lyudy-znimayut-masky-khayat-ta-alyona-alyona-z-novym-fitom-lyut/"
+        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
       ],
       "dailyEligible": true
     },
@@ -572,7 +572,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
       ],
       "dailyEligible": true
     },
@@ -1164,7 +1164,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://life.nv.ua/ukr/art/alyona-alyona-vipustila-trek-z-metal-gurtom-space-of-variations-sluhati-50174446.html"
       ],
       "dailyEligible": true
     },
@@ -1227,14 +1227,14 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://life.nv.ua/art/alyona-alyona-vipustila-fit-s-populyarnym-nemeckim-reperom-video-smotret-50144411.html"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which singer featured alyona alyona on the 2023 single Nashe zlo (Наше злото)?",
+      "question": "Which singer featured alyona alyona on the 2023 single Nashe zloto (Наше злото)?",
       "answers": [
         "TARABAROVA",
         "SKYLERR",
@@ -1248,7 +1248,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://www.universalmusic.it/popular-music/album/nashe-zloto_36474058093/"
       ],
       "dailyEligible": true
     },
@@ -1482,7 +1482,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://music.apple.com/us/album/%D0%BD%D0%B0%D0%B9%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D1%96%D1%88%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8/1857987100"
+        "Source: https://music.amazon.in/albums/B0G4SBQP7S"
       ],
       "dailyEligible": true
     },
@@ -1651,7 +1651,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/artist/alyona-alyona/1375484682"
+        "Source: https://ukr.radio/news.html?newsID=112139"
       ],
       "dailyEligible": true
     },
@@ -1715,7 +1715,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://www.ebu.ch/news/2024/05/country-ebu-member-member-has-won-the-68th-eurovision-song-contest-with-the-song--performed-by-artist"
+        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
       ],
       "dailyEligible": true
     },
@@ -1948,6 +1948,153 @@
         "Artist: alyona alyona",
         "Singles",
         "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer joined alyona alyona for the May 2026 single Vesnianka (Веснянка)?",
+      "answers": [
+        "Ivanka Chervinska",
+        "TARABAROVA",
+        "Jerry Heil",
+        "Jamala"
+      ],
+      "correctAnswer": "Ivanka Chervinska",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://ukr.radio/news.html?newsID=112139"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Ukrainian singer recorded Там, де живе любов with alyona alyona?",
+      "answers": [
+        "Artem Pivovarov",
+        "KHAYAT",
+        "MELOVIN",
+        "Maksym Borodin"
+      ],
+      "correctAnswer": "Maksym Borodin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist featured alyona alyona on the 2025 song Hurt People?",
+      "answers": [
+        "Dax",
+        "Gedz",
+        "Yetundey",
+        "Krechet"
+      ],
+      "correctAnswer": "Yetundey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist recorded the 2026 song Divchyna z sela featuring alyona alyona and Drita?",
+      "answers": [
+        "TARABAROVA",
+        "Tarasya",
+        "KOLA",
+        "FIÏNKA"
+      ],
+      "correctAnswer": "Tarasya",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist featured alyona alyona on the 2024 single Zahadaju?",
+      "answers": [
+        "Vlada K",
+        "KLER",
+        "SKYLERR",
+        "Ela"
+      ],
+      "correctAnswer": "Vlada K",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which rapper joined alyona alyona for the 2019 single Mrija?",
+      "answers": [
+        "Olexesh",
+        "Dax",
+        "Krechet",
+        "Brosko"
+      ],
+      "correctAnswer": "Brosko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer performed Ljuli, ljuli with alyona alyona?",
+      "answers": [
+        "Maksym Borodin",
+        "MELOVIN",
+        "Artem Pivovarov",
+        "KHAYAT"
+      ],
+      "correctAnswer": "Artem Pivovarov",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     }
