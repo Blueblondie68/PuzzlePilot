@@ -7669,7 +7669,8 @@
         "Queen",
         "Artist: Queen",
         "Film",
-        "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/"
+        "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/",
+        "Source: https://www.bafta.org/awards/film/?award-year=2019"
       ],
       "dailyEligible": true,
       "id": "music_19312"
@@ -8002,7 +8003,8 @@
         "Artist: Queen",
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
-        "Source: https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29"
+        "Source: https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
       ],
       "dailyEligible": true,
       "id": "music_19327"
@@ -8025,7 +8027,8 @@
         "Artist: Queen",
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
-        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
       ],
       "dailyEligible": true,
       "id": "music_19328"
@@ -8048,7 +8051,8 @@
         "Artist: Queen",
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
-        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
       ],
       "dailyEligible": true,
       "id": "music_19329"
@@ -8403,7 +8407,8 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset"
+        "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now"
       ],
       "dailyEligible": true,
       "id": "music_19345"
@@ -15032,6 +15037,65 @@
         }
       ],
       "notes": "Official theatre and artist press releases, indexed UK single discography and concert discography support these 20 answers. No question or answer changes."
+    },
+    "closingPrimarySourcePass": {
+      "verified": [
+        {
+          "id": "music_19025",
+          "question": "How many CDs are included in the 2026 Queen II Collector's Edition box set?",
+          "answer": "5",
+          "source": "https://www.queenonline.com/news/queen-ii-out-now"
+        },
+        {
+          "id": "music_19345",
+          "question": "How many vinyl LPs accompany the five CDs in the 2026 Queen II Collector's Edition?",
+          "answer": "2",
+          "source": "https://www.queenonline.com/news/queen-ii-out-now"
+        },
+        {
+          "id": "music_19368",
+          "question": "On what date was the expanded Queen II Collector's Edition released in 2026?",
+          "answer": "27 March",
+          "source": "https://www.hollywoodrecords.com/press/queen/"
+        },
+        {
+          "id": "music_19327",
+          "question": "Which Queen song was the original UK B-side of I'm Going Slightly Mad?",
+          "answer": "The Hitman",
+          "source": "https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
+        },
+        {
+          "id": "music_19328",
+          "question": "Which song was the original UK B-side of Headlong?",
+          "answer": "All God's People",
+          "source": "https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
+        },
+        {
+          "id": "music_19329",
+          "question": "Which 1973 Queen recording was reissued as the UK B-side of The Show Must Go On in 1991?",
+          "answer": "Keep Yourself Alive",
+          "source": "https://www.queenwiki.queenarchives.com/index.php?title=UK_7%22_Singles"
+        },
+        {
+          "id": "music_19311",
+          "question": "How many BAFTA nominations were originally announced for Bohemian Rhapsody in January 2019?",
+          "answer": "7",
+          "source": "https://www.bafta.org/media-centre/press-releases/nominations-announced-ee-british-academy-film-awards/"
+        },
+        {
+          "id": "music_19312",
+          "question": "Besides Leading Actor, in which category did Bohemian Rhapsody win a 2019 BAFTA?",
+          "answer": "Sound",
+          "source": "https://www.bafta.org/awards/film/?award-year=2019"
+        },
+        {
+          "id": "music_19313",
+          "question": "Which Best Motion Picture category did Bohemian Rhapsody win at the 2019 Golden Globes?",
+          "answer": "Drama",
+          "source": "https://goldenglobes.com/film/bohemian-rhapsody/"
+        }
+      ],
+      "notes": "Direct indexed official label and artist releases corroborate the 2026 edition; original UK 7-inch discography corroborates the three 1991 B-sides; BAFTA original nomination announcement, award results and Golden Globes film result corroborate film award facts. No wording or ID changes."
     }
   },
   "picturePreparation": {
