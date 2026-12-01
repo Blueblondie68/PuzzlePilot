@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 526 written questions; additional award nominations and chart records; contemporary corroboration for 1975 and 1976 Ivors. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 538 written questions; added instrumentation, songwriting, singles and film links. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -11064,6 +11064,258 @@
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member played ukulele-banjo on Bring Back That Leroy Brown?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member played double bass on Bring Back That Leroy Brown?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who arranged the horn section on Queen's Staying Power?",
+      "answers": [
+        "Arif Mardin",
+        "Quincy Jones",
+        "George Martin",
+        "Gus Dudgeon"
+      ],
+      "correctAnswer": "Arif Mardin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://musicbrainz.org/release/638a9b4c-d756-4cc1-8243-db9164e34cc3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which instrument did John Deacon play instead of bass guitar on the studio recording of Staying Power?",
+      "answers": [
+        "Saxophone",
+        "Rhythm guitar",
+        "Drums",
+        "Piano"
+      ],
+      "correctAnswer": "Rhythm guitar",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://mail.queenpedia.com/index.php?title=Staying_Power"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen members wrote Machines (or Back to Humans)?",
+      "answers": [
+        "Freddie Mercury and John Deacon",
+        "Brian May and Freddie Mercury",
+        "Brian May and Roger Taylor",
+        "John Deacon and Roger Taylor"
+      ],
+      "correctAnswer": "Brian May and Roger Taylor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1984 Queen song was reworked to open the 2023 Rhapsody Tour shows?",
+      "answers": [
+        "Hammer to Fall",
+        "It's a Hard Life",
+        "Man on the Prowl",
+        "Machines (or Back to Humans)"
+      ],
+      "correctAnswer": "Machines (or Back to Humans)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "For which film was Keep Passing the Open Windows originally written?",
+      "answers": [
+        "The Hotel New Hampshire",
+        "The World According to Garp",
+        "Highlander",
+        "The Big Chill"
+      ],
+      "correctAnswer": "The Hotel New Hampshire",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.queenpedia.com/index.php?title=Keep_Passing_The_Open_Windows"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who played the piano finale on Queen's Man on the Prowl?",
+      "answers": [
+        "Spike Edney",
+        "Fred Mandel",
+        "David Richards",
+        "Mack"
+      ],
+      "correctAnswer": "Fred Mandel",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's It's a Hard Life?",
+      "answers": [
+        "3",
+        "11",
+        "6",
+        "18"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/queen-its-a-hard-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two tracks appeared on the reverse of the UK seven-inch picture disc of Let Me Live?",
+      "answers": [
+        "Mother Love and A Winter's Tale",
+        "We Will Rock You and We Are the Champions",
+        "You and I and Long Away",
+        "Fat Bottomed Girls and Bicycle Race"
+      ],
+      "correctAnswer": "Fat Bottomed Girls and Bicycle Race",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's 1996 You Don't Fool Me remix single?",
+      "answers": [
+        "17",
+        "5",
+        "9",
+        "24"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's 1996 version of Too Much Love Will Kill You?",
+      "answers": [
+        "4",
+        "15",
+        "8",
+        "23"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.albumlinernotes.com/Queen_Greatest_Vol_3.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -11071,10 +11323,11 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 7,
-      "revised": 3,
+      "added": 12,
       "exactOriginalIndexQuestions": 14100,
-      "remaining": "Cross-staging and full-bank checks outstanding; remaining catalogue and targeted verification pending."
+      "internalExactDuplicates": 0,
+      "answerFormatErrors": 0,
+      "remaining": "Cross-staging, full-bank, semantic and picture checks outstanding."
     }
   }
 }
