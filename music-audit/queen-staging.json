@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 575 questions; post-ZIP comparison passed; cross-staging follow-up 15 files, 1834 questions, 0 matches, 19 files outstanding. ZIP follow-up, semantic review, factual verification, IDs and pictures outstanding.",
+  "status": "STAGING — 575 questions; post-ZIP comparison passed; cross-staging follow-up 30 files, 3559 questions, 0 matches, 4 files outstanding. ZIP follow-up, semantic review, factual verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12250,12 +12250,7 @@
         "althea-donna-staging.json",
         "alto-reed-staging.json",
         "alvin-lee-staging.json",
-        "alvvays-staging.json"
-      ],
-      "counts": 1834,
-      "errors": [],
-      "matches": [],
-      "remaining": [
+        "alvvays-staging.json",
         "aly-and-aj-staging.json",
         "alyona-alyona-staging.json",
         "annie-lennox-staging.json",
@@ -12270,7 +12265,12 @@
         "dave-stewart-staging.json",
         "eurythmics-staging.json",
         "liberty-x-staging.json",
-        "marcella-detroit-staging.json",
+        "marcella-detroit-staging.json"
+      ],
+      "counts": 3559,
+      "errors": [],
+      "matches": [],
+      "remaining": [
         "shakespears-sister-staging.json",
         "siobhan-fahey-staging.json",
         "tourists-staging.json",
