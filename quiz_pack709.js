@@ -8308,5 +8308,80 @@ module.exports = [
             "Spy Films",
             "Source: https://www.bafta.org/awards/film/british-art-direction-colour/"
         ]
+    },
+    {
+        "id": "film_5797",
+        "question": "Who leaves Bond trapped aboard a plane in mid-air in You Only Live Twice?",
+        "answers": [
+            "Helga Brandt",
+            "Aki",
+            "Kissy Suzuki",
+            "Mr Osato"
+        ],
+        "correctAnswer": "Helga Brandt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/bond-is-abandoned-mid-air/"
+        ]
+    },
+    {
+        "id": "film_5798",
+        "question": "As well as playing Baron Samedi in Live and Let Die, what did Geoffrey Holder choreograph?",
+        "answers": [
+            "The fights on the train",
+            "The dances in the ritual scenes",
+            "The movements in the title sequence",
+            "The confrontations in the New Orleans streets"
+        ],
+        "correctAnswer": "The dances in the ritual scenes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/page/12/?cat=missions&id=tnd"
+        ]
+    },
+    {
+        "id": "film_5799",
+        "question": "In which category was Burt Bacharach’s score for the 1967 Casino Royale nominated at the 1968 Grammys?",
+        "answers": [
+            "Best Instrumental Performance",
+            "Best Contemporary Album",
+            "Best Original Score Written for a Motion Picture or a Television Show",
+            "Best Pop Instrumental Arrangement"
+        ],
+        "correctAnswer": "Best Original Score Written for a Motion Picture or a Television Show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Non-Eon James Bond film",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.grammy.com/albums/casino-royale-album/"
+        ]
     }
 ];

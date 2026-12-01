@@ -8658,27 +8658,27 @@ module.exports = [
     },
     {
         "id": "film_5434",
-        "question": "In A View to a Kill, what does May Day do with the explosive she removes from Zorin's mine?",
+        "question": "Which fashion designer collaborated with Grace Jones on May Day’s red riding outfit in A View to a Kill?",
         "answers": [
-            "Rides it out on a handcar and dies when it detonates",
-            "Loads it onto a helicopter and sends it out to sea",
-            "Throws it down a mine shaft and jumps clear",
-            "Leaves it beside the pumping station and escapes"
+            "Azzedine Alaïa",
+            "Jean Paul Gaultier",
+            "Thierry Mugler",
+            "Yves Saint Laurent"
         ],
-        "correctAnswer": "Rides it out on a handcar and dies when it detonates",
+        "correctAnswer": "Azzedine Alaïa",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "A View to a Kill",
         "category": "Film",
         "tags": [
             "James Bond franchise",
+            "Eon Productions James Bond series",
             "Film: A View to a Kill",
             "1985",
             "Action",
-            "Storyline",
-            "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/A_View_to_a_Kill_(film)"
+            "Production",
+            "Source: https://www.007.com/focus-week-may-day/"
         ]
     },
     {
@@ -9756,6 +9756,331 @@ module.exports = [
             "Eon Productions James Bond series",
             "Spy Films",
             "Source: https://www.007.com/focus-of-the-week-lucia-sciarra/"
+        ]
+    },
+    {
+        "id": "film_5800",
+        "question": "How does Gobinda dispose of the dice Bond uses to beat Kamal Khan at backgammon in Octopussy?",
+        "answers": [
+            "He throws them into a fire",
+            "He stamps on them",
+            "He drops them into a glass",
+            "He crushes them in his hand"
+        ],
+        "correctAnswer": "He crushes them in his hand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Octopussy",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Octopussy",
+            "1983",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/focus-of-the-week-gobinda/"
+        ]
+    },
+    {
+        "id": "film_5801",
+        "question": "Which film beat the 2006 Casino Royale to the BAFTA for Outstanding British Film?",
+        "answers": [
+            "The Queen",
+            "The Last King of Scotland",
+            "United 93",
+            "Notes on a Scandal"
+        ],
+        "correctAnswer": "The Last King of Scotland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5802",
+        "question": "Who received a BAFTA Cinematography nomination for the 2006 Casino Royale?",
+        "answers": [
+            "Roger Deakins",
+            "Robert Elswit",
+            "Phil Meheux",
+            "Roberto Schaefer"
+        ],
+        "correctAnswer": "Phil Meheux",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5803",
+        "question": "Who earned a BAFTA Editing nomination for the 2006 Casino Royale?",
+        "answers": [
+            "Lee Smith",
+            "Matt Chesse",
+            "Elliot Graham",
+            "Stuart Baird"
+        ],
+        "correctAnswer": "Stuart Baird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5804",
+        "question": "Which score beat David Arnold’s music for the 2006 Casino Royale at the BAFTAs?",
+        "answers": [
+            "Babel",
+            "Dreamgirls",
+            "Happy Feet",
+            "The Queen"
+        ],
+        "correctAnswer": "Babel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (2006)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Casino Royale (2006)",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5805",
+        "question": "Which film won the BAFTA for Cinematography ahead of Skyfall?",
+        "answers": [
+            "Anna Karenina",
+            "Life of Pi",
+            "Django Unchained",
+            "Lincoln"
+        ],
+        "correctAnswer": "Life of Pi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2013"
+        ]
+    },
+    {
+        "id": "film_5806",
+        "question": "Who earned a BAFTA Editing nomination for Skyfall?",
+        "answers": [
+            "Lee Smith",
+            "Tom Cross",
+            "Stuart Baird",
+            "Matt Chesse"
+        ],
+        "correctAnswer": "Stuart Baird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2013"
+        ]
+    },
+    {
+        "id": "film_5807",
+        "question": "In which BAFTA category were Dennis Gassner and Anna Pinnock nominated together for Skyfall?",
+        "answers": [
+            "Costume Design",
+            "Make Up & Hair",
+            "Sound",
+            "Production Design"
+        ],
+        "correctAnswer": "Production Design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2013"
+        ]
+    },
+    {
+        "id": "film_5808",
+        "question": "Which Grammy category did the Skyfall title song win in 2014?",
+        "answers": [
+            "Best Song Written for Visual Media",
+            "Best Pop Solo Performance",
+            "Record of the Year",
+            "Best Pop Duo/Group Performance"
+        ],
+        "correctAnswer": "Best Song Written for Visual Media",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Skyfall",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Skyfall",
+            "2012",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.grammy.com/songs/skyfall/"
+        ]
+    },
+    {
+        "id": "film_5809",
+        "question": "Which Golden Globe category did Writing’s on the Wall win for Spectre?",
+        "answers": [
+            "Best Original Score – Motion Picture",
+            "Best Original Song – Motion Picture",
+            "Best Motion Picture – Drama",
+            "Best Motion Picture – Musical or Comedy"
+        ],
+        "correctAnswer": "Best Original Song – Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Spectre",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Spectre",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/spectre/"
+        ]
+    },
+    {
+        "id": "film_5810",
+        "question": "Which film beat No Time to Die to the 2022 BAFTA for Outstanding British Film?",
+        "answers": [
+            "Boiling Point",
+            "Cyrano",
+            "Belfast",
+            "Last Night in Soho"
+        ],
+        "correctAnswer": "Belfast",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2022"
+        ]
+    },
+    {
+        "id": "film_5811",
+        "question": "Which department earned Mark Bakowski, Chris Corbould, Joel Green and Charlie Noble a BAFTA nomination for No Time to Die?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Editing",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2022"
+        ]
+    },
+    {
+        "id": "film_5812",
+        "question": "Which award did the title song from No Time to Die win in 2021 before the film’s cinema release?",
+        "answers": [
+            "Grammy for Best Song Written for Visual Media",
+            "Oscar for Original Song",
+            "Golden Globe for Best Original Song",
+            "Critics Choice Award for Best Song"
+        ],
+        "correctAnswer": "Grammy for Best Song Written for Visual Media",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time to Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: No Time to Die",
+            "2021",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.grammy.com/songs/no-time-to-die-from-no-time-to-die/"
         ]
     }
 ];
