@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
-  "proposedPack": null,
-  "status": "STAGING — 114 written questions; five held items corroborated and restored; all seven index files checked. Remaining held item and newer additions' held/master/live-bank comparisons and ID allocation outstanding.",
+  "proposedPack": 853,
+  "status": "STAGING — 115 questions; provisional Pack 853; older ZIP and 59 newer master packs checked, no normalised wording matches. Remaining held-file, individual factual and final cross-branch ID checks before deployment.",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -422,7 +422,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1271,7 +1271,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1610,7 +1610,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -2414,9 +2414,7 @@
         "Source: https://www.1fm.cn.ua/news/alyona-alyona-kholodnyy-doshch-klip"
       ],
       "dailyEligible": true
-    }
-  ],
-  "pendingVerification": [
+    },
     {
       "category": "Music",
       "topic": "alyona alyona",
@@ -2436,10 +2434,10 @@
         "Career",
         "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
       ],
-      "dailyEligible": true,
-      "reason": "Label credit on exact release requires corroboration"
+      "dailyEligible": true
     }
   ],
+  "pendingVerification": [],
   "lastAudit": {
     "normalisedWording": {
       "musicIndexFiles": 7,
@@ -2453,10 +2451,28 @@
       "https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
     ],
     "limitations": [
-      "Full master/live-bank and cross-branch ID check not completed",
-      "No claim that every remaining catalogue detail has been independently verified",
-      "One question held for label corroboration",
-      "Pictures outstanding"
-    ]
+      "The final nine added/restored questions have not all been compared with every held branch file",
+      "Film branch not individually scanned for music IDs; file list indicates film packs only",
+      "Live-only database rows inaccessible",
+      "Full individual fact verification and pictures outstanding"
+    ],
+    "zip": {
+      "commit": "6bc508f68aafa1dc6f083b6df035e99d926af0c4",
+      "questions": 81965,
+      "packs": 804,
+      "normalisedFingerprintMatches": 0,
+      "artistRelatedRows": 1
+    },
+    "newerMasterPacks": {
+      "count": 59,
+      "normalisedWordingMatches": 0
+    },
+    "heldLabelResolved": "Apple Music release copyright ℗ 2026 ENKO",
+    "packNumberCheck": "853 absent in ZIP and compared branch file lists"
+  },
+  "proposedIds": {
+    "first": "music_18842",
+    "last": "music_18956",
+    "status": "Provisional only; confirm again before allocation"
   }
 }
