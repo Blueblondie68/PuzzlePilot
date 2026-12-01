@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 430 written questions; added verified official touring chronology, awards and charts. Full-bank semantic/ID checks and remaining individual verification pending.",
+  "status": "STAGING — 450 written questions; added verified later B-sides, chart records, collaborations and honours. Full-bank semantic/ID checks and remaining individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -9047,11 +9047,437 @@
         "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which non-album Queen song appeared on the 12-inch and CD editions of I'm Going Slightly Mad?",
+      "answers": [
+        "Soul Brother",
+        "Stealin'",
+        "Lost Opportunity",
+        "I Go Crazy"
+      ],
+      "correctAnswer": "Lost Opportunity",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote and sang the non-album track Lost Opportunity?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which previously unreleased early Queen recording appeared on the extended single editions of Headlong in 1991?",
+      "answers": [
+        "Mad the Swine",
+        "Hang On in There",
+        "A Human Body",
+        "Hijack My Heart"
+      ],
+      "correctAnswer": "Mad the Swine",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which live track appeared on the CD single of Queen's A Winter's Tale?",
+      "answers": [
+        "Brighton Rock",
+        "Rock in Rio Blues",
+        "Love of My Life",
+        "Stone Cold Crazy"
+      ],
+      "correctAnswer": "Rock in Rio Blues",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead vocals on Hijack My Heart?",
+      "answers": [
+        "John Deacon",
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which keyboard player performed synthesiser on Queen's instrumental track Forever?",
+      "answers": [
+        "Fred Mandel",
+        "Mack",
+        "David Richards",
+        "Spike Edney"
+      ],
+      "correctAnswer": "Spike Edney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's Breakthru in 1989?",
+      "answers": [
+        "7",
+        "3",
+        "12",
+        "21"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's The Show Must Go On on its original 1991 release?",
+      "answers": [
+        "5",
+        "16",
+        "9",
+        "24"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK singles chart peak of Queen's A Winter's Tale?",
+      "answers": [
+        "2",
+        "11",
+        "6",
+        "15"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which boy band collaborated with Queen on a UK number one version of We Will Rock You in 2000?",
+      "answers": [
+        "Blue",
+        "Westlife",
+        "Boyzone",
+        "Five"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which rapper was credited alongside Queen, Pras and Free on the 1998 version of Another One Bites the Dust?",
+      "answers": [
+        "Wyclef Jean",
+        "Will Smith",
+        "Coolio",
+        "LL Cool J"
+      ],
+      "correctAnswer": "Wyclef Jean",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which act collaborated with Queen on the 2003 UK chart single Flash?",
+      "answers": [
+        "The Chemical Brothers",
+        "Vanguard",
+        "Basement Jaxx",
+        "Faithless"
+      ],
+      "correctAnswer": "Vanguard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen and the Muppets' version of Bohemian Rhapsody enter the UK singles chart?",
+      "answers": [
+        "2005",
+        "2012",
+        "2009",
+        "2018"
+      ],
+      "correctAnswer": "2009",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which awards event did Paul Rodgers first join Brian May and Roger Taylor as Queen's vocalist in 2004?",
+      "answers": [
+        "BRIT Awards",
+        "MTV Video Music Awards",
+        "Grammy Awards",
+        "UK Music Hall of Fame"
+      ],
+      "correctAnswer": "UK Music Hall of Fame",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/brian_may"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Free hit did Paul Rodgers perform with Queen at the UK Music Hall of Fame ceremony in 2004?",
+      "answers": [
+        "All Right Now",
+        "Wishing Well",
+        "My Brother Jake",
+        "Little Bit of Love"
+      ],
+      "correctAnswer": "All Right Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-paul-rodgers-episode-45"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen + Paul Rodgers single reached number 33 on the UK singles chart in 2008?",
+      "answers": [
+        "Say It's Not True",
+        "C-lebrity",
+        "Call Me",
+        "Small"
+      ],
+      "correctAnswer": "C-lebrity",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen receive a star on the Hollywood Walk of Fame?",
+      "answers": [
+        "1997",
+        "2001",
+        "2002",
+        "2005"
+      ],
+      "correctAnswer": "2002",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://walkoffame.com/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK chart peak of Queen's Heaven for Everyone?",
+      "answers": [
+        "1",
+        "4",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song provided the basis for Queen's instrumental Forever?",
+      "answers": [
+        "Who Wants to Live Forever",
+        "One Vision",
+        "Friends Will Be Friends",
+        "A Kind of Magic"
+      ],
+      "correctAnswer": "Who Wants to Live Forever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song provided the basis for the instrumental A Dozen Red Roses for My Darling?",
+      "answers": [
+        "One Vision",
+        "Don't Lose Your Head",
+        "Gimme the Prize",
+        "Pain Is So Close to Pleasure"
+      ],
+      "correctAnswer": "Don't Lose Your Head",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits."
+    "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
+    "latestBatch": {
+      "added": 20,
+      "exactOriginalIndexQuestions": 14100,
+      "exactMatchesRemoved": 0,
+      "remaining": "Cross-staging and full-bank checks still outstanding for this batch."
+    }
   }
 }
