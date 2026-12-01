@@ -7428,52 +7428,52 @@ module.exports = [
     },
     {
         "id": "film_5424",
-        "question": "In Moonraker, what does Bond discover in the laboratory behind Drax's Venetian glassworks?",
+        "question": "What unusual lens material was used to film the opening mid-air fight in Moonraker?",
         "answers": [
-            "A toxin that kills humans but leaves animals unharmed",
-            "A counterfeit banknote press",
-            "The stolen shuttle's flight recorder",
-            "A nuclear warhead in a display case"
+            "Quartz",
+            "Sapphire",
+            "Crown glass",
+            "Plastic"
         ],
-        "correctAnswer": "A toxin that kills humans but leaves animals unharmed",
+        "correctAnswer": "Plastic",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Moonraker",
         "category": "Film",
         "tags": [
             "James Bond franchise",
+            "Eon Productions James Bond series",
             "Film: Moonraker",
             "1979",
             "Action",
-            "Storyline",
-            "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Moonraker_(film)"
+            "Production",
+            "Source: https://www.007.com/moonraker/"
         ]
     },
     {
         "id": "film_5425",
-        "question": "In Moonraker, what convinces Jaws to turn against Drax aboard the space station?",
+        "question": "Over which US state was the opening mid-air fight for Moonraker filmed?",
         "answers": [
-            "Drax admits sabotaging his parachute",
-            "Bond shows him a recording of Drax betraying him in Rio",
-            "Dolly tells him she works for the CIA",
-            "He realises Drax's ideal society has no place for him or Dolly"
+            "Florida",
+            "Arizona",
+            "California",
+            "Nevada"
         ],
-        "correctAnswer": "He realises Drax's ideal society has no place for him or Dolly",
+        "correctAnswer": "California",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Moonraker",
         "category": "Film",
         "tags": [
             "James Bond franchise",
+            "Eon Productions James Bond series",
             "Film: Moonraker",
             "1979",
             "Action",
-            "Storyline",
-            "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Moonraker_(film)"
+            "Production",
+            "Source: https://www.007.com/moonraker/"
         ]
     },
     {
@@ -8382,6 +8382,81 @@ module.exports = [
             "Spy Films",
             "Awards",
             "Source: https://www.grammy.com/albums/casino-royale-album/"
+        ]
+    },
+    {
+        "id": "film_5813",
+        "question": "Which production designer devised Largo’s two-part yacht for Thunderball?",
+        "answers": [
+            "Ken Adam",
+            "Peter Lamont",
+            "Syd Cain",
+            "Willy Holt"
+        ],
+        "correctAnswer": "Ken Adam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Thunderball",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Thunderball",
+            "1965",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/bond-fights-largo-in-thunderball/"
+        ]
+    },
+    {
+        "id": "film_5814",
+        "question": "Who plays Plenty O’Toole in Diamonds Are Forever?",
+        "answers": [
+            "Jill St. John",
+            "Lana Wood",
+            "Lola Larson",
+            "Trina Parks"
+        ],
+        "correctAnswer": "Lana Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/47/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5815",
+        "question": "Which two Golden Globe categories nominated The Spy Who Loved Me?",
+        "answers": [
+            "Original Score and Original Song",
+            "Original Score and Motion Picture – Drama",
+            "Original Song and Supporting Actress",
+            "Screenplay and Original Song"
+        ],
+        "correctAnswer": "Original Score and Original Song",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/spy-who-loved-me-the/"
         ]
     }
 ];
