@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 613 written questions; all latest additions/revisions checked for exact wording against ZIP, 22 newer packs and 35 staging files. Additional tribute event corroboration recorded. Wider semantic/factual review, IDs and pictures outstanding.",
+  "status": "STAGING — 615 written questions; two verified UK chart near-miss gaps added; wider-bank checks for additions, remaining factual/semantic review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12924,6 +12924,48 @@
         "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Coolio single featuring L.V. kept Queen's Heaven for Everyone at number two in the UK in October 1995?",
+      "answers": [
+        "Fantastic Voyage",
+        "Gangsta's Paradise",
+        "1, 2, 3, 4 (Sumpin' New)",
+        "Too Hot"
+      ],
+      "correctAnswer": "Gangsta's Paradise",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951029/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Wings double A-side was at UK number one during the third week that Queen's We Are the Champions spent at number two in 1977?",
+      "answers": [
+        "With a Little Luck",
+        "Goodnight Tonight",
+        "Mull of Kintyre / Girls' School",
+        "Silly Love Songs"
+      ],
+      "correctAnswer": "Mull of Kintyre / Girls' School",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19771127/7501/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -13976,6 +14018,59 @@
         }
       ],
       "notes": "Queen official archivist article indexed extract confirms Elizabeth Taylor speech and BRIT announcement; concertography extract confirms Ian Hunter, George Michael '39 and opening track. Definitive edition URL returned 403 on direct access."
+    },
+    "nearMissFollowup": {
+      "chartRuns": [
+        {
+          "single": "Killer Queen",
+          "weeksAtTwo": 2,
+          "source": "https://www.officialcharts.com/songs/queen-killer-queen/"
+        },
+        {
+          "single": "Somebody to Love",
+          "weeksAtTwo": 1,
+          "source": "https://www.officialcharts.com/songs/queen-somebody-to-love/"
+        },
+        {
+          "single": "We Are the Champions",
+          "weeksAtTwo": 3,
+          "source": "https://www.officialcharts.com/songs/queen-we-are-the-champions/"
+        },
+        {
+          "single": "Crazy Little Thing Called Love",
+          "weeksAtTwo": 2,
+          "source": "https://www.officialcharts.com/songs/queen-crazy-little-thing-called-love/"
+        },
+        {
+          "single": "Radio Ga Ga",
+          "weeksAtTwo": 2,
+          "source": "https://www.officialcharts.com/songs/queen-radio-ga-ga/"
+        },
+        {
+          "single": "Heaven for Everyone",
+          "weeksAtTwo": 1,
+          "source": "https://www.officialcharts.com/songs/queen-heaven-for-everyone/"
+        }
+      ],
+      "added": [
+        {
+          "question": "Which Coolio single featuring L.V. kept Queen's Heaven for Everyone at number two in the UK in October 1995?",
+          "answer": "Gangsta's Paradise",
+          "source": "https://www.officialcharts.com/charts/singles-chart/19951029/7501/"
+        },
+        {
+          "question": "Which Wings double A-side was at UK number one during the third week that Queen's We Are the Champions spent at number two in 1977?",
+          "answer": "Mull of Kintyre / Girls' School",
+          "source": "https://www.officialcharts.com/charts/singles-chart/19771127/7501/"
+        }
+      ],
+      "originalIndexRowsScreened": 14100,
+      "relatedOriginalRows": [
+        "music_0288",
+        "music_13946",
+        "music_12371"
+      ],
+      "notes": "Related original-index questions test different facts. New questions checked against staging. Wider-bank checks remain for the two additions."
     }
   }
 }
