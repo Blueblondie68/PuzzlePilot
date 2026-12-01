@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 written questions; two verified UK chart near-miss gaps added; wider-bank checks for additions, remaining factual/semantic review, IDs and pictures outstanding.",
+  "status": "STAGING — 615 written questions; latest chart additions passed ZIP, newer-pack and other staging exact-wording checks; internal answer-format checks complete. Remaining semantic and factual checks, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -14071,6 +14071,95 @@
         "music_12371"
       ],
       "notes": "Related original-index questions test different facts. New questions checked against staging. Wider-bank checks remain for the two additions."
+    },
+    "nearMissBankFollowup": {
+      "targets": [
+        "Which Coolio single featuring L.V. kept Queen's Heaven for Everyone at number two in the UK in October 1995?",
+        "Which Wings double A-side was at UK number one during the third week that Queen's We Are the Champions spent at number two in 1977?"
+      ],
+      "zip": {
+        "files": 804,
+        "questions": 81965,
+        "matches": [],
+        "errors": []
+      },
+      "postZip": {
+        "files": [
+          "quiz_pack822.js",
+          "quiz_pack823.js",
+          "quiz_pack824.js",
+          "quiz_pack825.js",
+          "quiz_pack826.js",
+          "quiz_pack827.js",
+          "quiz_pack828.js",
+          "quiz_pack829.js",
+          "quiz_pack830.js",
+          "quiz_pack831.js",
+          "quiz_pack832.js",
+          "quiz_pack833.js",
+          "quiz_pack835.js",
+          "quiz_pack837.js",
+          "quiz_pack839.js",
+          "quiz_pack841.js",
+          "quiz_pack843.js",
+          "quiz_pack845.js",
+          "quiz_pack847.js",
+          "quiz_pack849.js",
+          "quiz_pack851.js",
+          "quiz_pack853.js"
+        ],
+        "questions": 2209,
+        "matches": [],
+        "errors": []
+      },
+      "crossStaging": {
+        "files": [
+          "4-non-blondes-staging.json",
+          "abba-written-verification.json",
+          "ace-staging.json",
+          "alison-moyet-staging.json",
+          "all-saints-staging.json",
+          "all-time-low-staging.json",
+          "allan-clarke-staging.json",
+          "almost-alone-staging.json",
+          "aloe-blacc-staging.json",
+          "alt-j-staging.json",
+          "altered-images-staging.json",
+          "althea-donna-staging.json",
+          "alto-reed-staging.json",
+          "alvin-lee-staging.json",
+          "alvvays-staging.json",
+          "aly-and-aj-staging.json",
+          "alyona-alyona-staging.json",
+          "annie-lennox-staging.json",
+          "bananarama-staging.json",
+          "bangles-staging.json",
+          "bluebells-staging.json",
+          "brotherhood-of-man-staging.json",
+          "bucks-fizz-staging.json",
+          "carpenters-staging.json",
+          "cilla-black-picture-staging.json",
+          "cilla-black-written-staging.json",
+          "dave-stewart-staging.json",
+          "eurythmics-staging.json",
+          "liberty-x-staging.json",
+          "marcella-detroit-staging.json",
+          "shakespears-sister-staging.json",
+          "siobhan-fahey-staging.json",
+          "tourists-staging.json",
+          "weather-girls-staging.json",
+          "buggles-picture-and-handover.json"
+        ],
+        "questions": 3822,
+        "matches": [],
+        "errors": []
+      },
+      "internal": {
+        "questions": 615,
+        "exactDuplicates": 0,
+        "invalid": []
+      },
+      "method": "Compared both new normalised question fingerprints against exported ZIP arrays, parsed newer-pack question fields, and other staging arrays. Previous exact-check records retained."
     }
   }
 }
