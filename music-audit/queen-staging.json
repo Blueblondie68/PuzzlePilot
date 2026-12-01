@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 194 written questions; first pass through Hot Space (1982). Full-bank semantic/ID checks and individual verification pending.",
+  "status": "STAGING — 236 written questions; initial coverage through 1986 Magic Tour. Full-bank semantic/ID checks and individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -4088,11 +4088,893 @@
         "Source: https://www.queenonline.com/live/1982"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was Queen's album The Works released in the UK?",
+      "answers": [
+        "13 July 1985",
+        "2 June 1986",
+        "27 February 1984",
+        "21 May 1982"
+      ],
+      "correctAnswer": "27 February 1984",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the highest UK album chart position achieved by The Works?",
+      "answers": [
+        "1",
+        "5",
+        "11",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/album-chart-positions.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Radio Ga Ga?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1984 Frankie Goes to Hollywood single prevented Radio Ga Ga from becoming a UK number one?",
+      "answers": [
+        "Two Tribes",
+        "Relax",
+        "The Power of Love",
+        "Welcome to the Pleasuredome"
+      ],
+      "correctAnswer": "Relax",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/radio-ga-ga-the-biggest-radio-singles-on-the-official-chart__19940/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "According to Queen's official website, in how many countries did Radio Ga Ga reach number one?",
+      "answers": [
+        "9",
+        "12",
+        "19",
+        "30"
+      ],
+      "correctAnswer": "19",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote I Want to Break Free?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Hammer to Fall?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Freddie Mercury",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track was the original UK B-side of Radio Ga Ga?",
+      "answers": [
+        "Machines (Or Back to Humans)",
+        "I Go Crazy",
+        "Man on the Prowl",
+        "Tear It Up"
+      ],
+      "correctAnswer": "I Go Crazy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of I Want to Break Free?",
+      "answers": [
+        "I Go Crazy",
+        "Tear It Up",
+        "Machines (Or Back to Humans)",
+        "Is This the World We Created...?"
+      ],
+      "correctAnswer": "Machines (Or Back to Humans)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song appeared on the original UK B-side of Hammer to Fall?",
+      "answers": [
+        "I Go Crazy",
+        "Man on the Prowl",
+        "Radio Ga Ga",
+        "Tear It Up"
+      ],
+      "correctAnswer": "Tear It Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two album tracks featured on the original UK Thank God It's Christmas seven-inch single as B-sides?",
+      "answers": [
+        "Man on the Prowl and Keep Passing the Open Windows",
+        "Hammer to Fall and Tear It Up",
+        "Radio Ga Ga and I Go Crazy",
+        "It's a Hard Life and Machines"
+      ],
+      "correctAnswer": "Man on the Prowl and Keep Passing the Open Windows",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-wrote Is This the World We Created...?",
+      "answers": [
+        "John Deacon and Roger Taylor",
+        "Freddie Mercury and Brian May",
+        "Brian May and Roger Taylor",
+        "Freddie Mercury and John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury and Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: Keep Passing the Open ___.",
+      "answers": [
+        "Doors",
+        "Gates",
+        "Windows",
+        "Shutters"
+      ],
+      "correctAnswer": "Windows",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album includes Man on the Prowl?",
+      "answers": [
+        "Hot Space",
+        "Jazz",
+        "The Miracle",
+        "The Works"
+      ],
+      "correctAnswer": "The Works",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which European capital did Queen begin The Works Tour in August 1984?",
+      "answers": [
+        "Brussels",
+        "Paris",
+        "Vienna",
+        "Madrid"
+      ],
+      "correctAnswer": "Brussels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1984"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which major Brazilian music festival did Queen headline in January 1985?",
+      "answers": [
+        "Lollapalooza",
+        "Rock in Rio",
+        "Monsters of Rock",
+        "Woodstock"
+      ],
+      "correctAnswer": "Rock in Rio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1985"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date did Queen perform at Live Aid?",
+      "answers": [
+        "12 July 1986",
+        "20 April 1992",
+        "13 July 1985",
+        "9 August 1986"
+      ],
+      "correctAnswer": "13 July 1985",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live Aid",
+        "Source: https://store.queenonline.com/products/live-aid-poster"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which London venue hosted Queen's Live Aid performance?",
+      "answers": [
+        "Knebworth Park",
+        "Hyde Park",
+        "Royal Albert Hall",
+        "Wembley Stadium"
+      ],
+      "correctAnswer": "Wembley Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live Aid",
+        "Source: https://store.queenonline.com/products/live-aid-poster"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Approximately how long was Queen's main Live Aid set?",
+      "answers": [
+        "21 minutes",
+        "10 minutes",
+        "45 minutes",
+        "60 minutes"
+      ],
+      "correctAnswer": "21 minutes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live Aid",
+        "Source: https://store.queenonline.com/products/live-aid-poster"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opened Queen's main Live Aid set?",
+      "answers": [
+        "One Vision",
+        "Bohemian Rhapsody",
+        "Radio Ga Ga",
+        "We Will Rock You"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live Aid",
+        "Source: https://store.queenonline.com/products/live-aid-poster"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song closed Queen's main Live Aid set?",
+      "answers": [
+        "Radio Ga Ga",
+        "Hammer to Fall",
+        "We Are the Champions",
+        "Bohemian Rhapsody"
+      ],
+      "correctAnswer": "We Are the Champions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live Aid",
+        "Source: https://store.queenonline.com/products/live-aid-poster"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1986 film featured Queen's One Vision on its soundtrack?",
+      "answers": [
+        "Highlander",
+        "Top Gun",
+        "The Golden Child",
+        "Iron Eagle"
+      ],
+      "correctAnswer": "Iron Eagle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://en.wikipedia.org/wiki/One_Vision"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the remixed B-side of Queen's One Vision?",
+      "answers": [
+        "Blurred Vision",
+        "Double Vision",
+        "Clear Vision",
+        "Second Sight"
+      ],
+      "correctAnswer": "Blurred Vision",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/One_Vision"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which fantasy film inspired much of Queen's A Kind of Magic album?",
+      "answers": [
+        "Labyrinth",
+        "Highlander",
+        "Legend",
+        "Willow"
+      ],
+      "correctAnswer": "Highlander",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed Highlander and commissioned music from Queen?",
+      "answers": [
+        "Jim Henson",
+        "Ridley Scott",
+        "Russell Mulcahy",
+        "Ron Howard"
+      ],
+      "correctAnswer": "Russell Mulcahy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What year saw the release of Queen's A Kind of Magic album?",
+      "answers": [
+        "1984",
+        "1988",
+        "1990",
+        "1986"
+      ],
+      "correctAnswer": "1986",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens Queen's A Kind of Magic album?",
+      "answers": [
+        "One Vision",
+        "A Kind of Magic",
+        "Friends Will Be Friends",
+        "Princes of the Universe"
+      ],
+      "correctAnswer": "One Vision",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song closes the original nine-track LP of A Kind of Magic?",
+      "answers": [
+        "One Vision",
+        "Princes of the Universe",
+        "Who Wants to Live Forever",
+        "Don't Lose Your Head"
+      ],
+      "correctAnswer": "Princes of the Universe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote the song A Kind of Magic?",
+      "answers": [
+        "John Deacon",
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Who Wants to Live Forever?",
+      "answers": [
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-at-the-movies-take-2-highlander-episode-32"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Princes of the Universe?",
+      "answers": [
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-wrote Friends Will Be Friends?",
+      "answers": [
+        "Brian May and Roger Taylor",
+        "Freddie Mercury and John Deacon",
+        "Freddie Mercury and Roger Taylor",
+        "Brian May and John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury and John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which instrumental appeared on the original UK B-side of A Kind of Magic?",
+      "answers": [
+        "Blurred Vision",
+        "Forever",
+        "A Dozen Red Roses for My Darling",
+        "Gimme the Prize"
+      ],
+      "correctAnswer": "A Dozen Red Roses for My Darling",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did A Kind of Magic reach in the UK singles chart?",
+      "answers": [
+        "1",
+        "7",
+        "24",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK singles chart peak of Who Wants to Live Forever?",
+      "answers": [
+        "24",
+        "1",
+        "3",
+        "11"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who designed the animated characters on the cover of Queen's A Kind of Magic album?",
+      "answers": [
+        "Mick Rock",
+        "Roger Chiasson",
+        "Frank Kelly Freas",
+        "Roger Dean"
+      ],
+      "correctAnswer": "Roger Chiasson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which company provided animation for the A Kind of Magic music video?",
+      "answers": [
+        "Aardman Animations",
+        "Hanna-Barbera",
+        "The Walt Disney Company",
+        "Pixar"
+      ],
+      "correctAnswer": "The Walt Disney Company",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which orchestra appeared in Queen's video for Who Wants to Live Forever?",
+      "answers": [
+        "London Symphony Orchestra",
+        "Royal Philharmonic Orchestra",
+        "BBC Symphony Orchestra",
+        "National Philharmonic Orchestra"
+      ],
+      "correctAnswer": "National Philharmonic Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: Gimme the ___.",
+      "answers": [
+        "Prize",
+        "Crown",
+        "Power",
+        "Magic"
+      ],
+      "correctAnswer": "Prize",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of Queen's final tour with Freddie Mercury?",
+      "answers": [
+        "The Works Tour",
+        "The Magic Tour",
+        "The Game Tour",
+        "The Miracle Tour"
+      ],
+      "correctAnswer": "The Magic Tour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1986"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Where did Queen play their final full concert with Freddie Mercury?",
+      "answers": [
+        "Wembley Stadium",
+        "Hyde Park",
+        "Knebworth Park",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": "Knebworth Park",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1986"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen's final concert with Freddie Mercury take place?",
+      "answers": [
+        "1985",
+        "1989",
+        "1991",
+        "1986"
+      ],
+      "correctAnswer": "1986",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1986"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Finish 1970s and 1980–82 remaining credits, catalogue, tours and awards, then The Works onward. Pictures and permitted lyrics pending; no live connection."
+    "remaining": "Remaining catalogue details and awards across 1970–86; The Miracle, Innuendo, Made in Heaven, later projects and live releases next. Pictures and permitted lyrics pending."
   }
 }
