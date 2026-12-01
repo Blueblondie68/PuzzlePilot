@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 115 questions; provisional Pack 853. Direct sources checked for label biography, UK charts, Eurovision, Galas track count and 2019 YUNA nomination. Remaining individual release credits, final duplicates and IDs not certified; no live connection.",
+  "status": "STAGING — 124 questions; direct award and release sources checked, final additions and revised wordings await full comparison. No live connection.",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -359,7 +359,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Awards",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://yuna.ua/post/yuna-2020/"
       ],
       "dailyEligible": true
     },
@@ -509,7 +509,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
       ],
       "dailyEligible": true
     },
@@ -530,7 +530,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Missing title word",
-        "Source: https://www.youtube.com/watch?v=tWPgB12IJiI"
+        "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
       ],
       "dailyEligible": true
     },
@@ -690,7 +690,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which co-lyricist on Teresa & Maria is not listed among its three music composers?",
+      "question": "According to the official Eurovision credits, which co-lyricist of Teresa & Maria is not listed in the music credits?",
       "answers": [
         "Anton Chilibi",
         "Ivan Klymenko",
@@ -879,7 +879,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "How many tracks appeared on alyona alyona's 2021 album Galas?",
+      "question": "How many tracks were on the original 2021 edition of alyona alyona's album Galas?",
       "answers": [
         "10",
         "21",
@@ -893,7 +893,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://media.universalmusic.pl/135205-premiera-albumu-alyona-alyona-galas"
+        "Source: https://www.village.com.ua/village/culture/culture-news/309933-sluhayte-noviy-albom-alyona-alyona-galas"
       ],
       "dailyEligible": true
     },
@@ -914,7 +914,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://arktide.com/artist/alyona-alyona"
+        "Source: https://muzazaa.com/album/4bFlMEuyoixY2TYPfEL4N6?locale=en"
       ],
       "dailyEligible": true
     },
@@ -1145,7 +1145,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://life.nv.ua/ukr/art/alyona-alyona-vipustila-trek-z-metal-gurtom-space-of-variations-sluhati-50174446.html"
+        "Source: https://spaceofvariations.bandcamp.com/track/ultrabeat"
       ],
       "dailyEligible": true
     },
@@ -1208,7 +1208,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://life.nv.ua/art/alyona-alyona-vipustila-fit-s-populyarnym-nemeckim-reperom-video-smotret-50144411.html"
+        "Source: https://music.apple.com/us/album/shalom-single/1553380895"
       ],
       "dailyEligible": true
     },
@@ -1320,14 +1320,14 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which Eurovision Awards 2024 category was won by alyona alyona and Jerry Heil?",
+      "question": "Which category did alyona alyona and Jerry Heil win in the official Eurovision Awards 2024?",
       "answers": [
         "Style Icon",
         "Choreography",
         "Congeniality",
-        "Best Artistic Vision"
+        "Artistic Vision"
       ],
-      "correctAnswer": "Best Artistic Vision",
+      "correctAnswer": "Artistic Vision",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -1399,7 +1399,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://novy.tv/ua/g-space/showbiznes/2025/12/05/alyona-alyona-prezentuye-albom-do-konczertu-najmuzychnisha-yalynka-krayiny/"
       ],
       "dailyEligible": true
     },
@@ -1568,7 +1568,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://music.apple.com/us/album/%D0%B2%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%BA%D0%B0-single/6764851262"
       ],
       "dailyEligible": true
     },
@@ -1885,7 +1885,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.ukr.radio/news.html?newsID=110805"
       ],
       "dailyEligible": true
     },
@@ -2354,7 +2354,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which programme is named in the official music video title of alyona alyona's song A khto kheityt (А хто хейтить)?",
+      "question": "Which Ukrainian comedy film features alyona alyona's song A khto kheityt (А хто хейтить) on its soundtrack?",
       "answers": [
         "Vidbir",
         "The Voice of Ukraine",
@@ -2368,7 +2368,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Film and television",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://tabloid.pravda.com.ua/news/a-hto-heytit-saundtrek-vid-alyona-alyona-do-novoji-ukrajinskoji-komediji-2012246/"
       ],
       "dailyEligible": true
     },
@@ -2390,7 +2390,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://music.amazon.co.uk/albums/B0G4SCVYTX"
+        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
       ],
       "dailyEligible": true
     },
@@ -2433,6 +2433,197 @@
         "Artist: alyona alyona",
         "Career",
         "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which album by alyona alyona shared the Best Album award at YUNA 2020?",
+      "answers": [
+        "V khati MA",
+        "Pushka",
+        "Galas",
+        "Lava"
+      ],
+      "correctAnswer": "Pushka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://yuna.ua/post/yuna-2020/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which award did Padlo by alyona alyona and Alina Pash win at YUNA 2020 alongside Best Hip-Hop Hit?",
+      "answers": [
+        "Best Duo",
+        "Best Video",
+        "Best Song in Another Language",
+        "Best Concert Show"
+      ],
+      "correctAnswer": "Best Duo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://yuna.ua/post/yuna-2020/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who won Discovery of the Year at YUNA 2020, for which alyona alyona was nominated?",
+      "answers": [
+        "KHAYAT",
+        "YOURA",
+        "MARUV",
+        "Jerry Heil"
+      ],
+      "correctAnswer": "Jerry Heil",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://yuna.ua/post/yuna-2020/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Ukrainian musician collaborated with alyona alyona on Hlybyna (Глибина) on Galas?",
+      "answers": [
+        "KOLA",
+        "KHAYAT",
+        "MONATIK",
+        "Artem Pivovarov"
+      ],
+      "correctAnswer": "MONATIK",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which musician performs with alyona alyona on Zaplutalys (Заплутались) from Galas?",
+      "answers": [
+        "Alina Pash",
+        "Maryna Krut",
+        "Jerry Heil",
+        "Jamala"
+      ],
+      "correctAnswer": "Maryna Krut",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who joins alyona alyona on Dym from Galas?",
+      "answers": [
+        "Zabson",
+        "Olexesh",
+        "Dax",
+        "ECKO"
+      ],
+      "correctAnswer": "Zabson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer recorded Bahato sliv (Багато слів) with alyona alyona for her 2025 Christmas album?",
+      "answers": [
+        "Tina Karol",
+        "Jamala",
+        "KOLA",
+        "Tonya Matviyenko"
+      ],
+      "correctAnswer": "Tonya Matviyenko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "christmas",
+        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer appears with alyona alyona on Ty podobayeshsya meni (Ти подобаєшся мені) on her 2025 Christmas album?",
+      "answers": [
+        "Artem Pivovarov",
+        "MELOVIN",
+        "Viktor Pavlik",
+        "Maksym Borodin"
+      ],
+      "correctAnswer": "Viktor Pavlik",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "christmas",
+        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which streaming service released a four-track joint session by alyona alyona and Jerry Heil in August 2024?",
+      "answers": [
+        "Tidal",
+        "Apple Music",
+        "Spotify",
+        "Deezer"
+      ],
+      "correctAnswer": "Apple Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://music.apple.com/us/album/apple-music-sessions-alyona-alyona-jerry-heil/1761542953"
       ],
       "dailyEligible": true
     }
@@ -2525,11 +2716,22 @@
       ],
       "awardYearClarification": "2019 ceremony, nominated for best hip-hop hit of 2018",
       "individualVerificationIncomplete": true
+    },
+    "latestDirectPass": {
+      "added": 9,
+      "sources": [
+        "https://yuna.ua/post/yuna-2020/",
+        "https://www.qobuz.com/ca-en/album/galas-alyona-alyona/v1feo7sqwcnmc",
+        "https://music.amazon.com/albums/B0G4SBQP7S",
+        "https://music.apple.com/us/album/apple-music-sessions-alyona-alyona-jerry-heil/1761542953"
+      ],
+      "verifiedFacts": "2020 YUNA awards and nomination, track credits, official Eurovision category and recent releases",
+      "limitations": "Some earlier individual catalogue facts remain supported only by secondary sources; live-only rows inaccessible."
     }
   },
   "proposedIds": {
     "first": "music_18842",
-    "last": "music_18956",
-    "status": "Provisional only; confirm again before allocation"
+    "last": "music_18965",
+    "status": "Provisional pending final check"
   }
 }
