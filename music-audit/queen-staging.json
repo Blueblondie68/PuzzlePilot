@@ -1523,7 +1523,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
       ],
       "dailyEligible": true
     },
@@ -1544,7 +1545,8 @@
         "Queen",
         "Artist: Queen",
         "Vocals",
-        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
       ],
       "dailyEligible": true
     },
@@ -1649,7 +1651,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
+        "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
       ],
       "dailyEligible": true
     },
@@ -2867,7 +2870,8 @@
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Source: https://www.queenonline.com/news/jazz46-years-on"
       ],
       "dailyEligible": true
     },
@@ -2909,7 +2913,8 @@
         "Queen",
         "Artist: Queen",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
+        "Source: https://www.queenonline.com/news/jazz46-years-on"
       ],
       "dailyEligible": true
     },
@@ -4127,7 +4132,8 @@
         "Queen",
         "Artist: Queen",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
+        "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
+        "Source: https://www.queenonline.com/news/the-works-40-years-on"
       ],
       "dailyEligible": true
     },
@@ -11190,7 +11196,8 @@
         "Queen",
         "Artist: Queen",
         "Personnel",
-        "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works"
+        "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works",
+        "Source: https://www.queenonline.com/features/on-the-spotfred-mandel"
       ],
       "dailyEligible": true
     },
@@ -13391,6 +13398,47 @@
       "confirmedDuplicates": [],
       "method": "Same normalised correct answer, at least two shared non-generic tokens and overlap >= 0.5 internally or >= 0.6 for original index rows containing Queen or named associated performers. Manual review found distinct facts or tracks for every displayed candidate.",
       "remaining": "Screen for reversed question/answer formulations and paraphrases with lower token overlap; wider-bank semantic and factual review, IDs and pictures."
+    },
+    "primarySourceFollowup": {
+      "verified": [
+        {
+          "question": "In which year was Queen's Jazz album originally released?",
+          "answer": "1978",
+          "source": "https://www.queenonline.com/news/jazz46-years-on"
+        },
+        {
+          "question": "In which two countries did Queen record their Jazz album?",
+          "answer": "France and Switzerland",
+          "source": "https://www.queenonline.com/news/jazz46-years-on"
+        },
+        {
+          "question": "Who wrote Modern Times Rock 'n' Roll for Queen's debut album?",
+          "answer": "Roger Taylor",
+          "source": "https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
+        },
+        {
+          "question": "Which Queen member sang lead on Modern Times Rock 'n' Roll?",
+          "answer": "Roger Taylor",
+          "source": "https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
+        },
+        {
+          "question": "Which Sheer Heart Attack song was credited to all four Queen members?",
+          "answer": "Stone Cold Crazy",
+          "source": "https://www.queenonline.com/news/sheer-heart-attack50-years-on"
+        },
+        {
+          "question": "Which Queen member wrote Radio Ga Ga?",
+          "answer": "Roger Taylor",
+          "source": "https://www.queenonline.com/news/the-works-40-years-on"
+        },
+        {
+          "question": "Who played the piano finale on Queen's Man on the Prowl?",
+          "answer": "Fred Mandel",
+          "source": "https://www.queenonline.com/features/on-the-spotfred-mandel"
+        }
+      ],
+      "notes": "Official archive search extracts directly support the listed facts; Fred Mandel interview opened in full. Full direct fetch of Jazz and The Works articles returned 403, so those are corroborated by indexed extracts rather than full article access.",
+      "remaining": "Other source groups and wider semantic review, IDs and pictures."
     }
   }
 }
