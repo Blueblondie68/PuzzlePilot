@@ -2051,14 +2051,14 @@ module.exports = [
     },
     {
         "id": "film_6143",
-        "question": "In From the World of John Wick: Ballerina, which composers returned to score Eve Macarro’s spin-off?",
+        "question": "In From the World of John Wick: Ballerina, which Evanescence singer collaborated with Halsey on Hand That Feeds?",
         "answers": [
-            "John Powell and David Buckley",
-            "Brian Tyler and Lucas Vidal",
-            "Harry Gregson-Williams and John Murphy",
-            "Tyler Bates and Joel J. Richard"
+            "Lzzy Hale",
+            "Sharon den Adel",
+            "Amy Lee",
+            "Cristina Scabbia"
         ],
-        "correctAnswer": "Tyler Bates and Joel J. Richard",
+        "correctAnswer": "Amy Lee",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "From the World of John Wick: Ballerina",
@@ -2069,7 +2069,7 @@ module.exports = [
             "2025",
             "Action",
             "Music",
-            "Source: https://filmmusicreporter.com/music-team-credits/ballerina/"
+            "Source: https://www.youtube.com/watch?v=G5fFdIoS8p8"
         ]
     }
 ];

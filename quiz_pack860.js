@@ -786,14 +786,14 @@ module.exports = [
     },
     {
         "id": "film_6381",
-        "question": "In National Treasure: Book of Secrets, who directed the sequel?",
+        "question": "In National Treasure: Book of Secrets, which pair share the cinematography credit?",
         "answers": [
-            "Gore Verbinski",
-            "Jon Turteltaub",
-            "Rob Cohen",
-            "Stephen Sommers"
+            "John Schwartzman and Amir Mokri",
+            "Caleb Deschanel and Robert Elswit",
+            "Janusz Kamiński and Roger Deakins",
+            "Dean Semler and Dariusz Wolski"
         ],
-        "correctAnswer": "Jon Turteltaub",
+        "correctAnswer": "John Schwartzman and Amir Mokri",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "National Treasure: Book of Secrets",
@@ -855,14 +855,14 @@ module.exports = [
     },
     {
         "id": "film_6384",
-        "question": "In National Treasure: Book of Secrets, which composer returned to score the sequel?",
+        "question": "In National Treasure: Book of Secrets, what is the title of the soundtrack cue named after the lost city?",
         "answers": [
-            "Trevor Rabin",
-            "Hans Zimmer",
-            "Mark Mancina",
-            "Danny Elfman"
+            "El Dorado",
+            "Paititi",
+            "Cibola",
+            "Quivira"
         ],
-        "correctAnswer": "Trevor Rabin",
+        "correctAnswer": "Cibola",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "National Treasure: Book of Secrets",
@@ -873,7 +873,7 @@ module.exports = [
             "2007",
             "Adventure",
             "Music",
-            "Source: https://www.imdb.com/title/tt0465234/plotsummary/"
+            "Source: https://en.wikipedia.org/wiki/National_Treasure:_Book_of_Secrets_(soundtrack)"
         ]
     }
 ];

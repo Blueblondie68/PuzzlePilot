@@ -418,14 +418,14 @@ module.exports = [
     },
     {
         "id": "film_6630",
-        "question": "In Rambo: First Blood Part II, which composer returned from First Blood to score the sequel?",
+        "question": "In Rambo: First Blood Part II, who performs the song Peace in Our Life on the soundtrack?",
         "answers": [
-            "Brian Tyler",
-            "John Debney",
-            "Jerry Goldsmith",
-            "Alan Silvestri"
+            "Survivor",
+            "John Cafferty",
+            "Frank Stallone",
+            "Kenny Loggins"
         ],
-        "correctAnswer": "Jerry Goldsmith",
+        "correctAnswer": "Frank Stallone",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Rambo: First Blood Part II",
@@ -436,7 +436,7 @@ module.exports = [
             "1985",
             "Action",
             "Music",
-            "Source: https://catalog.afi.com/Catalog/moviedetails/58323"
+            "Source: https://en.wikipedia.org/wiki/Rambo:_First_Blood_Part_II_(soundtrack)"
         ]
     },
     {

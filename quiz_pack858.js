@@ -2304,14 +2304,14 @@ module.exports = [
     },
     {
         "id": "film_6314",
-        "question": "In The Scorpion King, who plays Mathayus in the original spin-off?",
+        "question": "In The Scorpion King, who was the film's cinematographer?",
         "answers": [
-            "Victor Webster",
-            "Michael Copon",
-            "Dwayne Johnson",
-            "Zach McGowan"
+            "Adrian Biddle",
+            "Jack N. Green",
+            "John R. Leonetti",
+            "Shelly Johnson"
         ],
-        "correctAnswer": "Dwayne Johnson",
+        "correctAnswer": "John R. Leonetti",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Scorpion King",
@@ -2321,8 +2321,8 @@ module.exports = [
             "Film: The Scorpion King",
             "2002",
             "Adventure and horror",
-            "Cast",
-            "Source: https://en.wikipedia.org/wiki/The_Scorpion_King"
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/62548"
         ]
     },
     {

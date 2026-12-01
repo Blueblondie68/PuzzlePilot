@@ -73,14 +73,14 @@ module.exports = [
     },
     {
         "id": "film_6660",
-        "question": "In The Transporter, what does Lai want Frank to help stop?",
+        "question": "In The Transporter, where are the people Lai wants Frank to help rescue being held?",
         "answers": [
-            "Her father’s trafficking operation",
-            "Tarconi’s investigation",
-            "A theft from a Riviera bank",
-            "A plot to steal Frank’s car"
+            "In a disused railway tunnel",
+            "In a warehouse cellar",
+            "In shipping containers",
+            "In an abandoned ferry terminal"
         ],
-        "correctAnswer": "Her father’s trafficking operation",
+        "correctAnswer": "In shipping containers",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Transporter",

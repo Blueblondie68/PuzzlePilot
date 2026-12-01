@@ -418,14 +418,14 @@ module.exports = [
     },
     {
         "id": "film_6591",
-        "question": "In The Expendables 2, who returned to score the sequel?",
+        "question": "In The Expendables 2, which song by Wilson Pickett appears on the soundtrack?",
         "answers": [
-            "Guillaume Roussel",
-            "Trevor Rabin",
-            "Alan Silvestri",
-            "Brian Tyler"
+            "In the Midnight Hour",
+            "Land of 1000 Dances",
+            "Mustang Sally",
+            "Funky Broadway"
         ],
-        "correctAnswer": "Brian Tyler",
+        "correctAnswer": "Mustang Sally",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Expendables 2",
@@ -436,7 +436,7 @@ module.exports = [
             "2012",
             "Action",
             "Music",
-            "Source: https://en.wikipedia.org/wiki/The_Expendables_2"
+            "Source: https://www.imdb.com/title/tt1764651/soundtrack/"
         ]
     },
     {

@@ -763,14 +763,14 @@ module.exports = [
     },
     {
         "id": "film_6755",
-        "question": "In The Equalizer 3, who wrote the screenplay for the third film?",
+        "question": "In The Equalizer 3, who was the film's cinematographer?",
         "answers": [
-            "Michael Sloan",
-            "Antoine Fuqua",
-            "Brian Helgeland",
-            "Richard Wenk"
+            "Mauro Fiore",
+            "Oliver Wood",
+            "Robert Richardson",
+            "Roger Deakins"
         ],
-        "correctAnswer": "Richard Wenk",
+        "correctAnswer": "Robert Richardson",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Equalizer 3",
@@ -781,7 +781,7 @@ module.exports = [
             "2023",
             "Action thriller",
             "Production",
-            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+            "Source: https://watch.afi.com/movie/the-equalizer-3"
         ]
     },
     {
