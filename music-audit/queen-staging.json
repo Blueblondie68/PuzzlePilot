@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 519 written questions; added BAFTA and AMA awards, 2005 Ivors, A Kind of Magic credits and companion releases. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 526 written questions; additional award nominations and chart records; contemporary corroboration for 1975 and 1976 Ivors. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -6899,7 +6899,8 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en"
+        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
       ],
       "dailyEligible": true
     },
@@ -9786,7 +9787,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Queen single was nominated for Best Popular Song at the 1975 Ivor Novello Awards?",
+      "question": "Which Queen single was nominated for Best Pop Song at the 1975 Ivor Novello Awards?",
       "answers": [
         "Seven Seas of Rhye",
         "Killer Queen",
@@ -9800,14 +9801,14 @@
         "Queen",
         "Artist: Queen",
         "Award nominations",
-        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
       ],
       "dailyEligible": true
     },
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Carl Douglas hit beat Queen's Killer Queen to Best Popular Song at the 1975 Ivor Novello Awards?",
+      "question": "Which Carl Douglas hit beat Queen's Killer Queen to Best Pop Song at the 1975 Ivor Novello Awards?",
       "answers": [
         "Dance the Kung Fu",
         "Run Back",
@@ -9821,7 +9822,7 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
       ],
       "dailyEligible": true
     },
@@ -10916,6 +10917,153 @@
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen album was nominated for International Album of the Year at Canada's 1981 Juno Awards?",
+      "answers": [
+        "Jazz",
+        "Flash Gordon",
+        "Live Killers",
+        "The Game"
+      ],
+      "correctAnswer": "The Game",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://junoawards.ca/artist-profile/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song was nominated for International Single of the Year at the 1981 Juno Awards?",
+      "answers": [
+        "Another One Bites the Dust",
+        "Save Me",
+        "Play the Game",
+        "Flash"
+      ],
+      "correctAnswer": "Another One Bites the Dust",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://junoawards.ca/artist-profile/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which category did Queen's Bohemian Rhapsody win an MTV Video Music Award in 1992?",
+      "answers": [
+        "Best Group Video",
+        "Best Video from a Film",
+        "Best Rock Video",
+        "Best Direction"
+      ],
+      "correctAnswer": "Best Video from a Film",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-on-stage/freddie-mercurys-mtv-video-music-award-1992"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 10cc hit beat Bohemian Rhapsody to the Best Pop Song award at the 1976 Ivor Novello ceremony?",
+      "answers": [
+        "The Things We Do for Love",
+        "Art for Art's Sake",
+        "I'm Not in Love",
+        "Life Is a Minestrone"
+      ],
+      "correctAnswer": "I'm Not in Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Rod Stewart single was runner-up to Bohemian Rhapsody for Best Selling British Record at the 1976 Ivor Novello Awards?",
+      "answers": [
+        "Tonight's the Night",
+        "You Wear It Well",
+        "The Killing of Georgie",
+        "Sailing"
+      ],
+      "correctAnswer": "Sailing",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of the 1998 Wyclef Jean collaboration on Queen's Another One Bites the Dust?",
+      "answers": [
+        "5",
+        "1",
+        "12",
+        "23"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Queen's 2009 collaboration with the Muppets on Bohemian Rhapsody reach on the UK singles chart?",
+      "answers": [
+        "7",
+        "32",
+        "19",
+        "46"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -10923,10 +11071,10 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 18,
+      "added": 7,
+      "revised": 3,
       "exactOriginalIndexQuestions": 14100,
-      "exactMatchesRemoved": 0,
-      "remaining": "Cross-staging and full-bank checks outstanding; 1975 Ivor Novello category and earlier question sources still need targeted review."
+      "remaining": "Cross-staging and full-bank checks outstanding; remaining catalogue and targeted verification pending."
     }
   }
 }
