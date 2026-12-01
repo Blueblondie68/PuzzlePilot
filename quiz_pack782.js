@@ -4155,5 +4155,80 @@ module.exports = [
             "Storyline",
             "Source: https://www.businessinsider.com/hunger-games-sunrise-on-the-reaping-book-vs-movie-differences-2026-11"
         ]
+    },
+    {
+        "id": "film_5929",
+        "question": "In which category was Safe & Sound from The Hunger Games nominated at the Golden Globes?",
+        "answers": [
+            "Best Original Song – Motion Picture",
+            "Best Original Score – Motion Picture",
+            "Best Motion Picture – Drama",
+            "Best Screenplay – Motion Picture"
+        ],
+        "correctAnswer": "Best Original Song – Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Hunger Games",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games",
+            "2012",
+            "Science Fiction",
+            "Character: Katniss Everdeen",
+            "Actor: Jennifer Lawrence",
+            "Awards",
+            "Source: https://goldenglobes.com/film/the-hunger-games/"
+        ]
+    },
+    {
+        "id": "film_5930",
+        "question": "Who is the baby Haymitch sees with Burdock and Asterid near the end of The Hunger Games: Sunrise on the Reaping?",
+        "answers": [
+            "Primrose Everdeen",
+            "Katniss Everdeen",
+            "Madge Undersee",
+            "Maysilee Donner"
+        ],
+        "correctAnswer": "Katniss Everdeen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Hunger Games: Sunrise on the Reaping",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games: Sunrise on the Reaping",
+            "2026",
+            "Science Fiction",
+            "Character: Haymitch Abernathy",
+            "Actor: Joseph Zada",
+            "Storyline",
+            "Source: https://www.radiotimes.com/movies/hunger-games-sunrise-on-the-reaping-ending-explained/"
+        ]
+    },
+    {
+        "id": "film_5931",
+        "question": "Who produced The Hunger Games: Sunrise on the Reaping with Nina Jacobson under the Color Force banner?",
+        "answers": [
+            "Suzanne Collins",
+            "James Newton Howard",
+            "Brad Simpson",
+            "Billy Ray"
+        ],
+        "correctAnswer": "Brad Simpson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Hunger Games: Sunrise on the Reaping",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games: Sunrise on the Reaping",
+            "2026",
+            "Science Fiction",
+            "Character: Haymitch Abernathy",
+            "Actor: Joseph Zada",
+            "Production",
+            "Source: https://investors.lionsgate.com/news-events/news/news-details/2024/LIONSGATE-TO-ADAPT-SUZANNE-COLLINSS-NEWLY-ANNOUNCED-HUNGER-GAMES-NOVEL-SUNRISE-ON-THE-REAPING-INTO-MAJOR-MOTION-PICTURE/"
+        ]
     }
 ];
