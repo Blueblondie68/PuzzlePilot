@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 501 written questions; expanded Adam Lambert era, live films, rarities and chart coverage. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 519 written questions; added BAFTA and AMA awards, 2005 Ivors, A Kind of Magic credits and companion releases. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -10538,6 +10538,384 @@
         "Source: https://www.officialcharts.com/songs/queen-let-me-live/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song won the Pop/Rock Single category at the 1981 American Music Awards?",
+      "answers": [
+        "Crazy Little Thing Called Love",
+        "Another One Bites the Dust",
+        "We Will Rock You",
+        "Save Me"
+      ],
+      "correctAnswer": "Another One Bites the Dust",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.theamas.com/winners-database/?winnerKeyword=&winnerYear=1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen soundtrack earned a BAFTA nomination for Original Film Music in 1981?",
+      "answers": [
+        "Highlander",
+        "Iron Eagle",
+        "Flash Gordon",
+        "Metropolis"
+      ],
+      "correctAnswer": "Flash Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which film score beat Queen's Flash Gordon to the 1981 BAFTA for Original Film Music?",
+      "answers": [
+        "Superman II",
+        "The Blues Brothers",
+        "Fame",
+        "The Empire Strikes Back"
+      ],
+      "correctAnswer": "The Empire Strikes Back",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen soundtrack was nominated for an Ivor Novello Award as well as a BAFTA?",
+      "answers": [
+        "Flash Gordon",
+        "Highlander",
+        "Iron Eagle",
+        "Wayne's World"
+      ],
+      "correctAnswer": "Flash Gordon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song won the 1975–1984 Song of the Decade honour at the 2005 Ivor Novello Awards?",
+      "answers": [
+        "Somebody to Love",
+        "Bohemian Rhapsody",
+        "Radio Ga Ga",
+        "Under Pressure"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which songwriter presented Queen with their Outstanding Song Collection Ivor Novello Award in 2005?",
+      "answers": [
+        "Tim Rice",
+        "Gary Barlow",
+        "Guy Chambers",
+        "Elton John"
+      ],
+      "correctAnswer": "Guy Chambers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which saxophonist played on Queen's One Year of Love?",
+      "answers": [
+        "Mel Collins",
+        "Dick Parry",
+        "Raphael Ravenscroft",
+        "Steve Gregory"
+      ],
+      "correctAnswer": "Steve Gregory",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/features/on-the-spotsteve-gregory"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer contributed incidental vocals to Queen's Don't Lose Your Head?",
+      "answers": [
+        "Joan Armatrading",
+        "Annie Lennox",
+        "Kate Bush",
+        "Alison Moyet"
+      ],
+      "correctAnswer": "Joan Armatrading",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote One Year of Love?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-wrote Queen's Pain Is So Close to Pleasure?",
+      "answers": [
+        "Brian May and Roger Taylor",
+        "Brian May and John Deacon",
+        "Freddie Mercury and John Deacon",
+        "Roger Taylor and Freddie Mercury"
+      ],
+      "correctAnswer": "Freddie Mercury and John Deacon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Highlander actor appeared with Queen in the Princes of the Universe video?",
+      "answers": [
+        "Sean Connery",
+        "Clancy Brown",
+        "Peter Wingfield",
+        "Christopher Lambert"
+      ],
+      "correctAnswer": "Christopher Lambert",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Videos",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen single from A Kind of Magic was issued in North America in April 1986 but not as a contemporary UK single?",
+      "answers": [
+        "Princes of the Universe",
+        "Friends Will Be Friends",
+        "Who Wants to Live Forever",
+        "One Vision"
+      ],
+      "correctAnswer": "Princes of the Universe",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's Friends Will Be Friends?",
+      "answers": [
+        "3",
+        "14",
+        "7",
+        "24"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen album included four songs recorded in June and July 1979, before most of the album was recorded in 1980?",
+      "answers": [
+        "Jazz",
+        "Flash Gordon",
+        "The Game",
+        "Hot Space"
+      ],
+      "correctAnswer": "The Game",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/the-game-44-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of the Munich nightclub whose music influenced Queen's Dragon Attack?",
+      "answers": [
+        "Studio 54",
+        "The Marquee",
+        "The Roxy",
+        "Sugar Shack"
+      ],
+      "correctAnswer": "Sugar Shack",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-dragon-attack-episode-19"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the video compilation issued alongside Queen's first Greatest Hits album in 1981?",
+      "answers": [
+        "Greatest Flix",
+        "Greatest Video Hits",
+        "Rare Live",
+        "The Magic Years"
+      ],
+      "correctAnswer": "Greatest Flix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Videos",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the photographic book issued alongside Queen's 1981 Greatest Hits and Greatest Flix releases?",
+      "answers": [
+        "Queen in 3-D",
+        "Greatest Pix",
+        "Queen Unseen",
+        "The Magic Years"
+      ],
+      "correctAnswer": "Greatest Pix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Publications",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who took the photograph used on the cover of Queen's original UK Greatest Hits album?",
+      "answers": [
+        "Mick Rock",
+        "Neal Preston",
+        "Lord Snowdon",
+        "Richard Gray"
+      ],
+      "correctAnswer": "Lord Snowdon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -10548,7 +10926,7 @@
       "added": 18,
       "exactOriginalIndexQuestions": 14100,
       "exactMatchesRemoved": 0,
-      "remaining": "Cross-staging and full-bank checks outstanding."
+      "remaining": "Cross-staging and full-bank checks outstanding; 1975 Ivor Novello category and earlier question sources still need targeted review."
     }
   }
 }
