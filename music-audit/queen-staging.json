@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — initial early-era pass, not complete. Individual verification, semantic duplicate review and full bank checks pending. No live connection or IDs allocated.",
+  "status": "STAGING — 71 written questions; expanded 1970–74, including 2026 Queen II reissue. Original index exact wording checked; remaining semantic/full-bank checks and individual verification required.",
   "originalPacks": [
     1,
     4,
@@ -221,7 +221,7 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.queeniofficial.com/"
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
       "dailyEligible": true
     },
@@ -242,7 +242,7 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.queeniofficial.com/"
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
       "dailyEligible": true
     },
@@ -347,7 +347,7 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.queeniofficial.com/"
+        "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
       "dailyEligible": true
     },
@@ -770,11 +770,746 @@
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-produced most of Queen's debut album with Roy Thomas Baker and the band?",
+      "answers": [
+        "John Anthony",
+        "John Leckie",
+        "George Martin",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "John Anthony",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track on Queen's debut album was co-produced by Louie Austin rather than Roy Thomas Baker and John Anthony?",
+      "answers": [
+        "Liar",
+        "The Night Comes Down",
+        "Jesus",
+        "Modern Times Rock 'n' Roll"
+      ],
+      "correctAnswer": "The Night Comes Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who took the stage photograph used for the cover of Queen's original debut album?",
+      "answers": [
+        "Mick Rock",
+        "Anton Corbijn",
+        "Douglas Puddifoot",
+        "Gered Mankowitz"
+      ],
+      "correctAnswer": "Douglas Puddifoot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What colour replaced purple on the original American cover of Queen's debut album?",
+      "answers": [
+        "Green",
+        "Blue",
+        "Yellow",
+        "Pink"
+      ],
+      "correctAnswer": "Pink",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member designed the band's crest?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which member of Queen designed the amplifier known as the Deacy Amp?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Instruments",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was their first to depart from the band's no-synthesisers tradition?",
+      "answers": [
+        "Jazz",
+        "News of the World",
+        "The Game",
+        "A Day at the Races"
+      ],
+      "correctAnswer": "The Game",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/news/queen-51-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song appears as a short instrumental at the end of Queen's original debut album and as a full song on Queen II?",
+      "answers": [
+        "Ogre Battle",
+        "White Queen",
+        "Nevermore",
+        "Seven Seas of Rhye"
+      ],
+      "correctAnswer": "Seven Seas of Rhye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which former Smile member co-wrote Doing All Right with Brian May?",
+      "answers": [
+        "Tim Staffell",
+        "Mike Grose",
+        "Barry Mitchell",
+        "Doug Bogie"
+      ],
+      "correctAnswer": "Tim Staffell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen II song marked Brian May's first lead vocal on a Queen studio recording?",
+      "answers": [
+        "Father to Son",
+        "Some Day One Day",
+        "White Queen (As It Began)",
+        "Procession"
+      ],
+      "correctAnswer": "Some Day One Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which drummer sang lead vocals on The Loser in the End?",
+      "answers": [
+        "Phil Collins",
+        "John Bonham",
+        "Roger Taylor",
+        "Keith Moon"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which artist painted the picture that inspired Freddie Mercury's The Fairy Feller's Master-Stroke?",
+      "answers": [
+        "William Blake",
+        "John Everett Millais",
+        "Edward Burne-Jones",
+        "Richard Dadd"
+      ],
+      "correctAnswer": "Richard Dadd",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Robert Graves book inspired Brian May's White Queen (As It Began)?",
+      "answers": [
+        "The White Goddess",
+        "I, Claudius",
+        "Goodbye to All That",
+        "The Golden Fleece"
+      ],
+      "correctAnswer": "The White Goddess",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which producer helped create the wall-of-sound production on Funny How Love Is?",
+      "answers": [
+        "Mutt Lange",
+        "Robin Cable",
+        "Tony Visconti",
+        "Gus Dudgeon"
+      ],
+      "correctAnswer": "Robin Cable",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What is the opening track on Queen II?",
+      "answers": [
+        "Father to Son",
+        "Ogre Battle",
+        "Procession",
+        "Nevermore"
+      ],
+      "correctAnswer": "Procession",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens the Black side of the original Queen II LP?",
+      "answers": [
+        "Nevermore",
+        "Funny How Love Is",
+        "The March of the Black Queen",
+        "Ogre Battle"
+      ],
+      "correctAnswer": "Ogre Battle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which blues duo inspired Queen's See What a Fool I've Been?",
+      "answers": [
+        "Sonny Terry and Brownie McGhee",
+        "Sonny Boy Williamson and Robert Johnson",
+        "Muddy Waters and Little Walter",
+        "Howlin' Wolf and Willie Dixon"
+      ],
+      "correctAnswer": "Sonny Terry and Brownie McGhee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which blues song was the inspiration for Queen's See What a Fool I've Been?",
+      "answers": [
+        "Key to the Highway",
+        "That's How I Feel",
+        "Trouble in Mind",
+        "Baby Please Don't Go"
+      ],
+      "correctAnswer": "That's How I Feel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which artist cancelled a Top of the Pops appearance in February 1974, allowing Queen to take the slot?",
+      "answers": [
+        "Elton John",
+        "Rod Stewart",
+        "David Bowie",
+        "Marc Bolan"
+      ],
+      "correctAnswer": "David Bowie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Australian festival did Queen play in January 1974?",
+      "answers": [
+        "Glastonbury",
+        "Reading",
+        "Isle of Wight",
+        "Sunbury"
+      ],
+      "correctAnswer": "Sunbury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which band did Queen support on their first US tour in 1974?",
+      "answers": [
+        "Mott the Hoople",
+        "Slade",
+        "Deep Purple",
+        "Status Quo"
+      ],
+      "correctAnswer": "Mott the Hoople",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Queen II originally reach on the UK album chart in 1974?",
+      "answers": [
+        "1",
+        "5",
+        "12",
+        "21"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who photographed the iconic cover of Queen II?",
+      "answers": [
+        "Douglas Puddifoot",
+        "Storm Thorgerson",
+        "Mick Rock",
+        "Pennie Smith"
+      ],
+      "correctAnswer": "Mick Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was the remixed and expanded Queen II Collector's Edition released?",
+      "answers": [
+        "2019",
+        "2022",
+        "2024",
+        "2026"
+      ],
+      "correctAnswer": "2026",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://store.queenonline.com/products/queen-ii-standard-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many CDs are included in the 2026 Queen II Collector's Edition box set?",
+      "answers": [
+        "5",
+        "3",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/queen-ii-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was John Deacon's first songwriting contribution to a Queen studio album?",
+      "answers": [
+        "You're My Best Friend",
+        "Misfire",
+        "Spread Your Wings",
+        "You and I"
+      ],
+      "correctAnswer": "Misfire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's 1975 single Now I'm Here?",
+      "answers": [
+        "John Deacon",
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Sheer Heart Attack reach on the UK albums chart?",
+      "answers": [
+        "1",
+        "5",
+        "11",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/albums/queen-sheer-heart-attack/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original US album chart peak of Sheer Heart Attack?",
+      "answers": [
+        "12",
+        "2",
+        "5",
+        "49"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Welsh recording studio did Queen use during the early sessions for Sheer Heart Attack?",
+      "answers": [
+        "Monnow Valley",
+        "Rockfield",
+        "Sain",
+        "Stiwdio Tŷ Cerdd"
+      ],
+      "correctAnswer": "Rockfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Sheer Heart Attack track had the working title Banana Blues?",
+      "answers": [
+        "Brighton Rock",
+        "Killer Queen",
+        "Misfire",
+        "Dear Friends"
+      ],
+      "correctAnswer": "Misfire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Sheer Heart Attack track was provisionally titled You're Young and Crazy?",
+      "answers": [
+        "Stone Cold Crazy",
+        "Now I'm Here",
+        "Flick of the Wrist",
+        "Tenement Funster"
+      ],
+      "correctAnswer": "Tenement Funster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: Flick of the ___.",
+      "answers": [
+        "Wrist",
+        "Hand",
+        "Finger",
+        "Switch"
+      ],
+      "correctAnswer": "Wrist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/sheer-heart-attack.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which London theatre hosted Queen's March and November 1974 concerts later released as Live at the Rainbow '74?",
+      "answers": [
+        "Hammersmith Odeon",
+        "Rainbow Theatre",
+        "London Palladium",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "Rainbow Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-landmark-gig-live-at-the-rainbow-episode-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which band supported Queen on their UK Sheer Heart Attack tour in late 1974?",
+      "answers": [
+        "Thin Lizzy",
+        "Slade",
+        "Hustler",
+        "Marillion"
+      ],
+      "correctAnswer": "Hustler",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1974"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Complete debut, Queen II and Sheer Heart Attack depth, then A Night at the Opera onward; awards, pictures and copyright-permitted lyrics, full bank and ID checks."
+    "remaining": "Finish outstanding early-era credits, track coverage and awards; then A Night at the Opera onward. Pictures and permitted lyrics pending."
   }
 }
