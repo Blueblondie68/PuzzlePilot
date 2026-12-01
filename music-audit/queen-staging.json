@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 603 questions; latest additions verified from Queen official sources and checked for exact wording against original index and staging internally. Wider-bank checks for catalogue additions, detailed verification, IDs and pictures outstanding.",
+  "status": "STAGING — 603 written questions; latest 28 checked against 81,965-question ZIP; all 603 passed internal exact wording and answer-format checks. Newer-pack and cross-staging follow-up, semantic and factual review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -13292,6 +13292,19 @@
         "https://queenonline.com/news/a-day-at-the-races48-years-on"
       ],
       "remaining": "Batch ZIP, newer-pack and staging check for catalogue additions; detailed verification, IDs and pictures."
+    },
+    "latestZipAndInternal": {
+      "stagingQuestions": 603,
+      "zipComparedLatestQuestions": 28,
+      "archive": "PuzzlePilot-master(1).zip",
+      "packFiles": 804,
+      "bankQuestions": 81965,
+      "zipLoadErrors": 0,
+      "zipExactMatches": 0,
+      "internalExactDuplicates": [],
+      "answerFormatErrors": [],
+      "method": "All 804 exported pack arrays loaded in Node; latest 28 compared using NFKC lowercase letter/number fingerprints. All 603 checked internally for exact wording and four distinct answers including correct answer.",
+      "remaining": "Latest additions need post-ZIP and cross-staging comparisons, semantic and factual review, IDs and pictures."
     }
   }
 }
