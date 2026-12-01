@@ -1105,5 +1105,1086 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt3062096/awards/"
         ]
+    },
+    {
+        "id": "film_10225",
+        "question": "In The Da Vinci Code, what mathematical sequence does Saunière leave out of order in his message?",
+        "answers": [
+            "The sequence of prime numbers",
+            "The Fibonacci sequence",
+            "The square numbers",
+            "The triangular numbers"
+        ],
+        "correctAnswer": "The Fibonacci sequence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10226",
+        "question": "In The Da Vinci Code, how does Sophie divert the police who are tracing Langdon's movements?",
+        "answers": [
+            "She rings the Louvre's fire alarm",
+            "She leads them to Teabing's house",
+            "She disposes of the tracker they planted on him",
+            "She gives Langdon her police badge"
+        ],
+        "correctAnswer": "She disposes of the tracker they planted on him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10227",
+        "question": "In The Da Vinci Code, which secret society does Langdon identify Saunière as leading?",
+        "answers": [
+            "The Illuminati",
+            "The Knights of Columbus",
+            "The Order of the Holy Sepulchre",
+            "The Priory of Sion"
+        ],
+        "correctAnswer": "The Priory of Sion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10228",
+        "question": "In The Da Vinci Code, what title does Silas use for the person directing his search?",
+        "answers": [
+            "The Prior",
+            "The Teacher",
+            "The Master of the Temple",
+            "The Protector"
+        ],
+        "correctAnswer": "The Teacher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10229",
+        "question": "In The Da Vinci Code, who initially helps Sophie and Langdon leave the bank and then tries to take the cryptex?",
+        "answers": [
+            "André Vernet",
+            "Rémy Jean",
+            "Bézu Fache",
+            "Bishop Aringarosa"
+        ],
+        "correctAnswer": "André Vernet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10230",
+        "question": "In The Da Vinci Code, who brings Sophie and Langdon to England on his private aircraft?",
+        "answers": [
+            "Bishop Aringarosa",
+            "André Vernet",
+            "Jacques Saunière",
+            "Sir Leigh Teabing"
+        ],
+        "correctAnswer": "Sir Leigh Teabing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10231",
+        "question": "In The Da Vinci Code, why is Teabing surprised when he examines the cryptex that Langdon threw?",
+        "answers": [
+            "Langdon had put a different lock on it",
+            "The vinegar did not break",
+            "Langdon had already removed the papyrus",
+            "It contained a note from Silas"
+        ],
+        "correctAnswer": "Langdon had already removed the papyrus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10232",
+        "question": "In The Da Vinci Code, what does Sophie learn about her family at Rosslyn Chapel?",
+        "answers": [
+            "Her relatives founded Opus Dei",
+            "Saunière was secretly a police officer",
+            "She has living relatives connected to the Priory",
+            "Her father built the cryptex"
+        ],
+        "correctAnswer": "She has living relatives connected to the Priory",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10233",
+        "question": "In The Da Vinci Code, who plays Bishop Aringarosa?",
+        "answers": [
+            "Jürgen Prochnow",
+            "Paul Bettany",
+            "Jean Reno",
+            "Alfred Molina"
+        ],
+        "correctAnswer": "Alfred Molina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10234",
+        "question": "In The Da Vinci Code, who plays bank manager André Vernet?",
+        "answers": [
+            "Jürgen Prochnow",
+            "Alfred Molina",
+            "Jean Reno",
+            "Jean-Yves Berteloot"
+        ],
+        "correctAnswer": "Jürgen Prochnow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10235",
+        "question": "In The Da Vinci Code, who plays Jacques Saunière?",
+        "answers": [
+            "Jean Reno",
+            "Jean-Pierre Marielle",
+            "Jean-Yves Berteloot",
+            "Jürgen Prochnow"
+        ],
+        "correctAnswer": "Jean-Pierre Marielle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10236",
+        "question": "In The Da Vinci Code, who plays Teabing's servant Rémy Jean?",
+        "answers": [
+            "Jean-Pierre Marielle",
+            "Alfred Molina",
+            "Paul Bettany",
+            "Jean-Yves Berteloot"
+        ],
+        "correctAnswer": "Jean-Yves Berteloot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10237",
+        "question": "In The Da Vinci Code, who adapted Dan Brown's novel for the first film?",
+        "answers": [
+            "David Koepp",
+            "Brian Grazer",
+            "Akiva Goldsman",
+            "John Calley"
+        ],
+        "correctAnswer": "Akiva Goldsman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10238",
+        "question": "In The Da Vinci Code, which Lincolnshire cathedral stood in for Westminster Abbey?",
+        "answers": [
+            "Peterborough Cathedral",
+            "Lincoln Cathedral",
+            "Ely Cathedral",
+            "Southwell Minster"
+        ],
+        "correctAnswer": "Lincoln Cathedral",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10239",
+        "question": "In The Da Vinci Code, where was the Louvre interior recreated for the opening sequence?",
+        "answers": [
+            "The 007 Stage at Pinewood",
+            "The George Lucas Stage at Elstree",
+            "Shepperton's H Stage",
+            "Leavesden's Stage J"
+        ],
+        "correctAnswer": "The 007 Stage at Pinewood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10240",
+        "question": "In The Da Vinci Code, which West Sussex airport doubled for Le Bourget?",
+        "answers": [
+            "Shoreham Airport",
+            "Goodwood Aerodrome",
+            "Gatwick Airport",
+            "Thruxton Aerodrome"
+        ],
+        "correctAnswer": "Shoreham Airport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10241",
+        "question": "In The Da Vinci Code, which Louvre painting was replicated because the original could not be lit for filming?",
+        "answers": [
+            "The Wedding Feast at Cana",
+            "Mona Lisa",
+            "Liberty Leading the People",
+            "The Raft of the Medusa"
+        ],
+        "correctAnswer": "Mona Lisa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Da_Vinci_Code_(film)"
+        ]
+    },
+    {
+        "id": "film_10242",
+        "question": "In The Da Vinci Code, which Hans Zimmer cue from the film later became a recurring musical theme for Langdon?",
+        "answers": [
+            "160 BPM",
+            "Election by Adoration",
+            "Chevaliers de Sangreal",
+            "Life Must Have Its Mysteries"
+        ],
+        "correctAnswer": "Chevaliers de Sangreal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Music",
+            "Source: https://www.banquetrecords.com/angels-%26-demons-ost/hans-zimmer/MOVATM158"
+        ]
+    },
+    {
+        "id": "film_10243",
+        "question": "In Angels & Demons, what substance is missing from the CERN laboratory after Silvano is killed?",
+        "answers": [
+            "Liquid helium",
+            "Heavy water",
+            "Enriched uranium",
+            "Antimatter"
+        ],
+        "correctAnswer": "Antimatter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10244",
+        "question": "In Angels & Demons, which scientist's manuscript helps Langdon find the first stop on the trail?",
+        "answers": [
+            "Isaac Newton's",
+            "Galileo Galilei's",
+            "Johannes Kepler's",
+            "Nicolaus Copernicus's"
+        ],
+        "correctAnswer": "Galileo Galilei's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10245",
+        "question": "In Angels & Demons, what feature in St Peter's Square directs Langdon to the site linked with Air?",
+        "answers": [
+            "The West Ponente relief",
+            "The obelisk's bronze cross",
+            "The Pope's balcony",
+            "The markings on the basilica doors"
+        ],
+        "correctAnswer": "The West Ponente relief",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10246",
+        "question": "In Angels & Demons, which church is the location associated with Fire?",
+        "answers": [
+            "Santa Maria del Popolo",
+            "Sant'Andrea della Valle",
+            "Santa Maria in Trastevere",
+            "Santa Maria della Vittoria"
+        ],
+        "correctAnswer": "Santa Maria della Vittoria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10247",
+        "question": "In Angels & Demons, what does the assassin find waiting in the car he has been given to escape?",
+        "answers": [
+            "A police radio",
+            "A second stolen canister",
+            "A bomb",
+            "A recording from Cardinal Strauss"
+        ],
+        "correctAnswer": "A bomb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10248",
+        "question": "In Angels & Demons, how does McKenna survive after flying the helicopter away from the crowd?",
+        "answers": [
+            "He lands on a rooftop",
+            "He lands in the Tiber",
+            "He jumps from it with a parachute",
+            "He hands control to a Swiss Guard pilot"
+        ],
+        "correctAnswer": "He jumps from it with a parachute",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10249",
+        "question": "In Angels & Demons, what evidence exposes McKenna's deception after the explosion?",
+        "answers": [
+            "A confession from Cardinal Baggia",
+            "A message hidden in Galileo's book",
+            "A broadcast from the assassin",
+            "A recording from Richter's office"
+        ],
+        "correctAnswer": "A recording from Richter's office",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10250",
+        "question": "In Angels & Demons, what name does Baggia choose on becoming pope?",
+        "answers": [
+            "Luke",
+            "John",
+            "Paul",
+            "Pius"
+        ],
+        "correctAnswer": "Luke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10251",
+        "question": "In Angels & Demons, who plays Vatican police inspector Ernesto Olivetti?",
+        "answers": [
+            "Nikolaj Lie Kaas",
+            "Pierfrancesco Favino",
+            "Thure Lindhardt",
+            "Cosimo Fusco"
+        ],
+        "correctAnswer": "Pierfrancesco Favino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10252",
+        "question": "In Angels & Demons, who plays the assassin who takes the four cardinals?",
+        "answers": [
+            "Thure Lindhardt",
+            "Pierfrancesco Favino",
+            "David Pasquesi",
+            "Nikolaj Lie Kaas"
+        ],
+        "correctAnswer": "Nikolaj Lie Kaas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10253",
+        "question": "In Angels & Demons, who plays Cardinal Strauss?",
+        "answers": [
+            "Marc Fiorini",
+            "Carmen Argenziano",
+            "Armin Mueller-Stahl",
+            "Cosimo Fusco"
+        ],
+        "correctAnswer": "Armin Mueller-Stahl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10254",
+        "question": "In Angels & Demons, who plays Swiss Guard lieutenant Chartrand?",
+        "answers": [
+            "Nikolaj Lie Kaas",
+            "Thure Lindhardt",
+            "Victor Alfieri",
+            "David Pasquesi"
+        ],
+        "correctAnswer": "Thure Lindhardt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10255",
+        "question": "In Angels & Demons, which Italian palace doubled for Vatican interiors?",
+        "answers": [
+            "The Royal Palace of Caserta",
+            "The Royal Palace of Naples",
+            "The Palace of Venaria",
+            "The Pitti Palace"
+        ],
+        "correctAnswer": "The Royal Palace of Caserta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10256",
+        "question": "In Angels & Demons, which library in Rome supplied a filming location for the Vatican Library?",
+        "answers": [
+            "Biblioteca Angelica",
+            "Biblioteca Vallicelliana",
+            "Biblioteca Casanatense",
+            "Biblioteca Nazionale Centrale"
+        ],
+        "correctAnswer": "Biblioteca Angelica",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10257",
+        "question": "In Angels & Demons, who shot the film as director of photography?",
+        "answers": [
+            "Anthony Dod Mantle",
+            "Salvatore Totino",
+            "Roger Deakins",
+            "Robert Elswit"
+        ],
+        "correctAnswer": "Salvatore Totino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(film)"
+        ]
+    },
+    {
+        "id": "film_10258",
+        "question": "In Angels & Demons, who conducted Hans Zimmer's score?",
+        "answers": [
+            "Bruce Fowler",
+            "Lorne Balfe",
+            "Nick Glennie-Smith",
+            "Joshua Bell"
+        ],
+        "correctAnswer": "Nick Glennie-Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Music",
+            "Source: https://hans-zimmer.com/product/angels-demons/"
+        ]
+    },
+    {
+        "id": "film_10259",
+        "question": "In Angels & Demons, which two composers share an additional-music credit on the score?",
+        "answers": [
+            "John Powell and Harry Gregson-Williams",
+            "Steve Jablonsky and Ramin Djawadi",
+            "James Newton Howard and Rupert Gregson-Williams",
+            "Lorne Balfe and Atli Örvarsson"
+        ],
+        "correctAnswer": "Lorne Balfe and Atli Örvarsson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Music",
+            "Source: https://hans-zimmer.com/product/angels-demons/"
+        ]
+    },
+    {
+        "id": "film_10260",
+        "question": "In Angels & Demons, which music award recognised Hans Zimmer's contribution in the Top Box Office Films category?",
+        "answers": [
+            "A Grammy Award",
+            "An ASCAP Award",
+            "A BAFTA Film Award",
+            "A Golden Globe"
+        ],
+        "correctAnswer": "An ASCAP Award",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Angels & Demons",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Angels & Demons",
+            "2009",
+            "Mystery thriller",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Angels_%26_Demons_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_10261",
+        "question": "In Inferno, what happens to Zobrist while he is being pursued at the start?",
+        "answers": [
+            "He jumps from a tower",
+            "He boards a train to Venice",
+            "He hides in a museum",
+            "He is arrested at the hospital"
+        ],
+        "correctAnswer": "He jumps from a tower",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10262",
+        "question": "In Inferno, who opens fire in the hospital corridor, forcing Langdon and Sienna to flee?",
+        "answers": [
+            "Bouchard",
+            "Sinskey",
+            "Sims",
+            "Vayentha"
+        ],
+        "correctAnswer": "Vayentha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10263",
+        "question": "In Inferno, what prompts Sims to turn against his former client?",
+        "answers": [
+            "Bouchard threatens to expose his company",
+            "Sienna hands him the death mask",
+            "He views the video Zobrist left with him",
+            "He learns Langdon has joined Zobrist"
+        ],
+        "correctAnswer": "He views the video Zobrist left with him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10264",
+        "question": "In Inferno, what lie does Bouchard tell Langdon and Sienna about Sinskey?",
+        "answers": [
+            "She hired Vayentha to protect them",
+            "She stole Dante's death mask",
+            "She is pursuing Zobrist's creation for personal gain",
+            "She arranged Langdon's journey to Istanbul"
+        ],
+        "correctAnswer": "She is pursuing Zobrist's creation for personal gain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10265",
+        "question": "In Inferno, which Istanbul landmark does Langdon identify while tracing the final clue?",
+        "answers": [
+            "Galata Tower",
+            "Topkapı Palace",
+            "Dolmabahçe Palace",
+            "Hagia Sophia"
+        ],
+        "correctAnswer": "Hagia Sophia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10266",
+        "question": "In Inferno, in which subterranean landmark does the climax take place?",
+        "answers": [
+            "The Basilica Cistern",
+            "The Theodosius Cistern",
+            "The Binbirdirek Cistern",
+            "The Nuruosmaniye Mosque crypt"
+        ],
+        "correctAnswer": "The Basilica Cistern",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10267",
+        "question": "In Inferno, who plays Christophe Bouchard?",
+        "answers": [
+            "Irrfan Khan",
+            "Omar Sy",
+            "Ben Foster",
+            "Paul Ritter"
+        ],
+        "correctAnswer": "Omar Sy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10268",
+        "question": "In Inferno, who plays the Consortium agent Vayentha?",
+        "answers": [
+            "Felicity Jones",
+            "Sidse Babett Knudsen",
+            "Ida Darvish",
+            "Ana Ularu"
+        ],
+        "correctAnswer": "Ana Ularu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10269",
+        "question": "In Inferno, who plays Arbogast, who works for Sims?",
+        "answers": [
+            "Omar Sy",
+            "Irrfan Khan",
+            "Paul Ritter",
+            "Ben Foster"
+        ],
+        "correctAnswer": "Paul Ritter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Inferno_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_10270",
+        "question": "In Inferno, which Central European capital hosted studio work for the film?",
+        "answers": [
+            "Prague",
+            "Budapest",
+            "Vienna",
+            "Bratislava"
+        ],
+        "correctAnswer": "Budapest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Production",
+            "Source: https://visanity.com/film-locations/da-vinci-code-filming-locations/"
+        ]
+    },
+    {
+        "id": "film_10271",
+        "question": "In Inferno, which organisation recognised Hans Zimmer for the film in its Top Box Office Films category?",
+        "answers": [
+            "ASCAP",
+            "The Recording Academy",
+            "BAFTA",
+            "The European Film Academy"
+        ],
+        "correctAnswer": "ASCAP",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Inferno",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: Inferno",
+            "2016",
+            "Mystery thriller",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt3062096/awards/"
+        ]
     }
 ];
