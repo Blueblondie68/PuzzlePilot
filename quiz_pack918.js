@@ -2761,5 +2761,810 @@ module.exports = [
             "Cast",
             "Source: https://www.primevideo.com/detail/0OT6RCUB7AUGNRE1FW8HF01WVQ"
         ]
+    },
+    {
+        "id": "film_10720",
+        "question": "In Friday the 13th (1980), who warns Annie against going to the camp when she stops in town?",
+        "answers": [
+            "Crazy Ralph",
+            "Steve Christy",
+            "Bill Brown",
+            "Officer Dorf"
+        ],
+        "correctAnswer": "Crazy Ralph",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10721",
+        "question": "In Friday the 13th (1980), what does Alice use to kill Mrs Voorhees during their fight by the lake?",
+        "answers": [
+            "An axe",
+            "A machete",
+            "An oar",
+            "A kitchen knife"
+        ],
+        "correctAnswer": "A machete",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10722",
+        "question": "In Friday the 13th (1980), who plays the young Jason who appears in the lake sequence?",
+        "answers": [
+            "Warrington Gillette",
+            "Larry Zerner",
+            "Ari Lehman",
+            "Ted White"
+        ],
+        "correctAnswer": "Ari Lehman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10723",
+        "question": "In Friday the 13th (1980), who plays the camp owner Steve Christy?",
+        "answers": [
+            "Harry Crosby",
+            "Kevin Bacon",
+            "Mark Nelson",
+            "Peter Brouwer"
+        ],
+        "correctAnswer": "Peter Brouwer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10724",
+        "question": "In Friday the 13th (1980), which state is home to the camp used as the main filming location?",
+        "answers": [
+            "New York",
+            "New Jersey",
+            "Connecticut",
+            "Massachusetts"
+        ],
+        "correctAnswer": "New Jersey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10725",
+        "question": "In Friday the 13th Part 2, what does Ginny find on Jason's shrine in the shack?",
+        "answers": [
+            "Pamela Voorhees's head",
+            "His childhood photographs",
+            "Alice's sketchbook",
+            "A counsellor's uniform"
+        ],
+        "correctAnswer": "Pamela Voorhees's head",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part 2",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part 2",
+            "1981",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
+        ]
+    },
+    {
+        "id": "film_10726",
+        "question": "In Friday the 13th Part 2, which counsellor stays behind in town when several others return to the camp?",
+        "answers": [
+            "Paul",
+            "Jeff",
+            "Mark",
+            "Ted"
+        ],
+        "correctAnswer": "Ted",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part 2",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part 2",
+            "1981",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
+        ]
+    },
+    {
+        "id": "film_10727",
+        "question": "In Friday the 13th Part 2, who plays wheelchair user Mark?",
+        "answers": [
+            "Bill Randolph",
+            "John Furey",
+            "Tom McBride",
+            "Stu Charno"
+        ],
+        "correctAnswer": "Tom McBride",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part 2",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part 2",
+            "1981",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
+        ]
+    },
+    {
+        "id": "film_10728",
+        "question": "In Friday the 13th Part III, what does Chris use to strike Jason in the head during their final fight in the barn?",
+        "answers": [
+            "A machete",
+            "A hammer",
+            "An axe",
+            "A shovel"
+        ],
+        "correctAnswer": "An axe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part III",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part III",
+            "1982",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
+        ]
+    },
+    {
+        "id": "film_10729",
+        "question": "In Friday the 13th Part III, who plays Vera Sanchez?",
+        "answers": [
+            "Dana Kimmell",
+            "Tracie Savage",
+            "Rachel Howard",
+            "Catherine Parks"
+        ],
+        "correctAnswer": "Catherine Parks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part III",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part III",
+            "1982",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
+        ]
+    },
+    {
+        "id": "film_10730",
+        "question": "In Friday the 13th: The Final Chapter, where does Jason revive after being taken from Higgins Haven?",
+        "answers": [
+            "A hospital morgue",
+            "The Crystal Lake police station",
+            "A cabin near the Jarvis house",
+            "A funeral home"
+        ],
+        "correctAnswer": "A hospital morgue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: The Final Chapter",
+            "1984",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10731",
+        "question": "In Friday the 13th: The Final Chapter, who plays Rob Dier?",
+        "answers": [
+            "Crispin Glover",
+            "Erich Anderson",
+            "Lawrence Monoson",
+            "Peter Barton"
+        ],
+        "correctAnswer": "Erich Anderson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: The Final Chapter",
+            "1984",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10732",
+        "question": "In Friday the 13th: The Final Chapter, who plays Jason in the fourth film?",
+        "answers": [
+            "Richard Brooker",
+            "C. J. Graham",
+            "Kane Hodder",
+            "Ted White"
+        ],
+        "correctAnswer": "Ted White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: The Final Chapter",
+            "1984",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_10733",
+        "question": "In Friday the 13th: A New Beginning, which Pinehurst resident kills Joey after Joey approaches him with a chocolate bar?",
+        "answers": [
+            "Tommy",
+            "Reggie",
+            "Vic",
+            "Roy"
+        ],
+        "correctAnswer": "Vic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: A New Beginning",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: A New Beginning",
+            "1985",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
+        ]
+    },
+    {
+        "id": "film_10734",
+        "question": "In Friday the 13th: A New Beginning, who plays Pinehurst resident Violet?",
+        "answers": [
+            "Debi Sue Voorhees",
+            "Tiffany Helm",
+            "Melanie Kinnaman",
+            "Juliette Cummins"
+        ],
+        "correctAnswer": "Tiffany Helm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: A New Beginning",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: A New Beginning",
+            "1985",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
+        ]
+    },
+    {
+        "id": "film_10735",
+        "question": "In Friday the 13th: A New Beginning, who plays paramedic Roy Burns?",
+        "answers": [
+            "Dick Wieand",
+            "John Shepherd",
+            "Vernon Washington",
+            "Mark Venturini"
+        ],
+        "correctAnswer": "Dick Wieand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: A New Beginning",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: A New Beginning",
+            "1985",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
+        ]
+    },
+    {
+        "id": "film_10736",
+        "question": "In Friday the 13th Part VI: Jason Lives, who accompanies Tommy to Jason's grave at the start?",
+        "answers": [
+            "Allen Hawes",
+            "Sheriff Garris",
+            "Martin the caretaker",
+            "Deputy Rick Cologne"
+        ],
+        "correctAnswer": "Allen Hawes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VI: Jason Lives",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VI: Jason Lives",
+            "1986",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+        ]
+    },
+    {
+        "id": "film_10737",
+        "question": "In Friday the 13th Part VI: Jason Lives, why does Tommy insist on taking Jason back to the lake?",
+        "answers": [
+            "He believes the sheriff is waiting there with reinforcements",
+            "He believes Jason must be returned to the place where he originally drowned",
+            "He thinks Jason is looking for a boat",
+            "He wants the children to see that Jason is real"
+        ],
+        "correctAnswer": "He believes Jason must be returned to the place where he originally drowned",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VI: Jason Lives",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VI: Jason Lives",
+            "1986",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+        ]
+    },
+    {
+        "id": "film_10738",
+        "question": "In Friday the 13th Part VI: Jason Lives, who plays Sheriff Garris?",
+        "answers": [
+            "Thom Mathews",
+            "Vincent Guastaferro",
+            "David Kagen",
+            "Bob Larkin"
+        ],
+        "correctAnswer": "David Kagen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VI: Jason Lives",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VI: Jason Lives",
+            "1986",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+        ]
+    },
+    {
+        "id": "film_10739",
+        "question": "In Friday the 13th Part VII: The New Blood, when Tina tries to bring her father back, whom does she unintentionally release from the lake?",
+        "answers": [
+            "Tommy Jarvis",
+            "Dr Crews",
+            "Nick",
+            "Jason"
+        ],
+        "correctAnswer": "Jason",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VII: The New Blood",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VII: The New Blood",
+            "1988",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
+        ]
+    },
+    {
+        "id": "film_10740",
+        "question": "In Friday the 13th Part VII: The New Blood, who plays Tina's mother Amanda?",
+        "answers": [
+            "Susan Jennifer Sullivan",
+            "Susan Blu",
+            "Lar Park Lincoln",
+            "Heidi Kozak"
+        ],
+        "correctAnswer": "Susan Blu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VII: The New Blood",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VII: The New Blood",
+            "1988",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
+        ]
+    },
+    {
+        "id": "film_10741",
+        "question": "In Friday the 13th Part VII: The New Blood, who plays Nick, who befriends Tina?",
+        "answers": [
+            "Kevin Spirtas",
+            "William Butler",
+            "Terry Kiser",
+            "John Otrin"
+        ],
+        "correctAnswer": "Kevin Spirtas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VII: The New Blood",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VII: The New Blood",
+            "1988",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
+        ]
+    },
+    {
+        "id": "film_10742",
+        "question": "In Friday the 13th Part VIII: Jason Takes Manhattan, what does Rennie repeatedly see during her journey?",
+        "answers": [
+            "Visions of the camp burning",
+            "Visions of her uncle drowning",
+            "Visions of her classmates as children",
+            "Visions of Jason as a boy"
+        ],
+        "correctAnswer": "Visions of Jason as a boy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VIII: Jason Takes Manhattan",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+            "1989",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
+        ]
+    },
+    {
+        "id": "film_10743",
+        "question": "In Friday the 13th Part VIII: Jason Takes Manhattan, who plays amateur boxer Julius Gaw?",
+        "answers": [
+            "Scott Reeves",
+            "Peter Mark Richman",
+            "Vincent Craig Dupree",
+            "Gordon Currie"
+        ],
+        "correctAnswer": "Vincent Craig Dupree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VIII: Jason Takes Manhattan",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+            "1989",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
+        ]
+    },
+    {
+        "id": "film_10744",
+        "question": "In Jason Goes to Hell: The Final Friday, what weapon does Creighton Duke give Jessica to use against Jason?",
+        "answers": [
+            "A silver machete",
+            "A shotgun",
+            "A mystical dagger",
+            "A spear gun"
+        ],
+        "correctAnswer": "A mystical dagger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+        ]
+    },
+    {
+        "id": "film_10745",
+        "question": "In Jason Goes to Hell: The Final Friday, who plays television reporter Robert Campbell?",
+        "answers": [
+            "John D. LeMay",
+            "Steven Williams",
+            "Rusty Schwimmer",
+            "Steven Culp"
+        ],
+        "correctAnswer": "Steven Culp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+        ]
+    },
+    {
+        "id": "film_10746",
+        "question": "In Jason X, what transforms Jason after KM-14 damages his body?",
+        "answers": [
+            "The medical station's nanotechnology",
+            "An experimental military serum",
+            "The ship's radiation shield",
+            "A virtual-reality simulator"
+        ],
+        "correctAnswer": "The medical station's nanotechnology",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jason_X"
+        ]
+    },
+    {
+        "id": "film_10747",
+        "question": "In Jason X, who plays Sergeant Brodski?",
+        "answers": [
+            "Chuck Campbell",
+            "Peter Mensah",
+            "Jonathan Potts",
+            "Boyd Banks"
+        ],
+        "correctAnswer": "Peter Mensah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jason_X"
+        ]
+    },
+    {
+        "id": "film_10748",
+        "question": "In Jason X, who returns to play Jason in the tenth film?",
+        "answers": [
+            "Ken Kirzinger",
+            "Derek Mears",
+            "C. J. Graham",
+            "Kane Hodder"
+        ],
+        "correctAnswer": "Kane Hodder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jason_X"
+        ]
+    },
+    {
+        "id": "film_10749",
+        "question": "In Freddy vs. Jason, why does Freddy turn against Jason after bringing him to Springwood?",
+        "answers": [
+            "Jason has found a way to destroy Hypnocil",
+            "Jason has taken over Freddy's boiler room",
+            "Jason is killing people Freddy intended to claim himself",
+            "Jason has told the teenagers how to pull Freddy into reality"
+        ],
+        "correctAnswer": "Jason is killing people Freddy intended to claim himself",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
+        ]
+    },
+    {
+        "id": "film_10750",
+        "question": "In Freddy vs. Jason, who plays Charlie Linderman?",
+        "answers": [
+            "Jason Ritter",
+            "Chris Marquette",
+            "Brendan Fletcher",
+            "Kyle Labine"
+        ],
+        "correctAnswer": "Chris Marquette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
+        ]
+    },
+    {
+        "id": "film_10751",
+        "question": "In Friday the 13th (2009), whose necklace does Whitney use to distract Jason?",
+        "answers": [
+            "Pamela Voorhees's",
+            "Jenna's",
+            "Her own",
+            "Bree's"
+        ],
+        "correctAnswer": "Pamela Voorhees's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10752",
+        "question": "In Friday the 13th (2009), who plays Jenna?",
+        "answers": [
+            "Danielle Panabaker",
+            "Amanda Righetti",
+            "Julianna Guill",
+            "Willa Ford"
+        ],
+        "correctAnswer": "Danielle Panabaker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10753",
+        "question": "In Friday the 13th (2009), who plays Trent, whose family owns the holiday house?",
+        "answers": [
+            "Jared Padalecki",
+            "Travis Van Winkle",
+            "Aaron Yoo",
+            "Ryan Hansen"
+        ],
+        "correctAnswer": "Travis Van Winkle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10754",
+        "question": "In Crystal Lake Memories: The Complete History of Friday the 13th, who directed the retrospective documentary?",
+        "answers": [
+            "Peter M. Bracke",
+            "Thommy Hutson",
+            "Daniel Farrands",
+            "Andrew Kasch"
+        ],
+        "correctAnswer": "Daniel Farrands",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crystal Lake Memories: The Complete History of Friday the 13th",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Crystal Lake Memories: The Complete History of Friday the 13th",
+            "2013",
+            "Slasher horror",
+            "Production",
+            "Source: https://www.imdb.com/title/tt2396421/fullcredits/"
+        ]
     }
 ];
