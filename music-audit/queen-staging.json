@@ -11873,11 +11873,19 @@
         "carpenters-staging.json",
         "cilla-black-picture-staging.json",
         "cilla-black-written-staging.json",
-        "dave-stewart-staging.json"
+        "dave-stewart-staging.json",
+        "eurythmics-staging.json",
+        "liberty-x-staging.json",
+        "marcella-detroit-staging.json",
+        "shakespears-sister-staging.json",
+        "siobhan-fahey-staging.json",
+        "tourists-staging.json",
+        "weather-girls-staging.json"
       ],
-      "questions": 3131,
+      "questions": 3974,
       "exactMatches": [],
-      "errors": []
+      "errors": [],
+      "complete": true
     }
   }
 }
