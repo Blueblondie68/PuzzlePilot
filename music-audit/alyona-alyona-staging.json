@@ -1,0 +1,536 @@
+{
+  "artist": "alyona alyona",
+  "proposedPack": null,
+  "status": "STAGING — first research pass; full catalogue, source cross-checks, whole-bank duplicate and ID validation, pictures and eligible lyrics remain outstanding; no live connection",
+  "originalPacks": [
+    138
+  ],
+  "questions": [
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What is alyona alyona's surname at birth?",
+      "answers": [
+        "Savranenko",
+        "Shemaieva",
+        "Klymenko",
+        "Chilibi"
+      ],
+      "correctAnswer": "Savranenko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What was alyona alyona's profession before her music breakthrough?",
+      "answers": [
+        "Fashion designer",
+        "Kindergarten educator",
+        "Radio presenter",
+        "Dance teacher"
+      ],
+      "correctAnswer": "Kindergarten educator",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which record label did alyona alyona co-found?",
+      "answers": [
+        "Comp Music",
+        "Universal Music Polska",
+        "ENKO",
+        "Moon Records"
+      ],
+      "correctAnswer": "ENKO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Under what earlier alias did alyona alyona write music?",
+      "answers": [
+        "Miss Aly",
+        "Alona J",
+        "Alyona K",
+        "Alyona Al.kaida"
+      ],
+      "correctAnswer": "Alyona Al.kaida",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which song launched alyona alyona's career under her current name in 2018?",
+      "answers": [
+        "Rybky",
+        "Padlo",
+        "Gory",
+        "Dai Boh"
+      ],
+      "correctAnswer": "Rybky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What was alyona alyona's debut studio album?",
+      "answers": [
+        "V khati MA",
+        "Pushka",
+        "Galas",
+        "Lava"
+      ],
+      "correctAnswer": "Pushka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which year was alyona alyona's album Pushka released?",
+      "answers": [
+        "2021",
+        "2023",
+        "2019",
+        "2017"
+      ],
+      "correctAnswer": "2019",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which mini-album followed Pushka in 2019?",
+      "answers": [
+        "Lava",
+        "Dai Boh",
+        "Galas",
+        "V khati MA"
+      ],
+      "correctAnswer": "V khati MA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://www.youtube.com/channel/UCX74kjhVcdu05Dm54BnQgyw"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which 2021 alyona alyona album features collaborators from several countries?",
+      "answers": [
+        "Galas",
+        "Pushka",
+        "V khati MA",
+        "Lava"
+      ],
+      "correctAnswer": "Galas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many tracks were on alyona alyona's love-themed Lava mini-album?",
+      "answers": [
+        "15",
+        "7",
+        "4",
+        "10"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Canadian rapper collaborated on alyona alyona's Galas?",
+      "answers": [
+        "Kardinal Offishall",
+        "Shad",
+        "Dax",
+        "Drake"
+      ],
+      "correctAnswer": "Dax",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Israeli musician appears among the collaborators on Galas?",
+      "answers": [
+        "Netta",
+        "Noa Kirel",
+        "Dana International",
+        "Noga Erez"
+      ],
+      "correctAnswer": "Noga Erez",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist from Mexico collaborated on Galas?",
+      "answers": [
+        "Yoss Bones",
+        "Thalía",
+        "Paulina Rubio",
+        "Danna Paola"
+      ],
+      "correctAnswer": "Yoss Bones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which film featured alyona alyona and the song Your Day?",
+      "answers": [
+        "The Rising Hawk",
+        "The Best Weekend",
+        "The Guide",
+        "The Stronghold"
+      ],
+      "correctAnswer": "The Best Weekend",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Film",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which alyona alyona album won the 2020 Aprize award for best Ukrainian album?",
+      "answers": [
+        "Lava",
+        "V khati MA",
+        "Pushka",
+        "Galas"
+      ],
+      "correctAnswer": "Pushka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which festival presented alyona alyona with the Anchor Award?",
+      "answers": [
+        "Sziget Festival",
+        "Pohoda Festival",
+        "Iceland Airwaves",
+        "Reeperbahn Festival"
+      ],
+      "correctAnswer": "Reeperbahn Festival",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which song earned alyona alyona and Alina Pash the 2020 YUNA award for best hip-hop hit?",
+      "answers": [
+        "Padlo",
+        "Gory",
+        "Rybky",
+        "Your Day"
+      ],
+      "correctAnswer": "Padlo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which group collaborated with alyona alyona on the 2021 YUNA-winning hip-hop song Gory?",
+      "answers": [
+        "The Hardkiss",
+        "KALUSH",
+        "ONUKA",
+        "Go_A"
+      ],
+      "correctAnswer": "KALUSH",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which European music prize awarded alyona alyona its Public Choice Award in 2021?",
+      "answers": [
+        "European Border Breakers Awards",
+        "European Festival Awards",
+        "Music Moves Europe Talent Awards",
+        "MTV Europe Music Awards"
+      ],
+      "correctAnswer": "Music Moves Europe Talent Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What is the title of alyona alyona and Jerry Heil's 2022 EP?",
+      "answers": [
+        "Galas",
+        "Lava",
+        "Pushka",
+        "Dai Boh"
+      ],
+      "correctAnswer": "Dai Boh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which country did alyona alyona and Jerry Heil represent at Eurovision 2024?",
+      "answers": [
+        "Ukraine",
+        "Poland",
+        "Lithuania",
+        "Moldova"
+      ],
+      "correctAnswer": "Ukraine",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What was the UK Official Singles Chart peak of Teresa & Maria by alyona alyona and Jerry Heil?",
+      "answers": [
+        "10",
+        "100",
+        "49",
+        "25"
+      ],
+      "correctAnswer": "100",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who joined alyona alyona on the February 2026 single Батькам?",
+      "answers": [
+        "Alina Pash",
+        "ONUKA",
+        "TARABAROVA",
+        "Jerry Heil"
+      ],
+      "correctAnswer": "TARABAROVA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist collaborated with alyona alyona on the November 2026 single Лють?",
+      "answers": [
+        "Dax",
+        "KALUSH",
+        "ECKO",
+        "KHAYAT"
+      ],
+      "correctAnswer": "KHAYAT",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Complete the title of alyona alyona's October 2026 single: Холодний ___.",
+      "answers": [
+        "дощ",
+        "сніг",
+        "вітер",
+        "день"
+      ],
+      "correctAnswer": "дощ",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Missing title word",
+        "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
+      ],
+      "dailyEligible": true
+    }
+  ]
+}
