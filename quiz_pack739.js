@@ -4007,27 +4007,29 @@ module.exports = [
     },
     {
         "id": "film_5537",
-        "question": "In Fantastic Beasts and Where to Find Them, who was the director of photography?",
+        "question": "Which film won the BAFTA for Outstanding British Film ahead of Fantastic Beasts and Where to Find Them?",
         "answers": [
-            "George Richmond",
-            "Bruno Delbonnel",
-            "Eduardo Serra",
-            "Philippe Rousselot"
+            "American Honey",
+            "Denial",
+            "Under the Shadow",
+            "I, Daniel Blake"
         ],
-        "correctAnswer": "Philippe Rousselot",
-        "difficulty": "Hard",
+        "correctAnswer": "I, Daniel Blake",
+        "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Fantastic Beasts and Where to Find Them",
         "category": "Film",
         "tags": [
             "Fantastic Beasts franchise",
+            "Wizarding World",
             "Film: Fantastic Beasts and Where to Find Them",
             "2016",
-            "Wizarding World",
             "Fantasy",
             "Adventure",
-            "Production",
-            "Source: https://filmsandfestivals.britishcouncil.org/projects/fantastic-beasts-and-where-to-find-them"
+            "Character: Jacob Kowalski",
+            "Actor: Dan Fogler",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2017"
         ]
     },
     {
@@ -4053,6 +4055,60 @@ module.exports = [
             "Adventure",
             "Production",
             "Source: https://www.sev.gob.mx/clasesdesdecasa/documentos/a3a72e38152c91e1bfc9913608b629e0A_F_los_crimenes_de_grindelwald.pdf"
+        ]
+    },
+    {
+        "id": "film_5888",
+        "question": "Who plays the wizarding circus owner Skender in Fantastic Beasts: The Crimes of Grindelwald?",
+        "answers": [
+            "Ólafur Darri Ólafsson",
+            "Callum Turner",
+            "Brontis Jodorowsky",
+            "William Nadylam"
+        ],
+        "correctAnswer": "Ólafur Darri Ólafsson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Beasts: The Crimes of Grindelwald",
+        "category": "Film",
+        "tags": [
+            "Fantastic Beasts franchise",
+            "Wizarding World",
+            "Film: Fantastic Beasts: The Crimes of Grindelwald",
+            "2018",
+            "Fantasy",
+            "Adventure",
+            "Character: Gellert Grindelwald",
+            "Actor: Johnny Depp",
+            "Cast",
+            "Source: https://www.harrypotter.com/news/everything-we-know-about-fantastic-beasts-the-crimes-of-grindelwald-so-far"
+        ]
+    },
+    {
+        "id": "film_5889",
+        "question": "Which member of the screenwriting team also produced Fantastic Beasts: The Secrets of Dumbledore with David Heyman, J. K. Rowling, Lionel Wigram and Tim Lewis?",
+        "answers": [
+            "Josh Berger",
+            "Neil Blair",
+            "Steve Kloves",
+            "Michael Sharp"
+        ],
+        "correctAnswer": "Steve Kloves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Beasts: The Secrets of Dumbledore",
+        "category": "Film",
+        "tags": [
+            "Fantastic Beasts franchise",
+            "Wizarding World",
+            "Film: Fantastic Beasts: The Secrets of Dumbledore",
+            "2022",
+            "Fantasy",
+            "Adventure",
+            "Character: Gellert Grindelwald",
+            "Actor: Mads Mikkelsen",
+            "Production",
+            "Source: https://www.fantasticbeasts.com/"
         ]
     }
 ];

@@ -7353,14 +7353,14 @@ module.exports = [
     },
     {
         "id": "film_5421",
-        "question": "In Live and Let Die, how does Bond manage to make the Lovers card appear when Solitaire offers him a reading?",
+        "question": "Which henchman does Sheriff J. W. Pepper apprehend during the Louisiana boat chase in Live and Let Die?",
         "answers": [
-            "He takes the card from her first reading",
-            "He uses a magnetic table to bring it to the top",
-            "He gives her a deck made up entirely of Lovers cards",
-            "He gets Quarrel Jr. to replace the chosen card behind her back"
+            "Tee Hee",
+            "Whisper",
+            "Baron Samedi",
+            "Adam"
         ],
-        "correctAnswer": "He gives her a deck made up entirely of Lovers cards",
+        "correctAnswer": "Adam",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Live and Let Die",
@@ -7373,19 +7373,19 @@ module.exports = [
             "Storyline",
             "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+            "Source: https://www.007.com/focus-week-sheriff-j-w-pepper/"
         ]
     },
     {
         "id": "film_5422",
-        "question": "In The Man with the Golden Gun, how does Bond fool Scaramanga during the duel in the funhouse?",
+        "question": "Who plays Rodney, the gangster brought to Scaramanga’s island in the opening of The Man with the Golden Gun?",
         "answers": [
-            "He leaves his watch playing a recording of his footsteps",
-            "He takes the place of the wax figure of himself",
-            "He poses as Nick Nack",
-            "He hides in the observation booth and speaks over a microphone"
+            "Richard Loo",
+            "Soon-Tek Oh",
+            "Clifton James",
+            "Marc Lawrence"
         ],
-        "correctAnswer": "He takes the place of the wax figure of himself",
+        "correctAnswer": "Marc Lawrence",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Man with the Golden Gun",
@@ -7395,10 +7395,10 @@ module.exports = [
             "Film: The Man with the Golden Gun",
             "1974",
             "Action",
-            "Storyline",
+            "Cast",
             "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+            "Source: https://www.007.com/page/2/?cat=missions&id=tnd"
         ]
     },
     {
@@ -7428,52 +7428,52 @@ module.exports = [
     },
     {
         "id": "film_5424",
-        "question": "In Moonraker, what does Bond discover in the laboratory behind Drax's Venetian glassworks?",
+        "question": "What unusual lens material was used to film the opening mid-air fight in Moonraker?",
         "answers": [
-            "A toxin that kills humans but leaves animals unharmed",
-            "A counterfeit banknote press",
-            "The stolen shuttle's flight recorder",
-            "A nuclear warhead in a display case"
+            "Quartz",
+            "Sapphire",
+            "Crown glass",
+            "Plastic"
         ],
-        "correctAnswer": "A toxin that kills humans but leaves animals unharmed",
+        "correctAnswer": "Plastic",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Moonraker",
         "category": "Film",
         "tags": [
             "James Bond franchise",
+            "Eon Productions James Bond series",
             "Film: Moonraker",
             "1979",
             "Action",
-            "Storyline",
-            "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Moonraker_(film)"
+            "Production",
+            "Source: https://www.007.com/moonraker/"
         ]
     },
     {
         "id": "film_5425",
-        "question": "In Moonraker, what convinces Jaws to turn against Drax aboard the space station?",
+        "question": "Over which US state was the opening mid-air fight for Moonraker filmed?",
         "answers": [
-            "Drax admits sabotaging his parachute",
-            "Bond shows him a recording of Drax betraying him in Rio",
-            "Dolly tells him she works for the CIA",
-            "He realises Drax's ideal society has no place for him or Dolly"
+            "Florida",
+            "Arizona",
+            "California",
+            "Nevada"
         ],
-        "correctAnswer": "He realises Drax's ideal society has no place for him or Dolly",
+        "correctAnswer": "California",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Moonraker",
         "category": "Film",
         "tags": [
             "James Bond franchise",
+            "Eon Productions James Bond series",
             "Film: Moonraker",
             "1979",
             "Action",
-            "Storyline",
-            "Eon Productions James Bond series",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Moonraker_(film)"
+            "Production",
+            "Source: https://www.007.com/moonraker/"
         ]
     },
     {
@@ -8307,6 +8307,506 @@ module.exports = [
             "Eon Productions James Bond series",
             "Spy Films",
             "Source: https://www.bafta.org/awards/film/british-art-direction-colour/"
+        ]
+    },
+    {
+        "id": "film_5797",
+        "question": "Who leaves Bond trapped aboard a plane in mid-air in You Only Live Twice?",
+        "answers": [
+            "Helga Brandt",
+            "Aki",
+            "Kissy Suzuki",
+            "Mr Osato"
+        ],
+        "correctAnswer": "Helga Brandt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/bond-is-abandoned-mid-air/"
+        ]
+    },
+    {
+        "id": "film_5798",
+        "question": "As well as playing Baron Samedi in Live and Let Die, what did Geoffrey Holder choreograph?",
+        "answers": [
+            "The fights on the train",
+            "The dances in the ritual scenes",
+            "The movements in the title sequence",
+            "The confrontations in the New Orleans streets"
+        ],
+        "correctAnswer": "The dances in the ritual scenes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/page/12/?cat=missions&id=tnd"
+        ]
+    },
+    {
+        "id": "film_5799",
+        "question": "In which category was Burt Bacharach’s score for the 1967 Casino Royale nominated at the 1968 Grammys?",
+        "answers": [
+            "Best Instrumental Performance",
+            "Best Contemporary Album",
+            "Best Original Score Written for a Motion Picture or a Television Show",
+            "Best Pop Instrumental Arrangement"
+        ],
+        "correctAnswer": "Best Original Score Written for a Motion Picture or a Television Show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Non-Eon James Bond film",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.grammy.com/albums/casino-royale-album/"
+        ]
+    },
+    {
+        "id": "film_5813",
+        "question": "Which production designer devised Largo’s two-part yacht for Thunderball?",
+        "answers": [
+            "Ken Adam",
+            "Peter Lamont",
+            "Syd Cain",
+            "Willy Holt"
+        ],
+        "correctAnswer": "Ken Adam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Thunderball",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Thunderball",
+            "1965",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/bond-fights-largo-in-thunderball/"
+        ]
+    },
+    {
+        "id": "film_5814",
+        "question": "Who plays Plenty O’Toole in Diamonds Are Forever?",
+        "answers": [
+            "Jill St. John",
+            "Lana Wood",
+            "Lola Larson",
+            "Trina Parks"
+        ],
+        "correctAnswer": "Lana Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/47/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5815",
+        "question": "Which two Golden Globe categories nominated The Spy Who Loved Me?",
+        "answers": [
+            "Original Score and Original Song",
+            "Original Score and Motion Picture – Drama",
+            "Original Song and Supporting Actress",
+            "Screenplay and Original Song"
+        ],
+        "correctAnswer": "Original Score and Original Song",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/spy-who-loved-me-the/"
+        ]
+    },
+    {
+        "id": "film_5816",
+        "question": "Who plays Professor Dent, the geologist working for Dr No in Dr. No?",
+        "answers": [
+            "Jack Lord",
+            "John Kitzmiller",
+            "Bernard Lee",
+            "Anthony Dawson"
+        ],
+        "correctAnswer": "Anthony Dawson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/5/?cat=trailers&id=tb"
+        ]
+    },
+    {
+        "id": "film_5817",
+        "question": "Who designed the main titles for Dr. No?",
+        "answers": [
+            "Maurice Binder",
+            "Robert Brownjohn",
+            "Daniel Kleinman",
+            "Saul Bass"
+        ],
+        "correctAnswer": "Maurice Binder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/page/54/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5818",
+        "question": "Who plays Vida, one of the two women who fight at the camp in From Russia with Love?",
+        "answers": [
+            "Martine Beswick",
+            "Aliza Gur",
+            "Daniela Bianchi",
+            "Nadja Regin"
+        ],
+        "correctAnswer": "Aliza Gur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "From Russia with Love",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: From Russia with Love",
+            "1963",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.gettyimages.co.uk/detail/news-photo/english-actress-martine-beswick-and-israeli-actress-aliza-news-photo/523219849"
+        ]
+    },
+    {
+        "id": "film_5819",
+        "question": "Who plays Felix Leiter, the CIA contact who asks Bond to look into Goldfinger’s activities in Miami in Goldfinger?",
+        "answers": [
+            "Jack Lord",
+            "Rik Van Nutter",
+            "Cec Linder",
+            "Norman Burton"
+        ],
+        "correctAnswer": "Cec Linder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/focus-of-the-week-jill-masterson/"
+        ]
+    },
+    {
+        "id": "film_5820",
+        "question": "Which former RAF wing commander designed the autogyro used as Little Nellie in You Only Live Twice?",
+        "answers": [
+            "Ken Adam",
+            "Bill Suitor",
+            "John Stears",
+            "Ken Wallis"
+        ],
+        "correctAnswer": "Ken Wallis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/you-only-live-twice-2/"
+        ]
+    },
+    {
+        "id": "film_5821",
+        "question": "Who performs Do You Know How Christmas Trees Are Grown? on the soundtrack to On Her Majesty’s Secret Service?",
+        "answers": [
+            "Nina",
+            "Lulu",
+            "Shirley Bassey",
+            "Nancy Sinatra"
+        ],
+        "correctAnswer": "Nina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://www.007.com/on-her-majestys-secret-service-remastered-expanded-2-cd-release/"
+        ]
+    },
+    {
+        "id": "film_5822",
+        "question": "What aristocratic title does Blofeld claim in On Her Majesty’s Secret Service?",
+        "answers": [
+            "Count Lippe",
+            "Comte Balthazar de Bleuchamp",
+            "Comte de Rochefort",
+            "Prince Kamal Khan"
+        ],
+        "correctAnswer": "Comte Balthazar de Bleuchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/focus-of-the-week-ernst-stavro-blofeld-telly-savalas/"
+        ]
+    },
+    {
+        "id": "film_5823",
+        "question": "Which film beat The Spy Who Loved Me to the 1978 Oscar for Original Score?",
+        "answers": [
+            "Close Encounters of the Third Kind",
+            "Julia",
+            "Star Wars",
+            "Mohammad – Messenger of God"
+        ],
+        "correctAnswer": "Star Wars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1978"
+        ]
+    },
+    {
+        "id": "film_5824",
+        "question": "Who plays Bibi Dahl’s trainer Jacoba Brink in For Your Eyes Only?",
+        "answers": [
+            "Lynn-Holly Johnson",
+            "Cassandra Harris",
+            "Carole Bouquet",
+            "Jill Bennett"
+        ],
+        "correctAnswer": "Jill Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "For Your Eyes Only",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: For Your Eyes Only",
+            "1981",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_fyeo.htm"
+        ]
+    },
+    {
+        "id": "film_5825",
+        "question": "Who performs Have No Fear, Bond Is Here over the end titles of the 1967 Casino Royale?",
+        "answers": [
+            "Mike Redway",
+            "Matt Monro",
+            "Herb Alpert",
+            "Tom Jones"
+        ],
+        "correctAnswer": "Mike Redway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Non-Eon James Bond film",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_cr67.htm"
+        ]
+    },
+    {
+        "id": "film_5830",
+        "question": "For which film did Gordon K. McCallum win the 1972 Oscar for Sound when he was also nominated for Diamonds Are Forever?",
+        "answers": [
+            "The French Connection",
+            "Fiddler on the Roof",
+            "Kotch",
+            "Mary, Queen of Scots"
+        ],
+        "correctAnswer": "Fiddler on the Roof",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1972"
+        ]
+    },
+    {
+        "id": "film_5835",
+        "question": "Who directed Diamonds Are Forever, Sean Connery’s last Bond film for Eon?",
+        "answers": [
+            "Terence Young",
+            "Lewis Gilbert",
+            "Guy Hamilton",
+            "Peter Hunt"
+        ],
+        "correctAnswer": "Guy Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_daf.htm"
+        ]
+    },
+    {
+        "id": "film_5836",
+        "question": "Who directed Roger Moore’s first Bond film, Live and Let Die?",
+        "answers": [
+            "John Glen",
+            "Lewis Gilbert",
+            "Peter Hunt",
+            "Guy Hamilton"
+        ],
+        "correctAnswer": "Guy Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_lald.htm"
+        ]
+    },
+    {
+        "id": "film_5837",
+        "question": "Who directed Moonraker, his third and final Bond film?",
+        "answers": [
+            "Lewis Gilbert",
+            "Guy Hamilton",
+            "John Glen",
+            "Terence Young"
+        ],
+        "correctAnswer": "Lewis Gilbert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Moonraker",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Moonraker",
+            "1979",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_mr.htm"
         ]
     }
 ];

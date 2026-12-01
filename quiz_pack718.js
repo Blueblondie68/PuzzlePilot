@@ -7791,14 +7791,14 @@ module.exports = [
         },
         {
             "id": "film_1409",
-            "question": "Who hands Ethan the trapped Entity after the team reconvenes in London in Mission: Impossible – The Final Reckoning?",
+            "question": "Who plays General Sydney in Mission: Impossible – The Final Reckoning?",
             "answers": [
-                "Paris",
-                "Tapeesa",
-                "Grace",
-                "Theo Degas"
+                "Mark Gatiss",
+                "Nick Offerman",
+                "Shea Whigham",
+                "Holt McCallany"
             ],
-            "correctAnswer": "Grace",
+            "correctAnswer": "Nick Offerman",
             "difficulty": "Medium",
             "dailyEligible": true,
             "topic": "Mission: Impossible – The Final Reckoning",
@@ -7809,12 +7809,12 @@ module.exports = [
                 "2025",
                 "Action",
                 "Spy Films",
-                "Storyline",
                 "Character: Ethan Hunt",
                 "Actor: Tom Cruise",
                 "Character: Grace",
                 "Actor: Hayley Atwell",
-                "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_The_Final_Reckoning"
+                "Cast",
+                "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
             ]
         },
         {
@@ -8091,14 +8091,14 @@ module.exports = [
     },
     {
         "id": "film_5462",
-        "question": "In Mission: Impossible – Ghost Protocol, what does Brandt discover about Julia when Ethan explains the Croatia operation?",
+        "question": "Which Vancouver location doubles for the Seattle pier where the team reunites at the end of Mission: Impossible – Ghost Protocol?",
         "answers": [
-            "She is living under arrest in Russia",
-            "She was the CIA officer who recruited Ethan",
-            "She worked as Moreau's handler",
-            "Her death was staged to protect her"
+            "Granville Island Public Market",
+            "Lonsdale Quay Market",
+            "Canada Place",
+            "Ambleside Park"
         ],
-        "correctAnswer": "Her death was staged to protect her",
+        "correctAnswer": "Granville Island Public Market",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Mission: Impossible – Ghost Protocol",
@@ -8108,9 +8108,13 @@ module.exports = [
             "Film: Mission: Impossible – Ghost Protocol",
             "2011",
             "Action",
-            "Storyline",
             "Spy Films",
-            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
+            "Character: Trevor Hanaway",
+            "Actor: Josh Holloway",
+            "Character: Sabine Moreau",
+            "Actor: Léa Seydoux",
+            "Production",
+            "Source: https://www.moviemaps.org/movies/7e"
         ]
     },
     {
@@ -8711,6 +8715,272 @@ module.exports = [
             "Production",
             "Spy Films",
             "Source: https://www.imdb.com/title/tt0120755/locations/?item=lc0213522"
+        ]
+    },
+    {
+        "id": "film_5841",
+        "question": "Who shares the story credit with David Koepp on the first Mission: Impossible film?",
+        "answers": [
+            "Steven Zaillian",
+            "Robert Towne",
+            "Ronald D. Moore",
+            "Christopher McQuarrie"
+        ],
+        "correctAnswer": "Steven Zaillian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible",
+            "1996",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0117060/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_5842",
+        "question": "Which Star Trek writer shares the story credit for Mission: Impossible 2 with Ronald D. Moore?",
+        "answers": [
+            "Michael Piller",
+            "Brannon Braga",
+            "Jeri Taylor",
+            "Kenneth Biller"
+        ],
+        "correctAnswer": "Brannon Braga",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible 2",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible 2",
+            "2000",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Sean Ambrose",
+            "Actor: Dougray Scott",
+            "Character: Vladimir Nekhorvich",
+            "Actor: Rade Šerbedžija",
+            "Production",
+            "Source: https://www.paramount.com/movies/mission-impossible-ii"
+        ]
+    },
+    {
+        "id": "film_5843",
+        "question": "Who edited Brad Bird’s Mission: Impossible – Ghost Protocol?",
+        "answers": [
+            "Eddie Hamilton",
+            "Maryann Brandon",
+            "Paul Hirsch",
+            "Christian Wagner"
+        ],
+        "correctAnswer": "Paul Hirsch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Ghost Protocol",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Ghost Protocol",
+            "2011",
+            "Action",
+            "Spy Films",
+            "Character: Trevor Hanaway",
+            "Actor: Josh Holloway",
+            "Character: Sabine Moreau",
+            "Actor: Léa Seydoux",
+            "Production",
+            "Source: https://watch.afi.com/movie/mission-impossible-ghost-protocol"
+        ]
+    },
+    {
+        "id": "film_5844",
+        "question": "Who plays the John Lark decoy who fights Ethan and Walker in a Paris bathroom in Mission: Impossible – Fallout?",
+        "answers": [
+            "Joe Egan",
+            "Alix Bénézech",
+            "Wes Bentley",
+            "Liang Yang"
+        ],
+        "correctAnswer": "Liang Yang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://comicbook.com/movies/news/mission-impossible-fallout-fight-scene-tom-cruise-henry-cavill/"
+        ]
+    },
+    {
+        "id": "film_5845",
+        "question": "Which film won the 2019 BAFTA for Sound ahead of Mission: Impossible – Fallout?",
+        "answers": [
+            "Bohemian Rhapsody",
+            "First Man",
+            "A Quiet Place",
+            "A Star Is Born"
+        ],
+        "correctAnswer": "Bohemian Rhapsody",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Fallout",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Fallout",
+            "2018",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2019"
+        ]
+    },
+    {
+        "id": "film_5846",
+        "question": "Complete the title of Lorne Balfe’s soundtrack cue for Mission: Impossible – Dead Reckoning Part One. Rush Hour in _____.",
+        "answers": [
+            "Venice",
+            "Rome",
+            "Vienna",
+            "Abu Dhabi"
+        ],
+        "correctAnswer": "Rome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Dead Reckoning Part One",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Dead Reckoning Part One",
+            "2023",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://music.paramount.com/albums/mission-impossible-dead-reckoning-part-one/"
+        ]
+    },
+    {
+        "id": "film_5847",
+        "question": "Who designed the costumes for Mission: Impossible – The Final Reckoning?",
+        "answers": [
+            "Joanna Johnston",
+            "Penny Rose",
+            "April Ferry",
+            "Jill Taylor"
+        ],
+        "correctAnswer": "Jill Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Erika Sloane",
+            "Actor: Angela Bassett",
+            "Production",
+            "Source: https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+        ]
+    },
+    {
+        "id": "film_5848",
+        "question": "Who plays Brownway in Mission: Impossible III?",
+        "answers": [
+            "Billy Crudup",
+            "Simon Pegg",
+            "Jonathan Rhys Meyers",
+            "Eddie Marsan"
+        ],
+        "correctAnswer": "Eddie Marsan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible III",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible III",
+            "2006",
+            "Action",
+            "Spy Films",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Character: Julia Meade",
+            "Actor: Michelle Monaghan",
+            "Cast",
+            "Source: https://www.the-numbers.com/movie/Mission-Impossible-III"
+        ]
+    },
+    {
+        "id": "film_5849",
+        "question": "Who was the production designer for Mission: Impossible – Rogue Nation?",
+        "answers": [
+            "Scott Chambliss",
+            "James Bissell",
+            "Gary Freeman",
+            "Nathan Crowley"
+        ],
+        "correctAnswer": "James Bissell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Vehicles",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
+        ]
+    },
+    {
+        "id": "film_5850",
+        "question": "Who edited Mission: Impossible – Rogue Nation, the first of Christopher McQuarrie’s films in the series?",
+        "answers": [
+            "Paul Hirsch",
+            "Mary Jo Markey",
+            "Eddie Hamilton",
+            "Christian Wagner"
+        ],
+        "correctAnswer": "Eddie Hamilton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Rogue Nation",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Rogue Nation",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Vehicles",
+            "Character: Ethan Hunt",
+            "Actor: Tom Cruise",
+            "Production",
+            "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
         ]
     }
 ];

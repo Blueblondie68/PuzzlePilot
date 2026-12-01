@@ -6067,14 +6067,14 @@ module.exports = [
     },
     {
         "id": "film_5516",
-        "question": "In Harry Potter and the Chamber of Secrets, how do Fred and George pull the bars from Harry's bedroom window when they arrive to rescue him?",
+        "question": "What model of car has Arthur Weasley enchanted to fly in Harry Potter and the Chamber of Secrets?",
         "answers": [
-            "They point Ron's wand at the window",
-            "They borrow a ladder and lever out the bars",
-            "They persuade Vernon to unlock the bars",
-            "They attach a rope to the flying car"
+            "Morris Minor",
+            "Austin A40",
+            "Ford Anglia",
+            "Hillman Minx"
         ],
-        "correctAnswer": "They attach a rope to the flying car",
+        "correctAnswer": "Ford Anglia",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Harry Potter and the Chamber of Secrets",
@@ -6084,8 +6084,10 @@ module.exports = [
             "Film: Harry Potter and the Chamber of Secrets",
             "2002",
             "Fantasy",
+            "Character: Dobby",
+            "Actor: Toby Jones",
             "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+            "Source: https://www.harrypotter.com/fact-file/objects/the-flying-car"
         ]
     },
     {
@@ -6366,14 +6368,14 @@ module.exports = [
     },
     {
         "id": "film_5529",
-        "question": "In Harry Potter and the Deathly Hallows – Part 1, which character does Xenophilius Lovegood hope to get back by turning Harry over to the Death Eaters?",
+        "question": "Who directed the animated Tale of the Three Brothers sequence in Harry Potter and the Deathly Hallows – Part 1?",
         "answers": [
-            "Ginny Weasley",
-            "Luna Lovegood",
-            "Cho Chang",
-            "Dean Thomas"
+            "David Yates",
+            "Dale Newton",
+            "Stuart Craig",
+            "Ben Hibon"
         ],
-        "correctAnswer": "Luna Lovegood",
+        "correctAnswer": "Ben Hibon",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Harry Potter and the Deathly Hallows – Part 1",
@@ -6383,20 +6385,22 @@ module.exports = [
             "Film: Harry Potter and the Deathly Hallows – Part 1",
             "2010",
             "Fantasy",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1"
+            "Character: Hermione Granger",
+            "Actor: Emma Watson",
+            "Production",
+            "Source: https://www.harrypotter.com/features/tale-of-the-three-brothers"
         ]
     },
     {
         "id": "film_5530",
-        "question": "In Harry Potter and the Deathly Hallows – Part 2, what does Neville lure the Snatchers onto before it is blown up during the Battle of Hogwarts?",
+        "question": "In which BAFTA category were Mike Dowson, Stuart Hilliker and their colleagues nominated for Harry Potter and the Deathly Hallows – Part 2?",
         "answers": [
-            "A wooden bridge",
-            "A moving staircase",
-            "The Astronomy Tower stairs",
-            "A landing stage on the lake"
+            "Sound",
+            "Editing",
+            "Production Design",
+            "Special Visual Effects"
         ],
-        "correctAnswer": "A wooden bridge",
+        "correctAnswer": "Sound",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Harry Potter and the Deathly Hallows – Part 2",
@@ -6406,8 +6410,12 @@ module.exports = [
             "Film: Harry Potter and the Deathly Hallows – Part 2",
             "2011",
             "Fantasy",
-            "Storyline",
-            "Source: https://assets.scriptslug.com/live/pdf/scripts/harry-potter-and-the-deathly-hollows-part-2-2011.pdf"
+            "Character: Hermione Granger",
+            "Actor: Emma Watson",
+            "Character: Bellatrix Lestrange",
+            "Actor: Helena Bonham Carter",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2012"
         ]
     },
     {
@@ -6454,6 +6462,237 @@ module.exports = [
             "Fantasy",
             "Awards",
             "Source: https://www.bafta.org/awards/search/?award-year=2003&search=Stuart+Craig&type=Film"
+        ]
+    },
+    {
+        "id": "film_5879",
+        "question": "Which film beat Harry Potter and the Philosopher's Stone to the BAFTA for Outstanding British Film?",
+        "answers": [
+            "Iris",
+            "Bridget Jones's Diary",
+            "Gosford Park",
+            "Me Without You"
+        ],
+        "correctAnswer": "Gosford Park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Philosopher's Stone",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Philosopher's Stone",
+            "2001",
+            "Fantasy",
+            "Character: Harry Potter",
+            "Actor: Daniel Radcliffe",
+            "Character: Rubeus Hagrid",
+            "Actor: Robbie Coltrane",
+            "Character: Minerva McGonagall",
+            "Actor: Maggie Smith",
+            "Character: Albus Dumbledore",
+            "Actor: Richard Harris",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2002"
+        ]
+    },
+    {
+        "id": "film_5880",
+        "question": "In which BAFTA category were John Midgley and Ray Merrin nominated with their colleagues for Harry Potter and the Chamber of Secrets?",
+        "answers": [
+            "Editing",
+            "Make Up & Hair",
+            "Costume Design",
+            "Sound"
+        ],
+        "correctAnswer": "Sound",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Chamber of Secrets",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Chamber of Secrets",
+            "2002",
+            "Fantasy",
+            "Character: Dobby",
+            "Actor: Toby Jones",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2003"
+        ]
+    },
+    {
+        "id": "film_5881",
+        "question": "Which 2005 BAFTA did Harry Potter and the Prisoner of Azkaban win by public vote?",
+        "answers": [
+            "Orange Film of the Year",
+            "Outstanding British Film",
+            "Children's Feature Film",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Orange Film of the Year",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Prisoner of Azkaban",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Prisoner of Azkaban",
+            "2004",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2005"
+        ]
+    },
+    {
+        "id": "film_5882",
+        "question": "Which film won the Make Up & Hair BAFTA ahead of Harry Potter and the Goblet of Fire?",
+        "answers": [
+            "Charlie and the Chocolate Factory",
+            "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+            "Memoirs of a Geisha",
+            "Pride & Prejudice"
+        ],
+        "correctAnswer": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Goblet of Fire",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Goblet of Fire",
+            "2005",
+            "Fantasy",
+            "Artefact",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2006"
+        ]
+    },
+    {
+        "id": "film_5883",
+        "question": "Which film won the BAFTA for Production Design ahead of Harry Potter and the Order of the Phoenix?",
+        "answers": [
+            "Elizabeth: The Golden Age",
+            "The Golden Compass",
+            "Atonement",
+            "There Will Be Blood"
+        ],
+        "correctAnswer": "Atonement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Order of the Phoenix",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Order of the Phoenix",
+            "2007",
+            "Fantasy",
+            "Character: Harry Potter",
+            "Actor: Daniel Radcliffe",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2008"
+        ]
+    },
+    {
+        "id": "film_5884",
+        "question": "Which two categories brought Harry Potter and the Half-Blood Prince BAFTA nominations?",
+        "answers": [
+            "Cinematography and Costume Design",
+            "Make Up & Hair and Sound",
+            "Editing and Original Music",
+            "Production Design and Special Visual Effects"
+        ],
+        "correctAnswer": "Production Design and Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Half-Blood Prince",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Half-Blood Prince",
+            "2009",
+            "Fantasy",
+            "Location",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2010"
+        ]
+    },
+    {
+        "id": "film_5885",
+        "question": "Which BAFTA category nominated Amanda Knight, Lisa Tomblin and Nick Dudman for Harry Potter and the Deathly Hallows – Part 1?",
+        "answers": [
+            "Make Up & Hair",
+            "Costume Design",
+            "Production Design",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Make Up & Hair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Deathly Hallows – Part 1",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Deathly Hallows – Part 1",
+            "2010",
+            "Fantasy",
+            "Character: Hermione Granger",
+            "Actor: Emma Watson",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2011"
+        ]
+    },
+    {
+        "id": "film_5886",
+        "question": "Which craft BAFTA did Harry Potter and the Deathly Hallows – Part 2 win?",
+        "answers": [
+            "Production Design",
+            "Special Visual Effects",
+            "Sound",
+            "Make Up & Hair"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Deathly Hallows – Part 2",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Deathly Hallows – Part 2",
+            "2011",
+            "Fantasy",
+            "Character: Hermione Granger",
+            "Actor: Emma Watson",
+            "Character: Bellatrix Lestrange",
+            "Actor: Helena Bonham Carter",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2012"
+        ]
+    },
+    {
+        "id": "film_5887",
+        "question": "Which film beat Harry Potter and the Deathly Hallows – Part 2 to the BAFTA for Production Design?",
+        "answers": [
+            "The Artist",
+            "Hugo",
+            "Tinker Tailor Soldier Spy",
+            "War Horse"
+        ],
+        "correctAnswer": "Hugo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Deathly Hallows – Part 2",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Deathly Hallows – Part 2",
+            "2011",
+            "Fantasy",
+            "Character: Hermione Granger",
+            "Actor: Emma Watson",
+            "Character: Bellatrix Lestrange",
+            "Actor: Helena Bonham Carter",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2012"
         ]
     }
 ];

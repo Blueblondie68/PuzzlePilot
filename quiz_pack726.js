@@ -4618,5 +4618,203 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Catalog/MovieDetails/58401"
         ]
+    },
+    {
+        "id": "film_5865",
+        "question": "Which film won the 1986 BAFTA for Film ahead of Back to the Future?",
+        "answers": [
+            "The Purple Rose of Cairo",
+            "Amadeus",
+            "Witness",
+            "A Passage to India"
+        ],
+        "correctAnswer": "The Purple Rose of Cairo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1986"
+        ]
+    },
+    {
+        "id": "film_5866",
+        "question": "In which BAFTA category were Arthur Schmidt and Harry Keramidas nominated for Back to the Future?",
+        "answers": [
+            "Sound",
+            "Editing",
+            "Special Visual Effects",
+            "Production Design"
+        ],
+        "correctAnswer": "Editing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1986"
+        ]
+    },
+    {
+        "id": "film_5867",
+        "question": "Which film won the Special Visual Effects BAFTA ahead of Back to the Future?",
+        "answers": [
+            "Legend",
+            "The Purple Rose of Cairo",
+            "Brazil",
+            "Cocoon"
+        ],
+        "correctAnswer": "Brazil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1986"
+        ]
+    },
+    {
+        "id": "film_5868",
+        "question": "In which Golden Globe category did Michael J. Fox receive a nomination for Back to the Future?",
+        "answers": [
+            "Lead Actor in a Motion Picture – Drama",
+            "Supporting Actor in a Motion Picture",
+            "Lead Actor in a Television Series – Musical or Comedy",
+            "Lead Actor in a Motion Picture – Musical or Comedy"
+        ],
+        "correctAnswer": "Lead Actor in a Motion Picture – Musical or Comedy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Awards",
+            "Source: https://goldenglobes.com/film/back-to-the-future/"
+        ]
+    },
+    {
+        "id": "film_5869",
+        "question": "Which film won the 1990 Oscar for Visual Effects ahead of Back to the Future Part II?",
+        "answers": [
+            "The Abyss",
+            "The Adventures of Baron Munchausen",
+            "Batman",
+            "Indiana Jones and the Last Crusade"
+        ],
+        "correctAnswer": "The Abyss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future Part II",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future Part II",
+            "1989",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Character: Jennifer Parker",
+            "Actor: Elisabeth Shue",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1990"
+        ]
+    },
+    {
+        "id": "film_5870",
+        "question": "Who plays the bartender in 1885 Hill Valley in Back to the Future Part III?",
+        "answers": [
+            "Pat Buttram",
+            "Matt Clark",
+            "Richard Dysart",
+            "Dub Taylor"
+        ],
+        "correctAnswer": "Matt Clark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future Part III",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future Part III",
+            "1990",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Cast",
+            "Source: https://www.backtothefuture.com/movies/credits-1990"
+        ]
+    },
+    {
+        "id": "film_5871",
+        "question": "Who plays the barbed-wire salesman in Back to the Future Part III?",
+        "answers": [
+            "Matt Clark",
+            "Harry Carey Jr.",
+            "Richard Dysart",
+            "Hugh Gillin"
+        ],
+        "correctAnswer": "Richard Dysart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Back to the Future Part III",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future Part III",
+            "1990",
+            "Science Fiction",
+            "Time Travel",
+            "Character: Marty McFly",
+            "Actor: Michael J. Fox",
+            "Character: Emmett Brown",
+            "Actor: Christopher Lloyd",
+            "Cast",
+            "Source: https://www.backtothefuture.com/movies/credits-1990"
+        ]
     }
 ];
