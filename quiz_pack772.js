@@ -5252,5 +5252,84 @@ module.exports = [
             "Short: World Record",
             "Source: https://hp.michaelarias.net/Films/TheAnimatrix/"
         ]
+    },
+    {
+        "id": "film_5911",
+        "question": "Which pair of BAFTA craft categories did The Matrix win?",
+        "answers": [
+            "Editing and Cinematography",
+            "Sound and Production Design",
+            "Sound and Special Visual Effects",
+            "Cinematography and Special Visual Effects"
+        ],
+        "correctAnswer": "Sound and Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Matrix",
+        "category": "Film",
+        "tags": [
+            "Matrix franchise",
+            "Film: The Matrix",
+            "1999",
+            "Science Fiction",
+            "Character: Trinity",
+            "Actor: Carrie-Anne Moss",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2000"
+        ]
+    },
+    {
+        "id": "film_5912",
+        "question": "Who was the production designer on The Matrix Reloaded?",
+        "answers": [
+            "Dennis Gassner",
+            "Hugh Bateup",
+            "Peter Lamont",
+            "Owen Paterson"
+        ],
+        "correctAnswer": "Owen Paterson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Matrix Reloaded",
+        "category": "Film",
+        "tags": [
+            "Matrix franchise",
+            "Film: The Matrix Reloaded",
+            "2003",
+            "Science Fiction",
+            "Character: Neo",
+            "Actor: Keanu Reeves",
+            "Character: Trinity",
+            "Actor: Carrie-Anne Moss",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/62831"
+        ]
+    },
+    {
+        "id": "film_5913",
+        "question": "Who edited The Matrix Reloaded?",
+        "answers": [
+            "Zach Staenberg",
+            "Joseph Jett Sally",
+            "Michael Kahn",
+            "Lee Smith"
+        ],
+        "correctAnswer": "Zach Staenberg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Matrix Reloaded",
+        "category": "Film",
+        "tags": [
+            "Matrix franchise",
+            "Film: The Matrix Reloaded",
+            "2003",
+            "Science Fiction",
+            "Character: Neo",
+            "Actor: Keanu Reeves",
+            "Character: Trinity",
+            "Actor: Carrie-Anne Moss",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/62831"
+        ]
     }
 ];
