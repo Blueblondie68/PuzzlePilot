@@ -2236,5 +2236,971 @@ module.exports = [
             "Awards",
             "Source: https://www.tvguide.com/movies/never-sleep-again-the-elm-street-legacy/2030209199/"
         ]
+    },
+    {
+        "id": "film_10755",
+        "question": "In A Nightmare on Elm Street (1984), why did the parents take the law into their own hands before the events of the film?",
+        "answers": [
+            "Krueger had escaped from prison",
+            "The police had identified the wrong man",
+            "A judge ruled that Krueger was too young to stand trial",
+            "Krueger was released on a technicality"
+        ],
+        "correctAnswer": "Krueger was released on a technicality",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10756",
+        "question": "In A Nightmare on Elm Street (1984), what is Nancy trying to do by drinking coffee and taking caffeine pills?",
+        "answers": [
+            "Treat a fever",
+            "Stay awake",
+            "Recover from a head injury",
+            "Prepare for her clinic visit"
+        ],
+        "correctAnswer": "Stay awake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10757",
+        "question": "In A Nightmare on Elm Street (1984), who plays Tina Gray?",
+        "answers": [
+            "Amanda Wyss",
+            "Heather Langenkamp",
+            "Ronee Blakley",
+            "Lin Shaye"
+        ],
+        "correctAnswer": "Amanda Wyss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10758",
+        "question": "In A Nightmare on Elm Street (1984), who plays Rod Lane?",
+        "answers": [
+            "Johnny Depp",
+            "Charles Fleischer",
+            "John Saxon",
+            "Jsu Garcia"
+        ],
+        "correctAnswer": "Jsu Garcia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10759",
+        "question": "In A Nightmare on Elm Street (1984), who plays Nancy's father Donald Thompson?",
+        "answers": [
+            "Robert Englund",
+            "Charles Fleischer",
+            "John Saxon",
+            "Joseph Whipp"
+        ],
+        "correctAnswer": "John Saxon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10760",
+        "question": "In A Nightmare on Elm Street (1984), which company released the film, helping establish it as a major horror studio?",
+        "answers": [
+            "Dimension Films",
+            "Orion Pictures",
+            "New Line Cinema",
+            "Cannon Films"
+        ],
+        "correctAnswer": "New Line Cinema",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/57157"
+        ]
+    },
+    {
+        "id": "film_10761",
+        "question": "In A Nightmare on Elm Street 2: Freddy's Revenge, what vehicle is Jesse travelling in during his opening nightmare?",
+        "answers": [
+            "A train",
+            "A police car",
+            "An ambulance",
+            "A school bus"
+        ],
+        "correctAnswer": "A school bus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+        ]
+    },
+    {
+        "id": "film_10762",
+        "question": "In A Nightmare on Elm Street 2: Freddy's Revenge, who searches for Jesse at the abandoned power plant?",
+        "answers": [
+            "Lisa",
+            "Grady",
+            "Coach Schneider",
+            "Jesse's father"
+        ],
+        "correctAnswer": "Lisa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+        ]
+    },
+    {
+        "id": "film_10763",
+        "question": "In A Nightmare on Elm Street 2: Freddy's Revenge, what helps Lisa bring Jesse back at the power plant?",
+        "answers": [
+            "She destroys Freddy's glove",
+            "She tells him she loves him and kisses him",
+            "She reads aloud from Nancy's diary",
+            "She wakes Jesse by ringing an alarm"
+        ],
+        "correctAnswer": "She tells him she loves him and kisses him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+        ]
+    },
+    {
+        "id": "film_10764",
+        "question": "In A Nightmare on Elm Street 2: Freddy's Revenge, who plays Coach Schneider?",
+        "answers": [
+            "Clu Gulager",
+            "Robert Rusler",
+            "Tom McFadden",
+            "Marshall Bell"
+        ],
+        "correctAnswer": "Marshall Bell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+        ]
+    },
+    {
+        "id": "film_10765",
+        "question": "In A Nightmare on Elm Street 2: Freddy's Revenge, who plays Jesse's father Ken Walsh?",
+        "answers": [
+            "Marshall Bell",
+            "Tom McFadden",
+            "Clu Gulager",
+            "Robert Englund"
+        ],
+        "correctAnswer": "Clu Gulager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+        ]
+    },
+    {
+        "id": "film_10766",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, what object does Kristen make from papier-mâché at the start?",
+        "answers": [
+            "A model of the hospital",
+            "A model of the Elm Street house",
+            "A miniature church",
+            "A replica of Freddy's glove"
+        ],
+        "correctAnswer": "A model of the Elm Street house",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10767",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, which patient imagines herself as a punk fighter in her dreams?",
+        "answers": [
+            "Taryn",
+            "Kristen",
+            "Jennifer",
+            "Nancy"
+        ],
+        "correctAnswer": "Taryn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10768",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, which patient's dream identity is a wizard?",
+        "answers": [
+            "Will's",
+            "Kincaid's",
+            "Joey's",
+            "Phillip's"
+        ],
+        "correctAnswer": "Will's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10769",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, which aspiring television actress is killed in the hospital television room?",
+        "answers": [
+            "Taryn",
+            "Jennifer",
+            "Kristen",
+            "Nancy"
+        ],
+        "correctAnswer": "Jennifer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10770",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, who plays Kincaid?",
+        "answers": [
+            "Rodney Eastman",
+            "Ira Heiden",
+            "Ken Sagoes",
+            "Bradley Gregg"
+        ],
+        "correctAnswer": "Ken Sagoes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10771",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, who plays Taryn?",
+        "answers": [
+            "Patricia Arquette",
+            "Penelope Sudrow",
+            "Heather Langenkamp",
+            "Jennifer Rubin"
+        ],
+        "correctAnswer": "Jennifer Rubin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10772",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, who plays Joey?",
+        "answers": [
+            "Ken Sagoes",
+            "Rodney Eastman",
+            "Bradley Gregg",
+            "Ira Heiden"
+        ],
+        "correctAnswer": "Rodney Eastman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10773",
+        "question": "In A Nightmare on Elm Street 3: Dream Warriors, who composed the orchestral score?",
+        "answers": [
+            "Angelo Badalamenti",
+            "Charles Bernstein",
+            "Christopher Young",
+            "Craig Safan"
+        ],
+        "correctAnswer": "Angelo Badalamenti",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10774",
+        "question": "In A Nightmare on Elm Street 4: The Dream Master, what creature does Freddy transform Debbie into in her nightmare?",
+        "answers": [
+            "A spider",
+            "A wasp",
+            "A beetle",
+            "A cockroach"
+        ],
+        "correctAnswer": "A cockroach",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10775",
+        "question": "In A Nightmare on Elm Street 4: The Dream Master, who plays Alice's love interest Dan Jordan?",
+        "answers": [
+            "Andras Jones",
+            "Rodney Eastman",
+            "Danny Hassel",
+            "Ken Sagoes"
+        ],
+        "correctAnswer": "Danny Hassel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10776",
+        "question": "In A Nightmare on Elm Street 4: The Dream Master, who plays Sheila Kopecky?",
+        "answers": [
+            "Brooke Theiss",
+            "Lisa Wilcox",
+            "Toy Newkirk",
+            "Tuesday Knight"
+        ],
+        "correctAnswer": "Toy Newkirk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10777",
+        "question": "In A Nightmare on Elm Street 4: The Dream Master, who composed the score?",
+        "answers": [
+            "Angelo Badalamenti",
+            "Christopher Young",
+            "Jay Ferguson",
+            "Craig Safan"
+        ],
+        "correctAnswer": "Craig Safan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10778",
+        "question": "In A Nightmare on Elm Street 5: The Dream Child, which of Alice's friends is an aspiring model?",
+        "answers": [
+            "Greta",
+            "Yvonne",
+            "Kristen",
+            "Debbie"
+        ],
+        "correctAnswer": "Greta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10779",
+        "question": "In A Nightmare on Elm Street 5: The Dream Child, who searches for Amanda Krueger's remains in the asylum?",
+        "answers": [
+            "Greta",
+            "Yvonne",
+            "Alice",
+            "Dan"
+        ],
+        "correctAnswer": "Yvonne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10780",
+        "question": "In A Nightmare on Elm Street 5: The Dream Child, who composed the score for the fifth film?",
+        "answers": [
+            "Craig Safan",
+            "Charles Bernstein",
+            "Brian May",
+            "Jay Ferguson"
+        ],
+        "correctAnswer": "Jay Ferguson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10781",
+        "question": "In Freddy's Dead: The Final Nightmare, what job does Maggie have when she meets the unnamed teenager?",
+        "answers": [
+            "Police officer",
+            "Teacher",
+            "Counsellor",
+            "Television reporter"
+        ],
+        "correctAnswer": "Counsellor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10782",
+        "question": "In Freddy's Dead: The Final Nightmare, whose hearing does Freddy exploit with a piercing sound in the boiler room?",
+        "answers": [
+            "Spencer's",
+            "Carlos's",
+            "John's",
+            "Tracy's"
+        ],
+        "correctAnswer": "Carlos's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10783",
+        "question": "In Freddy's Dead: The Final Nightmare, which teenager is drawn into a nightmare that resembles a video game?",
+        "answers": [
+            "Spencer",
+            "Carlos",
+            "John",
+            "Tracy"
+        ],
+        "correctAnswer": "Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10784",
+        "question": "In Freddy's Dead: The Final Nightmare, who plays Tracy?",
+        "answers": [
+            "Lezlie Deane",
+            "Lisa Zane",
+            "Heather Langenkamp",
+            "Breckin Meyer"
+        ],
+        "correctAnswer": "Lezlie Deane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10785",
+        "question": "In Freddy's Dead: The Final Nightmare, who plays the counsellor known as Doc?",
+        "answers": [
+            "Shon Greenblatt",
+            "Yaphet Kotto",
+            "Ricky Dean Logan",
+            "Robert Englund"
+        ],
+        "correctAnswer": "Yaphet Kotto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10786",
+        "question": "In Freddy's Dead: The Final Nightmare, which part of the film was originally shown in 3D in cinemas?",
+        "answers": [
+            "The opening credits",
+            "The entire film",
+            "The climax",
+            "Only the closing credits"
+        ],
+        "correctAnswer": "The climax",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Freddy%27s_Dead:_The_Final_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10787",
+        "question": "In Wes Craven's New Nightmare, who is Heather's husband in the fictional story?",
+        "answers": [
+            "Wes Craven",
+            "Robert Englund",
+            "Freddy Krueger",
+            "Chase Porter"
+        ],
+        "correctAnswer": "Chase Porter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wes_Craven%27s_New_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10788",
+        "question": "In Wes Craven's New Nightmare, who explains to Heather that the evil has taken the form of Freddy?",
+        "answers": [
+            "John Saxon",
+            "Wes Craven",
+            "Dylan",
+            "Robert Shaye"
+        ],
+        "correctAnswer": "Wes Craven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wes_Craven%27s_New_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10789",
+        "question": "In Wes Craven's New Nightmare, what does Dylan leave behind to mark the way into Freddy's world?",
+        "answers": [
+            "Sleeping pills",
+            "Breadcrumbs",
+            "Coins",
+            "Pieces of his toy dinosaur"
+        ],
+        "correctAnswer": "Sleeping pills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wes_Craven%27s_New_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10790",
+        "question": "In Wes Craven's New Nightmare, who plays Julie, Dylan's babysitter?",
+        "answers": [
+            "Heather Langenkamp",
+            "Fran Bennett",
+            "Marianne Maddalena",
+            "Tracy Middendorf"
+        ],
+        "correctAnswer": "Tracy Middendorf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Wes_Craven%27s_New_Nightmare"
+        ]
+    },
+    {
+        "id": "film_10791",
+        "question": "In Freddy vs. Jason, who plays Mark Davis, Will's friend from Westin Hills?",
+        "answers": [
+            "Chris Marquette",
+            "Jason Ritter",
+            "Brendan Fletcher",
+            "Kyle Labine"
+        ],
+        "correctAnswer": "Brendan Fletcher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
+        ]
+    },
+    {
+        "id": "film_10792",
+        "question": "In A Nightmare on Elm Street (2010), what does Quentin see in a vision while at swim practice?",
+        "answers": [
+            "Kris finding the photographs in her attic",
+            "Jesse breaking out of his jail cell",
+            "The parents pursuing Krueger to the building where he dies",
+            "Nancy meeting Krueger at the preschool"
+        ],
+        "correctAnswer": "The parents pursuing Krueger to the building where he dies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_10793",
+        "question": "In A Nightmare on Elm Street (2010), who plays Kris Fowles?",
+        "answers": [
+            "Rooney Mara",
+            "Connie Britton",
+            "Kellan Lutz",
+            "Katie Cassidy"
+        ],
+        "correctAnswer": "Katie Cassidy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_10794",
+        "question": "In A Nightmare on Elm Street (2010), who plays Jesse Braun?",
+        "answers": [
+            "Thomas Dekker",
+            "Kyle Gallner",
+            "Kellan Lutz",
+            "Clancy Brown"
+        ],
+        "correctAnswer": "Thomas Dekker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_10795",
+        "question": "In A Nightmare on Elm Street (2010), who plays Quentin's father Alan Smith?",
+        "answers": [
+            "Jackie Earle Haley",
+            "Clancy Brown",
+            "Thomas Dekker",
+            "Christian Stolte"
+        ],
+        "correctAnswer": "Clancy Brown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_10796",
+        "question": "In A Nightmare on Elm Street (2010), who composed the score for the remake?",
+        "answers": [
+            "Charles Bernstein",
+            "Brian Tyler",
+            "Christopher Young",
+            "Steve Jablonsky"
+        ],
+        "correctAnswer": "Steve Jablonsky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+        ]
     }
 ];
