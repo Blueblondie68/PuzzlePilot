@@ -3106,5 +3106,1224 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
         ]
+    },
+    {
+        "id": "film_10667",
+        "question": "In Halloween (1978), what errand takes Laurie to the Myers house before she goes to school?",
+        "answers": [
+            "Collecting Tommy's schoolbag",
+            "Dropping off a key for her father",
+            "Delivering a note to the sheriff",
+            "Checking on a dog"
+        ],
+        "correctAnswer": "Dropping off a key for her father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10668",
+        "question": "In Halloween (1978), whom does Annie call to arrange a lift before she goes to the garage?",
+        "answers": [
+            "Her father Leigh",
+            "Laurie",
+            "Lynda",
+            "Her boyfriend Paul"
+        ],
+        "correctAnswer": "Her boyfriend Paul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10669",
+        "question": "In Halloween (1978), whose glasses does Michael wear over a sheet as he enters the bedroom where Lynda is waiting?",
+        "answers": [
+            "Tommy's",
+            "Sheriff Brackett's",
+            "Bob's",
+            "Loomis's"
+        ],
+        "correctAnswer": "Bob's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10670",
+        "question": "In Halloween (1978), who plays Lynda?",
+        "answers": [
+            "Nancy Loomis",
+            "P. J. Soles",
+            "Kyle Richards",
+            "Sandy Johnson"
+        ],
+        "correctAnswer": "P. J. Soles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10671",
+        "question": "In Halloween (1978), who plays Lindsey Wallace?",
+        "answers": [
+            "Kyle Richards",
+            "Brian Andrews",
+            "P. J. Soles",
+            "Nancy Loomis"
+        ],
+        "correctAnswer": "Kyle Richards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10672",
+        "question": "In Halloween (1978), who was the cinematographer on the original film?",
+        "answers": [
+            "Dean Cundey",
+            "Raymond Stella",
+            "Peter Deming",
+            "Phil Parmet"
+        ],
+        "correctAnswer": "Dean Cundey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_10673",
+        "question": "In Halloween II (1981), who is the teenager killed in a traffic collision after being mistaken for Michael?",
+        "answers": [
+            "Bob Simms",
+            "Ben Tramer",
+            "Jimmy Lloyd",
+            "Gary Hunt"
+        ],
+        "correctAnswer": "Ben Tramer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (1981)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (1981)",
+            "1981",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+        ]
+    },
+    {
+        "id": "film_10674",
+        "question": "In Halloween II (1981), where does Laurie hide when Michael pursues her in the hospital car park?",
+        "answers": [
+            "In the back of an ambulance",
+            "Behind the security desk",
+            "In a car",
+            "In a maintenance shed"
+        ],
+        "correctAnswer": "In a car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (1981)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (1981)",
+            "1981",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+        ]
+    },
+    {
+        "id": "film_10675",
+        "question": "In Halloween II (1981), who plays Ben Tramer?",
+        "answers": [
+            "Lance Guest",
+            "Dick Warlock",
+            "Leo Rossi",
+            "Jack Verbois"
+        ],
+        "correctAnswer": "Jack Verbois",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (1981)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (1981)",
+            "1981",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+        ]
+    },
+    {
+        "id": "film_10676",
+        "question": "In Halloween II (1981), who plays hospital security guard Mr Garrett?",
+        "answers": [
+            "Leo Rossi",
+            "Cliff Emmich",
+            "Lance Guest",
+            "Charles Cyphers"
+        ],
+        "correctAnswer": "Cliff Emmich",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (1981)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (1981)",
+            "1981",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+        ]
+    },
+    {
+        "id": "film_10677",
+        "question": "In Halloween II (1981), which musician worked with John Carpenter on the sequel's score?",
+        "answers": [
+            "Alan Howarth",
+            "John Ottman",
+            "Danny Lux",
+            "Tyler Bates"
+        ],
+        "correctAnswer": "Alan Howarth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (1981)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (1981)",
+            "1981",
+            "Slasher horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+        ]
+    },
+    {
+        "id": "film_10678",
+        "question": "In Halloween III: Season of the Witch, which three mask designs are being marketed for Halloween?",
+        "answers": [
+            "Pumpkin, skeleton and vampire",
+            "Witch, wolf and skull",
+            "Vampire, mummy and pumpkin",
+            "Pumpkin, witch and skull"
+        ],
+        "correctAnswer": "Pumpkin, witch and skull",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween III: Season of the Witch",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween III: Season of the Witch",
+            "1982",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+        ]
+    },
+    {
+        "id": "film_10679",
+        "question": "In Halloween III: Season of the Witch, what does the television signal activate on each mask?",
+        "answers": [
+            "A miniature speaker inside its lining",
+            "A dye hidden in its painted surface",
+            "A microchip in its Silver Shamrock badge",
+            "A battery in its elastic strap"
+        ],
+        "correctAnswer": "A microchip in its Silver Shamrock badge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween III: Season of the Witch",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween III: Season of the Witch",
+            "1982",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+        ]
+    },
+    {
+        "id": "film_10680",
+        "question": "In Halloween III: Season of the Witch, what has happened to Ellie when Challis tries to take her away from the factory?",
+        "answers": [
+            "She has joined Cochran's company",
+            "She has lost her memory",
+            "She has been replaced by an android",
+            "She is under arrest"
+        ],
+        "correctAnswer": "She has been replaced by an android",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween III: Season of the Witch",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween III: Season of the Witch",
+            "1982",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+        ]
+    },
+    {
+        "id": "film_10681",
+        "question": "In Halloween III: Season of the Witch, who plays salesman Buddy Kupfer?",
+        "answers": [
+            "Dan O'Herlihy",
+            "Tom Atkins",
+            "Dick Warlock",
+            "Ralph Strait"
+        ],
+        "correctAnswer": "Ralph Strait",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween III: Season of the Witch",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween III: Season of the Witch",
+            "1982",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+        ]
+    },
+    {
+        "id": "film_10682",
+        "question": "In Halloween III: Season of the Witch, who share the credit for the score?",
+        "answers": [
+            "John Carpenter and Alan Howarth",
+            "John Carpenter and Debra Hill",
+            "John Ottman and Danny Lux",
+            "Cody Carpenter and Daniel Davies"
+        ],
+        "correctAnswer": "John Carpenter and Alan Howarth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween III: Season of the Witch",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween III: Season of the Witch",
+            "1982",
+            "Slasher horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+        ]
+    },
+    {
+        "id": "film_10683",
+        "question": "In Halloween 4: The Return of Michael Myers, why does the town lose electricity on Halloween night?",
+        "answers": [
+            "The sheriff shuts off the grid to evacuate the town",
+            "Michael throws a worker into electrical equipment",
+            "A storm damages the hospital's generator",
+            "A fire breaks out at the police station"
+        ],
+        "correctAnswer": "Michael throws a worker into electrical equipment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 4: The Return of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 4: The Return of Michael Myers",
+            "1988",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_4:_The_Return_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10684",
+        "question": "In Halloween 4: The Return of Michael Myers, where does Rachel try to escape with Jamie after Michael enters the sheriff's house?",
+        "answers": [
+            "Through the cellar",
+            "Through an adjoining garage",
+            "Through a tunnel to the police station",
+            "Across the roof"
+        ],
+        "correctAnswer": "Across the roof",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 4: The Return of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 4: The Return of Michael Myers",
+            "1988",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_4:_The_Return_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10685",
+        "question": "In Halloween 4: The Return of Michael Myers, who plays Michael Myers for most of the fourth film?",
+        "answers": [
+            "Don Shanks",
+            "Dick Warlock",
+            "George P. Wilbur",
+            "Tyler Mane"
+        ],
+        "correctAnswer": "George P. Wilbur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 4: The Return of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 4: The Return of Michael Myers",
+            "1988",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_4:_The_Return_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10686",
+        "question": "In Halloween 4: The Return of Michael Myers, who plays Rachel's boyfriend Brady?",
+        "answers": [
+            "Jeffrey Landman",
+            "Sasha Jenson",
+            "Beau Starr",
+            "Michael Pataki"
+        ],
+        "correctAnswer": "Sasha Jenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 4: The Return of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 4: The Return of Michael Myers",
+            "1988",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_4:_The_Return_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10687",
+        "question": "In Halloween 5: The Revenge of Michael Myers, who befriends Jamie at the children's clinic and helps her communicate?",
+        "answers": [
+            "Billy Hill",
+            "Tommy Doyle",
+            "Danny Strode",
+            "John Tate"
+        ],
+        "correctAnswer": "Billy Hill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 5: The Revenge of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 5: The Revenge of Michael Myers",
+            "1989",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_5:_The_Revenge_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10688",
+        "question": "In Halloween 5: The Revenge of Michael Myers, who plays Billy Hill?",
+        "answers": [
+            "Jeffrey Landman",
+            "Sasha Jenson",
+            "Paul Rudd",
+            "Josh Hartnett"
+        ],
+        "correctAnswer": "Jeffrey Landman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween 5: The Revenge of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween 5: The Revenge of Michael Myers",
+            "1989",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_5:_The_Revenge_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10689",
+        "question": "In Halloween: The Curse of Michael Myers, where does Jamie hide her baby before Michael catches up with her?",
+        "answers": [
+            "In the Myers house",
+            "At a bus station",
+            "At Smith's Grove",
+            "In a police car"
+        ],
+        "correctAnswer": "At a bus station",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: The Curse of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: The Curse of Michael Myers",
+            "1995",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_The_Curse_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10690",
+        "question": "In Halloween: The Curse of Michael Myers, where does Tommy take the baby after finding him?",
+        "answers": [
+            "To the school",
+            "To Smith's Grove",
+            "To the hospital",
+            "To the cemetery"
+        ],
+        "correctAnswer": "To the hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: The Curse of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: The Curse of Michael Myers",
+            "1995",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_The_Curse_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10691",
+        "question": "In Halloween: The Curse of Michael Myers, who plays Kara's son Danny?",
+        "answers": [
+            "Jeffrey Landman",
+            "Adam Hann-Byrd",
+            "J. C. Brandy",
+            "Devin Gardner"
+        ],
+        "correctAnswer": "Devin Gardner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: The Curse of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: The Curse of Michael Myers",
+            "1995",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_The_Curse_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10692",
+        "question": "In Halloween: The Curse of Michael Myers, who plays Dr Terence Wynn?",
+        "answers": [
+            "Donald Pleasence",
+            "Mitchell Ryan",
+            "Brad Dourif",
+            "Malcolm McDowell"
+        ],
+        "correctAnswer": "Mitchell Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: The Curse of Michael Myers",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: The Curse of Michael Myers",
+            "1995",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_The_Curse_of_Michael_Myers"
+        ]
+    },
+    {
+        "id": "film_10693",
+        "question": "In Halloween H20: 20 Years Later, whose home does Michael search for information about Laurie's whereabouts at the start?",
+        "answers": [
+            "Marion Chambers's",
+            "Tommy Doyle's",
+            "Will Brennan's",
+            "Ronny Jones's"
+        ],
+        "correctAnswer": "Marion Chambers's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween H20: 20 Years Later",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween H20: 20 Years Later",
+            "1998",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+        ]
+    },
+    {
+        "id": "film_10694",
+        "question": "In Halloween H20: 20 Years Later, who is Laurie's colleague and boyfriend at Hillcrest?",
+        "answers": [
+            "Ronny Jones",
+            "John Tate",
+            "Charlie Deveraux",
+            "Will Brennan"
+        ],
+        "correctAnswer": "Will Brennan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween H20: 20 Years Later",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween H20: 20 Years Later",
+            "1998",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+        ]
+    },
+    {
+        "id": "film_10695",
+        "question": "In Halloween H20: 20 Years Later, who plays the school secretary Norma Watson?",
+        "answers": [
+            "Jamie Lee Curtis",
+            "Michelle Williams",
+            "Janet Leigh",
+            "Jodi Lyn O'Keefe"
+        ],
+        "correctAnswer": "Janet Leigh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween H20: 20 Years Later",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween H20: 20 Years Later",
+            "1998",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+        ]
+    },
+    {
+        "id": "film_10696",
+        "question": "In Halloween H20: 20 Years Later, who plays Will Brennan?",
+        "answers": [
+            "Josh Hartnett",
+            "Joseph Gordon-Levitt",
+            "Adam Arkin",
+            "LL Cool J"
+        ],
+        "correctAnswer": "Adam Arkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween H20: 20 Years Later",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween H20: 20 Years Later",
+            "1998",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+        ]
+    },
+    {
+        "id": "film_10697",
+        "question": "In Halloween: Resurrection, what location do the Dangertainment participants spend the night exploring?",
+        "answers": [
+            "The hospital where Laurie is confined",
+            "The abandoned Hillcrest Academy",
+            "The old Haddonfield police station",
+            "The Myers house"
+        ],
+        "correctAnswer": "The Myers house",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: Resurrection",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: Resurrection",
+            "2002",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_Resurrection"
+        ]
+    },
+    {
+        "id": "film_10698",
+        "question": "In Halloween: Resurrection, who dresses as Michael to manufacture scares for his own webcast?",
+        "answers": [
+            "Freddie Harris",
+            "Deckard",
+            "Bill Woodlake",
+            "Jim Morgan"
+        ],
+        "correctAnswer": "Freddie Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: Resurrection",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: Resurrection",
+            "2002",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_Resurrection"
+        ]
+    },
+    {
+        "id": "film_10699",
+        "question": "In Halloween: Resurrection, who plays Sara's online friend Deckard?",
+        "answers": [
+            "Thomas Ian Nicholas",
+            "Ryan Merriman",
+            "Sean Patrick Thomas",
+            "Luke Kirby"
+        ],
+        "correctAnswer": "Ryan Merriman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween: Resurrection",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween: Resurrection",
+            "2002",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween:_Resurrection"
+        ]
+    },
+    {
+        "id": "film_10700",
+        "question": "In Halloween (2007), in which institution does Michael spend his years in confinement?",
+        "answers": [
+            "Haddonfield Memorial Hospital",
+            "Ridgemont Federal Sanitarium",
+            "The Haddonfield Children's Clinic",
+            "Smith's Grove Sanitarium"
+        ],
+        "correctAnswer": "Smith's Grove Sanitarium",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2007)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2007)",
+            "2007",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+        ]
+    },
+    {
+        "id": "film_10701",
+        "question": "In Halloween (2007), what is Deborah Myers's occupation?",
+        "answers": [
+            "Nurse at a hospital",
+            "Teacher at a primary school",
+            "Dancer at a strip club",
+            "Secretary at a police station"
+        ],
+        "correctAnswer": "Dancer at a strip club",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2007)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2007)",
+            "2007",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+        ]
+    },
+    {
+        "id": "film_10702",
+        "question": "In Halloween (2007), who plays Laurie's friend Lynda?",
+        "answers": [
+            "Danielle Harris",
+            "Kristina Klebe",
+            "Scout Taylor-Compton",
+            "Hanna Hall"
+        ],
+        "correctAnswer": "Kristina Klebe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2007)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2007)",
+            "2007",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+        ]
+    },
+    {
+        "id": "film_10703",
+        "question": "In Halloween (2007), who plays station attendant Big Joe Grizzly?",
+        "answers": [
+            "Ken Foree",
+            "William Forsythe",
+            "Danny Trejo",
+            "Brad Dourif"
+        ],
+        "correctAnswer": "Ken Foree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2007)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2007)",
+            "2007",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+        ]
+    },
+    {
+        "id": "film_10704",
+        "question": "In Halloween II (2009), how does Laurie learn about her birth identity?",
+        "answers": [
+            "She reads Loomis's book",
+            "Sheriff Brackett shows her an adoption file",
+            "Annie finds a birth certificate in the Myers house",
+            "Michael leaves her a note"
+        ],
+        "correctAnswer": "She reads Loomis's book",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (2009)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (2009)",
+            "2009",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10705",
+        "question": "In Halloween II (2009), which character experiences visions of Deborah and a white horse alongside Michael?",
+        "answers": [
+            "Annie Brackett",
+            "Laurie Strode",
+            "Sheriff Brackett",
+            "Samuel Loomis"
+        ],
+        "correctAnswer": "Laurie Strode",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (2009)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (2009)",
+            "2009",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10706",
+        "question": "In Halloween II (2009), who plays Annie Brackett?",
+        "answers": [
+            "Scout Taylor-Compton",
+            "Sheri Moon Zombie",
+            "Danielle Harris",
+            "Brea Grant"
+        ],
+        "correctAnswer": "Danielle Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween II (2009)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween II (2009)",
+            "2009",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_II_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_10707",
+        "question": "In Halloween (2018), what happens during Michael's transfer, allowing him to escape?",
+        "answers": [
+            "The ward loses power",
+            "A guard releases him by mistake",
+            "He changes places with a visitor",
+            "The bus crashes"
+        ],
+        "correctAnswer": "The bus crashes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2018)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2018)",
+            "2018",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_10708",
+        "question": "In Halloween (2018), whose house has been prepared with traps for a confrontation with Michael?",
+        "answers": [
+            "Allyson's",
+            "Laurie's",
+            "Sheriff Barker's",
+            "Dr Sartain's"
+        ],
+        "correctAnswer": "Laurie's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2018)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2018)",
+            "2018",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_10709",
+        "question": "In Halloween (2018), who plays Allyson's boyfriend Cameron Elam?",
+        "answers": [
+            "Dylan Arnold",
+            "Drew Scheid",
+            "Miles Robbins",
+            "Will Patton"
+        ],
+        "correctAnswer": "Dylan Arnold",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2018)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2018)",
+            "2018",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_10710",
+        "question": "In Halloween (2018), who plays Karen's husband Ray?",
+        "answers": [
+            "Will Patton",
+            "Jefferson Hall",
+            "Dylan Arnold",
+            "Toby Huss"
+        ],
+        "correctAnswer": "Toby Huss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween (2018)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (2018)",
+            "2018",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_10711",
+        "question": "In Halloween Kills, which escaped patient is mistaken for Michael by the crowd at the hospital?",
+        "answers": [
+            "Cameron Elam",
+            "Lonnie Elam",
+            "Lance Tivoli",
+            "Frank Hawkins"
+        ],
+        "correctAnswer": "Lance Tivoli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Kills",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Kills",
+            "2021",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Kills"
+        ]
+    },
+    {
+        "id": "film_10712",
+        "question": "In Halloween Kills, where do Big John and Little John live?",
+        "answers": [
+            "In Laurie's old compound",
+            "In the Strode family home",
+            "In the former Myers house",
+            "Above a bar in Haddonfield"
+        ],
+        "correctAnswer": "In the former Myers house",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Kills",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Kills",
+            "2021",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Kills"
+        ]
+    },
+    {
+        "id": "film_10713",
+        "question": "In Halloween Kills, who plays Big John?",
+        "answers": [
+            "Michael McDonald",
+            "Robert Longstreet",
+            "Dylan Arnold",
+            "Scott MacArthur"
+        ],
+        "correctAnswer": "Scott MacArthur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Kills",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Kills",
+            "2021",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Kills"
+        ]
+    },
+    {
+        "id": "film_10714",
+        "question": "In Halloween Kills, who plays former sheriff Leigh Brackett?",
+        "answers": [
+            "Charles Cyphers",
+            "Will Patton",
+            "Anthony Michael Hall",
+            "Omar Dorsey"
+        ],
+        "correctAnswer": "Charles Cyphers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Kills",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Kills",
+            "2021",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Kills"
+        ]
+    },
+    {
+        "id": "film_10715",
+        "question": "In Halloween Ends, what is the name of the child Corey was looking after on the night of the accident?",
+        "answers": [
+            "Tommy Doyle",
+            "Jeremy Allen",
+            "Cameron Elam",
+            "Julian Morrisey"
+        ],
+        "correctAnswer": "Jeremy Allen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Ends",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Ends",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
+        ]
+    },
+    {
+        "id": "film_10716",
+        "question": "In Halloween Ends, where does Allyson work when she starts seeing Corey?",
+        "answers": [
+            "At a radio station",
+            "At the scrapyard",
+            "At Laurie's bookshop",
+            "At a doctor's office"
+        ],
+        "correctAnswer": "At a doctor's office",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Ends",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Ends",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
+        ]
+    },
+    {
+        "id": "film_10717",
+        "question": "In Halloween Ends, what does Corey take from Michael before going after Laurie?",
+        "answers": [
+            "His original knife",
+            "A photograph of Judith",
+            "His mask",
+            "His hospital wristband"
+        ],
+        "correctAnswer": "His mask",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Ends",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Ends",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
+        ]
+    },
+    {
+        "id": "film_10718",
+        "question": "In Halloween Ends, who plays Corey's mother Joan?",
+        "answers": [
+            "Judy Greer",
+            "Joanne Baron",
+            "Kyle Richards",
+            "Michele Dawson"
+        ],
+        "correctAnswer": "Joanne Baron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Ends",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Ends",
+            "2022",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
+        ]
+    },
+    {
+        "id": "film_10719",
+        "question": "In Halloween Ends, who composed the score with John Carpenter and Cody Carpenter?",
+        "answers": [
+            "Daniel Davies",
+            "Alan Howarth",
+            "Tyler Bates",
+            "John Ottman"
+        ],
+        "correctAnswer": "Daniel Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Halloween Ends",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween Ends",
+            "2022",
+            "Slasher horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
+        ]
     }
 ];
