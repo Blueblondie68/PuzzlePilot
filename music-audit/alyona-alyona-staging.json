@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 52 written questions; more catalogue/award and bank-wide checks outstanding; no IDs or live connection",
+  "status": "STAGING — 66 written questions; official Eurovision and chart checks completed; catalogue, remaining factual checks and bank-wide duplicate/ID validation pending; no live connection",
   "originalPacks": [
     138
   ],
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -107,7 +107,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -703,27 +703,6 @@
         "Artist: alyona alyona",
         "Songwriting",
         "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "alyona alyona",
-      "question": "Which award for best release did Pushka win at the Rap.ua Awards in 2019?",
-      "answers": [
-        "Best Music Video",
-        "Best Live Act",
-        "Best Collaboration",
-        "Best Release"
-      ],
-      "correctAnswer": "Best Release",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "alyona alyona",
-        "Artist: alyona alyona",
-        "Awards",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -1102,6 +1081,321 @@
         "Artist: alyona alyona",
         "Remixes",
         "Source: https://arktide.com/artist/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which other Rap.ua award did alyona alyona win in 2019 alongside Best Release?",
+      "answers": [
+        "Best Live Act",
+        "Breakthrough of the Year",
+        "Best Music Video",
+        "Best International Act"
+      ],
+      "correctAnswer": "Breakthrough of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who features on alyona alyona's 2019 single Zabyray (Забирай)?",
+      "answers": [
+        "Jamala",
+        "Jerry Heil",
+        "KOLA",
+        "TARABAROVA"
+      ],
+      "correctAnswer": "Jamala",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which French musician teamed up with alyona alyona for Dancer?",
+      "answers": [
+        "David Guetta",
+        "Martin Solveig",
+        "Bob Sinclar",
+        "Vladimir Cauchemar"
+      ],
+      "correctAnswer": "Vladimir Cauchemar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which band featured alyona alyona on ULTRABEAT?",
+      "answers": [
+        "Okean Elzy",
+        "ONUKA",
+        "Space of Variations",
+        "The Hardkiss"
+      ],
+      "correctAnswer": "Space of Variations",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer recorded Kupala with Jerry Heil and alyona alyona?",
+      "answers": [
+        "FIÏNKA",
+        "Ela",
+        "Jamala",
+        "KOLA"
+      ],
+      "correctAnswer": "Ela",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What is the title of the 2020 KALUSH single featuring alyona alyona whose name means water?",
+      "answers": [
+        "Voda",
+        "Gory",
+        "Lava",
+        "Pushka"
+      ],
+      "correctAnswer": "Voda",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What is the title of alyona alyona's 2021 single with Olexesh?",
+      "answers": [
+        "Dancer",
+        "Kupala",
+        "Voda",
+        "Shalom"
+      ],
+      "correctAnswer": "Shalom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer featured alyona alyona on the 2023 single Nashe zlo (Наше злото)?",
+      "answers": [
+        "TARABAROVA",
+        "SKYLERR",
+        "FIÏNKA",
+        "Jamala"
+      ],
+      "correctAnswer": "FIÏNKA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which collaborator recorded Zaprosy mene (Запроси мене) with alyona alyona?",
+      "answers": [
+        "KHAYAT",
+        "KLER",
+        "KOLA",
+        "Jamala"
+      ],
+      "correctAnswer": "KLER",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist collaborated with alyona alyona on Z ponedilka (З понеділка)?",
+      "answers": [
+        "Шугар (Shugar)",
+        "Jerry Heil",
+        "KALUSH",
+        "Olexesh"
+      ],
+      "correctAnswer": "Шугар (Shugar)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which programme used alyona alyona's A khto kheityt (А хто хейтить) as a soundtrack song?",
+      "answers": [
+        "Vidbir",
+        "The Voice of Ukraine",
+        "The Best Weekend",
+        "10 Блогерят"
+      ],
+      "correctAnswer": "10 Блогерят",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Film and television",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "For how many weeks did Teresa & Maria appear in the UK Official Singles Chart Top 100?",
+      "answers": [
+        "Three",
+        "Four",
+        "One",
+        "Two"
+      ],
+      "correctAnswer": "One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Icelandic music festival has alyona alyona performed at?",
+      "answers": [
+        "Sónar Reykjavík",
+        "Iceland Airwaves",
+        "Secret Solstice",
+        "Eistnaflug"
+      ],
+      "correctAnswer": "Iceland Airwaves",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which financial magazine included alyona alyona on its European 30 Under 30 list?",
+      "answers": [
+        "Forbes",
+        "Fortune",
+        "Money",
+        "Bloomberg Businessweek"
+      ],
+      "correctAnswer": "Forbes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which record label released alyona alyona's October 2026 single Холодний дощ?",
+      "answers": [
+        "Comp Music",
+        "Kayax",
+        "Moon Records",
+        "ENKO"
+      ],
+      "correctAnswer": "ENKO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
       ],
       "dailyEligible": true
     }
