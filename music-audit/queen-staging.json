@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 351 written questions; first awards, musical and film verification pass. Full-bank semantic/ID checks and remaining individual verification pending.",
+  "status": "STAGING — 383 written questions; added B-sides, videos, BBC sessions and archival releases; full-bank semantic/ID checks and remaining individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -389,7 +389,7 @@
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
+        "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
       "dailyEligible": true
     },
@@ -3000,7 +3000,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which song shared the original UK double A-side single with Bicycle Race?",
+      "question": "Which song accompanied Bicycle Race on its original UK seven-inch single?",
       "answers": [
         "Don't Stop Me Now",
         "Jealousy",
@@ -3021,7 +3021,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "What was the UK chart peak of the Bicycle Race/Fat Bottomed Girls double A-side?",
+      "question": "What was the UK chart peak of the original Bicycle Race/Fat Bottomed Girls single?",
       "answers": [
         "2",
         "5",
@@ -7385,11 +7385,683 @@
         "Source: https://www.songhall.org/profiles/john-deacon"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK B-side of Queen's Don't Stop Me Now?",
+      "answers": [
+        "More of That Jazz",
+        "Fun It",
+        "Dreamer's Ball",
+        "In Only Seven Days"
+      ],
+      "correctAnswer": "In Only Seven Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song appeared on the original UK B-side of Queen's Keep Yourself Alive?",
+      "answers": [
+        "Son and Daughter",
+        "Liar",
+        "Jesus",
+        "Great King Rat"
+      ],
+      "correctAnswer": "Son and Daughter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song accompanied Killer Queen on the original UK seven-inch single?",
+      "answers": [
+        "Now I'm Here",
+        "Flick of the Wrist",
+        "Brighton Rock",
+        "Misfire"
+      ],
+      "correctAnswer": "Flick of the Wrist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Now I'm Here?",
+      "answers": [
+        "Dear Friends",
+        "Tenement Funster",
+        "Lily of the Valley",
+        "Stone Cold Crazy"
+      ],
+      "correctAnswer": "Lily of the Valley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track was the original UK B-side of Somebody to Love?",
+      "answers": [
+        "Drowse",
+        "Long Away",
+        "You and I",
+        "White Man"
+      ],
+      "correctAnswer": "White Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Tie Your Mother Down?",
+      "answers": [
+        "You and I",
+        "White Man",
+        "Long Away",
+        "Drowse"
+      ],
+      "correctAnswer": "You and I",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the UK B-side of Queen's Crazy Little Thing Called Love?",
+      "answers": [
+        "Dragon Attack",
+        "We Will Rock You (live)",
+        "Save Me",
+        "Play the Game"
+      ],
+      "correctAnswer": "We Will Rock You (live)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which John Deacon song was the original UK B-side of Queen's Flash?",
+      "answers": [
+        "The Hero",
+        "Battle Theme",
+        "Football Fight",
+        "Flash to the Rescue"
+      ],
+      "correctAnswer": "Football Fight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Queen's Body Language?",
+      "answers": [
+        "Back Chat",
+        "Dancer",
+        "Cool Cat",
+        "Life Is Real (Song for Lennon)"
+      ],
+      "correctAnswer": "Life Is Real (Song for Lennon)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Las Palabras de Amor (The Words of Love)?",
+      "answers": [
+        "Cool Cat",
+        "Dancer",
+        "Staying Power",
+        "Calling All Girls"
+      ],
+      "correctAnswer": "Cool Cat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which earlier Queen hit was the original UK B-side of Who Wants to Live Forever?",
+      "answers": [
+        "Somebody to Love",
+        "Killer Queen",
+        "Save Me",
+        "Spread Your Wings"
+      ],
+      "correctAnswer": "Killer Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song was the original UK B-side of I'm Going Slightly Mad?",
+      "answers": [
+        "Bijou",
+        "Delilah",
+        "The Hitman",
+        "All God's People"
+      ],
+      "correctAnswer": "The Hitman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Headlong?",
+      "answers": [
+        "The Hitman",
+        "Bijou",
+        "Delilah",
+        "All God's People"
+      ],
+      "correctAnswer": "All God's People",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1973 Queen recording was reissued as the UK B-side of The Show Must Go On in 1991?",
+      "answers": [
+        "Keep Yourself Alive",
+        "Liar",
+        "Jesus",
+        "Son and Daughter"
+      ],
+      "correctAnswer": "Keep Yourself Alive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which British television soap opera was parodied in Queen's I Want to Break Free video?",
+      "answers": [
+        "EastEnders",
+        "Coronation Street",
+        "Emmerdale",
+        "Brookside"
+      ],
+      "correctAnswer": "Coronation Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed Queen's I Want to Break Free promotional video?",
+      "answers": [
+        "Bruce Gowers",
+        "Tim Pope",
+        "David Mallet",
+        "Russell Mulcahy"
+      ],
+      "correctAnswer": "David Mallet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which silent Fritz Lang film features in Queen's Radio Ga Ga video?",
+      "answers": [
+        "M",
+        "Destiny",
+        "Dr Mabuse the Gambler",
+        "Metropolis"
+      ],
+      "correctAnswer": "Metropolis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What name was given to the steam train used in Queen's Breakthru video?",
+      "answers": [
+        "The Miracle Express",
+        "The Magic Express",
+        "The Rhapsody Express",
+        "The Innuendo Express"
+      ],
+      "correctAnswer": "The Miracle Express",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen video features four children performing as younger versions of the band?",
+      "answers": [
+        "Breakthru",
+        "The Miracle",
+        "Scandal",
+        "One Vision"
+      ],
+      "correctAnswer": "The Miracle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 2014 Queen compilation introduced three newly released tracks featuring Freddie Mercury?",
+      "answers": [
+        "Queen Rocks",
+        "The Platinum Collection",
+        "Queen Forever",
+        "Deep Cuts"
+      ],
+      "correctAnswer": "Queen Forever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who duets with Freddie Mercury on the version of There Must Be More to Life Than This released on Queen Forever?",
+      "answers": [
+        "David Bowie",
+        "George Michael",
+        "Elton John",
+        "Michael Jackson"
+      ],
+      "correctAnswer": "Michael Jackson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who produced the 2014 Queen Forever version of There Must Be More to Life Than This?",
+      "answers": [
+        "William Orbit",
+        "Trevor Horn",
+        "David Richards",
+        "Mark Ronson"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "During sessions for which Queen studio album was Let Me in Your Heart Again originally recorded?",
+      "answers": [
+        "The Game",
+        "The Works",
+        "The Miracle",
+        "Hot Space"
+      ],
+      "correctAnswer": "The Works",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Freddie Mercury solo song was recast as a ballad for Queen Forever?",
+      "answers": [
+        "Living on My Own",
+        "Made in Heaven",
+        "Love Kills",
+        "The Great Pretender"
+      ],
+      "correctAnswer": "Love Kills",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What title was given to Queen's 2016 collection of complete BBC radio sessions?",
+      "answers": [
+        "Queen at the Beeb",
+        "Queen Live Magic",
+        "Queen Forever",
+        "Queen On Air"
+      ],
+      "correctAnswer": "Queen On Air",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many BBC recording sessions did Queen complete between 1973 and 1977?",
+      "answers": [
+        "6",
+        "3",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which BBC radio presenter played Queen's My Fairy King in February 1973?",
+      "answers": [
+        "Kenny Everett",
+        "John Peel",
+        "Tony Blackburn",
+        "Alan Freeman"
+      ],
+      "correctAnswer": "John Peel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Radio",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song was the first by the band to be played on the radio?",
+      "answers": [
+        "Keep Yourself Alive",
+        "Liar",
+        "My Fairy King",
+        "Seven Seas of Rhye"
+      ],
+      "correctAnswer": "My Fairy King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Radio",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many CDs made up the deluxe 2016 edition of Queen On Air?",
+      "answers": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which month saw the 2026 release of Queen II Collector's Edition?",
+      "answers": [
+        "March",
+        "January",
+        "June",
+        "October"
+      ],
+      "correctAnswer": "March",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many vinyl LPs accompany the five CDs in the 2026 Queen II Collector's Edition?",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which group was Queen supporting on a UK tour in late 1973 before their first headline tour?",
+      "answers": [
+        "Slade",
+        "Sweet",
+        "Mott the Hoople",
+        "T. Rex"
+      ],
+      "correctAnswer": "Mott the Hoople",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenconcerts.com/queenzone/1385995.html"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Older Ivors archive unavailable in full; verify remaining awards and nominations, catalogue and release gaps, videos, tours, pictures, permitted lyrics and full bank. Verify older claims separately."
+    "remaining": "Complete outstanding track credits, videos, touring history, awards and near misses; validate each question, full bank, pictures and permitted lyrics."
   }
 }
