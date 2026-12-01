@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 113 written questions; initial coverage through A Day at the Races. Full bank semantic/ID checks and individual verification pending.",
+  "status": "STAGING — 155 written questions; initial coverage through Jazz and Live Killers (1979). Full-bank semantic/ID checks and individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -2387,11 +2387,893 @@
         "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which London park hosted Queen's free outdoor concert on 18 September 1976?",
+      "answers": [
+        "Regent's Park",
+        "Hyde Park",
+        "Victoria Park",
+        "Battersea Park"
+      ],
+      "correctAnswer": "Hyde Park",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenconcerts.com/live/queen/1976-summer.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen release News of the World?",
+      "answers": [
+        "1975",
+        "1979",
+        "1977",
+        "1981"
+      ],
+      "correctAnswer": "1977",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/news-of-the-world47-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which science-fiction illustrator adapted his own artwork for Queen's News of the World album cover?",
+      "answers": [
+        "Mick Rock",
+        "Roger Dean",
+        "Derek Riggs",
+        "Frank Kelly Freas"
+      ],
+      "correctAnswer": "Frank Kelly Freas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What name was given to the giant robot from Queen's News of the World artwork?",
+      "answers": [
+        "Frank",
+        "Fred",
+        "Rocky",
+        "Max"
+      ],
+      "correctAnswer": "Frank",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-produced News of the World with Queen?",
+      "answers": [
+        "Roy Thomas Baker",
+        "Mike Stone",
+        "David Richards",
+        "Reinhold Mack"
+      ],
+      "correctAnswer": "Mike Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://musicbrainz.org/release/0060992e-439c-34b0-9aeb-9df1dcef23f3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote We Will Rock You?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "Brian May",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote We Are the Champions?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of We Are the Champions?",
+      "answers": [
+        "We Will Rock You",
+        "Spread Your Wings",
+        "It's Late",
+        "Get Down, Make Love"
+      ],
+      "correctAnswer": "We Will Rock You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of We Are the Champions in 1977?",
+      "answers": [
+        "1",
+        "2",
+        "5",
+        "11"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which ABBA single kept Queen's We Are the Champions off the top of the UK chart in November 1977?",
+      "answers": [
+        "Knowing Me, Knowing You",
+        "Take a Chance on Me",
+        "The Name of the Game",
+        "Dancing Queen"
+      ],
+      "correctAnswer": "The Name of the Game",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19771113/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Spread Your Wings for Queen?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Roger Taylor composition was the original UK B-side of Spread Your Wings?",
+      "answers": [
+        "Sheer Heart Attack",
+        "Fight from the Inside",
+        "Sleeping on the Sidewalk",
+        "Who Needs You"
+      ],
+      "correctAnswer": "Sheer Heart Attack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album contains the song Sheer Heart Attack, despite not being the album of the same name?",
+      "answers": [
+        "Jazz",
+        "News of the World",
+        "A Day at the Races",
+        "The Game"
+      ],
+      "correctAnswer": "News of the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote the Queen song Sheer Heart Attack?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead on Sleeping on the Sidewalk?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which member of Queen wrote Who Needs You?",
+      "answers": [
+        "John Deacon",
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: Fight from the ___.",
+      "answers": [
+        "Outside",
+        "Inside",
+        "Heart",
+        "Shadows"
+      ],
+      "correctAnswer": "Inside",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which piano-led Freddie Mercury song closes News of the World?",
+      "answers": [
+        "All Dead, All Dead",
+        "It's Late",
+        "My Melancholy Blues",
+        "Spread Your Wings"
+      ],
+      "correctAnswer": "My Melancholy Blues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead on the original album version of All Dead, All Dead?",
+      "answers": [
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Whose previously unreleased lead vocal featured in the alternative 2017 version of All Dead, All Dead?",
+      "answers": [
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of the animated cat featured in Queen's 2017 All Dead, All Dead video?",
+      "answers": [
+        "Delilah",
+        "Pixie",
+        "Oscar",
+        "Tiffany"
+      ],
+      "correctAnswer": "Pixie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the disc of alternative recordings in the News of the World 40th anniversary box set?",
+      "answers": [
+        "The Lost Tapes",
+        "Studio Sessions",
+        "Raw Sessions",
+        "The First Takes"
+      ],
+      "correctAnswer": "Raw Sessions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the documentary included in the 2017 News of the World box set?",
+      "answers": [
+        "Queen: Days of Our Lives",
+        "Queen: Rock the World",
+        "Queen: The Magic Years",
+        "Queen: The American Dream"
+      ],
+      "correctAnswer": "Queen: The American Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's Jazz album originally released?",
+      "answers": [
+        "1978",
+        "1976",
+        "1980",
+        "1982"
+      ],
+      "correctAnswer": "1978",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which producer reunited with Queen for the Jazz album?",
+      "answers": [
+        "Mike Stone",
+        "Roy Thomas Baker",
+        "David Richards",
+        "Reinhold Mack"
+      ],
+      "correctAnswer": "Roy Thomas Baker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which two countries did Queen record their Jazz album?",
+      "answers": [
+        "Germany and Austria",
+        "England and Wales",
+        "France and Switzerland",
+        "Italy and Spain"
+      ],
+      "correctAnswer": "France and Switzerland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens Queen's Jazz album?",
+      "answers": [
+        "Fat Bottomed Girls",
+        "Jealousy",
+        "Bicycle Race",
+        "Mustapha"
+      ],
+      "correctAnswer": "Mustapha",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Fat Bottomed Girls?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Bicycle Race?",
+      "answers": [
+        "Brian May",
+        "Freddie Mercury",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song shared the original UK double A-side single with Bicycle Race?",
+      "answers": [
+        "Don't Stop Me Now",
+        "Jealousy",
+        "Fat Bottomed Girls",
+        "Mustapha"
+      ],
+      "correctAnswer": "Fat Bottomed Girls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of the Bicycle Race/Fat Bottomed Girls double A-side?",
+      "answers": [
+        "2",
+        "5",
+        "19",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Don't Stop Me Now originally reach on the UK singles chart in 1979?",
+      "answers": [
+        "9",
+        "1",
+        "3",
+        "18"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote If You Can't Beat Them on Queen's Jazz album?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote In Only Seven Days for Queen?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang lead on Leaving Home Ain't Easy?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Freddie Mercury",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song closes Queen's Jazz album?",
+      "answers": [
+        "More of That Jazz",
+        "Don't Stop Me Now",
+        "Dreamer's Ball",
+        "Fun It"
+      ],
+      "correctAnswer": "More of That Jazz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK album chart peak of Jazz?",
+      "answers": [
+        "1",
+        "2",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which US city did Queen hold their extravagant Halloween launch party for Jazz in 1978?",
+      "answers": [
+        "New York",
+        "Los Angeles",
+        "New Orleans",
+        "Las Vegas"
+      ],
+      "correctAnswer": "New Orleans",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-parties-episode-35"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of Queen's first official live album?",
+      "answers": [
+        "Live Magic",
+        "Live at Wembley '86",
+        "Queen on Fire",
+        "Live Killers"
+      ],
+      "correctAnswer": "Live Killers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Live Killers released?",
+      "answers": [
+        "1979",
+        "1977",
+        "1981",
+        "1986"
+      ],
+      "correctAnswer": "1979",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "During which leg of Queen's tour were the original Live Killers recordings made?",
+      "answers": [
+        "North American tour in 1977",
+        "European tour in early 1979",
+        "Japanese tour in 1975",
+        "Australian tour in 1976"
+      ],
+      "correctAnswer": "European tour in early 1979",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song from A Night at the Opera was released as a live single from Live Killers?",
+      "answers": [
+        "'39",
+        "Sweet Lady",
+        "Love of My Life",
+        "Good Company"
+      ],
+      "correctAnswer": "Love of My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/features/the-story-of-love-of-my-life-now-credited-as-one-of-queens-finest-and-most-popular-songs-fan-feature-by-nathan-hodges"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Continue 1975–76 album detail, awards and tours, then News of the World onward; full-bank checks, pictures, permitted lyrics."
+    "remaining": "Further 1970s track, production, release and awards detail; then The Game, Flash Gordon, Hot Space and subsequent albums. Verify UK/US B-side variants, pictures, permitted lyrics and full bank."
   }
 }
