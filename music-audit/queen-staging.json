@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 written questions with provisional IDs music_18966–music_19580; no live changes. Outstanding targeted factual and wider-bank semantic checks, final ZIP/full-bank ID clearance and pictures.",
+  "status": "STAGING — 615 questions, provisional IDs music_18966–music_19580; targeted semantic screening complete across original index, newer master packs and other written staging arrays. Final ZIP semantic/ID confirmation, targeted factual verification and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -14884,6 +14884,19 @@
       "newerMasterPacksChecked": 22,
       "originalMusicIndexMaximum": 14100,
       "limitation": "Original ZIP is not accessible in this session for a fresh full-bank ID comparison; the previously recorded ZIP wording checks do not establish ID clearance. Recheck all IDs and any concurrent allocations at deployment."
+    },
+    "widerSemanticScreen": {
+      "questions": 615,
+      "newerMasterPacks": 22,
+      "newerMasterQuestions": 2209,
+      "newerCandidatePairsReviewed": 16,
+      "otherStagingFiles": 35,
+      "stagingWrittenQuestionArrays": 33,
+      "stagingWrittenQuestions": 3787,
+      "stagingCandidatePairsReviewed": 39,
+      "confirmedDuplicates": 0,
+      "method": "Same normalized answers with at least two shared non-generic tokens and >=60% containment of shorter question, or reciprocal answer mentions; candidate pairs reviewed. All candidates represented different songs, artists, events or facts. The two other staging files contain picture/handover manifests rather than written question arrays; Buggles written questions already included in newer master packs.",
+      "limitations": "Not an exhaustive paraphrase search; original ZIP unavailable in this room, and picture manifests not included in written question comparisons. Final full-bank semantic and ID review remains open."
     }
   }
 }
