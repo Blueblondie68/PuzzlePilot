@@ -7381,7 +7381,8 @@
         "Queen",
         "Artist: Queen",
         "Musicals",
-        "Source: https://www.queenonline.com/wwry/about"
+        "Source: https://www.queenonline.com/wwry/about",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
       ],
       "dailyEligible": true,
       "id": "music_19299"
@@ -7403,7 +7404,8 @@
         "Queen",
         "Artist: Queen",
         "Musicals",
-        "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/"
+        "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
       ],
       "dailyEligible": true,
       "id": "music_19300"
@@ -7755,7 +7757,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenpedia.com/index.php?title=Template%3ASingleography_1979"
       ],
       "dailyEligible": true,
       "id": "music_19316"
@@ -7887,7 +7890,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles",
+        "Source: https://www.queenconcerts.com/official-releases/singles.html"
       ],
       "dailyEligible": true,
       "id": "music_19322"
@@ -7997,7 +8001,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29"
       ],
       "dailyEligible": true,
       "id": "music_19327"
@@ -8019,7 +8024,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
       "dailyEligible": true,
       "id": "music_19328"
@@ -8041,7 +8047,8 @@
         "Queen",
         "Artist: Queen",
         "Singles",
-        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
       "dailyEligible": true,
       "id": "music_19329"
@@ -8195,7 +8202,8 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
       ],
       "dailyEligible": true,
       "id": "music_19336"
@@ -8217,7 +8225,8 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
+        "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html",
+        "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
       ],
       "dailyEligible": true,
       "id": "music_19337"
@@ -8371,7 +8380,8 @@
         "Queen",
         "Artist: Queen",
         "Rarities",
-        "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm"
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm",
+        "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
       ],
       "dailyEligible": true,
       "id": "music_19344"
@@ -14897,6 +14907,164 @@
       "confirmedDuplicates": 0,
       "method": "Same normalized answers with at least two shared non-generic tokens and >=60% containment of shorter question, or reciprocal answer mentions; candidate pairs reviewed. All candidates represented different songs, artists, events or facts. The two other staging files contain picture/handover manifests rather than written question arrays; Buggles written questions already included in newer master packs.",
       "limitations": "Not an exhaustive paraphrase search; original ZIP unavailable in this room, and picture manifests not included in written question comparisons. Final full-bank semantic and ID review remains open."
+    },
+    "closingReleaseAndTheatreFacts": {
+      "verified": [
+        {
+          "id": "music_19299",
+          "question": "Who wrote the book for the Queen musical We Will Rock You?",
+          "answer": "Ben Elton",
+          "source": "https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+        },
+        {
+          "id": "music_19300",
+          "question": "At which West End theatre did We Will Rock You open in 2002?",
+          "answer": "Dominion Theatre",
+          "source": "https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+        },
+        {
+          "id": "music_19302",
+          "question": "What is the name of the rebel group in the musical We Will Rock You?",
+          "answer": "The Bohemians",
+          "source": "https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+        },
+        {
+          "id": "music_19303",
+          "question": "Which Olivier Award did We Will Rock You win in 2011?",
+          "answer": "BBC Radio 2 Audience Award",
+          "source": "https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+        },
+        {
+          "id": "music_19304",
+          "question": "In which year did the original Dominion Theatre run of We Will Rock You close?",
+          "answer": "2014",
+          "source": "https://officiallondontheatre.com/news/we-will-rock-you-to-close-in-may-222648/"
+        },
+        {
+          "id": "music_19316",
+          "question": "What was the original UK B-side of Queen's Don't Stop Me Now?",
+          "answer": "In Only Seven Days",
+          "source": "https://www.queenpedia.com/index.php?title=Template%3ASingleography_1979"
+        },
+        {
+          "id": "music_19322",
+          "question": "Which song was the UK B-side of Queen's Crazy Little Thing Called Love?",
+          "answer": "We Will Rock You (live)",
+          "source": "https://www.queenconcerts.com/official-releases/singles.html"
+        },
+        {
+          "id": "music_19327",
+          "question": "Which Queen song was the original UK B-side of I'm Going Slightly Mad?",
+          "answer": "The Hitman",
+          "source": "https://www.queenpedia.com/index.php?title=I%27m_Going_Slightly_Mad_%28single%29"
+        },
+        {
+          "id": "music_19328",
+          "question": "Which song was the original UK B-side of Headlong?",
+          "answer": "All God's People",
+          "source": "https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        },
+        {
+          "id": "music_19329",
+          "question": "Which 1973 Queen recording was reissued as the UK B-side of The Show Must Go On in 1991?",
+          "answer": "Keep Yourself Alive",
+          "source": "https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+        },
+        {
+          "id": "music_19335",
+          "question": "Which 2014 Queen compilation introduced three newly released tracks featuring Freddie Mercury?",
+          "answer": "Queen Forever",
+          "source": "https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+        },
+        {
+          "id": "music_19336",
+          "question": "Who duets with Freddie Mercury on the version of There Must Be More to Life Than This released on Queen Forever?",
+          "answer": "Michael Jackson",
+          "source": "https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+        },
+        {
+          "id": "music_19337",
+          "question": "Who produced the 2014 Queen Forever version of There Must Be More to Life Than This?",
+          "answer": "William Orbit",
+          "source": "https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+        },
+        {
+          "id": "music_19338",
+          "question": "During sessions for which Queen studio album was Let Me in Your Heart Again originally recorded?",
+          "answer": "The Works",
+          "source": "https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+        },
+        {
+          "id": "music_19339",
+          "question": "Which Freddie Mercury solo song was recast as a ballad for Queen Forever?",
+          "answer": "Love Kills",
+          "source": "https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
+        },
+        {
+          "id": "music_19340",
+          "question": "What title was given to Queen's 2016 collection of complete BBC radio sessions?",
+          "answer": "Queen On Air",
+          "source": "https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        },
+        {
+          "id": "music_19341",
+          "question": "How many BBC recording sessions did Queen complete between 1973 and 1977?",
+          "answer": "6",
+          "source": "https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        },
+        {
+          "id": "music_19342",
+          "question": "Which BBC radio presenter played Queen's My Fairy King in February 1973?",
+          "answer": "John Peel",
+          "source": "https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        },
+        {
+          "id": "music_19343",
+          "question": "Which Queen song was the first by the band to be played on the radio?",
+          "answer": "My Fairy King",
+          "source": "https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        },
+        {
+          "id": "music_19344",
+          "question": "How many CDs made up the deluxe 2016 edition of Queen On Air?",
+          "answer": "6",
+          "source": "https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
+        }
+      ],
+      "notes": "Official theatre and artist press releases, indexed UK single discography and concert discography support these 20 answers. No question or answer changes."
     }
+  },
+  "picturePreparation": {
+    "status": "Source candidates only, not downloaded or approved for use. Album cover reproduction and masking rights unconfirmed.",
+    "officialAlbumCatalogue": "https://www.queenonline.com/music",
+    "coverScope": "15 original Queen studio albums, subject to rights and inspection; separate Queen + Paul Rodgers release if appropriate.",
+    "photoSourceCandidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Queen_Concert_Oakland_1.jpg",
+        "license": "CC BY-SA 3.0",
+        "purpose": "Group concert photograph; check image clarity, authorship and attribution before use."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:FreddieMercurySinging1978.jpg",
+        "license": "CC BY-SA 3.0",
+        "purpose": "Archive performer photograph; source caption and attribution to be reviewed."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Brian_May_2015.jpg",
+        "license": "CC BY 2.0",
+        "purpose": "Individual performer photograph; attribution to be reviewed."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Roger_Taylor_(born_1949).JPG",
+        "license": "CC BY-SA 2.0",
+        "purpose": "Individual performer photograph; attribution to be reviewed."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:John_Deacon_(1977).jpg",
+        "license": "CC BY-SA 3.0",
+        "purpose": "Individual performer photograph; original authorship and source require further checking."
+      }
+    ],
+    "notes": "No reliance on US-only public-domain press-kit photographs for a UK app. No picture IDs assigned; no image files committed."
   }
 }
