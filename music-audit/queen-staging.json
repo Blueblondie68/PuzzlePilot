@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 316 written questions; initial later live, tribute, compilation and collaborator coverage. Full-bank semantic/ID checks and individual verification pending.",
+  "status": "STAGING — 351 written questions; first awards, musical and film verification pass. Full-bank semantic/ID checks and remaining individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -6650,11 +6650,746 @@
         "Source: https://www.queenonline.com/news/kizuna-album-to-be-released-on-2lp-vinyl-plus-paper-sleeve-cd-titles"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen receive their first competitive Grammy nominations?",
+      "answers": [
+        "1977",
+        "1975",
+        "1981",
+        "1985"
+      ],
+      "correctAnswer": "1977",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/artists/queen/16364/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen recording earned two nominations at the 1977 Grammy Awards?",
+      "answers": [
+        "Killer Queen",
+        "Bohemian Rhapsody",
+        "We Are the Champions",
+        "Somebody to Love"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/artists/queen/16364/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen single was nominated for Best Rock Performance by a Duo or Group with Vocal at the 1981 Grammys?",
+      "answers": [
+        "Crazy Little Thing Called Love",
+        "Play the Game",
+        "Another One Bites the Dust",
+        "Save Me"
+      ],
+      "correctAnswer": "Another One Bites the Dust",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/artists/queen/16364/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which producer shared Queen's Producer of the Year, Non-Classical Grammy nomination in 1981?",
+      "answers": [
+        "Mike Stone",
+        "Roy Thomas Baker",
+        "David Richards",
+        "Mack"
+      ],
+      "correctAnswer": "Mack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/artists/queen/16364/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many competitive Grammy nominations does the Recording Academy list for Queen?",
+      "answers": [
+        "4",
+        "2",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/artists/queen/16364/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which special Recording Academy honour did Queen receive in 2018?",
+      "answers": [
+        "Trustees Award",
+        "Lifetime Achievement Award",
+        "Technical Grammy Award",
+        "Music Educator Award"
+      ],
+      "correctAnswer": "Lifetime Achievement Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's Bohemian Rhapsody inducted into the Grammy Hall of Fame?",
+      "answers": [
+        "1997",
+        "2010",
+        "2004",
+        "2018"
+      ],
+      "correctAnswer": "2004",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was inducted into the Grammy Hall of Fame in 2018?",
+      "answers": [
+        "News of the World",
+        "The Game",
+        "Innuendo",
+        "A Night at the Opera"
+      ],
+      "correctAnswer": "A Night at the Opera",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen receive the BRIT Award for Outstanding Contribution to Music as a group?",
+      "answers": [
+        "1990",
+        "1985",
+        "1992",
+        "1997"
+      ],
+      "correctAnswer": "1990",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1990/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song won Best British Single at the 1992 BRIT Awards?",
+      "answers": [
+        "Innuendo",
+        "These Are the Days of Our Lives",
+        "The Show Must Go On",
+        "Headlong"
+      ],
+      "correctAnswer": "These Are the Days of Our Lives",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/queen-receive-global-icon-award-2011-mtv-ema?prev_filter=11-2011"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member was posthumously honoured for Outstanding Contribution at the 1992 BRIT Awards?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-1992/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which category did Freddie Mercury's Bohemian Rhapsody win an Ivor Novello Award in 1976?",
+      "answers": [
+        "Best Film Score",
+        "Best Theme from Radio or Television",
+        "International Hit of the Year",
+        "Best Selling British Record"
+      ],
+      "correctAnswer": "Best Selling British Record",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen inducted into the Rock & Roll Hall of Fame?",
+      "answers": [
+        "2001",
+        "1991",
+        "1997",
+        "2005"
+      ],
+      "correctAnswer": "2001",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://rockhall.com/inductees/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year were all four Queen members inducted into the Songwriters Hall of Fame?",
+      "answers": [
+        "1997",
+        "2003",
+        "2001",
+        "2010"
+      ],
+      "correctAnswer": "2003",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.songhall.org/shof-gala/2003-award-and-induction-ceremony"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which distinction did Queen achieve at the Songwriters Hall of Fame in 2003?",
+      "answers": [
+        "First British songwriter inducted",
+        "First instrumental group inducted",
+        "First complete group inducted",
+        "First posthumous inductee"
+      ],
+      "correctAnswer": "First complete group inducted",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.guinnessworldrecords.com/world-records/101509-first-group-inducted-into-the-songwriters-hall-of-fame"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which award did Queen receive at the MTV Europe Music Awards in 2011?",
+      "answers": [
+        "Best New Act",
+        "Best Alternative Act",
+        "Best Hip Hop Act",
+        "Global Icon Award"
+      ],
+      "correctAnswer": "Global Icon Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who presented Queen with the Global Icon Award at the 2011 MTV EMAs?",
+      "answers": [
+        "Katy Perry",
+        "Lady Gaga",
+        "Rihanna",
+        "Beyoncé"
+      ],
+      "correctAnswer": "Katy Perry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which UK city did Queen receive their MTV Global Icon Award in 2011?",
+      "answers": [
+        "Glasgow",
+        "Belfast",
+        "London",
+        "Cardiff"
+      ],
+      "correctAnswer": "Belfast",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/queen-close-mtv-ema-show-adam-lambert?prev_filter=11-2011"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote the book for the Queen musical We Will Rock You?",
+      "answers": [
+        "Tim Rice",
+        "Andrew Lloyd Webber",
+        "Ben Elton",
+        "Richard Curtis"
+      ],
+      "correctAnswer": "Ben Elton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://www.queenonline.com/wwry/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which West End theatre did We Will Rock You open in 2002?",
+      "answers": [
+        "Palace Theatre",
+        "Apollo Victoria",
+        "London Palladium",
+        "Dominion Theatre"
+      ],
+      "correctAnswer": "Dominion Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen members served as music supervisors for We Will Rock You?",
+      "answers": [
+        "Brian May and Roger Taylor",
+        "Freddie Mercury and John Deacon",
+        "Brian May and John Deacon",
+        "Roger Taylor and John Deacon"
+      ],
+      "correctAnswer": "Brian May and Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://www.queenonline.com/wwry/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What is the name of the rebel group in the musical We Will Rock You?",
+      "answers": [
+        "The Champions",
+        "The Bohemians",
+        "The Rhapsodies",
+        "The Miracles"
+      ],
+      "correctAnswer": "The Bohemians",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Olivier Award did We Will Rock You win in 2011?",
+      "answers": [
+        "Best New Musical",
+        "Best Theatre Choreography",
+        "BBC Radio 2 Audience Award",
+        "Best Set Design"
+      ],
+      "correctAnswer": "BBC Radio 2 Audience Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did the original Dominion Theatre run of We Will Rock You close?",
+      "answers": [
+        "2009",
+        "2011",
+        "2017",
+        "2014"
+      ],
+      "correctAnswer": "2014",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/we-will-rock-you-to-close-in-may-222648/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1992 comedy film helped return Queen's Bohemian Rhapsody to the US charts?",
+      "answers": [
+        "Wayne's World",
+        "Bill & Ted's Excellent Adventure",
+        "The Blues Brothers",
+        "Airheads"
+      ],
+      "correctAnswer": "Wayne's World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What position did Bohemian Rhapsody reach on the Billboard Hot 100 after appearing in Wayne's World in 1992?",
+      "answers": [
+        "1",
+        "2",
+        "9",
+        "18"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who won the 2019 Best Actor Oscar for playing Freddie Mercury?",
+      "answers": [
+        "Christian Bale",
+        "Bradley Cooper",
+        "Rami Malek",
+        "Viggo Mortensen"
+      ],
+      "correctAnswer": "Rami Malek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many Academy Awards did the film Bohemian Rhapsody win in 2019?",
+      "answers": [
+        "2",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which film beat Bohemian Rhapsody to the Best Picture Oscar in 2019?",
+      "answers": [
+        "Green Book",
+        "Roma",
+        "Black Panther",
+        "The Favourite"
+      ],
+      "correctAnswer": "Green Book",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who won the Film Editing Oscar for Bohemian Rhapsody?",
+      "answers": [
+        "Barry Alexander Brown",
+        "John Ottman",
+        "Hank Corwin",
+        "Patrick J. Don Vito"
+      ],
+      "correctAnswer": "John Ottman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.oscars.org/oscars/ceremonies/2019"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many BAFTA nominations were originally announced for Bohemian Rhapsody in January 2019?",
+      "answers": [
+        "4",
+        "5",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.bafta.org/media-centre/press-releases/nominations-announced-ee-british-academy-film-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Besides Leading Actor, in which category did Bohemian Rhapsody win a 2019 BAFTA?",
+      "answers": [
+        "Editing",
+        "Cinematography",
+        "Costume Design",
+        "Sound"
+      ],
+      "correctAnswer": "Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Best Motion Picture category did Bohemian Rhapsody win at the 2019 Golden Globes?",
+      "answers": [
+        "Drama",
+        "Musical or Comedy",
+        "Animated",
+        "Foreign Language"
+      ],
+      "correctAnswer": "Drama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://goldenglobes.com/film/bohemian-rhapsody/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 1997 Queen single marked John Deacon's final recording with his former bandmates?",
+      "answers": [
+        "Heaven for Everyone",
+        "No-One But You (Only the Good Die Young)",
+        "A Winter's Tale",
+        "Face It Alone"
+      ],
+      "correctAnswer": "No-One But You (Only the Good Die Young)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.songhall.org/profiles/john-deacon"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote No-One But You (Only the Good Die Young)?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.songhall.org/profiles/john-deacon"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Awards and nominations, wider catalogue/track credits, further videos, collaborations, musical/film, tours and recent releases; pictures and permitted lyrics. Individual source review and full-bank checks required."
+    "remaining": "Older Ivors archive unavailable in full; verify remaining awards and nominations, catalogue and release gaps, videos, tours, pictures, permitted lyrics and full bank. Verify older claims separately."
   }
 }
