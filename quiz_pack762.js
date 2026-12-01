@@ -7054,14 +7054,14 @@ module.exports = [
         },
     {
         "id": "film_5539",
-        "question": "In Rocky, what does Rocky notice is wrong with the large illustration of him at the arena before the fight?",
+        "question": "Which Golden Globe did Rocky win in 1977?",
         "answers": [
-            "His left hand is depicted as his right",
-            "The colours of his boxing shorts are reversed",
-            "He is drawn wearing Apollo's boxing robe",
-            "They have misspelt his surname"
+            "Best Motion Picture – Musical or Comedy",
+            "Best Motion Picture – Drama",
+            "Best Director",
+            "Best Screenplay"
         ],
-        "correctAnswer": "The colours of his boxing shorts are reversed",
+        "correctAnswer": "Best Motion Picture – Drama",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Rocky",
@@ -7072,8 +7072,12 @@ module.exports = [
             "1976",
             "Sports Drama",
             "Boxing",
-            "Storyline",
-            "Source: https://catalog.afi.com/Catalog/MovieDetails/53862"
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Character: Spider Rico",
+            "Actor: Pedro Lovell",
+            "Awards",
+            "Source: https://goldenglobes.com/film/rocky/"
         ]
     },
     {
@@ -7126,14 +7130,14 @@ module.exports = [
     },
     {
         "id": "film_5542",
-        "question": "In Rocky II, where does Apollo first press Rocky for a rematch after their title fight?",
+        "question": "Who photographed Rocky II?",
         "answers": [
-            "At Mickey's gym",
-            "At a press conference outside City Hall",
-            "At a television studio",
-            "At the hospital"
+            "James Crabe",
+            "Steven Poster",
+            "Bill Butler",
+            "Clark Mathis"
         ],
-        "correctAnswer": "At the hospital",
+        "correctAnswer": "Bill Butler",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Rocky II",
@@ -7144,7 +7148,11 @@ module.exports = [
             "1979",
             "Sports Drama",
             "Boxing",
-            "Storyline",
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Character: Apollo Creed",
+            "Actor: Carl Weathers",
+            "Production",
             "Source: https://catalog.afi.com/Catalog/MovieDetails/56147"
         ]
     },
@@ -7222,14 +7230,14 @@ module.exports = [
     },
     {
         "id": "film_5546",
-        "question": "In Rocky V, what does Rocky do after Duke dares him to hit him and threatens to sue?",
+        "question": "Who edited Rocky V with Robert A. Ferretti?",
         "answers": [
-            "He punches Duke anyway",
-            "He throws the cufflink at Duke and walks away",
-            "He asks the police to arrest Duke",
-            "He calls Tommy over to apologise"
+            "Don Zimmerman",
+            "Trevor Jolly",
+            "Sean Albertson",
+            "Scott Conrad"
         ],
-        "correctAnswer": "He punches Duke anyway",
+        "correctAnswer": "Trevor Jolly",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Rocky V",
@@ -7240,7 +7248,9 @@ module.exports = [
             "1990",
             "Sports Drama",
             "Boxing",
-            "Storyline",
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Production",
             "Source: https://catalog.afi.com/Catalog/MovieDetails/58674"
         ]
     },
@@ -7270,27 +7280,31 @@ module.exports = [
     },
     {
         "id": "film_5548",
-        "question": "In Creed, who shares the screenplay credit with Ryan Coogler?",
+        "question": "Who was the production designer for Creed?",
         "answers": [
-            "Keenan Coogler",
-            "Juel Taylor",
-            "Sylvester Stallone",
-            "Aaron Covington"
+            "Franco-Giacomo Carbone",
+            "William J. Cassidy",
+            "Cara Brower",
+            "Hannah Beachler"
         ],
-        "correctAnswer": "Aaron Covington",
-        "difficulty": "Hard",
+        "correctAnswer": "Hannah Beachler",
+        "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Creed",
         "category": "Film",
         "tags": [
             "Rocky franchise",
+            "Creed franchise",
             "Film: Creed",
             "2015",
             "Sports Drama",
             "Boxing",
-            "Creed franchise",
+            "Character: Adonis Creed",
+            "Actor: Michael B. Jordan",
+            "Character: Mary Anne Creed",
+            "Actor: Phylicia Rashad",
             "Production",
-            "Source: https://catalog.afi.com/Film/70429-CREED"
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/70429"
         ]
     },
     {
@@ -7320,27 +7334,31 @@ module.exports = [
     },
     {
         "id": "film_5550",
-        "question": "In Creed III, what does Damian ask Adonis for when they catch up after Damian's release?",
+        "question": "Which cinematographer returned from Creed II to photograph Creed III?",
         "answers": [
-            "A job writing songs for Bianca",
-            "A chance at the heavyweight title",
-            "A rematch with Rocky",
-            "Help moving away from Los Angeles"
+            "Kramer Morgenthau",
+            "Maryse Alberti",
+            "Clark Mathis",
+            "Bill Butler"
         ],
-        "correctAnswer": "A chance at the heavyweight title",
+        "correctAnswer": "Kramer Morgenthau",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Creed III",
         "category": "Film",
         "tags": [
             "Rocky franchise",
+            "Creed franchise",
             "Film: Creed III",
             "2023",
             "Sports Drama",
             "Boxing",
-            "Creed franchise",
-            "Storyline",
-            "Source: https://en.wikipedia.org/wiki/Creed_III"
+            "Character: Adonis Creed",
+            "Actor: Michael B. Jordan",
+            "Character: Damian Anderson",
+            "Actor: Jonathan Majors",
+            "Production",
+            "Source: https://watch.afi.com/movie/creed-iii"
         ]
     },
     {
@@ -7365,6 +7383,90 @@ module.exports = [
             "Boxing",
             "Production",
             "Source: https://catalog.afi.com/Film/56866-ROCKY-III"
+        ]
+    },
+    {
+        "id": "film_5890",
+        "question": "Which Grammy category did Survivor win with Eye of the Tiger from Rocky III?",
+        "answers": [
+            "Album of the Year",
+            "Best Rock Instrumental Performance",
+            "Best Pop Vocal Performance by a Duo or Group",
+            "Best Rock Performance by a Duo or Group with Vocal"
+        ],
+        "correctAnswer": "Best Rock Performance by a Duo or Group with Vocal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rocky III",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Film: Rocky III",
+            "1982",
+            "Sports Drama",
+            "Boxing",
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Character: Paulie Pennino",
+            "Actor: Burt Young",
+            "Awards",
+            "Source: https://www.grammy.com/songs/eye-of-the-tiger/"
+        ]
+    },
+    {
+        "id": "film_5891",
+        "question": "Who edited Rocky IV with John W. Wheeler?",
+        "answers": [
+            "Don Zimmerman",
+            "Bill Butler",
+            "Michael Kahn",
+            "Janice Hampton"
+        ],
+        "correctAnswer": "Don Zimmerman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rocky IV",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Film: Rocky IV",
+            "1985",
+            "Sports Drama",
+            "Boxing",
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Character: Paulie Pennino",
+            "Actor: Burt Young",
+            "Production",
+            "Source: https://catalog.afi.com/catalog/moviedetails/58336"
+        ]
+    },
+    {
+        "id": "film_5892",
+        "question": "Who was the production designer on Rocky Balboa?",
+        "answers": [
+            "Bill Kenney",
+            "William J. Cassidy",
+            "Franco-Giacomo Carbone",
+            "Hannah Beachler"
+        ],
+        "correctAnswer": "Franco-Giacomo Carbone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rocky Balboa",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Film: Rocky Balboa",
+            "2006",
+            "Sports Drama",
+            "Boxing",
+            "Character: Rocky Balboa",
+            "Actor: Sylvester Stallone",
+            "Character: Adrian Pennino",
+            "Actor: Talia Shire",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/64007"
         ]
     }
 ];
