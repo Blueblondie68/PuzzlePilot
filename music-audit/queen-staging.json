@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 276 written questions; initial studio-album coverage through Made in Heaven. Full-bank semantic/ID checks and individual verification pending.",
+  "status": "STAGING — 316 written questions; initial later live, tribute, compilation and collaborator coverage. Full-bank semantic/ID checks and individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -5810,11 +5810,851 @@
         "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was the Freddie Mercury Tribute Concert held?",
+      "answers": [
+        "20 April 1992",
+        "13 July 1985",
+        "24 November 1991",
+        "9 August 1986"
+      ],
+      "correctAnswer": "20 April 1992",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which charitable organisation was established in association with the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Elton John AIDS Foundation",
+        "Mercury Phoenix Trust",
+        "Terrence Higgins Trust",
+        "Comic Relief"
+      ],
+      "correctAnswer": "Mercury Phoenix Trust",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed the television production of the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Bruce Gowers",
+        "Russell Mulcahy",
+        "David Mallet",
+        "Tim Pope"
+      ],
+      "correctAnswer": "David Mallet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer performed I Want It All with Queen at the 1992 Freddie Mercury Tribute Concert?",
+      "answers": [
+        "George Michael",
+        "Seal",
+        "Robert Plant",
+        "Roger Daltrey"
+      ],
+      "correctAnswer": "Roger Daltrey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Metallica singer performed Stone Cold Crazy with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "James Hetfield",
+        "Lars Ulrich",
+        "Kirk Hammett",
+        "Jason Newsted"
+      ],
+      "correctAnswer": "James Hetfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who sang the lead vocal on Radio Ga Ga at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Seal",
+        "Paul Young",
+        "Elton John",
+        "Joe Elliott"
+      ],
+      "correctAnswer": "Paul Young",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer performed Who Wants to Live Forever with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Zucchero",
+        "Robert Plant",
+        "Seal",
+        "Axl Rose"
+      ],
+      "correctAnswer": "Seal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who sang I Want to Break Free at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Annie Lennox",
+        "Liza Minnelli",
+        "Maggie Ryder",
+        "Lisa Stansfield"
+      ],
+      "correctAnswer": "Lisa Stansfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who joined David Bowie and Queen for Under Pressure at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Annie Lennox",
+        "Lisa Stansfield",
+        "Kate Bush",
+        "Tina Turner"
+      ],
+      "correctAnswer": "Annie Lennox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer performed Somebody to Love with Queen and a gospel choir at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Elton John",
+        "George Michael",
+        "Paul Young",
+        "Seal"
+      ],
+      "correctAnswer": "George Michael",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two guest singers performed Bohemian Rhapsody with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "George Michael and Seal",
+        "Roger Daltrey and Robert Plant",
+        "Elton John and Axl Rose",
+        "David Bowie and Joe Elliott"
+      ],
+      "correctAnswer": "Elton John and Axl Rose",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer led the ensemble finale of We Are the Champions at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Annie Lennox",
+        "Lisa Stansfield",
+        "Diana Ross",
+        "Liza Minnelli"
+      ],
+      "correctAnswer": "Liza Minnelli",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the 1993 chart-topping EP featuring George Michael and Queen's tribute concert recordings?",
+      "answers": [
+        "Five Live",
+        "Live Magic",
+        "Live Killers",
+        "One Vision"
+      ],
+      "correctAnswer": "Five Live",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tribute",
+        "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-25-years-on-by-jim-jenkins-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of Queen's second official live album, released in 1986?",
+      "answers": [
+        "Live Killers",
+        "Live Magic",
+        "Live at Wembley '86",
+        "Queen Rock Montreal"
+      ],
+      "correctAnswer": "Live Magic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's concert album Live at Wembley '86 first released?",
+      "answers": [
+        "1986",
+        "1995",
+        "1992",
+        "2000"
+      ],
+      "correctAnswer": "1992",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://store-au.queenonline.com/collections/live-at-wembley-stadium"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which Canadian venue were the 1981 concerts used for Queen Rock Montreal filmed?",
+      "answers": [
+        "Maple Leaf Gardens",
+        "BC Place",
+        "Rogers Centre",
+        "Montreal Forum"
+      ],
+      "correctAnswer": "Montreal Forum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did the remastered Queen Rock Montreal concert film debut in IMAX cinemas?",
+      "answers": [
+        "2024",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "correctAnswer": "2024",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which English town hosted the 1982 Queen concert released in full in 2004 as Queen on Fire – Live at the Bowl?",
+      "answers": [
+        "Reading",
+        "Milton Keynes",
+        "Knebworth",
+        "Birmingham"
+      ],
+      "correctAnswer": "Milton Keynes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/live/1982"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of the stadium in which Queen performed their filmed Budapest concert in 1986?",
+      "answers": [
+        "Puskás Aréna",
+        "Ferencváros Stadium",
+        "Népstadion",
+        "Hungaroring"
+      ],
+      "correctAnswer": "Népstadion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which traditional Hungarian folk song did Queen perform during their 1986 Budapest concert?",
+      "answers": [
+        "Szomorú vasárnap",
+        "Hej, Dunáról fúj a szél",
+        "A csitári hegyek alatt",
+        "Tavaszi szél vizet áraszt"
+      ],
+      "correctAnswer": "Tavaszi szél vizet áraszt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen Budapest released in new formats for the concert's 40th anniversary?",
+      "answers": [
+        "2026",
+        "2016",
+        "2020",
+        "2024"
+      ],
+      "correctAnswer": "2026",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/queen-budapest-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's first Greatest Hits album released?",
+      "answers": [
+        "1977",
+        "1981",
+        "1986",
+        "1991"
+      ],
+      "correctAnswer": "1981",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's Greatest Hits II first released?",
+      "answers": [
+        "1989",
+        "1995",
+        "1991",
+        "1999"
+      ],
+      "correctAnswer": "1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen's Greatest Hits III first released?",
+      "answers": [
+        "1991",
+        "1995",
+        "2003",
+        "1999"
+      ],
+      "correctAnswer": "1999",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In 2022, which Queen compilation became the first album to achieve seven million UK chart sales?",
+      "answers": [
+        "Greatest Hits",
+        "Greatest Hits II",
+        "Greatest Hits III",
+        "The Platinum Collection"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/press-release-greatest-hits-becomes-first-album-to-reach-7-million-uk-chart-sales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What is the name of Queen's collection bringing together their three numbered Greatest Hits albums?",
+      "answers": [
+        "The Crown Jewels",
+        "The Platinum Collection",
+        "The Complete Works",
+        "Queen Forever"
+      ],
+      "correctAnswer": "The Platinum Collection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/out-today-the-platinum-collection-on-coloured-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which former Free and Bad Company singer toured with Brian May and Roger Taylor from 2005?",
+      "answers": [
+        "Robert Plant",
+        "Ian Gillan",
+        "Paul Rodgers",
+        "David Coverdale"
+      ],
+      "correctAnswer": "Paul Rodgers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.queenonline.com/queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which city hosted the 2005 concert recorded for Queen + Paul Rodgers' Return of the Champions?",
+      "answers": [
+        "Manchester",
+        "London",
+        "Glasgow",
+        "Sheffield"
+      ],
+      "correctAnswer": "Sheffield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of Queen + Paul Rodgers' only studio album?",
+      "answers": [
+        "The Cosmos Rocks",
+        "Return of the Champions",
+        "Live Around the World",
+        "The Miracle"
+      ],
+      "correctAnswer": "The Cosmos Rocks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was The Cosmos Rocks by Queen + Paul Rodgers released?",
+      "answers": [
+        "2005",
+        "2008",
+        "2010",
+        "2012"
+      ],
+      "correctAnswer": "2008",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Say It's Not True for Nelson Mandela's 46664 campaign?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charity",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On which annual awareness day was Queen + Paul Rodgers' studio version of Say It's Not True released in 2007?",
+      "answers": [
+        "World Cancer Day",
+        "Earth Day",
+        "World Refugee Day",
+        "World AIDS Day"
+      ],
+      "correctAnswer": "World AIDS Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charity",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Ukrainian city hosted Queen + Paul Rodgers' major free AIDS awareness concert in September 2008?",
+      "answers": [
+        "Kharkiv",
+        "Kyiv",
+        "Odesa",
+        "Lviv"
+      ],
+      "correctAnswer": "Kharkiv",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which public square was Queen + Paul Rodgers' 2008 Kharkiv concert held?",
+      "answers": [
+        "Independence Square",
+        "Freedom Square",
+        "European Square",
+        "Market Square"
+      ],
+      "correctAnswer": "Freedom Square",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "From which year has Queen's sustained touring collaboration with Adam Lambert dated?",
+      "answers": [
+        "2005",
+        "2008",
+        "2012",
+        "2018"
+      ],
+      "correctAnswer": "2012",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.queenonline.com/queen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of Queen + Adam Lambert's first live album?",
+      "answers": [
+        "Return of the Champions",
+        "Live Magic",
+        "The Cosmos Rocks",
+        "Live Around the World"
+      ],
+      "correctAnswer": "Live Around the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.queenonline.com/news/out-now-queen-adam-lambert-live-around-the-world?prev_filter=10-2020"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Adam Lambert gain his first UK number one album with Queen?",
+      "answers": [
+        "2020",
+        "2012",
+        "2015",
+        "2023"
+      ],
+      "correctAnswer": "2020",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which Australian benefit concert did Queen + Adam Lambert recreate the original Live Aid set in 2020?",
+      "answers": [
+        "Sound Relief",
+        "Fire Fight Australia",
+        "Wave Aid",
+        "Live Earth"
+      ],
+      "correctAnswer": "Fire Fight Australia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charity",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the name of the Queen + Adam Lambert tour that was interrupted by the COVID-19 pandemic in 2020?",
+      "answers": [
+        "Magic Tour",
+        "The Works Tour",
+        "Rhapsody Tour",
+        "The Cosmos Rocks Tour"
+      ],
+      "correctAnswer": "Rhapsody Tour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Japanese Queen compilation released in 2024 had its track selection decided by fan votes?",
+      "answers": [
+        "Jewels",
+        "Queen Forever",
+        "Deep Cuts",
+        "Kizuna"
+      ],
+      "correctAnswer": "Kizuna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/news/kizuna-album-to-be-released-on-2lp-vinyl-plus-paper-sleeve-cd-titles"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Later Queen releases, live albums, Freddie Mercury tribute, Queen + Paul Rodgers and Adam Lambert, awards and nominations, comprehensive catalogue gaps and current releases, pictures, permitted lyrics."
+    "remaining": "Awards and nominations, wider catalogue/track credits, further videos, collaborations, musical/film, tours and recent releases; pictures and permitted lyrics. Individual source review and full-bank checks required."
   }
 }
