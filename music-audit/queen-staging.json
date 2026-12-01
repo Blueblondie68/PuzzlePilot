@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 583 questions; all seven latest additions verified against primary sources and checked against ZIP, original index and internal wording; remaining post-ZIP/staging comparisons, broader verification, IDs and pictures outstanding.",
+  "status": "STAGING — 583 questions; latest seven additions checked against all 22 post-ZIP packs and 34 other staging files. No exact wording matches in those comparisons. Broader verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12767,7 +12767,7 @@
         "matches": [],
         "errors": []
       },
-      "remaining": "Remaining post-ZIP and other staging checks, broader semantic/factual verification, IDs, pictures.",
+      "remaining": "Broader semantic and factual verification, IDs and pictures.",
       "postZipFollowup": {
         "files": [
           "quiz_pack835.js",
@@ -12806,9 +12806,23 @@
           "music-audit/alyona-alyona-staging.json",
           "music-audit/annie-lennox-staging.json",
           "music-audit/bananarama-staging.json",
-          "music-audit/bangles-staging.json"
+          "music-audit/bangles-staging.json",
+          "music-audit/bluebells-staging.json",
+          "music-audit/brotherhood-of-man-staging.json",
+          "music-audit/bucks-fizz-staging.json",
+          "music-audit/carpenters-staging.json",
+          "music-audit/cilla-black-picture-staging.json",
+          "music-audit/cilla-black-written-staging.json",
+          "music-audit/dave-stewart-staging.json",
+          "music-audit/eurythmics-staging.json",
+          "music-audit/liberty-x-staging.json",
+          "music-audit/marcella-detroit-staging.json",
+          "music-audit/shakespears-sister-staging.json",
+          "music-audit/siobhan-fahey-staging.json",
+          "music-audit/tourists-staging.json",
+          "music-audit/weather-girls-staging.json"
         ],
-        "questions": 2734,
+        "questions": 3974,
         "matches": [],
         "errors": []
       }
