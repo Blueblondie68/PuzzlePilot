@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 583 questions; latest seven additions checked against all 22 post-ZIP packs and 34 other staging files. No exact wording matches in those comparisons. Broader verification, IDs and pictures outstanding.",
+  "status": "STAGING — 590 questions; 7 new composition questions checked against original index and internal staging; wider comparisons outstanding. IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12266,6 +12266,153 @@
         "Source: https://www.officialcharts.com/songs/queen-vs-the-miami-project-another-one-bites-the-dust/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's Dragon Attack on The Game?",
+      "answers": [
+        "John Deacon",
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's Coming Soon on The Game?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.youtube.com/watch?v=a-cUTFVIt7w"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who wrote Queen's Don't Try Suicide on The Game?",
+      "answers": [
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Freddie Mercury",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member composed Execution of Flash for Flash Gordon?",
+      "answers": [
+        "Freddie Mercury",
+        "John Deacon",
+        "Brian May",
+        "Roger Taylor"
+      ],
+      "correctAnswer": "John Deacon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member composed Escape from the Swamp for Flash Gordon?",
+      "answers": [
+        "John Deacon",
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member composed Battle Theme for Flash Gordon?",
+      "answers": [
+        "Brian May",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member composed The Hero for Flash Gordon?",
+      "answers": [
+        "Roger Taylor",
+        "Freddie Mercury",
+        "John Deacon",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -12826,6 +12973,20 @@
         "matches": [],
         "errors": []
       }
+    },
+    "catalogueFollowup": {
+      "added": [
+        "Who wrote Queen's Dragon Attack on The Game?",
+        "Who wrote Queen's Coming Soon on The Game?",
+        "Who wrote Queen's Don't Try Suicide on The Game?",
+        "Which Queen member composed Execution of Flash for Flash Gordon?",
+        "Which Queen member composed Escape from the Swamp for Flash Gordon?",
+        "Which Queen member composed Battle Theme for Flash Gordon?",
+        "Which Queen member composed The Hero for Flash Gordon?"
+      ],
+      "skips": [],
+      "originalIndexQuestions": 14100,
+      "remaining": "ZIP, later packs and staging comparison for additions; wider semantic and factual review, IDs and pictures."
     }
   }
 }
