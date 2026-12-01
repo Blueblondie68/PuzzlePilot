@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 578 written questions; three new awards/chart additions require cross-bank comparison; prior 575 exact checks retained; semantic review, factual verification, IDs and pictures outstanding.",
+  "status": "STAGING — 576 written questions; ZIP, post-ZIP and cross-staging exact wording checks passed; two overlapping release-date questions consolidated. Detailed factual and semantic verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -1251,27 +1251,6 @@
         "Artist: Queen",
         "Artwork",
         "Source: https://www.queenonline.com/news/queen-ii-out-now"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Queen",
-      "question": "In which year was the remixed and expanded Queen II Collector's Edition released?",
-      "answers": [
-        "2019",
-        "2022",
-        "2024",
-        "2026"
-      ],
-      "correctAnswer": "2026",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Queen",
-        "Artist: Queen",
-        "Rarities",
-        "Source: https://store.queenonline.com/products/queen-ii-standard-cd"
       ],
       "dailyEligible": true
     },
@@ -7999,27 +7978,6 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which month saw the 2026 release of Queen II Collector's Edition?",
-      "answers": [
-        "March",
-        "January",
-        "June",
-        "October"
-      ],
-      "correctAnswer": "March",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "Queen",
-        "Artist: Queen",
-        "Rarities",
-        "Source: https://www.hollywoodrecords.com/press/queen/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "category": "Music",
-      "topic": "Queen",
       "question": "How many vinyl LPs accompany the five CDs in the 2026 Queen II Collector's Edition?",
       "answers": [
         "1",
@@ -12374,7 +12332,32 @@
         "https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/",
         "https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
       ],
-      "remaining": "Cross-bank comparisons for new additions"
+      "remaining": "Original-index and semantic review; exact ZIP and later/staging checks passed.",
+      "zip": {
+        "files": 804,
+        "questions": 81965,
+        "exactMatches": 0,
+        "loadErrors": 0
+      },
+      "postZip": {
+        "files": 22,
+        "questions": 2209,
+        "exactMatches": 0
+      },
+      "crossStaging": {
+        "files": 34,
+        "questions": 3974,
+        "exactMatches": 0
+      }
+    },
+    "semanticReviewInternal": {
+      "method": "Same-answer token-overlap candidate screening and manual review of overlapping date questions",
+      "removed": [
+        "In which year was the remixed and expanded Queen II Collector's Edition released?",
+        "Which month saw the 2026 release of Queen II Collector's Edition?"
+      ],
+      "retained": "On what date was the expanded Queen II Collector's Edition released in 2026?",
+      "remaining": "Further semantic review against bank and other internal formulations"
     }
   }
 }
