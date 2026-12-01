@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 questions, provisional IDs music_18966–music_19580; targeted semantic screening complete across original index, newer master packs and other written staging arrays. Final ZIP semantic/ID confirmation, targeted factual verification and pictures outstanding.",
+  "status": "STAGING — 615 written questions with IDs music_18966–music_19580; recovered ZIP and missing-snapshot pack ID checks passed; exact/targeted semantic comparisons recorded. Outstanding final factual review, live-only/concurrent ID check before connection, and picture preparation.",
   "originalPacks": [
     1,
     4,
@@ -14888,7 +14888,7 @@
       "notes": "Corroborated producer, track order, songwriting, vocal and B-side facts using indexed source extracts. Ultimate Queen domain variants are indexed mirrors, not necessarily broken links; direct fetches returned 502, so original source tags retained. No changes to question wording, answers or count."
     },
     "idReservation": {
-      "status": "Provisional reservation; final original ZIP/full-bank ID check required before deployment.",
+      "status": "Checked against recovered ZIP and all 39 master pack files absent from ZIP, and 35 staging files. No overlap found. Recheck any subsequent commits and live-only IDs before connection.",
       "first": "music_18966",
       "last": "music_19580",
       "count": 615,
@@ -14898,7 +14898,38 @@
       "otherStagingFilesChecked": 35,
       "newerMasterPacksChecked": 22,
       "originalMusicIndexMaximum": 14100,
-      "limitation": "Original ZIP is not accessible in this session for a fresh full-bank ID comparison; the previously recorded ZIP wording checks do not establish ID clearance. Recheck all IDs and any concurrent allocations at deployment."
+      "limitation": "Existing snapshot versions of packs may have subsequently changed, and live-only rows not independently queried.",
+      "zip": {
+        "packFiles": 804,
+        "questions": 81965,
+        "highestMusicId": 14453,
+        "loadErrors": 0,
+        "overlaps": []
+      },
+      "extraMasterPacks": {
+        "packs": [
+          788,
+          790,
+          792,
+          794,
+          796,
+          798,
+          800,
+          802,
+          804,
+          806,
+          808,
+          810,
+          812,
+          814,
+          816,
+          818,
+          820
+        ],
+        "questions": 2303,
+        "highestMusicId": 18701,
+        "overlaps": []
+      }
     },
     "widerSemanticScreen": {
       "questions": 615,
@@ -15096,6 +15127,35 @@
         }
       ],
       "notes": "Direct indexed official label and artist releases corroborate the 2026 edition; original UK 7-inch discography corroborates the three 1991 B-sides; BAFTA original nomination announcement, award results and Golden Globes film result corroborate film award facts. No wording or ID changes."
+    },
+    "missingSnapshotPacks": {
+      "questions": 2303,
+      "packs": [
+        788,
+        790,
+        792,
+        794,
+        796,
+        798,
+        800,
+        802,
+        804,
+        806,
+        808,
+        810,
+        812,
+        814,
+        816,
+        818,
+        820
+      ],
+      "exactMatches": [],
+      "semanticCandidatesReviewed": 27,
+      "confirmedDuplicates": 0
+    },
+    "zipNonIndexSemanticReview": {
+      "method": "Loaded all 804 modules, screened questions beyond original music index for Queen performer names, major recording titles, musical and Live Aid references, and inspected 14 narrow keyword candidates. TV questions concern distinct television facts or unrelated names; ABBA question is about Dancing Queen. Broader paraphrases not guaranteed to be found by keyword screening.",
+      "confirmedDuplicates": 0
     }
   },
   "picturePreparation": {
