@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — 66 written questions; official Eurovision and chart checks completed; catalogue, remaining factual checks and bank-wide duplicate/ID validation pending; no live connection",
+  "status": "STAGING — factual/source revision, 2025 album and award gaps addressed; further catalogue, full bank checks, pictures and eligible lyrics outstanding",
   "originalPacks": [
     138
   ],
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -107,7 +107,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -422,7 +422,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://arktide.com/artist/alyona-alyona"
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -486,7 +486,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892"
+        "Source: https://www.youtube.com/watch?v=aT647PVXax0"
       ],
       "dailyEligible": true
     },
@@ -507,7 +507,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/album/%D0%BB%D1%8E%D1%82%D1%8C-single/6833135995"
+        "Source: https://www.musicclubukraine.online/koly-lyudy-znimayut-masky-khayat-ta-alyona-alyona-z-novym-fitom-lyut/"
       ],
       "dailyEligible": true
     },
@@ -528,7 +528,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Missing title word",
-        "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
+        "Source: https://www.youtube.com/watch?v=tWPgB12IJiI"
       ],
       "dailyEligible": true
     },
@@ -786,7 +786,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://liveurope.eu/node/805"
       ],
       "dailyEligible": true
     },
@@ -1332,7 +1332,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1381,6 +1381,306 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
+      "question": "Which Eurovision Awards 2024 category was won by alyona alyona and Jerry Heil?",
+      "answers": [
+        "Style Icon",
+        "Choreography",
+        "Congeniality",
+        "Artistic Vision"
+      ],
+      "correctAnswer": "Artistic Vision",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "eurovision",
+        "Source: https://www.eurovision.com/stories/the-eurovision-awards-2024-the-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which alyona alyona song was nominated for Debut of the Year at the M1 Music Awards?",
+      "answers": [
+        "Holovy",
+        "Voda",
+        "Velyka i smishna",
+        "Rybky"
+      ],
+      "correctAnswer": "Velyka i smishna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which of these alyona alyona songs received a Dance Parade nomination at the M1 Music Awards?",
+      "answers": [
+        "Dancer",
+        "Padlo",
+        "Pushka",
+        "Zavtra"
+      ],
+      "correctAnswer": "Padlo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In what year did alyona alyona release the album Наймузичніша ялинка країни (The Country's Most Musical Christmas Tree)?",
+      "answers": [
+        "2025",
+        "2021",
+        "2019",
+        "2023"
+      ],
+      "correctAnswer": "2025",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "christmas",
+        "Source: https://music.apple.com/us/album/%D0%BD%D0%B0%D0%B9%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D1%96%D1%88%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8/1857987100"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many songs are on alyona alyona's 2025 Christmas album Наймузичніша ялинка країни?",
+      "answers": [
+        "7",
+        "13",
+        "15",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "christmas",
+        "Source: https://music.apple.com/us/album/%D0%BD%D0%B0%D0%B9%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D1%96%D1%88%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8/1857987100"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many tracks were on alyona alyona's debut album Pushka?",
+      "answers": [
+        "9",
+        "15",
+        "13",
+        "7"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which of these singles did alyona alyona release in 2018 rather than 2019?",
+      "answers": [
+        "Zabyrai",
+        "Vidchyniai",
+        "Zavtra",
+        "Mamyn sup"
+      ],
+      "correctAnswer": "Vidchyniai",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who directed alyona alyona's Holovy music video?",
+      "answers": [
+        "Sasha Prylutskyi",
+        "Yan Bolotov",
+        "Nathan Daisy",
+        "Anya Velosipedova"
+      ],
+      "correctAnswer": "Sasha Prylutskyi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Ukrainian band featured alyona alyona on Krajna ditej?",
+      "answers": [
+        "Go_A",
+        "The Hardkiss",
+        "ONUKA",
+        "Okean Elzy"
+      ],
+      "correctAnswer": "Okean Elzy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which act featured alyona alyona on Dosyt, from the album Heart of Steel?",
+      "answers": [
+        "ProBass and Hardi",
+        "Space of Variations",
+        "Tvorchi",
+        "KALUSH"
+      ],
+      "correctAnswer": "Tvorchi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who joined alyona alyona and Jerry Heil on Shchedra nich in 2023?",
+      "answers": [
+        "FIÏNKA",
+        "KOLA",
+        "Jamala",
+        "Alina Pash"
+      ],
+      "correctAnswer": "KOLA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "christmas",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Complete the title of Jerry Heil and alyona alyona's 2024 single: PODOLYANOCHKA (GET ___).",
+      "answers": [
+        "UP",
+        "DOWN",
+        "OUT",
+        "BACK"
+      ],
+      "correctAnswer": "UP",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Missing title word",
+        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which of these alyona alyona singles was released in 2026?",
+      "answers": [
+        "Tato (Тато)",
+        "Voda (Вода)",
+        "Shalom",
+        "Vesnianka (Веснянка)"
+      ],
+      "correctAnswer": "Vesnianka (Веснянка)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://music.apple.com/us/artist/alyona-alyona/1375484682"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which member of The Hardkiss appeared alongside alyona alyona in The Best Weekend?",
+      "answers": [
+        "Jamala",
+        "Jerry Heil",
+        "Yulia Sanina",
+        "Tina Karol"
+      ],
+      "correctAnswer": "Yulia Sanina",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Film",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pendingVerification": [
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
       "question": "Which record label released alyona alyona's October 2026 single Холодний дощ?",
       "answers": [
         "Comp Music",
@@ -1397,7 +1697,8 @@
         "Career",
         "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "reason": "Label credit on exact release requires corroboration"
     }
   ]
 }
