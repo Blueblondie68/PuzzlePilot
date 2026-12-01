@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 562 written questions; ZIP, newer master packs and other artist staging exact-wording screen passed; semantic review, factual verification, ID assignment and pictures remain outstanding.",
+  "status": "STAGING — 562 written questions; prior ZIP, newer master packs and other staging exact-wording comparisons passed before one factual revision; revised wording needs cross-bank check. Semantic review, factual verification, IDs and pictures remain outstanding.",
   "originalPacks": [
     1,
     4,
@@ -9011,21 +9011,22 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Queen studio album was their first to achieve Gold certification in the United States?",
+      "question": "Which Queen studio album received a US RIAA gold certification on 9 March 1976?",
       "answers": [
-        "A Day at the Races",
+        "Queen II",
         "A Night at the Opera",
         "Sheer Heart Attack",
-        "News of the World"
+        "A Day at the Races"
       ],
-      "correctAnswer": "A Day at the Races",
+      "correctAnswer": "A Night at the Opera",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Queen",
         "Artist: Queen",
         "Albums",
-        "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release"
+        "Source: https://bestsellingalbums.org/album/37140",
+        "Source: https://chartmasters.org/album/queen/a-night-at-the-opera/"
       ],
       "dailyEligible": true
     },
@@ -11916,6 +11917,17 @@
       "matches": [],
       "errors": [],
       "remaining": []
+    },
+    "targetedFollowup": {
+      "revised": 1,
+      "reason": "QueenOnline's claim about A Day at the Races being the first US gold album conflicts with earlier US certification for A Night at the Opera; replace first claim with dated certification fact.",
+      "confirmedAwards": [
+        "1981 American Music Awards Pop/Rock Single: Another One Bites the Dust, https://www.theamas.com/winners-database/?winnerKeyword=&winnerYear=1981",
+        "Japan international artist of the year 2019 and 2020, third win in 2020: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
+      ],
+      "internalExactDuplicates": [],
+      "answerFormatErrors": [],
+      "remaining": "Recheck revised wording against complete bank; semantic review, individual source verification, ID allocation, pictures and copyright-permitted missing lyrics outstanding."
     }
   }
 }
