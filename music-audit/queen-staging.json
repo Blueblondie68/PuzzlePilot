@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 450 written questions; added verified later B-sides, chart records, collaborations and honours. Full-bank semantic/ID checks and remaining individual verification pending.",
+  "status": "STAGING — 469 written questions; expanded Hot Space, The Cosmos Rocks and awards. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -9467,6 +9467,405 @@
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Dancer for Hot Space?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Brian May",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote Put Out the Fire?",
+      "answers": [
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/hot-space-42-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen members wrote and performed the original album recording of Cool Cat?",
+      "answers": [
+        "Freddie Mercury and John Deacon",
+        "Brian May and Roger Taylor",
+        "John Deacon and Roger Taylor",
+        "Freddie Mercury and Brian May"
+      ],
+      "correctAnswer": "Freddie Mercury and John Deacon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What colour was the limited-edition 2024 Record Store Day vinyl single of Queen's Cool Cat?",
+      "answers": [
+        "Blue",
+        "Pink",
+        "White",
+        "Green"
+      ],
+      "correctAnswer": "Pink",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Reissues",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was on the B-side of Queen's 2024 Record Store Day single Cool Cat?",
+      "answers": [
+        "Soul Brother",
+        "Back Chat",
+        "An instrumental version of Cool Cat",
+        "Dancer"
+      ],
+      "correctAnswer": "An instrumental version of Cool Cat",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who remixed Queen's Back Chat for its extended single version?",
+      "answers": [
+        "William Orbit",
+        "David Richards",
+        "Fred Mandel",
+        "John Luongo"
+      ],
+      "correctAnswer": "John Luongo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Remixes",
+        "Source: https://www.queenonline.com/features/queen-remixed-john-luongo-fan-feature-by-adam-unger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which country's Gold Disc Awards did Queen win International Artist of the Year in both 2019 and 2020?",
+      "answers": [
+        "Japan",
+        "Germany",
+        "Australia",
+        "Canada"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many times had Queen won International Artist of the Year at the Japan Gold Disc Awards by 2020?",
+      "answers": [
+        "One",
+        "Three",
+        "Two",
+        "Five"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen + Paul Rodgers song opens The Cosmos Rocks?",
+      "answers": [
+        "Small",
+        "C-lebrity",
+        "Cosmos Rockin'",
+        "Warboys"
+      ],
+      "correctAnswer": "Cosmos Rockin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song is reprised at the end of Queen + Paul Rodgers' The Cosmos Rocks?",
+      "answers": [
+        "Call Me",
+        "Voodoo",
+        "We Believe",
+        "Small"
+      ],
+      "correctAnswer": "Small",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Free song was included as a live B-side of Queen + Paul Rodgers' C-lebrity?",
+      "answers": [
+        "Fire and Water",
+        "All Right Now",
+        "Wishing Well",
+        "Mr Big"
+      ],
+      "correctAnswer": "Fire and Water",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two musicians shared bass duties on the Queen + Paul Rodgers album The Cosmos Rocks?",
+      "answers": [
+        "John Deacon and Roger Taylor",
+        "Brian May and Paul Rodgers",
+        "Roger Taylor and Paul Rodgers",
+        "Brian May and John Deacon"
+      ],
+      "correctAnswer": "Brian May and Paul Rodgers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen + Paul Rodgers song satirises modern celebrity culture?",
+      "answers": [
+        "Voodoo",
+        "Warboys",
+        "C-lebrity",
+        "Small"
+      ],
+      "correctAnswer": "C-lebrity",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Song meanings",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen + Paul Rodgers song title: Some Things That ___.",
+      "answers": [
+        "Shine",
+        "Matter",
+        "Remain",
+        "Glitter"
+      ],
+      "correctAnswer": "Glitter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Missing title",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen + Paul Rodgers track title: Still ___.",
+      "answers": [
+        "Burnin'",
+        "Standing",
+        "Rockin'",
+        "Waiting"
+      ],
+      "correctAnswer": "Burnin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Missing title",
+        "Source: https://www.queenconcerts.com/queenzone/1122310.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen single was nominated for Best Popular Song at the 1975 Ivor Novello Awards?",
+      "answers": [
+        "Seven Seas of Rhye",
+        "Killer Queen",
+        "Now I'm Here",
+        "Keep Yourself Alive"
+      ],
+      "correctAnswer": "Killer Queen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Award nominations",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Carl Douglas hit beat Queen's Killer Queen to Best Popular Song at the 1975 Ivor Novello Awards?",
+      "answers": [
+        "Dance the Kung Fu",
+        "Run Back",
+        "Kung Fu Fighting",
+        "Blue Eyed Soul"
+      ],
+      "correctAnswer": "Kung Fu Fighting",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen receive the Ivor Novello Award for Outstanding Contribution to British Music?",
+      "answers": [
+        "1977",
+        "1990",
+        "2005",
+        "1987"
+      ],
+      "correctAnswer": "1987",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Ivor Novello honour did Queen receive in 2005?",
+      "answers": [
+        "Outstanding Song Collection",
+        "Best Contemporary Song",
+        "Best Television Soundtrack",
+        "International Hit of the Year"
+      ],
+      "correctAnswer": "Outstanding Song Collection",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -9474,10 +9873,10 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 20,
+      "added": 19,
       "exactOriginalIndexQuestions": 14100,
       "exactMatchesRemoved": 0,
-      "remaining": "Cross-staging and full-bank checks still outstanding for this batch."
+      "remaining": "Cross-staging and full-bank checks outstanding. Ivor Novello archive direct verification remains pending; secondary source attached."
     }
   }
 }
