@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 575 written questions; exact wording checks against original music index, ZIP (including all additions and revision), 22 post-ZIP packs and 34 other staging files passed. Semantic review, detailed factual verification, ID assignment and pictures remain outstanding.",
+  "status": "STAGING — 578 written questions; three new awards/chart additions require cross-bank comparison; prior 575 exact checks retained; semantic review, factual verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12096,6 +12096,69 @@
         "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which 2019 American Music Award did Queen's Bohemian Rhapsody soundtrack win?",
+      "answers": [
+        "Favourite Pop/Rock Album",
+        "Favourite Adult Contemporary Artist",
+        "Tour of the Year",
+        "Favourite Soundtrack"
+      ],
+      "correctAnswer": "Favourite Soundtrack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/bohemian-rhapsody-wins-favourite-soundtrack-at-amas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which film soundtrack beat Queen's Bohemian Rhapsody to the Top Soundtrack award at the 2019 Billboard Music Awards?",
+      "answers": [
+        "The Greatest Showman",
+        "A Star Is Born",
+        "Black Panther",
+        "Mary Poppins Returns"
+      ],
+      "correctAnswer": "The Greatest Showman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK Albums Chart peak of Queen's 2018 Bohemian Rhapsody film soundtrack?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -12284,6 +12347,34 @@
       "exactMatches": 0,
       "loadErrors": 0,
       "method": "Loaded each exported pack array using Node; compared normalised Unicode letter/number fingerprints against 13 additions and revised question. Prior 562-question ZIP check retained."
+    },
+    "semanticReviewPartial": {
+      "scope": "Original music-index candidates containing Queen or associated performer names; same-answer comparisons inspected. No additional staging duplicate established in displayed comparisons. Broader semantic review remains incomplete.",
+      "legacyFlags": [
+        {
+          "ids": [
+            "music_0001",
+            "music_0286"
+          ],
+          "reason": "Both ask which act recorded Bohemian Rhapsody; retain existing IDs and flag for separate approved legacy correction."
+        },
+        {
+          "ids": [
+            "music_0025",
+            "music_13521"
+          ],
+          "reason": "Both test Freddie Mercury as Queen's lead vocalist, with reversed question/answer direction; flag for legacy review rather than automatically remove."
+        }
+      ]
+    },
+    "latestAwards": {
+      "added": 3,
+      "sources": [
+        "https://www.queenonline.com/news/bohemian-rhapsody-wins-favourite-soundtrack-at-amas",
+        "https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/",
+        "https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
+      ],
+      "remaining": "Cross-bank comparisons for new additions"
     }
   }
 }
