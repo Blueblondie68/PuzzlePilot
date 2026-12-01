@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 115 questions; provisional Pack 853; older ZIP and 59 newer master packs checked, no normalised wording matches. Remaining held-file, individual factual and final cross-branch ID checks before deployment.",
+  "status": "STAGING — 115 questions; Pack 853 provisional; 804 ZIP pack exports checked including generated questions; no wording matches before one award-year wording correction. Remaining targeted validation before deployment.",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -422,7 +422,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -487,7 +487,7 @@
         "Artist: alyona alyona",
         "Singles",
         "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892",
-        "mothers_day",
+        "mothering_sunday",
         "fathers_day"
       ],
       "dailyEligible": true
@@ -1271,7 +1271,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -1610,7 +1610,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
+        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -1829,7 +1829,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which early alyona alyona track was nominated for Best Hip-Hop Hit at YUNA in 2018?",
+      "question": "Which early alyona alyona track was nominated for Best Hip-Hop Hit at the 2019 YUNA awards?",
       "answers": [
         "Gory",
         "Shalom",
@@ -2390,7 +2390,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://music.amazon.com/albums/B0G4SBQP7S"
+        "Source: https://music.amazon.co.uk/albums/B0G4SCVYTX"
       ],
       "dailyEligible": true
     },
@@ -2451,17 +2451,18 @@
       "https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
     ],
     "limitations": [
-      "The final nine added/restored questions have not all been compared with every held branch file",
-      "Film branch not individually scanned for music IDs; file list indicates film packs only",
-      "Live-only database rows inaccessible",
-      "Full individual fact verification and pictures outstanding"
+      "One question wording corrected after fingerprint check; compare corrected wording before final integration",
+      "Recent master comparison used raw file text, not generated exports",
+      "Full factual verification and final cross-branch IDs not complete",
+      "Pictures outstanding"
     ],
     "zip": {
       "commit": "6bc508f68aafa1dc6f083b6df035e99d926af0c4",
       "questions": 81965,
       "packs": 804,
       "normalisedFingerprintMatches": 0,
-      "artistRelatedRows": 1
+      "artistRelatedRows": 1,
+      "method": "All 804 pack exports evaluated in restricted VM; 81,965 generated question rows, zero execution errors; 115 normalised question fingerprints checked, no matches; one artist-related existing row music_11948; highest ZIP music ID 14453."
     },
     "newerMasterPacks": {
       "count": 59,
