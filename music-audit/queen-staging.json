@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 538 written questions; added instrumentation, songwriting, singles and film links. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 548 written questions; added singles and chart coverage and clarified Ivors ceremony date. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -10123,7 +10123,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Queen recording earned an Ivor Novello Award for Best Song Musically and Lyrically in 1996?",
+      "question": "Which Queen recording earned an Ivor Novello Award for Best Song Musically and Lyrically at the 1997 ceremony?",
       "answers": [
         "A Winter's Tale",
         "Too Much Love Will Kill You",
@@ -10137,7 +10137,8 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/"
+        "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/",
+        "Source: https://brianmay.com/on-this-day/on-this-day-in-queen-history-30-may/"
       ],
       "dailyEligible": true
     },
@@ -11313,7 +11314,217 @@
         "Queen",
         "Artist: Queen",
         "Charts",
-        "Source: https://www.albumlinernotes.com/Queen_Greatest_Vol_3.html"
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song was the original UK B-side of It's a Hard Life?",
+      "answers": [
+        "Man on the Prowl",
+        "Tear It Up",
+        "Is This the World We Created...?",
+        "I Go Crazy"
+      ],
+      "correctAnswer": "Is This the World We Created...?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which earlier Queen hit was the UK B-side of Friends Will Be Friends?",
+      "answers": [
+        "Keep Yourself Alive",
+        "Killer Queen",
+        "Now I'm Here",
+        "Seven Seas of Rhye"
+      ],
+      "correctAnswer": "Seven Seas of Rhye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which live song was the original UK B-side of Queen's 1979 live single Love of My Life?",
+      "answers": [
+        "Now I'm Here",
+        "Brighton Rock",
+        "Save Me",
+        "Somebody to Love"
+      ],
+      "correctAnswer": "Now I'm Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "B-sides",
+        "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the original UK singles chart peak of Queen's You're My Best Friend?",
+      "answers": [
+        "2",
+        "7",
+        "11",
+        "16"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's One Vision?",
+      "answers": [
+        "1",
+        "13",
+        "7",
+        "21"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's Hammer to Fall?",
+      "answers": [
+        "3",
+        "6",
+        "25",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's The Invisible Man?",
+      "answers": [
+        "12",
+        "3",
+        "7",
+        "21"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of Queen's 1980 single Flash?",
+      "answers": [
+        "2",
+        "10",
+        "14",
+        "25"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of the double A-side No-One But You / Tie Your Mother Down in January 1998?",
+      "answers": [
+        "1",
+        "5",
+        "13",
+        "24"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK chart peak of the 1999 reissue of Under Pressure?",
+      "answers": [
+        "1",
+        "7",
+        "21",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/"
       ],
       "dailyEligible": true
     }
@@ -11323,7 +11534,8 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 12,
+      "added": 10,
+      "revised": 2,
       "exactOriginalIndexQuestions": 14100,
       "internalExactDuplicates": 0,
       "answerFormatErrors": 0,
