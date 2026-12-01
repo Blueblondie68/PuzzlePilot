@@ -11858,9 +11858,24 @@
         "aloe-blacc-staging.json",
         "alt-j-staging.json",
         "altered-images-staging.json",
-        "althea-donna-staging.json"
+        "althea-donna-staging.json",
+        "alto-reed-staging.json",
+        "alvin-lee-staging.json",
+        "alvvays-staging.json",
+        "aly-and-aj-staging.json",
+        "alyona-alyona-staging.json",
+        "annie-lennox-staging.json",
+        "bananarama-staging.json",
+        "bangles-staging.json",
+        "bluebells-staging.json",
+        "brotherhood-of-man-staging.json",
+        "bucks-fizz-staging.json",
+        "carpenters-staging.json",
+        "cilla-black-picture-staging.json",
+        "cilla-black-written-staging.json",
+        "dave-stewart-staging.json"
       ],
-      "questions": 1612,
+      "questions": 3131,
       "exactMatches": [],
       "errors": []
     }
