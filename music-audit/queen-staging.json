@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 236 written questions; initial coverage through 1986 Magic Tour. Full-bank semantic/ID checks and individual verification pending.",
+  "status": "STAGING — 276 written questions; initial studio-album coverage through Made in Heaven. Full-bank semantic/ID checks and individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -4970,11 +4970,851 @@
         "Source: https://www.queenonline.com/live/1986"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was Queen's The Miracle released in the UK?",
+      "answers": [
+        "22 May 1989",
+        "4 February 1991",
+        "2 June 1986",
+        "6 November 1995"
+      ],
+      "correctAnswer": "22 May 1989",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was the first to credit all its songs collectively to the band rather than to individual writers?",
+      "answers": [
+        "The Works",
+        "The Miracle",
+        "Innuendo",
+        "A Kind of Magic"
+      ],
+      "correctAnswer": "The Miracle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who designed the sleeve of The Miracle, based on an idea by Queen?",
+      "answers": [
+        "Mick Rock",
+        "Roger Dean",
+        "Richard Gray",
+        "Storm Thorgerson"
+      ],
+      "correctAnswer": "Richard Gray",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track opens the original version of The Miracle?",
+      "answers": [
+        "Khashoggi's Ship",
+        "I Want It All",
+        "Breakthru",
+        "Party"
+      ],
+      "correctAnswer": "Party",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song closes the original ten-track edition of The Miracle?",
+      "answers": [
+        "Was It All Worth It",
+        "The Miracle",
+        "Scandal",
+        "Rain Must Fall"
+      ],
+      "correctAnswer": "Was It All Worth It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen title: Khashoggi's ___.",
+      "answers": [
+        "Train",
+        "Ship",
+        "Plane",
+        "Car"
+      ],
+      "correctAnswer": "Ship",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen title: Rain Must ___.",
+      "answers": [
+        "Stop",
+        "Come",
+        "Fall",
+        "End"
+      ],
+      "correctAnswer": "Fall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which non-album track was the original UK B-side of I Want It All?",
+      "answers": [
+        "Stealin'",
+        "Hijack My Heart",
+        "My Life Has Been Saved",
+        "Hang On in There"
+      ],
+      "correctAnswer": "Hang On in There",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Breakthru?",
+      "answers": [
+        "Stealin'",
+        "Hang On in There",
+        "Hijack My Heart",
+        "Soul Brother"
+      ],
+      "correctAnswer": "Stealin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track was the original UK B-side of The Invisible Man?",
+      "answers": [
+        "Stealin'",
+        "Hijack My Heart",
+        "I Go Crazy",
+        "Hang On in There"
+      ],
+      "correctAnswer": "Hijack My Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Scandal?",
+      "answers": [
+        "Hijack My Heart",
+        "Stealin'",
+        "My Life Has Been Saved",
+        "A Human Body"
+      ],
+      "correctAnswer": "My Life Has Been Saved",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which live recording appeared on the original UK B-side of The Miracle?",
+      "answers": [
+        "We Will Rock You",
+        "Tie Your Mother Down",
+        "Hammer to Fall",
+        "Stone Cold Crazy"
+      ],
+      "correctAnswer": "Stone Cold Crazy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was restored to its originally planned place in the vinyl running order of the 2022 edition of The Miracle?",
+      "answers": [
+        "Too Much Love Will Kill You",
+        "Mother Love",
+        "Face It Alone",
+        "A Winter's Tale"
+      ],
+      "correctAnswer": "Too Much Love Will Kill You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which previously unreleased Queen song from The Miracle sessions became a single in October 2022?",
+      "answers": [
+        "Water",
+        "Face It Alone",
+        "Dog With a Bone",
+        "I Guess We're Falling Out"
+      ],
+      "correctAnswer": "Face It Alone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How many discs were included in The Miracle Collector's Edition released in 2022?",
+      "answers": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed the 2022 video for Queen's Face It Alone?",
+      "answers": [
+        "Bruce Gowers",
+        "David Mallet",
+        "Russell Mulcahy",
+        "Simon Lupton"
+      ],
+      "correctAnswer": "Simon Lupton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which of these previously unreleased Queen songs was included on The Miracle Collector's Edition in 2022?",
+      "answers": [
+        "Dog With a Bone",
+        "A Human Body",
+        "Soul Brother",
+        "I Go Crazy"
+      ],
+      "correctAnswer": "Dog With a Bone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was released in the UK on 4 February 1991?",
+      "answers": [
+        "The Miracle",
+        "Innuendo",
+        "Made in Heaven",
+        "The Works"
+      ],
+      "correctAnswer": "Innuendo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.pcpki.com/queen/innuendo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who co-produced Innuendo with Queen?",
+      "answers": [
+        "Roy Thomas Baker",
+        "Mike Stone",
+        "David Richards",
+        "John Anthony"
+      ],
+      "correctAnswer": "David Richards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://queenpedia.com/index.php?title=Innuendo_%28album%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which guest guitarist played the Spanish-style guitar passage on Queen's Innuendo?",
+      "answers": [
+        "Eric Clapton",
+        "David Gilmour",
+        "Jeff Beck",
+        "Steve Howe"
+      ],
+      "correctAnswer": "Steve Howe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.pcpki.com/queen/innuendo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which track closes the original Innuendo album?",
+      "answers": [
+        "The Show Must Go On",
+        "Bijou",
+        "Delilah",
+        "Headlong"
+      ],
+      "correctAnswer": "The Show Must Go On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.pcpki.com/queen/innuendo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the original UK B-side of Innuendo?",
+      "answers": [
+        "Headlong",
+        "Bijou",
+        "Delilah",
+        "Ride the Wild Wind"
+      ],
+      "correctAnswer": "Bijou",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: I'm Going Slightly ___.",
+      "answers": [
+        "Wild",
+        "Crazy",
+        "Mad",
+        "Wrong"
+      ],
+      "correctAnswer": "Mad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: Ride the Wild ___.",
+      "answers": [
+        "Storm",
+        "Wave",
+        "River",
+        "Wind"
+      ],
+      "correctAnswer": "Wind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who or what inspired Queen's song Delilah?",
+      "answers": [
+        "Freddie Mercury's cat",
+        "Brian May's guitar",
+        "Roger Taylor's horse",
+        "John Deacon's dog"
+      ],
+      "correctAnswer": "Freddie Mercury's cat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.vanityfair.com/hollywood/2018/11/freddie-mercury-and-his-love-affair-with-his-cats"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On which Queen album does the song Delilah appear?",
+      "answers": [
+        "The Miracle",
+        "Innuendo",
+        "Made in Heaven",
+        "Hot Space"
+      ],
+      "correctAnswer": "Innuendo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.pcpki.com/queen/innuendo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album includes the song All God's People?",
+      "answers": [
+        "The Works",
+        "The Game",
+        "Innuendo",
+        "Queen II"
+      ],
+      "correctAnswer": "Innuendo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.pcpki.com/queen/innuendo/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen single reached UK number one in January 1991?",
+      "answers": [
+        "Headlong",
+        "The Show Must Go On",
+        "I'm Going Slightly Mad",
+        "Innuendo"
+      ],
+      "correctAnswer": "Innuendo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Queen_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was Queen's Made in Heaven released?",
+      "answers": [
+        "6 November 1995",
+        "24 November 1991",
+        "20 April 1992",
+        "22 May 1989"
+      ],
+      "correctAnswer": "6 November 1995",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opens Made in Heaven?",
+      "answers": [
+        "Made in Heaven",
+        "It's a Beautiful Day",
+        "Let Me Live",
+        "Mother Love"
+      ],
+      "correctAnswer": "It's a Beautiful Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which band originally recorded Heaven for Everyone before it was reworked by Queen?",
+      "answers": [
+        "Smile",
+        "The SAS Band",
+        "The Cross",
+        "Bad Company"
+      ],
+      "correctAnswer": "The Cross",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song from Made in Heaven was originally a Freddie Mercury solo single in 1985?",
+      "answers": [
+        "Mother Love",
+        "Let Me Live",
+        "You Don't Fool Me",
+        "I Was Born to Love You"
+      ],
+      "correctAnswer": "I Was Born to Love You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song was the first single released from Made in Heaven?",
+      "answers": [
+        "Heaven for Everyone",
+        "A Winter's Tale",
+        "Too Much Love Will Kill You",
+        "You Don't Fool Me"
+      ],
+      "correctAnswer": "Heaven for Everyone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "The title track of Made in Heaven originally appeared on which Freddie Mercury solo album?",
+      "answers": [
+        "Barcelona",
+        "Mr Bad Guy",
+        "The Freddie Mercury Album",
+        "Messenger of the Gods"
+      ],
+      "correctAnswer": "Mr Bad Guy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen song includes Freddie Mercury's final recorded vocal performance?",
+      "answers": [
+        "Innuendo",
+        "A Winter's Tale",
+        "Mother Love",
+        "The Show Must Go On"
+      ],
+      "correctAnswer": "Mother Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member sang the final verse of Mother Love after Freddie Mercury was unable to finish it?",
+      "answers": [
+        "Roger Taylor",
+        "John Deacon",
+        "Paul Rodgers",
+        "Brian May"
+      ],
+      "correctAnswer": "Brian May",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Vocals",
+        "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which Swiss town did Queen record at Mountain Studios?",
+      "answers": [
+        "Montreux",
+        "Geneva",
+        "Basel",
+        "Zurich"
+      ],
+      "correctAnswer": "Montreux",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/press-release-queen-the-studio-experience-montreux-"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen song title: A Winter's ___.",
+      "answers": [
+        "Dream",
+        "Tale",
+        "Night",
+        "Song"
+      ],
+      "correctAnswer": "Tale",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the Queen track title: You Don't Fool ___.",
+      "answers": [
+        "Us",
+        "Her",
+        "Me",
+        "Him"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Titles",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album features a reprise of It's a Beautiful Day?",
+      "answers": [
+        "Innuendo",
+        "The Miracle",
+        "The Game",
+        "Made in Heaven"
+      ],
+      "correctAnswer": "Made in Heaven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Remaining catalogue details and awards across 1970–86; The Miracle, Innuendo, Made in Heaven, later projects and live releases next. Pictures and permitted lyrics pending."
+    "remaining": "Later Queen releases, live albums, Freddie Mercury tribute, Queen + Paul Rodgers and Adam Lambert, awards and nominations, comprehensive catalogue gaps and current releases, pictures, permitted lyrics."
   }
 }
