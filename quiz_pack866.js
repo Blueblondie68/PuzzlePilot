@@ -878,7 +878,7 @@ module.exports = [
     },
     {
         "id": "film_6536",
-        "question": "In Bad Boys: Ride or Die, who wrote the screenplay?",
+        "question": "In Bad Boys: Ride or Die, who shares the screenplay credit with Will Beall?",
         "answers": [
             "Chris Bremner",
             "George Gallo",
@@ -896,7 +896,7 @@ module.exports = [
             "2024",
             "Action comedy",
             "Production",
-            "Source: https://www.sonypictures.co.uk/movies/bad-boys-ride-or-die"
+            "Source: https://www.imdb.com/title/tt4919268/fullcredits/"
         ]
     },
     {
@@ -920,6 +920,1501 @@ module.exports = [
             "Action comedy",
             "Music",
             "Source: https://en.wikipedia.org/wiki/Bad_Boys:_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9314",
+        "question": "In Bad Boys (1995), which city's narcotics detectives are Mike Lowrey and Marcus Burnett?",
+        "answers": [
+            "Los Angeles",
+            "New Orleans",
+            "Miami",
+            "Atlanta"
+        ],
+        "correctAnswer": "Miami",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9315",
+        "question": "In Bad Boys (1995), what link to Mike makes Max Logan willing to help him with the investigation?",
+        "answers": [
+            "She is his sister and a police officer",
+            "She is a lawyer for his family",
+            "She is the police captain's niece",
+            "She is his former girlfriend and an informant"
+        ],
+        "correctAnswer": "She is his former girlfriend and an informant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9316",
+        "question": "In Bad Boys (1995), whom does the gang kill at the party for his connection to the stolen drugs before turning on Max?",
+        "answers": [
+            "Eddie Dominguez",
+            "Jojo",
+            "Chet",
+            "Noah Trafficante"
+        ],
+        "correctAnswer": "Eddie Dominguez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9317",
+        "question": "In Bad Boys (1995), why does Julie have a reason to fear Fouchet's gang after the party?",
+        "answers": [
+            "She has already agreed to testify against Mike",
+            "She witnessed the killings",
+            "She is an undercover officer in the gang",
+            "She is the only person who knows where Marcus lives"
+        ],
+        "correctAnswer": "She witnessed the killings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9318",
+        "question": "In Bad Boys (1995), where does Marcus take Julie to keep up his pretence that he is Mike?",
+        "answers": [
+            "The police captain's house",
+            "The hotel where she works",
+            "Mike's flat",
+            "His own family home"
+        ],
+        "correctAnswer": "Mike's flat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9319",
+        "question": "In Bad Boys (1995), who is watching the narcotics unit as it faces the possibility of being shut down?",
+        "answers": [
+            "The Coast Guard",
+            "The Secret Service",
+            "The Drug Enforcement Administration",
+            "Internal Affairs"
+        ],
+        "correctAnswer": "Internal Affairs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9320",
+        "question": "In Bad Boys (1995), what do the detectives discover about Francine?",
+        "answers": [
+            "She leaked information that helped the gang",
+            "She had been protecting Julie all along",
+            "She was an FBI agent",
+            "She was Fouchet's daughter"
+        ],
+        "correctAnswer": "She leaked information that helped the gang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9321",
+        "question": "In Bad Boys (1995), who plays Mike Lowrey in the first film?",
+        "answers": [
+            "Martin Lawrence",
+            "Will Smith",
+            "Joe Pantoliano",
+            "Michael Imperioli"
+        ],
+        "correctAnswer": "Will Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9322",
+        "question": "In Bad Boys (1995), who plays Marcus Burnett in the first film?",
+        "answers": [
+            "Will Smith",
+            "Joe Pantoliano",
+            "Martin Lawrence",
+            "Michael Imperioli"
+        ],
+        "correctAnswer": "Martin Lawrence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9323",
+        "question": "In Bad Boys (1995), who plays Marcus's wife Theresa in the original film?",
+        "answers": [
+            "Téa Leoni",
+            "Marg Helgenberger",
+            "Karen Alexander",
+            "Theresa Randle"
+        ],
+        "correctAnswer": "Theresa Randle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9324",
+        "question": "In Bad Boys (1995), who plays the informant Jojo?",
+        "answers": [
+            "Michael Imperioli",
+            "Frank John Hughes",
+            "Marc Macaulay",
+            "Martin Lawrence"
+        ],
+        "correctAnswer": "Michael Imperioli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9325",
+        "question": "In Bad Boys (1995), who plays Internal Affairs officer Alison Sinclair?",
+        "answers": [
+            "Theresa Randle",
+            "Marg Helgenberger",
+            "Téa Leoni",
+            "Karen Alexander"
+        ],
+        "correctAnswer": "Marg Helgenberger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9326",
+        "question": "In Bad Boys (1995), which two producers worked together on the original film?",
+        "answers": [
+            "Joel Silver and Richard Donner",
+            "Jerry Weintraub and Frank Marshall",
+            "Don Simpson and Jerry Bruckheimer",
+            "Michael Bay and Mike Stenson"
+        ],
+        "correctAnswer": "Don Simpson and Jerry Bruckheimer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9327",
+        "question": "In Bad Boys (1995), which US city was in the original plans before the setting moved to Miami?",
+        "answers": [
+            "Boston",
+            "Chicago",
+            "Los Angeles",
+            "New York"
+        ],
+        "correctAnswer": "New York",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9328",
+        "question": "In Bad Boys (1995), which singer performs Shy Guy on the soundtrack?",
+        "answers": [
+            "Diana King",
+            "Toni Braxton",
+            "Aaliyah",
+            "Brandy"
+        ],
+        "correctAnswer": "Diana King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9329",
+        "question": "In Bad Boys (1995), which two singers perform Someone to Love?",
+        "answers": [
+            "Brian McKnight and Babyface",
+            "Jon B. and Babyface",
+            "Coolio and L.V.",
+            "K-Ci and JoJo"
+        ],
+        "correctAnswer": "Jon B. and Babyface",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9330",
+        "question": "In Bad Boys (1995), which organisation gave Mark Mancina a Film Music Award for his score?",
+        "answers": [
+            "BAFTA",
+            "The Recording Academy",
+            "BMI",
+            "The Screen Actors Guild"
+        ],
+        "correctAnswer": "BMI",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0112442/awards/"
+        ]
+    },
+    {
+        "id": "film_9331",
+        "question": "In Bad Boys II, what worries Marcus about Mike's relationship with Syd?",
+        "answers": [
+            "Mike has asked her to leave the DEA",
+            "Syd has hired Mike to investigate Marcus",
+            "Mike and Syd are in rival police units",
+            "He discovers the two are dating without having told him"
+        ],
+        "correctAnswer": "He discovers the two are dating without having told him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9332",
+        "question": "In Bad Boys II, whom does a Haitian gang intercept while trying to seize money from Tapia's operation?",
+        "answers": [
+            "Marcus",
+            "Captain Howard",
+            "Alexei",
+            "Syd"
+        ],
+        "correctAnswer": "Syd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9333",
+        "question": "In Bad Boys II, why is Captain Howard upset after the chase involving Syd?",
+        "answers": [
+            "He did not know the DEA was running an operation in Miami",
+            "Marcus has quit his job during the pursuit",
+            "Mike has told Tapia about the DEA",
+            "The two officers have called in an agency from Cuba"
+        ],
+        "correctAnswer": "He did not know the DEA was running an operation in Miami",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9334",
+        "question": "In Bad Boys II, which Russian crime boss has interests in nightclubs that Tapia wants to control?",
+        "answers": [
+            "Fouchet",
+            "Alexei",
+            "James McGrath",
+            "Booker Grassie"
+        ],
+        "correctAnswer": "Alexei",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9335",
+        "question": "In Bad Boys II, who is Reggie visiting when Mike and Marcus try to intimidate him at the front door?",
+        "answers": [
+            "Marcus's sister Syd",
+            "Mike's girlfriend Rita",
+            "Marcus's daughter Megan",
+            "Howard's daughter Judy"
+        ],
+        "correctAnswer": "Marcus's daughter Megan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9336",
+        "question": "In Bad Boys II, where does Tapia end up confronting the detectives after the chase in Cuba?",
+        "answers": [
+            "At Miami's mortuary",
+            "At Havana airport",
+            "At a hotel in Mexico City",
+            "At the perimeter of Guantánamo Bay"
+        ],
+        "correctAnswer": "At the perimeter of Guantánamo Bay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9337",
+        "question": "In Bad Boys II, what personal decision does Marcus reconsider by the time he and Mike are back in Miami?",
+        "answers": [
+            "His plan to stop working with Mike",
+            "His plan to transfer to the DEA",
+            "His plan to move Syd into his home",
+            "His plan to sell his house"
+        ],
+        "correctAnswer": "His plan to stop working with Mike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9338",
+        "question": "In Bad Boys II, who plays Russian mobster Alexei?",
+        "answers": [
+            "Jordi Mollà",
+            "Peter Stormare",
+            "Joe Pantoliano",
+            "Michael Shannon"
+        ],
+        "correctAnswer": "Peter Stormare",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9339",
+        "question": "In Bad Boys II, who first appears as Megan's boyfriend Reggie?",
+        "answers": [
+            "Jacob Scipio",
+            "Alexander Ludwig",
+            "Dennis Greene",
+            "Charles Melton"
+        ],
+        "correctAnswer": "Dennis Greene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9340",
+        "question": "In Bad Boys II, which actor plays Tapia's associate Floyd Poteet?",
+        "answers": [
+            "Peter Stormare",
+            "Henry Rollins",
+            "Jason Manuel Olazabal",
+            "Michael Shannon"
+        ],
+        "correctAnswer": "Michael Shannon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_II"
+        ]
+    },
+    {
+        "id": "film_9341",
+        "question": "In Bad Boys II, which three performers recorded Shake Ya Tailfeather?",
+        "answers": [
+            "Nelly, P. Diddy and Murphy Lee",
+            "Usher, Lil Jon and Ludacris",
+            "Jay-Z, Kanye West and Pharrell Williams",
+            "Will Smith, Snoop Dogg and Dr Dre"
+        ],
+        "correctAnswer": "Nelly, P. Diddy and Murphy Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Music",
+            "Source: https://www.allmusic.com/album/mw0000039085"
+        ]
+    },
+    {
+        "id": "film_9342",
+        "question": "In Bad Boys II, which Grammy category did Shake Ya Tailfeather win?",
+        "answers": [
+            "Best Rap Album",
+            "Best Rap Performance by a Duo or Group",
+            "Best Rap Song",
+            "Best Male Rap Solo Performance"
+        ],
+        "correctAnswer": "Best Rap Performance by a Duo or Group",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.grammy.com/songs/shake-ya-tailfeather/"
+        ]
+    },
+    {
+        "id": "film_9343",
+        "question": "In Bad Boys for Life, what family event is Marcus celebrating at the start?",
+        "answers": [
+            "His daughter's wedding",
+            "His sister's birthday",
+            "The birth of his first grandson",
+            "Mike's wedding"
+        ],
+        "correctAnswer": "The birth of his first grandson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9344",
+        "question": "In Bad Boys for Life, what does Marcus promise during Mike's recovery?",
+        "answers": [
+            "He will apply to lead AMMO",
+            "He will go to Mexico alone",
+            "He will leave Miami immediately",
+            "He will give up violence if Mike survives"
+        ],
+        "correctAnswer": "He will give up violence if Mike survives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9345",
+        "question": "In Bad Boys for Life, what earlier connection does Mike reveal he had with Isabel?",
+        "answers": [
+            "He fell in love with her while undercover",
+            "She was his first partner in the police",
+            "She had defended him in court",
+            "They had been classmates in Miami"
+        ],
+        "correctAnswer": "He fell in love with her while undercover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9346",
+        "question": "In Bad Boys for Life, who is the arms dealer Mike identifies while trying to trace the attack on him?",
+        "answers": [
+            "Johnny Tapia",
+            "Booker Grassie",
+            "James McGrath",
+            "Alexei"
+        ],
+        "correctAnswer": "Booker Grassie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9347",
+        "question": "In Bad Boys for Life, where does Isabel agree to meet Mike in Mexico City?",
+        "answers": [
+            "A police station",
+            "A railway station",
+            "An abandoned hotel",
+            "A mortuary"
+        ],
+        "correctAnswer": "An abandoned hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9348",
+        "question": "In Bad Boys for Life, who intervenes before Isabel can shoot Mike again at the hotel?",
+        "answers": [
+            "Marcus",
+            "Kelly",
+            "Dorn",
+            "Rita"
+        ],
+        "correctAnswer": "Rita",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9349",
+        "question": "In Bad Boys for Life, what does Mike offer Armando when he visits him in prison after the case?",
+        "answers": [
+            "A way to return to Isabel's cartel",
+            "The deed to his home",
+            "The chance to become head of AMMO",
+            "A chance to help on another case"
+        ],
+        "correctAnswer": "A chance to help on another case",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9350",
+        "question": "In Bad Boys for Life, who plays AMMO weapons specialist Kelly?",
+        "answers": [
+            "Vanessa Hudgens",
+            "Paola Núñez",
+            "Kate del Castillo",
+            "Theresa Randle"
+        ],
+        "correctAnswer": "Vanessa Hudgens",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9351",
+        "question": "In Bad Boys for Life, who plays AMMO member Dorn?",
+        "answers": [
+            "Jacob Scipio",
+            "Alexander Ludwig",
+            "Charles Melton",
+            "Dennis Greene"
+        ],
+        "correctAnswer": "Alexander Ludwig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9352",
+        "question": "In Bad Boys for Life, who plays AMMO member Rafe?",
+        "answers": [
+            "Alexander Ludwig",
+            "Jacob Scipio",
+            "Charles Melton",
+            "Dennis Greene"
+        ],
+        "correctAnswer": "Charles Melton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9353",
+        "question": "In Bad Boys for Life, which musician plays the arms dealer Booker Grassie?",
+        "answers": [
+            "Pitbull",
+            "Nicky Jam",
+            "Joe Pantoliano",
+            "DJ Khaled"
+        ],
+        "correctAnswer": "DJ Khaled",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9354",
+        "question": "In Bad Boys for Life, who makes a cameo as the wedding MC in the third film?",
+        "answers": [
+            "Michael Bay",
+            "Jerry Bruckheimer",
+            "Trevor Rabin",
+            "Mark Mancina"
+        ],
+        "correctAnswer": "Michael Bay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9355",
+        "question": "In Bad Boys for Life, which group recorded Ritmo (Bad Boys for Life) with J Balvin?",
+        "answers": [
+            "The Fugees",
+            "Black Eyed Peas",
+            "Outkast",
+            "Cypress Hill"
+        ],
+        "correctAnswer": "Black Eyed Peas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9356",
+        "question": "In Bad Boys for Life, which dance hit does Ritmo (Bad Boys for Life) sample?",
+        "answers": [
+            "Rhythm Is a Dancer",
+            "What Is Love",
+            "The Rhythm of the Night",
+            "Everybody's Free"
+        ],
+        "correctAnswer": "The Rhythm of the Night",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9357",
+        "question": "In Bad Boys: Ride or Die, what medical emergency does Marcus have at Mike's wedding reception?",
+        "answers": [
+            "An asthma attack",
+            "A stroke",
+            "A seizure",
+            "A heart attack"
+        ],
+        "correctAnswer": "A heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9358",
+        "question": "In Bad Boys: Ride or Die, whom does Marcus see in the vision he has during his coma?",
+        "answers": [
+            "Captain Howard",
+            "Johnny Tapia",
+            "Max Logan",
+            "Isabel Aretas"
+        ],
+        "correctAnswer": "Captain Howard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9359",
+        "question": "In Bad Boys: Ride or Die, why is Judy Howard determined to pursue Armando?",
+        "answers": [
+            "She believes he stole money from her",
+            "She holds him responsible for her father's death",
+            "She thinks he has threatened Mike's wife",
+            "She has been asked to do so by Rita"
+        ],
+        "correctAnswer": "She holds him responsible for her father's death",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9360",
+        "question": "In Bad Boys: Ride or Die, who is the mayoral candidate involved with Rita?",
+        "answers": [
+            "James McGrath",
+            "Booker Grassie",
+            "Adam Lockwood",
+            "Captain Howard"
+        ],
+        "correctAnswer": "Adam Lockwood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9361",
+        "question": "In Bad Boys: Ride or Die, what is the name of the enormous alligator at the abandoned park?",
+        "answers": [
+            "Gator",
+            "King",
+            "Reggie",
+            "Duke"
+        ],
+        "correctAnswer": "Duke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9362",
+        "question": "In Bad Boys: Ride or Die, who plays US Marshal Judy Howard?",
+        "answers": [
+            "Rhea Seehorn",
+            "Melanie Liburd",
+            "Tasha Smith",
+            "Paola Núñez"
+        ],
+        "correctAnswer": "Rhea Seehorn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9363",
+        "question": "In Bad Boys: Ride or Die, who plays Howard's granddaughter Callie?",
+        "answers": [
+            "Bianca Bethune",
+            "Quinn Hemphill",
+            "Tasha Smith",
+            "Rhea Seehorn"
+        ],
+        "correctAnswer": "Quinn Hemphill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9364",
+        "question": "In Bad Boys: Ride or Die, who takes over the role of Theresa Burnett?",
+        "answers": [
+            "Theresa Randle",
+            "Melanie Liburd",
+            "Tasha Smith",
+            "Gabrielle Union"
+        ],
+        "correctAnswer": "Tasha Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9365",
+        "question": "In Bad Boys: Ride or Die, which Georgia community was used to shoot scenes at the abandoned theme park?",
+        "answers": [
+            "Savannah",
+            "Athens",
+            "Augusta",
+            "Stone Mountain"
+        ],
+        "correctAnswer": "Stone Mountain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Production",
+            "Source: https://www.imdb.com/title/tt4919268/locations/"
+        ]
+    },
+    {
+        "id": "film_9366",
+        "question": "In Bad Boys: Ride or Die, which singer features on Tonight by Black Eyed Peas and El Alfa?",
+        "answers": [
+            "Becky G",
+            "Cardi B",
+            "Doja Cat",
+            "Shakira"
+        ],
+        "correctAnswer": "Becky G",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Music",
+            "Source: https://filmmusicreporter.com/2024/05/29/bad-boys-4-ride-or-die-soundtrack-album-details/"
+        ]
+    },
+    {
+        "id": "film_9367",
+        "question": "In Bad Boys II, who photographed the 2003 sequel?",
+        "answers": [
+            "Amir Mokri",
+            "Howard Atherton",
+            "Robrecht Heyvaert",
+            "Jeffrey L. Kimball"
+        ],
+        "correctAnswer": "Amir Mokri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/62263"
+        ]
+    },
+    {
+        "id": "film_9368",
+        "question": "In Bad Boys II, which writing partnership shares the screenplay credit with Ron Shelton?",
+        "answers": [
+            "Glenn Ficarra and John Requa",
+            "Cormac and Marianne Wibberley",
+            "Scott Alexander and Larry Karaszewski",
+            "Christopher and Jonathan Nolan"
+        ],
+        "correctAnswer": "Cormac and Marianne Wibberley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys II",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys II",
+            "2003",
+            "Action comedy",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/62263"
+        ]
+    },
+    {
+        "id": "film_9369",
+        "question": "In Bad Boys for Life, what top film award did the film win at the 2021 NAACP Image Awards?",
+        "answers": [
+            "Outstanding Independent Motion Picture",
+            "Outstanding Animated Motion Picture",
+            "Outstanding Motion Picture",
+            "Outstanding Documentary"
+        ],
+        "correctAnswer": "Outstanding Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.etonline.com/2021-naacp-image-awards-winners-list-162717"
+        ]
+    },
+    {
+        "id": "film_9370",
+        "question": "In Bad Boys: Ride or Die, which visual effects company worked on the alligator Duke?",
+        "answers": [
+            "Wētā FX",
+            "Industrial Light & Magic",
+            "Digital Domain",
+            "Framestore"
+        ],
+        "correctAnswer": "Framestore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Effects",
+            "Source: https://www.framestore.com/news/bad-boys-ride-or-die-duke-actual-albino-alligator"
+        ]
+    },
+    {
+        "id": "film_9371",
+        "question": "In Bad Boys: Ride or Die, which award did Martin Lawrence win at the 2025 NAACP Image Awards for reprising Marcus?",
+        "answers": [
+            "Outstanding Actor in a Motion Picture",
+            "Outstanding Supporting Actor in a Motion Picture",
+            "Outstanding Writing in a Motion Picture",
+            "Outstanding Directing in a Motion Picture"
+        ],
+        "correctAnswer": "Outstanding Actor in a Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt4919268/awards/"
+        ]
+    },
+    {
+        "id": "film_9372",
+        "question": "In Bad Boys (1995), which Miami Beach hotel was among the locations used for the original film?",
+        "answers": [
+            "The Fontainebleau",
+            "The Tides Hotel",
+            "The Delano",
+            "The Savoy"
+        ],
+        "correctAnswer": "The Tides Hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys (1995)",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys (1995)",
+            "1995",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_(1995_film)"
+        ]
+    },
+    {
+        "id": "film_9373",
+        "question": "In Bad Boys for Life, which suspect's birthday party do the detectives infiltrate?",
+        "answers": [
+            "Booker Grassie's",
+            "Captain Howard's",
+            "Lorenzo Rodriguez's",
+            "Armando Aretas's"
+        ],
+        "correctAnswer": "Lorenzo Rodriguez's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9374",
+        "question": "In Bad Boys for Life, what makes Mike suspect that Armando knows about Mike's past with Isabel?",
+        "answers": [
+            "Armando brings Mike an old letter from his father",
+            "Armando tells Marcus about his last visit to Miami",
+            "Armando gives Mike a wedding ring",
+            "Armando repeats the private phrase Mike and Isabel used"
+        ],
+        "correctAnswer": "Armando repeats the private phrase Mike and Isabel used",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9375",
+        "question": "In Bad Boys for Life, which promotion does Rita receive after the investigation is over?",
+        "answers": [
+            "Captain",
+            "Chief of police",
+            "Deputy chief",
+            "District attorney"
+        ],
+        "correctAnswer": "Captain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys for Life",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys for Life",
+            "2020",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys_for_Life"
+        ]
+    },
+    {
+        "id": "film_9376",
+        "question": "In Bad Boys: Ride or Die, what cryptic phrase does Howard leave in his recorded message?",
+        "answers": [
+            "Blue notebook",
+            "Coke bottle",
+            "Glass key",
+            "Silver watch"
+        ],
+        "correctAnswer": "Coke bottle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9377",
+        "question": "In Bad Boys: Ride or Die, who left information with Fletcher before the events of the fourth film?",
+        "answers": [
+            "Mike Lowrey",
+            "Rita Secada",
+            "Captain Howard",
+            "Adam Lockwood"
+        ],
+        "correctAnswer": "Captain Howard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
+        ]
+    },
+    {
+        "id": "film_9378",
+        "question": "In Bad Boys: Ride or Die, which city hosted the film's premiere at Coca-Cola Arena?",
+        "answers": [
+            "Miami",
+            "Atlanta",
+            "Los Angeles",
+            "Dubai"
+        ],
+        "correctAnswer": "Dubai",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bad Boys: Ride or Die",
+        "category": "Film",
+        "tags": [
+            "Bad Boys franchise",
+            "Film: Bad Boys: Ride or Die",
+            "2024",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Bad_Boys%3A_Ride_or_Die"
         ]
     }
 ];
