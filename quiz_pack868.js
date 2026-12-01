@@ -806,5 +806,1201 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
         ]
+    },
+    {
+        "id": "film_9379",
+        "question": "In Rush Hour (1998), what does Lee recover in Hong Kong before he travels to Los Angeles?",
+        "answers": [
+            "Stolen Chinese cultural treasures",
+            "The ransom money for Soo Yung",
+            "A set of printing plates",
+            "Files on the World's Criminal Court"
+        ],
+        "correctAnswer": "Stolen Chinese cultural treasures",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9380",
+        "question": "In Rush Hour (1998), what is Soo Yung's relationship to Consul Han?",
+        "answers": [
+            "She is his niece",
+            "She is his daughter",
+            "She is his sister",
+            "She is his granddaughter"
+        ],
+        "correctAnswer": "She is his daughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9381",
+        "question": "In Rush Hour (1998), who abducts Soo Yung on her way to school?",
+        "answers": [
+            "Consul Han",
+            "Carter",
+            "Sang",
+            "Tania Johnson"
+        ],
+        "correctAnswer": "Sang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9382",
+        "question": "In Rush Hour (1998), which of Carter's contacts helps him find out who made the kidnappers' equipment?",
+        "answers": [
+            "Bobby",
+            "Luke",
+            "Kenny",
+            "Clive"
+        ],
+        "correctAnswer": "Clive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9383",
+        "question": "In Rush Hour (1998), what takes Carter and Lee to the restaurant in Chinatown?",
+        "answers": [
+            "They learn it is connected with Juntao",
+            "They have agreed to meet the FBI there",
+            "Consul Han asks them to escort him there",
+            "They are going to meet Soo Yung's schoolteacher"
+        ],
+        "correctAnswer": "They learn it is connected with Juntao",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9384",
+        "question": "In Rush Hour (1998), what does Carter do with the exhibition guests once he realises they are in danger?",
+        "answers": [
+            "He asks them to stay until Han has spoken",
+            "He tells them to evacuate",
+            "He invites them to gather near Griffin",
+            "He tells them to look for Soo Yung"
+        ],
+        "correctAnswer": "He tells them to evacuate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9385",
+        "question": "In Rush Hour (1998), where do Lee and Carter fly together after the case?",
+        "answers": [
+            "Paris",
+            "Hong Kong",
+            "Las Vegas",
+            "London"
+        ],
+        "correctAnswer": "Hong Kong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9386",
+        "question": "In Rush Hour (1998), who plays Consul Solon Han?",
+        "answers": [
+            "Ken Leung",
+            "Tom Wilkinson",
+            "Tzi Ma",
+            "Rex Linn"
+        ],
+        "correctAnswer": "Tzi Ma",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9387",
+        "question": "In Rush Hour (1998), who plays Sang?",
+        "answers": [
+            "Tzi Ma",
+            "Chris Penn",
+            "Rex Linn",
+            "Ken Leung"
+        ],
+        "correctAnswer": "Ken Leung",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9388",
+        "question": "In Rush Hour (1998), who plays Soo Yung in the 1998 film?",
+        "answers": [
+            "Julia Hsu",
+            "Jingchu Zhang",
+            "Elizabeth Peña",
+            "Roselyn Sánchez"
+        ],
+        "correctAnswer": "Julia Hsu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9389",
+        "question": "In Rush Hour (1998), who plays Carter's contact Clive?",
+        "answers": [
+            "Rex Linn",
+            "Chris Penn",
+            "Mark Rolston",
+            "Ken Leung"
+        ],
+        "correctAnswer": "Chris Penn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9390",
+        "question": "In Rush Hour (1998), which two writers share the screenplay credit?",
+        "answers": [
+            "Jeff Nathanson and Ross LaManna",
+            "Jim Kouf and Jeff Nathanson",
+            "Jim Kouf and Ross LaManna",
+            "Brett Ratner and Ross LaManna"
+        ],
+        "correctAnswer": "Jim Kouf and Ross LaManna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9391",
+        "question": "In Rush Hour (1998), what is the real name of the Chinatown restaurant used as a location?",
+        "answers": [
+            "Golden Dragon Restaurant",
+            "Ocean Seafood Restaurant",
+            "Hop Woo Restaurant",
+            "Foo-Chow Restaurant"
+        ],
+        "correctAnswer": "Foo-Chow Restaurant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0120812/locations/"
+        ]
+    },
+    {
+        "id": "film_9392",
+        "question": "In Rush Hour (1998), which group performs How Deep Is Your Love on the soundtrack?",
+        "answers": [
+            "Dru Hill",
+            "Boyz II Men",
+            "Blackstreet",
+            "Jodeci"
+        ],
+        "correctAnswer": "Dru Hill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Music",
+            "Source: https://www.imdb.com/title/tt0120812/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_9393",
+        "question": "In Rush Hour (1998), which Mariah Carey song does Soo Yung sing before she is kidnapped?",
+        "answers": [
+            "Honey",
+            "Fantasy",
+            "Heartbreaker",
+            "Emotions"
+        ],
+        "correctAnswer": "Fantasy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Music",
+            "Source: https://www.imdb.com/title/tt0120812/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_9394",
+        "question": "In Rush Hour 2, whose offices are the target of the bombing that draws Lee into the case?",
+        "answers": [
+            "The Hong Kong police chief's",
+            "The Red Dragon's accounting office",
+            "The US consulate's",
+            "The French embassy's"
+        ],
+        "correctAnswer": "The US consulate's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9395",
+        "question": "In Rush Hour 2, what kind of business do Lee and Carter visit to question Ricky Tan in Hong Kong?",
+        "answers": [
+            "A karaoke club",
+            "A bowling alley",
+            "A hotel casino",
+            "A massage parlour"
+        ],
+        "correctAnswer": "A massage parlour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9396",
+        "question": "In Rush Hour 2, who appears to kill Ricky Tan at the yacht party?",
+        "answers": [
+            "Hu Li",
+            "Steven Reign",
+            "Isabella Molina",
+            "Kenny"
+        ],
+        "correctAnswer": "Hu Li",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9397",
+        "question": "In Rush Hour 2, whom does Lee believe may have been killed when the police station is attacked?",
+        "answers": [
+            "Isabella Molina",
+            "Carter",
+            "Ricky Tan",
+            "Steven Reign"
+        ],
+        "correctAnswer": "Carter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9398",
+        "question": "In Rush Hour 2, in which US city do Lee and Carter seek out Carter's contact Kenny?",
+        "answers": [
+            "Miami",
+            "New York",
+            "Los Angeles",
+            "San Francisco"
+        ],
+        "correctAnswer": "Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9399",
+        "question": "In Rush Hour 2, what sort of establishment does Kenny run?",
+        "answers": [
+            "A travel agency",
+            "A karaoke bar",
+            "A hotel casino",
+            "A Chinese restaurant"
+        ],
+        "correctAnswer": "A Chinese restaurant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9400",
+        "question": "In Rush Hour 2, what does Ricky eventually admit to Lee about Lee's father?",
+        "answers": [
+            "He was responsible for his death",
+            "He had never worked with him",
+            "He had helped him leave the police",
+            "He was still alive in America"
+        ],
+        "correctAnswer": "He was responsible for his death",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9401",
+        "question": "In Rush Hour 2, what happens to Steven Reign during the confrontation at the Red Dragon?",
+        "answers": [
+            "He is arrested by Isabella",
+            "Ricky Tan kills him",
+            "He takes Carter hostage then escapes",
+            "He helps Carter evacuate the casino"
+        ],
+        "correctAnswer": "Ricky Tan kills him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9402",
+        "question": "In Rush Hour 2, which actor appears uncredited as Carter's contact Kenny?",
+        "answers": [
+            "Jeremy Piven",
+            "John Lone",
+            "Don Cheadle",
+            "Alan King"
+        ],
+        "correctAnswer": "Don Cheadle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9403",
+        "question": "In Rush Hour 2, who plays the shop clerk who helps Lee and Carter get dressed in Las Vegas?",
+        "answers": [
+            "Don Cheadle",
+            "Harris Yulin",
+            "Jeremy Piven",
+            "Saul Rubinek"
+        ],
+        "correctAnswer": "Jeremy Piven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9404",
+        "question": "In Rush Hour 2, which Las Vegas resort was used for the Red Dragon?",
+        "answers": [
+            "The Sands",
+            "The Flamingo",
+            "The Bellagio",
+            "The Desert Inn"
+        ],
+        "correctAnswer": "The Desert Inn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9405",
+        "question": "In Rush Hour 2, which Hong Kong waterfront location appears in the film?",
+        "answers": [
+            "Causeway Bay Typhoon Shelter",
+            "Aberdeen South Typhoon Shelter",
+            "Sai Kung Pier",
+            "Stanley Main Beach"
+        ],
+        "correctAnswer": "Causeway Bay Typhoon Shelter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9406",
+        "question": "In Rush Hour 2, which rapper performs Area Codes with Nate Dogg?",
+        "answers": [
+            "Nelly",
+            "Ludacris",
+            "Ja Rule",
+            "DMX"
+        ],
+        "correctAnswer": "Ludacris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9407",
+        "question": "In Rush Hour 2, which organisation nominated Roselyn Sánchez for Outstanding Supporting Actress in a Motion Picture?",
+        "answers": [
+            "BAFTA",
+            "The Screen Actors Guild",
+            "The ALMA Awards",
+            "The Saturn Awards"
+        ],
+        "correctAnswer": "The ALMA Awards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0266915/awards/"
+        ]
+    },
+    {
+        "id": "film_9408",
+        "question": "In Rush Hour 3, what duty is Carter performing at the beginning?",
+        "answers": [
+            "Guarding the ambassador",
+            "Working undercover in a casino",
+            "Serving a warrant in Chinatown",
+            "Directing traffic"
+        ],
+        "correctAnswer": "Directing traffic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9409",
+        "question": "In Rush Hour 3, what happens to Ambassador Han while he is about to reveal information about Shy Shen?",
+        "answers": [
+            "He is shot",
+            "He is arrested",
+            "He is kidnapped",
+            "He is knocked unconscious by Carter"
+        ],
+        "correctAnswer": "He is shot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9410",
+        "question": "In Rush Hour 3, which organisation is Reynard said to chair?",
+        "answers": [
+            "The World Trade Organization",
+            "The World Criminal Court",
+            "The International Olympic Committee",
+            "The UN Security Council"
+        ],
+        "correctAnswer": "The World Criminal Court",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9411",
+        "question": "In Rush Hour 3, what is George's job when the detectives first meet him in Paris?",
+        "answers": [
+            "Hotel concierge",
+            "Police inspector",
+            "Taxi driver",
+            "Theatre manager"
+        ],
+        "correctAnswer": "Taxi driver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9412",
+        "question": "In Rush Hour 3, what secret does Geneviève carry that makes her important to the Triads?",
+        "answers": [
+            "She knows where they print their money",
+            "She has a key to the US consulate",
+            "She is the only witness to Ricky's death",
+            "The names of their leaders are tattooed on her head"
+        ],
+        "correctAnswer": "The names of their leaders are tattooed on her head",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9413",
+        "question": "In Rush Hour 3, who is abducted to force Lee and Carter to bring Geneviève to the tower?",
+        "answers": [
+            "Soo Yung",
+            "George",
+            "Reynard",
+            "Consul Han"
+        ],
+        "correctAnswer": "Soo Yung",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9414",
+        "question": "In Rush Hour 3, who turns out to be working with the Triads after appearing to help the detectives?",
+        "answers": [
+            "George",
+            "Reynard",
+            "Soo Yung",
+            "Geneviève"
+        ],
+        "correctAnswer": "Reynard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9415",
+        "question": "In Rush Hour 3, who plays the taxi driver George?",
+        "answers": [
+            "Roman Polanski",
+            "Max von Sydow",
+            "Yvan Attal",
+            "Hiroyuki Sanada"
+        ],
+        "correctAnswer": "Yvan Attal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9416",
+        "question": "In Rush Hour 3, who plays the adult Soo Yung Han in the third film?",
+        "answers": [
+            "Julia Hsu",
+            "Zhang Ziyi",
+            "Noémie Lenoir",
+            "Jingchu Zhang"
+        ],
+        "correctAnswer": "Jingchu Zhang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9417",
+        "question": "In Rush Hour 3, which basketball player appears as the very tall man at the martial arts school?",
+        "answers": [
+            "Sun Mingming",
+            "Yao Ming",
+            "Wang Zhizhi",
+            "Yi Jianlian"
+        ],
+        "correctAnswer": "Sun Mingming",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9418",
+        "question": "In Rush Hour 3, who designed the costumes for the third film?",
+        "answers": [
+            "Mary Vogt",
+            "Betsy Heimann",
+            "Paco Delgado",
+            "Luca Mosca"
+        ],
+        "correctAnswer": "Betsy Heimann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0293564/fullcredits"
+        ]
+    },
+    {
+        "id": "film_9419",
+        "question": "In Rush Hour 3, which 2008 MTV Movie Award nominated Chan, Tucker and Sun Mingming together?",
+        "answers": [
+            "Best On-Screen Duo",
+            "Best Villain",
+            "Best Fight",
+            "Best Breakthrough Performance"
+        ],
+        "correctAnswer": "Best Fight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0293564/awards/"
+        ]
+    },
+    {
+        "id": "film_9420",
+        "question": "In Rush Hour (1998), what change in Hong Kong provides the backdrop to Lee's opening raid?",
+        "answers": [
+            "The opening of the new airport",
+            "The first election to the city council",
+            "The opening of the cross-harbour tunnel",
+            "The end of British rule"
+        ],
+        "correctAnswer": "The end of British rule",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9421",
+        "question": "In Rush Hour (1998), what does Carter mistakenly believe when he is first assigned to work with Lee?",
+        "answers": [
+            "He thinks Lee has been sent to arrest him",
+            "He thinks the FBI wants him to return to Hong Kong",
+            "He thinks Han is asking him for personal protection",
+            "He thinks the FBI has chosen him to help solve the case"
+        ],
+        "correctAnswer": "He thinks the FBI has chosen him to help solve the case",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_9422",
+        "question": "In Rush Hour (1998), what acting award did Elizabeth Peña win at the 1999 ALMA Awards?",
+        "answers": [
+            "Outstanding Actress in a Feature Film",
+            "Outstanding Actress in a Television Series",
+            "Outstanding Performance in a Comedy Special",
+            "Outstanding Actress in a Miniseries"
+        ],
+        "correctAnswer": "Outstanding Actress in a Feature Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour (1998)",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour (1998)",
+            "1998",
+            "Action comedy",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0120812/awards/"
+        ]
+    },
+    {
+        "id": "film_9423",
+        "question": "In Rush Hour 2, why does Lee agree to go back to Los Angeles with Carter after the party on the yacht?",
+        "answers": [
+            "Isabella plans to give evidence in court there",
+            "Carter persuades him that he can continue pursuing the case there",
+            "The FBI has ordered Lee to guard the consulate there",
+            "He has been told his father is still alive there"
+        ],
+        "correctAnswer": "Carter persuades him that he can continue pursuing the case there",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_2"
+        ]
+    },
+    {
+        "id": "film_9424",
+        "question": "In Rush Hour 3, who helps Lee and Carter speak to a French-speaking attacker in the hospital?",
+        "answers": [
+            "Geneviève",
+            "Jasmine",
+            "Sister Agnes",
+            "Reynard"
+        ],
+        "correctAnswer": "Sister Agnes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9425",
+        "question": "In Rush Hour 3, where do Kenji's men take the detectives after catching them in Paris?",
+        "answers": [
+            "Into the art exhibition",
+            "To the top of the Eiffel Tower",
+            "To George's flat",
+            "Into the sewers"
+        ],
+        "correctAnswer": "Into the sewers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9426",
+        "question": "In Rush Hour 3, in which city was the soundstage portion of the Eiffel Tower built?",
+        "answers": [
+            "Los Angeles",
+            "Paris",
+            "London",
+            "Montréal"
+        ],
+        "correctAnswer": "Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Production",
+            "Source: https://www.hollywood.com/general/rush-hour-3-director-brett-ratner-interview-57173914"
+        ]
+    },
+    {
+        "id": "film_9427",
+        "question": "In Rush Hour 3, which two performers are credited on Less Than an Hour, the film's theme song?",
+        "answers": [
+            "Jay-Z and Ja Rule",
+            "Nas and Cee-Lo",
+            "Ludacris and Nate Dogg",
+            "Dru Hill and Redman"
+        ],
+        "correctAnswer": "Nas and Cee-Lo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Music",
+            "Source: https://www.youtube.com/watch?v=zEwwlWT2H8A"
+        ]
+    },
+    {
+        "id": "film_9428",
+        "question": "In Rush Hour 3, who disguises himself as Geneviève for the meeting with Kenji?",
+        "answers": [
+            "Lee",
+            "George",
+            "Carter",
+            "Revi"
+        ],
+        "correctAnswer": "Carter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9429",
+        "question": "In Rush Hour 3, what happened to Soo Yung's belongings when Lee and Carter reach the studio?",
+        "answers": [
+            "Master Yu has sent them to Paris",
+            "She has left them in a taxi",
+            "They have been moved to the consulate",
+            "The Triads have already taken them"
+        ],
+        "correctAnswer": "The Triads have already taken them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
+    },
+    {
+        "id": "film_9430",
+        "question": "In Rush Hour 3, which recording is heard as Lee and Carter dance away at the end?",
+        "answers": [
+            "War by Edwin Starr",
+            "Kung Fu Fighting by Carl Douglas",
+            "Get Up Offa That Thing by James Brown",
+            "Shining Star by Earth, Wind & Fire"
+        ],
+        "correctAnswer": "War by Edwin Starr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Rush Hour 3",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 3",
+            "2007",
+            "Action comedy",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
+        ]
     }
 ];
