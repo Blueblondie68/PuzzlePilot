@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 603 written questions; internal, original ZIP and 22 newer-pack exact wording checks recorded. Cross-staging follow-up, semantic and factual review, IDs and pictures outstanding.",
+  "status": "STAGING — 603 written questions; internal, original ZIP, 22 newer-pack and 35 other staging-file exact wording checks recorded. Semantic and factual review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -13336,6 +13336,50 @@
       "exactMatches": [],
       "errors": [],
       "method": "All 603 staging question fingerprints compared with parsed question fields in 22 previously identified post-ZIP packs; NFKC lower-case letters and numbers."
+    },
+    "crossStaging603": {
+      "stagingQuestions": 603,
+      "files": [
+        "4-non-blondes-staging.json",
+        "abba-written-verification.json",
+        "ace-staging.json",
+        "alison-moyet-staging.json",
+        "all-saints-staging.json",
+        "all-time-low-staging.json",
+        "allan-clarke-staging.json",
+        "almost-alone-staging.json",
+        "aloe-blacc-staging.json",
+        "alt-j-staging.json",
+        "altered-images-staging.json",
+        "althea-donna-staging.json",
+        "alto-reed-staging.json",
+        "alvin-lee-staging.json",
+        "alvvays-staging.json",
+        "aly-and-aj-staging.json",
+        "alyona-alyona-staging.json",
+        "annie-lennox-staging.json",
+        "bananarama-staging.json",
+        "bangles-staging.json",
+        "bluebells-staging.json",
+        "brotherhood-of-man-staging.json",
+        "bucks-fizz-staging.json",
+        "carpenters-staging.json",
+        "cilla-black-picture-staging.json",
+        "cilla-black-written-staging.json",
+        "dave-stewart-staging.json",
+        "eurythmics-staging.json",
+        "liberty-x-staging.json",
+        "marcella-detroit-staging.json",
+        "shakespears-sister-staging.json",
+        "siobhan-fahey-staging.json",
+        "tourists-staging.json",
+        "weather-girls-staging.json",
+        "buggles-picture-and-handover.json"
+      ],
+      "questions": 3822,
+      "exactMatches": [],
+      "errors": [],
+      "method": "All 603 staging question fingerprints compared against question arrays in 34 prior staging files plus Buggles handover; NFKC lower-case letters and numbers."
     }
   }
 }
