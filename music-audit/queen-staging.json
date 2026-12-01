@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 604 written questions; 603 have prior wider exact wording checks. New Grammy Hall of Fame question checked against staging and original index; wider checks for addition, outstanding verification, IDs and pictures remain.",
+  "status": "STAGING — 604 questions; two award questions clarified, seven reviewed against relevant sources. Wider comparison of new/revised wording, remaining factual and semantic review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -9833,7 +9833,9 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+        "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+        "Source: https://ivorsacademy.com/news/bloc-party-to-be-honoured-for-their-outstanding-song-collection-at-the-ivors/"
       ],
       "dailyEligible": true
     },
@@ -10114,7 +10116,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Queen song won the Ivor Novello award for Best Selling A-Side following its 1991 reissue?",
+      "question": "Which Queen song shared the 1992 Ivor Novello award for Best Selling A-Side with These Are the Days of Our Lives?",
       "answers": [
         "Innuendo",
         "Headlong",
@@ -10128,7 +10130,9 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
+        "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+        "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=1992",
+        "Source: https://ivorsacademy.com/nominee/bohemian-rhapsody-these-are-the-days-of-our-lives/"
       ],
       "dailyEligible": true
     },
@@ -10576,7 +10580,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "Which Queen soundtrack was nominated for an Ivor Novello Award as well as a BAFTA?",
+      "question": "Which film contained Brian May's 1981 Ivor Novello-nominated song Flash and the score nominated for a BAFTA?",
       "answers": [
         "Flash Gordon",
         "Highlander",
@@ -10590,7 +10594,9 @@
         "Queen",
         "Artist: Queen",
         "Award nominations",
-        "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
+        "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+        "Source: https://www.bafta.org/awards/film/?award-year=1981",
+        "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4"
       ],
       "dailyEligible": true
     },
@@ -13570,6 +13576,68 @@
       "originalIndexRowsScreened": 14100,
       "originalIndexRelevantAwardMatches": 0,
       "remaining": "New addition requires wider bank comparisons; other factual and semantic checks, IDs and pictures."
+    },
+    "ivorsBaftaFollowup": {
+      "reviewed": [
+        {
+          "question": "Which Queen song shared the 1992 Ivor Novello award for Best Selling A-Side with These Are the Days of Our Lives?",
+          "answer": "Bohemian Rhapsody",
+          "sources": [
+            "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+            "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=1992",
+            "Source: https://ivorsacademy.com/nominee/bohemian-rhapsody-these-are-the-days-of-our-lives/"
+          ]
+        },
+        {
+          "question": "Which film contained Brian May's 1981 Ivor Novello-nominated song Flash and the score nominated for a BAFTA?",
+          "answer": "Flash Gordon",
+          "sources": [
+            "Source: https://www.queenonline.com/news/flash-gordon44-years-on",
+            "Source: https://www.bafta.org/awards/film/?award-year=1981",
+            "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4"
+          ]
+        },
+        {
+          "question": "Which Ivor Novello honour did Queen receive in 2005?",
+          "answer": "Outstanding Song Collection",
+          "sources": [
+            "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/",
+            "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
+            "Source: https://ivorsacademy.com/news/bloc-party-to-be-honoured-for-their-outstanding-song-collection-at-the-ivors/"
+          ]
+        },
+        {
+          "question": "Which Queen soundtrack earned a BAFTA nomination for Original Film Music in 1981?",
+          "answer": "Flash Gordon",
+          "sources": [
+            "Source: https://www.bafta.org/awards/film/?award-year=1981"
+          ]
+        },
+        {
+          "question": "Which film score beat Queen's Flash Gordon to the 1981 BAFTA for Original Film Music?",
+          "answer": "The Empire Strikes Back",
+          "sources": [
+            "Source: https://www.bafta.org/awards/film/?award-year=1981"
+          ]
+        },
+        {
+          "question": "Which Queen song won the 1975–1984 Song of the Decade honour at the 2005 Ivor Novello Awards?",
+          "answer": "Bohemian Rhapsody",
+          "sources": [
+            "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+          ]
+        },
+        {
+          "question": "Which songwriter presented Queen with their Outstanding Song Collection Ivor Novello Award in 2005?",
+          "answer": "Guy Chambers",
+          "sources": [
+            "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
+          ]
+        }
+      ],
+      "reworded": 2,
+      "notes": "1992 Ivor was for the double A-side, not solely Bohemian Rhapsody. 1981 Ivor film theme nomination was for Flash by Brian May; BAFTA nomination was for the film score by Queen and Howard Blake. Contemporary Record Business indexed extract supports Ivor nomination; direct PDF returned 403 and could not be inspected. Other older Ivors archive year pages did not expose results on direct opening.",
+      "remaining": "Recheck two revised wordings and 604th question against wider bank; outstanding factual and semantic review, IDs and pictures."
     }
   }
 }
