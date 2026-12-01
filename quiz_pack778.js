@@ -5237,5 +5237,126 @@ module.exports = [
             "Predator franchise",
             "Source: https://catalog.afi.com/Catalog/moviedetails/64127"
         ]
+    },
+    {
+        "id": "film_5921",
+        "question": "Which two BAFTA categories did Alien win in 1980?",
+        "answers": [
+            "Production Design and Soundtrack",
+            "Costume Design and Film Editing",
+            "Production Design and Original Film Music",
+            "Film Editing and Soundtrack"
+        ],
+        "correctAnswer": "Production Design and Soundtrack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Alien",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Alien",
+            "1979",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1980"
+        ]
+    },
+    {
+        "id": "film_5922",
+        "question": "Which Alien actor was nominated for the BAFTA for Most Promising Newcomer to Leading Film Roles?",
+        "answers": [
+            "Veronica Cartwright",
+            "Sigourney Weaver",
+            "John Hurt",
+            "Ian Holm"
+        ],
+        "correctAnswer": "Sigourney Weaver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Alien",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Alien",
+            "1979",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1980"
+        ]
+    },
+    {
+        "id": "film_5923",
+        "question": "Which BAFTA did Robert Skotak, Brian Johnson and their colleagues win for Aliens?",
+        "answers": [
+            "Production Design",
+            "Film Editing",
+            "Special Visual Effects",
+            "Sound"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Aliens",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Aliens",
+            "1986",
+            "Science Fiction",
+            "Character: Ellen Ripley",
+            "Actor: Sigourney Weaver",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1987"
+        ]
+    },
+    {
+        "id": "film_5924",
+        "question": "Which category earned Ray Lovejoy an Oscar nomination for Aliens?",
+        "answers": [
+            "Art Direction",
+            "Sound Effects Editing",
+            "Visual Effects",
+            "Film Editing"
+        ],
+        "correctAnswer": "Film Editing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Aliens",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Aliens",
+            "1986",
+            "Science Fiction",
+            "Character: Ellen Ripley",
+            "Actor: Sigourney Weaver",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1987"
+        ]
+    },
+    {
+        "id": "film_5925",
+        "question": "Which film won the Visual Effects Oscar ahead of Alien: Romulus?",
+        "answers": [
+            "Dune: Part Two",
+            "Better Man",
+            "Kingdom of the Planet of the Apes",
+            "Wicked"
+        ],
+        "correctAnswer": "Dune: Part Two",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Alien: Romulus",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Alien: Romulus",
+            "2024",
+            "Science Fiction",
+            "Character: Rain Carradine",
+            "Actor: Cailee Spaeny",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2025"
+        ]
     }
 ];

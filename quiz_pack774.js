@@ -5028,5 +5028,82 @@ module.exports = [
             "Production",
             "Source: https://www.the-numbers.com/movie/Ghostbusters-Frozen-Empire-%282024%29"
         ]
+    },
+    {
+        "id": "film_5914",
+        "question": "Which Ghostbusters (1984) actor received a Golden Globe nomination for leading actor in a musical or comedy?",
+        "answers": [
+            "Dan Aykroyd",
+            "Bill Murray",
+            "Harold Ramis",
+            "Rick Moranis"
+        ],
+        "correctAnswer": "Bill Murray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ghostbusters (1984)",
+        "category": "Film",
+        "tags": [
+            "Ghostbusters franchise",
+            "Film: Ghostbusters (1984)",
+            "1984",
+            "Supernatural",
+            "Comedy",
+            "Awards",
+            "Source: https://goldenglobes.com/film/ghostbusters/"
+        ]
+    },
+    {
+        "id": "film_5915",
+        "question": "Which editor shares the editing credit for Ghostbusters (2016) with Brent White?",
+        "answers": [
+            "Sheldon Kahn",
+            "Dana E. Glauberman",
+            "Melissa Bretherton",
+            "Nathan Orloff"
+        ],
+        "correctAnswer": "Melissa Bretherton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ghostbusters (2016)",
+        "category": "Film",
+        "tags": [
+            "Ghostbusters franchise",
+            "Film: Ghostbusters (2016)",
+            "2016",
+            "Supernatural",
+            "Comedy",
+            "Character: Erin Gilbert",
+            "Actor: Kristen Wiig",
+            "Character: Abby Yates",
+            "Actor: Melissa McCarthy",
+            "Alternate title: Ghostbusters: Answer the Call",
+            "Production",
+            "Source: https://www.imdb.com/title/tt1289401/fullcredits"
+        ]
+    },
+    {
+        "id": "film_5916",
+        "question": "Which BAFTA category nominated Ghostbusters: Afterlife?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Make Up & Hair",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ghostbusters: Afterlife",
+        "category": "Film",
+        "tags": [
+            "Ghostbusters franchise",
+            "Film: Ghostbusters: Afterlife",
+            "2021",
+            "Supernatural",
+            "Comedy",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2022"
+        ]
     }
 ];

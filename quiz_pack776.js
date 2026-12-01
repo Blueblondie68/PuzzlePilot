@@ -6072,5 +6072,108 @@ module.exports = [
             "Production",
             "Source: https://theasc.com/news/gyula-pados-welcomed-as-new-member/"
         ]
+    },
+    {
+        "id": "film_5917",
+        "question": "Which BAFTA category nominated Rick Baker for the 2001 Planet of the Apes?",
+        "answers": [
+            "Make Up & Hair",
+            "Costume Design",
+            "Production Design",
+            "Sound"
+        ],
+        "correctAnswer": "Make Up & Hair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Planet of the Apes (2001)",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: Planet of the Apes (2001)",
+            "2001",
+            "Science Fiction",
+            "Character: Leo Davidson",
+            "Actor: Mark Wahlberg",
+            "2001 reimagining",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2002"
+        ]
+    },
+    {
+        "id": "film_5918",
+        "question": "Which film won the BAFTA for Special Visual Effects ahead of Dawn of the Planet of the Apes?",
+        "answers": [
+            "Guardians of the Galaxy",
+            "Interstellar",
+            "The Hobbit: The Battle of the Five Armies",
+            "X-Men: Days of Future Past"
+        ],
+        "correctAnswer": "Interstellar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dawn of the Planet of the Apes",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: Dawn of the Planet of the Apes",
+            "2014",
+            "Science Fiction",
+            "Character: Malcolm",
+            "Actor: Jason Clarke",
+            "Modern continuity",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2015"
+        ]
+    },
+    {
+        "id": "film_5919",
+        "question": "Which film beat War for the Planet of the Apes to the 2018 BAFTA for Special Visual Effects?",
+        "answers": [
+            "Dunkirk",
+            "The Shape of Water",
+            "Blade Runner 2049",
+            "Star Wars: The Last Jedi"
+        ],
+        "correctAnswer": "Blade Runner 2049",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "War for the Planet of the Apes",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: War for the Planet of the Apes",
+            "2017",
+            "Science Fiction",
+            "Character: Caesar",
+            "Actor: Andy Serkis",
+            "Modern continuity",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2018"
+        ]
+    },
+    {
+        "id": "film_5920",
+        "question": "Which film won the 2025 BAFTA for Special Visual Effects ahead of Kingdom of the Planet of the Apes?",
+        "answers": [
+            "Better Man",
+            "Gladiator II",
+            "Wicked",
+            "Dune: Part Two"
+        ],
+        "correctAnswer": "Dune: Part Two",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Kingdom of the Planet of the Apes",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: Kingdom of the Planet of the Apes",
+            "2024",
+            "Science Fiction",
+            "Character: Caesar",
+            "Modern continuity",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2025"
+        ]
     }
 ];

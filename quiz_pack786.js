@@ -9268,5 +9268,129 @@ module.exports = [
             "Production",
             "Source: https://theasc.com/news/august-issue-with-star-trek-beyond/"
         ]
+    },
+    {
+        "id": "film_5937",
+        "question": "Which Golden Globe category nominated Jerry Goldsmith for Star Trek: The Motion Picture?",
+        "answers": [
+            "Best Original Score – Motion Picture",
+            "Best Original Song – Motion Picture",
+            "Best Screenplay – Motion Picture",
+            "Best Motion Picture – Drama"
+        ],
+        "correctAnswer": "Best Original Score – Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Trek: The Motion Picture",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek: The Motion Picture",
+            "1979",
+            "Science Fiction",
+            "Original crew films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/star-trek-the-motion-picture/"
+        ]
+    },
+    {
+        "id": "film_5938",
+        "question": "Which cinematographer received an Oscar nomination for Star Trek IV: The Voyage Home?",
+        "answers": [
+            "Charles Correll",
+            "Don Peterman",
+            "Andrew Laszlo",
+            "Hiro Narita"
+        ],
+        "correctAnswer": "Don Peterman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Trek IV: The Voyage Home",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek IV: The Voyage Home",
+            "1986",
+            "Science Fiction",
+            "Original crew films",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1987"
+        ]
+    },
+    {
+        "id": "film_5939",
+        "question": "Alongside Makeup and Visual Effects, which two Oscar categories nominated Star Trek (2009)?",
+        "answers": [
+            "Original Score and Film Editing",
+            "Cinematography and Sound Editing",
+            "Sound Editing and Sound Mixing",
+            "Sound Mixing and Art Direction"
+        ],
+        "correctAnswer": "Sound Editing and Sound Mixing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Trek (2009)",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek (2009)",
+            "2009",
+            "Science Fiction",
+            "Kelvin timeline",
+            "Character: Nero",
+            "Actor: Eric Bana",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2010"
+        ]
+    },
+    {
+        "id": "film_5940",
+        "question": "Which two craft categories earned Star Trek (2009) BAFTA nominations?",
+        "answers": [
+            "Sound and Make Up & Hair",
+            "Production Design and Special Visual Effects",
+            "Editing and Cinematography",
+            "Sound and Special Visual Effects"
+        ],
+        "correctAnswer": "Sound and Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Trek (2009)",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek (2009)",
+            "2009",
+            "Science Fiction",
+            "Kelvin timeline",
+            "Character: Nero",
+            "Actor: Eric Bana",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2010"
+        ]
+    },
+    {
+        "id": "film_5941",
+        "question": "Which film won the BAFTA for Special Visual Effects ahead of Star Trek Into Darkness?",
+        "answers": [
+            "Gravity",
+            "The Hobbit: The Desolation of Smaug",
+            "Iron Man 3",
+            "Pacific Rim"
+        ],
+        "correctAnswer": "Gravity",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Trek Into Darkness",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek Into Darkness",
+            "2013",
+            "Science Fiction",
+            "Kelvin timeline",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2014"
+        ]
     }
 ];

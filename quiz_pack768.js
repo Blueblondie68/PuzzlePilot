@@ -5659,5 +5659,83 @@ module.exports = [
             "Production",
             "Source: https://www.ilm.com/credits/terminator-dark-fate-credits/"
         ]
+    },
+    {
+        "id": "film_5904",
+        "question": "In which BAFTA category was Joseph Nemec III nominated for Terminator 2: Judgment Day?",
+        "answers": [
+            "Costume Design",
+            "Sound",
+            "Special Visual Effects",
+            "Production Design"
+        ],
+        "correctAnswer": "Production Design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Terminator 2: Judgment Day",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator 2: Judgment Day",
+            "1991",
+            "Science Fiction",
+            "Action",
+            "Character: T-800",
+            "Actor: Arnold Schwarzenegger",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1992"
+        ]
+    },
+    {
+        "id": "film_5905",
+        "question": "Which BAFTA did Stan Winston, Dennis Muren, Gene Warren Jr and Robert Skotak win for Terminator 2: Judgment Day?",
+        "answers": [
+            "Achievement in Special Visual Effects",
+            "Production Design",
+            "Cinematography",
+            "Film Editing"
+        ],
+        "correctAnswer": "Achievement in Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Terminator 2: Judgment Day",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator 2: Judgment Day",
+            "1991",
+            "Science Fiction",
+            "Action",
+            "Character: T-800",
+            "Actor: Arnold Schwarzenegger",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1992"
+        ]
+    },
+    {
+        "id": "film_5906",
+        "question": "Who designed the production for Terminator 3: Rise of the Machines?",
+        "answers": [
+            "Joseph Nemec III",
+            "Neil Spisak",
+            "Martin Laing",
+            "Jeff Mann"
+        ],
+        "correctAnswer": "Jeff Mann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Terminator 3: Rise of the Machines",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator 3: Rise of the Machines",
+            "2003",
+            "Science Fiction",
+            "Action",
+            "Character: John Connor",
+            "Actor: Nick Stahl",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/62917"
+        ]
     }
 ];
