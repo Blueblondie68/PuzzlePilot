@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 603 written questions; latest 28 checked against 81,965-question ZIP; all 603 passed internal exact wording and answer-format checks. Newer-pack and cross-staging follow-up, semantic and factual review, IDs and pictures outstanding.",
+  "status": "STAGING — 603 written questions; internal, original ZIP and 22 newer-pack exact wording checks recorded. Cross-staging follow-up, semantic and factual review, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -13305,6 +13305,37 @@
       "answerFormatErrors": [],
       "method": "All 804 exported pack arrays loaded in Node; latest 28 compared using NFKC lowercase letter/number fingerprints. All 603 checked internally for exact wording and four distinct answers including correct answer.",
       "remaining": "Latest additions need post-ZIP and cross-staging comparisons, semantic and factual review, IDs and pictures."
+    },
+    "postZip603": {
+      "stagingQuestions": 603,
+      "files": [
+        "quiz_pack822.js",
+        "quiz_pack823.js",
+        "quiz_pack824.js",
+        "quiz_pack825.js",
+        "quiz_pack826.js",
+        "quiz_pack827.js",
+        "quiz_pack828.js",
+        "quiz_pack829.js",
+        "quiz_pack830.js",
+        "quiz_pack831.js",
+        "quiz_pack832.js",
+        "quiz_pack833.js",
+        "quiz_pack835.js",
+        "quiz_pack837.js",
+        "quiz_pack839.js",
+        "quiz_pack841.js",
+        "quiz_pack843.js",
+        "quiz_pack845.js",
+        "quiz_pack847.js",
+        "quiz_pack849.js",
+        "quiz_pack851.js",
+        "quiz_pack853.js"
+      ],
+      "questions": 2209,
+      "exactMatches": [],
+      "errors": [],
+      "method": "All 603 staging question fingerprints compared with parsed question fields in 22 previously identified post-ZIP packs; NFKC lower-case letters and numbers."
     }
   }
 }
