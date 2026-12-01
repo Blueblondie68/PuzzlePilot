@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 483 written questions; expanded The Miracle, Innuendo, Made in Heaven and songwriting awards. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 501 written questions; expanded Adam Lambert era, live films, rarities and chart coverage. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -10160,6 +10160,384 @@
         "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On which American television talent show did Adam Lambert first perform with Queen in 2009?",
+      "answers": [
+        "The Voice",
+        "America's Got Talent",
+        "The X Factor",
+        "American Idol"
+      ],
+      "correctAnswer": "American Idol",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which city did Queen + Adam Lambert play their first full concert in 2012?",
+      "answers": [
+        "Kyiv",
+        "London",
+        "Belfast",
+        "Warsaw"
+      ],
+      "correctAnswer": "Kyiv",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen touring musician serves as musical director and plays keyboards with Adam Lambert?",
+      "answers": [
+        "Fred Mandel",
+        "Spike Edney",
+        "David Richards",
+        "Neil Fairclough"
+      ],
+      "correctAnswer": "Spike Edney",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who plays bass in the Queen + Adam Lambert touring line-up announced in 2018?",
+      "answers": [
+        "John Deacon",
+        "Danny Miranda",
+        "Neil Fairclough",
+        "Tyler Warren"
+      ],
+      "correctAnswer": "Neil Fairclough",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which percussionist was part of Queen + Adam Lambert's 2018 touring line-up?",
+      "answers": [
+        "Rufus Taylor",
+        "Eric Singer",
+        "Chad Smith",
+        "Tyler Warren"
+      ],
+      "correctAnswer": "Tyler Warren",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which award did Queen + Adam Lambert win at the 2014 Classic Rock Roll of Honour awards?",
+      "answers": [
+        "Band of the Year",
+        "Album of the Year",
+        "Best New Band",
+        "Reissue of the Year"
+      ],
+      "correctAnswer": "Band of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/queen-adam-lambert-partner-with-twickets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What is the title of the 2019 documentary about Queen's collaboration with Adam Lambert?",
+      "answers": [
+        "A Kind of Magic",
+        "The Show Must Go On",
+        "One Vision",
+        "Days of Our Lives"
+      ],
+      "correctAnswer": "The Show Must Go On",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Documentaries",
+        "Source: https://www.queenonline.com/news/press-release-the-show-must-go-on-the-queen-adam-lambert-story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Queen songs were performed as the opening medley at the 2019 Academy Awards?",
+      "answers": [
+        "Radio Ga Ga and I Want It All",
+        "Bohemian Rhapsody and Somebody to Love",
+        "We Will Rock You and We Are the Champions",
+        "One Vision and A Kind of Magic"
+      ],
+      "correctAnswer": "We Will Rock You and We Are the Champions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/watch-queen-adam-lambert-rock-the-oscars"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who directed the Queen Rock Montreal concert film?",
+      "answers": [
+        "David Mallet",
+        "Bruce Gowers",
+        "Russell Mulcahy",
+        "Saul Swimmer"
+      ],
+      "correctAnswer": "Saul Swimmer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What audio format was used in the 2024 4K home release of Queen Rock Montreal?",
+      "answers": [
+        "Dolby Atmos",
+        "Dolby Pro Logic",
+        "DTS Stereo",
+        "Dolby Surround EX"
+      ],
+      "correctAnswer": "Dolby Atmos",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Film",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which landmark 1985 performance features as bonus material on the 2024 Queen Rock Montreal home release?",
+      "answers": [
+        "Rock in Rio",
+        "Live Aid",
+        "The Freddie Mercury Tribute Concert",
+        "Knebworth"
+      ],
+      "correctAnswer": "Live Aid",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which German city did Queen start the European tour recorded for Live Killers in January 1979?",
+      "answers": [
+        "Munich",
+        "Berlin",
+        "Hamburg",
+        "Frankfurt"
+      ],
+      "correctAnswer": "Hamburg",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which previously unheard track on The Miracle Sessions was specifically credited to Brian May rather than Queen?",
+      "answers": [
+        "Water",
+        "Dog With a Bone",
+        "Face It Alone",
+        "You Know You Belong to Me"
+      ],
+      "correctAnswer": "You Know You Belong to Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which of these previously unreleased tracks appeared on The Miracle Sessions in 2022?",
+      "answers": [
+        "I Guess We're Falling Out",
+        "A Human Body",
+        "Lost Opportunity",
+        "Soul Brother"
+      ],
+      "correctAnswer": "I Guess We're Falling Out",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Rarities",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Complete the title of the previously unreleased Queen song included on The Miracle Sessions: When Love Breaks ___.",
+      "answers": [
+        "Down",
+        "Up",
+        "Away",
+        "Free"
+      ],
+      "correctAnswer": "Up",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Missing title",
+        "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "On what date was Queen's previously unreleased Face It Alone issued as a single in 2022?",
+      "answers": [
+        "18 November",
+        "5 September",
+        "13 October",
+        "24 November"
+      ],
+      "correctAnswer": "13 October",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Singles",
+        "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which comedian's private collection contained a previously missing Queen Top of the Pops performance of Killer Queen?",
+      "answers": [
+        "Benny Hill",
+        "Tommy Cooper",
+        "Eric Morecambe",
+        "Dick Emery"
+      ],
+      "correctAnswer": "Dick Emery",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Television",
+        "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release?prev_filter=11-2011"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's Let Me Live in 1996?",
+      "answers": [
+        "9",
+        "2",
+        "6",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/queen-let-me-live/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -10167,10 +10545,10 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 14,
+      "added": 18,
       "exactOriginalIndexQuestions": 14100,
       "exactMatchesRemoved": 0,
-      "remaining": "Cross-staging and full-bank checks outstanding; Ivors Academy year archive does not expose results in retrieved pages. Secondary corroboration for 1975, 1987 and 2005; Brian May official release confirms 1996 award."
+      "remaining": "Cross-staging and full-bank checks outstanding."
     }
   }
 }
