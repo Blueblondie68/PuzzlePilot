@@ -6758,7 +6758,8 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/"
+        "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/",
+        "Source: https://www.grammy.com/awards/lifetime-achievement-awards/"
       ],
       "dailyEligible": true
     },
@@ -10923,7 +10924,8 @@
         "Queen",
         "Artist: Queen",
         "Award nominations",
-        "Source: https://junoawards.ca/artist-profile/queen/"
+        "Source: https://junoawards.ca/artist-profile/queen/",
+        "Source: https://junoawards.ca/awards/past-winners-nominees/page/431/?search_=&sort=DESC&sortby=category"
       ],
       "dailyEligible": true
     },
@@ -13439,6 +13441,82 @@
       ],
       "notes": "Official archive search extracts directly support the listed facts; Fred Mandel interview opened in full. Full direct fetch of Jazz and The Works articles returned 403, so those are corroborated by indexed extracts rather than full article access.",
       "remaining": "Other source groups and wider semantic review, IDs and pictures."
+    },
+    "awardPrimaryReview": {
+      "verified": [
+        {
+          "question": "In which year did Queen receive their first competitive Grammy nominations?",
+          "answer": "1977",
+          "source": "https://www.grammy.com/artists/queen/16364/"
+        },
+        {
+          "question": "Which Queen recording earned two nominations at the 1977 Grammy Awards?",
+          "answer": "Bohemian Rhapsody",
+          "source": "https://www.grammy.com/artists/queen/16364/"
+        },
+        {
+          "question": "Which Queen single was nominated for Best Rock Performance by a Duo or Group with Vocal at the 1981 Grammys?",
+          "answer": "Another One Bites the Dust",
+          "source": "https://www.grammy.com/artists/queen/16364/"
+        },
+        {
+          "question": "Which producer shared Queen's Producer of the Year, Non-Classical Grammy nomination in 1981?",
+          "answer": "Mack",
+          "source": "https://www.grammy.com/artists/queen/16364/"
+        },
+        {
+          "question": "How many competitive Grammy nominations does the Recording Academy list for Queen?",
+          "answer": "4",
+          "source": "https://www.grammy.com/artists/queen/16364/"
+        },
+        {
+          "question": "Which special Recording Academy honour did Queen receive in 2018?",
+          "answer": "Lifetime Achievement Award",
+          "source": "https://www.grammy.com/awards/lifetime-achievement-awards/"
+        },
+        {
+          "question": "In which year was Queen's Bohemian Rhapsody inducted into the Grammy Hall of Fame?",
+          "answer": "2004",
+          "source": "https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+        },
+        {
+          "question": "Which Queen studio album was inducted into the Grammy Hall of Fame in 2018?",
+          "answer": "A Night at the Opera",
+          "source": "https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
+        },
+        {
+          "question": "In which year did Queen receive the BRIT Award for Outstanding Contribution to Music as a group?",
+          "answer": "1990",
+          "source": "https://www.brits.co.uk/history/the-brits-1990/"
+        },
+        {
+          "question": "Which Queen member was posthumously honoured for Outstanding Contribution at the 1992 BRIT Awards?",
+          "answer": "Freddie Mercury",
+          "source": "https://www.brits.co.uk/history/the-brits-1992/"
+        },
+        {
+          "question": "In which year was Queen awarded Sweden's Polar Music Prize?",
+          "answer": "2025",
+          "source": "https://www.polarmusicprize.org/laureates/queen/"
+        },
+        {
+          "question": "In which city did Brian May and Roger Taylor accept Queen's 2025 Polar Music Prize?",
+          "answer": "Stockholm",
+          "source": "https://www.polarmusicprize.org/laureates/queen/"
+        },
+        {
+          "question": "Which jazz pianist shared the 2025 Polar Music Prize honours with Queen and Barbara Hannigan?",
+          "answer": "Herbie Hancock",
+          "source": "https://www.polarmusicprize.org/press/releases/pressrelease-english-announcement-of-the-2025-polar-music-prize-laureate/"
+        },
+        {
+          "question": "Which Queen song was nominated for International Single of the Year at the 1981 Juno Awards?",
+          "answer": "Another One Bites the Dust",
+          "source": "https://junoawards.ca/awards/past-winners-nominees/page/431/?search_=&sort=DESC&sortby=category"
+        }
+      ],
+      "notes": "Recording Academy, BRIT and Polar official records reviewed. Grammy Hall of Fame article and Juno single listing supported by indexed extracts. Juno album category not yet independently verified in full; left open.",
+      "remaining": "Other factual source groups, wider semantic review, IDs and pictures."
     }
   }
 }
