@@ -1611,5 +1611,925 @@ module.exports = [
             "Awards",
             "Source: https://saturnawards.tv/53roster/"
         ]
+    },
+    {
+        "id": "film_10588",
+        "question": "In Final Destination, which two FBI agents question Alex about his warning?",
+        "answers": [
+            "Burke and Block",
+            "Bludworth and Burke",
+            "Lanter and Block",
+            "Weine and Schreck"
+        ],
+        "correctAnswer": "Weine and Schreck",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10589",
+        "question": "In Final Destination, what does Alex realise the deaths of the survivors have in common?",
+        "answers": [
+            "They occur in alphabetical order",
+            "They match the order in which the survivors left the airport",
+            "They follow the order in which the passengers would have died on the plane",
+            "They happen on each survivor's birthday"
+        ],
+        "correctAnswer": "They follow the order in which the passengers would have died on the plane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10590",
+        "question": "In Final Destination, who pulls Carter out of his car before it is struck by a train?",
+        "answers": [
+            "Clear",
+            "Alex",
+            "Billy",
+            "Tod"
+        ],
+        "correctAnswer": "Alex",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10591",
+        "question": "In Final Destination, where do Alex, Clear and Carter reunite six months later?",
+        "answers": [
+            "Paris",
+            "London",
+            "New York",
+            "Vancouver"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10592",
+        "question": "In Final Destination, who plays teacher Valerie Lewton?",
+        "answers": [
+            "Kristen Cloke",
+            "Amanda Detmer",
+            "Ali Larter",
+            "Lisa Marie Caruk"
+        ],
+        "correctAnswer": "Kristen Cloke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10593",
+        "question": "In Final Destination, who plays Billy Hitchcock?",
+        "answers": [
+            "Chad Donella",
+            "Seann William Scott",
+            "Kerr Smith",
+            "Brendan Fehr"
+        ],
+        "correctAnswer": "Seann William Scott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10594",
+        "question": "In Final Destination, who plays Terry Chaney?",
+        "answers": [
+            "Kristen Cloke",
+            "Ali Larter",
+            "Amanda Detmer",
+            "Christine Chatelain"
+        ],
+        "correctAnswer": "Amanda Detmer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10595",
+        "question": "In Final Destination, which television series was Jeffrey Reddick's original idea written for as a speculative script?",
+        "answers": [
+            "Millennium",
+            "The Twilight Zone",
+            "The Outer Limits",
+            "The X-Files"
+        ],
+        "correctAnswer": "The X-Files",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination",
+            "2000",
+            "Supernatural horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_(film)"
+        ]
+    },
+    {
+        "id": "film_10596",
+        "question": "In Final Destination 2, how does Kimberly prevent the people waiting behind her from driving onto the highway?",
+        "answers": [
+            "She asks Burke to activate a road closure sign",
+            "She blocks the entrance ramp with her car",
+            "She throws a warning flare onto the highway",
+            "She pulls the driver of the logging lorry from his cab"
+        ],
+        "correctAnswer": "She blocks the entrance ramp with her car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10597",
+        "question": "In Final Destination 2, which survivor wins the lottery before the crash?",
+        "answers": [
+            "Evan Lewis",
+            "Eugene Dix",
+            "Rory Peters",
+            "Kat Jennings"
+        ],
+        "correctAnswer": "Evan Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10598",
+        "question": "In Final Destination 2, how does Kimberly deliberately put the new-life theory to the test?",
+        "answers": [
+            "She asks Burke to perform surgery on her",
+            "She persuades Isabella to leave the hospital",
+            "She stays in Clear's room until the baby is born",
+            "She drives an ambulance into a lake and is revived"
+        ],
+        "correctAnswer": "She drives an ambulance into a lake and is revived",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10599",
+        "question": "In Final Destination 2, who plays Kat Jennings?",
+        "answers": [
+            "Justina Machado",
+            "Lynda Boyd",
+            "Keegan Connor Tracy",
+            "Sarah Carter"
+        ],
+        "correctAnswer": "Keegan Connor Tracy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10600",
+        "question": "In Final Destination 2, who plays Rory Peters?",
+        "answers": [
+            "David Paetkau",
+            "Michael Landes",
+            "Jonathan Cherry",
+            "James Kirk"
+        ],
+        "correctAnswer": "Jonathan Cherry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10601",
+        "question": "In Final Destination 2, who plays Isabella Hudson?",
+        "answers": [
+            "Keegan Connor Tracy",
+            "Lynda Boyd",
+            "Sarah Carter",
+            "Justina Machado"
+        ],
+        "correctAnswer": "Justina Machado",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10602",
+        "question": "In Final Destination 2, who returned from the first film to compose the sequel's score?",
+        "answers": [
+            "Shirley Walker",
+            "Brian Tyler",
+            "Tim Wynn",
+            "Marco Beltrami"
+        ],
+        "correctAnswer": "Shirley Walker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 2",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 2",
+            "2003",
+            "Supernatural horror",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_2"
+        ]
+    },
+    {
+        "id": "film_10603",
+        "question": "In Final Destination 3, which two survivors go to a tanning salon together?",
+        "answers": [
+            "Wendy and Julie",
+            "Ashley and Ashlyn",
+            "Erin and Perry",
+            "Carrie and Julie"
+        ],
+        "correctAnswer": "Ashley and Ashlyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10604",
+        "question": "In Final Destination 3, which survivor is obsessed with fitness and weight training?",
+        "answers": [
+            "Ian McKinley",
+            "Frankie Cheeks",
+            "Kevin Fischer",
+            "Lewis Romero"
+        ],
+        "correctAnswer": "Lewis Romero",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10605",
+        "question": "In Final Destination 3, who blames Wendy for Erin's death and confronts her at the fair?",
+        "answers": [
+            "Kevin",
+            "Frankie",
+            "Ian",
+            "Lewis"
+        ],
+        "correctAnswer": "Ian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10606",
+        "question": "In Final Destination 3, who plays Ian McKinley?",
+        "answers": [
+            "Ryan Merriman",
+            "Kris Lemche",
+            "Jesse Moss",
+            "Texas Battle"
+        ],
+        "correctAnswer": "Kris Lemche",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10607",
+        "question": "In Final Destination 3, who plays Erin Ulmer?",
+        "answers": [
+            "Alexz Johnson",
+            "Amanda Crew",
+            "Crystal Lowe",
+            "Chelan Simmons"
+        ],
+        "correctAnswer": "Alexz Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10608",
+        "question": "In Final Destination 3, who plays Lewis Romero?",
+        "answers": [
+            "Texas Battle",
+            "Kris Lemche",
+            "Jesse Moss",
+            "Ryan Merriman"
+        ],
+        "correctAnswer": "Texas Battle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10609",
+        "question": "In Final Destination 3, which director of the original film returned to direct the third instalment?",
+        "answers": [
+            "David R. Ellis",
+            "James Wong",
+            "Steven Quale",
+            "Glen Morgan"
+        ],
+        "correctAnswer": "James Wong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 3",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 3",
+            "2006",
+            "Supernatural horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_3"
+        ]
+    },
+    {
+        "id": "film_10610",
+        "question": "In The Final Destination, which survivor is trapped by a swimming-pool drain?",
+        "answers": [
+            "George",
+            "Nick",
+            "Hunt",
+            "Andy"
+        ],
+        "correctAnswer": "Hunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: The Final Destination",
+            "2009",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Final_Destination"
+        ]
+    },
+    {
+        "id": "film_10611",
+        "question": "In The Final Destination, who plays Janet Cunningham?",
+        "answers": [
+            "Shantel VanSanten",
+            "Krista Allen",
+            "Stephanie Honoré",
+            "Haley Webb"
+        ],
+        "correctAnswer": "Haley Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: The Final Destination",
+            "2009",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Final_Destination"
+        ]
+    },
+    {
+        "id": "film_10612",
+        "question": "In The Final Destination, who plays Hunt Wynorski?",
+        "answers": [
+            "Bobby Campo",
+            "Nick Zano",
+            "Andrew Fiscella",
+            "Justin Welborn"
+        ],
+        "correctAnswer": "Nick Zano",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: The Final Destination",
+            "2009",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Final_Destination"
+        ]
+    },
+    {
+        "id": "film_10613",
+        "question": "In The Final Destination, which director of the second instalment returned to direct the fourth?",
+        "answers": [
+            "David R. Ellis",
+            "James Wong",
+            "Steven Quale",
+            "Glen Morgan"
+        ],
+        "correctAnswer": "David R. Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Final Destination",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: The Final Destination",
+            "2009",
+            "Supernatural horror",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Final_Destination"
+        ]
+    },
+    {
+        "id": "film_10614",
+        "question": "In Final Destination 5, what career does Sam hope to pursue in Paris?",
+        "answers": [
+            "Working as a journalist",
+            "Working as a photographer",
+            "Working as a civil engineer",
+            "Working as a chef"
+        ],
+        "correctAnswer": "Working as a chef",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10615",
+        "question": "In Final Destination 5, what does Bludworth say a survivor can gain by taking someone else's life?",
+        "answers": [
+            "A warning before every accident",
+            "The ability to change another person's future",
+            "The years that person would otherwise have lived",
+            "Protection for everyone who was on the bridge"
+        ],
+        "correctAnswer": "The years that person would otherwise have lived",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10616",
+        "question": "In Final Destination 5, which survivor visits a clinic for laser eye surgery?",
+        "answers": [
+            "Candice",
+            "Molly",
+            "Olivia",
+            "Nathan"
+        ],
+        "correctAnswer": "Olivia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10617",
+        "question": "In Final Destination 5, why does Peter target Molly at the restaurant?",
+        "answers": [
+            "She blamed him for the bridge collapse",
+            "She refused to help Candice at the gym",
+            "She persuaded Sam to go on the retreat",
+            "She survived the bridge collapse in Sam's vision"
+        ],
+        "correctAnswer": "She survived the bridge collapse in Sam's vision",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10618",
+        "question": "In Final Destination 5, who plays Olivia Castle?",
+        "answers": [
+            "Jacqueline MacInnes Wood",
+            "Ellen Wroe",
+            "Emma Bell",
+            "Amanda Crew"
+        ],
+        "correctAnswer": "Jacqueline MacInnes Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10619",
+        "question": "In Final Destination 5, who plays Nathan Sears?",
+        "answers": [
+            "Miles Fisher",
+            "Arlen Escarpeta",
+            "David Koechner",
+            "Nicholas D'Agosto"
+        ],
+        "correctAnswer": "Arlen Escarpeta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10620",
+        "question": "In Final Destination 5, who plays the company manager Dennis Lapman?",
+        "answers": [
+            "Courtney B. Vance",
+            "Arlen Escarpeta",
+            "P. J. Byrne",
+            "David Koechner"
+        ],
+        "correctAnswer": "David Koechner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination 5",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination 5",
+            "2011",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_5"
+        ]
+    },
+    {
+        "id": "film_10621",
+        "question": "In Final Destination Bloodlines, who is Stefani's mother and Iris's daughter?",
+        "answers": [
+            "Brenda",
+            "Julia",
+            "Darlene",
+            "Evie"
+        ],
+        "correctAnswer": "Darlene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10622",
+        "question": "In Final Destination Bloodlines, what helps Iris stay alive for decades after the Sky View incident?",
+        "answers": [
+            "Tracking down everyone who attended the opening",
+            "Living in a heavily protected home away from others",
+            "Moving to another country every year",
+            "Giving her notebook to Bludworth"
+        ],
+        "correctAnswer": "Living in a heavily protected home away from others",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10623",
+        "question": "In Final Destination Bloodlines, which of Stefani's cousins has a serious peanut allergy?",
+        "answers": [
+            "Bobby",
+            "Erik",
+            "Julia",
+            "Charlie"
+        ],
+        "correctAnswer": "Bobby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10624",
+        "question": "In Final Destination Bloodlines, who plays the older Iris Campbell?",
+        "answers": [
+            "Gabrielle Rose",
+            "Brec Bassinger",
+            "Rya Kihlstedt",
+            "April Telek"
+        ],
+        "correctAnswer": "Gabrielle Rose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10625",
+        "question": "In Final Destination Bloodlines, who plays Darlene Campbell?",
+        "answers": [
+            "Gabrielle Rose",
+            "Rya Kihlstedt",
+            "April Telek",
+            "Brec Bassinger"
+        ],
+        "correctAnswer": "Rya Kihlstedt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10626",
+        "question": "In Final Destination Bloodlines, who plays Bobby Campbell?",
+        "answers": [
+            "Richard Harmon",
+            "Teo Briones",
+            "Owen Patrick Joyner",
+            "Max Lloyd-Jones"
+        ],
+        "correctAnswer": "Owen Patrick Joyner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Final_Destination_Bloodlines"
+        ]
+    },
+    {
+        "id": "film_10627",
+        "question": "In Final Destination Bloodlines, whose recording of Ring of Fire appears on the soundtrack?",
+        "answers": [
+            "June Carter Cash",
+            "Merle Haggard",
+            "Willie Nelson",
+            "Johnny Cash"
+        ],
+        "correctAnswer": "Johnny Cash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Music",
+            "Source: https://www.imdb.com/title/tt9619824/soundtrack/"
+        ]
     }
 ];
