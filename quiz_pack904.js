@@ -1128,5 +1128,971 @@ module.exports = [
             "Storyline",
             "Source: https://ew.com/deadpool-and-wolverine-cameos-8681113"
         ]
+    },
+    {
+        "id": "film_10419",
+        "question": "In Blade (1998), what pours from the sprinklers at the nightclub before Blade appears?",
+        "answers": [
+            "Holy water",
+            "Fire suppressant",
+            "Red paint",
+            "Blood"
+        ],
+        "correctAnswer": "Blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10420",
+        "question": "In Blade (1998), which vampire survives the nightclub fight and attacks Karen at the hospital?",
+        "answers": [
+            "Deacon Frost",
+            "Quinn",
+            "Pearl",
+            "Krieger"
+        ],
+        "correctAnswer": "Quinn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10421",
+        "question": "In Blade (1998), what is Krieger's occupation among humans?",
+        "answers": [
+            "Police officer",
+            "Hospital orderly",
+            "Paramedic",
+            "Nightclub manager"
+        ],
+        "correctAnswer": "Police officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10422",
+        "question": "In Blade (1998), how does Frost kill vampire elder Gitano Dragonetti?",
+        "answers": [
+            "He stabs him with Blade's sword",
+            "He traps him in the nightclub fire",
+            "He gives him Karen's serum",
+            "He exposes him to the sunrise"
+        ],
+        "correctAnswer": "He exposes him to the sunrise",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10423",
+        "question": "In Blade (1998), what information does Karen learn from testing EDTA on vampire blood?",
+        "answers": [
+            "It makes vampires immune to sunlight",
+            "It reverses their bloodlust",
+            "It causes a violent reaction",
+            "It accelerates their healing"
+        ],
+        "correctAnswer": "It causes a violent reaction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10424",
+        "question": "In Blade (1998), which city is shown in the winter epilogue?",
+        "answers": [
+            "Prague",
+            "Berlin",
+            "Moscow",
+            "Warsaw"
+        ],
+        "correctAnswer": "Moscow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10425",
+        "question": "In Blade (1998), who plays Blade's mother Vanessa?",
+        "answers": [
+            "N'Bushe Wright",
+            "Traci Lords",
+            "Arly Jover",
+            "Sanaa Lathan"
+        ],
+        "correctAnswer": "Sanaa Lathan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10426",
+        "question": "In Blade (1998), who plays the vampire elder Gitano Dragonetti?",
+        "answers": [
+            "Udo Kier",
+            "Stephen Dorff",
+            "Donal Logue",
+            "Kris Kristofferson"
+        ],
+        "correctAnswer": "Udo Kier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10427",
+        "question": "In Blade (1998), who plays Frost's lieutenant Quinn?",
+        "answers": [
+            "Udo Kier",
+            "Donal Logue",
+            "Kevin Patrick Walls",
+            "Tim Guinee"
+        ],
+        "correctAnswer": "Donal Logue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10428",
+        "question": "In Blade (1998), who plays the vampire Mercury?",
+        "answers": [
+            "Traci Lords",
+            "Sanaa Lathan",
+            "N'Bushe Wright",
+            "Arly Jover"
+        ],
+        "correctAnswer": "Arly Jover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_(1998_film)"
+        ]
+    },
+    {
+        "id": "film_10429",
+        "question": "In Blade (1998), which Long Beach hospital was used as a filming location?",
+        "answers": [
+            "Long Beach Memorial Medical Center",
+            "Community Hospital Long Beach",
+            "St Mary's Hospital",
+            "College Medical Center"
+        ],
+        "correctAnswer": "St Mary's Hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0120611/locations/"
+        ]
+    },
+    {
+        "id": "film_10430",
+        "question": "In Blade (1998), which band recorded Confusion, heard in the Pump Panel remix during the opening club sequence?",
+        "answers": [
+            "Depeche Mode",
+            "New Order",
+            "Underworld",
+            "The Chemical Brothers"
+        ],
+        "correctAnswer": "New Order",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Music",
+            "Source: https://www.imdb.com/title/tt0120611/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_10431",
+        "question": "In Blade (1998), which craft earned Greg Cannom and Michael Germain a Saturn Award nomination?",
+        "answers": [
+            "Make-up",
+            "Costume design",
+            "Production design",
+            "Visual effects"
+        ],
+        "correctAnswer": "Make-up",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0120611/awards/"
+        ]
+    },
+    {
+        "id": "film_10432",
+        "question": "In Blade (1998), who won the Blockbuster Entertainment Award for favourite actor in a horror film?",
+        "answers": [
+            "Wesley Snipes",
+            "Stephen Dorff",
+            "Kris Kristofferson",
+            "Donal Logue"
+        ],
+        "correctAnswer": "Wesley Snipes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0120611/awards/"
+        ]
+    },
+    {
+        "id": "film_10433",
+        "question": "In Blade II, what had the Bloodpack been training to do before it was assigned to work with Blade?",
+        "answers": [
+            "Guard the vampire archive",
+            "Kill Blade",
+            "Hunt down Scud",
+            "Locate the original Dracula"
+        ],
+        "correctAnswer": "Kill Blade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10434",
+        "question": "In Blade II, which nightclub does the Bloodpack visit in its search for Reapers?",
+        "answers": [
+            "Bloodbath",
+            "The Temple",
+            "House of Pain",
+            "Scarlet Room"
+        ],
+        "correctAnswer": "House of Pain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10435",
+        "question": "In Blade II, what does Blade attach to Reinhardt to enforce their truce?",
+        "answers": [
+            "A UV lamp",
+            "A radio tracker",
+            "A vial of serum",
+            "An explosive device"
+        ],
+        "correctAnswer": "An explosive device",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10436",
+        "question": "In Blade II, why are most attacks on a Reaper's heart ineffective?",
+        "answers": [
+            "It moves between the two sides of its chest",
+            "It is protected by bone",
+            "It is replaced by a second jaw",
+            "It sits lower than a human heart"
+        ],
+        "correctAnswer": "It is protected by bone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10437",
+        "question": "In Blade II, where does the group pursue the Reapers after studying the one found in the nightclub?",
+        "answers": [
+            "The sewers",
+            "The railway station",
+            "An abandoned factory",
+            "A vampire archive"
+        ],
+        "correctAnswer": "The sewers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10438",
+        "question": "In Blade II, what restores Blade's strength while he is held at Damaskinos's headquarters?",
+        "answers": [
+            "A shot of Whistler's serum",
+            "A transfusion from Scud",
+            "A dose of Damaskinos's medicine",
+            "Blood from a pool"
+        ],
+        "correctAnswer": "Blood from a pool",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10439",
+        "question": "In Blade II, what does Nomak do with Blade's weapon after being mortally wounded?",
+        "answers": [
+            "He snaps it against the floor",
+            "He throws it into the pool",
+            "He pushes it deeper into himself",
+            "He hands it back to Blade"
+        ],
+        "correctAnswer": "He pushes it deeper into himself",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10440",
+        "question": "In Blade II, who plays vampire overlord Eli Damaskinos?",
+        "answers": [
+            "Luke Goss",
+            "Karel Roden",
+            "Thomas Kretschmann",
+            "Ron Perlman"
+        ],
+        "correctAnswer": "Thomas Kretschmann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10441",
+        "question": "In Blade II, who plays the Bloodpack swordsman Snowman?",
+        "answers": [
+            "Luke Goss",
+            "Danny John-Jules",
+            "Tony Curran",
+            "Donnie Yen"
+        ],
+        "correctAnswer": "Donnie Yen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10442",
+        "question": "In Blade II, who plays the Bloodpack member Asad?",
+        "answers": [
+            "Danny John-Jules",
+            "Donnie Yen",
+            "Daz Crawford",
+            "Tony Curran"
+        ],
+        "correctAnswer": "Danny John-Jules",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10443",
+        "question": "In Blade II, who plays the Bloodpack member Priest?",
+        "answers": [
+            "Daz Crawford",
+            "Tony Curran",
+            "Norman Reedus",
+            "Danny John-Jules"
+        ],
+        "correctAnswer": "Tony Curran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10444",
+        "question": "In Blade II, who served as cinematographer on the sequel?",
+        "answers": [
+            "Theo van de Sande",
+            "Matthew F. Leonetti",
+            "Guillermo Navarro",
+            "Gabriel Beristain"
+        ],
+        "correctAnswer": "Gabriel Beristain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Blade_II"
+        ]
+    },
+    {
+        "id": "film_10445",
+        "question": "In Blade II, which group collaborated with Mos Def on I Against I for the soundtrack?",
+        "answers": [
+            "Orbital",
+            "The Prodigy",
+            "Massive Attack",
+            "Groove Armada"
+        ],
+        "correctAnswer": "Massive Attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade II",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade II",
+            "2002",
+            "Supernatural action",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Blade_II_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_10446",
+        "question": "In Blade: Trinity, how do the vampires turn the authorities against Blade early in the film?",
+        "answers": [
+            "They frame him for Whistler's murder",
+            "They trick him into killing a human familiar",
+            "They plant stolen weapons in his car",
+            "They accuse him of freeing Drake"
+        ],
+        "correctAnswer": "They trick him into killing a human familiar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10447",
+        "question": "In Blade: Trinity, who rescues Blade from police custody?",
+        "answers": [
+            "Abigail Whistler and Hannibal King",
+            "Whistler and Sommerfield",
+            "Danica Talos and Asher",
+            "Zoe and Sommerfield"
+        ],
+        "correctAnswer": "Abigail Whistler and Hannibal King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10448",
+        "question": "In Blade: Trinity, what does Blade find inside the facility used by the vampires as a blood farm?",
+        "answers": [
+            "Humans kept alive to supply blood",
+            "Vampire elders waiting in isolation",
+            "A laboratory producing synthetic blood",
+            "An archive of vampire genealogy"
+        ],
+        "correctAnswer": "Humans kept alive to supply blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10449",
+        "question": "In Blade: Trinity, what name does Sommerfield give the weapon designed to target vampires?",
+        "answers": [
+            "Sunburst",
+            "Daystar",
+            "Bloodline",
+            "Nightfall"
+        ],
+        "correctAnswer": "Daystar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10450",
+        "question": "In Blade: Trinity, why do the Nightstalkers need Drake's blood to complete Daystar?",
+        "answers": [
+            "It is the only vampire blood that has never been exposed to daylight",
+            "It is the only supply available at the blood farm",
+            "It contains the original vampire strain",
+            "It counteracts the medicine used by Blade"
+        ],
+        "correctAnswer": "It contains the original vampire strain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10451",
+        "question": "In Blade: Trinity, what disguise does the dying Drake use to mislead the authorities in the theatrical ending?",
+        "answers": [
+            "He takes Hannibal King's appearance",
+            "He poses as an FBI agent",
+            "He disguises himself as Whistler",
+            "He takes Blade's appearance"
+        ],
+        "correctAnswer": "He takes Blade's appearance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10452",
+        "question": "In Blade: Trinity, who plays Sommerfield?",
+        "answers": [
+            "Jessica Biel",
+            "Natasha Lyonne",
+            "Parker Posey",
+            "Krista Allen"
+        ],
+        "correctAnswer": "Natasha Lyonne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10453",
+        "question": "In Blade: Trinity, who plays Danica's enforcer Jarko Grimwood?",
+        "answers": [
+            "Paul Levesque",
+            "Dominic Purcell",
+            "Callum Keith Rennie",
+            "John Michael Higgins"
+        ],
+        "correctAnswer": "Paul Levesque",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10454",
+        "question": "In Blade: Trinity, who plays Danica's brother Asher?",
+        "answers": [
+            "Paul Levesque",
+            "John Michael Higgins",
+            "Patton Oswalt",
+            "Callum Keith Rennie"
+        ],
+        "correctAnswer": "Callum Keith Rennie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10455",
+        "question": "In Blade: Trinity, who plays weapons expert Hedges?",
+        "answers": [
+            "Ryan Reynolds",
+            "John Michael Higgins",
+            "Patton Oswalt",
+            "Callum Keith Rennie"
+        ],
+        "correctAnswer": "Patton Oswalt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10456",
+        "question": "In Blade: Trinity, in which Canadian city was the third film shot?",
+        "answers": [
+            "Toronto",
+            "Montréal",
+            "Vancouver",
+            "Calgary"
+        ],
+        "correctAnswer": "Vancouver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10457",
+        "question": "In Blade: Trinity, what kind of creature do the Nightstalkers track to a casino in one alternate ending?",
+        "answers": [
+            "A werewolf",
+            "A vampire elder",
+            "A reanimated mummy",
+            "A werehyena"
+        ],
+        "correctAnswer": "A werehyena",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: Trinity",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: Trinity",
+            "2004",
+            "Supernatural action",
+            "Extended edition",
+            "Source: https://en.wikipedia.org/wiki/Blade:_Trinity"
+        ]
+    },
+    {
+        "id": "film_10458",
+        "question": "In Blade: House of Chthon, who plays Marcus Van Sciver?",
+        "answers": [
+            "Neil Jackson",
+            "Nelson Lee",
+            "Sticky Fingaz",
+            "Dominic Purcell"
+        ],
+        "correctAnswer": "Neil Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: House of Chthon",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: House of Chthon",
+            "2006",
+            "Supernatural action",
+            "Cast",
+            "Source: https://moviearchive.phase9.tv/dvdvideo/blade-houseofchthon.shtml"
+        ]
+    },
+    {
+        "id": "film_10459",
+        "question": "In Blade: House of Chthon, who plays Marcus's second-in-command Chase?",
+        "answers": [
+            "Jill Wagner",
+            "Jessica Gower",
+            "Natasha Lyonne",
+            "Arly Jover"
+        ],
+        "correctAnswer": "Jessica Gower",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: House of Chthon",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: House of Chthon",
+            "2006",
+            "Supernatural action",
+            "Cast",
+            "Source: https://moviearchive.phase9.tv/dvdvideo/blade-houseofchthon.shtml"
+        ]
+    },
+    {
+        "id": "film_10460",
+        "question": "In Blade: House of Chthon, what role did House of Chthon serve in the Blade television series?",
+        "answers": [
+            "Series finale",
+            "Mid-series crossover",
+            "Pre-series documentary",
+            "Feature-length pilot"
+        ],
+        "correctAnswer": "Feature-length pilot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Blade: House of Chthon",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade: House of Chthon",
+            "2006",
+            "Supernatural action",
+            "Production",
+            "Source: https://moviearchive.phase9.tv/dvdvideo/blade-houseofchthon.shtml"
+        ]
     }
 ];
