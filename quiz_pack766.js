@@ -6053,5 +6053,142 @@ module.exports = [
             "Production",
             "Source: https://cinesite.com/pirates-of-the-caribbean-on-stranger-tides/"
         ]
+    },
+    {
+        "id": "film_5899",
+        "question": "Which BAFTA did Ve Neill and Martin Samuel win for Pirates of the Caribbean: The Curse of the Black Pearl?",
+        "answers": [
+            "Costume Design",
+            "Production Design",
+            "Make Up & Hair",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Make Up & Hair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: The Curse of the Black Pearl",
+            "2003",
+            "Adventure",
+            "Fantasy",
+            "Character: Elizabeth Swann",
+            "Actor: Keira Knightley",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2004"
+        ]
+    },
+    {
+        "id": "film_5900",
+        "question": "Which BAFTA did the effects team win for Pirates of the Caribbean: Dead Man's Chest?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Make Up & Hair",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: Dead Man's Chest",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: Dead Man's Chest",
+            "2006",
+            "Adventure",
+            "Fantasy",
+            "Character: Elizabeth Swann",
+            "Actor: Keira Knightley",
+            "Character: Will Turner",
+            "Actor: Orlando Bloom",
+            "Character: Cutler Beckett",
+            "Actor: Tom Hollander",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2007"
+        ]
+    },
+    {
+        "id": "film_5901",
+        "question": "Which film won the BAFTA for Special Visual Effects ahead of Pirates of the Caribbean: At World's End?",
+        "answers": [
+            "The Golden Compass",
+            "300",
+            "The Bourne Ultimatum",
+            "Atonement"
+        ],
+        "correctAnswer": "The Golden Compass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: At World's End",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: At World's End",
+            "2007",
+            "Adventure",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2008"
+        ]
+    },
+    {
+        "id": "film_5902",
+        "question": "Who designed the costumes for Pirates of the Caribbean: On Stranger Tides?",
+        "answers": [
+            "Colleen Atwood",
+            "Penny Rose",
+            "Jenny Beavan",
+            "Alexandra Byrne"
+        ],
+        "correctAnswer": "Penny Rose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: On Stranger Tides",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: On Stranger Tides",
+            "2011",
+            "Adventure",
+            "Fantasy",
+            "Character: Jack Sparrow",
+            "Actor: Johnny Depp",
+            "Character: Joshamee Gibbs",
+            "Actor: Kevin McNally",
+            "Production",
+            "Source: https://www.imdb.com/title/tt1298650/fullcredits"
+        ]
+    },
+    {
+        "id": "film_5903",
+        "question": "Who edited Pirates of the Caribbean: Salazar’s Revenge with Roger Barton?",
+        "answers": [
+            "Wyatt Smith",
+            "Craig Wood",
+            "Leigh Folsom Boyd",
+            "Stephen Rivkin"
+        ],
+        "correctAnswer": "Leigh Folsom Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: Salazar's Revenge",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: Salazar's Revenge",
+            "2017",
+            "Adventure",
+            "Fantasy",
+            "Character: Will Turner",
+            "Actor: Orlando Bloom",
+            "Character: Henry Turner",
+            "Actor: Brenton Thwaites",
+            "Alternate title: Pirates of the Caribbean: Dead Men Tell No Tales",
+            "Production",
+            "Source: https://www.rottentomatoes.com/m/pirates_of_the_caribbean_dead_men_tell_no_tales/cast-and-crew"
+        ]
     }
 ];
