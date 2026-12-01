@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 548 written questions; added singles and chart coverage and clarified Ivors ceremony date. Full-bank semantic/ID checks and individual verification remain pending.",
+  "status": "STAGING — 562 written questions; expanded early personnel, later collaborations and chart gaps. Full-bank semantic/ID checks and individual verification remain pending.",
   "originalPacks": [
     1,
     4,
@@ -8356,7 +8356,7 @@
     {
       "category": "Music",
       "topic": "Queen",
-      "question": "In which year did Queen release the reimagined single Thank God It's Christmas… Again!?",
+      "question": "In which year did Queen digitally release the reimagined single Thank God It's Christmas… Again!?",
       "answers": [
         "2020",
         "2026",
@@ -8371,7 +8371,8 @@
         "Artist: Queen",
         "Christmas",
         "christmas",
-        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
+        "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
       "dailyEligible": true
     },
@@ -11527,6 +11528,300 @@
         "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who played bass at Queen's first three concerts in 1970?",
+      "answers": [
+        "Mike Grose",
+        "Barry Mitchell",
+        "Doug Bogie",
+        "John Deacon"
+      ],
+      "correctAnswer": "Mike Grose",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/live/1970"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which bass player replaced Mike Grose in Queen during 1970?",
+      "answers": [
+        "John Deacon",
+        "Barry Mitchell",
+        "Tim Staffell",
+        "Doug Bogie"
+      ],
+      "correctAnswer": "Barry Mitchell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Personnel",
+        "Source: https://www.queenonline.com/live/1970"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen member wrote the Hot Space track Action This Day?",
+      "answers": [
+        "Brian May",
+        "John Deacon",
+        "Roger Taylor",
+        "Freddie Mercury"
+      ],
+      "correctAnswer": "Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which British wartime prime minister's phrase inspired the title of Queen's Action This Day?",
+      "answers": [
+        "Clement Attlee",
+        "Neville Chamberlain",
+        "Harold Macmillan",
+        "Winston Churchill"
+      ],
+      "correctAnswer": "Winston Churchill",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Song origins",
+        "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which musician shares a songwriting credit with Queen for All God's People?",
+      "answers": [
+        "Mike Moran",
+        "Fred Mandel",
+        "Spike Edney",
+        "David Richards"
+      ],
+      "correctAnswer": "Mike Moran",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/innuendo-35-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "During sessions for which Freddie Mercury collaboration did All God's People originate?",
+      "answers": [
+        "Mr Bad Guy",
+        "Barcelona",
+        "The Great Pretender",
+        "Love Kills"
+      ],
+      "correctAnswer": "Barcelona",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Recording",
+        "Source: https://www.queenonline.com/news/innuendo-35-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the title of the North American release of the compilation Queen at the Beeb?",
+      "answers": [
+        "Queen On Air",
+        "Queen Live Magic",
+        "Queen at the BBC",
+        "Queen in Concert"
+      ],
+      "correctAnswer": "Queen at the BBC",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Compilations",
+        "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two Flash Gordon soundtrack songs appear on the audio-only editions of the 2024 Queen Rock Montreal release but not in the concert film?",
+      "answers": [
+        "Football Fight and Battle Theme",
+        "Flash and Vultan's Theme",
+        "The Hero and The Wedding March",
+        "Flash and The Hero"
+      ],
+      "correctAnswer": "Flash and The Hero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live albums",
+        "Source: https://www.hollywoodrecords.com/press/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer performed The Show Must Go On with Queen in Paris in 1997, as featured on Greatest Hits III?",
+      "answers": [
+        "Elton John",
+        "George Michael",
+        "Paul Rodgers",
+        "Robbie Williams"
+      ],
+      "correctAnswer": "Elton John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Collaborations",
+        "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which record company released Queen's reworked Thank God It's Christmas… Again! digitally in November 2026?",
+      "answers": [
+        "EMI",
+        "Sony Music",
+        "Island Records",
+        "Hollywood Records"
+      ],
+      "correctAnswer": "Sony Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Record labels",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's Spread Your Wings in 1978?",
+      "answers": [
+        "11",
+        "17",
+        "34",
+        "25"
+      ],
+      "correctAnswer": "34",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's Headlong in 1991?",
+      "answers": [
+        "3",
+        "9",
+        "25",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of Queen's Scandal in 1989?",
+      "answers": [
+        "25",
+        "7",
+        "14",
+        "34"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What was the UK singles chart peak of the title track from Queen's 1989 album The Miracle?",
+      "answers": [
+        "3",
+        "21",
+        "7",
+        "14"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21275/queen/"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -11534,8 +11829,8 @@
     "exactMatchesRemoved": 0,
     "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits.",
     "latestBatch": {
-      "added": 10,
-      "revised": 2,
+      "added": 14,
+      "revised": 1,
       "exactOriginalIndexQuestions": 14100,
       "internalExactDuplicates": 0,
       "answerFormatErrors": 0,
