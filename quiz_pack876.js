@@ -714,5 +714,925 @@ module.exports = [
             "Awards",
             "Source: https://www.gsamusic.com/wp-content/uploads/Mechaly_Nathaniel.pdf"
         ]
+    },
+    {
+        "id": "film_9598",
+        "question": "In Taken, what connection does Bryan have to the CIA at the start of the film?",
+        "answers": [
+            "He is the agency's new director",
+            "He is a journalist covering the agency",
+            "He is a lawyer defending an agent",
+            "He is a retired officer"
+        ],
+        "correctAnswer": "He is a retired officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9599",
+        "question": "In Taken, who is Stuart in relation to Kim?",
+        "answers": [
+            "Her stepfather",
+            "Her uncle",
+            "Her brother",
+            "Her grandfather"
+        ],
+        "correctAnswer": "Her stepfather",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9600",
+        "question": "In Taken, what gift does Bryan bring to Kim's birthday party?",
+        "answers": [
+            "A horse",
+            "A karaoke machine",
+            "A violin",
+            "A trip to Paris"
+        ],
+        "correctAnswer": "A karaoke machine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9601",
+        "question": "In Taken, what expensive gift does Stuart give Kim at her party?",
+        "answers": [
+            "A car",
+            "A horse",
+            "A piano",
+            "A recording studio"
+        ],
+        "correctAnswer": "A horse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9602",
+        "question": "In Taken, why does Bryan meet Sheerah before he takes Kim to visit her?",
+        "answers": [
+            "She lives near Amanda's family",
+            "He helps produce her albums",
+            "He previously worked on her security detail",
+            "Sam is her agent"
+        ],
+        "correctAnswer": "He previously worked on her security detail",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9603",
+        "question": "In Taken, what does Peter suggest sharing when he meets Kim and Amanda after their arrival?",
+        "answers": [
+            "A hotel room",
+            "A concert ticket",
+            "A train compartment",
+            "A taxi"
+        ],
+        "correctAnswer": "A taxi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9604",
+        "question": "In Taken, what does Bryan learn has happened to Amanda when he finds her during the search?",
+        "answers": [
+            "She has died",
+            "She has escaped to Madrid",
+            "She has been taken to the US embassy",
+            "She is being held for a ransom"
+        ],
+        "correctAnswer": "She has died",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9605",
+        "question": "In Taken, who is the wealthy organiser of the auction Bryan reaches while tracing Kim?",
+        "answers": [
+            "Marko Hoxha",
+            "Patrice Saint-Clair",
+            "Jean-Claude Pitrel",
+            "Sam Gilroy"
+        ],
+        "correctAnswer": "Patrice Saint-Clair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9606",
+        "question": "In Taken, who plays Bryan Mills in the first film?",
+        "answers": [
+            "Leland Orser",
+            "Xander Berkeley",
+            "Liam Neeson",
+            "Jon Gries"
+        ],
+        "correctAnswer": "Liam Neeson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9607",
+        "question": "In Taken, who plays Kim Mills?",
+        "answers": [
+            "Katie Cassidy",
+            "Holly Valance",
+            "Famke Janssen",
+            "Maggie Grace"
+        ],
+        "correctAnswer": "Maggie Grace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9608",
+        "question": "In Taken, who plays Kim's mother Lenore?",
+        "answers": [
+            "Famke Janssen",
+            "Katie Cassidy",
+            "Maggie Grace",
+            "Holly Valance"
+        ],
+        "correctAnswer": "Famke Janssen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9609",
+        "question": "In Taken, who plays Bryan's former colleague Sam?",
+        "answers": [
+            "Jon Gries",
+            "Leland Orser",
+            "David Warshofsky",
+            "Olivier Rabourdin"
+        ],
+        "correctAnswer": "Leland Orser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9610",
+        "question": "In Taken, who plays Stuart in the original film?",
+        "answers": [
+            "Dougray Scott",
+            "Leland Orser",
+            "Xander Berkeley",
+            "Olivier Rabourdin"
+        ],
+        "correctAnswer": "Xander Berkeley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9611",
+        "question": "In Taken, who plays Marko?",
+        "answers": [
+            "Gérard Watkins",
+            "Olivier Rabourdin",
+            "Nicolas Giraud",
+            "Arben Bajraktaraj"
+        ],
+        "correctAnswer": "Arben Bajraktaraj",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9612",
+        "question": "In Taken, which band performs The Dragster Wave on the soundtrack?",
+        "answers": [
+            "Ghinzu",
+            "Phoenix",
+            "Air",
+            "M83"
+        ],
+        "correctAnswer": "Ghinzu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9613",
+        "question": "In Taken, which US theatrical rating was secured by shortening the release by about three minutes?",
+        "answers": [
+            "PG",
+            "PG-13",
+            "R",
+            "NC-17"
+        ],
+        "correctAnswer": "PG-13",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Extended edition",
+            "Source: https://www.imdb.com/title/tt0936501/alternateversions/"
+        ]
+    },
+    {
+        "id": "film_9614",
+        "question": "In Taken 2, in which country does Murad attend the funeral that opens the film?",
+        "answers": [
+            "Türkiye",
+            "France",
+            "Albania",
+            "Greece"
+        ],
+        "correctAnswer": "Albania",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9615",
+        "question": "In Taken 2, why is Bryan already in Istanbul before Kim and Lenore arrive?",
+        "answers": [
+            "He is visiting his retired CIA colleagues",
+            "He is attending Marko's funeral",
+            "He is teaching a driving course",
+            "He has been working on a security assignment"
+        ],
+        "correctAnswer": "He has been working on a security assignment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9616",
+        "question": "In Taken 2, what does Bryan learn from Murad about the rest of Murad's family when he tries to end the conflict?",
+        "answers": [
+            "Murad has two other sons",
+            "Murad has already sent his sons to Los Angeles",
+            "Murad adopted Marko from Jean-Claude",
+            "Murad believes his family was killed in Paris"
+        ],
+        "correctAnswer": "Murad has two other sons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9617",
+        "question": "In Taken 2, what good news does Kim have in the final scene back in Los Angeles?",
+        "answers": [
+            "She has booked a solo concert",
+            "She has passed her driving test",
+            "She has found a job at the CIA",
+            "She has been accepted to medical school"
+        ],
+        "correctAnswer": "She has passed her driving test",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9618",
+        "question": "In Taken 2, which group performs Tick of the Clock on the soundtrack?",
+        "answers": [
+            "Electric Youth",
+            "Ghinzu",
+            "Chromatics",
+            "The xx"
+        ],
+        "correctAnswer": "Chromatics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Music",
+            "Source: https://www.imdb.com/title/tt1397280/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_9619",
+        "question": "In Taken 2, which act recorded A Real Hero with Electric Youth?",
+        "answers": [
+            "M83",
+            "Daft Punk",
+            "College",
+            "Air"
+        ],
+        "correctAnswer": "College",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Music",
+            "Source: https://www.imdb.com/title/tt1397280/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_9620",
+        "question": "In Taken 3, what present does Bryan bring Kim for her birthday?",
+        "answers": [
+            "A guitar",
+            "A horse",
+            "A necklace",
+            "A giant teddy bear"
+        ],
+        "correctAnswer": "A giant teddy bear",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9621",
+        "question": "In Taken 3, what relationship did Stuart have to Malankov before the events of the film?",
+        "answers": [
+            "They were business partners",
+            "They served together in the CIA",
+            "They were related by marriage",
+            "They both worked for Detective Dotzler"
+        ],
+        "correctAnswer": "They were business partners",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9622",
+        "question": "In Taken 3, who travels with Stuart when he tries to leave from the airport?",
+        "answers": [
+            "Sam",
+            "Kim",
+            "Malankov",
+            "Lenore"
+        ],
+        "correctAnswer": "Kim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9623",
+        "question": "In Taken 3, which Georgia city hosted some of the filming alongside Los Angeles?",
+        "answers": [
+            "Savannah",
+            "Augusta",
+            "Atlanta",
+            "Macon"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9624",
+        "question": "In Taken 3, which category did the film win at the 2016 People's Choice Awards?",
+        "answers": [
+            "Favourite Family Movie",
+            "Favourite Comedy Movie",
+            "Favourite Movie Drama",
+            "Favourite Thriller Movie"
+        ],
+        "correctAnswer": "Favourite Thriller Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt2446042/awards/"
+        ]
+    },
+    {
+        "id": "film_9625",
+        "question": "In Taken, what condition does Bryan insist on when Kim asks to travel without him?",
+        "answers": [
+            "She must keep in touch with him by phone",
+            "She must stay at a hotel he runs",
+            "She has to find a job for Amanda",
+            "She must take singing lessons in Paris"
+        ],
+        "correctAnswer": "She must keep in touch with him by phone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken",
+            "2008",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_(film)"
+        ]
+    },
+    {
+        "id": "film_9626",
+        "question": "In Taken 2, where is Kim when Bryan phones to warn her that the kidnappers are coming?",
+        "answers": [
+            "At the airport",
+            "At the hotel",
+            "At a train station",
+            "At the American embassy"
+        ],
+        "correctAnswer": "At the hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9627",
+        "question": "In Taken 2, where does Bryan take Kim for safety before going back for Lenore?",
+        "answers": [
+            "The airport",
+            "The police station",
+            "The American embassy",
+            "The French consulate"
+        ],
+        "correctAnswer": "The American embassy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9628",
+        "question": "In Taken 2, where do the family celebrate Kim passing her test in the final scene?",
+        "answers": [
+            "At a concert",
+            "At the police station",
+            "At Bryan's house",
+            "At a diner"
+        ],
+        "correctAnswer": "At a diner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9629",
+        "question": "In Taken 2, which film studio complex in Saint-Denis hosted some of the filming?",
+        "answers": [
+            "Cité du Cinéma",
+            "Studios de la Victorine",
+            "Studios de Bry-sur-Marne",
+            "Studios de Boulogne"
+        ],
+        "correctAnswer": "Cité du Cinéma",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Taken_2"
+        ]
+    },
+    {
+        "id": "film_9630",
+        "question": "In Taken 3, where does Bryan find Lenore's body?",
+        "answers": [
+            "In Lenore's car",
+            "In his own home",
+            "In a hotel room",
+            "In Stuart's office"
+        ],
+        "correctAnswer": "In his own home",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9631",
+        "question": "In Taken 3, why does Malankov say Stuart wanted Lenore dead?",
+        "answers": [
+            "To keep her from joining the CIA",
+            "To force her family to leave Los Angeles",
+            "To collect a life insurance payout",
+            "To gain control of Bryan's security business"
+        ],
+        "correctAnswer": "To collect a life insurance payout",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9632",
+        "question": "In Taken 3, who persuades Bryan to spare Stuart after the confrontation at the airport?",
+        "answers": [
+            "Sam",
+            "Dotzler",
+            "Malankov",
+            "Kim"
+        ],
+        "correctAnswer": "Kim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9633",
+        "question": "In Taken 3, who plays Kim's boyfriend in the third film?",
+        "answers": [
+            "Jonny Weston",
+            "Luke Grimes",
+            "Arben Bajraktaraj",
+            "Jon Gries"
+        ],
+        "correctAnswer": "Jonny Weston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
+    },
+    {
+        "id": "film_9634",
+        "question": "In Taken 2, who designed the costumes for the Istanbul-set sequel?",
+        "answers": [
+            "Paco Delgado",
+            "Olivier Bériot",
+            "Sarah Edwards",
+            "Luca Mosca"
+        ],
+        "correctAnswer": "Olivier Bériot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Production",
+            "Source: https://medias.unifrance.org/medias/88/73/84312/presse/taken-2-dossier-de-presse-francais.pdf#page=21"
+        ]
+    },
+    {
+        "id": "film_9635",
+        "question": "In Taken 2, who photographed the second film?",
+        "answers": [
+            "Michel Abramowicz",
+            "Eric Kress",
+            "Romain Lacourbas",
+            "Pierre Morel"
+        ],
+        "correctAnswer": "Romain Lacourbas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 2",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 2",
+            "2012",
+            "Action thriller",
+            "Production",
+            "Source: https://medias.unifrance.org/medias/88/73/84312/presse/taken-2-dossier-de-presse-francais.pdf#page=21"
+        ]
+    },
+    {
+        "id": "film_9636",
+        "question": "In Taken 3, which soprano performs Let Me Weep on the soundtrack?",
+        "answers": [
+            "Renée Fleming",
+            "Sarah Brightman",
+            "Natalie Dessay",
+            "Gaëlle Méchaly"
+        ],
+        "correctAnswer": "Gaëlle Méchaly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Music",
+            "Source: https://www.whatsong.org/movie/taken-3"
+        ]
+    },
+    {
+        "id": "film_9637",
+        "question": "In Taken 3, in which Georgia town did the crew shoot at Newton College & Career Academy?",
+        "answers": [
+            "Savannah",
+            "Decatur",
+            "Smyrna",
+            "Covington"
+        ],
+        "correctAnswer": "Covington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Taken 3",
+        "category": "Film",
+        "tags": [
+            "Taken franchise",
+            "Film: Taken 3",
+            "2014",
+            "Action thriller",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Taken_3"
+        ]
     }
 ];
