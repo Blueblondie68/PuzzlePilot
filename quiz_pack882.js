@@ -2117,5 +2117,2098 @@ module.exports = [
             "Production",
             "Source: https://www.bfi.org.uk/sight-and-sound/reviews/godfather-part-iii-coda-death-michael-corleone-redux-re-edit-rejig"
         ]
+    },
+    {
+        "id": "film_9722",
+        "question": "In The Godfather, what does Michael wear to Connie's wedding that sets him apart from most of his family?",
+        "answers": [
+            "His Marine uniform",
+            "A police uniform",
+            "A white tuxedo",
+            "A clerical collar"
+        ],
+        "correctAnswer": "His Marine uniform",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9723",
+        "question": "In The Godfather, whom does Michael bring to Connie's wedding?",
+        "answers": [
+            "Apollonia Vitelli",
+            "Kay Adams",
+            "Sandra Corleone",
+            "Lucy Mancini"
+        ],
+        "correctAnswer": "Kay Adams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9724",
+        "question": "In The Godfather, why is the day of Connie's wedding significant to the people waiting to speak to Vito?",
+        "answers": [
+            "It is the day he plans to hand power to Sonny",
+            "It is the last day he will receive calls from Hollywood",
+            "Sicilian tradition says a father cannot refuse a request that day",
+            "It is the only day Bonasera can travel from Sicily"
+        ],
+        "correctAnswer": "Sicilian tradition says a father cannot refuse a request that day",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9725",
+        "question": "In The Godfather, what does Vito make Bonasera agree to before he promises him help?",
+        "answers": [
+            "Give up his trade as an undertaker",
+            "Work for Sonny in the olive oil business",
+            "Send his daughter to live in Sicily",
+            "Recognise him as a friend and accept he may ask a favour in return"
+        ],
+        "correctAnswer": "Recognise him as a friend and accept he may ask a favour in return",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9726",
+        "question": "In The Godfather, what reason does Nazorine have for asking Vito to intervene on Enzo's behalf?",
+        "answers": [
+            "He wants Enzo to buy Jack Woltz's studio",
+            "He wants Enzo to join the Marines",
+            "He wants Enzo released from a prison in Sicily",
+            "He wants Enzo to stay in America and marry his daughter"
+        ],
+        "correctAnswer": "He wants Enzo to stay in America and marry his daughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9727",
+        "question": "In The Godfather, which wish of Luca Brasi's does he rehearse before greeting Vito?",
+        "answers": [
+            "That Connie's first child will be a boy",
+            "That Connie will move to Sicily",
+            "That Sonny will take over the family",
+            "That Michael will give up the Marines"
+        ],
+        "correctAnswer": "That Connie's first child will be a boy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9728",
+        "question": "In The Godfather, how did Tom Hagen first come to live with the Corleones?",
+        "answers": [
+            "Vito recruited him from law school",
+            "Sonny brought him home as a boy",
+            "Michael met him in the Marines",
+            "Connie invited him to live in the house after her wedding"
+        ],
+        "correctAnswer": "Sonny brought him home as a boy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9729",
+        "question": "In The Godfather, why does Woltz initially refuse to give Johnny the part?",
+        "answers": [
+            "Johnny has already signed to another studio",
+            "He considers Johnny too old for the role",
+            "He is furious that an actress he was grooming left him for Johnny",
+            "He suspects Johnny of stealing his racehorse"
+        ],
+        "correctAnswer": "He is furious that an actress he was grooming left him for Johnny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9730",
+        "question": "In The Godfather, what name does Woltz give his valuable racehorse?",
+        "answers": [
+            "Sirocco",
+            "Napoleon",
+            "Black Diamond",
+            "Khartoum"
+        ],
+        "correctAnswer": "Khartoum",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9731",
+        "question": "In The Godfather, what concerns does Vito raise when Sollozzo asks him to invest?",
+        "answers": [
+            "His political contacts would object to narcotics",
+            "He has promised to help the Barzini family first",
+            "He knows Sollozzo is working for the police",
+            "He must first sell his interest in Las Vegas"
+        ],
+        "correctAnswer": "His political contacts would object to narcotics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9732",
+        "question": "In The Godfather, why is Luca Brasi asked to approach the Tattaglias before he is killed?",
+        "answers": [
+            "To ask them to pay Johnny's wages",
+            "To make them think he is unhappy with the Corleones",
+            "To offer them a part of Vito's business",
+            "To tell them Michael has already left for Sicily"
+        ],
+        "correctAnswer": "To make them think he is unhappy with the Corleones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9733",
+        "question": "In The Godfather, what is delivered to the Corleones as a message that Luca Brasi is dead?",
+        "answers": [
+            "A box with his wedding ring",
+            "An envelope containing his passport",
+            "Fish wrapped with his bulletproof vest",
+            "A crate with his suit and shoes"
+        ],
+        "correctAnswer": "Fish wrapped with his bulletproof vest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9734",
+        "question": "In The Godfather, what happens to Paulie Gatto after the family concludes he betrayed Vito?",
+        "answers": [
+            "He escapes to Sicily with Michael",
+            "He confesses to Police Captain McCluskey",
+            "Vito asks him to help make peace with Barzini",
+            "Clemenza and Rocco take him out and he is killed"
+        ],
+        "correctAnswer": "Clemenza and Rocco take him out and he is killed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9735",
+        "question": "In The Godfather, which dessert does Clemenza tell Rocco to take back after Paulie's death?",
+        "answers": [
+            "Cannoli",
+            "Tiramisu",
+            "Gelato",
+            "Cassata"
+        ],
+        "correctAnswer": "Cannoli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9736",
+        "question": "In The Godfather, what kind of meal does Clemenza show Michael how to prepare for the men at the compound?",
+        "answers": [
+            "Risotto with mushrooms",
+            "Pasta with tomato sauce, sausages and meatballs",
+            "Polenta with roast chicken",
+            "Lentil soup with bread"
+        ],
+        "correctAnswer": "Pasta with tomato sauce, sausages and meatballs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9737",
+        "question": "In The Godfather, what surprises Michael when he comes to visit his father in hospital?",
+        "answers": [
+            "Vito has already left for Sicily",
+            "Sonny is sharing his father's room",
+            "The police guards have been taken away",
+            "The family doctor refuses to see him"
+        ],
+        "correctAnswer": "The police guards have been taken away",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9738",
+        "question": "In The Godfather, what business interests does Moe Greene refuse to sell to Michael?",
+        "answers": [
+            "His New York olive oil company",
+            "An estate in Sicily",
+            "A film studio in Hollywood",
+            "His interests in a Las Vegas casino and hotel"
+        ],
+        "correctAnswer": "His interests in a Las Vegas casino and hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9739",
+        "question": "In The Godfather, why does Michael object to Moe Greene's treatment of Fredo?",
+        "answers": [
+            "Moe has hit Fredo in public",
+            "Moe plans to make Fredo sell his car",
+            "Moe has given Fredo's job to Carlo",
+            "Moe has sent Fredo back to New York"
+        ],
+        "correctAnswer": "Moe has hit Fredo in public",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9740",
+        "question": "In The Godfather, where does Vito meet Bonasera again to ask for the favour he was promised?",
+        "answers": [
+            "At the Corleone vegetable garden",
+            "At Bonasera's funeral parlour",
+            "At the hotel in Las Vegas",
+            "At Connie's new house"
+        ],
+        "correctAnswer": "At Bonasera's funeral parlour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9741",
+        "question": "In The Godfather, what does Vito ask Bonasera to do after Sonny is brought to him?",
+        "answers": [
+            "Find out who attacked Sonny",
+            "Prepare a public statement about the killing",
+            "Restore Sonny's appearance so his mother can see him",
+            "Deliver a warning to Barzini's family"
+        ],
+        "correctAnswer": "Restore Sonny's appearance so his mother can see him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9742",
+        "question": "In The Godfather, what promise does Vito offer the other families at the peace meeting?",
+        "answers": [
+            "He will allow Sollozzo to run the Corleone family",
+            "He will send Michael to meet Barzini",
+            "He will give Tattaglia his Las Vegas interests",
+            "He will not seek revenge for Sonny's death"
+        ],
+        "correctAnswer": "He will not seek revenge for Sonny's death",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9743",
+        "question": "In The Godfather, why does Michael tell Tom he is replacing him as consigliere?",
+        "answers": [
+            "He believes Tom is unsuited to being his wartime adviser",
+            "He thinks Tom has joined the Tattaglias",
+            "Tom is taking the role of police captain",
+            "Tom wants to emigrate to Sicily"
+        ],
+        "correctAnswer": "He believes Tom is unsuited to being his wartime adviser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9744",
+        "question": "In The Godfather, which actor plays Sonny Corleone?",
+        "answers": [
+            "James Caan",
+            "Al Pacino",
+            "John Cazale",
+            "Richard S. Castellano"
+        ],
+        "correctAnswer": "James Caan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9745",
+        "question": "In The Godfather, who plays Fredo Corleone?",
+        "answers": [
+            "James Caan",
+            "John Cazale",
+            "Al Pacino",
+            "Robert Duvall"
+        ],
+        "correctAnswer": "John Cazale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9746",
+        "question": "In The Godfather, who plays Kay Adams?",
+        "answers": [
+            "Talia Shire",
+            "Simonetta Stefanelli",
+            "Diane Keaton",
+            "Morgana King"
+        ],
+        "correctAnswer": "Diane Keaton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9747",
+        "question": "In The Godfather, who plays Peter Clemenza in the first film?",
+        "answers": [
+            "Abe Vigoda",
+            "Al Lettieri",
+            "John Martino",
+            "Richard S. Castellano"
+        ],
+        "correctAnswer": "Richard S. Castellano",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9748",
+        "question": "In The Godfather, who plays Carlo Rizzi?",
+        "answers": [
+            "Gianni Russo",
+            "Richard Bright",
+            "Al Martino",
+            "Alex Rocco"
+        ],
+        "correctAnswer": "Gianni Russo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9749",
+        "question": "In The Godfather, who plays Emilio Barzini?",
+        "answers": [
+            "Alex Rocco",
+            "Richard Conte",
+            "Victor Rendina",
+            "Sterling Hayden"
+        ],
+        "correctAnswer": "Richard Conte",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9750",
+        "question": "In The Godfather, who plays Captain McCluskey?",
+        "answers": [
+            "Richard Conte",
+            "Al Lettieri",
+            "Sterling Hayden",
+            "John Marley"
+        ],
+        "correctAnswer": "Sterling Hayden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9751",
+        "question": "In The Godfather, who plays Amerigo Bonasera?",
+        "answers": [
+            "Vito Scotti",
+            "Richard Bright",
+            "Richard Conte",
+            "Salvatore Corsitto"
+        ],
+        "correctAnswer": "Salvatore Corsitto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9752",
+        "question": "In The Godfather, who plays singer Johnny Fontane?",
+        "answers": [
+            "Al Martino",
+            "Vic Damone",
+            "Morgana King",
+            "Gianni Russo"
+        ],
+        "correctAnswer": "Al Martino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9753",
+        "question": "In The Godfather, who plays Apollonia Vitelli?",
+        "answers": [
+            "Diane Keaton",
+            "Simonetta Stefanelli",
+            "Talia Shire",
+            "Jeannie Linero"
+        ],
+        "correctAnswer": "Simonetta Stefanelli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9754",
+        "question": "In The Godfather, who plays Las Vegas casino owner Moe Greene?",
+        "answers": [
+            "Gianni Russo",
+            "John Cazale",
+            "Alex Rocco",
+            "Richard Conte"
+        ],
+        "correctAnswer": "Alex Rocco",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9755",
+        "question": "In The Godfather, who designed the costumes for the first film?",
+        "answers": [
+            "Theadora Van Runkle",
+            "Milena Canonero",
+            "Piero Tosi",
+            "Anna Hill Johnstone"
+        ],
+        "correctAnswer": "Anna Hill Johnstone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9756",
+        "question": "In The Godfather, which New York City borough supplied the Corleone family house used for the wedding?",
+        "answers": [
+            "Staten Island",
+            "Manhattan",
+            "Queens",
+            "The Bronx"
+        ],
+        "correctAnswer": "Staten Island",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0068646/locations/"
+        ]
+    },
+    {
+        "id": "film_9757",
+        "question": "In The Godfather, which Sicilian village contains Bar Vitelli, where Michael first speaks to Apollonia's father?",
+        "answers": [
+            "Cefalù",
+            "Savoca",
+            "Noto",
+            "Erice"
+        ],
+        "correctAnswer": "Savoca",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0068646/locations/"
+        ]
+    },
+    {
+        "id": "film_9758",
+        "question": "In The Godfather, who designed the film's sets as production designer?",
+        "answers": [
+            "Gordon Willis",
+            "Peter Zinner",
+            "Dean Tavoularis",
+            "Albert S. Ruddy"
+        ],
+        "correctAnswer": "Dean Tavoularis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9759",
+        "question": "In The Godfather, what title is often used for the vocal adaptation of Nino Rota's Love Theme from The Godfather?",
+        "answers": [
+            "Promise Me You'll Remember",
+            "Come Live Your Life with Me",
+            "Every Time I Look at You",
+            "Speak Softly, Love"
+        ],
+        "correctAnswer": "Speak Softly, Love",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Music",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9760",
+        "question": "In The Godfather, which three actors shared the film's supporting actor Oscar nominations?",
+        "answers": [
+            "James Caan, Robert Duvall and Al Pacino",
+            "James Caan, John Cazale and Robert Duvall",
+            "Al Pacino, Marlon Brando and John Cazale",
+            "Robert Duvall, John Marley and Abe Vigoda"
+        ],
+        "correctAnswer": "James Caan, Robert Duvall and Al Pacino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1973"
+        ]
+    },
+    {
+        "id": "film_9761",
+        "question": "In The Godfather, which overall film category did the Golden Globes award to the first film?",
+        "answers": [
+            "Best Motion Picture – Musical or Comedy",
+            "Best Motion Picture – Drama",
+            "Best Foreign Language Film",
+            "Best Animated Feature"
+        ],
+        "correctAnswer": "Best Motion Picture – Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Awards",
+            "Source: https://goldenglobes.com/film/godfather-the/"
+        ]
+    },
+    {
+        "id": "film_9762",
+        "question": "In The Godfather Part II, what was Vito's original surname before the Ellis Island official records a new one?",
+        "answers": [
+            "Abbandando",
+            "Andolini",
+            "Ciccio",
+            "Coppola"
+        ],
+        "correctAnswer": "Andolini",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9763",
+        "question": "In The Godfather Part II, what does Vito's mother do to give him a chance to get away from Don Ciccio?",
+        "answers": [
+            "She pays him to let Vito go",
+            "She asks Fanucci to take Vito to New York",
+            "She holds the Don at knifepoint while Vito flees",
+            "She sends Vito away with a police escort"
+        ],
+        "correctAnswer": "She holds the Don at knifepoint while Vito flees",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9764",
+        "question": "In The Godfather Part II, why is Vito removed from his grocery job in New York?",
+        "answers": [
+            "He is arrested as Clemenza's accomplice",
+            "He has been offered work in Sicily",
+            "He tells Genco he plans to move out of town",
+            "The grocer gives the job to Fanucci's nephew"
+        ],
+        "correctAnswer": "The grocer gives the job to Fanucci's nephew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9765",
+        "question": "In The Godfather Part II, how does Signor Roberto respond after learning who Vito is?",
+        "answers": [
+            "He lets the widow stay and reduces her rent",
+            "He reports the widow to the police",
+            "He offers Vito a new place to live",
+            "He grants the widow time if she gives up her dog"
+        ],
+        "correctAnswer": "He lets the widow stay and reduces her rent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9766",
+        "question": "In The Godfather Part II, why does the adult Vito visit Don Ciccio after returning to Sicily?",
+        "answers": [
+            "To invite him to New York",
+            "To exact revenge for the deaths of his family",
+            "To ask for Apollonia's hand",
+            "To get help buying out the New York grocery"
+        ],
+        "correctAnswer": "To exact revenge for the deaths of his family",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9767",
+        "question": "In The Godfather Part II, what does Connie ask Michael to agree to during Anthony's Communion celebration?",
+        "answers": [
+            "Her return to Sicily",
+            "Her taking over Fredo's business",
+            "Her marriage to Merle",
+            "Her keeping the family estate"
+        ],
+        "correctAnswer": "Her marriage to Merle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9768",
+        "question": "In The Godfather Part II, who does Michael entrust with running the family while he is away after the attack at Lake Tahoe?",
+        "answers": [
+            "Fredo Corleone",
+            "Frank Pentangeli",
+            "Rocco Lampone",
+            "Tom Hagen"
+        ],
+        "correctAnswer": "Tom Hagen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9769",
+        "question": "In The Godfather Part II, what happens to the attempted assassins from the Tahoe attack before Michael can question them?",
+        "answers": [
+            "They are found dead",
+            "They escape to Florida",
+            "They give evidence at the Senate hearing",
+            "They hand themselves in to Senator Geary"
+        ],
+        "correctAnswer": "They are found dead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9770",
+        "question": "In The Godfather Part II, what does Senator Geary wake up to find beside him at a Corleone brothel?",
+        "answers": [
+            "Fredo's passport",
+            "A dead woman",
+            "A letter from Kay",
+            "A recording of his conversation with Michael"
+        ],
+        "correctAnswer": "A dead woman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9771",
+        "question": "In The Godfather Part II, where is Hyman Roth living when Michael visits him to discuss the proposed Cuba deals?",
+        "answers": [
+            "New York City",
+            "Las Vegas",
+            "Miami",
+            "Atlantic City"
+        ],
+        "correctAnswer": "Miami",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9772",
+        "question": "In The Godfather Part II, what political development changes the atmosphere of the New Year's Eve celebration in Havana?",
+        "answers": [
+            "Cuba joins the United States",
+            "The legislature approves Geary's licence",
+            "Cuba's president invites Roth to run for office",
+            "Batista leaves office and the revolutionaries are taking power"
+        ],
+        "correctAnswer": "Batista leaves office and the revolutionaries are taking power",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9773",
+        "question": "In The Godfather Part II, what does Michael tell Fredo with a kiss at the New Year's Eve party?",
+        "answers": [
+            "He knows Fredo betrayed him",
+            "He will put Fredo in charge of the family",
+            "Fredo must return to the Senate hearing",
+            "He knows Fredo is having an affair with Kay"
+        ],
+        "correctAnswer": "He knows Fredo betrayed him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9774",
+        "question": "In The Godfather Part II, what reason does Fredo give for resenting Michael's leadership?",
+        "answers": [
+            "He felt Michael had sent Vito to Sicily",
+            "He was passed over despite being older",
+            "He wanted to sell his share to Senator Geary",
+            "He believed Michael favoured Carlo"
+        ],
+        "correctAnswer": "He was passed over despite being older",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9775",
+        "question": "In The Godfather Part II, what event does Michael require Neri to wait for before taking action against Fredo?",
+        "answers": [
+            "Anthony's birthday",
+            "Roth's arrival at the airport",
+            "Their mother's death",
+            "The end of the Senate hearings"
+        ],
+        "correctAnswer": "Their mother's death",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9776",
+        "question": "In The Godfather Part II, who arranges for Kay to see her children secretly after she and Michael separate?",
+        "answers": [
+            "Fredo",
+            "Tom",
+            "Senator Geary",
+            "Connie"
+        ],
+        "correctAnswer": "Connie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9777",
+        "question": "In The Godfather Part II, what happened on the day Michael announced his enlistment at Vito's birthday dinner?",
+        "answers": [
+            "Pearl Harbor was attacked",
+            "The war in Europe ended",
+            "The Korean War began",
+            "Roosevelt was elected for the first time"
+        ],
+        "correctAnswer": "Pearl Harbor was attacked",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9778",
+        "question": "In The Godfather Part II, who plays Frank Pentangeli?",
+        "answers": [
+            "Lee Strasberg",
+            "Michael V. Gazzo",
+            "Gastone Moschin",
+            "G. D. Spradlin"
+        ],
+        "correctAnswer": "Michael V. Gazzo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9779",
+        "question": "In The Godfather Part II, who plays young Clemenza in the New York flashbacks?",
+        "answers": [
+            "Richard S. Castellano",
+            "John Aprea",
+            "Bruno Kirby",
+            "Frank Sivero"
+        ],
+        "correctAnswer": "Bruno Kirby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9780",
+        "question": "In The Godfather Part II, who plays young Tessio in the flashbacks?",
+        "answers": [
+            "Abe Vigoda",
+            "Bruno Kirby",
+            "John Aprea",
+            "Frank Sivero"
+        ],
+        "correctAnswer": "John Aprea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9781",
+        "question": "In The Godfather Part II, who plays the landlord Signor Roberto?",
+        "answers": [
+            "Gastone Moschin",
+            "Mario Cotone",
+            "Giuseppe Sillato",
+            "Leopoldo Trieste"
+        ],
+        "correctAnswer": "Leopoldo Trieste",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9782",
+        "question": "In The Godfather Part II, who plays Don Ciccio?",
+        "answers": [
+            "Giuseppe Sillato",
+            "Leopoldo Trieste",
+            "Gastone Moschin",
+            "Richard Conte"
+        ],
+        "correctAnswer": "Giuseppe Sillato",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9783",
+        "question": "In The Godfather Part II, which Caribbean city stood in for Havana in the second film?",
+        "answers": [
+            "San Juan",
+            "Santo Domingo",
+            "Kingston",
+            "Nassau"
+        ],
+        "correctAnswer": "Santo Domingo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0071562/locations/"
+        ]
+    },
+    {
+        "id": "film_9784",
+        "question": "In The Godfather Part II, which working title for the second film appears in the AFI production notes?",
+        "answers": [
+            "The Betrayal",
+            "The Corleone Saga",
+            "Don Michael",
+            "Michael's Revenge"
+        ],
+        "correctAnswer": "Don Michael",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Production",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54026"
+        ]
+    },
+    {
+        "id": "film_9785",
+        "question": "In The Godfather Part II, which film did Al Pacino win the 1976 BAFTA for alongside The Godfather Part II?",
+        "answers": [
+            "Serpico",
+            "Scarface",
+            "And Justice for All",
+            "Dog Day Afternoon"
+        ],
+        "correctAnswer": "Dog Day Afternoon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1976"
+        ]
+    },
+    {
+        "id": "film_9786",
+        "question": "In The Godfather Part II, which Oscar did Francis Ford Coppola receive specifically as the director of the second film?",
+        "answers": [
+            "Directing",
+            "Film Editing",
+            "Cinematography",
+            "Art Direction"
+        ],
+        "correctAnswer": "Directing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1975"
+        ]
+    },
+    {
+        "id": "film_9787",
+        "question": "In The Godfather Part II, which design award did Dean Tavoularis, Angelo Graham and George R. Nelson share at the Oscars?",
+        "answers": [
+            "Costume Design",
+            "Art Direction",
+            "Cinematography",
+            "Visual Effects"
+        ],
+        "correctAnswer": "Art Direction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1975"
+        ]
+    },
+    {
+        "id": "film_9788",
+        "question": "In The Godfather Part III, why does Michael offer the Vatican Bank money at the start of negotiations?",
+        "answers": [
+            "To buy the opera house outright",
+            "To finance a political campaign for Vincent",
+            "To help cover the bank's financial deficit as part of the deal",
+            "To persuade Kay to return to Sicily"
+        ],
+        "correctAnswer": "To help cover the bank's financial deficit as part of the deal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9789",
+        "question": "In The Godfather Part III, what reason does Anthony give for rejecting Michael's plans for his career?",
+        "answers": [
+            "He wants to become Vincent's consigliere",
+            "He plans to leave for New York with Mary",
+            "He wants the Vatican to finance his legal career",
+            "He wants a career outside his father's business and influence"
+        ],
+        "correctAnswer": "He wants a career outside his father's business and influence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9790",
+        "question": "In The Godfather Part III, whose support does Michael seek to help deal with the Vatican resistance to the purchase?",
+        "answers": [
+            "Cardinal Lamberto's",
+            "Don Altobello's",
+            "Joey Zasa's",
+            "Grace Hamilton's"
+        ],
+        "correctAnswer": "Cardinal Lamberto's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9791",
+        "question": "In The Godfather Part III, where in the United States are the Mafia leaders meeting when they come under attack?",
+        "answers": [
+            "Las Vegas",
+            "Atlantic City",
+            "Miami",
+            "Buffalo"
+        ],
+        "correctAnswer": "Atlantic City",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9792",
+        "question": "In The Godfather Part III, why does Michael object when Vincent and Connie arrange to have Joey Zasa killed?",
+        "answers": [
+            "He needs Zasa to perform at the opera",
+            "Zasa has just agreed to leave the United States",
+            "They acted without his authorisation",
+            "Zasa has promised to protect Mary"
+        ],
+        "correctAnswer": "They acted without his authorisation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9793",
+        "question": "In The Godfather Part III, where does Michael have a serious health crisis soon after the attack on the meeting?",
+        "answers": [
+            "At Anthony's opera premiere",
+            "At the Vatican Bank",
+            "At Kay's house in Sicily",
+            "In his New York home"
+        ],
+        "correctAnswer": "In his New York home",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9794",
+        "question": "In The Godfather Part III, which name does Cardinal Lamberto take after being elected Pope?",
+        "answers": [
+            "John Paul I",
+            "Paul VI",
+            "John XXIII",
+            "Pius XII"
+        ],
+        "correctAnswer": "John Paul I",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9795",
+        "question": "In The Godfather Part III, which former ally of Vito is killed after encountering the assassin Mosca in Sicily?",
+        "answers": [
+            "Don Altobello",
+            "Don Tommasino",
+            "Joey Zasa",
+            "Calò"
+        ],
+        "correctAnswer": "Don Tommasino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9796",
+        "question": "In The Godfather Part III, who approaches Lucchesi with a message from Michael in the finale?",
+        "answers": [
+            "Vincent",
+            "Anthony",
+            "Calò",
+            "Al Neri"
+        ],
+        "correctAnswer": "Calò",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9797",
+        "question": "In The Godfather Part III, who shoots Archbishop Gilday in the Vatican during the opera sequence?",
+        "answers": [
+            "Vincent",
+            "Anthony",
+            "Mosca",
+            "Al Neri"
+        ],
+        "correctAnswer": "Al Neri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9798",
+        "question": "In The Godfather Part III, what happens to the elderly Michael in the final shot of the original theatrical version?",
+        "answers": [
+            "He walks into the opera house",
+            "He forgives Vincent at a family meal",
+            "He visits Mary's grave with Kay",
+            "He falls from his chair"
+        ],
+        "correctAnswer": "He falls from his chair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9799",
+        "question": "In The Godfather Part III, who plays Anthony Corleone as an adult?",
+        "answers": [
+            "Franc D'Ambrosio",
+            "Andy García",
+            "Joe Mantegna",
+            "Raf Vallone"
+        ],
+        "correctAnswer": "Franc D'Ambrosio",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9800",
+        "question": "In The Godfather Part III, who plays Archbishop Gilday?",
+        "answers": [
+            "Raf Vallone",
+            "Donal Donnelly",
+            "Eli Wallach",
+            "Helmut Berger"
+        ],
+        "correctAnswer": "Donal Donnelly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9801",
+        "question": "In The Godfather Part III, who plays Swiss banker Frederick Keinszig?",
+        "answers": [
+            "Donal Donnelly",
+            "Raf Vallone",
+            "Helmut Berger",
+            "Enzo Robutti"
+        ],
+        "correctAnswer": "Helmut Berger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9802",
+        "question": "In The Godfather Part III, who plays the assassin Mosca?",
+        "answers": [
+            "Helmut Berger",
+            "Enzo Robutti",
+            "Richard Bright",
+            "Mario Donatone"
+        ],
+        "correctAnswer": "Mario Donatone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9803",
+        "question": "In The Godfather Part III, who plays Don Tommasino in the third film?",
+        "answers": [
+            "Vittorio Duse",
+            "Corrado Gaipa",
+            "Mario Donatone",
+            "Franco Citti"
+        ],
+        "correctAnswer": "Vittorio Duse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9804",
+        "question": "In The Godfather Part III, who sings Promise Me You'll Remember on the soundtrack?",
+        "answers": [
+            "Al Martino",
+            "Harry Connick Jr.",
+            "Frank Sinatra",
+            "Tony Bennett"
+        ],
+        "correctAnswer": "Harry Connick Jr.",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Music",
+            "Source: https://catalog.afi.com/Film/58524-THE-GODFATHERPARTIII"
+        ]
+    },
+    {
+        "id": "film_9805",
+        "question": "In The Godfather Part III, which organisation nominated Francis Ford Coppola for Best Director as one of its seven nominations for the film?",
+        "answers": [
+            "The Screen Actors Guild",
+            "The Recording Academy",
+            "The Golden Globes",
+            "The Costume Designers Guild"
+        ],
+        "correctAnswer": "The Golden Globes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part III",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part III",
+            "1990",
+            "Crime drama",
+            "Awards",
+            "Source: https://goldenglobes.com/film/godfather-part-iii-the/"
+        ]
+    },
+    {
+        "id": "film_9806",
+        "question": "In Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone, what anniversary of the third film did Paramount mark with the restored recut?",
+        "answers": [
+            "Its 20th anniversary",
+            "Its 40th anniversary",
+            "Its 50th anniversary",
+            "Its 30th anniversary"
+        ],
+        "correctAnswer": "Its 30th anniversary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone",
+            "2020",
+            "Crime drama",
+            "Production",
+            "Source: https://www.paramount.com/movies/the-godfather-coda-the-death-of-michael-corleone"
+        ]
+    },
+    {
+        "id": "film_9807",
+        "question": "In Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone, which Italian expression does the closing title explain in the recut?",
+        "answers": [
+            "Cent'anni",
+            "Buona notte",
+            "In bocca al lupo",
+            "Arrivederci"
+        ],
+        "correctAnswer": "Cent'anni",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: Mario Puzo’s The Godfather, Coda: The Death of Michael Corleone",
+            "2020",
+            "Crime drama",
+            "Storyline",
+            "Source: https://www.the-independent.com/arts-entertainment/francis-coppola-godfather-part-three-coda-b1767375.html"
+        ]
+    },
+    {
+        "id": "film_9808",
+        "question": "In The Godfather: A Novel for Television, which films were re-edited together for the 1977 television version?",
+        "answers": [
+            "The Godfather Part II and The Godfather Part III",
+            "The Godfather and The Godfather Part II",
+            "The Godfather and The Godfather Part III",
+            "All three theatrical films"
+        ],
+        "correctAnswer": "The Godfather and The Godfather Part II",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather: A Novel for Television",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather: A Novel for Television",
+            "1977",
+            "Crime drama",
+            "Production",
+            "Source: https://www.biography.com/movies-tv/the-godfather-movies-trilogy-facts"
+        ]
+    },
+    {
+        "id": "film_9809",
+        "question": "In The Godfather: A Novel for Television, what structural change did the television version make to the first two films?",
+        "answers": [
+            "It presented the story backwards",
+            "It removed all scenes set before the 1950s",
+            "It put their events in chronological order",
+            "It alternated acts from the two theatrical cuts without changing their order"
+        ],
+        "correctAnswer": "It put their events in chronological order",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather: A Novel for Television",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather: A Novel for Television",
+            "1977",
+            "Crime drama",
+            "Production",
+            "Source: https://www.biography.com/movies-tv/the-godfather-movies-trilogy-facts"
+        ]
+    },
+    {
+        "id": "film_9810",
+        "question": "In The Godfather: A Novel for Television, with whose early life does the 1977 television version begin?",
+        "answers": [
+            "Michael Corleone's",
+            "Fredo Corleone's",
+            "Tom Hagen's",
+            "Vito Corleone's"
+        ],
+        "correctAnswer": "Vito Corleone's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather: A Novel for Television",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather: A Novel for Television",
+            "1977",
+            "Crime drama",
+            "Production",
+            "Source: https://www.biography.com/movies-tv/the-godfather-movies-trilogy-facts"
+        ]
+    },
+    {
+        "id": "film_9811",
+        "question": "In The Godfather, who plays Michael Corleone in the original film?",
+        "answers": [
+            "Al Pacino",
+            "James Caan",
+            "Robert Duvall",
+            "John Cazale"
+        ],
+        "correctAnswer": "Al Pacino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Crime drama",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/MovieDetails/54023"
+        ]
+    },
+    {
+        "id": "film_9812",
+        "question": "In The Godfather Part II, which property at Lake Tahoe supplied the exterior of the Corleone compound?",
+        "answers": [
+            "Vikingsholm",
+            "The Kaiser Estate",
+            "The Tallac Historic Site",
+            "The Ehrman Mansion"
+        ],
+        "correctAnswer": "The Kaiser Estate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Crime drama",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0071562/locations/"
+        ]
     }
 ];
