@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 406 written questions; additional tracks, charts, 2026 festive release and correction. Full-bank semantic/ID checks and remaining individual verification pending.",
+  "status": "STAGING — 430 written questions; added verified official touring chronology, awards and charts. Full-bank semantic/ID checks and remaining individual verification pending.",
   "originalPacks": [
     1,
     4,
@@ -8543,11 +8543,515 @@
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/songs.htm"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which Cornish city did Queen give their first performance under that name, according to their official live archive?",
+      "answers": [
+        "Plymouth",
+        "Exeter",
+        "Truro",
+        "Bath"
+      ],
+      "correctAnswer": "Truro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1970"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which county did Queen tour extensively in July and August 1971?",
+      "answers": [
+        "Kent",
+        "Norfolk",
+        "Yorkshire",
+        "Cornwall"
+      ],
+      "correctAnswer": "Cornwall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1971"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "How was John Deacon's name printed in the sleeve credits of Queen's first album?",
+      "answers": [
+        "Deacon John",
+        "Johnny Deacon",
+        "John Richard",
+        "J. D. Queen"
+      ],
+      "correctAnswer": "Deacon John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Career",
+        "Source: https://www.queenonline.com/john_deacon"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two countries hosted Queen's first concerts outside the UK?",
+      "answers": [
+        "France and Belgium",
+        "Germany and Luxembourg",
+        "Japan and Australia",
+        "Ireland and Italy"
+      ],
+      "correctAnswer": "Germany and Luxembourg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1973"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen first tour Japan?",
+      "answers": [
+        "1973",
+        "1977",
+        "1975",
+        "1981"
+      ],
+      "correctAnswer": "1975",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Liverpool venue hosted the opening shows of Queen's late-1975 UK tour?",
+      "answers": [
+        "Cavern Club",
+        "Royal Court Theatre",
+        "Philharmonic Hall",
+        "Liverpool Empire"
+      ],
+      "correctAnswer": "Liverpool Empire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which distinctive lighting rig was unveiled for Queen's June 1977 Earls Court concerts?",
+      "answers": [
+        "Crown",
+        "Pizza Oven",
+        "Spaceship",
+        "Magic Circle"
+      ],
+      "correctAnswer": "Crown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1977"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which London theatre did Queen film the audience scenes for their We Are the Champions promotional video?",
+      "answers": [
+        "Dominion Theatre",
+        "New London Theatre",
+        "Palace Theatre",
+        "London Palladium"
+      ],
+      "correctAnswer": "New London Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1977"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "What nickname was given to Queen's large lighting rig introduced on their 1978 US tour?",
+      "answers": [
+        "Flying Saucer",
+        "Magic Box",
+        "Pizza Oven",
+        "Golden Crown"
+      ],
+      "correctAnswer": "Pizza Oven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1978"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who took the photograph used on Queen's Live Killers front cover?",
+      "answers": [
+        "Mick Rock",
+        "Neal Preston",
+        "Richard Gray",
+        "Koh Hasebe"
+      ],
+      "correctAnswer": "Koh Hasebe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Artwork",
+        "Source: https://www.queenonline.com/news/live-killers-45-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen first tour South America?",
+      "answers": [
+        "1981",
+        "1975",
+        "1979",
+        "1985"
+      ],
+      "correctAnswer": "1981",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which two countries featured on the first leg of Queen's 1981 South American tour?",
+      "answers": [
+        "Chile and Peru",
+        "Argentina and Brazil",
+        "Colombia and Ecuador",
+        "Venezuela and Uruguay"
+      ],
+      "correctAnswer": "Argentina and Brazil",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which Tokyo arena did Queen play five consecutive shows in February 1981?",
+      "answers": [
+        "Tokyo Dome",
+        "Ariake Arena",
+        "Budokan",
+        "Yoyogi National Gymnasium"
+      ],
+      "correctAnswer": "Budokan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Tours",
+        "Source: https://www.queenonline.com/live/1981"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which London college received a PRS for Music Heritage Award plaque commemorating an early Queen concert in 2013?",
+      "answers": [
+        "King's College London",
+        "University College London",
+        "Goldsmiths",
+        "Imperial College London"
+      ],
+      "correctAnswer": "Imperial College London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/queen-to-be-honoured-with-prs-for-music-heritage-award"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year was Queen awarded Sweden's Polar Music Prize?",
+      "answers": [
+        "2025",
+        "2018",
+        "2020",
+        "2023"
+      ],
+      "correctAnswer": "2025",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.polarmusicprize.org/laureates/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which jazz pianist shared the 2025 Polar Music Prize honours with Queen and Barbara Hannigan?",
+      "answers": [
+        "Chick Corea",
+        "Herbie Hancock",
+        "Keith Jarrett",
+        "Brad Mehldau"
+      ],
+      "correctAnswer": "Herbie Hancock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.polarmusicprize.org/press/releases/pressrelease-english-announcement-of-the-2025-polar-music-prize-laureate/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which city did Brian May and Roger Taylor accept Queen's 2025 Polar Music Prize?",
+      "answers": [
+        "Oslo",
+        "Copenhagen",
+        "Stockholm",
+        "Helsinki"
+      ],
+      "correctAnswer": "Stockholm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.polarmusicprize.org/laureates/queen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song earned Queen a joint Best British Single award at the inaugural BRIT Awards in 1977?",
+      "answers": [
+        "Somebody to Love",
+        "Killer Queen",
+        "You're My Best Friend",
+        "Bohemian Rhapsody"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which streaming milestone award was presented to Queen by the BPI in 2023?",
+      "answers": [
+        "BRIT Billion Award",
+        "Global Icon Award",
+        "Diamond Jubilee Award",
+        "Platinum Jubilee Award"
+      ],
+      "correctAnswer": "BRIT Billion Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Awards",
+        "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen recording became the first single to top the UK chart on two distinct occasions spanning four different calendar years?",
+      "answers": [
+        "Under Pressure",
+        "Bohemian Rhapsody",
+        "Innuendo",
+        "Radio Ga Ga"
+      ],
+      "correctAnswer": "Bohemian Rhapsody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/who-we-are/nineties/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Bryan Adams single outsold Queen's Bohemian Rhapsody reissue to become the UK's best-selling single of 1991?",
+      "answers": [
+        "Heaven",
+        "Run to You",
+        "(Everything I Do) I Do It for You",
+        "Please Forgive Me"
+      ],
+      "correctAnswer": "(Everything I Do) I Do It for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen compilation was at number one in the UK albums chart when the 1991 reissue of Bohemian Rhapsody topped the singles chart in Christmas week?",
+      "answers": [
+        "Greatest Hits",
+        "The Platinum Collection",
+        "Innuendo",
+        "Greatest Hits II"
+      ],
+      "correctAnswer": "Greatest Hits II",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/every-artist-who-has-scored-the-official-uk-chart-double__26932/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen studio album was their first to achieve Gold certification in the United States?",
+      "answers": [
+        "A Day at the Races",
+        "A Night at the Opera",
+        "Sheer Heart Attack",
+        "News of the World"
+      ],
+      "correctAnswer": "A Day at the Races",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Albums",
+        "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Whose garden was used to film Queen's original videos for We Will Rock You and Spread Your Wings?",
+      "answers": [
+        "Brian May's",
+        "Roger Taylor's",
+        "John Deacon's",
+        "Freddie Mercury's"
+      ],
+      "correctAnswer": "Roger Taylor's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Music videos",
+        "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
     "exactOriginalIndexQuestions": 14100,
     "exactMatchesRemoved": 0,
-    "remaining": "Complete outstanding track credits, touring history, awards and near misses; validate each question, full bank, pictures and permitted lyrics."
+    "remaining": "Complete outstanding track credits, awards and near misses; individual source validation, full bank, pictures and permitted lyrics. Solo artists are separate audits."
   }
 }
