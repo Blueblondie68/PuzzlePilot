@@ -786,14 +786,14 @@ module.exports = [
     },
     {
         "id": "film_6381",
-        "question": "In National Treasure: Book of Secrets, which pair share the cinematography credit?",
+        "question": "In National Treasure: Book of Secrets, who was the production designer?",
         "answers": [
-            "John Schwartzman and Amir Mokri",
-            "Caleb Deschanel and Robert Elswit",
-            "Janusz Kamiński and Roger Deakins",
-            "Dean Semler and Dariusz Wolski"
+            "John Myhre",
+            "Dominic Watkins",
+            "Rick Carter",
+            "Dennis Gassner"
         ],
-        "correctAnswer": "John Schwartzman and Amir Mokri",
+        "correctAnswer": "Dominic Watkins",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "National Treasure: Book of Secrets",
