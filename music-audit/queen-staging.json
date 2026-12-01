@@ -12072,7 +12072,7 @@
         "Queen",
         "Artist: Queen",
         "Awards",
-        "Source: https://www.queenonline.com/news/bohemian-rhapsody-wins-favourite-soundtrack-at-amas"
+        "Source: https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/"
       ],
       "dailyEligible": true
     },
@@ -12081,10 +12081,10 @@
       "topic": "Queen",
       "question": "Which film soundtrack beat Queen's Bohemian Rhapsody to the Top Soundtrack award at the 2019 Billboard Music Awards?",
       "answers": [
+        "Spider-Man: Into the Spider-Verse",
         "The Greatest Showman",
         "A Star Is Born",
-        "Black Panther",
-        "Mary Poppins Returns"
+        "13 Reasons Why: Season 2"
       ],
       "correctAnswer": "The Greatest Showman",
       "difficulty": "Medium",
@@ -12358,6 +12358,72 @@
       ],
       "retained": "On what date was the expanded Queen II Collector's Edition released in 2026?",
       "remaining": "Further semantic review against bank and other internal formulations"
+    },
+    "targetedSourceReview": {
+      "verified": [
+        {
+          "question": "Which film studio's musical fanfare did Queen re-record for the Bohemian Rhapsody soundtrack?",
+          "answer": "20th Century Fox",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "At which recording studio did Smile reunite to re-record Doing All Right for the Bohemian Rhapsody soundtrack?",
+          "answer": "Abbey Road Studios",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "Which Queen song on the Bohemian Rhapsody soundtrack combines a studio recording and a live performance?",
+          "answer": "We Will Rock You",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "Which Queen song was given newly recorded Brian May guitar parts for the 2018 Bohemian Rhapsody soundtrack?",
+          "answer": "Don't Stop Me Now",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "In which city was the 1979 live recording of Fat Bottomed Girls used on Queen's Bohemian Rhapsody soundtrack made?",
+          "answer": "Paris",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "At which festival was the live version of Love of My Life on Queen's Bohemian Rhapsody soundtrack recorded?",
+          "answer": "Rock in Rio",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "Which two Queen members produced the 2018 Bohemian Rhapsody soundtrack album?",
+          "answer": "Brian May and Roger Taylor",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "Which Queen song closes the 2018 Bohemian Rhapsody soundtrack album?",
+          "answer": "The Show Must Go On",
+          "source": "https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
+        },
+        {
+          "question": "Which 2019 American Music Award did Queen's Bohemian Rhapsody soundtrack win?",
+          "answer": "Favourite Soundtrack",
+          "source": "https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/"
+        },
+        {
+          "question": "Which film soundtrack beat Queen's Bohemian Rhapsody to the Top Soundtrack award at the 2019 Billboard Music Awards?",
+          "answer": "The Greatest Showman",
+          "source": "https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/"
+        },
+        {
+          "question": "What was the UK Albums Chart peak of Queen's 2018 Bohemian Rhapsody film soundtrack?",
+          "answer": "3",
+          "source": "https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
+        },
+        {
+          "question": "On what date was the expanded Queen II Collector's Edition released in 2026?",
+          "answer": "27 March",
+          "source": "https://store.queenonline.com/products/queen-ii-collectors-boxset"
+        }
+      ],
+      "notes": "2019 Billboard Top Soundtrack distractors replaced with actual fellow nominees; American Music Award source switched to awarding body's own result. No question wording changed.",
+      "remaining": "Other individual source checks, semantic review, ID allocation, pictures."
     }
   }
 }
