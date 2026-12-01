@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 590 questions; 7 new composition questions checked against original index and internal staging; wider comparisons outstanding. IDs and pictures outstanding.",
+  "status": "STAGING — 603 questions; latest additions verified from Queen official sources and checked for exact wording against original index and staging internally. Wider-bank checks for catalogue additions, detailed verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12413,6 +12413,283 @@
         "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which soul singer inspired Freddie Mercury's composition of Somebody to Love?",
+      "answers": [
+        "Diana Ross",
+        "Tina Turner",
+        "Aretha Franklin",
+        "Gladys Knight"
+      ],
+      "correctAnswer": "Aretha Franklin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Songwriting",
+        "Source: https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which three Queen members created the layered gospel-style choir on the original Somebody to Love recording?",
+      "answers": [
+        "Freddie Mercury, Brian May and John Deacon",
+        "Freddie Mercury, Roger Taylor and John Deacon",
+        "Brian May, Roger Taylor and John Deacon",
+        "Freddie Mercury, Brian May and Roger Taylor"
+      ],
+      "correctAnswer": "Freddie Mercury, Brian May and Roger Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "Source: https://queenonline.com/news/a-day-at-the-races48-years-on"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Def Leppard singer joined Queen and Slash for Tie Your Mother Down at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Joe Elliott",
+        "Phil Collen",
+        "Robert Plant",
+        "Roger Daltrey"
+      ],
+      "correctAnswer": "Joe Elliott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Italian singer performed Las Palabras de Amor with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Andrea Bocelli",
+        "Zucchero",
+        "Eros Ramazzotti",
+        "Adriano Celentano"
+      ],
+      "correctAnswer": "Zucchero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Extreme singer performed Hammer to Fall at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Nuno Bettencourt",
+        "Joe Elliott",
+        "Gary Cherone",
+        "Paul Young"
+      ],
+      "correctAnswer": "Gary Cherone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Led Zeppelin singer performed Crazy Little Thing Called Love with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Jimmy Page",
+        "David Coverdale",
+        "Paul Rodgers",
+        "Robert Plant"
+      ],
+      "correctAnswer": "Robert Plant",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which singer joined George Michael and Queen for These Are the Days of Our Lives at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Lisa Stansfield",
+        "Annie Lennox",
+        "Seal",
+        "Liza Minnelli"
+      ],
+      "correctAnswer": "Lisa Stansfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Guns N' Roses singer performed We Will Rock You with Queen at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Slash",
+        "Axl Rose",
+        "Duff McKagan",
+        "Izzy Stradlin"
+      ],
+      "correctAnswer": "Axl Rose",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Black Sabbath guitarist performed with Queen on several songs at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Geezer Butler",
+        "Ritchie Blackmore",
+        "Tony Iommi",
+        "Jimmy Page"
+      ],
+      "correctAnswer": "Tony Iommi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which German city did Freddie Mercury record his vocals for the original Thank God It's Christmas?",
+      "answers": [
+        "Berlin",
+        "Hamburg",
+        "Frankfurt",
+        "Munich"
+      ],
+      "correctAnswer": "Munich",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "christmas",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "In which year did Queen release the first official music video for Thank God It's Christmas?",
+      "answers": [
+        "2019",
+        "1984",
+        "1991",
+        "2004"
+      ],
+      "correctAnswer": "2019",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Videos",
+        "christmas",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which other festive demo was considered by Queen while preparing their 1984 Christmas single?",
+      "answers": [
+        "Christmas Time Again",
+        "I Dream of Christmas",
+        "A Winter's Tale",
+        "Christmas Lights"
+      ],
+      "correctAnswer": "I Dream of Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Catalogue",
+        "christmas",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which studio in Notting Hill did Queen use for their initial Thank God It's Christmas sessions in November 1984?",
+      "answers": [
+        "Abbey Road Studios",
+        "Trident Studios",
+        "Sarm West Studios",
+        "Olympic Studios"
+      ],
+      "correctAnswer": "Sarm West Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Production",
+        "christmas",
+        "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -12987,6 +13264,34 @@
       "skips": [],
       "originalIndexQuestions": 14100,
       "remaining": "ZIP, later packs and staging comparison for additions; wider semantic and factual review, IDs and pictures."
+    },
+    "catalogueFollowup2": {
+      "added": [
+        "Which soul singer inspired Freddie Mercury's composition of Somebody to Love?",
+        "Which three Queen members created the layered gospel-style choir on the original Somebody to Love recording?",
+        "Which Def Leppard singer joined Queen and Slash for Tie Your Mother Down at the Freddie Mercury Tribute Concert?",
+        "Which Italian singer performed Las Palabras de Amor with Queen at the Freddie Mercury Tribute Concert?",
+        "Which Extreme singer performed Hammer to Fall at the Freddie Mercury Tribute Concert?",
+        "Which Led Zeppelin singer performed Crazy Little Thing Called Love with Queen at the Freddie Mercury Tribute Concert?",
+        "Which singer joined George Michael and Queen for These Are the Days of Our Lives at the Freddie Mercury Tribute Concert?",
+        "Which Guns N' Roses singer performed We Will Rock You with Queen at the Freddie Mercury Tribute Concert?",
+        "Which Black Sabbath guitarist performed with Queen on several songs at the Freddie Mercury Tribute Concert?",
+        "In which German city did Freddie Mercury record his vocals for the original Thank God It's Christmas?",
+        "In which year did Queen release the first official music video for Thank God It's Christmas?",
+        "Which other festive demo was considered by Queen while preparing their 1984 Christmas single?",
+        "Which studio in Notting Hill did Queen use for their initial Thank God It's Christmas sessions in November 1984?"
+      ],
+      "skipped": [
+        "Which two Queen members co-wrote the original Thank God It's Christmas?"
+      ],
+      "originalIndexQuestions": 14100,
+      "sources": [
+        "https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "https://www.queenonline.com/news/press-release-thank-god-its-christmasagain",
+        "https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive",
+        "https://queenonline.com/news/a-day-at-the-races48-years-on"
+      ],
+      "remaining": "Batch ZIP, newer-pack and staging check for catalogue additions; detailed verification, IDs and pictures."
     }
   }
 }
