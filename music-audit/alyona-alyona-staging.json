@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": 853,
-  "status": "STAGING — 115 questions; Pack 853 provisional; 804 ZIP pack exports checked including generated questions; no wording matches before one award-year wording correction. Remaining targeted validation before deployment.",
+  "status": "STAGING — 115 questions; provisional Pack 853. Primary label, Official Charts, Eurovision, Suspilne and catalogue references refreshed; remaining exact release and video credits and revised wording/ID validation must precede deployment.",
   "originalPacks": [
     138
   ],
@@ -23,7 +23,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -149,7 +149,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://www.enkomusic.com/en/alyona-alyona"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -401,7 +401,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Awards",
-        "Source: https://culture.ec.europa.eu/whats-new/news/these-are-the-2021-winners-of-the-music-moves-europe-talent-awards"
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -422,7 +422,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -444,7 +444,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -486,9 +486,9 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892",
         "mothering_sunday",
-        "fathers_day"
+        "fathers_day",
+        "Source: https://music.apple.com/us/album/%D0%B1%D0%B0%D1%82%D1%8C%D0%BA%D0%B0%D0%BC-single/1874007892"
       ],
       "dailyEligible": true
     },
@@ -574,7 +574,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -596,7 +596,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
       ],
       "dailyEligible": true
     },
@@ -662,7 +662,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+        "Source: https://suspilne.media/culture/133542-skoda-so-ukraini-miznarodne-zuri-postavilo-lise-97-baliv-alyona-alyona-pro-final-evrobacenna/"
       ],
       "dailyEligible": true
     },
@@ -788,7 +788,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://liveurope.eu/node/805"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1040,7 +1040,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1089,7 +1089,7 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Who features on alyona alyona's 2019 single Zabyray (Забирай)?",
+      "question": "Which singer recorded Zabyrai (Забирай) with alyona alyona in 2019?",
       "answers": [
         "Jamala",
         "Jerry Heil",
@@ -1103,7 +1103,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1187,7 +1187,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1229,7 +1229,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1250,7 +1250,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://novy.tv/ua/g-space/showbiznes/2025/12/05/alyona-alyona-prezentuye-albom-do-konczertu-najmuzychnisha-yalynka-krayiny/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1271,7 +1271,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1325,9 +1325,9 @@
         "Style Icon",
         "Choreography",
         "Congeniality",
-        "Artistic Vision"
+        "Best Artistic Vision"
       ],
-      "correctAnswer": "Artistic Vision",
+      "correctAnswer": "Best Artistic Vision",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -1399,7 +1399,7 @@
         "Artist: alyona alyona",
         "Albums",
         "christmas",
-        "Source: https://music.apple.com/us/album/%D0%BD%D0%B0%D0%B9%D0%BC%D1%83%D0%B7%D0%B8%D1%87%D0%BD%D1%96%D1%88%D0%B0-%D1%8F%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0-%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8/1857987100"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1441,7 +1441,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1526,7 +1526,7 @@
         "Artist: alyona alyona",
         "Collaborations",
         "christmas",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1547,7 +1547,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Missing title word",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1568,7 +1568,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://ukr.radio/news.html?newsID=112139"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1610,7 +1610,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -1632,7 +1632,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1654,7 +1654,7 @@
         "Artist: alyona alyona",
         "Eurovision",
         "eurovision",
-        "Source: https://eurovisionworld.com/eurovision/2024/ukraine"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1850,21 +1850,21 @@
     {
       "category": "Music",
       "topic": "alyona alyona",
-      "question": "Which of these alyona alyona singles was released in 2019?",
+      "question": "Which of these alyona alyona music videos was released in 2019?",
       "answers": [
         "Kupala",
-        "Bulinh (Булінг)",
+        "Bullying (Булінг)",
         "Dancer",
         "Shalom"
       ],
-      "correctAnswer": "Bulinh (Булінг)",
+      "correctAnswer": "Bullying (Булінг)",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://musicbrainz.org/artist/1a6993eb-fa5b-42e2-a834-2a9539c53be1"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1885,7 +1885,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://ukr.radio/news.html?newsID=112139"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -1906,7 +1906,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -2469,7 +2469,18 @@
       "normalisedWordingMatches": 0
     },
     "heldLabelResolved": "Apple Music release copyright ℗ 2026 ENKO",
-    "packNumberCheck": "853 absent in ZIP and compared branch file lists"
+    "packNumberCheck": "853 absent in ZIP and compared branch file lists",
+    "latestSourcePass": {
+      "sources": [
+        "https://www.enkomusic.com/en/alyona-alyona",
+        "https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/",
+        "https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/",
+        "https://en.wikipedia.org/wiki/Alyona_Alyona",
+        "https://suspilne.media/culture/133542-skoda-so-ukraini-miznarodne-zuri-postavilo-lise-97-baliv-alyona-alyona-pro-final-evrobacenna/"
+      ],
+      "correctedQuestions": 3,
+      "individualVerificationIncomplete": true
+    }
   },
   "proposedIds": {
     "first": "music_18842",
