@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 575 questions; post-ZIP and cross-staging follow-up exact wording comparison: 34 staging files, 3974 questions, 0 matches, 0 files outstanding. ZIP follow-up, semantic review, factual verification, IDs and pictures outstanding.",
+  "status": "STAGING — 575 written questions; exact wording checks against original music index, ZIP (including all additions and revision), 22 post-ZIP packs and 34 other staging files passed. Semantic review, detailed factual verification, ID assignment and pictures remain outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12275,6 +12275,15 @@
       "errors": [],
       "matches": [],
       "remaining": []
+    },
+    "zipFollowup": {
+      "archive": "PuzzlePilot-master(1).zip",
+      "packFiles": 804,
+      "questions": 81965,
+      "changedQuestions": 14,
+      "exactMatches": 0,
+      "loadErrors": 0,
+      "method": "Loaded each exported pack array using Node; compared normalised Unicode letter/number fingerprints against 13 additions and revised question. Prior 562-question ZIP check retained."
     }
   }
 }
