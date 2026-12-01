@@ -1,7 +1,7 @@
 {
   "artist": "alyona alyona",
   "proposedPack": null,
-  "status": "STAGING — first research pass; full catalogue, source cross-checks, whole-bank duplicate and ID validation, pictures and eligible lyrics remain outstanding; no live connection",
+  "status": "STAGING — 52 written questions; more catalogue/award and bank-wide checks outstanding; no IDs or live connection",
   "originalPacks": [
     138
   ],
@@ -86,7 +86,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Career",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
       ],
       "dailyEligible": true
     },
@@ -107,7 +107,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Singles",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -170,7 +170,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Albums",
-        "Source: https://www.youtube.com/channel/UCX74kjhVcdu05Dm54BnQgyw"
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -422,7 +422,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Collaborations",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://arktide.com/artist/alyona-alyona"
       ],
       "dailyEligible": true
     },
@@ -465,7 +465,7 @@
         "alyona alyona",
         "Artist: alyona alyona",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/alyona-alyonajerry-heil/"
+        "Source: https://www.officialcharts.com/songs/alyona-alyonajerry-heil-teresa-maria-0/"
       ],
       "dailyEligible": true
     },
@@ -529,6 +529,579 @@
         "Artist: alyona alyona",
         "Missing title word",
         "Source: https://music.apple.com/us/album/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9-%D0%B4%D0%BE%D1%89-single/6820046502"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Where was Eurovision 2024 held when alyona alyona competed?",
+      "answers": [
+        "Liverpool",
+        "Turin",
+        "Basel",
+        "Malmö"
+      ],
+      "correctAnswer": "Malmö",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Where did alyona alyona and Jerry Heil finish in the Eurovision 2024 grand final?",
+      "answers": [
+        "Fourth",
+        "Sixth",
+        "Third",
+        "Second"
+      ],
+      "correctAnswer": "Third",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Where did Ukraine finish in the first semi-final of Eurovision 2024?",
+      "answers": [
+        "Fifth",
+        "Second",
+        "First",
+        "Third"
+      ],
+      "correctAnswer": "Second",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "What is the name of the Ukrainian national selection won by alyona alyona and Jerry Heil in 2024?",
+      "answers": [
+        "Vidbir",
+        "Melodifestivalen",
+        "Eesti Laul",
+        "Supernova"
+      ],
+      "correctAnswer": "Vidbir",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.eurovision.com/stories/alyona-alyona-and-jerry-heil-win-in-ukraine/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which broadcaster entered alyona alyona and Jerry Heil for Eurovision 2024?",
+      "answers": [
+        "TVP",
+        "SVT",
+        "RTÉ",
+        "Suspilne"
+      ],
+      "correctAnswer": "Suspilne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which year did alyona alyona serve on Ukraine's Eurovision jury before competing herself?",
+      "answers": [
+        "2019",
+        "2023",
+        "2021",
+        "2018"
+      ],
+      "correctAnswer": "2021",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Eurovision",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which of these people shares a music composition credit on Teresa & Maria with alyona alyona and Jerry Heil?",
+      "answers": [
+        "Oleksandr Ponomariov",
+        "Ivan Klymenko",
+        "Artem Pivovarov",
+        "Andriy Danilko"
+      ],
+      "correctAnswer": "Ivan Klymenko",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which co-lyricist on Teresa & Maria is not listed among its three music composers?",
+      "answers": [
+        "Anton Chilibi",
+        "Ivan Klymenko",
+        "Alona Savranenko",
+        "Yana Shemaieva"
+      ],
+      "correctAnswer": "Anton Chilibi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://www.eurovision.com/eurovision-song-contest/malmo-2024/participants/alyona-alyona-jerry-heil/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which award for best release did Pushka win at the Rap.ua Awards in 2019?",
+      "answers": [
+        "Best Music Video",
+        "Best Live Act",
+        "Best Collaboration",
+        "Best Release"
+      ],
+      "correctAnswer": "Best Release",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which category was alyona alyona honoured at Women In Arts 2020?",
+      "answers": [
+        "Women in Literature",
+        "Women in Cinema",
+        "Women in Music",
+        "Women in Theatre"
+      ],
+      "correctAnswer": "Women in Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In addition to Best Hip-Hop Hit, which YUNA award did alyona alyona win in 2021 according to ENKO?",
+      "answers": [
+        "Best Concert",
+        "Best Artist",
+        "Best Video",
+        "Best Album"
+      ],
+      "correctAnswer": "Best Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Awards",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Polish label did alyona alyona sign with in February 2020?",
+      "answers": [
+        "Def Jam Polska",
+        "Kayax",
+        "Mystic Production",
+        "Asfalt Records"
+      ],
+      "correctAnswer": "Def Jam Polska",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which Ukrainian settlement was alyona alyona born?",
+      "answers": [
+        "Yaremche",
+        "Chornomorsk",
+        "Bucha",
+        "Kapitanivka"
+      ],
+      "correctAnswer": "Kapitanivka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "In which Ukrainian town did alyona alyona work as a kindergarten teacher before her breakthrough?",
+      "answers": [
+        "Odesa",
+        "Uman",
+        "Baryshivka",
+        "Lviv"
+      ],
+      "correctAnswer": "Baryshivka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Career",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which German rapper appeared on alyona alyona's international album Galas?",
+      "answers": [
+        "Capital Bra",
+        "Olexesh",
+        "Sido",
+        "Cro"
+      ],
+      "correctAnswer": "Olexesh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Argentine rapper collaborated on alyona alyona's album Galas?",
+      "answers": [
+        "ECKO",
+        "Duki",
+        "Trueno",
+        "Khea"
+      ],
+      "correctAnswer": "ECKO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Australian artist collaborated on alyona alyona's Galas?",
+      "answers": [
+        "Tkay Maidza",
+        "Iggy Azalea",
+        "Sampa the Great",
+        "Sexton"
+      ],
+      "correctAnswer": "Sexton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://www.enkomusic.com/en/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many tracks appeared on alyona alyona's 2021 album Galas?",
+      "answers": [
+        "10",
+        "21",
+        "15",
+        "7"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://arktide.com/artist/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "How many tracks appeared on the 2022 EP Dai Boh?",
+      "answers": [
+        "15",
+        "4",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Albums",
+        "Source: https://arktide.com/artist/alyona-alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which 2018 alyona alyona video followed Rybky and received a million YouTube views within a month?",
+      "answers": [
+        "Holovy",
+        "Obitsianky",
+        "Padlo",
+        "Gory"
+      ],
+      "correctAnswer": "Holovy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "For which Ukrainian film did alyona alyona write the lyrics to Vilna?",
+      "answers": [
+        "The Best Weekend",
+        "The Guide",
+        "The Stronghold",
+        "Viddana"
+      ],
+      "correctAnswer": "Viddana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which two singers performed Vilna, with lyrics by alyona alyona?",
+      "answers": [
+        "Alina Pash and Jamala",
+        "ONUKA and FIÏNKA",
+        "Tina Karol and Julia Sanina",
+        "Jerry Heil and KOLA"
+      ],
+      "correctAnswer": "Tina Karol and Julia Sanina",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Alyona_Alyona"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which artist joined alyona alyona on the 2025 single Гості (Hosti)?",
+      "answers": [
+        "Alina Pash",
+        "FIÏNKA",
+        "KOLA",
+        "Jerry Heil"
+      ],
+      "correctAnswer": "FIÏNKA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer collaborated with alyona alyona on the 2025 song Лети (Lety)?",
+      "answers": [
+        "SKYLERR",
+        "TARABAROVA",
+        "Jamala",
+        "KLER"
+      ],
+      "correctAnswer": "SKYLERR",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which singer joined alyona alyona on the 2023 song Небо хилиться (Nebo khylytsia)?",
+      "answers": [
+        "FIÏNKA",
+        "Alina Pash",
+        "SKYLERR",
+        "KOLA"
+      ],
+      "correctAnswer": "KOLA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Which Polish rapper appears with alyona alyona and Jerry Heil on Posmakuj?",
+      "answers": [
+        "Dax",
+        "ECKO",
+        "Trill Pem",
+        "Olexesh"
+      ],
+      "correctAnswer": "Trill Pem",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Collaborations",
+        "Source: https://uatube.net/channel/%40alyonaalyona?tab=video"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "alyona alyona",
+      "question": "Who remixed alyona alyona's Chomu? featuring Jerry Heil in January 2023?",
+      "answers": [
+        "Trill Pem",
+        "BEZOODA",
+        "Olexesh",
+        "Dax"
+      ],
+      "correctAnswer": "BEZOODA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "alyona alyona",
+        "Artist: alyona alyona",
+        "Remixes",
+        "Source: https://arktide.com/artist/alyona-alyona"
       ],
       "dailyEligible": true
     }
