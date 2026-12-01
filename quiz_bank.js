@@ -17,7 +17,7 @@
 // This file controls which quiz packs are currently
 // connected to the live PuzzlePilot quiz.
 //
-// Packs 1–786 and explicitly approved additional music packs are connected.
+// Packs 1–786 and explicitly approved additional music and film packs are connected.
 // Reserved film pack numbers are not loaded until separately approved.
 //
 
@@ -34,7 +34,11 @@ const ADDITIONAL_APPROVED_PACKS = Object.freeze([
     814, 815, 816, 817, 818, 819, 820, 821, 822,
     823, 824, 825, 826, 827, 828, 829, 830, 831,
     832, 833, 835, 837, 839, 841, 843, 845, 847,
-    849, 851, 853, 855
+    849, 851, 852, 853, 854, 855, 856, 858, 860,
+    862, 864, 866, 868, 870, 872, 874, 876, 878,
+    880, 882, 884, 886, 888, 890, 892, 894, 896,
+    898, 900, 902, 904, 906, 908, 910, 912, 914,
+    916
 ]);
 const APPROVED_QUIZ_PACKS = [
     ...Array.from({ length: LAST_CONTIGUOUS_QUIZ_PACK - FIRST_QUIZ_PACK + 1 },
