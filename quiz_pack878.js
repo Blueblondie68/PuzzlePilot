@@ -829,5 +829,833 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt17024450/awards/"
         ]
+    },
+    {
+        "id": "film_9638",
+        "question": "In The Equalizer, what is the name of the shop where McCall and Ralphie work?",
+        "answers": [
+            "Home Mart",
+            "Home Depot",
+            "Tool Town",
+            "Handy House"
+        ],
+        "correctAnswer": "Home Mart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9639",
+        "question": "In The Equalizer, what happens to Alina that prompts McCall to confront her employer?",
+        "answers": [
+            "She is fired from the diner",
+            "She is beaten and hospitalised",
+            "She is accused of stealing a ring",
+            "She is ordered to leave Boston"
+        ],
+        "correctAnswer": "She is beaten and hospitalised",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9640",
+        "question": "In The Equalizer, what does McCall offer Slavi to persuade him to let Alina go?",
+        "answers": [
+            "A job at Home Mart",
+            "A share in the diner",
+            "Money from his savings",
+            "A promise to introduce him to the police"
+        ],
+        "correctAnswer": "Money from his savings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9641",
+        "question": "In The Equalizer, why is Ralphie's mother's restaurant in danger of having to close?",
+        "answers": [
+            "A rival has bought the building",
+            "Teddy has taken over the lease",
+            "Ralphie has quit working at Home Mart",
+            "Corrupt officers have been extorting money from her"
+        ],
+        "correctAnswer": "Corrupt officers have been extorting money from her",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9642",
+        "question": "In The Equalizer, who heads the criminal organisation that sends Teddy to Boston?",
+        "answers": [
+            "Vladimir Pushkin",
+            "Slavi",
+            "Ralphie",
+            "Brian Plummer"
+        ],
+        "correctAnswer": "Vladimir Pushkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9643",
+        "question": "In The Equalizer, what does McCall do after he is thanked by Alina near the end?",
+        "answers": [
+            "He moves to Moscow",
+            "He starts answering requests for help",
+            "He goes back to work for Susan",
+            "He joins the police"
+        ],
+        "correctAnswer": "He starts answering requests for help",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9644",
+        "question": "In The Equalizer, who plays Robert McCall in the first film?",
+        "answers": [
+            "Pedro Pascal",
+            "Marton Csokas",
+            "Denzel Washington",
+            "David Harbour"
+        ],
+        "correctAnswer": "Denzel Washington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9645",
+        "question": "In The Equalizer, who plays Susan Plummer?",
+        "answers": [
+            "Chloë Grace Moretz",
+            "Haley Bennett",
+            "Abigail Marlowe",
+            "Melissa Leo"
+        ],
+        "correctAnswer": "Melissa Leo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9646",
+        "question": "In The Equalizer, who plays Susan's husband Brian?",
+        "answers": [
+            "Bill Pullman",
+            "David Harbour",
+            "Vladimir Kulich",
+            "Robert Wahlberg"
+        ],
+        "correctAnswer": "Bill Pullman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9647",
+        "question": "In The Equalizer, who plays corrupt detective Frank Masters?",
+        "answers": [
+            "Johnny Skourtis",
+            "David Harbour",
+            "Marton Csokas",
+            "Bill Pullman"
+        ],
+        "correctAnswer": "David Harbour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9648",
+        "question": "In The Equalizer, who plays Vladimir Pushkin?",
+        "answers": [
+            "David Harbour",
+            "Robert Wahlberg",
+            "Vladimir Kulich",
+            "Johnny Skourtis"
+        ],
+        "correctAnswer": "Vladimir Kulich",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9649",
+        "question": "In The Equalizer, which Massachusetts city supplied the Home Mart location?",
+        "answers": [
+            "Cambridge",
+            "Lowell",
+            "Worcester",
+            "Haverhill"
+        ],
+        "correctAnswer": "Haverhill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0455944/locations/"
+        ]
+    },
+    {
+        "id": "film_9650",
+        "question": "In The Equalizer, which Massachusetts estate was used for Pushkin's mansion?",
+        "answers": [
+            "The Crane Estate",
+            "The Breakers",
+            "The Old Manse",
+            "The Codman Estate"
+        ],
+        "correctAnswer": "The Crane Estate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0455944/locations/"
+        ]
+    },
+    {
+        "id": "film_9651",
+        "question": "In The Equalizer, which singer features on Eminem's Guts Over Fear, heard over the credits?",
+        "answers": [
+            "Rihanna",
+            "Sia",
+            "Alicia Keys",
+            "Dido"
+        ],
+        "correctAnswer": "Sia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9652",
+        "question": "In The Equalizer 2, what job does McCall do when he is back in Boston?",
+        "answers": [
+            "He manages Home Mart",
+            "He drives a city bus",
+            "He works as a Lyft driver",
+            "He works as a museum guard"
+        ],
+        "correctAnswer": "He works as a Lyft driver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9653",
+        "question": "In The Equalizer 2, where does McCall find the abducted child in the opening sequence?",
+        "answers": [
+            "In a Paris hotel",
+            "In a taxi in Brussels",
+            "At Boston airport",
+            "On a train in Türkiye"
+        ],
+        "correctAnswer": "On a train in Türkiye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9654",
+        "question": "In The Equalizer 2, why does Sam want the painting he asks McCall to help him recover?",
+        "answers": [
+            "It depicts his sister",
+            "It was painted by Susan",
+            "It is the last piece in his exhibition",
+            "It was stolen from Miles"
+        ],
+        "correctAnswer": "It depicts his sister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9655",
+        "question": "In The Equalizer 2, why are Susan and Dave York in Brussels when Susan is killed?",
+        "answers": [
+            "They are investigating the deaths of an agency associate and his wife",
+            "They are looking for McCall",
+            "They are there to see Sam's painting",
+            "They are training recruits to drive for Lyft"
+        ],
+        "correctAnswer": "They are investigating the deaths of an agency associate and his wife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9656",
+        "question": "In The Equalizer 2, what was Dave York's relationship to McCall before the latter disappeared?",
+        "answers": [
+            "They worked together as drivers",
+            "They were partners in intelligence work",
+            "York was McCall's neighbour",
+            "York represented him in court"
+        ],
+        "correctAnswer": "They were partners in intelligence work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9657",
+        "question": "In The Equalizer 2, what practical job does McCall first give Miles at the apartment complex?",
+        "answers": [
+            "Drive his Lyft passengers",
+            "Repair the lift",
+            "Repaint the vandalised wall",
+            "Look after Sam's painting"
+        ],
+        "correctAnswer": "Repaint the vandalised wall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9658",
+        "question": "In The Equalizer 2, why is the coastal town personally significant to McCall before he returns there?",
+        "answers": [
+            "It is where he trained Miles's father",
+            "It is where Susan grew up",
+            "It is where Sam first saw the painting",
+            "It is where he lived with his wife"
+        ],
+        "correctAnswer": "It is where he lived with his wife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_2"
+        ]
+    },
+    {
+        "id": "film_9659",
+        "question": "In The Equalizer 2, in which Massachusetts town was Brant Rock filmed for the coastal scenes?",
+        "answers": [
+            "Marshfield",
+            "Plymouth",
+            "Gloucester",
+            "Rockport"
+        ],
+        "correctAnswer": "Marshfield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Production",
+            "Source: https://www.imdb.com/title/tt3766354/locations/"
+        ]
+    },
+    {
+        "id": "film_9660",
+        "question": "In The Equalizer 3, who finds the wounded McCall and takes him to the doctor?",
+        "answers": [
+            "Emma Collins",
+            "Gio Bonucci",
+            "Vincent Quaranta",
+            "Frank Conroy"
+        ],
+        "correctAnswer": "Gio Bonucci",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9661",
+        "question": "In The Equalizer 3, what do Vincent's men want local businesses and residents to make way for?",
+        "answers": [
+            "A new police station",
+            "A winery owned by Enzo",
+            "A resort development",
+            "A CIA office"
+        ],
+        "correctAnswer": "A resort development",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9662",
+        "question": "In The Equalizer 3, what family connection helps explain Vincent's involvement in the trouble in town?",
+        "answers": [
+            "Enzo is his father",
+            "Gio is his son",
+            "Aminah is his wife",
+            "Marco is his brother"
+        ],
+        "correctAnswer": "Marco is his brother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9663",
+        "question": "In The Equalizer 3, who plays Dr Enzo Arisio?",
+        "answers": [
+            "Remo Girone",
+            "Andrea Scarduzio",
+            "Eugenio Mastrandrea",
+            "Andrea Dodero"
+        ],
+        "correctAnswer": "Remo Girone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9664",
+        "question": "In The Equalizer 3, who plays Marco Quaranta?",
+        "answers": [
+            "Andrea Scarduzio",
+            "Andrea Dodero",
+            "Remo Girone",
+            "Daniele Perrone"
+        ],
+        "correctAnswer": "Andrea Dodero",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9665",
+        "question": "In The Equalizer 3, who plays Aminah?",
+        "answers": [
+            "Dakota Fanning",
+            "Sonia Ben Ammar",
+            "Gaia Scodellaro",
+            "Melissa Leo"
+        ],
+        "correctAnswer": "Gaia Scodellaro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9666",
+        "question": "In The Equalizer 3, which Italian village doubled for the town of Altamonte?",
+        "answers": [
+            "Positano",
+            "Sorrento",
+            "Ravello",
+            "Atrani"
+        ],
+        "correctAnswer": "Atrani",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Production",
+            "Source: https://www.sceen-it.com/movie/1808/The-Equalizer-3"
+        ]
+    },
+    {
+        "id": "film_9667",
+        "question": "In The Equalizer, which Hemingway novel is McCall reading when he and Alina talk in the diner?",
+        "answers": [
+            "The Old Man and the Sea",
+            "For Whom the Bell Tolls",
+            "The Sun Also Rises",
+            "A Farewell to Arms"
+        ],
+        "correctAnswer": "The Old Man and the Sea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer",
+            "2014",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_(film)"
+        ]
+    },
+    {
+        "id": "film_9668",
+        "question": "In The Equalizer 2, who was the cinematographer for the second film?",
+        "answers": [
+            "Mauro Fiore",
+            "Oliver Wood",
+            "Robert Richardson",
+            "Barry Ackroyd"
+        ],
+        "correctAnswer": "Oliver Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action thriller",
+            "Production",
+            "Source: https://pro.imdb.com/title/tt3766354/"
+        ]
+    },
+    {
+        "id": "film_9669",
+        "question": "In The Equalizer 3, which label released Marcelo Zarvos's score album?",
+        "answers": [
+            "Lakeshore Records",
+            "Milan Records",
+            "Madison Gate Records",
+            "WaterTower Music"
+        ],
+        "correctAnswer": "Madison Gate Records",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Music",
+            "Source: https://www.madisongaterecords.com/index.php/equalizer-3-original-motion-picture-soundtrack"
+        ]
+    },
+    {
+        "id": "film_9670",
+        "question": "In The Equalizer 3, which category nominated the third film at the 2024 BET Awards?",
+        "answers": [
+            "Best Documentary",
+            "Best Television Series",
+            "Best Film Soundtrack",
+            "Best Movie"
+        ],
+        "correctAnswer": "Best Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt17024450/awards/"
+        ]
+    },
+    {
+        "id": "film_9671",
+        "question": "In The Equalizer 3, what kind of shop does Angelo run before the Camorra attack it?",
+        "answers": [
+            "A fish shop",
+            "A shoe shop",
+            "A bookshop",
+            "A bakery"
+        ],
+        "correctAnswer": "A fish shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9672",
+        "question": "In The Equalizer 3, how do the townspeople react when Vincent threatens McCall in public?",
+        "answers": [
+            "They protest and film the confrontation",
+            "They tell McCall to leave town",
+            "They agree to sell their homes",
+            "They hand the doctor over to Vincent"
+        ],
+        "correctAnswer": "They protest and film the confrontation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
+    },
+    {
+        "id": "film_9673",
+        "question": "In The Equalizer 3, what does Emma receive from McCall by post at CIA headquarters?",
+        "answers": [
+            "A framed photograph and a ticket",
+            "A book of contacts and a note",
+            "A pension statement and a cheque",
+            "A copy of the winery's deed"
+        ],
+        "correctAnswer": "A book of contacts and a note",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Equalizer 3",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 3",
+            "2023",
+            "Action thriller",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
+        ]
     }
 ];
