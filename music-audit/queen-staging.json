@@ -12791,9 +12791,24 @@
           "music-audit/abba-written-verification.json",
           "music-audit/ace-staging.json",
           "music-audit/alison-moyet-staging.json",
-          "music-audit/all-saints-staging.json"
+          "music-audit/all-saints-staging.json",
+          "music-audit/all-time-low-staging.json",
+          "music-audit/allan-clarke-staging.json",
+          "music-audit/almost-alone-staging.json",
+          "music-audit/aloe-blacc-staging.json",
+          "music-audit/alt-j-staging.json",
+          "music-audit/altered-images-staging.json",
+          "music-audit/althea-donna-staging.json",
+          "music-audit/alto-reed-staging.json",
+          "music-audit/alvin-lee-staging.json",
+          "music-audit/alvvays-staging.json",
+          "music-audit/aly-and-aj-staging.json",
+          "music-audit/alyona-alyona-staging.json",
+          "music-audit/annie-lennox-staging.json",
+          "music-audit/bananarama-staging.json",
+          "music-audit/bangles-staging.json"
         ],
-        "questions": 922,
+        "questions": 2734,
         "matches": [],
         "errors": []
       }
