@@ -2071,5 +2071,902 @@ module.exports = [
             "Production",
             "Source: https://www.wescraven.com/other-media-entries/still-screaming-the-ultimate-scary-movie-retrospective/"
         ]
+    },
+    {
+        "id": "film_10628",
+        "question": "In Scream (1996), which person does the caller hold captive outside Casey's house?",
+        "answers": [
+            "Her father",
+            "Her boyfriend Steve",
+            "Her neighbour Stu",
+            "Her teacher Mr Himbry"
+        ],
+        "correctAnswer": "Her boyfriend Steve",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10629",
+        "question": "In Scream (1996), who works as Gale’s cameraman?",
+        "answers": [
+            "Kenny",
+            "Dewey",
+            "Randy",
+            "Neil"
+        ],
+        "correctAnswer": "Kenny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10630",
+        "question": "In Scream (1996), why are the students sent home early on the day of the party?",
+        "answers": [
+            "A burst pipe floods the classrooms",
+            "Gale has booked the school for a live broadcast",
+            "The principal cancels classes for a football game",
+            "The school closes after a curfew is announced"
+        ],
+        "correctAnswer": "The school closes after a curfew is announced",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10631",
+        "question": "In Scream (1996), where does Tatum encounter the killer while getting more beer?",
+        "answers": [
+            "On the front porch",
+            "In the kitchen",
+            "In the garage",
+            "In the garden shed"
+        ],
+        "correctAnswer": "In the garage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10632",
+        "question": "In Scream (1996), why do many guests leave Stu's party before the climax?",
+        "answers": [
+            "The police arrive to enforce the curfew",
+            "Billy tells them the party has moved",
+            "They hear that Principal Himbry's body has been found",
+            "The power fails throughout the neighbourhood"
+        ],
+        "correctAnswer": "They hear that Principal Himbry's body has been found",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10633",
+        "question": "In Scream (1996), who plays Casey Becker?",
+        "answers": [
+            "Rose McGowan",
+            "Neve Campbell",
+            "Courteney Cox",
+            "Drew Barrymore"
+        ],
+        "correctAnswer": "Drew Barrymore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10634",
+        "question": "In Scream (1996), who plays Tatum Riley?",
+        "answers": [
+            "Rose McGowan",
+            "Drew Barrymore",
+            "Neve Campbell",
+            "Courteney Cox"
+        ],
+        "correctAnswer": "Rose McGowan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10635",
+        "question": "In Scream (1996), who plays Randy Meeks?",
+        "answers": [
+            "Skeet Ulrich",
+            "Jamie Kennedy",
+            "David Arquette",
+            "Matthew Lillard"
+        ],
+        "correctAnswer": "Jamie Kennedy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10636",
+        "question": "In Scream (1996), who voices the caller heard by the victims?",
+        "answers": [
+            "Jamie Kennedy",
+            "Wes Craven",
+            "David Arquette",
+            "Roger L. Jackson"
+        ],
+        "correctAnswer": "Roger L. Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(1996_film)"
+        ]
+    },
+    {
+        "id": "film_10637",
+        "question": "In Scream 2, at what event do the opening murders occur?",
+        "answers": [
+            "A drama school audition",
+            "A fraternity initiation",
+            "A preview screening of Stab",
+            "A book signing"
+        ],
+        "correctAnswer": "A preview screening of Stab",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10638",
+        "question": "In Scream 2, where does Sidney perform as Cassandra?",
+        "answers": [
+            "In a church hall",
+            "On the college theatre stage",
+            "At the Stab premiere",
+            "At a sorority party"
+        ],
+        "correctAnswer": "On the college theatre stage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10639",
+        "question": "In Scream 2, how does Sidney get out of the crashed police car with Hallie?",
+        "answers": [
+            "She climbs over the unconscious killer",
+            "Cotton breaks the rear window",
+            "Dewey pulls her through the boot",
+            "She opens the door with a key from Gale"
+        ],
+        "correctAnswer": "She climbs over the unconscious killer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10640",
+        "question": "In Scream 2, who plays Sidney's boyfriend Derek?",
+        "answers": [
+            "Jerry O'Connell",
+            "Timothy Olyphant",
+            "Liev Schreiber",
+            "Jamie Kennedy"
+        ],
+        "correctAnswer": "Jerry O'Connell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10641",
+        "question": "In Scream 2, who plays Cotton Weary?",
+        "answers": [
+            "Jerry O'Connell",
+            "Liev Schreiber",
+            "Timothy Olyphant",
+            "David Arquette"
+        ],
+        "correctAnswer": "Liev Schreiber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10642",
+        "question": "In Scream 2, who plays sorority member Cici Cooper?",
+        "answers": [
+            "Elise Neal",
+            "Rebecca Gayheart",
+            "Sarah Michelle Gellar",
+            "Portia de Rossi"
+        ],
+        "correctAnswer": "Sarah Michelle Gellar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 2",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 2",
+            "1997",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_2"
+        ]
+    },
+    {
+        "id": "film_10643",
+        "question": "In Scream 3, what is Roman Bridger's job on Stab 3?",
+        "answers": [
+            "Lead actor",
+            "Screenwriter",
+            "Cinematographer",
+            "Director"
+        ],
+        "correctAnswer": "Director",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10644",
+        "question": "In Scream 3, why does Jennifer insist on staying close to Gale?",
+        "answers": [
+            "She suspects Gale stole a prop from the set",
+            "She believes the killer needs Gale alive",
+            "She wants Gale to take over her role",
+            "She wants Gale to help her finish a script"
+        ],
+        "correctAnswer": "She believes the killer needs Gale alive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10645",
+        "question": "In Scream 3, whom do Gale and Jennifer consult in a studio archive about Maureen Prescott?",
+        "answers": [
+            "Bianca Burnette",
+            "Angelina Tyler",
+            "Christine Hamilton",
+            "Jennifer Jolie"
+        ],
+        "correctAnswer": "Bianca Burnette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10646",
+        "question": "In Scream 3, who plays producer John Milton?",
+        "answers": [
+            "Scott Foley",
+            "Patrick Dempsey",
+            "Patrick Warburton",
+            "Lance Henriksen"
+        ],
+        "correctAnswer": "Lance Henriksen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10647",
+        "question": "In Scream 3, who plays Jennifer's bodyguard Steven Stone?",
+        "answers": [
+            "Lance Henriksen",
+            "Deon Richmond",
+            "Patrick Warburton",
+            "Matt Keeslar"
+        ],
+        "correctAnswer": "Patrick Warburton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10648",
+        "question": "In Scream 3, who plays studio archivist Bianca Burnette?",
+        "answers": [
+            "Parker Posey",
+            "Emily Mortimer",
+            "Carrie Fisher",
+            "Jenny McCarthy"
+        ],
+        "correctAnswer": "Carrie Fisher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 3",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 3",
+            "2000",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_3_(film)"
+        ]
+    },
+    {
+        "id": "film_10649",
+        "question": "In Scream 4, what event do Charlie and Robbie organise that draws the horror fans together?",
+        "answers": [
+            "A Ghostface costume auction",
+            "An anniversary parade",
+            "A screening of Sidney's memoir adaptation",
+            "A Stab movie marathon"
+        ],
+        "correctAnswer": "A Stab movie marathon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10650",
+        "question": "In Scream 4, why does Kirby answer the caller’s horror-film questions?",
+        "answers": [
+            "She is trying to save Charlie, who appears to be tied up outside",
+            "She wants to get into the Stab marathon",
+            "Sidney has asked her to identify the caller",
+            "She is trying to contact Dewey"
+        ],
+        "correctAnswer": "She is trying to save Charlie, who appears to be tied up outside",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10651",
+        "question": "In Scream 4, what does Jill do to present herself as a victim before the police arrive?",
+        "answers": [
+            "She calls the police and blames Kirby",
+            "She injures herself and stages the scene",
+            "She hides with Sidney in the garden",
+            "She tells Gale that Charlie has escaped"
+        ],
+        "correctAnswer": "She injures herself and stages the scene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10652",
+        "question": "In Scream 4, who plays Jill's mother Kate Roberts?",
+        "answers": [
+            "Marley Shelton",
+            "Alison Brie",
+            "Courteney Cox",
+            "Mary McDonnell"
+        ],
+        "correctAnswer": "Mary McDonnell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10653",
+        "question": "In Scream 4, who plays Sidney's publicist Rebecca Walters?",
+        "answers": [
+            "Kristen Bell",
+            "Anna Paquin",
+            "Alison Brie",
+            "Marley Shelton"
+        ],
+        "correctAnswer": "Alison Brie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10654",
+        "question": "In Scream 4, who plays Deputy Judy Hicks?",
+        "answers": [
+            "Mary McDonnell",
+            "Marley Shelton",
+            "Alison Brie",
+            "Hayden Panettiere"
+        ],
+        "correctAnswer": "Marley Shelton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 4",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 4",
+            "2011",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_4"
+        ]
+    },
+    {
+        "id": "film_10655",
+        "question": "In Scream (2022), who is Mindy's twin brother?",
+        "answers": [
+            "Chad",
+            "Wes",
+            "Vince",
+            "Richie"
+        ],
+        "correctAnswer": "Chad",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10656",
+        "question": "In Scream (2022), whose niece and nephew are Mindy and Chad?",
+        "answers": [
+            "Randy Meeks's",
+            "Dewey Riley's",
+            "Stu Macher's",
+            "Billy Loomis's"
+        ],
+        "correctAnswer": "Randy Meeks's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10657",
+        "question": "In Scream (2022), what missing item prompts Tara and the others to stop at Amber's house?",
+        "answers": [
+            "Sam's keys",
+            "Tara's inhaler",
+            "Tara's phone",
+            "Richie's wallet"
+        ],
+        "correctAnswer": "Tara's inhaler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10658",
+        "question": "In Scream (2022), who plays Mindy Meeks-Martin?",
+        "answers": [
+            "Jenna Ortega",
+            "Sonia Ammar",
+            "Jasmin Savoy Brown",
+            "Mikey Madison"
+        ],
+        "correctAnswer": "Jasmin Savoy Brown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10659",
+        "question": "In Scream (2022), who plays Chad Meeks-Martin?",
+        "answers": [
+            "Dylan Minnette",
+            "Jack Quaid",
+            "Kyle Gallner",
+            "Mason Gooding"
+        ],
+        "correctAnswer": "Mason Gooding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10660",
+        "question": "In Scream (2022), who plays Judy Hicks's son Wes?",
+        "answers": [
+            "Mason Gooding",
+            "Dylan Minnette",
+            "Kyle Gallner",
+            "Jack Quaid"
+        ],
+        "correctAnswer": "Dylan Minnette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream (2022)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (2022)",
+            "2022",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_10661",
+        "question": "In Scream VI, what is Laura Crane's occupation?",
+        "answers": [
+            "University professor",
+            "Police detective",
+            "Psychiatrist",
+            "News reporter"
+        ],
+        "correctAnswer": "University professor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream VI",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream VI",
+            "2023",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_VI"
+        ]
+    },
+    {
+        "id": "film_10662",
+        "question": "In Scream VI, where is the shrine to Ghostface housed?",
+        "answers": [
+            "A closed police station",
+            "A college gymnasium",
+            "A shuttered record shop",
+            "An abandoned cinema"
+        ],
+        "correctAnswer": "An abandoned cinema",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream VI",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream VI",
+            "2023",
+            "Slasher horror",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Scream_VI"
+        ]
+    },
+    {
+        "id": "film_10663",
+        "question": "In Scream VI, who plays Jason Carvey in the opening sequence?",
+        "answers": [
+            "Jack Champion",
+            "Josh Segarra",
+            "Tony Revolori",
+            "Mason Gooding"
+        ],
+        "correctAnswer": "Tony Revolori",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream VI",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream VI",
+            "2023",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_VI"
+        ]
+    },
+    {
+        "id": "film_10664",
+        "question": "In Scream VI, who plays Sam's neighbour Danny Brackett?",
+        "answers": [
+            "Jack Champion",
+            "Tony Revolori",
+            "Josh Segarra",
+            "Dermot Mulroney"
+        ],
+        "correctAnswer": "Josh Segarra",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream VI",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream VI",
+            "2023",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_VI"
+        ]
+    },
+    {
+        "id": "film_10665",
+        "question": "In Scream VI, who plays Mindy's girlfriend Anika?",
+        "answers": [
+            "Liana Liberato",
+            "Samara Weaving",
+            "Jasmin Savoy Brown",
+            "Devyn Nekoda"
+        ],
+        "correctAnswer": "Devyn Nekoda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream VI",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream VI",
+            "2023",
+            "Slasher horror",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Scream_VI"
+        ]
+    },
+    {
+        "id": "film_10666",
+        "question": "In Scream 7, who share the story credit for the seventh film?",
+        "answers": [
+            "James Vanderbilt and Guy Busick",
+            "Kevin Williamson and Ehren Kruger",
+            "Matt Bettinelli-Olpin and Tyler Gillett",
+            "Wes Craven and Kevin Williamson"
+        ],
+        "correctAnswer": "James Vanderbilt and Guy Busick",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Scream 7",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream 7",
+            "2026",
+            "Slasher horror",
+            "Production",
+            "Source: https://www.paramountmovies.com/movies/scream-7"
+        ]
     }
 ];
