@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 604 questions; two award questions clarified, seven reviewed against relevant sources. Wider comparison of new/revised wording, remaining factual and semantic review, IDs and pictures outstanding.",
+  "status": "STAGING — 613 written questions; nine further tribute-concert questions sourced from Queen's official archive. New and revised wording requires wider-bank comparison; remaining verification, IDs and pictures outstanding.",
   "originalPacks": [
     1,
     4,
@@ -12730,6 +12730,195 @@
         "Source: https://www.grammy.com/awards/hall-of-fame-award/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which actress delivered a speech at the 1992 Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Elizabeth Taylor",
+        "Audrey Hepburn",
+        "Sophia Loren",
+        "Joan Collins"
+      ],
+      "correctAnswer": "Elizabeth Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "At which awards ceremony was the Freddie Mercury Tribute Concert formally announced?",
+      "answers": [
+        "Ivor Novello Awards",
+        "BRIT Awards",
+        "Grammy Awards",
+        "MTV Video Music Awards"
+      ],
+      "correctAnswer": "BRIT Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/live/1992-present"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which band performed Now I'm Here with Brian May during the opening sets of the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Metallica",
+        "Extreme",
+        "Def Leppard",
+        "Guns N' Roses"
+      ],
+      "correctAnswer": "Def Leppard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which band performed a medley of Queen songs during the opening sets of the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Def Leppard",
+        "Metallica",
+        "Guns N' Roses",
+        "Extreme"
+      ],
+      "correctAnswer": "Extreme",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which former Mott the Hoople singer performed All the Young Dudes at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Ian Hunter",
+        "Roger Daltrey",
+        "Robert Plant",
+        "Paul Young"
+      ],
+      "correctAnswer": "Ian Hunter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which guitarist joined David Bowie and Queen for Heroes at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Eric Clapton",
+        "Mick Ronson",
+        "Jeff Beck",
+        "Mark Knopfler"
+      ],
+      "correctAnswer": "Mick Ronson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which Queen acoustic song did George Michael perform at the Freddie Mercury Tribute Concert besides his performances of Somebody to Love and These Are the Days of Our Lives?",
+      "answers": [
+        "Love of My Life",
+        "Spread Your Wings",
+        "'39",
+        "You're My Best Friend"
+      ],
+      "correctAnswer": "'39",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Who sang The Show Must Go On with Queen and Tony Iommi at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "David Bowie",
+        "George Michael",
+        "Seal",
+        "Elton John"
+      ],
+      "correctAnswer": "Elton John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Queen",
+      "question": "Which song opened the main Queen set at the Freddie Mercury Tribute Concert?",
+      "answers": [
+        "Tie Your Mother Down",
+        "Hammer to Fall",
+        "I Want It All",
+        "Radio Ga Ga"
+      ],
+      "correctAnswer": "Tie Your Mother Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Queen",
+        "Artist: Queen",
+        "Live",
+        "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -13638,6 +13827,24 @@
       "reworded": 2,
       "notes": "1992 Ivor was for the double A-side, not solely Bohemian Rhapsody. 1981 Ivor film theme nomination was for Flash by Brian May; BAFTA nomination was for the film score by Queen and Howard Blake. Contemporary Record Business indexed extract supports Ivor nomination; direct PDF returned 403 and could not be inspected. Other older Ivors archive year pages did not expose results on direct opening.",
       "remaining": "Recheck two revised wordings and 604th question against wider bank; outstanding factual and semantic review, IDs and pictures."
+    },
+    "tributeFollowup": {
+      "added": [
+        "Which actress delivered a speech at the 1992 Freddie Mercury Tribute Concert?",
+        "At which awards ceremony was the Freddie Mercury Tribute Concert formally announced?",
+        "Which band performed Now I'm Here with Brian May during the opening sets of the Freddie Mercury Tribute Concert?",
+        "Which band performed a medley of Queen songs during the opening sets of the Freddie Mercury Tribute Concert?",
+        "Which former Mott the Hoople singer performed All the Young Dudes at the Freddie Mercury Tribute Concert?",
+        "Which guitarist joined David Bowie and Queen for Heroes at the Freddie Mercury Tribute Concert?",
+        "Which Queen acoustic song did George Michael perform at the Freddie Mercury Tribute Concert besides his performances of Somebody to Love and These Are the Days of Our Lives?",
+        "Who sang The Show Must Go On with Queen and Tony Iommi at the Freddie Mercury Tribute Concert?",
+        "Which song opened the main Queen set at the Freddie Mercury Tribute Concert?"
+      ],
+      "sources": [
+        "https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+        "https://www.queenonline.com/live/1992-present"
+      ],
+      "notes": "Compared with existing tribute questions and previous screening of all 14,100 original index rows for tribute-concert wording, Elizabeth Taylor, All the Young Dudes and Mick Ronson. Wider exact and semantic checks for these additions remain open."
     }
   }
 }
