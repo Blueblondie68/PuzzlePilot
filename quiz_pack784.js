@@ -7932,5 +7932,130 @@ module.exports = [
             "Production",
             "Source: https://www.starwars.com/news/9-things-you-never-knew-about-the-ewok-adventure"
         ]
+    },
+    {
+        "id": "film_5932",
+        "question": "Which pair of categories did Star Wars: A New Hope win at the 1979 BAFTAs?",
+        "answers": [
+            "Film Editing and Production Design",
+            "Production Design and Costume Design",
+            "Original Film Music and Film",
+            "Original Film Music and Soundtrack"
+        ],
+        "correctAnswer": "Original Film Music and Soundtrack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Wars: A New Hope",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: A New Hope",
+            "1977",
+            "Science Fiction",
+            "Character: Leia Organa",
+            "Actor: Carrie Fisher",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1979"
+        ]
+    },
+    {
+        "id": "film_5933",
+        "question": "Which BAFTA did John Williams win for Star Wars: The Empire Strikes Back?",
+        "answers": [
+            "Original Film Music",
+            "Sound",
+            "Production Design",
+            "Film Editing"
+        ],
+        "correctAnswer": "Original Film Music",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Wars: The Empire Strikes Back",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: The Empire Strikes Back",
+            "1980",
+            "Science Fiction",
+            "Character: Luke Skywalker",
+            "Actor: Mark Hamill",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1981"
+        ]
+    },
+    {
+        "id": "film_5934",
+        "question": "Which BAFTA craft category did Star Wars: Return of the Jedi win?",
+        "answers": [
+            "Production Design",
+            "Special Visual Effects",
+            "Sound",
+            "Costume Design"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Wars: Return of the Jedi",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: Return of the Jedi",
+            "1983",
+            "Science Fiction",
+            "Character: Leia Organa",
+            "Actor: Carrie Fisher",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=1984"
+        ]
+    },
+    {
+        "id": "film_5935",
+        "question": "Which BAFTA craft category did Star Wars: The Force Awakens win in 2016?",
+        "answers": [
+            "Sound",
+            "Production Design",
+            "Special Visual Effects",
+            "Original Music"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Wars: The Force Awakens",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: The Force Awakens",
+            "2015",
+            "Science Fiction",
+            "Character: Luke Skywalker",
+            "Actor: Mark Hamill",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2016"
+        ]
+    },
+    {
+        "id": "film_5936",
+        "question": "Which two categories brought Star Wars: The Last Jedi BAFTA nominations?",
+        "answers": [
+            "Original Music and Editing",
+            "Costume Design and Production Design",
+            "Sound and Cinematography",
+            "Sound and Special Visual Effects"
+        ],
+        "correctAnswer": "Sound and Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Star Wars: The Last Jedi",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: The Last Jedi",
+            "2017",
+            "Science Fiction",
+            "Character: Leia Organa",
+            "Actor: Carrie Fisher",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/?award-year=2018"
+        ]
     }
 ];
