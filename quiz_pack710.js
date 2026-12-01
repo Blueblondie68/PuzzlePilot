@@ -10082,5 +10082,105 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/songs/no-time-to-die-from-no-time-to-die/"
         ]
+    },
+    {
+        "id": "film_5826",
+        "question": "In The Living Daylights, what is the English meaning of the message on the balloon Bond finds after Saunders dies?",
+        "answers": [
+            "Trust no one",
+            "Death to spies",
+            "For the motherland",
+            "Traitors will pay"
+        ],
+        "correctAnswer": "Death to spies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Living Daylights",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Living Daylights",
+            "1987",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/the-death-of-saunders/"
+        ]
+    },
+    {
+        "id": "film_5827",
+        "question": "How does Sanchez use Professor Joe Butcher’s television broadcasts in Licence to Kill?",
+        "answers": [
+            "To advertise his casino to foreign tourists",
+            "To threaten the President of Isthmus",
+            "To pass coded messages about drug sales",
+            "To identify the agents investigating him"
+        ],
+        "correctAnswer": "To pass coded messages about drug sales",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Licence to Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Licence to Kill",
+            "1989",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/focus-week-franz-sanchez/"
+        ]
+    },
+    {
+        "id": "film_5828",
+        "question": "Who plays Dr Kaufmann, the assassin sent after Paris Carver in Tomorrow Never Dies?",
+        "answers": [
+            "Götz Otto",
+            "Ricky Jay",
+            "Joe Don Baker",
+            "Vincent Schiavelli"
+        ],
+        "correctAnswer": "Vincent Schiavelli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Tomorrow Never Dies",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Tomorrow Never Dies",
+            "1997",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/49/?cat=posters&id=dad"
+        ]
+    },
+    {
+        "id": "film_5829",
+        "question": "Who plays oil magnate Sir Robert King in The World Is Not Enough?",
+        "answers": [
+            "David Calder",
+            "Robbie Coltrane",
+            "Colin Salmon",
+            "Michael Kitchen"
+        ],
+        "correctAnswer": "David Calder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The World Is Not Enough",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The World Is Not Enough",
+            "1999",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/47/?cat=missions&id=drno"
+        ]
     }
 ];

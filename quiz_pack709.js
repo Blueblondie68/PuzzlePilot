@@ -8633,5 +8633,80 @@ module.exports = [
             "Storyline",
             "Source: https://www.007.com/focus-of-the-week-ernst-stavro-blofeld-telly-savalas/"
         ]
+    },
+    {
+        "id": "film_5823",
+        "question": "Which film beat The Spy Who Loved Me to the 1978 Oscar for Original Score?",
+        "answers": [
+            "Close Encounters of the Third Kind",
+            "Julia",
+            "Star Wars",
+            "Mohammad – Messenger of God"
+        ],
+        "correctAnswer": "Star Wars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1978"
+        ]
+    },
+    {
+        "id": "film_5824",
+        "question": "Who plays Bibi Dahl’s trainer Jacoba Brink in For Your Eyes Only?",
+        "answers": [
+            "Lynn-Holly Johnson",
+            "Cassandra Harris",
+            "Carole Bouquet",
+            "Jill Bennett"
+        ],
+        "correctAnswer": "Jill Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "For Your Eyes Only",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: For Your Eyes Only",
+            "1981",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_fyeo.htm"
+        ]
+    },
+    {
+        "id": "film_5825",
+        "question": "Who performs Have No Fear, Bond Is Here over the end titles of the 1967 Casino Royale?",
+        "answers": [
+            "Mike Redway",
+            "Matt Monro",
+            "Herb Alpert",
+            "Tom Jones"
+        ],
+        "correctAnswer": "Mike Redway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Non-Eon James Bond film",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://www.007magazine.co.uk/factfiles/factfiles_cr67.htm"
+        ]
     }
 ];
