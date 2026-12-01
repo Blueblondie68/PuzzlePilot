@@ -1,7 +1,7 @@
 {
   "artist": "Aly & AJ",
   "proposedPack": null,
-  "status": "STAGING — 127 written questions; unallocated IDs; no live connection",
+  "status": "STAGING — 135 written questions; unallocated IDs; no live connection",
   "originalPacks": [],
   "questions": [
     {
@@ -2694,6 +2694,174 @@
         "Source: https://www.officialcharts.com/songs/aly-aj-potential-break-up-song/"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which position did Aly & AJ's Potential Breakup Song occupy in TIME magazine's Top 10 Songs of 2007?",
+      "answers": [
+        "2nd",
+        "5th",
+        "7th",
+        "9th"
+      ],
+      "correctAnswer": "9th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Awards",
+        "Source: https://content.time.com/time/specials/2007/article/0,28804,1686204_1686244_1690706,00.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ single was nominated in the Best Video That Rocks category at the 2006 Radio Disney Music Awards?",
+      "answers": [
+        "Walking on Sunshine",
+        "On the Ride",
+        "Chemicals React",
+        "No One"
+      ],
+      "correctAnswer": "Chemicals React",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Awards",
+        "Source: https://www.shineon-media.com/2006/11/16/vote-for-the-radio-disney-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ single featured in their 2006 Disney Channel film Cow Belles?",
+      "answers": [
+        "Hothouse",
+        "On the Ride",
+        "Potential Breakup Song",
+        "Like Whoa"
+      ],
+      "correctAnswer": "On the Ride",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Soundtracks",
+        "Source: https://dvdizzy.com/cowbelles-pressrelease.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which member of Aly & AJ's family is credited as a co-writer of their song On the Ride?",
+      "answers": [
+        "Their mother Carrie",
+        "Their father Mark",
+        "Their uncle",
+        "Their grandfather"
+      ],
+      "correctAnswer": "Their mother Carrie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Songwriting",
+        "Source: https://www.imdb.com/title/tt0489007/soundtrack/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "At what position did Aly & AJ's debut album Into the Rush peak on the Billboard 200?",
+      "answers": [
+        "15",
+        "22",
+        "65",
+        "36"
+      ],
+      "correctAnswer": "36",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.chartvault.fm/album/23235/into-the-rush-aly-and-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "How many weeks did Aly & AJ's Into the Rush spend on the Billboard 200?",
+      "answers": [
+        "36",
+        "24",
+        "65",
+        "18"
+      ],
+      "correctAnswer": "65",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Charts",
+        "Source: https://www.chartvault.fm/album/23235/into-the-rush-aly-and-aj"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Aly & AJ album received a US gold certification on 20 March 2006?",
+      "answers": [
+        "Ten Years",
+        "Into the Rush",
+        "Insomniatic",
+        "Acoustic Hearts of Winter"
+      ],
+      "correctAnswer": "Into the Rush",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Certifications",
+        "Source: https://www.bestsellingalbums.org/album/2115"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "Aly & AJ",
+      "question": "Which Disney-owned record label released Aly & AJ's debut album Into the Rush?",
+      "answers": [
+        "Hollywood Records",
+        "Walt Disney Records",
+        "Capitol Records",
+        "Virgin Records"
+      ],
+      "correctAnswer": "Hollywood Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Aly & AJ",
+        "Artist: Aly & AJ",
+        "Labels",
+        "Source: https://www.jesusfreakhideout.com/news/July05.asp"
+      ],
+      "dailyEligible": true
     }
   ],
   "checks": {
@@ -2739,6 +2907,11 @@
       "date": "2026-11-30",
       "added": 11,
       "notes": "Directly inspected BMI nomination and result reports, official UK chart run, official artist news archive, and AllMusic holiday album credits. Two additional traditional carol lyrics use original public-domain texts. Six lyric items total. ZIP alias search independently rerun: 851 JS/JSON files, no matches. Exact bank-wide comparison still pending. Direct RIAA and other awards results unresolved."
+    },
+    "chartAndSoundtrackFollowup": {
+      "date": "2026-11-30",
+      "added": 8,
+      "notes": "Original TIME 2007 list, Official Charts individual chart runs, contemporary Disney DVD release, Radio Disney nomination report, and chart archive consulted. Gold certification dated 20 March 2006 supported by secondary certification archive; latest certification not asserted and direct RIAA record remains outstanding. Actual uploaded ZIP scanned across 851 JS/JSON files including alias variants and escaped ampersands; zero matches, max music ID 14453. Internal normalised prompt and option checks passed; newer/held comparisons pending."
     }
   },
   "outstanding": [
