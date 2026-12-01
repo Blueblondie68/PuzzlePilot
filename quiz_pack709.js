@@ -8458,5 +8458,180 @@ module.exports = [
             "Awards",
             "Source: https://goldenglobes.com/film/spy-who-loved-me-the/"
         ]
+    },
+    {
+        "id": "film_5816",
+        "question": "Who plays Professor Dent, the geologist working for Dr No in Dr. No?",
+        "answers": [
+            "Jack Lord",
+            "John Kitzmiller",
+            "Bernard Lee",
+            "Anthony Dawson"
+        ],
+        "correctAnswer": "Anthony Dawson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/page/5/?cat=trailers&id=tb"
+        ]
+    },
+    {
+        "id": "film_5817",
+        "question": "Who designed the main titles for Dr. No?",
+        "answers": [
+            "Maurice Binder",
+            "Robert Brownjohn",
+            "Daniel Kleinman",
+            "Saul Bass"
+        ],
+        "correctAnswer": "Maurice Binder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/page/54/?cat=missions&id=drno"
+        ]
+    },
+    {
+        "id": "film_5818",
+        "question": "Who plays Vida, one of the two women who fight at the camp in From Russia with Love?",
+        "answers": [
+            "Martine Beswick",
+            "Aliza Gur",
+            "Daniela Bianchi",
+            "Nadja Regin"
+        ],
+        "correctAnswer": "Aliza Gur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "From Russia with Love",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: From Russia with Love",
+            "1963",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.gettyimages.co.uk/detail/news-photo/english-actress-martine-beswick-and-israeli-actress-aliza-news-photo/523219849"
+        ]
+    },
+    {
+        "id": "film_5819",
+        "question": "Who plays Felix Leiter, the CIA contact who asks Bond to look into Goldfinger’s activities in Miami in Goldfinger?",
+        "answers": [
+            "Jack Lord",
+            "Rik Van Nutter",
+            "Cec Linder",
+            "Norman Burton"
+        ],
+        "correctAnswer": "Cec Linder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Spy Films",
+            "Cast",
+            "Source: https://www.007.com/focus-of-the-week-jill-masterson/"
+        ]
+    },
+    {
+        "id": "film_5820",
+        "question": "Which former RAF wing commander designed the autogyro used as Little Nellie in You Only Live Twice?",
+        "answers": [
+            "Ken Adam",
+            "Bill Suitor",
+            "John Stears",
+            "Ken Wallis"
+        ],
+        "correctAnswer": "Ken Wallis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/you-only-live-twice-2/"
+        ]
+    },
+    {
+        "id": "film_5821",
+        "question": "Who performs Do You Know How Christmas Trees Are Grown? on the soundtrack to On Her Majesty’s Secret Service?",
+        "answers": [
+            "Nina",
+            "Lulu",
+            "Shirley Bassey",
+            "Nancy Sinatra"
+        ],
+        "correctAnswer": "Nina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Spy Films",
+            "Music",
+            "Source: https://www.007.com/on-her-majestys-secret-service-remastered-expanded-2-cd-release/"
+        ]
+    },
+    {
+        "id": "film_5822",
+        "question": "What aristocratic title does Blofeld claim in On Her Majesty’s Secret Service?",
+        "answers": [
+            "Count Lippe",
+            "Comte Balthazar de Bleuchamp",
+            "Comte de Rochefort",
+            "Prince Kamal Khan"
+        ],
+        "correctAnswer": "Comte Balthazar de Bleuchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Spy Films",
+            "Storyline",
+            "Source: https://www.007.com/focus-of-the-week-ernst-stavro-blofeld-telly-savalas/"
+        ]
     }
 ];
