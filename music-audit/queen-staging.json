@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 written questions; internal format and targeted semantic screening and original 14,100-row index screening completed; wider-bank exact checks recorded. Remaining targeted factual and wider-bank semantic verification, IDs and pictures.",
+  "status": "STAGING — 615 written questions with provisional IDs music_18966–music_19580; no live changes. Outstanding targeted factual and wider-bank semantic checks, final ZIP/full-bank ID clearance and pictures.",
   "originalPacks": [
     1,
     4,
@@ -34,7 +34,8 @@
         "Career",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18966"
     },
     {
       "category": "Music",
@@ -55,7 +56,8 @@
         "Career",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18967"
     },
     {
       "category": "Music",
@@ -76,7 +78,8 @@
         "Career",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18968"
     },
     {
       "category": "Music",
@@ -97,7 +100,8 @@
         "Career",
         "Source: https://www.queenonline.com/john_deacon"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18969"
     },
     {
       "category": "Music",
@@ -118,7 +122,8 @@
         "Albums",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18970"
     },
     {
       "category": "Music",
@@ -139,7 +144,8 @@
         "Singles",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18971"
     },
     {
       "category": "Music",
@@ -160,7 +166,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18972"
     },
     {
       "category": "Music",
@@ -181,7 +188,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18973"
     },
     {
       "category": "Music",
@@ -202,7 +210,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18974"
     },
     {
       "category": "Music",
@@ -223,7 +232,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18975"
     },
     {
       "category": "Music",
@@ -244,7 +254,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18976"
     },
     {
       "category": "Music",
@@ -265,7 +276,8 @@
         "Production",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18977"
     },
     {
       "category": "Music",
@@ -286,7 +298,8 @@
         "Production",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18978"
     },
     {
       "category": "Music",
@@ -307,7 +320,8 @@
         "Record labels",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18979"
     },
     {
       "category": "Music",
@@ -328,7 +342,8 @@
         "Record labels",
         "Source: https://brianmay.com/queen-news/2024/09/press-release-queen-i-queen-remixed-remastered-and-expanded-out-october-25/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18980"
     },
     {
       "category": "Music",
@@ -349,7 +364,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-i-queen-remixed-remastered-and-expanded-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18981"
     },
     {
       "category": "Music",
@@ -370,7 +386,8 @@
         "Albums",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18982"
     },
     {
       "category": "Music",
@@ -391,7 +408,8 @@
         "Albums",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18983"
     },
     {
       "category": "Music",
@@ -412,7 +430,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18984"
     },
     {
       "category": "Music",
@@ -433,7 +452,8 @@
         "Albums",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18985"
     },
     {
       "category": "Music",
@@ -454,7 +474,8 @@
         "Songwriting",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18986"
     },
     {
       "category": "Music",
@@ -475,7 +496,8 @@
         "Songwriting",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18987"
     },
     {
       "category": "Music",
@@ -496,7 +518,8 @@
         "Songwriting",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18988"
     },
     {
       "category": "Music",
@@ -517,7 +540,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18989"
     },
     {
       "category": "Music",
@@ -538,7 +562,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18990"
     },
     {
       "category": "Music",
@@ -559,7 +584,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18991"
     },
     {
       "category": "Music",
@@ -580,7 +606,8 @@
         "B-sides",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Queen_II"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18992"
     },
     {
       "category": "Music",
@@ -601,7 +628,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18993"
     },
     {
       "category": "Music",
@@ -622,7 +650,8 @@
         "Charts",
         "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18994"
     },
     {
       "category": "Music",
@@ -643,7 +672,8 @@
         "Charts",
         "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18995"
     },
     {
       "category": "Music",
@@ -664,7 +694,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/singles-chart/19741110/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18996"
     },
     {
       "category": "Music",
@@ -685,7 +716,8 @@
         "Charts",
         "Source: https://ultimatequeen.net/miscellaneous/statistics/singles-queen-week-by-week.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18997"
     },
     {
       "category": "Music",
@@ -706,7 +738,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18998"
     },
     {
       "category": "Music",
@@ -727,7 +760,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_18999"
     },
     {
       "category": "Music",
@@ -748,7 +782,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19000"
     },
     {
       "category": "Music",
@@ -769,7 +804,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19001"
     },
     {
       "category": "Music",
@@ -790,7 +826,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19002"
     },
     {
       "category": "Music",
@@ -811,7 +848,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19003"
     },
     {
       "category": "Music",
@@ -832,7 +870,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19004"
     },
     {
       "category": "Music",
@@ -853,7 +892,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19005"
     },
     {
       "category": "Music",
@@ -874,7 +914,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19006"
     },
     {
       "category": "Music",
@@ -895,7 +936,8 @@
         "Instruments",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19007"
     },
     {
       "category": "Music",
@@ -916,7 +958,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/queen-51-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19008"
     },
     {
       "category": "Music",
@@ -937,7 +980,8 @@
         "Albums",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19009"
     },
     {
       "category": "Music",
@@ -958,7 +1002,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19010"
     },
     {
       "category": "Music",
@@ -979,7 +1024,8 @@
         "Vocals",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19011"
     },
     {
       "category": "Music",
@@ -1000,7 +1046,8 @@
         "Vocals",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19012"
     },
     {
       "category": "Music",
@@ -1021,7 +1068,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19013"
     },
     {
       "category": "Music",
@@ -1042,7 +1090,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19014"
     },
     {
       "category": "Music",
@@ -1063,7 +1112,8 @@
         "Production",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19015"
     },
     {
       "category": "Music",
@@ -1084,7 +1134,8 @@
         "Albums",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19016"
     },
     {
       "category": "Music",
@@ -1105,7 +1156,8 @@
         "Albums",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19017"
     },
     {
       "category": "Music",
@@ -1126,7 +1178,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19018"
     },
     {
       "category": "Music",
@@ -1147,7 +1200,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19019"
     },
     {
       "category": "Music",
@@ -1168,7 +1222,8 @@
         "Career",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19020"
     },
     {
       "category": "Music",
@@ -1189,7 +1244,8 @@
         "Tours",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19021"
     },
     {
       "category": "Music",
@@ -1210,7 +1266,8 @@
         "Tours",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19022"
     },
     {
       "category": "Music",
@@ -1231,7 +1288,8 @@
         "Charts",
         "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19023"
     },
     {
       "category": "Music",
@@ -1252,7 +1310,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/queen-ii-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19024"
     },
     {
       "category": "Music",
@@ -1273,7 +1332,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-ii-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19025"
     },
     {
       "category": "Music",
@@ -1294,7 +1354,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19026"
     },
     {
       "category": "Music",
@@ -1315,7 +1376,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19027"
     },
     {
       "category": "Music",
@@ -1336,7 +1398,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/albums/queen-sheer-heart-attack/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19028"
     },
     {
       "category": "Music",
@@ -1357,7 +1420,8 @@
         "Charts",
         "Source: https://shorefire.com/releases/entry/queen-studio-album-discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19029"
     },
     {
       "category": "Music",
@@ -1378,7 +1442,8 @@
         "Production",
         "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19030"
     },
     {
       "category": "Music",
@@ -1399,7 +1464,8 @@
         "Production",
         "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19031"
     },
     {
       "category": "Music",
@@ -1420,7 +1486,8 @@
         "Production",
         "Source: https://www.queenonline.com/features/queen-in-the-welsh-marches-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19032"
     },
     {
       "category": "Music",
@@ -1441,7 +1508,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/sheer-heart-attack.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19033"
     },
     {
       "category": "Music",
@@ -1462,7 +1530,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-landmark-gig-live-at-the-rainbow-episode-2"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19034"
     },
     {
       "category": "Music",
@@ -1483,7 +1552,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1974"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19035"
     },
     {
       "category": "Music",
@@ -1504,7 +1574,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19036"
     },
     {
       "category": "Music",
@@ -1526,7 +1597,8 @@
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
         "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19037"
     },
     {
       "category": "Music",
@@ -1548,7 +1620,8 @@
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
         "Source: https://www.queenonline.com/features/the-year-1973-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19038"
     },
     {
       "category": "Music",
@@ -1569,7 +1642,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19039"
     },
     {
       "category": "Music",
@@ -1590,7 +1664,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19040"
     },
     {
       "category": "Music",
@@ -1611,7 +1686,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19041"
     },
     {
       "category": "Music",
@@ -1632,7 +1708,8 @@
         "Albums",
         "Source: https://musicbrainz.org/release/8b75d351-e511-42af-b0f4-ee10b2663469"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19042"
     },
     {
       "category": "Music",
@@ -1654,7 +1731,8 @@
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen",
         "Source: https://www.queenonline.com/news/sheer-heart-attack50-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19043"
     },
     {
       "category": "Music",
@@ -1675,7 +1753,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19044"
     },
     {
       "category": "Music",
@@ -1696,7 +1775,8 @@
         "Albums",
         "Source: https://store-au.queenonline.com/collections/a-night-at-the-opera"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19045"
     },
     {
       "category": "Music",
@@ -1717,7 +1797,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19046"
     },
     {
       "category": "Music",
@@ -1738,7 +1819,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19047"
     },
     {
       "category": "Music",
@@ -1759,7 +1841,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19048"
     },
     {
       "category": "Music",
@@ -1780,7 +1863,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19049"
     },
     {
       "category": "Music",
@@ -1801,7 +1885,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19050"
     },
     {
       "category": "Music",
@@ -1822,7 +1907,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19051"
     },
     {
       "category": "Music",
@@ -1843,7 +1929,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19052"
     },
     {
       "category": "Music",
@@ -1864,7 +1951,8 @@
         "Instruments",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19053"
     },
     {
       "category": "Music",
@@ -1885,7 +1973,8 @@
         "Vocals",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19054"
     },
     {
       "category": "Music",
@@ -1906,7 +1995,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-night-at-the-opera.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19055"
     },
     {
       "category": "Music",
@@ -1927,7 +2017,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19056"
     },
     {
       "category": "Music",
@@ -1948,7 +2039,8 @@
         "Titles",
         "Source: https://www.queenonline.com/news/queen-first-five-albums-re-issued-march-14th"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19057"
     },
     {
       "category": "Music",
@@ -1969,7 +2061,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19058"
     },
     {
       "category": "Music",
@@ -1990,7 +2083,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19059"
     },
     {
       "category": "Music",
@@ -2011,7 +2105,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19060"
     },
     {
       "category": "Music",
@@ -2032,7 +2127,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/bohemian-rhapsody-1-billion-views-on-you-tube"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19061"
     },
     {
       "category": "Music",
@@ -2053,7 +2149,8 @@
         "Career",
         "Source: https://queenonline.com/features/bohemian-rhapsody-at-40-a-little-silhouetto-of-bohemian-rhapsody-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19062"
     },
     {
       "category": "Music",
@@ -2074,7 +2171,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19063"
     },
     {
       "category": "Music",
@@ -2095,7 +2193,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-ogre-battle-episode-14"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19064"
     },
     {
       "category": "Music",
@@ -2116,7 +2215,8 @@
         "Production",
         "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19065"
     },
     {
       "category": "Music",
@@ -2137,7 +2237,8 @@
         "Production",
         "Source: https://store.queenonline.com/products/a-day-at-the-races-blue-marbled-vinyl"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19066"
     },
     {
       "category": "Music",
@@ -2158,7 +2259,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/a-day-at-the-races48-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19067"
     },
     {
       "category": "Music",
@@ -2179,7 +2281,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19068"
     },
     {
       "category": "Music",
@@ -2200,7 +2303,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19069"
     },
     {
       "category": "Music",
@@ -2221,7 +2325,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19070"
     },
     {
       "category": "Music",
@@ -2242,7 +2347,8 @@
         "Vocals",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19071"
     },
     {
       "category": "Music",
@@ -2263,7 +2369,8 @@
         "Singles",
         "Source: https://www.queenonline.com/news/press-release-queen-a-day-at-the-races-50th-anniversary-release"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19072"
     },
     {
       "category": "Music",
@@ -2284,7 +2391,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-in-japan-part-1-queenmania-episode-14"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19073"
     },
     {
       "category": "Music",
@@ -2305,7 +2413,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19074"
     },
     {
       "category": "Music",
@@ -2326,7 +2435,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19075"
     },
     {
       "category": "Music",
@@ -2347,7 +2457,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/a-day-at-the-races.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19076"
     },
     {
       "category": "Music",
@@ -2368,7 +2479,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/singles-chart/19761205/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19077"
     },
     {
       "category": "Music",
@@ -2389,7 +2501,8 @@
         "Tours",
         "Source: https://www.queenconcerts.com/live/queen/1976-summer.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19078"
     },
     {
       "category": "Music",
@@ -2410,7 +2523,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/news-of-the-world47-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19079"
     },
     {
       "category": "Music",
@@ -2431,7 +2545,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19080"
     },
     {
       "category": "Music",
@@ -2452,7 +2567,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/features/news-of-the-world-by-jim-jenkins"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19081"
     },
     {
       "category": "Music",
@@ -2473,7 +2589,8 @@
         "Production",
         "Source: https://musicbrainz.org/release/0060992e-439c-34b0-9aeb-9df1dcef23f3"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19082"
     },
     {
       "category": "Music",
@@ -2495,7 +2612,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19083"
     },
     {
       "category": "Music",
@@ -2517,7 +2635,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19084"
     },
     {
       "category": "Music",
@@ -2539,7 +2658,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19085"
     },
     {
       "category": "Music",
@@ -2560,7 +2680,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19086"
     },
     {
       "category": "Music",
@@ -2581,7 +2702,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/singles-chart/19771113/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19087"
     },
     {
       "category": "Music",
@@ -2603,7 +2725,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19088"
     },
     {
       "category": "Music",
@@ -2624,7 +2747,8 @@
         "Singles",
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19089"
     },
     {
       "category": "Music",
@@ -2645,7 +2769,8 @@
         "Albums",
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19090"
     },
     {
       "category": "Music",
@@ -2667,7 +2792,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19091"
     },
     {
       "category": "Music",
@@ -2689,7 +2815,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://www.queenpedia.com/index.php?title=News_Of_The_World"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19092"
     },
     {
       "category": "Music",
@@ -2711,7 +2838,8 @@
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm",
         "Source: https://prog-atlas.com/crossover-prog/queen/news-of-the-world/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19093"
     },
     {
       "category": "Music",
@@ -2732,7 +2860,8 @@
         "Titles",
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19094"
     },
     {
       "category": "Music",
@@ -2753,7 +2882,8 @@
         "Albums",
         "Source: https://ultimatequeen.net/queen/songs/news-of-the-world.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19095"
     },
     {
       "category": "Music",
@@ -2774,7 +2904,8 @@
         "Vocals",
         "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19096"
     },
     {
       "category": "Music",
@@ -2795,7 +2926,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/all-dead-all-dead-unheard-freddie-lead-vocal-and-new-animated-video"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19097"
     },
     {
       "category": "Music",
@@ -2816,7 +2948,8 @@
         "Music videos",
         "Source: https://brianmay.com/queen-news/2017/10/queen-unveil-unheard-freddie-mercury-vocals-in-alternative-version-of-all-dead-all-dead-with-animated-video/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19098"
     },
     {
       "category": "Music",
@@ -2837,7 +2970,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19099"
     },
     {
       "category": "Music",
@@ -2858,7 +2992,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/press-release-news-of-the-world-40th-anniversary-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19100"
     },
     {
       "category": "Music",
@@ -2880,7 +3015,8 @@
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
         "Source: https://www.queenonline.com/news/jazz46-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19101"
     },
     {
       "category": "Music",
@@ -2902,7 +3038,8 @@
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
         "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19102"
     },
     {
       "category": "Music",
@@ -2924,7 +3061,8 @@
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)",
         "Source: https://www.queenonline.com/news/jazz46-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19103"
     },
     {
       "category": "Music",
@@ -2946,7 +3084,8 @@
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
         "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19104"
     },
     {
       "category": "Music",
@@ -2967,7 +3106,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19105"
     },
     {
       "category": "Music",
@@ -2988,7 +3128,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19106"
     },
     {
       "category": "Music",
@@ -3009,7 +3150,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19107"
     },
     {
       "category": "Music",
@@ -3030,7 +3172,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19108"
     },
     {
       "category": "Music",
@@ -3051,7 +3194,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19109"
     },
     {
       "category": "Music",
@@ -3072,7 +3216,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19110"
     },
     {
       "category": "Music",
@@ -3093,7 +3238,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19111"
     },
     {
       "category": "Music",
@@ -3114,7 +3260,8 @@
         "Vocals",
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19112"
     },
     {
       "category": "Music",
@@ -3136,7 +3283,8 @@
         "Source: https://www.ultimatequeen.uk/queen/songs/jazz.htm",
         "Source: https://www.musik-sammler.de/release/queen-jazz-lp-279474/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19113"
     },
     {
       "category": "Music",
@@ -3157,7 +3305,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19114"
     },
     {
       "category": "Music",
@@ -3178,7 +3327,8 @@
         "Career",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-the-parties-episode-35"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19115"
     },
     {
       "category": "Music",
@@ -3199,7 +3349,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/live-killers-45-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19116"
     },
     {
       "category": "Music",
@@ -3220,7 +3371,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/live-killers-45-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19117"
     },
     {
       "category": "Music",
@@ -3241,7 +3393,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/live-killers-45-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19118"
     },
     {
       "category": "Music",
@@ -3262,7 +3415,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/features/the-story-of-love-of-my-life-now-credited-as-one-of-queens-finest-and-most-popular-songs-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19119"
     },
     {
       "category": "Music",
@@ -3283,7 +3437,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/the-game-44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19120"
     },
     {
       "category": "Music",
@@ -3305,7 +3460,8 @@
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
         "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19121"
     },
     {
       "category": "Music",
@@ -3327,7 +3483,8 @@
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
         "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19122"
     },
     {
       "category": "Music",
@@ -3348,7 +3505,8 @@
         "Albums",
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19123"
     },
     {
       "category": "Music",
@@ -3369,7 +3527,8 @@
         "Songwriting",
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19124"
     },
     {
       "category": "Music",
@@ -3390,7 +3549,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/19791125/750140/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19125"
     },
     {
       "category": "Music",
@@ -3411,7 +3571,8 @@
         "Charts",
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19126"
     },
     {
       "category": "Music",
@@ -3432,7 +3593,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19127"
     },
     {
       "category": "Music",
@@ -3454,7 +3616,8 @@
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm",
         "Source: https://www.shanesqueensite.com/project/play-the-game-single"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19128"
     },
     {
       "category": "Music",
@@ -3475,7 +3638,8 @@
         "B-sides",
         "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19129"
     },
     {
       "category": "Music",
@@ -3496,7 +3660,8 @@
         "B-sides",
         "Source: https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19130"
     },
     {
       "category": "Music",
@@ -3517,7 +3682,8 @@
         "Charts",
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19131"
     },
     {
       "category": "Music",
@@ -3538,7 +3704,8 @@
         "Charts",
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/single-chart-positions.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19132"
     },
     {
       "category": "Music",
@@ -3559,7 +3726,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19133"
     },
     {
       "category": "Music",
@@ -3580,7 +3748,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19134"
     },
     {
       "category": "Music",
@@ -3601,7 +3770,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19135"
     },
     {
       "category": "Music",
@@ -3622,7 +3792,8 @@
         "Titles",
         "Source: https://ultimatequeen.org/queen/songs/the-game.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19136"
     },
     {
       "category": "Music",
@@ -3643,7 +3814,8 @@
         "Film",
         "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19137"
     },
     {
       "category": "Music",
@@ -3664,7 +3836,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19138"
     },
     {
       "category": "Music",
@@ -3685,7 +3858,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19139"
     },
     {
       "category": "Music",
@@ -3706,7 +3880,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19140"
     },
     {
       "category": "Music",
@@ -3727,7 +3902,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/flash-gordon44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19141"
     },
     {
       "category": "Music",
@@ -3748,7 +3924,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19142"
     },
     {
       "category": "Music",
@@ -3769,7 +3946,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19143"
     },
     {
       "category": "Music",
@@ -3790,7 +3968,8 @@
         "Production",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19144"
     },
     {
       "category": "Music",
@@ -3811,7 +3990,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19145"
     },
     {
       "category": "Music",
@@ -3832,7 +4012,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/hot-space-42-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19146"
     },
     {
       "category": "Music",
@@ -3853,7 +4034,8 @@
         "Production",
         "Source: https://www.queenonline.com/news/hot-space-42-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19147"
     },
     {
       "category": "Music",
@@ -3874,7 +4056,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19148"
     },
     {
       "category": "Music",
@@ -3895,7 +4078,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19149"
     },
     {
       "category": "Music",
@@ -3916,7 +4100,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19150"
     },
     {
       "category": "Music",
@@ -3937,7 +4122,8 @@
         "Songwriting",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19151"
     },
     {
       "category": "Music",
@@ -3958,7 +4144,8 @@
         "B-sides",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19152"
     },
     {
       "category": "Music",
@@ -3979,7 +4166,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19153"
     },
     {
       "category": "Music",
@@ -4000,7 +4188,8 @@
         "Charts",
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=Hot_Space"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19154"
     },
     {
       "category": "Music",
@@ -4021,7 +4210,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19155"
     },
     {
       "category": "Music",
@@ -4042,7 +4232,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19156"
     },
     {
       "category": "Music",
@@ -4063,7 +4254,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/hot-space.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19157"
     },
     {
       "category": "Music",
@@ -4084,7 +4276,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1982"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19158"
     },
     {
       "category": "Music",
@@ -4105,7 +4298,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/the-works-40-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19159"
     },
     {
       "category": "Music",
@@ -4126,7 +4320,8 @@
         "Charts",
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/album-chart-positions.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19160"
     },
     {
       "category": "Music",
@@ -4148,7 +4343,8 @@
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)",
         "Source: https://www.queenonline.com/news/the-works-40-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19161"
     },
     {
       "category": "Music",
@@ -4169,7 +4365,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/radio-ga-ga-the-biggest-radio-singles-on-the-official-chart__19940/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19162"
     },
     {
       "category": "Music",
@@ -4190,7 +4387,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/the-works-40-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19163"
     },
     {
       "category": "Music",
@@ -4211,7 +4409,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19164"
     },
     {
       "category": "Music",
@@ -4232,7 +4431,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19165"
     },
     {
       "category": "Music",
@@ -4253,7 +4453,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19166"
     },
     {
       "category": "Music",
@@ -4274,7 +4475,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19167"
     },
     {
       "category": "Music",
@@ -4295,7 +4497,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19168"
     },
     {
       "category": "Music",
@@ -4316,7 +4519,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19169"
     },
     {
       "category": "Music",
@@ -4337,7 +4541,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19170"
     },
     {
       "category": "Music",
@@ -4358,7 +4563,8 @@
         "Titles",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19171"
     },
     {
       "category": "Music",
@@ -4379,7 +4585,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19172"
     },
     {
       "category": "Music",
@@ -4400,7 +4607,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1984"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19173"
     },
     {
       "category": "Music",
@@ -4421,7 +4629,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1985"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19174"
     },
     {
       "category": "Music",
@@ -4442,7 +4651,8 @@
         "Live Aid",
         "Source: https://store.queenonline.com/products/live-aid-poster"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19175"
     },
     {
       "category": "Music",
@@ -4463,7 +4673,8 @@
         "Live Aid",
         "Source: https://store.queenonline.com/products/live-aid-poster"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19176"
     },
     {
       "category": "Music",
@@ -4484,7 +4695,8 @@
         "Live Aid",
         "Source: https://store.queenonline.com/products/live-aid-poster"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19177"
     },
     {
       "category": "Music",
@@ -4505,7 +4717,8 @@
         "Live Aid",
         "Source: https://store.queenonline.com/products/live-aid-poster"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19178"
     },
     {
       "category": "Music",
@@ -4526,7 +4739,8 @@
         "Live Aid",
         "Source: https://store.queenonline.com/products/live-aid-poster"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19179"
     },
     {
       "category": "Music",
@@ -4547,7 +4761,8 @@
         "Film",
         "Source: https://en.wikipedia.org/wiki/One_Vision"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19180"
     },
     {
       "category": "Music",
@@ -4568,7 +4783,8 @@
         "Singles",
         "Source: https://en.wikipedia.org/wiki/One_Vision"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19181"
     },
     {
       "category": "Music",
@@ -4589,7 +4805,8 @@
         "Film",
         "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19182"
     },
     {
       "category": "Music",
@@ -4610,7 +4827,8 @@
         "Film",
         "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19183"
     },
     {
       "category": "Music",
@@ -4631,7 +4849,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/a-kind-of-magic-38-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19184"
     },
     {
       "category": "Music",
@@ -4652,7 +4871,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19185"
     },
     {
       "category": "Music",
@@ -4673,7 +4893,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19186"
     },
     {
       "category": "Music",
@@ -4694,7 +4915,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19187"
     },
     {
       "category": "Music",
@@ -4715,7 +4937,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-queen-at-the-movies-take-2-highlander-episode-32"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19188"
     },
     {
       "category": "Music",
@@ -4736,7 +4959,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19189"
     },
     {
       "category": "Music",
@@ -4757,7 +4981,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19190"
     },
     {
       "category": "Music",
@@ -4778,7 +5003,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19191"
     },
     {
       "category": "Music",
@@ -4799,7 +5025,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-a-kind-of-magic-episode-39"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19192"
     },
     {
       "category": "Music",
@@ -4820,7 +5047,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19193"
     },
     {
       "category": "Music",
@@ -4841,7 +5069,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19194"
     },
     {
       "category": "Music",
@@ -4862,7 +5091,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/features/animation-in-queen-videos-its-magicfan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19195"
     },
     {
       "category": "Music",
@@ -4883,7 +5113,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-who-wants-to-live-forever-episode-12"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19196"
     },
     {
       "category": "Music",
@@ -4904,7 +5135,8 @@
         "Titles",
         "Source: https://en.wikipedia.org/wiki/A_Kind_of_Magic"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19197"
     },
     {
       "category": "Music",
@@ -4925,7 +5157,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1986"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19198"
     },
     {
       "category": "Music",
@@ -4946,7 +5179,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1986"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19199"
     },
     {
       "category": "Music",
@@ -4967,7 +5201,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1986"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19200"
     },
     {
       "category": "Music",
@@ -4988,7 +5223,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19201"
     },
     {
       "category": "Music",
@@ -5009,7 +5245,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/the-miracle-35-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19202"
     },
     {
       "category": "Music",
@@ -5030,7 +5267,8 @@
         "Artwork",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19203"
     },
     {
       "category": "Music",
@@ -5051,7 +5289,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19204"
     },
     {
       "category": "Music",
@@ -5072,7 +5311,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19205"
     },
     {
       "category": "Music",
@@ -5093,7 +5333,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19206"
     },
     {
       "category": "Music",
@@ -5114,7 +5355,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-miracle.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19207"
     },
     {
       "category": "Music",
@@ -5135,7 +5377,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19208"
     },
     {
       "category": "Music",
@@ -5156,7 +5399,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19209"
     },
     {
       "category": "Music",
@@ -5177,7 +5421,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19210"
     },
     {
       "category": "Music",
@@ -5198,7 +5443,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19211"
     },
     {
       "category": "Music",
@@ -5219,7 +5465,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19212"
     },
     {
       "category": "Music",
@@ -5240,7 +5487,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19213"
     },
     {
       "category": "Music",
@@ -5261,7 +5509,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19214"
     },
     {
       "category": "Music",
@@ -5282,7 +5531,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19215"
     },
     {
       "category": "Music",
@@ -5303,7 +5553,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19216"
     },
     {
       "category": "Music",
@@ -5324,7 +5575,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/watch-queen-release-newly-created-video-for-face-it-alone"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19217"
     },
     {
       "category": "Music",
@@ -5345,7 +5597,8 @@
         "Albums",
         "Source: https://www.pcpki.com/queen/innuendo/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19218"
     },
     {
       "category": "Music",
@@ -5366,7 +5619,8 @@
         "Production",
         "Source: https://queenpedia.com/index.php?title=Innuendo_%28album%29"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19219"
     },
     {
       "category": "Music",
@@ -5387,7 +5641,8 @@
         "Collaborations",
         "Source: https://www.pcpki.com/queen/innuendo/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19220"
     },
     {
       "category": "Music",
@@ -5408,7 +5663,8 @@
         "Albums",
         "Source: https://www.pcpki.com/queen/innuendo/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19221"
     },
     {
       "category": "Music",
@@ -5429,7 +5685,8 @@
         "Singles",
         "Source: https://ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19222"
     },
     {
       "category": "Music",
@@ -5450,7 +5707,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19223"
     },
     {
       "category": "Music",
@@ -5471,7 +5729,8 @@
         "Titles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/innuendo.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19224"
     },
     {
       "category": "Music",
@@ -5492,7 +5751,8 @@
         "Career",
         "Source: https://www.vanityfair.com/hollywood/2018/11/freddie-mercury-and-his-love-affair-with-his-cats"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19225"
     },
     {
       "category": "Music",
@@ -5513,7 +5773,8 @@
         "Albums",
         "Source: https://www.pcpki.com/queen/innuendo/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19226"
     },
     {
       "category": "Music",
@@ -5534,7 +5795,8 @@
         "Albums",
         "Source: https://www.pcpki.com/queen/innuendo/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19227"
     },
     {
       "category": "Music",
@@ -5555,7 +5817,8 @@
         "Charts",
         "Source: https://en.wikipedia.org/wiki/Queen_discography"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19228"
     },
     {
       "category": "Music",
@@ -5576,7 +5839,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19229"
     },
     {
       "category": "Music",
@@ -5597,7 +5861,8 @@
         "Albums",
         "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19230"
     },
     {
       "category": "Music",
@@ -5618,7 +5883,8 @@
         "Collaborations",
         "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19231"
     },
     {
       "category": "Music",
@@ -5639,7 +5905,8 @@
         "Collaborations",
         "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19232"
     },
     {
       "category": "Music",
@@ -5660,7 +5927,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/queen-the-greatest-made-in-heaven-episode-41"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19233"
     },
     {
       "category": "Music",
@@ -5681,7 +5949,8 @@
         "Albums",
         "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19234"
     },
     {
       "category": "Music",
@@ -5702,7 +5971,8 @@
         "Recording",
         "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19235"
     },
     {
       "category": "Music",
@@ -5723,7 +5993,8 @@
         "Vocals",
         "Source: https://en.wikipedia.org/wiki/Mother_Love_%28song%29"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19236"
     },
     {
       "category": "Music",
@@ -5744,7 +6015,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/press-release-queen-the-studio-experience-montreux-"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19237"
     },
     {
       "category": "Music",
@@ -5765,7 +6037,8 @@
         "Titles",
         "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19238"
     },
     {
       "category": "Music",
@@ -5786,7 +6059,8 @@
         "Titles",
         "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19239"
     },
     {
       "category": "Music",
@@ -5807,7 +6081,8 @@
         "Albums",
         "Source: https://store-au.queenonline.com/products/made-in-heaven-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19240"
     },
     {
       "category": "Music",
@@ -5828,7 +6103,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19241"
     },
     {
       "category": "Music",
@@ -5849,7 +6125,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19242"
     },
     {
       "category": "Music",
@@ -5870,7 +6147,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19243"
     },
     {
       "category": "Music",
@@ -5891,7 +6169,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19244"
     },
     {
       "category": "Music",
@@ -5912,7 +6191,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19245"
     },
     {
       "category": "Music",
@@ -5933,7 +6213,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19246"
     },
     {
       "category": "Music",
@@ -5954,7 +6235,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19247"
     },
     {
       "category": "Music",
@@ -5975,7 +6257,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19248"
     },
     {
       "category": "Music",
@@ -5996,7 +6279,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19249"
     },
     {
       "category": "Music",
@@ -6017,7 +6301,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19250"
     },
     {
       "category": "Music",
@@ -6038,7 +6323,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19251"
     },
     {
       "category": "Music",
@@ -6059,7 +6345,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19252"
     },
     {
       "category": "Music",
@@ -6080,7 +6367,8 @@
         "Tribute",
         "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-25-years-on-by-jim-jenkins-1"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19253"
     },
     {
       "category": "Music",
@@ -6101,7 +6389,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19254"
     },
     {
       "category": "Music",
@@ -6122,7 +6411,8 @@
         "Live albums",
         "Source: https://store-au.queenonline.com/collections/live-at-wembley-stadium"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19255"
     },
     {
       "category": "Music",
@@ -6143,7 +6433,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19256"
     },
     {
       "category": "Music",
@@ -6164,7 +6455,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/press-release-queen-rock-montreal-exclusively-in-imax-cinemas-in-cinemas-today"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19257"
     },
     {
       "category": "Music",
@@ -6185,7 +6477,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/live/1982"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19258"
     },
     {
       "category": "Music",
@@ -6206,7 +6499,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/queen-budapest-out-today"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19259"
     },
     {
       "category": "Music",
@@ -6227,7 +6521,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/queen-budapest-out-today"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19260"
     },
     {
       "category": "Music",
@@ -6248,7 +6543,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/queen-budapest-out-today"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19261"
     },
     {
       "category": "Music",
@@ -6269,7 +6565,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19262"
     },
     {
       "category": "Music",
@@ -6290,7 +6587,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19263"
     },
     {
       "category": "Music",
@@ -6311,7 +6609,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19264"
     },
     {
       "category": "Music",
@@ -6332,7 +6631,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/press-release-greatest-hits-becomes-first-album-to-reach-7-million-uk-chart-sales"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19265"
     },
     {
       "category": "Music",
@@ -6353,7 +6653,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/news/out-today-the-platinum-collection-on-coloured-vinyl"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19266"
     },
     {
       "category": "Music",
@@ -6374,7 +6675,8 @@
         "Collaborations",
         "Source: https://www.queenonline.com/queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19267"
     },
     {
       "category": "Music",
@@ -6395,7 +6697,8 @@
         "Live albums",
         "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19268"
     },
     {
       "category": "Music",
@@ -6416,7 +6719,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19269"
     },
     {
       "category": "Music",
@@ -6437,7 +6741,8 @@
         "Albums",
         "Source: https://en.wikipedia.org/wiki/The_Cosmos_Rocks"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19270"
     },
     {
       "category": "Music",
@@ -6458,7 +6763,8 @@
         "Charity",
         "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19271"
     },
     {
       "category": "Music",
@@ -6479,7 +6785,8 @@
         "Charity",
         "Source: https://www.queenonline.com/news/queen-the-greatest-mandelas-call-episode-44"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19272"
     },
     {
       "category": "Music",
@@ -6500,7 +6807,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19273"
     },
     {
       "category": "Music",
@@ -6521,7 +6829,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/now-streaming-queen-paul-rodgers-live-in-ukraine-2008-youtube-special-raising-funds-for-ukraine-relief"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19274"
     },
     {
       "category": "Music",
@@ -6542,7 +6851,8 @@
         "Collaborations",
         "Source: https://www.queenonline.com/queen"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19275"
     },
     {
       "category": "Music",
@@ -6563,7 +6873,8 @@
         "Live albums",
         "Source: https://www.queenonline.com/news/out-now-queen-adam-lambert-live-around-the-world?prev_filter=10-2020"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19276"
     },
     {
       "category": "Music",
@@ -6584,7 +6895,8 @@
         "Charts",
         "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19277"
     },
     {
       "category": "Music",
@@ -6605,7 +6917,8 @@
         "Charity",
         "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19278"
     },
     {
       "category": "Music",
@@ -6626,7 +6939,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/queen-the-greatest-a-decade-of-queen-adam-lambert-part-2-episode-50"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19279"
     },
     {
       "category": "Music",
@@ -6647,7 +6961,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/news/kizuna-album-to-be-released-on-2lp-vinyl-plus-paper-sleeve-cd-titles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19280"
     },
     {
       "category": "Music",
@@ -6668,7 +6983,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/queen/16364/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19281"
     },
     {
       "category": "Music",
@@ -6689,7 +7005,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/queen/16364/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19282"
     },
     {
       "category": "Music",
@@ -6710,7 +7027,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/queen/16364/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19283"
     },
     {
       "category": "Music",
@@ -6731,7 +7049,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/queen/16364/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19284"
     },
     {
       "category": "Music",
@@ -6752,7 +7071,8 @@
         "Awards",
         "Source: https://www.grammy.com/artists/queen/16364/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19285"
     },
     {
       "category": "Music",
@@ -6774,7 +7094,8 @@
         "Source: https://www.grammy.com/news/hal-blaine-neil-diamond-emmylou-harris-louis-jordan-meters-queen-and-tina-turner-be/",
         "Source: https://www.grammy.com/awards/lifetime-achievement-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19286"
     },
     {
       "category": "Music",
@@ -6796,7 +7117,8 @@
         "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
         "Source: https://www.grammy.com/awards/hall-of-fame-award/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19287"
     },
     {
       "category": "Music",
@@ -6818,7 +7140,8 @@
         "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/",
         "Source: https://www.grammy.com/awards/hall-of-fame-award/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19288"
     },
     {
       "category": "Music",
@@ -6839,7 +7162,8 @@
         "Awards",
         "Source: https://www.brits.co.uk/history/the-brits-1990/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19289"
     },
     {
       "category": "Music",
@@ -6860,7 +7184,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/queen-receive-global-icon-award-2011-mtv-ema?prev_filter=11-2011"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19290"
     },
     {
       "category": "Music",
@@ -6881,7 +7206,8 @@
         "Awards",
         "Source: https://www.brits.co.uk/history/the-brits-1992/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19291"
     },
     {
       "category": "Music",
@@ -6903,7 +7229,8 @@
         "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-the-evening-sale/freddie-mercurys-ivor-novello-award-for-bohemian?locale=en",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19292"
     },
     {
       "category": "Music",
@@ -6924,7 +7251,8 @@
         "Awards",
         "Source: https://rockhall.com/inductees/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19293"
     },
     {
       "category": "Music",
@@ -6945,7 +7273,8 @@
         "Awards",
         "Source: https://www.songhall.org/shof-gala/2003-award-and-induction-ceremony"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19294"
     },
     {
       "category": "Music",
@@ -6966,7 +7295,8 @@
         "Awards",
         "Source: https://www.guinnessworldrecords.com/world-records/101509-first-group-inducted-into-the-songwriters-hall-of-fame"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19295"
     },
     {
       "category": "Music",
@@ -6987,7 +7317,8 @@
         "Awards",
         "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19296"
     },
     {
       "category": "Music",
@@ -7008,7 +7339,8 @@
         "Awards",
         "Source: https://www.prnewswire.com/news-releases/lady-gaga-dominates-the-2011-mtv-ema-133330103.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19297"
     },
     {
       "category": "Music",
@@ -7029,7 +7361,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/queen-close-mtv-ema-show-adam-lambert?prev_filter=11-2011"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19298"
     },
     {
       "category": "Music",
@@ -7050,7 +7383,8 @@
         "Musicals",
         "Source: https://www.queenonline.com/wwry/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19299"
     },
     {
       "category": "Music",
@@ -7071,7 +7405,8 @@
         "Musicals",
         "Source: https://officiallondontheatre.com/news/queen-musical-celebrates-decade-of-rock-142332/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19300"
     },
     {
       "category": "Music",
@@ -7092,7 +7427,8 @@
         "Musicals",
         "Source: https://www.queenonline.com/wwry/about"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19301"
     },
     {
       "category": "Music",
@@ -7113,7 +7449,8 @@
         "Musicals",
         "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19302"
     },
     {
       "category": "Music",
@@ -7134,7 +7471,8 @@
         "Musicals",
         "Source: https://officiallondontheatre.com/news/we-will-rock-you-wins-bbc-radio-2-audience-award-115083/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19303"
     },
     {
       "category": "Music",
@@ -7155,7 +7493,8 @@
         "Musicals",
         "Source: https://officiallondontheatre.com/news/we-will-rock-you-to-close-in-may-222648/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19304"
     },
     {
       "category": "Music",
@@ -7176,7 +7515,8 @@
         "Film",
         "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19305"
     },
     {
       "category": "Music",
@@ -7197,7 +7537,8 @@
         "Film",
         "Source: https://www.grammy.com/news/list-night-opera-7-facts-queens-masterpiece-grammy-hall-fame/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19306"
     },
     {
       "category": "Music",
@@ -7218,7 +7559,8 @@
         "Film",
         "Source: https://www.oscars.org/oscars/ceremonies/2019"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19307"
     },
     {
       "category": "Music",
@@ -7239,7 +7581,8 @@
         "Film",
         "Source: https://www.oscars.org/oscars/ceremonies/2019"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19308"
     },
     {
       "category": "Music",
@@ -7260,7 +7603,8 @@
         "Film",
         "Source: https://www.oscars.org/oscars/ceremonies/2019"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19309"
     },
     {
       "category": "Music",
@@ -7281,7 +7625,8 @@
         "Film",
         "Source: https://www.oscars.org/oscars/ceremonies/2019"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19310"
     },
     {
       "category": "Music",
@@ -7302,7 +7647,8 @@
         "Film",
         "Source: https://www.bafta.org/media-centre/press-releases/nominations-announced-ee-british-academy-film-awards/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19311"
     },
     {
       "category": "Music",
@@ -7323,7 +7669,8 @@
         "Film",
         "Source: https://www.bafta.org/media-centre/press-releases/winners-announced-ee-british-academy-film-awards-in-2019/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19312"
     },
     {
       "category": "Music",
@@ -7344,7 +7691,8 @@
         "Film",
         "Source: https://goldenglobes.com/film/bohemian-rhapsody/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19313"
     },
     {
       "category": "Music",
@@ -7365,7 +7713,8 @@
         "Career",
         "Source: https://www.songhall.org/profiles/john-deacon"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19314"
     },
     {
       "category": "Music",
@@ -7386,7 +7735,8 @@
         "Songwriting",
         "Source: https://www.songhall.org/profiles/john-deacon"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19315"
     },
     {
       "category": "Music",
@@ -7407,7 +7757,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19316"
     },
     {
       "category": "Music",
@@ -7428,7 +7779,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19317"
     },
     {
       "category": "Music",
@@ -7449,7 +7801,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19318"
     },
     {
       "category": "Music",
@@ -7470,7 +7823,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19319"
     },
     {
       "category": "Music",
@@ -7491,7 +7845,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19320"
     },
     {
       "category": "Music",
@@ -7512,7 +7867,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19321"
     },
     {
       "category": "Music",
@@ -7533,7 +7889,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19322"
     },
     {
       "category": "Music",
@@ -7554,7 +7911,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/flash-gordon.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19323"
     },
     {
       "category": "Music",
@@ -7575,7 +7933,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19324"
     },
     {
       "category": "Music",
@@ -7596,7 +7955,8 @@
         "Singles",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19325"
     },
     {
       "category": "Music",
@@ -7617,7 +7977,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19326"
     },
     {
       "category": "Music",
@@ -7638,7 +7999,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19327"
     },
     {
       "category": "Music",
@@ -7659,7 +8021,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19328"
     },
     {
       "category": "Music",
@@ -7680,7 +8043,8 @@
         "Singles",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19329"
     },
     {
       "category": "Music",
@@ -7701,7 +8065,8 @@
         "Music videos",
         "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19330"
     },
     {
       "category": "Music",
@@ -7722,7 +8087,8 @@
         "Music videos",
         "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19331"
     },
     {
       "category": "Music",
@@ -7743,7 +8109,8 @@
         "Music videos",
         "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19332"
     },
     {
       "category": "Music",
@@ -7764,7 +8131,8 @@
         "Music videos",
         "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19333"
     },
     {
       "category": "Music",
@@ -7785,7 +8153,8 @@
         "Music videos",
         "Source: https://ultimatequeen.org/queen/videos/promo-videos.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19334"
     },
     {
       "category": "Music",
@@ -7806,7 +8175,8 @@
         "Rarities",
         "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19335"
     },
     {
       "category": "Music",
@@ -7827,7 +8197,8 @@
         "Rarities",
         "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19336"
     },
     {
       "category": "Music",
@@ -7848,7 +8219,8 @@
         "Rarities",
         "Source: https://www.prnewswire.com/news-releases/queen-forever-queen-bring-back-freddie-mercury-275710031.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19337"
     },
     {
       "category": "Music",
@@ -7869,7 +8241,8 @@
         "Rarities",
         "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19338"
     },
     {
       "category": "Music",
@@ -7890,7 +8263,8 @@
         "Rarities",
         "Source: https://brianmay.com/queen-news/2014/09/press-release-queen-forever/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19339"
     },
     {
       "category": "Music",
@@ -7911,7 +8285,8 @@
         "Rarities",
         "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19340"
     },
     {
       "category": "Music",
@@ -7932,7 +8307,8 @@
         "Rarities",
         "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19341"
     },
     {
       "category": "Music",
@@ -7953,7 +8329,8 @@
         "Radio",
         "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19342"
     },
     {
       "category": "Music",
@@ -7974,7 +8351,8 @@
         "Radio",
         "Source: https://brianmay.com/queen-news/2016/09/press-release-queen-on-air-the-complete-radio-sessions/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19343"
     },
     {
       "category": "Music",
@@ -7995,7 +8373,8 @@
         "Rarities",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/on-air-bbc-sessions.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19344"
     },
     {
       "category": "Music",
@@ -8016,7 +8395,8 @@
         "Rarities",
         "Source: https://store.queenonline.com/products/queen-ii-collectors-boxset"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19345"
     },
     {
       "category": "Music",
@@ -8037,7 +8417,8 @@
         "Tours",
         "Source: https://www.queenconcerts.com/queenzone/1385995.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19346"
     },
     {
       "category": "Music",
@@ -8058,7 +8439,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19347"
     },
     {
       "category": "Music",
@@ -8079,7 +8461,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19348"
     },
     {
       "category": "Music",
@@ -8100,7 +8483,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19349"
     },
     {
       "category": "Music",
@@ -8121,7 +8505,8 @@
         "Albums",
         "Source: https://store.queenonline.com/products/a-night-at-the-opera-cd"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19350"
     },
     {
       "category": "Music",
@@ -8142,7 +8527,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19351"
     },
     {
       "category": "Music",
@@ -8163,7 +8549,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19352"
     },
     {
       "category": "Music",
@@ -8184,7 +8571,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19353"
     },
     {
       "category": "Music",
@@ -8205,7 +8593,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/Jazz_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19354"
     },
     {
       "category": "Music",
@@ -8226,7 +8615,8 @@
         "Singles",
         "Source: https://www.uq1.uk/queen/songs/jazz.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19355"
     },
     {
       "category": "Music",
@@ -8247,7 +8637,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19356"
     },
     {
       "category": "Music",
@@ -8268,7 +8659,8 @@
         "Songwriting",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19357"
     },
     {
       "category": "Music",
@@ -8289,7 +8681,8 @@
         "Production",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19358"
     },
     {
       "category": "Music",
@@ -8310,7 +8703,8 @@
         "Instruments",
         "Source: https://en.wikipedia.org/wiki/The_Works_(Queen_album)"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19359"
     },
     {
       "category": "Music",
@@ -8331,7 +8725,8 @@
         "Charts",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/the-works.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19360"
     },
     {
       "category": "Music",
@@ -8354,7 +8749,8 @@
         "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19361"
     },
     {
       "category": "Music",
@@ -8376,7 +8772,8 @@
         "christmas",
         "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19362"
     },
     {
       "category": "Music",
@@ -8398,7 +8795,8 @@
         "christmas",
         "Source: https://www.sonymusic.com/legacy/queen-deliver-a-stunning-remake-of-their-christmas-classic-thank-god-its-christmas-again/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19363"
     },
     {
       "category": "Music",
@@ -8419,7 +8817,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/queen-bohemian-rhapsodythese-are-the-days-of-our-lives/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19364"
     },
     {
       "category": "Music",
@@ -8440,7 +8839,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19365"
     },
     {
       "category": "Music",
@@ -8461,7 +8861,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19366"
     },
     {
       "category": "Music",
@@ -8482,7 +8883,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19367"
     },
     {
       "category": "Music",
@@ -8503,7 +8905,8 @@
         "Rarities",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19368"
     },
     {
       "category": "Music",
@@ -8524,7 +8927,8 @@
         "Instruments",
         "Source: https://www.ultimatequeen.co.uk/miscellaneous/statistics/songs.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19369"
     },
     {
       "category": "Music",
@@ -8545,7 +8949,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1970"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19370"
     },
     {
       "category": "Music",
@@ -8566,7 +8971,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1971"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19371"
     },
     {
       "category": "Music",
@@ -8587,7 +8993,8 @@
         "Career",
         "Source: https://www.queenonline.com/john_deacon"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19372"
     },
     {
       "category": "Music",
@@ -8608,7 +9015,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1973"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19373"
     },
     {
       "category": "Music",
@@ -8629,7 +9037,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1975"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19374"
     },
     {
       "category": "Music",
@@ -8650,7 +9059,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1975"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19375"
     },
     {
       "category": "Music",
@@ -8671,7 +9081,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1977"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19376"
     },
     {
       "category": "Music",
@@ -8692,7 +9103,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1977"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19377"
     },
     {
       "category": "Music",
@@ -8713,7 +9125,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1978"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19378"
     },
     {
       "category": "Music",
@@ -8734,7 +9147,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/live-killers-45-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19379"
     },
     {
       "category": "Music",
@@ -8755,7 +9169,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19380"
     },
     {
       "category": "Music",
@@ -8776,7 +9191,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19381"
     },
     {
       "category": "Music",
@@ -8797,7 +9213,8 @@
         "Tours",
         "Source: https://www.queenonline.com/live/1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19382"
     },
     {
       "category": "Music",
@@ -8818,7 +9235,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/queen-to-be-honoured-with-prs-for-music-heritage-award"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19383"
     },
     {
       "category": "Music",
@@ -8839,7 +9257,8 @@
         "Awards",
         "Source: https://www.polarmusicprize.org/laureates/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19384"
     },
     {
       "category": "Music",
@@ -8860,7 +9279,8 @@
         "Awards",
         "Source: https://www.polarmusicprize.org/press/releases/pressrelease-english-announcement-of-the-2025-polar-music-prize-laureate/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19385"
     },
     {
       "category": "Music",
@@ -8881,7 +9301,8 @@
         "Awards",
         "Source: https://www.polarmusicprize.org/laureates/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19386"
     },
     {
       "category": "Music",
@@ -8902,7 +9323,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19387"
     },
     {
       "category": "Music",
@@ -8923,7 +9345,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/press-release-queen-presented-with-a-brit-billion-award"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19388"
     },
     {
       "category": "Music",
@@ -8944,7 +9367,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/who-we-are/nineties/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19389"
     },
     {
       "category": "Music",
@@ -8965,7 +9389,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19390"
     },
     {
       "category": "Music",
@@ -8986,7 +9411,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/chart-news/every-artist-who-has-scored-the-official-uk-chart-double__26932/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19391"
     },
     {
       "category": "Music",
@@ -9008,7 +9434,8 @@
         "Source: https://bestsellingalbums.org/album/37140",
         "Source: https://chartmasters.org/album/queen/a-night-at-the-opera/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19392"
     },
     {
       "category": "Music",
@@ -9029,7 +9456,8 @@
         "Music videos",
         "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19393"
     },
     {
       "category": "Music",
@@ -9050,7 +9478,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19394"
     },
     {
       "category": "Music",
@@ -9071,7 +9500,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19395"
     },
     {
       "category": "Music",
@@ -9092,7 +9522,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19396"
     },
     {
       "category": "Music",
@@ -9113,7 +9544,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19397"
     },
     {
       "category": "Music",
@@ -9134,7 +9566,8 @@
         "Vocals",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19398"
     },
     {
       "category": "Music",
@@ -9155,7 +9588,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19399"
     },
     {
       "category": "Music",
@@ -9176,7 +9610,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19400"
     },
     {
       "category": "Music",
@@ -9197,7 +9632,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19401"
     },
     {
       "category": "Music",
@@ -9218,7 +9654,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19402"
     },
     {
       "category": "Music",
@@ -9239,7 +9676,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19403"
     },
     {
       "category": "Music",
@@ -9260,7 +9698,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19404"
     },
     {
       "category": "Music",
@@ -9281,7 +9720,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19405"
     },
     {
       "category": "Music",
@@ -9302,7 +9742,8 @@
         "Collaborations",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19406"
     },
     {
       "category": "Music",
@@ -9323,7 +9764,8 @@
         "Awards",
         "Source: https://www.queenonline.com/brian_may"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19407"
     },
     {
       "category": "Music",
@@ -9344,7 +9786,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-paul-rodgers-episode-45"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19408"
     },
     {
       "category": "Music",
@@ -9365,7 +9808,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19409"
     },
     {
       "category": "Music",
@@ -9386,7 +9830,8 @@
         "Awards",
         "Source: https://walkoffame.com/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19410"
     },
     {
       "category": "Music",
@@ -9407,7 +9852,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19411"
     },
     {
       "category": "Music",
@@ -9428,7 +9874,8 @@
         "Recording",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19412"
     },
     {
       "category": "Music",
@@ -9449,7 +9896,8 @@
         "Recording",
         "Source: https://www.queenonline.com/features/b-sides-fan-feature-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19413"
     },
     {
       "category": "Music",
@@ -9470,7 +9918,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/hot-space-42-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19414"
     },
     {
       "category": "Music",
@@ -9491,7 +9940,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/hot-space-42-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19415"
     },
     {
       "category": "Music",
@@ -9512,7 +9962,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19416"
     },
     {
       "category": "Music",
@@ -9533,7 +9984,8 @@
         "Reissues",
         "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19417"
     },
     {
       "category": "Music",
@@ -9554,7 +10006,8 @@
         "B-sides",
         "Source: https://www.queenonline.com/news/today-cool-cat-released-as-7-single-for-record-store-day"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19418"
     },
     {
       "category": "Music",
@@ -9575,7 +10028,8 @@
         "Remixes",
         "Source: https://www.queenonline.com/features/queen-remixed-john-luongo-fan-feature-by-adam-unger"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19419"
     },
     {
       "category": "Music",
@@ -9596,7 +10050,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19420"
     },
     {
       "category": "Music",
@@ -9617,7 +10072,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/japan-queen-win-international-artist-of-the-year-for-second-year-running"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19421"
     },
     {
       "category": "Music",
@@ -9638,7 +10094,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19422"
     },
     {
       "category": "Music",
@@ -9659,7 +10116,8 @@
         "Albums",
         "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19423"
     },
     {
       "category": "Music",
@@ -9680,7 +10138,8 @@
         "B-sides",
         "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/songs/the-cosmos-rocks.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19424"
     },
     {
       "category": "Music",
@@ -9701,7 +10160,8 @@
         "Personnel",
         "Source: https://www.queenconcerts.com/queenzone/1122310.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19425"
     },
     {
       "category": "Music",
@@ -9722,7 +10182,8 @@
         "Song meanings",
         "Source: https://www.queenconcerts.com/queenzone/1122310.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19426"
     },
     {
       "category": "Music",
@@ -9743,7 +10204,8 @@
         "Missing title",
         "Source: https://www.queenconcerts.com/queenzone/1122310.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19427"
     },
     {
       "category": "Music",
@@ -9764,7 +10226,8 @@
         "Missing title",
         "Source: https://www.queenconcerts.com/queenzone/1122310.html"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19428"
     },
     {
       "category": "Music",
@@ -9785,7 +10248,8 @@
         "Award nominations",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19429"
     },
     {
       "category": "Music",
@@ -9806,7 +10270,8 @@
         "Awards",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/70s/1975/CB-1975-06-14.pdf#page=46"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19430"
     },
     {
       "category": "Music",
@@ -9827,7 +10292,8 @@
         "Awards",
         "Source: https://longlivevinyl.net/2023/02/17/how-many-ivor-novellos-for-best-song-have-queen-won/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19431"
     },
     {
       "category": "Music",
@@ -9850,7 +10316,8 @@
         "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards",
         "Source: https://ivorsacademy.com/news/bloc-party-to-be-honoured-for-their-outstanding-song-collection-at-the-ivors/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19432"
     },
     {
       "category": "Music",
@@ -9871,7 +10338,8 @@
         "Recording",
         "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19433"
     },
     {
       "category": "Music",
@@ -9892,7 +10360,8 @@
         "Bonus tracks",
         "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19434"
     },
     {
       "category": "Music",
@@ -9913,7 +10382,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19435"
     },
     {
       "category": "Music",
@@ -9934,7 +10404,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19436"
     },
     {
       "category": "Music",
@@ -9955,7 +10426,8 @@
         "Recording",
         "Source: https://www.queenonline.com/features/journey-back-light-part-1-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19437"
     },
     {
       "category": "Music",
@@ -9976,7 +10448,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/innuendo-33-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19438"
     },
     {
       "category": "Music",
@@ -9997,7 +10470,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19439"
     },
     {
       "category": "Music",
@@ -10018,7 +10492,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/made-in-heaven30-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19440"
     },
     {
       "category": "Music",
@@ -10039,7 +10514,8 @@
         "Artwork",
         "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19441"
     },
     {
       "category": "Music",
@@ -10060,7 +10536,8 @@
         "Albums",
         "Source: https://brianmay.com/queen-news/2015/11/happy-20th-birthday-to-queens-made-in-heaven-album/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19442"
     },
     {
       "category": "Music",
@@ -10081,7 +10558,8 @@
         "Recording",
         "Source: https://www.ultimatequeen.co.uk/queen/songs/made-in-heaven.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19443"
     },
     {
       "category": "Music",
@@ -10102,7 +10580,8 @@
         "Songwriting",
         "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19444"
     },
     {
       "category": "Music",
@@ -10124,7 +10603,8 @@
         "Source: https://brianmay.com/brian-news/2021/07/press-release-too-much-love-will-kill-you/",
         "Source: https://brianmay.com/on-this-day/on-this-day-in-queen-history-30-may/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19445"
     },
     {
       "category": "Music",
@@ -10147,7 +10627,8 @@
         "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=1992",
         "Source: https://ivorsacademy.com/nominee/bohemian-rhapsody-these-are-the-days-of-our-lives/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19446"
     },
     {
       "category": "Music",
@@ -10168,7 +10649,8 @@
         "Collaborations",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19447"
     },
     {
       "category": "Music",
@@ -10189,7 +10671,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19448"
     },
     {
       "category": "Music",
@@ -10210,7 +10693,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-adam-lambert-the-first-gig-episode-46"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19449"
     },
     {
       "category": "Music",
@@ -10231,7 +10715,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19450"
     },
     {
       "category": "Music",
@@ -10252,7 +10737,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/news/press-release-queen-adam-lambert-to-play-further-uk-and-europe-shows"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19451"
     },
     {
       "category": "Music",
@@ -10273,7 +10759,8 @@
         "Awards",
         "Source: https://www.queenonline.com/news/queen-adam-lambert-partner-with-twickets"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19452"
     },
     {
       "category": "Music",
@@ -10294,7 +10781,8 @@
         "Documentaries",
         "Source: https://www.queenonline.com/news/press-release-the-show-must-go-on-the-queen-adam-lambert-story"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19453"
     },
     {
       "category": "Music",
@@ -10315,7 +10803,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/watch-queen-adam-lambert-rock-the-oscars"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19454"
     },
     {
       "category": "Music",
@@ -10336,7 +10825,8 @@
         "Film",
         "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19455"
     },
     {
       "category": "Music",
@@ -10357,7 +10847,8 @@
         "Film",
         "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19456"
     },
     {
       "category": "Music",
@@ -10378,7 +10869,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/out-now-queen-rock-montreal"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19457"
     },
     {
       "category": "Music",
@@ -10399,7 +10891,8 @@
         "Tours",
         "Source: https://www.queenonline.com/news/live-killers-45-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19458"
     },
     {
       "category": "Music",
@@ -10420,7 +10913,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19459"
     },
     {
       "category": "Music",
@@ -10441,7 +10935,8 @@
         "Rarities",
         "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19460"
     },
     {
       "category": "Music",
@@ -10462,7 +10957,8 @@
         "Missing title",
         "Source: https://www.queenonline.com/news/queen-the-miracle-collectors-edition-out-now"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19461"
     },
     {
       "category": "Music",
@@ -10483,7 +10979,8 @@
         "Singles",
         "Source: https://www.queenonline.com/news/press-release-new-single-face-it-alone-out-now?prev_filter=10-2022"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19462"
     },
     {
       "category": "Music",
@@ -10504,7 +11001,8 @@
         "Television",
         "Source: https://www.queenonline.com/news/press-release-days-our-lives-dvdblu-ray-release?prev_filter=11-2011"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19463"
     },
     {
       "category": "Music",
@@ -10525,7 +11023,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/queen-let-me-live/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19464"
     },
     {
       "category": "Music",
@@ -10546,7 +11045,8 @@
         "Awards",
         "Source: https://www.theamas.com/winners-database/?winnerKeyword=&winnerYear=1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19465"
     },
     {
       "category": "Music",
@@ -10567,7 +11067,8 @@
         "Award nominations",
         "Source: https://www.bafta.org/awards/film/?award-year=1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19466"
     },
     {
       "category": "Music",
@@ -10588,7 +11089,8 @@
         "Awards",
         "Source: https://www.bafta.org/awards/film/?award-year=1981"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19467"
     },
     {
       "category": "Music",
@@ -10611,7 +11113,8 @@
         "Source: https://www.bafta.org/awards/film/?award-year=1981",
         "Source: https://www.worldradiohistory.com/UK/Record-Business-UK/1981/Record-Business-1981-05-18.pdf#page=4"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19468"
     },
     {
       "category": "Music",
@@ -10632,7 +11135,8 @@
         "Awards",
         "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19469"
     },
     {
       "category": "Music",
@@ -10653,7 +11157,8 @@
         "Awards",
         "Source: https://blabbermouth.net/news/queen-honored-at-britain-s-ivor-novello-awards"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19470"
     },
     {
       "category": "Music",
@@ -10674,7 +11179,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/features/on-the-spotsteve-gregory"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19471"
     },
     {
       "category": "Music",
@@ -10695,7 +11201,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19472"
     },
     {
       "category": "Music",
@@ -10716,7 +11223,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19473"
     },
     {
       "category": "Music",
@@ -10737,7 +11245,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19474"
     },
     {
       "category": "Music",
@@ -10758,7 +11267,8 @@
         "Videos",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19475"
     },
     {
       "category": "Music",
@@ -10779,7 +11289,8 @@
         "Singles",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19476"
     },
     {
       "category": "Music",
@@ -10800,7 +11311,8 @@
         "Charts",
         "Source: https://www.queenonline.com/features/chronicle-magic-making-album-part-2-fan-feature-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19477"
     },
     {
       "category": "Music",
@@ -10821,7 +11333,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/the-game-44-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19478"
     },
     {
       "category": "Music",
@@ -10842,7 +11355,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-live-dragon-attack-episode-19"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19479"
     },
     {
       "category": "Music",
@@ -10863,7 +11377,8 @@
         "Videos",
         "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19480"
     },
     {
       "category": "Music",
@@ -10884,7 +11399,8 @@
         "Publications",
         "Source: https://www.queenonline.com/news/queens-greatest-hits-by-the-numbers"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19481"
     },
     {
       "category": "Music",
@@ -10905,7 +11421,8 @@
         "Artwork",
         "Source: https://www.queenonline.com/news/watch-queen-the-greatest-greatest-hits-episode-21"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19482"
     },
     {
       "category": "Music",
@@ -10927,7 +11444,8 @@
         "Source: https://junoawards.ca/artist-profile/queen/",
         "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19483"
     },
     {
       "category": "Music",
@@ -10950,7 +11468,8 @@
         "Source: https://junoawards.ca/awards/past-winners-nominees/page/431/?search_=&sort=DESC&sortby=category",
         "Source: https://junoawards.ca/awards/past-winners-nominees/page/120/?sort=DESC&sortby=name"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19484"
     },
     {
       "category": "Music",
@@ -10971,7 +11490,8 @@
         "Awards",
         "Source: https://www.sothebys.com/en/buy/auction/2023/freddie-mercury-a-world-of-his-own-on-stage/freddie-mercurys-mtv-video-music-award-1992"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19485"
     },
     {
       "category": "Music",
@@ -10992,7 +11512,8 @@
         "Award nominations",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19486"
     },
     {
       "category": "Music",
@@ -11013,7 +11534,8 @@
         "Awards",
         "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19487"
     },
     {
       "category": "Music",
@@ -11034,7 +11556,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19488"
     },
     {
       "category": "Music",
@@ -11055,7 +11578,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19489"
     },
     {
       "category": "Music",
@@ -11076,7 +11600,8 @@
         "Instruments",
         "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19490"
     },
     {
       "category": "Music",
@@ -11097,7 +11622,8 @@
         "Instruments",
         "Source: https://www.queenonline.com/features/majestic-music-hall-fan-feature-by-nathan-hodges"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19491"
     },
     {
       "category": "Music",
@@ -11118,7 +11644,8 @@
         "Recording",
         "Source: https://musicbrainz.org/release/638a9b4c-d756-4cc1-8243-db9164e34cc3"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19492"
     },
     {
       "category": "Music",
@@ -11139,7 +11666,8 @@
         "Instruments",
         "Source: https://mail.queenpedia.com/index.php?title=Staying_Power"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19493"
     },
     {
       "category": "Music",
@@ -11160,7 +11688,8 @@
         "Songwriting",
         "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19494"
     },
     {
       "category": "Music",
@@ -11181,7 +11710,8 @@
         "Tours",
         "Source: https://www.hollywoodrecords.com/press/queen-adam-lambert/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19495"
     },
     {
       "category": "Music",
@@ -11202,7 +11732,8 @@
         "Film",
         "Source: https://www.queenpedia.com/index.php?title=Keep_Passing_The_Open_Windows"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19496"
     },
     {
       "category": "Music",
@@ -11224,7 +11755,8 @@
         "Source: https://www.queenwiki.queenarchives.com/index.php?title=The_Works",
         "Source: https://www.queenonline.com/features/on-the-spotfred-mandel"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19497"
     },
     {
       "category": "Music",
@@ -11245,7 +11777,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/queen-its-a-hard-life/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19498"
     },
     {
       "category": "Music",
@@ -11266,7 +11799,8 @@
         "B-sides",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19499"
     },
     {
       "category": "Music",
@@ -11287,7 +11821,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19500"
     },
     {
       "category": "Music",
@@ -11308,7 +11843,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19501"
     },
     {
       "category": "Music",
@@ -11329,7 +11865,8 @@
         "B-sides",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19502"
     },
     {
       "category": "Music",
@@ -11350,7 +11887,8 @@
         "B-sides",
         "Source: https://www.ultimatequeen.co.uk/queen/discography/singles-2.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19503"
     },
     {
       "category": "Music",
@@ -11371,7 +11909,8 @@
         "B-sides",
         "Source: https://www.queenpedia.com/index.php?title=UK_7%22_Singles"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19504"
     },
     {
       "category": "Music",
@@ -11392,7 +11931,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19505"
     },
     {
       "category": "Music",
@@ -11413,7 +11953,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19506"
     },
     {
       "category": "Music",
@@ -11434,7 +11975,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19507"
     },
     {
       "category": "Music",
@@ -11455,7 +11997,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19508"
     },
     {
       "category": "Music",
@@ -11476,7 +12019,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19509"
     },
     {
       "category": "Music",
@@ -11497,7 +12041,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19510"
     },
     {
       "category": "Music",
@@ -11518,7 +12063,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/songs/queen-and-david-bowie-under-pressure-0/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19511"
     },
     {
       "category": "Music",
@@ -11539,7 +12085,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/live/1970"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19512"
     },
     {
       "category": "Music",
@@ -11560,7 +12107,8 @@
         "Personnel",
         "Source: https://www.queenonline.com/live/1970"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19513"
     },
     {
       "category": "Music",
@@ -11581,7 +12129,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19514"
     },
     {
       "category": "Music",
@@ -11602,7 +12151,8 @@
         "Song origins",
         "Source: https://www.queenonline.com/news/queen-the-greatest-pop-up-store-handwritten-lyrics-display"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19515"
     },
     {
       "category": "Music",
@@ -11623,7 +12173,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/innuendo-35-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19516"
     },
     {
       "category": "Music",
@@ -11644,7 +12195,8 @@
         "Recording",
         "Source: https://www.queenonline.com/news/innuendo-35-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19517"
     },
     {
       "category": "Music",
@@ -11665,7 +12217,8 @@
         "Compilations",
         "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19518"
     },
     {
       "category": "Music",
@@ -11686,7 +12239,8 @@
         "Live albums",
         "Source: https://www.hollywoodrecords.com/press/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19519"
     },
     {
       "category": "Music",
@@ -11707,7 +12261,8 @@
         "Collaborations",
         "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19520"
     },
     {
       "category": "Music",
@@ -11728,7 +12283,8 @@
         "Record labels",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19521"
     },
     {
       "category": "Music",
@@ -11749,7 +12305,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19522"
     },
     {
       "category": "Music",
@@ -11770,7 +12327,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19523"
     },
     {
       "category": "Music",
@@ -11791,7 +12349,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19524"
     },
     {
       "category": "Music",
@@ -11812,7 +12371,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/artist/21275/queen/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19525"
     },
     {
       "category": "Music",
@@ -11833,7 +12393,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19526"
     },
     {
       "category": "Music",
@@ -11854,7 +12415,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19527"
     },
     {
       "category": "Music",
@@ -11875,7 +12437,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19528"
     },
     {
       "category": "Music",
@@ -11896,7 +12459,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19529"
     },
     {
       "category": "Music",
@@ -11917,7 +12481,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19530"
     },
     {
       "category": "Music",
@@ -11938,7 +12503,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19531"
     },
     {
       "category": "Music",
@@ -11959,7 +12525,8 @@
         "Production",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19532"
     },
     {
       "category": "Music",
@@ -11980,7 +12547,8 @@
         "Soundtracks",
         "Source: https://brianmay.com/queen-news/2018/09/press-release-bohemian-rhapsody-original-film-soundtrack-19th-october/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19533"
     },
     {
       "category": "Music",
@@ -12001,7 +12569,8 @@
         "Television",
         "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19534"
     },
     {
       "category": "Music",
@@ -12022,7 +12591,8 @@
         "Live",
         "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19535"
     },
     {
       "category": "Music",
@@ -12043,7 +12613,8 @@
         "Catalogue",
         "Source: https://www.ultimatequeen.co.uk/queen-and-paul-rodgers/discography.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19536"
     },
     {
       "category": "Music",
@@ -12064,7 +12635,8 @@
         "Missing words",
         "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19537"
     },
     {
       "category": "Music",
@@ -12085,7 +12657,8 @@
         "Missing words",
         "Source: https://blabbermouth.net/news/queen-paul-rodgers-new-album-details-revealed"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19538"
     },
     {
       "category": "Music",
@@ -12106,7 +12679,8 @@
         "Awards",
         "Source: https://www.theamas.com/2019/11/winners-announced-for-the-2019-amas/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19539"
     },
     {
       "category": "Music",
@@ -12127,7 +12701,8 @@
         "Awards",
         "Source: https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19540"
     },
     {
       "category": "Music",
@@ -12148,7 +12723,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/albums/queen-bohemian-rhapsody-ost/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19541"
     },
     {
       "category": "Music",
@@ -12170,7 +12746,8 @@
         "charity",
         "Source: https://brianmay.com/queen-news/2020/05/press-release-you-are-the-champions-as-queen-adam-lambert-release-lockdown-version-oc-iconic-track/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19542"
     },
     {
       "category": "Music",
@@ -12192,7 +12769,8 @@
         "charity",
         "Source: https://brianmay.com/queen-news/2020/08/press-release-qal-to-release-ltd-ed-you-are-the-champions-who-benefit-single/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19543"
     },
     {
       "category": "Music",
@@ -12213,7 +12791,8 @@
         "Stage",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19544"
     },
     {
       "category": "Music",
@@ -12234,7 +12813,8 @@
         "Stage",
         "Source: https://www.queenonline.com/news/queen-the-greatest-queen-bejart-ballet-for-the-masses-episode-42"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19545"
     },
     {
       "category": "Music",
@@ -12255,7 +12835,8 @@
         "Stage",
         "Source: https://www.bejart.ch/en/produit/queen-bejart-ballet-for-life/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19546"
     },
     {
       "category": "Music",
@@ -12276,7 +12857,8 @@
         "Career",
         "Source: https://www.bejart.ch/en/dvd-queen-bejart-ballet-for-life/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19547"
     },
     {
       "category": "Music",
@@ -12297,7 +12879,8 @@
         "Catalogue",
         "Source: https://www.officialcharts.com/songs/queen-vs-the-miami-project-another-one-bites-the-dust/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19548"
     },
     {
       "category": "Music",
@@ -12318,7 +12901,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19549"
     },
     {
       "category": "Music",
@@ -12339,7 +12923,8 @@
         "Songwriting",
         "Source: https://www.youtube.com/watch?v=a-cUTFVIt7w"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19550"
     },
     {
       "category": "Music",
@@ -12360,7 +12945,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/features/styles-and-tribulations-part-1-fan-feature-simon-mann"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19551"
     },
     {
       "category": "Music",
@@ -12381,7 +12967,8 @@
         "Songwriting",
         "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19552"
     },
     {
       "category": "Music",
@@ -12402,7 +12989,8 @@
         "Songwriting",
         "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19553"
     },
     {
       "category": "Music",
@@ -12423,7 +13011,8 @@
         "Songwriting",
         "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19554"
     },
     {
       "category": "Music",
@@ -12444,7 +13033,8 @@
         "Songwriting",
         "Source: https://musicbrainz.org/release/1ae1ab6b-2be6-4a15-b129-50f5ff903803"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19555"
     },
     {
       "category": "Music",
@@ -12465,7 +13055,8 @@
         "Songwriting",
         "Source: https://www.queenonline.com/news/watch-somebody-to-love-you-tube-exclusive"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19556"
     },
     {
       "category": "Music",
@@ -12486,7 +13077,8 @@
         "Production",
         "Source: https://queenonline.com/news/a-day-at-the-races48-years-on"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19557"
     },
     {
       "category": "Music",
@@ -12507,7 +13099,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19558"
     },
     {
       "category": "Music",
@@ -12528,7 +13121,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19559"
     },
     {
       "category": "Music",
@@ -12549,7 +13143,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19560"
     },
     {
       "category": "Music",
@@ -12570,7 +13165,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19561"
     },
     {
       "category": "Music",
@@ -12591,7 +13187,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19562"
     },
     {
       "category": "Music",
@@ -12612,7 +13209,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19563"
     },
     {
       "category": "Music",
@@ -12633,7 +13231,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19564"
     },
     {
       "category": "Music",
@@ -12655,7 +13254,8 @@
         "christmas",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19565"
     },
     {
       "category": "Music",
@@ -12677,7 +13277,8 @@
         "christmas",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19566"
     },
     {
       "category": "Music",
@@ -12699,7 +13300,8 @@
         "christmas",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19567"
     },
     {
       "category": "Music",
@@ -12721,7 +13323,8 @@
         "christmas",
         "Source: https://www.queenonline.com/news/press-release-thank-god-its-christmasagain"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19568"
     },
     {
       "category": "Music",
@@ -12742,7 +13345,8 @@
         "Awards",
         "Source: https://www.grammy.com/awards/hall-of-fame-award/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19569"
     },
     {
       "category": "Music",
@@ -12764,7 +13368,8 @@
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
         "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19570"
     },
     {
       "category": "Music",
@@ -12786,7 +13391,8 @@
         "Source: https://www.queenonline.com/live/1992-present",
         "Source: https://www.queenonline.com/features/the-freddie-mercury-tribute-concert-by-queen-archivist-greg-brooks-and-gary-taylor-"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19571"
     },
     {
       "category": "Music",
@@ -12807,7 +13413,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19572"
     },
     {
       "category": "Music",
@@ -12828,7 +13435,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19573"
     },
     {
       "category": "Music",
@@ -12850,7 +13458,8 @@
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
         "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19574"
     },
     {
       "category": "Music",
@@ -12871,7 +13480,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19575"
     },
     {
       "category": "Music",
@@ -12893,7 +13503,8 @@
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
         "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19576"
     },
     {
       "category": "Music",
@@ -12914,7 +13525,8 @@
         "Live",
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19577"
     },
     {
       "category": "Music",
@@ -12936,7 +13548,8 @@
         "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
         "Source: https://www.ultimatequeen.co.uk/queen/live-4.htm"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19578"
     },
     {
       "category": "Music",
@@ -12957,7 +13570,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/singles-chart/19951029/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19579"
     },
     {
       "category": "Music",
@@ -12978,7 +13592,8 @@
         "Charts",
         "Source: https://www.officialcharts.com/charts/singles-chart/19771127/7501/"
       ],
-      "dailyEligible": true
+      "dailyEligible": true,
+      "id": "music_19580"
     }
   ],
   "checks": {
@@ -14256,6 +14871,19 @@
         }
       ],
       "notes": "Corroborated producer, track order, songwriting, vocal and B-side facts using indexed source extracts. Ultimate Queen domain variants are indexed mirrors, not necessarily broken links; direct fetches returned 502, so original source tags retained. No changes to question wording, answers or count."
+    },
+    "idReservation": {
+      "status": "Provisional reservation; final original ZIP/full-bank ID check required before deployment.",
+      "first": "music_18966",
+      "last": "music_19580",
+      "count": 615,
+      "unique": 615,
+      "highestOtherStagingReference": 18965,
+      "highestNewerMasterPackReference": 18965,
+      "otherStagingFilesChecked": 35,
+      "newerMasterPacksChecked": 22,
+      "originalMusicIndexMaximum": 14100,
+      "limitation": "Original ZIP is not accessible in this session for a fresh full-bank ID comparison; the previously recorded ZIP wording checks do not establish ID clearance. Recheck all IDs and any concurrent allocations at deployment."
     }
   }
 }
