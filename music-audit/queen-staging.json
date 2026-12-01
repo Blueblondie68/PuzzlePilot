@@ -1,7 +1,7 @@
 {
   "artist": "Queen",
   "proposedPack": 855,
-  "status": "STAGING — 615 written questions; latest chart additions passed ZIP, newer-pack and other staging exact-wording checks; internal answer-format checks complete. Remaining semantic and factual checks, IDs and pictures outstanding.",
+  "status": "STAGING — 615 written questions; internal format and targeted semantic screening and original 14,100-row index screening completed; wider-bank exact checks recorded. Remaining targeted factual and wider-bank semantic verification, IDs and pictures.",
   "originalPacks": [
     1,
     4,
@@ -14160,6 +14160,19 @@
         "invalid": []
       },
       "method": "Compared both new normalised question fingerprints against exported ZIP arrays, parsed newer-pack question fields, and other staging arrays. Previous exact-check records retained."
+    },
+    "closingSemanticPass": {
+      "stagingQuestions": 615,
+      "internalPairsScreened": 188805,
+      "internalSameAnswerCandidatesReviewed": 25,
+      "internalReverseCandidatesReviewed": 2,
+      "originalIndexRows": 14100,
+      "originalIndexRelevantRows": 99,
+      "originalIndexCandidatesReviewed": 50,
+      "confirmedNewDuplicates": 0,
+      "method": "Normalised exact prompts, answer format and source-tag presence; internal same-answer token containment (at least two shared non-generic tokens and 60% of shorter prompt); reciprocal answer references excluding general band/member names for internal comparison; original-index Queen/associated-performer keyword screening across all ten original source JSON files, same-answer token overlap or reciprocal answer references. Displayed candidates test distinct facts.",
+      "limitations": "Threshold methods can miss paraphrases. Not an exhaustive semantic verification against the full ZIP, newer connected packs or other staging files. Source-tag presence does not establish factual verification. IDs not yet allocated.",
+      "remaining": "Targeted factual checks by source group, wider-bank semantic review, collision-free ID reservation, actual picture preparation."
     }
   }
 }
