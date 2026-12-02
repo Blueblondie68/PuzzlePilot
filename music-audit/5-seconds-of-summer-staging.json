@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — archive and staging duplicate checks passed; newer master packs and targeted factual/semantic checks pending. Not connected.",
+  "status": "STAGING — newer master comparisons passed; held-pack and targeted factual/semantic checks pending. Not connected.",
   "originalPacks": [
     123,
     148
@@ -2593,9 +2593,10 @@
       "https://www.aria.com.au/awards/news/and-the-aria-award-goes-to",
       "https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0"
     ],
-    "wholeBank": "Archive and other staging comparisons passed; newer master packs, held packs outside this branch and targeted factual/semantic review still pending.",
+    "wholeBank": "Original index, archive, other music staging and newer master pack comparisons passed; held packs outside checked branches and targeted semantic/factual verification still pending. Not connected.",
     "archive": "Passed normalized wording fingerprint and exact ID checks for all 115 written questions and 1 picture question against 81,965 questions in 804 packs in the 30 November library ZIP PuzzlePilot-master(1).zip. No collisions; all packs loaded.",
-    "staging": "Passed normalized wording and explicit ID comparisons against 39 other JSON staging files containing 5,126 question records (including records without assigned IDs). No explicit ID references within music_19983–music_20097 found. Related Aloe Blacc chart question tests a distinct fact."
+    "staging": "Passed normalized wording and explicit ID comparisons against 39 other JSON staging files containing 5,126 question records (including records without assigned IDs). No explicit ID references within music_19983–music_20097 found. Related Aloe Blacc chart question tests a distinct fact.",
+    "newerMaster": "Passed normalized wording and exact ID comparisons against 75 present master packs numbered 805–920, checked 2 December 2026; no collisions or question-text references to the band or four members detected."
   },
   "lyrics": {
     "status": "No eligible source established; research pending."
