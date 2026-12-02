@@ -10481,14 +10481,14 @@ module.exports = [
     },
     {
         "id": "film_10969",
-        "question": "Why does M send Bond to a health clinic at the start of Never Say Never Again?",
+        "question": "What does Bond ask for instead of accepting his winnings from Largo’s video game in Never Say Never Again?",
         "answers": [
-            "Bond has failed a training exercise",
-            "Bond is recovering from a car accident",
-            "Bond has requested medical leave",
-            "Bond has been ordered to question a surgeon"
+            "A dance with Domino",
+            "A tour of Largo’s yacht",
+            "A meeting with Fatima Blush",
+            "An introduction to the event’s host"
         ],
-        "correctAnswer": "Bond has failed a training exercise",
+        "correctAnswer": "A dance with Domino",
         "difficulty": "Hard",
         "dailyEligible": true,
         "topic": "Never Say Never Again",
