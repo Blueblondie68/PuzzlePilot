@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 138 written questions, 19 missing titles, one staged picture question; no eligible lyrics identified. Provisional IDs retained. Founding-location ambiguity resolved through wording revision; full-bank semantic and remaining comprehensive coverage verification not certified. Not connected.",
+  "status": "STAGING — 138 written questions, 19 missing titles, one staged picture question; no eligible lyrics identified. Saved-bank alias comparison complete; live semantic certification not performed. IDs provisional. Not connected.",
   "originalPacks": [
     23,
     25,
@@ -2865,7 +2865,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Releases",
-        "Source: https://www.revealedrecordings.com/releases/nifra-2-unlimited-control-your-body-hardwell-edit"
+        "Source: https://www.beatport.com/release/control-your-body-hardwell-edit/4541056"
       ],
       "dailyEligible": true
     },
@@ -2887,7 +2887,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://www.revealedrecordings.com/releases/nifra-2-unlimited-control-your-body-hardwell-edit"
+        "Source: https://www.beatport.com/release/control-your-body-hardwell-edit/4541056"
       ],
       "dailyEligible": true
     },
@@ -3049,7 +3049,7 @@
   "validation": {
     "internalWordingAndAnswerFormat": "passed",
     "existingIndex": "14 artist-identification questions reviewed; new tested facts distinct",
-    "wholeBank": "pending",
+    "wholeBank": "Saved archive scanned; prior newer-pack reference scan recorded. Live bank semantic certification not performed.",
     "chartPass": {
       "source": "https://www.officialcharts.com/artist/27208/2-unlimited/",
       "correction": "Let the Beat Control Your Body: official singles peak 6, physical singles peak 9; corrected answer to 6.",
@@ -3118,6 +3118,17 @@
         "music_19718"
       ],
       "findings": "Replaced disputed formation-city claim with documented producer hometown and ambiguous formation year with debut single release year. Strengthened Dutch and US chart references and corroborated recent additions against Revealed Recordings, MusicBrainz, festival archive and AllMusic. Within-pack review of prompts completed; prior artist-reference comparisons are not a complete semantic bank audit."
+    },
+    "archiveAliasComparison": {
+      "archive": "PuzzlePilot-master(1).zip",
+      "archiveCommit": "6bc508f68aafa1dc6f083b6df035e99d926af0c4",
+      "files": 804,
+      "rows": 81965,
+      "errors": 0,
+      "artistRelatedMatches": 14,
+      "method": "Loaded all quiz pack exports using isolated JS contexts; scanned question, correct answer and tags for artist name variants, core personnel and distinctive titles; manually compared 14 artist-related questions with new tested facts.",
+      "result": "No duplicate tested facts among the 14 matching questions. Other artist/song-title collisions are not treated as 2 Unlimited facts.",
+      "limitations": "Snapshot dated 28 November; no live DB connection. Alias-based comparison is not exhaustive semantic equivalence detection."
     }
   },
   "lyrics": {
