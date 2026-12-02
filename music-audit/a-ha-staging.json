@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — newer master and held picture checks passed; revised staging comparisons and remaining factual/semantic review pending. Not connected.",
+  "status": "STAGING — revised original-index and staging comparisons passed; further targeted factual and semantic review pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -3805,7 +3805,7 @@
   },
   "validation": {
     "internalFormatAndIds": "Passed within pack for all written and picture questions; external comparisons pending.",
-    "originalIndex": "14,100 records compared; no exact wording or IDs matched before revisions. Original duplicate pair music_0047/music_0201 flagged; no master edits.",
+    "originalIndex": "14,100 original index records checked; all 171 passed before revisions, both revised questions music_20138 and music_20172 rechecked on 2 December 2026 with no normalized wording or ID conflicts. Original duplicate pair music_0047/music_0201 remains flagged; no master edits.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
       "https://www.staging.a-ha.com/music/albums",
@@ -3867,11 +3867,17 @@
       "https://www.staging.a-ha.com/music/cast-in-steel",
       "https://staging.a-ha.com/music/minor-earth-major-sky",
       "https://staging.a-ha.com/music/mtv-unplugged-summer-solstice-2017",
-      "https://staging.a-ha.com/story"
+      "https://staging.a-ha.com/story",
+      "https://spellemann.no/arkiv/?aar=1995&artist-tittel=&klasse=&vinner=1",
+      "https://www.youtube.com/watch?v=djV11Xbc914",
+      "https://www.worldradiohistory.com/UK/Music-Week/1988/MW-1988-04-09.pdf#page=13",
+      "https://www.theguardian.com/music/2026/nov/26/a-ha-morten-harket-parkinsons-diagnosis",
+      "https://www.youtube.com/watch?v=BEMWzTd99fQ",
+      "https://assai.co.uk/collections/new-pre-orders/products/morten-harket-human-grace-vinyl-lp-due-out-27-11-26"
     ],
-    "wholeBank": "Original index, archive and staging checks previously recorded; newer master and held picture checks now passed. Recheck two revised questions against original index and other staging, plus targeted factual and remaining semantic review before integration.",
-    "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked.",
-    "staging": "40 other staging JSON files checked (5,242 records): no exact normalized wording or explicit ID matches before revisions; reciprocal Alison Moyet fact in music_16806 resolved by repurposing music_20172. Revised questions need staging recheck.",
+    "wholeBank": "Original index, archive, newer master, held pictures and other staging comparisons recorded; both revised questions now passed index and staging rechecks. Remaining factual and broader semantic review before integration; original master duplicate flagged separately.",
+    "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review.",
+    "staging": "All 40 other staging JSON files (5,242 question records) passed before revisions; both revised questions rechecked across all 40 on 2 December 2026 with no normalized wording or explicit ID conflicts and no matching related facts under targeted artist/Perth/Ormestad/concert search. Reciprocal Alison Moyet fact resolved by repurposing music_20172.",
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
     "newerMaster": "All 75 present master packs numbered 805–920 compared for normalized question wording and exact explicit IDs, including both revised questions; no matches. Master tree 314a136cde1884f736e122e9821b34f4fadfb89c, 2 December 2026. No relevant question-text mentions detected by artist/member/title regex.",
     "heldPictures": "All 31 picture-question JavaScript files on queen-picture-audit checked for normalized wording and explicit IDs. Sole match was intended source copy of musicpic_00041. JPEG pp_cd46b49a46c8.jpg present (133035 bytes); attribution Whistling in the Dark, CC BY-SA 2.0, recorded. Import once only."
