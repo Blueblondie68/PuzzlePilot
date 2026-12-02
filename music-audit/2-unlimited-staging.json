@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 129 written questions, 19 missing titles, one picture question staged with JPEG and attribution; no eligible lyrics identified. Provisional IDs retained. Full semantic duplicate and remaining factual coverage checks pending. Not connected.",
+  "status": "STAGING — 138 written questions, 19 missing titles, one staged picture question; no eligible lyrics identified. IDs provisional. Targeted catalogue gaps added; semantic duplicate and outstanding factual checks pending. Not connected.",
   "originalPacks": [
     23,
     25,
@@ -2846,6 +2846,204 @@
         "Source: https://www.officialcharts.com/albums/2-unlimited-real-things/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19710",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which DJ collaborated with 2 Unlimited on the 2024 release Control Your Body (Hardwell Edit)?",
+      "answers": [
+        "Nifra",
+        "Charlotte de Witte",
+        "Nervo",
+        "Alison Wonderland"
+      ],
+      "correctAnswer": "Nifra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Releases",
+        "Source: https://www.revealedrecordings.com/releases/nifra-2-unlimited-control-your-body-hardwell-edit"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19711",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which DJ supplied the edit of Nifra and 2 Unlimited's 2024 track Control Your Body?",
+      "answers": [
+        "Armin van Buuren",
+        "Hardwell",
+        "Tiesto",
+        "Martin Garrix"
+      ],
+      "correctAnswer": "Hardwell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Remixes",
+        "Source: https://www.revealedrecordings.com/releases/nifra-2-unlimited-control-your-body-hardwell-edit"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19712",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which 2 Unlimited hit received a remix by Yves Deruyter released in 2001?",
+      "answers": [
+        "Faces",
+        "No One",
+        "Get Ready for This",
+        "Workaholic"
+      ],
+      "correctAnswer": "Get Ready for This",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/515b236c-cce1-4dc2-aedd-50de7b1736e2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19713",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which 2 Unlimited single was the subject of a series of Byte Records remix releases in 2022?",
+      "answers": [
+        "Faces",
+        "Maximum Overdrive",
+        "No One",
+        "Twilight Zone"
+      ],
+      "correctAnswer": "Twilight Zone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Remixes",
+        "Source: https://www.beatport.com/release/twilight-zone-remixes-pt-1/3609370"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19714",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which 2 Unlimited hit received a new series of Byte Records remix releases in 2023?",
+      "answers": [
+        "No Limit",
+        "Tribal Dance",
+        "Workaholic",
+        "The Real Thing"
+      ],
+      "correctAnswer": "No Limit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Remixes",
+        "Source: https://www.beatport.com/release/no-limit-remixes-pt-1/3983480"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19715",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which was the third and final single from 2 Unlimited's studio album II?",
+      "answers": [
+        "Wanna Get Up",
+        "Never Surrender",
+        "The Edge of Heaven",
+        "Spread Your Love"
+      ],
+      "correctAnswer": "Never Surrender",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Never_Surrender_(2_Unlimited_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19716",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "At which Dutch festival did 2 Unlimited perform on 21 August 1994?",
+      "answers": [
+        "Pinkpop",
+        "Lowlands",
+        "Parkpop",
+        "North Sea Jazz Festival"
+      ],
+      "correctAnswer": "Parkpop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Live",
+        "Source: https://40jaar.parkpop.nl/1994"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19717",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which 2 Unlimited compilation included the three new songs Do What's Good for Me, Jump for Joy and Spread Your Love?",
+      "answers": [
+        "No Limits!",
+        "Real Things",
+        "II",
+        "Hits Unlimited"
+      ],
+      "correctAnswer": "Hits Unlimited",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Hits_Unlimited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19718",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "What was the title of 2 Unlimited's 2006 remix compilation?",
+      "answers": [
+        "Greatest Remix Hits",
+        "Beyond Limits",
+        "Singles Collection",
+        "The US Remixes"
+      ],
+      "correctAnswer": "Greatest Remix Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Albums",
+        "Source: https://musicbrainz.org/artist/515b236c-cce1-4dc2-aedd-50de7b1736e2"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2900,6 +3098,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:2U_Live_Photo_NEWCUT.jpg",
       "licence": "Public domain dedication as stated on Commons",
       "checks": "Filename, four answer options, unique IDs within staged pack and JPEG header checked; prior picture-branch blob reused. Full decoder and cross-bank semantic verification not run in this pass."
+    },
+    "catalogueGapPass": {
+      "added": 9,
+      "scope": "Targeted later singles, 1998 final single, remix releases and festival history; no claim of exhaustive cataloguing.",
+      "unresolved": [
+        "music_19581: Antwerp founding location in Wikipedia conflicts with MusicBrainz Amsterdam; stronger source or rewrite needed.",
+        "Full-bank semantic comparison not available in this pass."
+      ]
     }
   },
   "lyrics": {
@@ -2907,7 +3113,7 @@
   },
   "proposedIds": {
     "first": "music_19581",
-    "last": "music_19709",
+    "last": "music_19718",
     "status": "Provisional; highest music ID in compared master music packs and staging files was 19580"
   },
   "pictureQuestions": [
