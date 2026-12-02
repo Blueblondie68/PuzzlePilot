@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — 100 written questions, 11 missing titles, one staged picture. Further factual and cross-bank checks pending. Not connected.",
+  "status": "STAGING — 100 written questions, 11 missing titles, one picture question. Saved archive candidate comparison and targeted factual checks complete; newer pack, staging and exhaustive semantic comparisons and remaining factual coverage pending. Not connected.",
   "originalPacks": [
     111
   ],
@@ -443,7 +443,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+        "Source: https://musicbrainz.org/release/3c23b5cd-3245-34f6-84b5-6984655c142b"
       ],
       "dailyEligible": true
     },
@@ -1067,7 +1067,7 @@
       "id": "music_19931",
       "category": "Music",
       "topic": "3 Doors Down",
-      "question": "How many songs made up the Escatawpa Sessions included in The Better Life anniversary vinyl box set?",
+      "question": "How many tracks did Universal Music's February 2021 announcement say were included in the vinyl box set's Escatawpa Sessions?",
       "answers": [
         "Five",
         "Seven",
@@ -1089,7 +1089,7 @@
       "id": "music_19932",
       "category": "Music",
       "topic": "3 Doors Down",
-      "question": "In which year was the 20th anniversary edition of The Better Life released?",
+      "question": "In which year did Universal Music announce its remastered three-LP anniversary box set of The Better Life?",
       "answers": [
         "2021",
         "2018",
@@ -1257,7 +1257,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Awards",
-        "Source: https://www.bmi.com/press-release/bmi_pop_awards_reward_top_hitmakers_press_release"
+        "Source: https://www.bmi.com/news/20050518_3_doors_down_lil_jon_emi_top_bmi_pop_awards_paul_simon_honored"
       ],
       "dailyEligible": true
     },
@@ -1279,7 +1279,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Awards",
-        "Source: https://www.bmi.com/press-release/bmi_pop_awards_reward_top_hitmakers_press_release"
+        "Source: https://www.bmi.com/news/20050518_3_doors_down_lil_jon_emi_top_bmi_pop_awards_paul_simon_honored"
       ],
       "dailyEligible": true
     },
@@ -1807,7 +1807,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Releases",
-        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+        "Source: https://www.qobuz.com/us-en/album/time-of-my-life-3-doors-down/0060252767497"
       ],
       "dailyEligible": true
     },
@@ -2138,7 +2138,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Production",
-        "Source: https://us.rarevinyl.com/products/3-doors-down-seventeen-days-uk-bonus-edition-uk-cd-album-cdlp-9882728-369589"
+        "Source: https://www.yamaha.com/artists/chrishenderson.html"
       ],
       "dailyEligible": true
     },
@@ -2204,7 +2204,7 @@
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "US Charts",
-        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+        "Source: https://www.chartvault.fm/album/21884/another-700-miles-ep-3-doors-down"
       ],
       "dailyEligible": true
     }
@@ -2255,6 +2255,40 @@
       "added": 12,
       "scope": "Official Billboard awards archive and contemporary ABC report, National Guard account, label-supplied Apple Music listing, specified Seventeen Days editions, contemporary solo release report and ChartVault chart history.",
       "limitations": "New questions passed internal validation only. Cross-bank semantic and ID comparisons pending. Further awards nominations and complete factual coverage not certified."
+    },
+    "savedArchiveComparison": {
+      "archive": "PuzzlePilot-master(1).zip",
+      "packFiles": 804,
+      "rows": 81965,
+      "errors": 0,
+      "candidateMatches": 14,
+      "relevantMatches": 10,
+      "method": "Loaded every quiz_pack JS export in isolated Node vm, searched question/correctAnswer/topic/tags for artist, band member names and distinctive catalogue terms; manually reviewed 14 candidates.",
+      "result": "Ten artist-identification records in Pack 111; four unrelated Spin Doctors records. No duplicate tested facts among matching records.",
+      "limitations": "Keyword-based candidate retrieval, not exhaustive semantic equivalence; newer master, staging and live bank still need checking."
+    },
+    "targetedVerification": {
+      "sources": [
+        "https://www.grammy.com/artists/three-doors-down/8531/",
+        "https://www.officialcharts.com/artist/7039/3-doors-down/",
+        "https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/",
+        "https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/",
+        "https://www.bmi.com/news/20050518_3_doors_down_lil_jon_emi_top_bmi_pop_awards_paul_simon_honored",
+        "https://en.wikipedia.org/wiki/Where_My_Christmas_Lives"
+      ],
+      "scope": "Confirmed three Grammy nominations, two BMI awards, UK chart peaks and selected anniversary/EP/album credits. Label announcement reports nine Escatawpa tracks but contains conflicting component counts and other editions vary; revised question specifies announcement instead of universal track count. Anniversary question narrowed to announced box set.",
+      "revisedIds": [
+        "music_19931",
+        "music_19932"
+      ],
+      "strengthenedSources": [
+        "music_19902",
+        "music_19939",
+        "music_19940",
+        "music_19964",
+        "music_19979",
+        "music_19982"
+      ]
     }
   },
   "lyrics": {
