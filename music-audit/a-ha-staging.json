@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 275 written plus one picture; six additional questions and one revised stem require external validation. Nothing connected.",
+  "status": "STAGING — 275 written plus one picture; routine wording and ID checks complete. Comprehensive factual/catalogue certification remains separate; nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -6145,7 +6145,7 @@
   "proposedIds": {
     "first": "music_20098",
     "last": "music_20372",
-    "status": "Prior IDs validated through music_20366; six additional IDs provisional pending external checks."
+    "status": "External wording and ID checks passed through music_20372; provisional pending integration."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6231,7 +6231,7 @@
       "https://a-ha-live.com/morten-harket-singles/",
       null
     ],
-    "wholeBank": "Recorded archive, staging, newer master and held-picture normalized wording/ID checks passed for all 269 written questions and single picture record. Intended legacy duplicate replacement remains staged separately. This is not exhaustive semantic or factual certification.",
+    "wholeBank": "All 275 written and one picture record have recorded external normalized wording and ID comparisons. Legacy duplicate replacement staged separately.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
     "staging": "All 40 other staging JSON files (5,242 question records) passed before revisions; both revised questions rechecked across all 40 on 2 December 2026 with no normalized wording or explicit ID conflicts and no matching related facts under targeted artist/Perth/Ormestad/concert search. Reciprocal Alison Moyet fact resolved by repurposing music_20172.",
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
@@ -6424,7 +6424,13 @@
         "https://a-ha-live.com/magne-furuholmen-albums/"
       ],
       "checked": "Official band timeline, Norwegian festival artist biography, Spellemann official archive and specialist album catalogue confirm facts. Targeted raw-text search across 804 archive pack files for Peer Gynt, Timbersound, Hermetic, Bjerkestrand, 1732 Høtten, Øyenstikker, Freddie Wadling, Edvard Prize, Living With Ourselves and proposed IDs yielded no matches. Internal uniqueness and format checks passed.",
-      "remaining": "External wording and ID checks for six additions plus revised stem music_20188 only; no claim of exhaustive coverage."
+      "remaining": "External wording and ID checks completed for six additions and revised stem music_20188. No further routine validation unless records change. Exhaustive factual/catalogue certification not established.",
+      "externalChecks": {
+        "archive": "804 archived quiz pack source files scanned for seven normalized question stems and explicit IDs: zero matches. Targeted search for Peer Gynt, Timbersound, Hermetic, Bjerkestrand, 1732 Høtten, Øyenstikker, Freddie Wadling, Edvard Prize and Living With Ourselves: zero matching lines.",
+        "master": "75 newer master pack files fetched and checked for seven normalized stems and explicit IDs: zero matches.",
+        "staging": "40 other staging JSON files fetched and checked for seven normalized stems and explicit IDs: zero matches.",
+        "heldPictures": "31 held picture question JS files fetched and checked for seven normalized stems and explicit IDs: zero matches."
+      }
     }
   },
   "lyrics": {
