@@ -4433,5 +4433,29 @@ module.exports = [
             "Awards",
             "Source: https://www.televisionacademy.com/shows/prey"
         ]
+    },
+    {
+        "id": "film_10891",
+        "question": "Which Emmy category nominated Patrick Aison for his work on Prey?",
+        "answers": [
+            "Outstanding Casting",
+            "Outstanding Directing",
+            "Outstanding Writing",
+            "Outstanding Picture Editing"
+        ],
+        "correctAnswer": "Outstanding Writing",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Prey",
+        "category": "Film",
+        "tags": [
+            "Predator franchise",
+            "Film: Prey",
+            "2022",
+            "Science Fiction",
+            "Action",
+            "Awards",
+            "Source: https://www.televisionacademy.com/shows/prey"
+        ]
     }
 ];
