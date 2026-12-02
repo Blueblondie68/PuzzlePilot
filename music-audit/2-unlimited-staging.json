@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 129 written questions, 19 missing titles; no eligible lyrics identified. Provisional IDs allocated; final release-specific factual checks and picture integration pending. Not connected.",
+  "status": "STAGING — 129 written questions, 19 missing titles, one picture question staged with JPEG and attribution; no eligible lyrics identified. Provisional IDs retained. Full semantic duplicate and remaining factual coverage checks pending. Not connected.",
   "originalPacks": [
     23,
     25,
@@ -1721,7 +1721,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://musicbrainz.org/release/777c1c5b-3596-40f0-a593-0342849ad3a9"
       ],
       "dailyEligible": true
     },
@@ -1729,7 +1729,7 @@
       "id": "music_19659",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "Which 2 Unlimited single featured the Trance Thing and Tribal Thing mixes?",
+      "question": "Which 2 Unlimited single was issued on a UK CD with the Trance Thing and Tribal Thing mixes?",
       "answers": [
         "Here I Go",
         "Twilight Zone",
@@ -1743,7 +1743,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=163925"
       ],
       "dailyEligible": true
     },
@@ -1765,7 +1765,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.chartsurfer.de/artist/2-unlimited/wanna-get-up-song_fchev.html"
       ],
       "dailyEligible": true
     },
@@ -1787,7 +1787,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.hitparade.ch/song/2-Unlimited/Never-Surrender-13986"
       ],
       "dailyEligible": true
     },
@@ -2403,7 +2403,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://musicbrainz.org/cdtoc/iLTUob64R5.9Kigi5TYw5M4_uxc-"
       ],
       "dailyEligible": true
     },
@@ -2425,7 +2425,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.musik-sammler.de/release/2-unlimited-the-magic-friend-12-235327/"
       ],
       "dailyEligible": true
     },
@@ -2433,7 +2433,7 @@
       "id": "music_19691",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "Which 2 Unlimited single included the Doc Baron remix?",
+      "question": "Which 2 Unlimited single included the Doc Baron Mix?",
       "answers": [
         "Wanna Get Up",
         "Faces",
@@ -2447,7 +2447,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.chartsurfer.de/artist/2-unlimited/no-one-song_fffhc.html"
       ],
       "dailyEligible": true
     },
@@ -2469,7 +2469,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.chartsurfer.de/artist/2-unlimited/jump-for-joy-song_feffh.html"
       ],
       "dailyEligible": true
     },
@@ -2491,7 +2491,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.chartsurfer.de/artist/2-unlimited/edge-of-heaven-song_ggfnf.html"
       ],
       "dailyEligible": true
     },
@@ -2513,7 +2513,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Remixes",
-        "Source: https://twounlimited.narod.ru/disco-singles.html"
+        "Source: https://www.chartsurfer.de/artist/2-unlimited/do-what-s-good-for-me-song_funhf.html"
       ],
       "dailyEligible": true
     },
@@ -2565,7 +2565,7 @@
       "id": "music_19697",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "In which year did 2 Unlimited release the digital compilation Unlimited Hits and Remixes?",
+      "question": "In which year did 2 Unlimited release the digital compilation Unlimited Hits & Remixes?",
       "answers": [
         "2014",
         "2001",
@@ -2579,7 +2579,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Compilations",
-        "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
+        "Source: https://www.qobuz.com/ie-en/album/unlimited-hits-remixes-2-unlimited/ixordn48f1ukc"
       ],
       "dailyEligible": true
     },
@@ -2877,6 +2877,29 @@
       "matches": 0,
       "maxMusicId": 19580,
       "limitations": "Not a complete semantic duplicate audit; no direct live database access."
+    },
+    "releaseSpecificPass": {
+      "status": "Ten remix questions corroborated with release listings; 2014 compilation title and date checked against Byte Records digital listing.",
+      "ids": [
+        "music_19658",
+        "music_19659",
+        "music_19660",
+        "music_19661",
+        "music_19689",
+        "music_19690",
+        "music_19691",
+        "music_19692",
+        "music_19693",
+        "music_19694",
+        "music_19697"
+      ]
+    },
+    "picturePass": {
+      "id": "musicpic_00038",
+      "filename": "pp_b5819c6a711e.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2U_Live_Photo_NEWCUT.jpg",
+      "licence": "Public domain dedication as stated on Commons",
+      "checks": "Filename, four answer options, unique IDs within staged pack and JPEG header checked; prior picture-branch blob reused. Full decoder and cross-bank semantic verification not run in this pass."
     }
   },
   "lyrics": {
@@ -2886,5 +2909,37 @@
     "first": "music_19581",
     "last": "music_19709",
     "status": "Provisional; highest music ID in compared master music packs and staging files was 19580"
+  },
+  "pictureQuestions": [
+    {
+      "id": "musicpic_00038",
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which Eurodance act is pictured performing live in 1994?",
+      "answers": [
+        "Culture Beat",
+        "2 Unlimited",
+        "La Bouche",
+        "Snap!"
+      ],
+      "correctAnswer": "2 Unlimited",
+      "difficulty": "Medium",
+      "tags": [
+        "2 Unlimited",
+        "Music",
+        "Picture Identification",
+        "Artist: 2 Unlimited",
+        "Picture Round"
+      ],
+      "picture": {
+        "file": "pp_b5819c6a711e.jpg"
+      },
+      "dailyEligible": true
+    }
+  ],
+  "pictureAssets": {
+    "directory": "picture-audit/2-unlimited/quiz-images",
+    "attribution": "picture-audit/2-unlimited/attribution.md",
+    "status": "Staged with existing JPEG and attribution; not installed in live Activity assets."
   }
 }
