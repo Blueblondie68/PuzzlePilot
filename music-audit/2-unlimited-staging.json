@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 125 written questions; main UK singles chart correction and additional award, career and US chart facts. Individual source checks and whole-bank duplicate verification remain incomplete.",
+  "status": "STAGING — 129 written questions. Official UK chart peaks checked, awards sources strengthened, Monte Carlo wording clarified. Saved ZIP exported without errors and artist-specific references reviewed. Current newer packs, individual release claims, final IDs and pictures integration outstanding.",
   "originalPacks": [
     23,
     25,
@@ -761,7 +761,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Awards",
-        "Source: https://esns.nl/en/awards/popprijs/"
+        "Source: https://www.popprijs.nl/"
       ],
       "dailyEligible": true
     },
@@ -2578,17 +2578,17 @@
       "answers": [
         "Amsterdam",
         "London",
-        "Monaco",
+        "Monte Carlo",
         "Berlin"
       ],
-      "correctAnswer": "Monaco",
+      "correctAnswer": "Monte Carlo",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Awards",
-        "Source: https://partyflock.nl/artist/51242/archive"
+        "Source: https://3voor12.vpro.nl/artikelen/voorpublicatie-mary-go-wild-over-de-grootste-dance-hits-van-de-90s"
       ],
       "dailyEligible": true
     },
@@ -2633,6 +2633,90 @@
         "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Where did Get Ready for This finish in the official list of the UK's best-selling singles of 1991?",
+      "answers": [
+        "21st",
+        "11th",
+        "3rd",
+        "7th"
+      ],
+      "correctAnswer": "11th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which nationality was specified in the best-selling artist category won by 2 Unlimited at the 1993 World Music Awards?",
+      "answers": [
+        "French",
+        "Swedish",
+        "Dutch",
+        "German"
+      ],
+      "correctAnswer": "Dutch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/2_Unlimited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which Super Nintendo game used reworked tracks from 2 Unlimited's debut album for its American soundtrack?",
+      "answers": [
+        "F-Zero",
+        "Super Metroid",
+        "Pilotwings",
+        "BioMetal"
+      ],
+      "correctAnswer": "BioMetal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Video Games",
+        "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "How many weeks did Real Things spend at number one on the main UK Albums Chart?",
+      "answers": [
+        "One",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": "One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/albums/2-unlimited-real-things/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2643,7 +2727,21 @@
       "source": "https://www.officialcharts.com/artist/27208/2-unlimited/",
       "correction": "Let the Beat Control Your Body: official singles peak 6, physical singles peak 9; corrected answer to 6.",
       "nearMissRuns": "Official Charts track histories confirm Get Ready for This two non-consecutive weeks at number 2, Twilight Zone one week."
-    }
+    },
+    "savedBankReview": {
+      "rows": 81965,
+      "exportErrors": 0,
+      "files": 804,
+      "artistAnswerQuestions": 14,
+      "scope": "All exported records scanned for 2 Unlimited references; artist-answer questions reviewed. This is not a whole-bank semantic duplicate certification."
+    },
+    "ukChartSource": "https://www.officialcharts.com/artist/27208/2-unlimited/",
+    "awardsSources": [
+      "https://www.popprijs.nl/",
+      "https://www.musicianguide.com/biographies/1608000002/2-Unlimited.html",
+      "https://en.wikipedia.org/wiki/1994_MTV_Europe_Music_Awards",
+      "https://3voor12.vpro.nl/artikelen/voorpublicatie-mary-go-wild-over-de-grootste-dance-hits-van-de-90s"
+    ]
   },
   "lyrics": {
     "status": "No public-domain or expressly licensed lyrics identified yet; no lyric questions added."
