@@ -13603,6 +13603,31 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_19580"
+  },
+  {
+    "id": "musicpic_00001",
+    "category": "Music",
+    "topic": "Queen",
+    "question": "Which member of Queen is pictured here?",
+    "answers": [
+      "Roger Taylor",
+      "Brian May",
+      "John Deacon",
+      "Freddie Mercury"
+    ],
+    "correctAnswer": "Brian May",
+    "difficulty": "Easy",
+    "tags": [
+      "Queen",
+      "Music",
+      "Picture Identification",
+      "Artist: Queen",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_09992cc44c5e.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
