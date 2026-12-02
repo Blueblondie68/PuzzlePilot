@@ -4491,5 +4491,28 @@ module.exports = [
             "Actor: Delores Hall",
             "Source: https://catalog.afi.com/Catalog/MovieDetails/59301"
         ]
+    },
+    {
+        "id": "film_10859",
+        "question": "Which Lethal Weapon 3 co-star shared Mel Gibson’s nomination for Best Kiss at the 1993 MTV Movie Awards?",
+        "answers": [
+            "Darlene Love",
+            "Mary Ellen Trainor",
+            "Ebonie Smith",
+            "Rene Russo"
+        ],
+        "correctAnswer": "Rene Russo",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon 3",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon 3",
+            "1992",
+            "Action",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0104714/awards/"
+        ]
     }
 ];
