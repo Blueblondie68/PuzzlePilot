@@ -3566,5 +3566,304 @@ module.exports = [
             "Production",
             "Source: https://www.imdb.com/title/tt2396421/fullcredits/"
         ]
+    },
+    {
+        "id": "film_10797",
+        "question": "Which additional category nominated Friday the 13th at the inaugural Golden Raspberry Awards, besides Betsy Palmer's acting nomination?",
+        "answers": [
+            "Worst Picture",
+            "Worst Director",
+            "Worst Screenplay",
+            "Worst Original Song"
+        ],
+        "correctAnswer": "Worst Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0080761/awards/"
+        ]
+    },
+    {
+        "id": "film_10798",
+        "question": "At which French fantastic film festival was Friday the 13th nominated for the Grand Prize in 1981?",
+        "answers": [
+            "Annecy",
+            "Avoriaz",
+            "Cannes",
+            "Deauville"
+        ],
+        "correctAnswer": "Avoriaz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0080761/awards/"
+        ]
+    },
+    {
+        "id": "film_10799",
+        "question": "Which category nominated the Friday the 13th: From Crystal Lake to Manhattan collection at the 2005 Satellite Awards?",
+        "answers": [
+            "Best Film Editing",
+            "Best Sound",
+            "Best DVD Extras",
+            "Best Original Score"
+        ],
+        "correctAnswer": "Best DVD Extras",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (1980)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (1980)",
+            "1980",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(1980_film)"
+        ]
+    },
+    {
+        "id": "film_10800",
+        "question": "Which young actress received a Young Artist Award nomination in 1989 for Friday the 13th Part VII: The New Blood?",
+        "answers": [
+            "Lar Park Lincoln",
+            "Susan Blu",
+            "Heidi Kozak",
+            "Jennifer Banko"
+        ],
+        "correctAnswer": "Jennifer Banko",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VII: The New Blood",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VII: The New Blood",
+            "1988",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.tvguide.com/movies/friday-the-13th-the-new-blood/2000103680/"
+        ]
+    },
+    {
+        "id": "film_10801",
+        "question": "In which main film category did Jason Goes to Hell: The Final Friday receive a 1994 Fangoria Chainsaw Award nomination?",
+        "answers": [
+            "Best Wide Release",
+            "Best Limited Release",
+            "Best Documentary",
+            "Best Short Film"
+        ],
+        "correctAnswer": "Best Wide Release",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1994_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10802",
+        "question": "Which performer received a 1994 Fangoria Chainsaw Best Actress nomination for Jason Goes to Hell: The Final Friday?",
+        "answers": [
+            "Leslie Jordan",
+            "Kari Keegan",
+            "Erin Gray",
+            "Allison Smith"
+        ],
+        "correctAnswer": "Kari Keegan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1994_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10803",
+        "question": "Which actor was nominated for Best Supporting Actor at the 1994 Fangoria Chainsaw Awards for Jason Goes to Hell: The Final Friday?",
+        "answers": [
+            "Kane Hodder",
+            "Richard Gant",
+            "Steven Williams",
+            "John D. LeMay"
+        ],
+        "correctAnswer": "Steven Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1994_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10804",
+        "question": "Which writing duo received a Best Screenplay nomination at the 1994 Fangoria Chainsaw Awards for Jason Goes to Hell: The Final Friday?",
+        "answers": [
+            "Victor Miller and Ron Kurz",
+            "Cary Scurry and Victor Miller",
+            "Mark Swift and Damian Shannon",
+            "Dean Lorey and Jay Huguely"
+        ],
+        "correctAnswer": "Dean Lorey and Jay Huguely",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1994_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10805",
+        "question": "Which Jason X actress received a 2002 Cinescape Genre Face of the Future Award nomination?",
+        "answers": [
+            "Lexa Doig",
+            "Lisa Ryder",
+            "Melyssa Ade",
+            "Kristi Angus"
+        ],
+        "correctAnswer": "Lexa Doig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0211443/awards/"
+        ]
+    },
+    {
+        "id": "film_10806",
+        "question": "In which main film category was Freddy vs. Jason nominated at the 2004 Saturn Awards?",
+        "answers": [
+            "Best Action/Adventure/Thriller Film",
+            "Best Horror Film",
+            "Best Fantasy Film",
+            "Best Science Fiction Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film"
+        ]
+    },
+    {
+        "id": "film_10807",
+        "question": "Which 2004 Teen Choice film award nomination for Freddy vs. Jason explicitly referred to parents?",
+        "answers": [
+            "Choice Movie Breakout Performance",
+            "Choice Movie Liplock",
+            "Choice Movie Your Parents Didn't Want You to See",
+            "Choice Movie Date Movie"
+        ],
+        "correctAnswer": "Choice Movie Your Parents Didn't Want You to See",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/2004_Teen_Choice_Awards"
+        ]
+    },
+    {
+        "id": "film_10808",
+        "question": "Which film category did the 2009 remake of Friday the 13th win at the Teen Choice Awards?",
+        "answers": [
+            "Choice Movie: Action",
+            "Choice Movie: Drama",
+            "Choice Movie: Comedy",
+            "Choice Movie: Horror/Thriller"
+        ],
+        "correctAnswer": "Choice Movie: Horror/Thriller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.cbsnews.com/news/teen-choice-award-winners/"
+        ]
+    },
+    {
+        "id": "film_10809",
+        "question": "For playing Jason Voorhees in Friday the 13th (2009), which actor was nominated for Best Villain at the MTV Movie Awards?",
+        "answers": [
+            "Derek Mears",
+            "Kane Hodder",
+            "Ken Kirzinger",
+            "Richard Brooker"
+        ],
+        "correctAnswer": "Derek Mears",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.aceshowbiz.com/news/view/00024632.html"
+        ]
     }
 ];
