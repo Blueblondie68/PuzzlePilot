@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — expanded awards, tours, MTV Unplugged, True North and solo careers; further catalogue and whole-bank verification pending. Not connected.",
+  "status": "STAGING — Norwegian awards, later catalogue, chart history and side projects expanded; further gaps and full-bank verification pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -2091,6 +2091,666 @@
         "Source: https://www.staging.a-ha.com/news/savoy-announce-concert"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20192",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album earned the inaugural Spellemann of the Year award for 1985?",
+      "answers": [
+        "Hunting High and Low",
+        "Scoundrel Days",
+        "Stay on These Roads",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Hunting High and Low",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20193",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album won the pop category at the 1986 Spellemann awards?",
+      "answers": [
+        "Hunting High and Low",
+        "Scoundrel Days",
+        "Stay on These Roads",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Scoundrel Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20194",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song won the Norwegian music video award for 1986?",
+      "answers": [
+        "Take On Me",
+        "Cry Wolf",
+        "Hunting High and Low",
+        "Train of Thought"
+      ],
+      "correctAnswer": "Hunting High and Low",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20195",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha music video won the video category at the Spellemann awards for 2000?",
+      "answers": [
+        "Summer Moved On",
+        "Forever Not Yours",
+        "Lifelines",
+        "Velvet"
+      ],
+      "correctAnswer": "Velvet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20196",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was nominated in the pop group category at the 2015 Spellemann awards?",
+      "answers": [
+        "Cast in Steel",
+        "Analogue",
+        "Foot of the Mountain",
+        "True North"
+      ],
+      "correctAnswer": "Cast in Steel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20197",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which two award years saw a-ha nominated in the Spellemann pop album category for Stay on These Roads and East of the Sun, West of the Moon respectively?",
+      "answers": [
+        "1986 and 1988",
+        "1988 and 1990",
+        "1990 and 1993",
+        "1993 and 2000"
+      ],
+      "correctAnswer": "1988 and 1990",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20198",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song was nominated for Song of the Year at the 2002 Spellemann awards by a-ha?",
+      "answers": [
+        "Velvet",
+        "Summer Moved On",
+        "Forever Not Yours",
+        "Cosy Prisons"
+      ],
+      "correctAnswer": "Forever Not Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20199",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What UK Albums Chart peak did each of a-ha's first three studio albums achieve?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20200",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of Foot of the Mountain by a-ha?",
+      "answers": [
+        "5",
+        "2",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20201",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Summer Moved On by a-ha?",
+      "answers": [
+        "13",
+        "33",
+        "23",
+        "43"
+      ],
+      "correctAnswer": "33",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20202",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Cosy Prisons by a-ha?",
+      "answers": [
+        "9",
+        "19",
+        "39",
+        "29"
+      ],
+      "correctAnswer": "39",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20203",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Shapes That Go Together by a-ha?",
+      "answers": [
+        "7",
+        "17",
+        "37",
+        "27"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20204",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which recording complex owned by Prince did a-ha record much of Memorial Beach?",
+      "answers": [
+        "Paisley Park",
+        "Electric Lady Studios",
+        "Abbey Road Studios",
+        "Ocean Way Recording"
+      ],
+      "correctAnswer": "Paisley Park",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://staging.a-ha.com/music/memorial-beach-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20205",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song did Paul Waaktaar-Savoy write as a wedding gift for Lauren and include on Memorial Beach?",
+      "answers": [
+        "Cold as Stone",
+        "Angel in the Snow",
+        "Move to Memphis",
+        "Dark Is the Night for All"
+      ],
+      "correctAnswer": "Angel in the Snow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Songwriting",
+        "Source: https://staging.a-ha.com/music/memorial-beach-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20206",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which approximately eight-minute track appears on a-ha's Memorial Beach album?",
+      "answers": [
+        "Angel in the Snow",
+        "Move to Memphis",
+        "Cold as Stone",
+        "Dark Is the Night for All"
+      ],
+      "correctAnswer": "Cold as Stone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://staging.a-ha.com/music/memorial-beach-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20207",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which Oslo stadium did a-ha begin their Lifelines tour?",
+      "answers": [
+        "Bislett Stadium",
+        "Oslo Spektrum",
+        "Telenor Arena",
+        "Ullevaal Stadium"
+      ],
+      "correctAnswer": "Ullevaal Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://staging.a-ha.com/de/music/lifelines"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20208",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which producer credited on Lifelines also worked with Pet Shop Boys and New Order?",
+      "answers": [
+        "Stephen Hague",
+        "Alan Tarney",
+        "Martin Terefe",
+        "Tore Johansson"
+      ],
+      "correctAnswer": "Stephen Hague",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://staging.a-ha.com/de/music/lifelines"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20209",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which member of a-ha produced Time & Again on the album Lifelines?",
+      "answers": [
+        "Morten Harket",
+        "Paul Waaktaar-Savoy",
+        "Magne Furuholmen",
+        "Even Ormestad"
+      ],
+      "correctAnswer": "Paul Waaktaar-Savoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://staging.a-ha.com/de/music/lifelines"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20210",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album contains the tracks Dragonfly, White Canvas and Solace?",
+      "answers": [
+        "Analogue",
+        "Memorial Beach",
+        "Lifelines",
+        "True North"
+      ],
+      "correctAnswer": "Lifelines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://staging.a-ha.com/de/music/lifelines"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20211",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the opening track and first single from a-ha's Analogue album?",
+      "answers": [
+        "Cosy Prisons",
+        "Birthright",
+        "Keeper of the Flame",
+        "Celice"
+      ],
+      "correctAnswer": "Celice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://www.staging.a-ha.com/de/music/analogue"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20212",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which producer headed the production team on a-ha's Analogue album?",
+      "answers": [
+        "Martin Terefe",
+        "Alan Tarney",
+        "Tony Mansfield",
+        "Steve Lillywhite"
+      ],
+      "correctAnswer": "Martin Terefe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://www.staging.a-ha.com/de/music/analogue"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20213",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single has the subtitle The Last Hurrah?",
+      "answers": [
+        "Summer Moved On",
+        "Butterfly, Butterfly",
+        "Forever Not Yours",
+        "Move to Memphis"
+      ],
+      "correctAnswer": "Butterfly, Butterfly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20214",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which Brazilian city were the recordings used on a-ha's 2016 Record Store Day live EP made in 1991?",
+      "answers": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Porto Alegre",
+        "Brasília"
+      ],
+      "correctAnswer": "Porto Alegre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20215",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which band did Paul Waaktaar-Savoy and Magne Furuholmen play in before forming a-ha?",
+      "answers": [
+        "Savoy",
+        "Apparatjik",
+        "Souldier Blue",
+        "Bridges"
+      ],
+      "correctAnswer": "Bridges",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://staging.a-ha.com/news/vakenatt-by-bridges-is-released"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20216",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Bridges' 1980 debut album?",
+      "answers": [
+        "Fakkeltog",
+        "Våkenatt",
+        "Mary Is Coming",
+        "Wild Seed"
+      ],
+      "correctAnswer": "Fakkeltog",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://staging.a-ha.com/news/vakenatt-by-bridges-is-released"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20217",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which previously unreleased Bridges album was issued by Rockheim in 2018?",
+      "answers": [
+        "Fakkeltog",
+        "Våkenatt",
+        "Under",
+        "Mountains of Time"
+      ],
+      "correctAnswer": "Våkenatt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://staging.a-ha.com/news/vakenatt-by-bridges-is-released"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20218",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which British band supplied Guy Berryman and Will Champion as guests on Magne Furuholmen's debut solo album?",
+      "answers": [
+        "Travis",
+        "Keane",
+        "Coldplay",
+        "Muse"
+      ],
+      "correctAnswer": "Coldplay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20219",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Travis guitarist contributed to Magne Furuholmen's Past Perfect Future Tense?",
+      "answers": [
+        "Fran Healy",
+        "Dougie Payne",
+        "Neil Primrose",
+        "Andy Dunlop"
+      ],
+      "correctAnswer": "Andy Dunlop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20220",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha song title: Halfway Through the ___.",
+      "answers": [
+        "Tour",
+        "Night",
+        "Year",
+        "Door"
+      ],
+      "correctAnswer": "Tour",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://www.staging.a-ha.com/de/music/analogue"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20221",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha song title: Oranges on ___.",
+      "answers": [
+        "Tables",
+        "Appletrees",
+        "Branches",
+        "Windows"
+      ],
+      "correctAnswer": "Appletrees",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://staging.a-ha.com/de/music/lifelines"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -2126,7 +2786,7 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20191",
+    "last": "music_20221",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
@@ -2159,7 +2819,12 @@
       "https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense",
       "https://staging.a-ha.com/news/live-q-a-with-magne-on-facebook",
       "https://www.staging.a-ha.com/news/living-with-ourselves-ltd-edition-art-vinyl",
-      "https://www.staging.a-ha.com/news/savoy-announce-concert"
+      "https://www.staging.a-ha.com/news/savoy-announce-concert",
+      "https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse=",
+      "https://staging.a-ha.com/music/memorial-beach-1",
+      "https://staging.a-ha.com/de/music/lifelines",
+      "https://www.staging.a-ha.com/de/music/analogue",
+      "https://staging.a-ha.com/news/vakenatt-by-bridges-is-released"
     ],
     "wholeBank": "Pending"
   },
