@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 289 written plus one picture. Prior 275 retain recorded checks; final fourteen await external validation. Nothing connected.",
+  "status": "STAGING — 289 written plus one picture; routine wording and ID checks complete. Comprehensive factual and catalogue sign-off not certified. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -6453,7 +6453,7 @@
   "proposedIds": {
     "first": "music_20098",
     "last": "music_20386",
-    "status": "Recorded validation through music_20372; latest fourteen provisional pending external checks."
+    "status": "Recorded external checks through music_20386; provisional pending integration."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6539,7 +6539,7 @@
       "https://a-ha-live.com/morten-harket-singles/",
       null
     ],
-    "wholeBank": "All 275 written and one picture record have recorded external normalized wording and ID comparisons. Legacy duplicate replacement staged separately.",
+    "wholeBank": "All 289 written and one picture record have recorded external wording and ID checks; legacy duplicate replacement separately staged. Comprehensive factual and semantic certification not established.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
     "staging": "All 40 other staging JSON files (5,242 question records) passed before revisions; both revised questions rechecked across all 40 on 2 December 2026 with no normalized wording or explicit ID conflicts and no matching related facts under targeted artist/Perth/Ormestad/concert search. Reciprocal Alison Moyet fact resolved by repurposing music_20172.",
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
@@ -6761,7 +6761,13 @@
         "https://lescharts.com/showinterpret.asp?interpret=a-ha&order=year",
         "https://www.staging.a-ha.com/story"
       ],
-      "status": "Facts reviewed against Official Charts and chart archives, award organiser archives, NDR, Speyer Kurier, official band chronology, World Athletics, Rhino and specialist video discography. Internal stem/ID/answer format checks passed. External checks outstanding; do not claim full completion."
+      "status": "External source-text wording and ID checks complete; no conflicts. No changes to stems or answers.",
+      "externalChecks": {
+        "archive": "All 804 archived quiz_pack JS source files scanned for 14 normalized stems and exact ID strings; zero matches. Targeted related question/answer line search found existing artist identification records; no new exact stem conflicts. Source scan, not executable-array reload.",
+        "master": "All 75 newer master quiz packs 805–920 fetched and checked for normalized stem containment and explicit ID strings; zero matches.",
+        "staging": "All 40 other staging JSON files fetched and checked for normalized stem containment and explicit ID strings; zero matches.",
+        "heldPictures": "All 31 held picture-question JS files fetched and checked for normalized stem containment and explicit ID strings; zero matches."
+      }
     }
   },
   "lyrics": {
