@@ -3202,5 +3202,603 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
         ]
+    },
+    {
+        "id": "film_10816",
+        "question": "Which main genre category nominated the original A Nightmare on Elm Street at the Saturn Awards?",
+        "answers": [
+            "Best Horror Film",
+            "Best Fantasy Film",
+            "Best Science Fiction Film",
+            "Best Thriller Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.filmaffinity.com/us/movie-awards.php?movie-id=183669"
+        ]
+    },
+    {
+        "id": "film_10817",
+        "question": "Which performer in the original A Nightmare on Elm Street received a Saturn nomination in the younger actor category?",
+        "answers": [
+            "John Saxon",
+            "Jsu Garcia",
+            "Johnny Depp",
+            "Robert Englund"
+        ],
+        "correctAnswer": "Jsu Garcia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.filmaffinity.com/us/movie-awards.php?movie-id=183669"
+        ]
+    },
+    {
+        "id": "film_10818",
+        "question": "Besides the Critics Award, what recognition did the original A Nightmare on Elm Street receive at Avoriaz in 1985?",
+        "answers": [
+            "Best Actress",
+            "Best Make-up",
+            "Special Mention",
+            "Best Music"
+        ],
+        "correctAnswer": "Special Mention",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.filmaffinity.com/us/movie-awards.php?movie-id=183669"
+        ]
+    },
+    {
+        "id": "film_10819",
+        "question": "For which main prize was the original A Nightmare on Elm Street nominated at Avoriaz in 1985?",
+        "answers": [
+            "Golden Lion",
+            "Golden Bear",
+            "Palme d'Or",
+            "Grand Prix"
+        ],
+        "correctAnswer": "Grand Prix",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.filmaffinity.com/us/movie-awards.php?movie-id=183669"
+        ]
+    },
+    {
+        "id": "film_10820",
+        "question": "In which category was A Nightmare on Elm Street 2: Freddy's Revenge nominated at the 1986 Saturn Awards?",
+        "answers": [
+            "Best Horror Film",
+            "Best Science Fiction Film",
+            "Best Fantasy Film",
+            "Best Music"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 2: Freddy's Revenge",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 2: Freddy's Revenge",
+            "1985",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film"
+        ]
+    },
+    {
+        "id": "film_10821",
+        "question": "Which main film category nominated A Nightmare on Elm Street 3: Dream Warriors at the 1988 Saturn Awards?",
+        "answers": [
+            "Best Action Film",
+            "Best Horror Film",
+            "Best Fantasy Film",
+            "Best Science Fiction Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film"
+        ]
+    },
+    {
+        "id": "film_10822",
+        "question": "Which technical craft earned A Nightmare on Elm Street 3: Dream Warriors a 1988 Saturn Award nomination?",
+        "answers": [
+            "Film editing",
+            "Sound mixing",
+            "Make-up",
+            "Costume design"
+        ],
+        "correctAnswer": "Make-up",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.whatsafterthemovie.com/movies/a-nightmare-on-elm-street-3-dream-warriors"
+        ]
+    },
+    {
+        "id": "film_10823",
+        "question": "Which director of A Nightmare on Elm Street 4: The Dream Master was nominated for Best Director at the 1990 Saturn Awards?",
+        "answers": [
+            "Chuck Russell",
+            "Jack Sholder",
+            "Stephen Hopkins",
+            "Renny Harlin"
+        ],
+        "correctAnswer": "Renny Harlin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://newikis.com/en/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10824",
+        "question": "Which main film category nominated A Nightmare on Elm Street 4: The Dream Master at the 1990 Saturn Awards?",
+        "answers": [
+            "Best Horror Film",
+            "Best Science Fiction Film",
+            "Best Fantasy Film",
+            "Best Adventure Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://newikis.com/en/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10825",
+        "question": "Which acting category nominated Robert Englund for A Nightmare on Elm Street 4: The Dream Master at the 1990 Saturn Awards?",
+        "answers": [
+            "Best Guest Performer",
+            "Best Supporting Actor",
+            "Best Actor",
+            "Best Younger Actor"
+        ],
+        "correctAnswer": "Best Supporting Actor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://newikis.com/en/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10826",
+        "question": "Which song from A Nightmare on Elm Street 4: The Dream Master earned Vigil a Golden Raspberry nomination?",
+        "answers": [
+            "Let's Go",
+            "Are You Ready for Freddy",
+            "Therapist",
+            "Dream Warriors"
+        ],
+        "correctAnswer": "Therapist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://newikis.com/en/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10827",
+        "question": "At which Portuguese festival was A Nightmare on Elm Street 4: The Dream Master nominated for its international fantasy film prize in 1989?",
+        "answers": [
+            "Sitges",
+            "Avoriaz",
+            "Locarno",
+            "Fantasporto"
+        ],
+        "correctAnswer": "Fantasporto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://newikis.com/en/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10828",
+        "question": "Which Bruce Dickinson song from A Nightmare on Elm Street 5: The Dream Child won the Razzie for Worst Original Song?",
+        "answers": [
+            "Bring Your Daughter... to the Slaughter",
+            "Dream Warriors",
+            "Therapist",
+            "Why Was I Born"
+        ],
+        "correctAnswer": "Bring Your Daughter... to the Slaughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10829",
+        "question": "Which rapper received a Worst Original Song Razzie nomination for Let's Go from A Nightmare on Elm Street 5: The Dream Child?",
+        "answers": [
+            "Chuck D",
+            "Kool Moe Dee",
+            "LL Cool J",
+            "Ice-T"
+        ],
+        "correctAnswer": "Kool Moe Dee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10830",
+        "question": "In addition to winning the Critics Award at Fantasporto, for which prize was A Nightmare on Elm Street 5: The Dream Child nominated?",
+        "answers": [
+            "Best Actor",
+            "Best Special Effects",
+            "International Fantasy Film Award for Best Film",
+            "Best Screenplay"
+        ],
+        "correctAnswer": "International Fantasy Film Award for Best Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 5: The Dream Child",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 5: The Dream Child",
+            "1989",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+        ]
+    },
+    {
+        "id": "film_10831",
+        "question": "Which artist received a 1992 Worst Original Song Razzie nomination for Why Was I Born (Freddy's Dead)?",
+        "answers": [
+            "Alice Cooper",
+            "Bruce Dickinson",
+            "Ozzy Osbourne",
+            "Iggy Pop"
+        ],
+        "correctAnswer": "Iggy Pop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0101917/awards/"
+        ]
+    },
+    {
+        "id": "film_10832",
+        "question": "Which actress was nominated for Best Supporting Actress at the 1992 Fangoria Chainsaw Awards for Freddy's Dead: The Final Nightmare?",
+        "answers": [
+            "Lezlie Deane",
+            "Lisa Zane",
+            "Yaphet Kotto",
+            "Heather Langenkamp"
+        ],
+        "correctAnswer": "Lezlie Deane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1992_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10833",
+        "question": "Which main film category nominated Freddy's Dead: The Final Nightmare at the 1992 Fangoria Chainsaw Awards?",
+        "answers": [
+            "Best Short Film",
+            "Best Wide Release",
+            "Best Limited Release",
+            "Best Documentary"
+        ],
+        "correctAnswer": "Best Wide Release",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1992_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10834",
+        "question": "Which unfavourable award did Freddy's Dead: The Final Nightmare win at the 1992 Fangoria Chainsaw Awards?",
+        "answers": [
+            "Worst Screenplay",
+            "Worst Music",
+            "Worst Film",
+            "Worst Director"
+        ],
+        "correctAnswer": "Worst Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy's Dead: The Final Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Freddy's Dead: The Final Nightmare",
+            "1991",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1992_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10835",
+        "question": "Who won Best Actress at the 1995 Fangoria Chainsaw Awards for Wes Craven's New Nightmare?",
+        "answers": [
+            "Miko Hughes",
+            "Tracy Middendorf",
+            "Tuesday Knight",
+            "Heather Langenkamp"
+        ],
+        "correctAnswer": "Heather Langenkamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.fangoria.com/1995-chainsaw-awards/"
+        ]
+    },
+    {
+        "id": "film_10836",
+        "question": "Which writing award did Wes Craven win at the 1995 Fangoria Chainsaw Awards for New Nightmare?",
+        "answers": [
+            "Best Screenplay",
+            "Best Original Song",
+            "Best Adapted Novel",
+            "Best Dialogue"
+        ],
+        "correctAnswer": "Best Screenplay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.fangoria.com/1995-chainsaw-awards/"
+        ]
+    },
+    {
+        "id": "film_10837",
+        "question": "Which horror publication inducted Heather Langenkamp into its Hall of Fame at its 1995 awards ceremony?",
+        "answers": [
+            "Cinefantastique",
+            "Fangoria",
+            "Rue Morgue",
+            "Starlog"
+        ],
+        "correctAnswer": "Fangoria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.fangoria.com/1995-chainsaw-awards/"
+        ]
+    },
+    {
+        "id": "film_10838",
+        "question": "Which film category nominated A Nightmare on Elm Street (2010) at the 2010 Teen Choice Awards?",
+        "answers": [
+            "Choice Movie: Drama",
+            "Choice Movie: Action Adventure",
+            "Choice Movie: Horror/Thriller",
+            "Choice Movie: Comedy"
+        ],
+        "correctAnswer": "Choice Movie: Horror/Thriller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/2010_Teen_Choice_Awards"
+        ]
+    },
+    {
+        "id": "film_10839",
+        "question": "Who was nominated for Choice Movie Actor: Horror/Thriller at the 2010 Teen Choice Awards for A Nightmare on Elm Street?",
+        "answers": [
+            "Kyle Gallner",
+            "Thomas Dekker",
+            "Kellan Lutz",
+            "Jackie Earle Haley"
+        ],
+        "correctAnswer": "Jackie Earle Haley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/2010_Teen_Choice_Awards"
+        ]
+    },
+    {
+        "id": "film_10840",
+        "question": "Which category nominated Jackie Earle Haley for A Nightmare on Elm Street (2010) at the Scream Awards?",
+        "answers": [
+            "Best Villain",
+            "Best Supporting Actor",
+            "Best Cameo",
+            "Best Breakout Performance"
+        ],
+        "correctAnswer": "Best Villain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.tvguide.com/celebrities/jackie-earle-haley/bio/3030057749/"
+        ]
+    },
+    {
+        "id": "film_10841",
+        "question": "Which pair of honours did Never Sleep Again: The Elm Street Legacy win at the 2010 Reaper Awards?",
+        "answers": [
+            "Best Director and Best Screenplay",
+            "Best Direct-to-Video Title and Best in Show",
+            "Best Score and Best Make-up",
+            "Best Actor and Best Actress"
+        ],
+        "correctAnswer": "Best Direct-to-Video Title and Best in Show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Never Sleep Again: The Elm Street Legacy",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Never Sleep Again: The Elm Street Legacy",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Never_Sleep_Again:_The_Elm_Street_Legacy"
+        ]
     }
 ];
