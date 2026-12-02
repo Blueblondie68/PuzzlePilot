@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — third catalogue, chart, production and awards pass including 2026 ARIA nomination; full-bank checks and remaining catalogue review pending. Not connected.",
+  "status": "STAGING — touring, solo releases, further awards and 2026 release pass; targeted factual and full-bank checks pending. Not connected.",
   "originalPacks": [
     123,
     148
@@ -1486,7 +1486,7 @@
       "id": "music_20050",
       "category": "Music",
       "topic": "5 Seconds of Summer",
-      "question": "Which 5 Seconds of Summer song was nominated for Best New Artist at the 2014 MTV Video Music Awards?",
+      "question": "Which 5 Seconds of Summer music video was nominated in the Artist to Watch category at the 2014 MTV Video Music Awards?",
       "answers": [
         "Don't Stop",
         "Good Girls",
@@ -1500,7 +1500,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_New_Artist"
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer"
       ],
       "dailyEligible": true
     },
@@ -1530,7 +1530,7 @@
       "id": "music_20052",
       "category": "Music",
       "topic": "5 Seconds of Summer",
-      "question": "Who produced the 5 Seconds of Summer album Calm, according to the band's official album notes?",
+      "question": "Which of these producers is credited on four tracks of the 5 Seconds of Summer album Calm?",
       "answers": [
         "Andrew Watt",
         "Max Martin",
@@ -1544,7 +1544,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "Production",
-        "Source: https://5sos.com/products/calm-vinyl"
+        "Source: https://en.wikipedia.org/wiki/Calm_(album)"
       ],
       "dailyEligible": true
     },
@@ -1855,10 +1855,472 @@
         "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20067",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which group defeated 5 Seconds of Summer and three other nominees to win International Group at the 2015 BRIT Awards?",
+      "answers": [
+        "The Black Keys",
+        "First Aid Kit",
+        "The War on Drugs",
+        "Foo Fighters"
+      ],
+      "correctAnswer": "Foo Fighters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2015/foo-fighters-win-international-group-at-the-brit-awards-2015/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20068",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer single won Song of the Summer at the 2015 MTV Video Music Awards?",
+      "answers": [
+        "She's Kinda Hot",
+        "Amnesia",
+        "Good Girls",
+        "Don't Stop"
+      ],
+      "correctAnswer": "She's Kinda Hot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.universalmusic.ca/2015/11/02/5sos-claim-1-album-this-week-w-sounds-good-feels-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20069",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer single won Best Lyric Video at the 2014 MTV Video Music Awards?",
+      "answers": [
+        "Good Girls",
+        "Don't Stop",
+        "Amnesia",
+        "She Looks So Perfect"
+      ],
+      "correctAnswer": "Don't Stop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20070",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which category did 5 Seconds of Summer win at the 2015 People's Choice Awards?",
+      "answers": [
+        "Favourite Album",
+        "Favourite Music Video",
+        "Favourite Breakthrough Artist",
+        "Favourite Song"
+      ],
+      "correctAnswer": "Favourite Breakthrough Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.universalmusic.ca/2015/11/02/5sos-claim-1-album-this-week-w-sounds-good-feels-good/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20071",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which music magazine awarded 5 Seconds of Summer Best International Newcomer at its 2014 awards?",
+      "answers": [
+        "NME",
+        "Q",
+        "Mojo",
+        "Kerrang!"
+      ],
+      "correctAnswer": "Kerrang!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20072",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which major London venue appears in the title of the band's first concert DVD, How Did We End Up Here?",
+      "answers": [
+        "Wembley Arena",
+        "Royal Albert Hall",
+        "The O2",
+        "Brixton Academy"
+      ],
+      "correctAnswer": "Wembley Arena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Live releases",
+        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20073",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the name of 5 Seconds of Summer's first headlining concert tour in 2015?",
+      "answers": [
+        "Sounds Live Feels Live",
+        "Rock Out with Your Socks Out",
+        "Meet You There",
+        "Take My Hand"
+      ],
+      "correctAnswer": "Rock Out with Your Socks Out",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Rock_Out_with_Your_Socks_Out_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20074",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the name of the 2016 world tour supporting Sounds Good Feels Good?",
+      "answers": [
+        "Meet You There",
+        "Take My Hand",
+        "Sounds Live Feels Live",
+        "The 5 Seconds of Summer Show"
+      ],
+      "correctAnswer": "Sounds Live Feels Live",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Sounds_Live_Feels_Live_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20075",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 2018 5 Seconds of Summer world tour gave its name to their second live album?",
+      "answers": [
+        "Take My Hand",
+        "Rock Out with Your Socks Out",
+        "Sounds Live Feels Live",
+        "Meet You There"
+      ],
+      "correctAnswer": "Meet You There",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Meet_You_There_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20076",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the original name of the 5 Seconds of Summer Take My Hand World Tour?",
+      "answers": [
+        "No Shame Tour",
+        "Wildflower Tour",
+        "Old Me Tour",
+        "Easier Tour"
+      ],
+      "correctAnswer": "No Shame Tour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Take_My_Hand_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20077",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which city hosted the opening concert of the Take My Hand World Tour in April 2022?",
+      "answers": [
+        "London",
+        "Dublin",
+        "Sydney",
+        "Osaka"
+      ],
+      "correctAnswer": "Dublin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Take_My_Hand_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20078",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What name did 5 Seconds of Summer give their 2023 world tour?",
+      "answers": [
+        "Take My Hand",
+        "Meet You There",
+        "The 5 Seconds of Summer Show",
+        "Everyone's a Star! World Tour"
+      ],
+      "correctAnswer": "The 5 Seconds of Summer Show",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://www.bmg.com/news/5-seconds-of-summer-live-album-the-feeling-of-falling-upwards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20079",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What is the title of Ashton Irwin's second solo studio album, released in 2024?",
+      "answers": [
+        "Superbloom",
+        "Sidequest",
+        "Boy",
+        "Blood on the Drums"
+      ],
+      "correctAnswer": "Blood on the Drums",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Solo careers",
+        "Source: https://www.bmg.com/news/Ashton-Irwin-of-5-Seconds-of-Summer-announces-second-studio-album-"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20080",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What two names were given to the halves of Ashton Irwin's Blood on the Drums album?",
+      "answers": [
+        "The Thorns and The Roses",
+        "The Roots and The Leaves",
+        "The Sun and The Moon",
+        "The Fire and The Rain"
+      ],
+      "correctAnswer": "The Thorns and The Roses",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Solo careers",
+        "Source: https://www.bmg.com/news/Ashton-Irwin-of-5-Seconds-of-Summer-announces-second-studio-album-"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20081",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the title of Luke Hemmings' 2024 solo EP?",
+      "answers": [
+        "Bloom",
+        "Boy",
+        "Sidequest",
+        "Superbloom"
+      ],
+      "correctAnswer": "Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Solo careers",
+        "Source: https://www.sonymusic.ca/press_release/luke-hemmings-releases-ep-boy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20082",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which producer worked with Luke Hemmings on his solo EP Boy?",
+      "answers": [
+        "Carl Falk",
+        "Rami Yacoub",
+        "Sammy Witte",
+        "Andrew Watt"
+      ],
+      "correctAnswer": "Sammy Witte",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Production",
+        "Source: https://www.sonymusic.ca/press_release/luke-hemmings-releases-ep-boy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20083",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Albums Chart peak of Luke Hemmings' solo EP Boy?",
+      "answers": [
+        "2",
+        "12",
+        "42",
+        "22"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/60854/luke-hemmings/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20084",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer member reached number one in Australia with his debut solo album in 2021?",
+      "answers": [
+        "Luke Hemmings",
+        "Calum Hood",
+        "Ashton Irwin",
+        "Michael Clifford"
+      ],
+      "correctAnswer": "Luke Hemmings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Solo careers",
+        "Source: https://www.aria.com.au/charts/news/5sos-luke-hemmings-claims-debut-solo-aria-1-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20085",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which track from Everyone's a Star! received a CLUBSOS remix released on 14 August 2026?",
+      "answers": [
+        "Telephone Busy",
+        "Evolve",
+        "Boyband",
+        "NOT OK"
+      ],
+      "correctAnswer": "Evolve",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "2026 releases",
+        "Source: https://www.universalmusic.ca/2026/08/14/5-seconds-of-summer-bring-clubsos-to-life-with-evolve-clubsos-vol-1-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20086",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "How many tracks feature on the CLUBSOS VOL. 1 EP released in October 2026?",
+      "answers": [
+        "Three",
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "correctAnswer": "Six",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "2026 releases",
+        "Source: https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20087",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album supplied Australia's best-selling single of 2018, its title track?",
+      "answers": [
+        "Calm",
+        "Sounds Good Feels Good",
+        "5SOS5",
+        "Youngblood"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Charts",
+        "Source: https://www.aria.com.au/charts/news/aria-announces-2018-end-of-year-charts"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internalFormatAndIds": "Passed within this staging pack; full-bank ID checks pending.",
+    "internalFormatAndIds": "Passed staging pack exact normalized wording, IDs and four unique answers; full bank pending.",
     "originalIndex": "Seven existing artist-identification records reviewed; no identical tested facts in initial additions.",
     "sources": [
       "https://en.wikipedia.org/wiki/5_Seconds_of_Summer",
@@ -1892,7 +2354,22 @@
       "https://music.apple.com/us/album/5sos5/1620992558",
       "https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/",
       "https://music.apple.com/us/album/youngblood/1369109843",
-      "https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
+      "https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)",
+      "https://www.brits.co.uk/news/2015/foo-fighters-win-international-group-at-the-brit-awards-2015/",
+      "https://www.universalmusic.ca/2015/11/02/5sos-claim-1-album-this-week-w-sounds-good-feels-good/",
+      "https://en.wikipedia.org/wiki/Rock_Out_with_Your_Socks_Out_Tour",
+      "https://en.wikipedia.org/wiki/Sounds_Live_Feels_Live_World_Tour",
+      "https://en.wikipedia.org/wiki/Meet_You_There_Tour",
+      "https://en.wikipedia.org/wiki/Take_My_Hand_World_Tour",
+      "https://www.bmg.com/news/5-seconds-of-summer-live-album-the-feeling-of-falling-upwards",
+      "https://www.bmg.com/news/Ashton-Irwin-of-5-Seconds-of-Summer-announces-second-studio-album-",
+      "https://www.sonymusic.ca/press_release/luke-hemmings-releases-ep-boy",
+      "https://www.officialcharts.com/artist/60854/luke-hemmings/",
+      "https://www.aria.com.au/charts/news/5sos-luke-hemmings-claims-debut-solo-aria-1-album",
+      "https://www.universalmusic.ca/2026/08/14/5-seconds-of-summer-bring-clubsos-to-life-with-evolve-clubsos-vol-1-out-now/",
+      "https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859",
+      "https://en.wikipedia.org/wiki/Calm_(album)",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer"
     ],
     "wholeBank": "pending"
   },
@@ -1905,7 +2382,7 @@
   },
   "proposedIds": {
     "first": "music_19983",
-    "last": "music_20066",
+    "last": "music_20087",
     "status": "Provisional pending full cross-bank checks."
   },
   "pictureQuestions": [
