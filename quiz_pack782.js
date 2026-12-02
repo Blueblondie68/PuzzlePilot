@@ -4230,5 +4230,74 @@ module.exports = [
             "Production",
             "Source: https://investors.lionsgate.com/news-events/news/news-details/2024/LIONSGATE-TO-ADAPT-SUZANNE-COLLINSS-NEWLY-ANNOUNCED-HUNGER-GAMES-NOVEL-SUNRISE-ON-THE-REAPING-INTO-MAJOR-MOTION-PICTURE/"
         ]
+    },
+    {
+        "id": "film_10892",
+        "question": "What Grammy category nominated Coldplay’s Atlas from The Hunger Games: Catching Fire in 2014?",
+        "answers": [
+            "Best Rock Song",
+            "Song of the Year",
+            "Best Song Written for Visual Media",
+            "Best Pop Duo/Group Performance"
+        ],
+        "correctAnswer": "Best Song Written for Visual Media",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Hunger Games: Catching Fire",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games: Catching Fire",
+            "2013",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.grammy.com/songs/atlas/"
+        ]
+    },
+    {
+        "id": "film_10893",
+        "question": "What position did The Hanging Tree from The Hunger Games: Mockingjay – Part 1 reach on the UK Singles Chart?",
+        "answers": [
+            "4",
+            "7",
+            "12",
+            "14"
+        ],
+        "correctAnswer": "14",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Hunger Games: Mockingjay – Part 1",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games: Mockingjay – Part 1",
+            "2014",
+            "Science Fiction",
+            "Music",
+            "Source: https://www.officialcharts.com/songs/james-newton-howardlawrence-the-hanging-tree/"
+        ]
+    },
+    {
+        "id": "film_10894",
+        "question": "Which songwriter shared Olivia Rodrigo’s Grammy nomination for Can’t Catch Me Now from The Hunger Games: The Ballad of Songbirds & Snakes?",
+        "answers": [
+            "Jack Antonoff",
+            "Daniel Nigro",
+            "Finneas O’Connell",
+            "Greg Kurstin"
+        ],
+        "correctAnswer": "Daniel Nigro",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Hunger Games: The Ballad of Songbirds & Snakes",
+        "category": "Film",
+        "tags": [
+            "Hunger Games franchise",
+            "Film: The Hunger Games: The Ballad of Songbirds & Snakes",
+            "2023",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.grammy.com/songs/cant-catch-me-now-from-the-hunger-games-the-ballad-of-songbirds-snakes/"
+        ]
     }
 ];
