@@ -2968,5 +2968,28 @@ module.exports = [
             "Production",
             "Source: https://www.paramountmovies.com/movies/scream-7"
         ]
+    },
+    {
+        "id": "film_10932",
+        "question": "Which California city was home to the real video shop used as Randy’s workplace in Scream (1996)?",
+        "answers": [
+            "Santa Rosa",
+            "Santa Cruz",
+            "Sacramento",
+            "San Rafael"
+        ],
+        "correctAnswer": "Santa Rosa",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Scream (1996)",
+        "category": "Film",
+        "tags": [
+            "Scream franchise",
+            "Film: Scream (1996)",
+            "1996",
+            "Slasher horror",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0117571/locations/"
+        ]
     }
 ];
