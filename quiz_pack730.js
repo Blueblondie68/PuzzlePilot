@@ -7093,5 +7093,101 @@ module.exports = [
             "Production",
             "Source: https://www.universalpicturesathome.com/press-release/jurassic-world-rebirth-press-release"
         ]
+    },
+    {
+        "id": "film_10866",
+        "question": "What kind of Grammy nomination did John Williams receive for Jurassic Park in 1994?",
+        "answers": [
+            "Original song for film or television",
+            "Instrumental composition for film or television",
+            "Orchestral performance",
+            "Instrumental arrangement"
+        ],
+        "correctAnswer": "Instrumental composition for film or television",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic Park",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic Park",
+            "1993",
+            "Science Fiction",
+            "Adventure",
+            "Awards",
+            "Source: https://www.grammy.com/songs/jurassic-park/"
+        ]
+    },
+    {
+        "id": "film_10867",
+        "question": "Which Jurassic franchise film was selected for the US National Film Registry in 2018?",
+        "answers": [
+            "Jurassic World",
+            "The Lost World: Jurassic Park",
+            "Jurassic Park III",
+            "Jurassic Park"
+        ],
+        "correctAnswer": "Jurassic Park",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic Park",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic Park",
+            "1993",
+            "Science Fiction",
+            "Adventure",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10868",
+        "question": "Who shared the 2026 VES nomination for Jurassic World Rebirth with David Vickery, Steve Aplin, Charmaine Chan and Neil Corbould?",
+        "answers": [
+            "Carlos Ciudad",
+            "Dan Snape",
+            "Jance Rubinchik",
+            "Paul Corbould"
+        ],
+        "correctAnswer": "Carlos Ciudad",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic World Rebirth",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World Rebirth",
+            "2025",
+            "Science Fiction",
+            "Adventure",
+            "Awards",
+            "Source: https://vesglobal.org/previous-awards/24th-annual-ves-awards/"
+        ]
+    },
+    {
+        "id": "film_10869",
+        "question": "Which Jurassic World film was nominated for Outstanding Visual Effects in a Photoreal Feature at the 2023 VES Awards?",
+        "answers": [
+            "Jurassic World: Fallen Kingdom",
+            "Jurassic World",
+            "Jurassic World Dominion",
+            "Jurassic World Rebirth"
+        ],
+        "correctAnswer": "Jurassic World Dominion",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic World Dominion",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World Dominion",
+            "2022",
+            "Science Fiction",
+            "Adventure",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2023/01/21st-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
+        ]
     }
 ];
