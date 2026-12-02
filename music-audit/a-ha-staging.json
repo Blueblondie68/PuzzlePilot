@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — Norwegian group award archive reconciled, Japanese award category clarified, additional chart and live releases covered; further catalogue, factual and full-bank checks pending. Not connected.",
+  "status": "STAGING — later singles and album tracks plus Morten Harket November 2026 Human Grace release added; full-bank and targeted factual review pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -3479,6 +3479,292 @@
         "Source: https://www.officialcharts.com/artist/26315/a-ha/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20255",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Morten Harket's solo album released on 27 November 2026?",
+      "answers": [
+        "Brother",
+        "Wild Seed",
+        "Out of My Hands",
+        "Human Grace"
+      ],
+      "correctAnswer": "Human Grace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "2026 releases",
+        "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20256",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which of Morten Harket's daughters duets with him on Hold Me from Human Grace?",
+      "answers": [
+        "Tomine Harket",
+        "Karmen Harket",
+        "Henny Harket",
+        "Kamilla Harket"
+      ],
+      "correctAnswer": "Tomine Harket",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20257",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which of Morten Harket's daughters appears on the Human Grace track Falling Down?",
+      "answers": [
+        "Tomine Harket",
+        "Karmen Harket",
+        "Henny Harket",
+        "Kamilla Harket"
+      ],
+      "correctAnswer": "Karmen Harket",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20258",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which record company released Morten Harket's Human Grace in November 2026?",
+      "answers": [
+        "Sony Music Norway",
+        "Island Records",
+        "Warner Records Germany",
+        "BMG"
+      ],
+      "correctAnswer": "Warner Records Germany",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "2026 releases",
+        "Source: https://shop.warnermusic.de/products/human-grace-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20259",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song opened the singles campaign for a-ha's 2015 album Cast in Steel in July 2015?",
+      "answers": [
+        "Forest Fire",
+        "The Wake",
+        "Objects in the Mirror",
+        "Under the Makeup"
+      ],
+      "correctAnswer": "Under the Makeup",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20260",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which new song was released as a single from a-ha's MTV Unplugged project in September 2017?",
+      "answers": [
+        "This Is Our Home",
+        "A Break in the Clouds",
+        "The Living Daylights",
+        "Summer Moved On"
+      ],
+      "correctAnswer": "This Is Our Home",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20261",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which musician mixed a-ha's Foot of the Mountain album at Real World Studios?",
+      "answers": [
+        "Alan Tarney",
+        "Steve Osborne",
+        "Tony Mansfield",
+        "Stephen Hague"
+      ],
+      "correctAnswer": "Steve Osborne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://www.staging.a-ha.com/music/foot-of-the-mountain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20262",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song opens a-ha's Foot of the Mountain album?",
+      "answers": [
+        "Shadowside",
+        "Sunny Mystery",
+        "The Bandstand",
+        "Start the Simulator"
+      ],
+      "correctAnswer": "The Bandstand",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://www.staging.a-ha.com/music/foot-of-the-mountain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20263",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which album includes the a-ha tracks Door Ajar and Goodbye Thompson?",
+      "answers": [
+        "True North",
+        "Analogue",
+        "Foot of the Mountain",
+        "Cast in Steel"
+      ],
+      "correctAnswer": "Cast in Steel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://www.staging.a-ha.com/music/cast-in-steel"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20264",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which album by a-ha includes Little Black Heart and The Company Man?",
+      "answers": [
+        "Minor Earth Major Sky",
+        "Lifelines",
+        "Memorial Beach",
+        "Cast in Steel"
+      ],
+      "correctAnswer": "Minor Earth Major Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://staging.a-ha.com/music/minor-earth-major-sky"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20265",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha track features Morten Harket's famously sustained vocal note of approximately 20 seconds?",
+      "answers": [
+        "Take On Me",
+        "Summer Moved On",
+        "Velvet",
+        "Forever Not Yours"
+      ],
+      "correctAnswer": "Summer Moved On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Recordings",
+        "Source: https://staging.a-ha.com/music/minor-earth-major-sky"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20266",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single was issued exclusively in Japan in May 1991?",
+      "answers": [
+        "Early Morning",
+        "Move to Memphis",
+        "Waiting for Her",
+        "Crying in the Rain"
+      ],
+      "correctAnswer": "Waiting for Her",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20267",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single reached number eight in the UK in October 1986?",
+      "answers": [
+        "Cry Wolf",
+        "Manhattan Skyline",
+        "Touchy!",
+        "I've Been Losing You"
+      ],
+      "correctAnswer": "I've Been Losing You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -3514,7 +3800,7 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20254",
+    "last": "music_20267",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
@@ -3573,7 +3859,13 @@
       "https://www.officialcharts.com/songs/a-ha-take-on-me/",
       "https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)",
       "https://golddisc.jp/award/03/",
-      "https://rockheim.no/aha"
+      "https://rockheim.no/aha",
+      "https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/",
+      "https://shop.warnermusic.de/products/human-grace-cd",
+      "https://a-ha-live.com/a-ha-singles/",
+      "https://www.staging.a-ha.com/music/foot-of-the-mountain",
+      "https://www.staging.a-ha.com/music/cast-in-steel",
+      "https://staging.a-ha.com/music/minor-earth-major-sky"
     ],
     "wholeBank": "Pending",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked."
