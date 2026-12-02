@@ -2485,5 +2485,28 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Rambo_(2008_film)"
         ]
+    },
+    {
+        "id": "film_10911",
+        "question": "Who received the Sound Effects Editing Oscar nomination for Rambo: First Blood Part II?",
+        "answers": [
+            "Stephen Hunter Flick",
+            "Ben Burtt",
+            "Frederick J. Brown",
+            "Richard Hymns"
+        ],
+        "correctAnswer": "Frederick J. Brown",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Rambo: First Blood Part II",
+        "category": "Film",
+        "tags": [
+            "Rambo franchise",
+            "Film: Rambo: First Blood Part II",
+            "1985",
+            "Action",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/embed/1986"
+        ]
     }
 ];
