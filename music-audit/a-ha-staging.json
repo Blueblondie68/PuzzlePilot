@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 294 written plus one picture; routine wording and ID checks complete. Detailed solo catalogue review remains outstanding. Nothing connected.",
+  "status": "STAGING — 305 written plus one picture; 11 new solo-project additions require external wording, ID and semantic checks. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -6527,6 +6527,248 @@
         "Source: https://staging.a-ha.com/news/new-release-symphonic-version-of-take-on-me"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20392",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian jazz singer duetted with Morten Harket on Where You Are in 1991?",
+      "answers": [
+        "Silje Nergaard",
+        "Anne Grete Preus",
+        "Elvira Nikolaisen",
+        "Sissel Kyrkjebø"
+      ],
+      "correctAnswer": "Silje Nergaard",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/morten-harket-side-projects/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20393",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "On which song by Pakistani band Junoon did Morten Harket share vocals with Ali Azmat?",
+      "answers": [
+        "Sayonee",
+        "Piya",
+        "Jazba-e-Junoon",
+        "Bulleya"
+      ],
+      "correctAnswer": "Piya",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/morten-harket-side-projects/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20394",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Scorpions song did Morten Harket perform with the band for their 2013 MTV Unplugged recording in Athens?",
+      "answers": [
+        "Still Loving You",
+        "Rock You Like a Hurricane",
+        "Wind of Change",
+        "Send Me an Angel"
+      ],
+      "correctAnswer": "Wind of Change",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/morten-harket-side-projects/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20395",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Bob Dylan song did Morten Harket record in Norwegian under the title Evig Ung?",
+      "answers": [
+        "Blowin' in the Wind",
+        "Knockin' on Heaven's Door",
+        "Don't Think Twice, It's All Right",
+        "Forever Young"
+      ],
+      "correctAnswer": "Forever Young",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/morten-harket-side-projects/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20396",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which musical featured Morten Harket singing A Jester in Our Town in 1998?",
+      "answers": [
+        "Sophie's World",
+        "Chess",
+        "Kristina från Duvemåla",
+        "The Secret Garden"
+      ],
+      "correctAnswer": "Sophie's World",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/morten-harket-side-projects/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20397",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Apparatjik track was recorded for the BBC series Amazon with Bruce Parry?",
+      "answers": [
+        "Electric Eye",
+        "Ferreting",
+        "Datascroller",
+        "Combat Disco Music"
+      ],
+      "correctAnswer": "Ferreting",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://coldplaying.com/newsarchive/coldplay-news/guy-berryman-composition-on-bbc2-tonight-9pm/?d=2&do=getLastComment&id=3000"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20398",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Apparatjik digital single from 2010 appears on We Are Here?",
+      "answers": [
+        "Time Police",
+        "Combat Disco Music",
+        "Datascroller",
+        "Do It Myself"
+      ],
+      "correctAnswer": "Datascroller",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-hadiscography.com/magne/magstracks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20399",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Apparatjik single from 2011 appears on Square Peg in a Round Hole?",
+      "answers": [
+        "Electric Eye",
+        "Ferreting",
+        "Datascroller",
+        "Combat Disco Music"
+      ],
+      "correctAnswer": "Combat Disco Music",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-hadiscography.com/magne/magstracks.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20400",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which single followed This Is Now America from Magne Furuholmen's 2019 Christmas album?",
+      "answers": [
+        "The Light We Lost",
+        "Troubled Times",
+        "Kryptonite",
+        "2cu Shine"
+      ],
+      "correctAnswer": "The Light We Lost",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://kommunikasjon.ntb.no/pressemelding/17872097/magne-furuholmen-er-ute-med-andre-singel-fra-kommende-album?publisherId=15441173"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20401",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy song was released as a Norwegian promotional single in October 1997?",
+      "answers": [
+        "Underground",
+        "Foreign Film",
+        "Grind You Down",
+        "Man in the Park"
+      ],
+      "correctAnswer": "Foreign Film",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20402",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy track from Lackluster Me was issued as a Norwegian radio promotional single in 1998?",
+      "answers": [
+        "Unsound",
+        "Flowers for Sylvia",
+        "I Still Cry",
+        "Hey Luchie"
+      ],
+      "correctAnswer": "I Still Cry",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo Projects",
+        "Source: https://a-hadiscography.com/savoy/isc.htm"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -6562,8 +6804,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20391",
-    "status": "Recorded external checks through music_20391; provisional pending integration."
+    "last": "music_20402",
+    "status": "Recorded external checks through music_20391; music_20392–music_20402 provisional and pending external checks."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6903,6 +7145,16 @@
           "heldPictures": "31 held picture-question JS files fetched and scanned for normalized stem containment and explicit IDs; zero matches."
         }
       }
+    },
+    "soloCatalogueGapBatch": {
+      "date": "2026-12-02",
+      "count": 11,
+      "ids": [
+        "music_20392",
+        "music_20402"
+      ],
+      "scope": "Morten collaborations, Apparatjik releases, Magne Christmas single, Savoy promotional singles.",
+      "checks": "Source-backed additions; internal normalized question, answer and ID collision review passed against existing 294 written questions; one candidate with repeated answer withheld. External archive, master, staging and held picture checks and broader semantic review pending."
     }
   },
   "lyrics": {
