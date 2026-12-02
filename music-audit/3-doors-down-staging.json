@@ -1,0 +1,931 @@
+{
+  "artist": "3 Doors Down",
+  "proposedPack": 861,
+  "status": "STAGING — initial written audit; sources require direct verification; not connected.",
+  "originalPacks": [
+    111
+  ],
+  "originalIndexedCount": 10,
+  "questions": [
+    {
+      "id": "music_19883",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which Mississippi town was 3 Doors Down formed?",
+      "answers": [
+        "Escatawpa",
+        "Tupelo",
+        "Biloxi",
+        "Oxford"
+      ],
+      "correctAnswer": "Escatawpa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Career",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19884",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year was 3 Doors Down formed?",
+      "answers": [
+        "1992",
+        "1996",
+        "1999",
+        "2002"
+      ],
+      "correctAnswer": "1996",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Career",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19885",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who was the founding lead singer of 3 Doors Down?",
+      "answers": [
+        "Chris Henderson",
+        "Matt Roberts",
+        "Brad Arnold",
+        "Todd Harrell"
+      ],
+      "correctAnswer": "Brad Arnold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19886",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which instrument did Brad Arnold originally play in addition to singing?",
+      "answers": [
+        "Bass guitar",
+        "Keyboards",
+        "Lead guitar",
+        "Drums"
+      ],
+      "correctAnswer": "Drums",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19887",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which founding member played bass guitar in 3 Doors Down?",
+      "answers": [
+        "Todd Harrell",
+        "Matt Roberts",
+        "Chris Henderson",
+        "Greg Upchurch"
+      ],
+      "correctAnswer": "Todd Harrell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19888",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which founding guitarist left 3 Doors Down in 2012?",
+      "answers": [
+        "Chris Henderson",
+        "Matt Roberts",
+        "Chet Roberts",
+        "Brad Arnold"
+      ],
+      "correctAnswer": "Matt Roberts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19889",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which guitarist joined 3 Doors Down in 1998?",
+      "answers": [
+        "Chet Roberts",
+        "Matt Roberts",
+        "Chris Henderson",
+        "Justin Biltonen"
+      ],
+      "correctAnswer": "Chris Henderson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19890",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which former Puddle of Mudd drummer joined 3 Doors Down in 2005?",
+      "answers": [
+        "Daniel Adair",
+        "Richard Liles",
+        "Matt Cameron",
+        "Greg Upchurch"
+      ],
+      "correctAnswer": "Greg Upchurch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19891",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which guitarist replaced Matt Roberts in 3 Doors Down?",
+      "answers": [
+        "Chet Roberts",
+        "Chris Henderson",
+        "Mark Tremonti",
+        "Ben Moody"
+      ],
+      "correctAnswer": "Chet Roberts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19892",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which bassist joined 3 Doors Down in 2013?",
+      "answers": [
+        "Todd Harrell",
+        "Justin Biltonen",
+        "Greg Upchurch",
+        "Daniel Adair"
+      ],
+      "correctAnswer": "Justin Biltonen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19893",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the title of 3 Doors Down's debut studio album?",
+      "answers": [
+        "Away from the Sun",
+        "Seventeen Days",
+        "The Better Life",
+        "Time of My Life"
+      ],
+      "correctAnswer": "The Better Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Better_Life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19894",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year did 3 Doors Down release The Better Life?",
+      "answers": [
+        "1998",
+        "2002",
+        "2004",
+        "2000"
+      ],
+      "correctAnswer": "2000",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Better_Life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19895",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who produced The Better Life by 3 Doors Down?",
+      "answers": [
+        "Paul Ebersold",
+        "Rick Parashar",
+        "Howard Benson",
+        "Johnny K"
+      ],
+      "correctAnswer": "Paul Ebersold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Better_Life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19896",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down debut album track was inspired by the fictional weakness of Superman?",
+      "answers": [
+        "Loser",
+        "Kryptonite",
+        "Duck and Run",
+        "Be Like That"
+      ],
+      "correctAnswer": "Kryptonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Kryptonite_(3_Doors_Down_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19897",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down studio album was released in 2002?",
+      "answers": [
+        "The Better Life",
+        "Seventeen Days",
+        "Away from the Sun",
+        "Us and the Night"
+      ],
+      "correctAnswer": "Away from the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Away_from_the_Sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19898",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who produced Away from the Sun by 3 Doors Down?",
+      "answers": [
+        "Paul Ebersold",
+        "Howard Benson",
+        "Johnny K",
+        "Rick Parashar"
+      ],
+      "correctAnswer": "Rick Parashar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Away_from_the_Sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19899",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which album by 3 Doors Down includes When I'm Gone and Here Without You?",
+      "answers": [
+        "Away from the Sun",
+        "Seventeen Days",
+        "The Better Life",
+        "Time of My Life"
+      ],
+      "correctAnswer": "Away from the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Away_from_the_Sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19900",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album includes Let Me Go and Landing in London?",
+      "answers": [
+        "The Better Life",
+        "Seventeen Days",
+        "Away from the Sun",
+        "Us and the Night"
+      ],
+      "correctAnswer": "Seventeen Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19901",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who provided guest vocals on Landing in London?",
+      "answers": [
+        "Bruce Springsteen",
+        "Jon Bon Jovi",
+        "Bob Seger",
+        "Bryan Adams"
+      ],
+      "correctAnswer": "Bob Seger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19902",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who produced Seventeen Days by 3 Doors Down?",
+      "answers": [
+        "Rick Parashar",
+        "Howard Benson",
+        "Paul Ebersold",
+        "Johnny K"
+      ],
+      "correctAnswer": "Johnny K",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19903",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which drummer played on Seventeen Days before joining Nickelback?",
+      "answers": [
+        "Daniel Adair",
+        "Greg Upchurch",
+        "Richard Liles",
+        "Chad Kroeger"
+      ],
+      "correctAnswer": "Daniel Adair",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19904",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down studio album was self-titled?",
+      "answers": [
+        "Their second",
+        "Their fourth",
+        "Their third",
+        "Their sixth"
+      ],
+      "correctAnswer": "Their fourth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19905",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year was the self-titled 3 Doors Down album released?",
+      "answers": [
+        "2004",
+        "2006",
+        "2008",
+        "2010"
+      ],
+      "correctAnswer": "2008",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19906",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which producer worked on the self-titled 3 Doors Down album?",
+      "answers": [
+        "Paul Ebersold",
+        "Rick Rubin",
+        "Howard Benson",
+        "Johnny K"
+      ],
+      "correctAnswer": "Johnny K",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19907",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album features It's Not My Time?",
+      "answers": [
+        "3 Doors Down",
+        "The Better Life",
+        "Seventeen Days",
+        "Us and the Night"
+      ],
+      "correctAnswer": "3 Doors Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19908",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album was released in 2011?",
+      "answers": [
+        "Us and the Night",
+        "Time of My Life",
+        "Seventeen Days",
+        "Away from the Sun"
+      ],
+      "correctAnswer": "Time of My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19909",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who produced Time of My Life by 3 Doors Down?",
+      "answers": [
+        "Johnny K",
+        "Rick Parashar",
+        "Howard Benson",
+        "Paul Ebersold"
+      ],
+      "correctAnswer": "Howard Benson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19910",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album was released in 2016?",
+      "answers": [
+        "Time of My Life",
+        "Seventeen Days",
+        "The Better Life",
+        "Us and the Night"
+      ],
+      "correctAnswer": "Us and the Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19911",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who produced Us and the Night by 3 Doors Down?",
+      "answers": [
+        "Matt Wallace",
+        "Howard Benson",
+        "Johnny K",
+        "Rick Parashar"
+      ],
+      "correctAnswer": "Matt Wallace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19912",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which single preceded Us and the Night in 2016?",
+      "answers": [
+        "Let Me Go",
+        "In the Dark",
+        "When You're Young",
+        "It's Not My Time"
+      ],
+      "correctAnswer": "In the Dark",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19913",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which live EP did 3 Doors Down release in 2003?",
+      "answers": [
+        "Acoustic Sessions",
+        "The Greatest Hits",
+        "Another 700 Miles",
+        "Live and Rare"
+      ],
+      "correctAnswer": "Another 700 Miles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://en.wikipedia.org/wiki/Another_700_Miles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19914",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which Lynyrd Skynyrd song is covered on Another 700 Miles?",
+      "answers": [
+        "Free Bird",
+        "Sweet Home Alabama",
+        "Simple Man",
+        "That Smell"
+      ],
+      "correctAnswer": "That Smell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Covers",
+        "Source: https://en.wikipedia.org/wiki/Another_700_Miles"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19915",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which charity was founded by 3 Doors Down and named after their debut album?",
+      "answers": [
+        "The Better Life Foundation",
+        "Make It Right Foundation",
+        "The Sun Foundation",
+        "The Night Foundation"
+      ],
+      "correctAnswer": "The Better Life Foundation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Charity",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19916",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down album title: The Better ___.",
+      "answers": [
+        "Day",
+        "Life",
+        "World",
+        "Place"
+      ],
+      "correctAnswer": "Life",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/The_Better_Life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19917",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down album title: Away from the ___.",
+      "answers": [
+        "Moon",
+        "Sea",
+        "Sun",
+        "Sky"
+      ],
+      "correctAnswer": "Sun",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Away_from_the_Sun"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19918",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down album title: Seventeen ___.",
+      "answers": [
+        "Nights",
+        "Years",
+        "Hours",
+        "Days"
+      ],
+      "correctAnswer": "Days",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19919",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down album title: Us and the ___.",
+      "answers": [
+        "Night",
+        "Day",
+        "World",
+        "Stars"
+      ],
+      "correctAnswer": "Night",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19920",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down single title: Duck and ___.",
+      "answers": [
+        "Hide",
+        "Run",
+        "Jump",
+        "Go"
+      ],
+      "correctAnswer": "Run",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/The_Better_Life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19921",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down single title: Landing in ___.",
+      "answers": [
+        "Paris",
+        "Rome",
+        "London",
+        "Berlin"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Seventeen_Days"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19922",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down single title: It's Not My ___.",
+      "answers": [
+        "Life",
+        "Day",
+        "Turn",
+        "Time"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/3_Doors_Down_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19923",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down single title: When You're ___.",
+      "answers": [
+        "Young",
+        "Gone",
+        "Alone",
+        "Old"
+      ],
+      "correctAnswer": "Young",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "validation": {
+    "internalFormatAndIds": "passed",
+    "originalIndex": "10 artist-identification questions reviewed; no identical wording. Full semantic and factual review pending.",
+    "wholeBank": "pending"
+  },
+  "lyrics": {
+    "status": "No licensed or public-domain lyric source established."
+  },
+  "pictures": {
+    "status": "Prepared on queen-picture-audit; integration pending.",
+    "id": "musicpic_00039",
+    "reference": "https://github.com/Blueblondie68/PuzzlePilot/tree/queen-picture-audit/picture-audit/3-doors-down"
+  },
+  "proposedIds": {
+    "first": "music_19883",
+    "last": "music_19923",
+    "status": "Provisional; allocated after 2Pac staging range."
+  }
+}
