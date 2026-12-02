@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 134 written questions, 16 missing titles. Main UK chart peaks and six artist-profile Grammy nominations verified; further catalogue checks, lesser awards, licensed pictures and cross-bank duplicate checks pending. Not connected.",
+  "status": "STAGING — 148 written questions, 16 missing titles. Targeted factual and awards checks completed; further catalogue coverage, licensed picture and cross-bank duplicate checks pending. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -1445,21 +1445,21 @@
       "id": "music_19784",
       "category": "Music",
       "topic": "2Pac",
-      "question": "Which Paul Simon song is sampled on Wonda Why They Call U Bytch?",
+      "question": "Who co-produced Wonda Why They Call U Bytch with 2Pac on All Eyez on Me?",
       "answers": [
-        "Graceland",
-        "50 Ways to Leave Your Lover",
-        "You Can Call Me Al",
-        "Kodachrome"
+        "DJ Pooh",
+        "Johnny J",
+        "Dr. Dre",
+        "Easy Mo Bee"
       ],
-      "correctAnswer": "50 Ways to Leave Your Lover",
+      "correctAnswer": "Johnny J",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "2Pac",
         "Artist: 2Pac",
-        "Samples",
-        "Source: https://en.wikipedia.org/wiki/All_Eyez_on_Me"
+        "Production",
+        "Source: https://musicbrainz.org/release/f5e7ddad-e38e-4621-9173-6bad2f126c33"
       ],
       "dailyEligible": true
     },
@@ -1481,7 +1481,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Samples",
-        "Source: https://en.wikipedia.org/wiki/All_Eyez_on_Me"
+        "Source: https://licensing.henrystonemusic.com/featured-sample-2pac-feat-danny-boy-heaven-aint-hard-to-find/"
       ],
       "dailyEligible": true
     },
@@ -2471,7 +2471,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1996/BB-1996-04-13.pdf#page=26"
       ],
       "dailyEligible": true
     },
@@ -2493,7 +2493,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1997/Billboard-1997-03-22.pdf#page=18"
       ],
       "dailyEligible": true
     },
@@ -2537,7 +2537,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+        "Source: https://www.philstar.com/entertainment/2003/08/01/215646/2003-mtv-video-awards-nominees/amp/"
       ],
       "dailyEligible": true
     },
@@ -2958,6 +2958,314 @@
         "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19853",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What name was Tupac Shakur given at birth?",
+      "answers": [
+        "Lesane Parish Crooks",
+        "Curtis James Jackson",
+        "Christopher George Latore Wallace",
+        "Calvin Cordozar Broadus"
+      ],
+      "correctAnswer": "Lesane Parish Crooks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.poetryfoundation.org/poets/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19854",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which US city was Tupac Shakur born?",
+      "answers": [
+        "Baltimore",
+        "New York City",
+        "Los Angeles",
+        "Oakland"
+      ],
+      "correctAnswer": "New York City",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.poetryfoundation.org/poets/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19855",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which year was Tupac Shakur born?",
+      "answers": [
+        "1967",
+        "1974",
+        "1971",
+        "1978"
+      ],
+      "correctAnswer": "1971",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.poetryfoundation.org/poets/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19856",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which school did Tupac attend to study theatre in Maryland?",
+      "answers": [
+        "Juilliard School",
+        "Berklee College of Music",
+        "Fiorello H. LaGuardia High School",
+        "Baltimore School for the Arts"
+      ],
+      "correctAnswer": "Baltimore School for the Arts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.baltimoremagazine.com/section/artsentertainment/legendary-rapper-tupac-shakur-spent-his-formative-years-in-baltimore/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19857",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which future film actress became a close friend of Tupac at the Baltimore School for the Arts?",
+      "answers": [
+        "Jada Pinkett Smith",
+        "Regina King",
+        "Halle Berry",
+        "Gabrielle Union"
+      ],
+      "correctAnswer": "Jada Pinkett Smith",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.baltimoremagazine.com/section/artsentertainment/legendary-rapper-tupac-shakur-spent-his-formative-years-in-baltimore/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19858",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac song featuring Stretch originally appeared on the cassette edition of the Above the Rim soundtrack?",
+      "answers": [
+        "Changes",
+        "Pain",
+        "Trapped",
+        "Dear Mama"
+      ],
+      "correctAnswer": "Pain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Soundtracks",
+        "Source: https://store.deathrowpictures.com/blogs/news/above-the-rim-soundtrack-7-things-you-didnt-know"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19859",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Naughty by Nature rapper joined 2Pac and Riddler on the original Above the Rim soundtrack recording of Loyal to the Game?",
+      "answers": [
+        "Vin Rock",
+        "Q-Tip",
+        "Treach",
+        "Busta Rhymes"
+      ],
+      "correctAnswer": "Treach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Soundtracks",
+        "Source: https://store.deathrowpictures.com/blogs/news/above-the-rim-soundtrack-7-things-you-didnt-know"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19860",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which funk band's song Candy was sampled on All About U?",
+      "answers": [
+        "Zapp",
+        "The Gap Band",
+        "Kool & the Gang",
+        "Cameo"
+      ],
+      "correctAnswer": "Cameo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/f5e7ddad-e38e-4621-9173-6bad2f126c33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19861",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Zapp recording was sampled on Thug Passion?",
+      "answers": [
+        "Computer Love",
+        "More Bounce to the Ounce",
+        "Dance Floor",
+        "I Can Make You Dance"
+      ],
+      "correctAnswer": "Computer Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/f5e7ddad-e38e-4621-9173-6bad2f126c33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19862",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which producer played talkbox on Thug Passion?",
+      "answers": [
+        "DJ Premier",
+        "DJ Quik",
+        "DJ Pooh",
+        "Easy Mo Bee"
+      ],
+      "correctAnswer": "DJ Quik",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://musicbrainz.org/release/f5e7ddad-e38e-4621-9173-6bad2f126c33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19863",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Linda Clifford track was sampled on the title track of All Eyez on Me?",
+      "answers": [
+        "Runaway Love",
+        "If My Friends Could See Me Now",
+        "Never Gonna Stop",
+        "Red Light"
+      ],
+      "correctAnswer": "Never Gonna Stop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/f5e7ddad-e38e-4621-9173-6bad2f126c33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19864",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who directed the 2023 documentary series Dear Mama?",
+      "answers": [
+        "John Singleton",
+        "Spike Lee",
+        "F. Gary Gray",
+        "Allen Hughes"
+      ],
+      "correctAnswer": "Allen Hughes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Television",
+        "Source: https://www.fxnetworks.com/shows/dear-mama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19865",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "How many episodes make up the 2023 documentary series Dear Mama?",
+      "answers": [
+        "Five",
+        "Three",
+        "Six",
+        "Eight"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Television",
+        "Source: https://www.fxnetworks.com/shows/dear-mama"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19866",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which Emmy category was the 2023 documentary series Dear Mama nominated?",
+      "answers": [
+        "Outstanding Comedy Series",
+        "Outstanding Documentary or Nonfiction Series",
+        "Outstanding Television Movie",
+        "Outstanding Variety Talk Series"
+      ],
+      "correctAnswer": "Outstanding Documentary or Nonfiction Series",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.televisionacademy.com/shows/dear-mama"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2998,6 +3306,19 @@
         "https://mobo.com/history/1996"
       ],
       "findings": "Main Official Singles and Albums Chart existing numerical questions agree with the main chart listings. Recording Academy artist profile confirms six nominations and all six nominated works. MOBO official history confirms California Love Best Video. New questions use Qobuz label-supplied credits, Polydor official store, Hall of Fame and Official Charts. Other lesser awards and cross-bank semantic checks still pending."
+    },
+    "targetedAwardBiographyPass": {
+      "added": 14,
+      "corrected": [
+        "music_19784"
+      ],
+      "strengthenedSources": [
+        "music_19785",
+        "music_19830",
+        "music_19831",
+        "music_19833"
+      ],
+      "findings": "Contemporary Billboard archive reports corroborate both Soul Train award results; contemporary Philstar report corroborates 2003 MTV nomination. Library of Congress confirms Dear Mama is in the 2009 registry class, announced 2010. Uncertain Paul Simon sample claim replaced with documented co-production credit. Biography, soundtrack and Emmy questions sourced to published biography, Death Row, release credits, FX and Television Academy. Full-bank semantic review not yet performed."
     }
   },
   "lyrics": {
@@ -3009,7 +3330,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19852",
+    "last": "music_19866",
     "status": "Provisional"
   }
 }
