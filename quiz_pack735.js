@@ -6694,5 +6694,97 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2012"
         ]
+    },
+    {
+        "id": "film_10870",
+        "question": "Which Harry Potter film earned John Williams a Grammy nomination for Best Score Soundtrack Album at the 2005 ceremony?",
+        "answers": [
+            "Harry Potter and the Philosopher’s Stone",
+            "Harry Potter and the Goblet of Fire",
+            "Harry Potter and the Chamber of Secrets",
+            "Harry Potter and the Prisoner of Azkaban"
+        ],
+        "correctAnswer": "Harry Potter and the Prisoner of Azkaban",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Prisoner of Azkaban",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Prisoner of Azkaban",
+            "2004",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/albums/harry-potter-and-the-prisoner-of-azkaban/"
+        ]
+    },
+    {
+        "id": "film_10871",
+        "question": "Which of Alexandre Desplat’s scores won the 2012 soundtrack Grammy in the category that also nominated Harry Potter and the Deathly Hallows – Part 2?",
+        "answers": [
+            "The King’s Speech",
+            "The Ides of March",
+            "The Ghost Writer",
+            "The Tree of Life"
+        ],
+        "correctAnswer": "The King’s Speech",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Deathly Hallows – Part 2",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Deathly Hallows – Part 2",
+            "2011",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-for-visual-media/2012/"
+        ]
+    },
+    {
+        "id": "film_10873",
+        "question": "Which recording of music from Harry Potter and the Philosopher’s Stone earned John Williams a 2003 Grammy nomination?",
+        "answers": [
+            "An orchestral live album",
+            "The original score soundtrack album",
+            "A compilation of songs inspired by the film",
+            "A single of Hedwig’s Theme"
+        ],
+        "correctAnswer": "The original score soundtrack album",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Philosopher's Stone",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Philosopher's Stone",
+            "2001",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/albums/harry-potter-and-the-sorcerers-stone/"
+        ]
+    },
+    {
+        "id": "film_10874",
+        "question": "Which fantasy sequel beat Harry Potter and the Chamber of Secrets to the 2004 Grammy for Best Score Soundtrack Album?",
+        "answers": [
+            "The Lord of the Rings: The Return of the King",
+            "Star Wars: Episode II – Attack of the Clones",
+            "The Lord of the Rings: The Two Towers",
+            "The Matrix Reloaded"
+        ],
+        "correctAnswer": "The Lord of the Rings: The Two Towers",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Chamber of Secrets",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Chamber of Secrets",
+            "2002",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-album-for-a-motion-picture-television-or-other-visual-media/2004/"
+        ]
     }
 ];
