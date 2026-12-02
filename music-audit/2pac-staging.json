@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 164 written questions, 17 missing titles. Targeted source verification and new honours added; new questions require cross-bank comparisons; comprehensive catalogue and semantic review and licensed picture remain outstanding. Not connected.",
+  "status": "STAGING — 164 written questions, 17 missing titles. Latest four questions checked against saved archive and sources; prior newer-pack scans recorded. Licensed photo, exhaustive semantic review and comprehensive catalogue completeness remain outstanding. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -3549,7 +3549,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Awards",
-        "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+        "Source: https://www.grammy.com/news/grammy-hall-of-fame-2026-inducted-recordings/"
       ],
       "dailyEligible": true
     },
@@ -3579,7 +3579,7 @@
       "id": "music_19881",
       "category": "Music",
       "topic": "2Pac",
-      "question": "Which Francis Ford Coppola film inspired the title of 2Pac's debut album 2Pacalypse Now?",
+      "question": "Which Francis Ford Coppola film is referenced in the title of 2Pac's debut album 2Pacalypse Now?",
       "answers": [
         "The Conversation",
         "The Outsiders",
@@ -3615,7 +3615,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Production",
-        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+        "Source: https://music.apple.com/us/song/1440793896"
       ],
       "dailyEligible": true
     }
@@ -3715,6 +3715,18 @@
         "music_19840"
       ],
       "limitations": "New IDs internally unique; new questions still require comparison with saved archive, other packs and live bank where accessible. Full catalogue and semantic certification not performed."
+    },
+    "latestFourReview": {
+      "ids": [
+        "music_19879",
+        "music_19880",
+        "music_19881",
+        "music_19882"
+      ],
+      "sources": "Recording Academy 2026 induction announcement and 2024 category listing; 2Pacalypse Now discography article; Apple Music track credits and MusicBrainz original release.",
+      "archive": "Scanned all 804 JS pack files in PuzzlePilot-master(1).zip for artist and latest-four title terms; reviewed matches in packs 85, 91, 158, 159, 160. No matching tested facts for the four new questions.",
+      "masterSearch": "Four title searches through GitHub code search returned no results; this does not establish full coverage. Prior full-file reference scans on pinned master and staging snapshots remain recorded.",
+      "limitations": "No exhaustive bank-wide semantic review or fresh scan of all other staging files for the latest additions; direct live database not checked."
     }
   },
   "lyrics": {
