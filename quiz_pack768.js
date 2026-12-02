@@ -5737,5 +5737,53 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Catalog/moviedetails/62917"
         ]
+    },
+    {
+        "id": "film_10880",
+        "question": "Which Terminator sequel was added to the US National Film Registry in 2023?",
+        "answers": [
+            "Terminator Salvation",
+            "Terminator 2: Judgment Day",
+            "Terminator 3: Rise of the Machines",
+            "Terminator: Dark Fate"
+        ],
+        "correctAnswer": "Terminator 2: Judgment Day",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Terminator 2: Judgment Day",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator 2: Judgment Day",
+            "1991",
+            "Science Fiction",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10881",
+        "question": "Which kind of effects earned Terminator: Dark Fate its 2020 Visual Effects Society nomination?",
+        "answers": [
+            "Digital environments",
+            "Character animation",
+            "Practical effects",
+            "Compositing"
+        ],
+        "correctAnswer": "Practical effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Terminator: Dark Fate",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator: Dark Fate",
+            "2019",
+            "Science Fiction",
+            "Action",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2020/01/VESAwards-Nominees2020Release-FINAL.pdf"
+        ]
     }
 ];
