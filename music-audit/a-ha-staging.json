@@ -1,0 +1,893 @@
+{
+  "artist": "a-ha",
+  "proposedPack": 865,
+  "status": "STAGING — initial discography, UK chart, history and awards pass. Not connected.",
+  "originalPacks": [
+    7,
+    9,
+    21,
+    24,
+    31,
+    34,
+    157
+  ],
+  "originalIndexedCount": 13,
+  "originalDuplicateFlags": [
+    {
+      "ids": [
+        "music_0047",
+        "music_0201"
+      ],
+      "fact": "Artist identification for Take On Me",
+      "action": "Retain one; repurpose the other after review, preserving IDs. No master changes made."
+    }
+  ],
+  "questions": [
+    {
+      "id": "music_20098",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which city was a-ha formed?",
+      "answers": [
+        "Bergen",
+        "Stockholm",
+        "Oslo",
+        "Copenhagen"
+      ],
+      "correctAnswer": "Oslo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20099",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which year was a-ha formed?",
+      "answers": [
+        "1978",
+        "1985",
+        "1990",
+        "1982"
+      ],
+      "correctAnswer": "1982",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20100",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which founding member of a-ha plays keyboards?",
+      "answers": [
+        "Magne Furuholmen",
+        "Morten Harket",
+        "Paul Waaktaar-Savoy",
+        "Even Ormestad"
+      ],
+      "correctAnswer": "Magne Furuholmen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Line-up",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20101",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which founding member of a-ha is principally the guitarist?",
+      "answers": [
+        "Magne Furuholmen",
+        "Paul Waaktaar-Savoy",
+        "Morten Harket",
+        "Even Ormestad"
+      ],
+      "correctAnswer": "Paul Waaktaar-Savoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Line-up",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20102",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which city did a-ha move to from Norway to pursue their music career?",
+      "answers": [
+        "Paris",
+        "New York",
+        "London",
+        "Berlin"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20103",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which year was Take On Me first released, before its international breakthrough?",
+      "answers": [
+        "1982",
+        "1986",
+        "1987",
+        "1984"
+      ],
+      "correctAnswer": "1984",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20104",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single narrowly missed the top of the UK Singles Chart in 1985, reaching number two?",
+      "answers": [
+        "Take On Me",
+        "Train of Thought",
+        "Cry Wolf",
+        "Manhattan Skyline"
+      ],
+      "correctAnswer": "Take On Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20105",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single became their first UK number one in 1986?",
+      "answers": [
+        "Take On Me",
+        "The Sun Always Shines on T.V.",
+        "Cry Wolf",
+        "Hunting High and Low"
+      ],
+      "correctAnswer": "The Sun Always Shines on T.V.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20106",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "How many weeks did The Sun Always Shines on T.V. spend at number one in the UK?",
+      "answers": [
+        "1",
+        "4",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20107",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Train of Thought by a-ha?",
+      "answers": [
+        "2",
+        "5",
+        "13",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20108",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of the single Hunting High and Low by a-ha?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20109",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Manhattan Skyline by a-ha?",
+      "answers": [
+        "3",
+        "13",
+        "8",
+        "23"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20110",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Cry Wolf by a-ha?",
+      "answers": [
+        "1",
+        "8",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20111",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which category were a-ha nominated at the 1987 BRIT Awards?",
+      "answers": [
+        "Best British Group",
+        "Best British Single",
+        "Best International Solo Artist",
+        "Best International Group"
+      ],
+      "correctAnswer": "Best International Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20112",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of a-ha's second studio album, released in 1986?",
+      "answers": [
+        "Scoundrel Days",
+        "Memorial Beach",
+        "Lifelines",
+        "Analogue"
+      ],
+      "correctAnswer": "Scoundrel Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20113",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which studio album followed Scoundrel Days in 1988?",
+      "answers": [
+        "Memorial Beach",
+        "Stay on These Roads",
+        "Foot of the Mountain",
+        "Lifelines"
+      ],
+      "correctAnswer": "Stay on These Roads",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20114",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha studio album was released in 1990?",
+      "answers": [
+        "Scoundrel Days",
+        "Memorial Beach",
+        "East of the Sun, West of the Moon",
+        "Analogue"
+      ],
+      "correctAnswer": "East of the Sun, West of the Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20115",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha studio album was released in 1993?",
+      "answers": [
+        "Lifelines",
+        "Cast in Steel",
+        "True North",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Memorial Beach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20116",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha studio album marked their return in 2000?",
+      "answers": [
+        "Minor Earth Major Sky",
+        "Memorial Beach",
+        "Analogue",
+        "Cast in Steel"
+      ],
+      "correctAnswer": "Minor Earth Major Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20117",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which studio album did a-ha release in 2002?",
+      "answers": [
+        "Analogue",
+        "Lifelines",
+        "Foot of the Mountain",
+        "Cast in Steel"
+      ],
+      "correctAnswer": "Lifelines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20118",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which album was a-ha's eighth studio album, originally released in late 2005?",
+      "answers": [
+        "Lifelines",
+        "Foot of the Mountain",
+        "Analogue",
+        "Cast in Steel"
+      ],
+      "correctAnswer": "Analogue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20119",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was released in 2009?",
+      "answers": [
+        "Analogue",
+        "True North",
+        "Cast in Steel",
+        "Foot of the Mountain"
+      ],
+      "correctAnswer": "Foot of the Mountain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20120",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha studio album was released in 2015?",
+      "answers": [
+        "Cast in Steel",
+        "True North",
+        "Analogue",
+        "Lifelines"
+      ],
+      "correctAnswer": "Cast in Steel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20121",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was released in 2022 alongside a film of its recording?",
+      "answers": [
+        "Cast in Steel",
+        "True North",
+        "Analogue",
+        "Foot of the Mountain"
+      ],
+      "correctAnswer": "True North",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Albums",
+        "Source: https://staging.a-ha.com/de/music/true-north-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20122",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which Norwegian city was a-ha's True North recording filmed in November 2021?",
+      "answers": [
+        "Oslo",
+        "Bergen",
+        "Bodø",
+        "Tromsø"
+      ],
+      "correctAnswer": "Bodø",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Film",
+        "Source: https://staging.a-ha.com/de/music/true-north-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20123",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album received a 20th-anniversary deluxe vinyl edition for Record Store Day 2026?",
+      "answers": [
+        "Lifelines",
+        "Memorial Beach",
+        "Cast in Steel",
+        "Analogue"
+      ],
+      "correctAnswer": "Analogue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "2026 releases",
+        "Source: https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20124",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was issued as a six-disc super deluxe vinyl box set in 2023?",
+      "answers": [
+        "Hunting High and Low",
+        "Scoundrel Days",
+        "Lifelines",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Hunting High and Low",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20125",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the name of a-ha's 2017 MTV Unplugged live album?",
+      "answers": [
+        "Winter Solstice",
+        "Summer Solstice",
+        "The Final Concert",
+        "Time and Again"
+      ],
+      "correctAnswer": "Summer Solstice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20126",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of a-ha's live album released in 2003?",
+      "answers": [
+        "Ending on a High Note",
+        "Summer Solstice",
+        "How Can I Sleep with Your Voice in My Head",
+        "Headlines and Deadlines"
+      ],
+      "correctAnswer": "How Can I Sleep with Your Voice in My Head",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live albums",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20127",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Oslo venue hosted a-ha's December 2010 farewell concert?",
+      "answers": [
+        "Oslo Opera House",
+        "Ullevaal Stadion",
+        "Rockefeller Music Hall",
+        "Oslo Spektrum"
+      ],
+      "correctAnswer": "Oslo Spektrum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20128",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which composer co-wrote a-ha's James Bond theme The Living Daylights?",
+      "answers": [
+        "John Barry",
+        "David Arnold",
+        "Monty Norman",
+        "Thomas Newman"
+      ],
+      "correctAnswer": "John Barry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Film",
+        "Source: https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20129",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "How many MTV Video Music Awards did the Take On Me video win in 1986?",
+      "answers": [
+        "2",
+        "6",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20130",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What animation style was combined with live action in the famous Take On Me video?",
+      "answers": [
+        "Clay animation",
+        "Cut-out animation",
+        "Pencil-sketch animation",
+        "Computer-generated 3D animation"
+      ],
+      "correctAnswer": "Pencil-sketch animation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20131",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of a-ha's 1991 greatest hits collection?",
+      "answers": [
+        "Time and Again",
+        "25",
+        "Summer Solstice",
+        "Headlines and Deadlines"
+      ],
+      "correctAnswer": "Headlines and Deadlines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Compilations",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20132",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha album title: Cast in ___.",
+      "answers": [
+        "Steel",
+        "Iron",
+        "Stone",
+        "Gold"
+      ],
+      "correctAnswer": "Steel",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20133",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha album title: Foot of the ___.",
+      "answers": [
+        "Hill",
+        "Mountain",
+        "Valley",
+        "Cliff"
+      ],
+      "correctAnswer": "Mountain",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20134",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha album title: Memorial ___.",
+      "answers": [
+        "Park",
+        "Hall",
+        "Beach",
+        "Road"
+      ],
+      "correctAnswer": "Beach",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://www.staging.a-ha.com/music/albums"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictureQuestions": [
+    {
+      "id": "musicpic_00041",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which member of a-ha is shown in this concert photograph?",
+      "answers": [
+        "Magne Furuholmen",
+        "Morten Harket",
+        "Paul Waaktaar-Savoy",
+        "Even Ormestad"
+      ],
+      "correctAnswer": "Morten Harket",
+      "difficulty": "Medium",
+      "tags": [
+        "a-ha",
+        "Music",
+        "Picture Identification",
+        "Artist: a-ha",
+        "Picture Round"
+      ],
+      "picture": {
+        "file": "pp_cd46b49a46c8.jpg"
+      },
+      "dailyEligible": true
+    }
+  ],
+  "pictureAssets": {
+    "directory": "picture-audit/a-ha/quiz-images",
+    "attribution": "picture-audit/a-ha/attribution.md"
+  },
+  "proposedIds": {
+    "first": "music_20098",
+    "last": "music_20134",
+    "status": "Provisional, full-bank checks pending."
+  },
+  "validation": {
+    "internalFormatAndIds": "Passed within pack.",
+    "originalIndex": "13 indexed questions reviewed; duplicate pair flagged.",
+    "sources": [
+      "https://www.officialcharts.com/artist/26315/a-ha/",
+      "https://www.staging.a-ha.com/music/albums",
+      "https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition",
+      "https://staging.a-ha.com/de/music/true-north-2022",
+      "https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert",
+      "https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
+    ],
+    "wholeBank": "Pending"
+  },
+  "lyrics": {
+    "status": "No eligible lyrics established yet."
+  }
+}
