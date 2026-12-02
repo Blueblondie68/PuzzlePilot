@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 269 written plus one picture; recorded wording and ID checks complete. No further routine comparisons unless questions change. Final factual/coverage sign-off remains separate. Nothing connected.",
+  "status": "STAGING — 269 written plus one picture; factual review clarified one stem (music_20188), external check required for that stem only. Remaining specific coverage gaps recorded. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -2037,7 +2037,7 @@
       "id": "music_20188",
       "category": "Music",
       "topic": "a-ha",
-      "question": "What was the title of Magne Furuholmen's solo album released in 2024?",
+      "question": "What was the title of Magne Furuholmen's solo album first issued as a limited art-edition vinyl in November 2024?",
       "answers": [
         "Living With Ourselves",
         "White Xmas Lies",
@@ -2051,7 +2051,9 @@
         "a-ha",
         "Artist: a-ha",
         "Solo careers",
-        "Source: https://www.staging.a-ha.com/news/living-with-ourselves-ltd-edition-art-vinyl"
+        "Source: https://www.staging.a-ha.com/news/living-with-ourselves-ltd-edition-art-vinyl",
+        "Source: https://staging.a-ha.com/news/living-with-ourselves-is-out-now-plus-a-tv-special-on-nrk",
+        "Source: https://a-ha-live.com/2024/11/12/living-with-ourselves-art-vinyl-now-shipping/"
       ],
       "dailyEligible": true
     },
@@ -6245,6 +6247,37 @@
       "factual": "Reconfirmed main UK Albums Chart peaks against Official Charts, 1996 Eurovision co-host against official contest archive, Coneheads soundtrack against AFI, Apparatjik and scores against artist biography, contemporary Dagbladet and discography. Refined seven source tags; no question stems, IDs or answers changed.",
       "master": "All 75 newer quiz pack JS files numbered 805–920 present on master tree 314a136cde1884f736e122e9821b34f4fadfb89c fetched; no normalized full-source stem containment or explicit ID matches. Pack 852 checked separately after reconciling enumeration.",
       "heldPictures": "All 31 picture-question JS files on tree a20292f19ff97e5566d2402f9ca51ad3ff6536e6 fetched; no normalized full-source stem or explicit ID matches for 18 additions."
+    },
+    "finalFactualReview": {
+      "date": "2026-12-02",
+      "checked": [
+        "All eleven latest UK album chart answers match Hitstory chart tables credited to Official Charts Company, with direct Official Charts entries for retrospective and live releases.",
+        "Apparatjik second album confirmed by Furuholmen biography; Timbersound and Hotel Oslo and Ti kniver i hjertet credits by Dagbladet (10 January 1997); Beatles soundtrack and Coneheads song by specialist discographies; Eurovision presenting by official Eurovision archive.",
+        "Human Grace release and credits checked against Warner Music and dated 27 November release report; 11 million Take On Me performances against BMI 2026 announcement; Spellemann entries against official archive."
+      ],
+      "sources": [
+        "https://hitstory.app/artist/a-ha",
+        "https://www.officialcharts.com/artist/26315/a-ha/",
+        "https://magnefuruholmen.com/biography/",
+        "https://www.dagbladet.no/nyheter/laget-lydmaleri-til-tv-serie/65407494",
+        "https://a-hadiscography.com/magne/magstracks.htm",
+        "https://a-ha-live.com/morten-harket-side-projects/",
+        "https://www.eurovision.com/eurovision-song-contest/oslo-1996/",
+        "https://eurostore.warnermusic.com/en-int/products/human-grace-cd",
+        "https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/",
+        "https://www.bmi.com/award-show/london-2026",
+        "https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "revision": {
+        "id": "music_20188",
+        "oldStem": "What was the title of Magne Furuholmen's solo album released in 2024?",
+        "newStem": "What was the title of Magne Furuholmen's solo album first issued as a limited art-edition vinyl in November 2024?",
+        "reason": "Clarify 2024 limited vinyl vs 10 January 2025 full digital release; answer and ID unchanged. Internal normalized check passed; only this changed stem requires external comparisons."
+      },
+      "remaining": [
+        "Peer Gynt award (1987, confirmed in official band timeline), further awards list entries and additional Timbersound catalogue (Hermetic, Dragonfly) not yet represented. Check existing bank and verify individual claims before adding.",
+        "No exhaustive track-by-track or independent verification of every earlier question claimed."
+      ]
     }
   },
   "lyrics": {
