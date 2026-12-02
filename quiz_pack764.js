@@ -8525,5 +8525,29 @@ module.exports = [
             "Production",
             "Source: https://www.universalpicturesathome.com/press-release/fast-x-press-release"
         ]
+    },
+    {
+        "id": "film_10877",
+        "question": "Which producer was credited as Justin Franks among the Grammy-nominated songwriters of See You Again from Fast & Furious 7?",
+        "answers": [
+            "DJ Snake",
+            "DJ Frank E",
+            "DJ Mustard",
+            "DJ Khaled"
+        ],
+        "correctAnswer": "DJ Frank E",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Fast & Furious 7",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: Fast & Furious 7",
+            "2015",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/see-you-again/",
+            "Source: https://en.wikipedia.org/wiki/See_You_Again"
+        ]
     }
 ];
