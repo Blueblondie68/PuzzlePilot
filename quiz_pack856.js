@@ -4049,5 +4049,28 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Ocean%27s_8"
         ]
+    },
+    {
+        "id": "film_10902",
+        "question": "Who received the 2002 BMI Film Music Award for scoring Ocean’s Eleven?",
+        "answers": [
+            "Thomas Newman",
+            "David Holmes",
+            "Cliff Martinez",
+            "John Powell"
+        ],
+        "correctAnswer": "David Holmes",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ocean's Eleven",
+        "category": "Film",
+        "tags": [
+            "Ocean's franchise",
+            "Film: Ocean's Eleven",
+            "2001",
+            "Action",
+            "Awards",
+            "Source: https://www.bmi.com/news/bmi_london_awards_2001_and_2002_song_list"
+        ]
     }
 ];
