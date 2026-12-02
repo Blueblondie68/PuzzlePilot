@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 289 written plus one picture; routine wording and ID checks complete. Comprehensive factual and catalogue sign-off not certified. Nothing connected.",
+  "status": "STAGING — 294 written plus one picture; five additions require external validation. Group main UK chart and album catalogue reconciled; remaining coverage scope not certified. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -6417,6 +6417,116 @@
         "Source: https://www.staging.a-ha.com/story"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20387",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha hit was released as a new acoustic studio recording on 1 December 2017?",
+      "answers": [
+        "Take On Me",
+        "The Living Daylights",
+        "Crying in the Rain",
+        "Manhattan Skyline"
+      ],
+      "correctAnswer": "Take On Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://staging.a-ha.com/de/neuigkeiten/single-news-take-on-me-2017-acoustic-out-on-1st-december"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20388",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian DJ's remix of Take On Me was included on a-ha's 2016 compilation Time and Again?",
+      "answers": [
+        "Alan Walker",
+        "Kygo",
+        "Matoma",
+        "Todd Terje"
+      ],
+      "correctAnswer": "Kygo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Remixes",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20389",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which UK city hosted the opening concert of a-ha's Electric Summer tour in June 2018?",
+      "answers": [
+        "Bristol",
+        "York",
+        "Canterbury",
+        "Bath"
+      ],
+      "correctAnswer": "Canterbury",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20390",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which BBC charity concert did a-ha perform an acoustic version of Take On Me at in October 2017?",
+      "answers": [
+        "Comic Relief",
+        "Live Aid",
+        "Sport Relief",
+        "Children in Need Rocks the 80s"
+      ],
+      "correctAnswer": "Children in Need Rocks the 80s",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "charity",
+        "Source: https://www.staging.a-ha.com/de/neuigkeiten/watch-bbc-children-in-need-rock-the-80s-on-bbc1-on-monday-13th-november"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20391",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "How many musicians made up the symphonic orchestra featured in a-ha's October 2018 reworking of Take On Me?",
+      "answers": [
+        "50",
+        "20",
+        "35",
+        "80"
+      ],
+      "correctAnswer": "50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://staging.a-ha.com/news/new-release-symphonic-version-of-take-on-me"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -6452,8 +6562,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20386",
-    "status": "Recorded external checks through music_20386; provisional pending integration."
+    "last": "music_20391",
+    "status": "Prior recorded validation through music_20386; five additions pending complete external validation."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6767,6 +6877,25 @@
         "master": "All 75 newer master quiz packs 805–920 fetched and checked for normalized stem containment and explicit ID strings; zero matches.",
         "staging": "All 40 other staging JSON files fetched and checked for normalized stem containment and explicit ID strings; zero matches.",
         "heldPictures": "All 31 held picture-question JS files fetched and checked for normalized stem containment and explicit ID strings; zero matches."
+      }
+    },
+    "catalogueReconciliation": {
+      "date": "2026-12-02",
+      "scope": "Group album and main singles discography, UK main chart peaks",
+      "sources": [
+        "https://www.officialcharts.com/artist/26315/a-ha/",
+        "https://a-ha-live.com/a-ha-singles/",
+        "https://a-ha-live.com/a-ha-albums/",
+        "https://www.staging.a-ha.com/story"
+      ],
+      "findings": "All 25 main UK singles-chart listings and 17 main UK albums-chart listings are represented by peak-position questions. All 11 studio album titles are represented. Separate December 2017 studio acoustic single identified as coverage gap and added with related remix, charity, orchestral recording and tour facts. These checks do not establish comprehensive track-by-track, solo-discography, awards or factual completeness.",
+      "newQuestions": {
+        "count": 5,
+        "range": [
+          "music_20387",
+          "music_20391"
+        ],
+        "checks": "Internal stems, IDs and four unique options checked; targeted search across 804 archived quiz pack source files for Take On Me, Electric Summer, Kygo with a-ha, and proposed IDs showed existing original artist-identification records, no matching candidate facts. External exact normalized comparison still pending."
       }
     }
   },
