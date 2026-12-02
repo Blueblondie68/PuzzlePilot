@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — touring, solo releases, further awards and 2026 release pass; targeted factual and full-bank checks pending. Not connected.",
+  "status": "STAGING — additional catalogue, awards and chart gap pass; whole-bank and targeted factual checks pending. Not connected.",
   "originalPacks": [
     123,
     148
@@ -2292,7 +2292,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "2026 releases",
-        "Source: https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859"
+        "Source: https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0"
       ],
       "dailyEligible": true
     },
@@ -2315,6 +2315,226 @@
         "Artist: 5 Seconds of Summer",
         "Charts",
         "Source: https://www.aria.com.au/charts/news/aria-announces-2018-end-of-year-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20088",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album won Best Group at the 2018 ARIA Awards?",
+      "answers": [
+        "Youngblood",
+        "Calm",
+        "5SOS5",
+        "Sounds Good Feels Good"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/and-the-aria-award-goes-to"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20089",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which band's song What I Like About You did 5 Seconds of Summer cover for their live album LIVESOS?",
+      "answers": [
+        "The Knack",
+        "The Romantics",
+        "Cheap Trick",
+        "The Cars"
+      ],
+      "correctAnswer": "The Romantics",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20090",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer single reached number 22 in the UK in 2018?",
+      "answers": [
+        "Valentine",
+        "Lie to Me",
+        "Want You Back",
+        "Youngblood"
+      ],
+      "correctAnswer": "Want You Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20091",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer single reached number 27 in the UK in 2019?",
+      "answers": [
+        "Teeth",
+        "No Shame",
+        "Wildflower",
+        "Easier"
+      ],
+      "correctAnswer": "Easier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20092",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Albums Chart peak of LIVESOS by 5 Seconds of Summer?",
+      "answers": [
+        "31",
+        "11",
+        "21",
+        "41"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20093",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album was their first released through BMG?",
+      "answers": [
+        "Calm",
+        "5SOS5",
+        "Youngblood",
+        "Everyone's a Star!"
+      ],
+      "correctAnswer": "5SOS5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Releases",
+        "Source: https://www.bmg.com/news/5-seconds-of-summer-live-album-the-feeling-of-falling-upwards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20094",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer song followed Don't Stop as the third single from their debut album?",
+      "answers": [
+        "Good Girls",
+        "Heartbreak Girl",
+        "Amnesia",
+        "Voodoo Doll"
+      ],
+      "correctAnswer": "Amnesia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20095",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Out of My ___.",
+      "answers": [
+        "Mind",
+        "Way",
+        "Head",
+        "Limit"
+      ],
+      "correctAnswer": "Limit",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20096",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Heartbreak ___.",
+      "answers": [
+        "Girl",
+        "Boy",
+        "Hotel",
+        "Town"
+      ],
+      "correctAnswer": "Girl",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20097",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer song did the band perform to open the 2018 ARIA Awards?",
+      "answers": [
+        "Want You Back",
+        "Youngblood",
+        "Amnesia",
+        "She Looks So Perfect"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Live performances",
+        "Source: https://www.aria.com.au/awards/news/and-the-aria-award-goes-to"
       ],
       "dailyEligible": true
     }
@@ -2369,7 +2589,9 @@
       "https://www.universalmusic.ca/2026/08/14/5-seconds-of-summer-bring-clubsos-to-life-with-evolve-clubsos-vol-1-out-now/",
       "https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859",
       "https://en.wikipedia.org/wiki/Calm_(album)",
-      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer"
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer",
+      "https://www.aria.com.au/awards/news/and-the-aria-award-goes-to",
+      "https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0"
     ],
     "wholeBank": "pending"
   },
@@ -2382,7 +2604,7 @@
   },
   "proposedIds": {
     "first": "music_19983",
-    "last": "music_20087",
+    "last": "music_20097",
     "status": "Provisional pending full cross-bank checks."
   },
   "pictureQuestions": [
