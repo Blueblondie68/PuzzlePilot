@@ -5794,6 +5794,38 @@
         "https://a-ha-live.com/analogue-tour-2005-2007/"
       ],
       "limitations": "These checks establish normalised wording and ID uniqueness in checked sources, not comprehensive factual or semantic certification. Further review of original unverified claims and catalogue completeness remains outstanding."
+    },
+    "finalCoverageReview": {
+      "date": "2026-12-02",
+      "reviewed": "Read all 251 written question stems and answers, plus picture record and legacy duplicate replacement metadata. No routine external wording/ID checks repeated.",
+      "confirmed": [
+        "Official Charts: Lifelines single reached 78, distinct from the album's peak of 67; first three studio albums each reached 2; Foot of the Mountain reached 5; existing claims retained.",
+        "Official a-ha timeline confirms first live concert in Perth in June 1986; 2019 Royal Albert Hall article corroborates 2010 orchestral show.",
+        "Official a-ha catalogue confirms Headlines and Deadlines and The Demo Tapes; official True North release materials confirm Bodø and I'm In; Spellemann 1995 archive and Store norske leksikon corroborate Harket's four awards in that year."
+      ],
+      "coverageGaps": [
+        {
+          "fact": "Apparatjik second album Square Peg in a Round Hole (2012), absent from Pack 865.",
+          "source": "https://magnefuruholmen.com/biography/"
+        },
+        {
+          "fact": "Morten Harket co-presented Eurovision 1996 with Ingvild Bryn; possible existing Eurovision-bank reciprocal duplicate, check before adding.",
+          "source": "https://www.eurovision.com/eurovision-song-contest/oslo-1996/"
+        },
+        {
+          "fact": "Morten Harket contributed to Coneheads (1993) and acted/sang in Kamilla og tyven (1988); film and music bank comparisons required.",
+          "source": "https://snl.no/Morten_Harket"
+        },
+        {
+          "fact": "UK album peaks not explicitly covered in this pack: East of the Sun West of the Moon 12, Memorial Beach 17, Minor Earth Major Sky 27, Lifelines 67, Analogue 24, Cast in Steel 8; compilation The Definitive Singles Collection 14.",
+          "source": "https://www.officialcharts.com/artist/26315/a-ha/"
+        },
+        {
+          "fact": "Additional Magne film-score projects and solo catalogue remain to be compared with original bank.",
+          "source": "https://magnefuruholmen.com/biography/"
+        }
+      ],
+      "status": "Verified candidate omissions in staging only; additions not assigned IDs or included until targeted archive and staging semantic comparisons. No questions changed. Comprehensive audit still open."
     }
   },
   "lyrics": {
