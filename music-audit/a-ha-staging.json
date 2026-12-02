@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — second singles, B-sides, production, chart and video history pass. Further catalogue, awards and full-bank checks pending. Not connected.",
+  "status": "STAGING — expanded awards, tours, MTV Unplugged, True North and solo careers; further catalogue and whole-bank verification pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -1431,6 +1431,666 @@
         "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20162",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Jennifer Rush song prevented Take On Me from reaching UK number one in 1985?",
+      "answers": [
+        "Ring of Ice",
+        "Madonna's Into the Groove",
+        "The Power of Love",
+        "Midge Ure's If I Was"
+      ],
+      "correctAnswer": "The Power of Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19851027/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20163",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "For which Grammy category were a-ha nominated in 1986?",
+      "answers": [
+        "Album of the Year",
+        "Record of the Year",
+        "Best Rock Performance",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Best New Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-new-artist/1986/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20164",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who won Best New Artist at the 1986 Grammys, ahead of a-ha and the other nominees?",
+      "answers": [
+        "Sade",
+        "Whitney Houston",
+        "Cyndi Lauper",
+        "Tina Turner"
+      ],
+      "correctAnswer": "Sade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-new-artist/1986/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20165",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha video won Best Cinematography and Best Editing at the 1986 MTV Video Music Awards?",
+      "answers": [
+        "Take On Me",
+        "The Sun Always Shines on T.V.",
+        "Train of Thought",
+        "Hunting High and Low"
+      ],
+      "correctAnswer": "The Sun Always Shines on T.V.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1986_MTV_Video_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20166",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Dire Straits video beat Take On Me to Video of the Year at the 1986 MTV awards?",
+      "answers": [
+        "Walk of Life",
+        "So Far Away",
+        "Money for Nothing",
+        "Brothers in Arms"
+      ],
+      "correctAnswer": "Money for Nothing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1986_MTV_Video_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20167",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "How many MTV Video Music Awards did a-ha win in total at the 1986 ceremony?",
+      "answers": [
+        "4",
+        "6",
+        "11",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/1986_MTV_Video_Music_Awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20168",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which Brazilian festival did a-ha set a record for the largest paying concert audience in 1991?",
+      "answers": [
+        "Rock in Rio II",
+        "Lollapalooza Brazil",
+        "Monsters of Rock",
+        "Live Earth"
+      ],
+      "correctAnswer": "Rock in Rio II",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20169",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which stadium hosted a-ha's record-setting 1991 Brazilian concert?",
+      "answers": [
+        "Morumbi Stadium",
+        "Maracanã Stadium",
+        "Mineirão",
+        "Arena da Amazônia"
+      ],
+      "correctAnswer": "Maracanã Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20170",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian royal order was bestowed on the three members of a-ha in 2012?",
+      "answers": [
+        "Order of the Polar Star",
+        "Order of the Elephant",
+        "Order of St Olav",
+        "Order of the Falcon"
+      ],
+      "correctAnswer": "Order of St Olav",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Honours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20171",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian island hosted a-ha's 2017 MTV Unplugged recording sessions?",
+      "answers": [
+        "Senja",
+        "Hitra",
+        "Karmøy",
+        "Giske"
+      ],
+      "correctAnswer": "Giske",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live recordings",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-album-cover-art-released"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20172",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who sang Summer Moved On with Morten Harket for a-ha's 2017 MTV Unplugged recording?",
+      "answers": [
+        "Alison Moyet",
+        "Annie Lennox",
+        "Kate Bush",
+        "Kim Wilde"
+      ],
+      "correctAnswer": "Alison Moyet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20173",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Echo & the Bunnymen singer guested on a-ha's 2017 acoustic Scoundrel Days?",
+      "answers": [
+        "Will Sergeant",
+        "Ian McCulloch",
+        "Robert Smith",
+        "Jim Kerr"
+      ],
+      "correctAnswer": "Ian McCulloch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20174",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Echo & the Bunnymen song was performed with Ian McCulloch on a-ha's MTV Unplugged album?",
+      "answers": [
+        "Lips Like Sugar",
+        "The Cutter",
+        "The Killing Moon",
+        "Bring On the Dancing Horses"
+      ],
+      "correctAnswer": "The Killing Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Cover versions",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20175",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which American singer joined a-ha to perform I've Been Losing You on their 2017 MTV Unplugged album?",
+      "answers": [
+        "Aimee Mann",
+        "Tori Amos",
+        "Sheryl Crow",
+        "Lissie"
+      ],
+      "correctAnswer": "Lissie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20176",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Highasakite singer joined a-ha for the acoustic version of The Sun Always Shines on T.V.?",
+      "answers": [
+        "Ingrid Helene Håvik",
+        "Sigrid",
+        "Aurora",
+        "Ane Brun"
+      ],
+      "correctAnswer": "Ingrid Helene Håvik",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20177",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian orchestra accompanied a-ha on True North?",
+      "answers": [
+        "Oslo Philharmonic",
+        "Arctic Philharmonic",
+        "Bergen Philharmonic",
+        "Trondheim Symphony Orchestra"
+      ],
+      "correctAnswer": "Arctic Philharmonic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://www.sonymusic.com/sonymusic/aha-true-north-debut-announcement-with-trafalgar-releasing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20178",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who directed the 2022 a-ha film True North?",
+      "answers": [
+        "Steve Barron",
+        "Thomas Robsahm",
+        "Stian Andersen",
+        "Alan Tarney"
+      ],
+      "correctAnswer": "Stian Andersen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Film",
+        "Source: https://www.sonymusic.com/sonymusic/aha-true-north-debut-announcement-with-trafalgar-releasing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20179",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song was the first single from a-ha's True North?",
+      "answers": [
+        "As If",
+        "You Have What It Takes",
+        "Forest for the Trees",
+        "I'm In"
+      ],
+      "correctAnswer": "I'm In",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://www.sonymusic.com/sonymusic/aha-true-north-debut-announcement-with-trafalgar-releasing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20180",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was Morten Harket's 1995 English-language solo album called?",
+      "answers": [
+        "Wild Seed",
+        "Brother",
+        "Vogts Villa",
+        "Letter from Egypt"
+      ],
+      "correctAnswer": "Wild Seed",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://snl.no/Morten_Harket"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20181",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which two Morten Harket solo albums were recorded in Norwegian?",
+      "answers": [
+        "Wild Seed and Brother",
+        "Poetenes Evangelium and Vogts Villa",
+        "Letter from Egypt and Out of My Hands",
+        "Brother and Wild Seed"
+      ],
+      "correctAnswer": "Poetenes Evangelium and Vogts Villa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20182",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo album was released in 2008?",
+      "answers": [
+        "Wild Seed",
+        "Brother",
+        "Letter from Egypt",
+        "Out of My Hands"
+      ],
+      "correctAnswer": "Letter from Egypt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20183",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo album was released in 2012?",
+      "answers": [
+        "Brother",
+        "Wild Seed",
+        "Letter from Egypt",
+        "Out of My Hands"
+      ],
+      "correctAnswer": "Out of My Hands",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20184",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Morten Harket's 2014 solo album?",
+      "answers": [
+        "Brother",
+        "Wild Seed",
+        "Vogts Villa",
+        "Letter from Egypt"
+      ],
+      "correctAnswer": "Brother",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20185",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "How many Norwegian Spellemann awards did Wild Seed earn Morten Harket?",
+      "answers": [
+        "One",
+        "Four",
+        "Two",
+        "Six"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://snl.no/Morten_Harket"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20186",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Magne Furuholmen's debut solo album released in 2004?",
+      "answers": [
+        "Living With Ourselves",
+        "A Dot of Black in the Blue of Your Bliss",
+        "Past Perfect Future Tense",
+        "Wild Seed"
+      ],
+      "correctAnswer": "Past Perfect Future Tense",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20187",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which solo album followed Past Perfect Future Tense in Magne Furuholmen's catalogue?",
+      "answers": [
+        "Living With Ourselves",
+        "Brother",
+        "Reasons to Stay Indoors",
+        "A Dot of Black in the Blue of Your Bliss"
+      ],
+      "correctAnswer": "A Dot of Black in the Blue of Your Bliss",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://staging.a-ha.com/news/live-q-a-with-magne-on-facebook"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20188",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Magne Furuholmen's solo album released in 2024?",
+      "answers": [
+        "Living With Ourselves",
+        "White Xmas Lies",
+        "Past Perfect Future Tense",
+        "Under"
+      ],
+      "correctAnswer": "Living With Ourselves",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/living-with-ourselves-ltd-edition-art-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20189",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which band did a-ha guitarist Paul Waaktaar-Savoy form with Lauren Waaktaar-Savoy and Frode Unneland?",
+      "answers": [
+        "Apparatjik",
+        "Savoy",
+        "Bridges",
+        "Highasakite"
+      ],
+      "correctAnswer": "Savoy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/savoy-announce-concert"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20190",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Savoy's 1996 debut album?",
+      "answers": [
+        "Mountains of Time",
+        "Reasons to Stay Indoors",
+        "Mary Is Coming",
+        "Under"
+      ],
+      "correctAnswer": "Mary Is Coming",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/savoy-announce-concert"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20191",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy song from their debut album was later recorded by a-ha?",
+      "answers": [
+        "Grind You Down",
+        "Star",
+        "Rain",
+        "Velvet"
+      ],
+      "correctAnswer": "Velvet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Cover versions",
+        "Source: https://www.staging.a-ha.com/news/savoy-announce-concert"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -1466,7 +2126,7 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20161",
+    "last": "music_20191",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
@@ -1487,7 +2147,19 @@
       "https://media.rhino.com/press-release/ha-singles-1984-2004",
       "https://theseconddisc.com/2010/03/29/reissue-theory-a-ha-scoundrel-days/",
       "https://en.wikipedia.org/wiki/Stay_on_These_Roads_%28song%29",
-      "https://a-hadiscography.com/a-ha/citr.htm"
+      "https://a-hadiscography.com/a-ha/citr.htm",
+      "https://www.officialcharts.com/charts/singles-chart/19851027/7501/",
+      "https://www.grammy.com/awards/categories/best-new-artist/1986/",
+      "https://en.wikipedia.org/wiki/1986_MTV_Video_Music_Awards",
+      "https://staging.a-ha.com/news/mtv-unplugged-album-cover-art-released",
+      "https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now",
+      "https://www.sonymusic.com/sonymusic/aha-true-north-debut-announcement-with-trafalgar-releasing/",
+      "https://snl.no/Morten_Harket",
+      "https://a-ha-live.com/morten-harket-albums/",
+      "https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense",
+      "https://staging.a-ha.com/news/live-q-a-with-magne-on-facebook",
+      "https://www.staging.a-ha.com/news/living-with-ourselves-ltd-edition-art-vinyl",
+      "https://www.staging.a-ha.com/news/savoy-announce-concert"
     ],
     "wholeBank": "Pending"
   },
