@@ -4003,5 +4003,29 @@ module.exports = [
             "Awards",
             "Source: https://newikis.com/en/2010_Fangoria_Chainsaw_Awards"
         ]
+    },
+    {
+        "id": "film_10854",
+        "question": "In which category were both Friday the 13th: The Final Chapter and the original A Nightmare on Elm Street nominated at the 1985 Video Software Dealers Association awards?",
+        "answers": [
+            "Most Popular Classic Movie",
+            "Most Popular Current Foreign Movie",
+            "Most Popular Current Horror Movie",
+            "Best Selling Videocassette"
+        ],
+        "correctAnswer": "Most Popular Current Horror Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: The Final Chapter",
+            "1984",
+            "Slasher horror",
+            "Film: A Nightmare on Elm Street (1984)",
+            "Awards",
+            "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1985/BB-1985-08-10.pdf#page=23"
+        ]
     }
 ];
