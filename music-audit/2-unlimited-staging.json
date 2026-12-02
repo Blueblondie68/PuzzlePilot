@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 138 written questions, 19 missing titles, one staged picture question; no eligible lyrics identified. IDs provisional. Targeted catalogue gaps added; semantic duplicate and outstanding factual checks pending. Not connected.",
+  "status": "STAGING — 138 written questions, 19 missing titles, one staged picture question; no eligible lyrics identified. Provisional IDs retained. Founding-location ambiguity resolved through wording revision; full-bank semantic and remaining comprehensive coverage verification not certified. Not connected.",
   "originalPacks": [
     23,
     25,
@@ -13,7 +13,7 @@
       "id": "music_19581",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "In which Belgian city was the 2 Unlimited project founded?",
+      "question": "Which Belgian city were 2 Unlimited's original producers Phil Wilde and Jean-Paul De Coster from?",
       "answers": [
         "Antwerp",
         "Brussels",
@@ -27,7 +27,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/2_Unlimited"
+        "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/2-unlimited"
       ],
       "dailyEligible": true
     },
@@ -123,7 +123,7 @@
       "id": "music_19586",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "In which year was 2 Unlimited formed?",
+      "question": "In which year was 2 Unlimited's debut single released?",
       "answers": [
         "1998",
         "1991",
@@ -137,7 +137,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/2_Unlimited"
+        "Source: https://en.wikipedia.org/wiki/Get_Ready_for_This"
       ],
       "dailyEligible": true
     },
@@ -885,7 +885,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "International Charts",
-        "Source: https://en.wikipedia.org/wiki/Get_Ready_for_This"
+        "Source: https://www.chartvault.fm/artist/1140/2-unlimited"
       ],
       "dailyEligible": true
     },
@@ -893,7 +893,7 @@
       "id": "music_19621",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "Which 1992 2 Unlimited single reached number one in the Netherlands?",
+      "question": "Which 1992 single gave 2 Unlimited their first Dutch Top 40 number one?",
       "answers": [
         "Twilight Zone",
         "Workaholic",
@@ -907,7 +907,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "International Charts",
-        "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
+        "Source: https://www.top40.nl/top40-artiesten/2-unlimited"
       ],
       "dailyEligible": true
     },
@@ -2623,7 +2623,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "International Charts",
-        "Source: https://guiljam.nl/en/artist/2-unlimited/"
+        "Source: https://www.top40.nl/top40-artiesten/2-unlimited"
       ],
       "dailyEligible": true
     },
@@ -2755,7 +2755,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "International Charts",
-        "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
+        "Source: https://www.chartvault.fm/artist/1140/2-unlimited"
       ],
       "dailyEligible": true
     },
@@ -2983,7 +2983,7 @@
       "id": "music_19716",
       "category": "Music",
       "topic": "2 Unlimited",
-      "question": "At which Dutch festival did 2 Unlimited perform on 21 August 1994?",
+      "question": "At which Dutch festival did 2 Unlimited appear in August 1994?",
       "answers": [
         "Pinkpop",
         "Lowlands",
@@ -3041,7 +3041,7 @@
         "2 Unlimited",
         "Artist: 2 Unlimited",
         "Albums",
-        "Source: https://musicbrainz.org/artist/515b236c-cce1-4dc2-aedd-50de7b1736e2"
+        "Source: https://www.allmusic.com/album/greatest-remix-hits-mw0000542366"
       ],
       "dailyEligible": true
     }
@@ -3103,9 +3103,21 @@
       "added": 9,
       "scope": "Targeted later singles, 1998 final single, remix releases and festival history; no claim of exhaustive cataloguing.",
       "unresolved": [
-        "music_19581: Antwerp founding location in Wikipedia conflicts with MusicBrainz Amsterdam; stronger source or rewrite needed.",
         "Full-bank semantic comparison not available in this pass."
       ]
+    },
+    "targetedCorrectionPass": {
+      "ids": [
+        "music_19581",
+        "music_19586",
+        "music_19620",
+        "music_19621",
+        "music_19699",
+        "music_19705",
+        "music_19716",
+        "music_19718"
+      ],
+      "findings": "Replaced disputed formation-city claim with documented producer hometown and ambiguous formation year with debut single release year. Strengthened Dutch and US chart references and corroborated recent additions against Revealed Recordings, MusicBrainz, festival archive and AllMusic. Within-pack review of prompts completed; prior artist-reference comparisons are not a complete semantic bank audit."
     }
   },
   "lyrics": {
