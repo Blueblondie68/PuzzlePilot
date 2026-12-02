@@ -2531,5 +2531,28 @@ module.exports = [
             "Music",
             "Source: https://www.imdb.com/title/tt9619824/soundtrack/"
         ]
+    },
+    {
+        "id": "film_10931",
+        "question": "Which Vancouver museum served as a filming location for the 1960s SkyView sequence in Final Destination Bloodlines?",
+        "answers": [
+            "Vancouver Art Gallery",
+            "Museum of Vancouver",
+            "Maritime Museum",
+            "Museum of Anthropology"
+        ],
+        "correctAnswer": "Museum of Vancouver",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Final Destination Bloodlines",
+        "category": "Film",
+        "tags": [
+            "Final Destination franchise",
+            "Film: Final Destination Bloodlines",
+            "2025",
+            "Supernatural horror",
+            "Production",
+            "Source: https://hollywoodnorthbuzz.com/2025/08/final-destination-bloodlines-now-streaming-how-sky-view-was-filmed-in-vancouver.html"
+        ]
     }
 ];
