@@ -1,0 +1,1089 @@
+{
+  "artist": "2Pac",
+  "proposedPack": 859,
+  "status": "STAGING — initial written audit, not complete and not connected.",
+  "originalPacks": [
+    85,
+    91,
+    158,
+    159,
+    160
+  ],
+  "originalIndexedCount": 10,
+  "questions": [
+    {
+      "id": "music_19719",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was 2Pac's debut studio album?",
+      "answers": [
+        "2Pacalypse Now",
+        "Me Against the World",
+        "All Eyez on Me",
+        "Better Dayz"
+      ],
+      "correctAnswer": "2Pacalypse Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19720",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which year was 2Pacalypse Now first released?",
+      "answers": [
+        "1989",
+        "1991",
+        "1993",
+        "1995"
+      ],
+      "correctAnswer": "1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19721",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which group gave 2Pac his early recording breakthrough?",
+      "answers": [
+        "Public Enemy",
+        "De La Soul",
+        "Digital Underground",
+        "N.W.A"
+      ],
+      "correctAnswer": "Digital Underground",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.allmusic.com/artist/tupac-shakur-mn0000921895"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19722",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "On which Digital Underground single did 2Pac make his recorded breakthrough in 1991?",
+      "answers": [
+        "The Humpty Dance",
+        "Doowutchyalike",
+        "Kiss You Back",
+        "Same Song"
+      ],
+      "correctAnswer": "Same Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.allmusic.com/artist/tupac-shakur-mn0000921895"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19723",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which was 2Pac's second solo studio album?",
+      "answers": [
+        "Strictly 4 My N.I.G.G.A.Z.",
+        "Me Against the World",
+        "All Eyez on Me",
+        "2Pacalypse Now"
+      ],
+      "correctAnswer": "Strictly 4 My N.I.G.G.A.Z.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19724",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which album features 2Pac's singles I Get Around and Keep Ya Head Up?",
+      "answers": [
+        "2Pacalypse Now",
+        "Strictly 4 My N.I.G.G.A.Z.",
+        "Me Against the World",
+        "Better Dayz"
+      ],
+      "correctAnswer": "Strictly 4 My N.I.G.G.A.Z.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/tupac-shakur-mn0000921895"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19725",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rap group released Volume 1 in 1994 with 2Pac as a member?",
+      "answers": [
+        "Outlawz",
+        "Digital Underground",
+        "Thug Life",
+        "Westside Connection"
+      ],
+      "correctAnswer": "Thug Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Groups",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19726",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the last studio album 2Pac released during his lifetime?",
+      "answers": [
+        "Me Against the World",
+        "The Don Killuminati: The 7 Day Theory",
+        "R U Still Down? [Remember Me]",
+        "All Eyez on Me"
+      ],
+      "correctAnswer": "All Eyez on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19727",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Under which stage name was The Don Killuminati: The 7 Day Theory released?",
+      "answers": [
+        "Makaveli",
+        "MC New York",
+        "Shock G",
+        "Big Syke"
+      ],
+      "correctAnswer": "Makaveli",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19728",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which group collaborated with 2Pac on the album Still I Rise?",
+      "answers": [
+        "Thug Life",
+        "Outlawz",
+        "Bone Thugs-n-Harmony",
+        "Wu-Tang Clan"
+      ],
+      "correctAnswer": "Outlawz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19729",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous 2Pac album contains Ghetto Gospel?",
+      "answers": [
+        "Better Dayz",
+        "Pac's Life",
+        "Loyal to the Game",
+        "Until the End of Time"
+      ],
+      "correctAnswer": "Loyal to the Game",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19730",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper produced Ghetto Gospel by 2Pac?",
+      "answers": [
+        "Dr. Dre",
+        "Kanye West",
+        "Timbaland",
+        "Eminem"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19731",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Elton John song was sampled on Ghetto Gospel?",
+      "answers": [
+        "Indian Sunset",
+        "Tiny Dancer",
+        "Rocket Man",
+        "Daniel"
+      ],
+      "correctAnswer": "Indian Sunset",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19732",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Bruce Hornsby and the Range hit was adapted for 2Pac's Changes?",
+      "answers": [
+        "Mandolin Rain",
+        "The Way It Is",
+        "Every Little Kiss",
+        "The Valley Road"
+      ],
+      "correctAnswer": "The Way It Is",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19733",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac compilation first included Changes?",
+      "answers": [
+        "The Best of 2Pac Pt. 1: Thug",
+        "The Rose That Grew from Concrete",
+        "Greatest Hits",
+        "Loyal to the Game"
+      ],
+      "correctAnswer": "Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19734",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac single reached UK number one in 2005?",
+      "answers": [
+        "Changes",
+        "California Love",
+        "Do for Love",
+        "Ghetto Gospel"
+      ],
+      "correctAnswer": "Ghetto Gospel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19735",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "How many weeks did Ghetto Gospel spend at UK number one?",
+      "answers": [
+        "Three",
+        "One",
+        "Two",
+        "Five"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19736",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of California Love?",
+      "answers": [
+        "2",
+        "6",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19737",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Changes?",
+      "answers": [
+        "5",
+        "7",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19738",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Do for Love?",
+      "answers": [
+        "8",
+        "16",
+        "22",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19739",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Until the End of Time?",
+      "answers": [
+        "4",
+        "2",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19740",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which vocalist is credited on 2Pac's I Ain't Mad at Cha?",
+      "answers": [
+        "Nate Dogg",
+        "Danny Boy",
+        "Roger Troutman",
+        "Anthony Hamilton"
+      ],
+      "correctAnswer": "Danny Boy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19741",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac single featured Talent?",
+      "answers": [
+        "Dear Mama",
+        "Do for Love",
+        "Changes",
+        "Letter 2 My Unborn"
+      ],
+      "correctAnswer": "Changes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19742",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac song earned a Best Rap Solo Performance Grammy nomination in 1996?",
+      "answers": [
+        "California Love",
+        "Changes",
+        "Do for Love",
+        "Dear Mama"
+      ],
+      "correctAnswer": "Dear Mama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19743",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac album was nominated for Best Rap Album at the 1996 Grammy Awards?",
+      "answers": [
+        "Me Against the World",
+        "All Eyez on Me",
+        "2Pacalypse Now",
+        "Better Dayz"
+      ],
+      "correctAnswer": "Me Against the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19744",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac album was nominated for Best Rap Album at the 1997 Grammy Awards?",
+      "answers": [
+        "Strictly 4 My N.I.G.G.A.Z.",
+        "All Eyez on Me",
+        "Me Against the World",
+        "Still I Rise"
+      ],
+      "correctAnswer": "All Eyez on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19745",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous single earned 2Pac a Best Rap Solo Performance Grammy nomination in 2000?",
+      "answers": [
+        "Ghetto Gospel",
+        "Do for Love",
+        "Changes",
+        "Until the End of Time"
+      ],
+      "correctAnswer": "Changes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19746",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which category received two 2Pac nominations at the 1997 Grammy Awards?",
+      "answers": [
+        "Best Rap Solo Performance",
+        "Best R&B Song",
+        "Best Music Video",
+        "Best Rap Performance by a Duo or Group"
+      ],
+      "correctAnswer": "Best Rap Performance by a Duo or Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19747",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "How many Grammy nominations are listed in 2Pac's Recording Academy artist profile?",
+      "answers": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/artists/2pac/7233/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19748",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which year was Tupac Shakur inducted into the Rock & Roll Hall of Fame?",
+      "answers": [
+        "2007",
+        "2017",
+        "2012",
+        "2023"
+      ],
+      "correctAnswer": "2017",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19749",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which year did Tupac Shakur receive his Hollywood Walk of Fame star?",
+      "answers": [
+        "2015",
+        "2017",
+        "2023",
+        "2020"
+      ],
+      "correctAnswer": "2023",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://walkoffame.com/tupac-shakur/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19750",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the title of the 2015 GRAMMY Museum exhibition about Tupac's writing?",
+      "answers": [
+        "Wake Me When I'm Free",
+        "The Rose That Grew from Concrete",
+        "Still I Rise",
+        "All Eyez on Me: The Writings of Tupac"
+      ],
+      "correctAnswer": "All Eyez on Me: The Writings of Tupac",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Legacy",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19751",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which US city hosted the 2022 Wake Me When I'm Free exhibition?",
+      "answers": [
+        "Los Angeles",
+        "Chicago",
+        "New York",
+        "Atlanta"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Legacy",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19752",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which television network released the 2023 documentary series Dear Mama?",
+      "answers": [
+        "HBO",
+        "FX",
+        "AMC",
+        "PBS"
+      ],
+      "correctAnswer": "FX",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Television",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19753",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who was Tupac's mother, the subject alongside him of the documentary Dear Mama?",
+      "answers": [
+        "Assata Shakur",
+        "Jada Pinkett Smith",
+        "Afeni Shakur",
+        "Leila Steinberg"
+      ],
+      "correctAnswer": "Afeni Shakur",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19754",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac album title: Me Against the ___.",
+      "answers": [
+        "Odds",
+        "System",
+        "Clock",
+        "World"
+      ],
+      "correctAnswer": "World",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19755",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac album title: All Eyez on ___.",
+      "answers": [
+        "Me",
+        "You",
+        "Us",
+        "Them"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19756",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac album title: Better ___.",
+      "answers": [
+        "Timez",
+        "Dayz",
+        "Dreamz",
+        "Wayz"
+      ],
+      "correctAnswer": "Dayz",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19757",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac album title: Loyal to the ___.",
+      "answers": [
+        "Crew",
+        "World",
+        "Game",
+        "End"
+      ],
+      "correctAnswer": "Game",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19758",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac album title: Until the End of ___.",
+      "answers": [
+        "Life",
+        "Love",
+        "Days",
+        "Time"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19759",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the title of the 2Pac and Outlawz album: Still I ___.",
+      "answers": [
+        "Rise",
+        "Stand",
+        "Dream",
+        "Fight"
+      ],
+      "correctAnswer": "Rise",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19760",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the title of the 2Pac poetry recording: The Rose That Grew from ___.",
+      "answers": [
+        "Stone",
+        "Concrete",
+        "Dust",
+        "Sand"
+      ],
+      "correctAnswer": "Concrete",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19761",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac single title: Letter 2 My ___.",
+      "answers": [
+        "Brother",
+        "Mother",
+        "Unborn",
+        "Friend"
+      ],
+      "correctAnswer": "Unborn",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19762",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac single title: Ghetto ___.",
+      "answers": [
+        "Life",
+        "Dream",
+        "Story",
+        "Gospel"
+      ],
+      "correctAnswer": "Gospel",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19763",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac single title: I Ain't Mad at ___.",
+      "answers": [
+        "Cha",
+        "Me",
+        "Them",
+        "Us"
+      ],
+      "correctAnswer": "Cha",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19764",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which actor played Tupac in the 2017 film All Eyez on Me?",
+      "answers": [
+        "Anthony Mackie",
+        "Demetrius Shipp Jr.",
+        "O'Shea Jackson Jr.",
+        "Jamal Woolard"
+      ],
+      "correctAnswer": "Demetrius Shipp Jr.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19765",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2003 film inspired the 2Pac soundtrack album Resurrection?",
+      "answers": [
+        "All Eyez on Me",
+        "Juice",
+        "Tupac: Resurrection",
+        "Poetic Justice"
+      ],
+      "correctAnswer": "Tupac: Resurrection",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://www.2pac.com/discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19766",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which two 2Pac releases are cited as diamond-certified on his official biography?",
+      "answers": [
+        "Me Against the World and Better Dayz",
+        "2Pacalypse Now and Pac's Life",
+        "Still I Rise and Loyal to the Game",
+        "All Eyez on Me and Greatest Hits"
+      ],
+      "correctAnswer": "All Eyez on Me and Greatest Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Certifications",
+        "Source: https://www.2pac.com/bio/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "validation": {
+    "internalWordingAndAnswerFormat": "passed",
+    "existingIndex": "Ten original artist-index entries reviewed; initial questions test different facts. Original California Love attribution duplicated in packs 85/158 flagged for review; no existing records edited.",
+    "wholeBank": "pending",
+    "proposedIdRange": "Provisional; begins immediately after staged 2 Unlimited range; not yet checked across latest master and other staging packs."
+  },
+  "lyrics": {
+    "status": "No eligible lyrics established; no lyric questions included."
+  },
+  "pictures": {
+    "status": "Licensed portrait unresolved",
+    "reference": "https://github.com/Blueblondie68/PuzzlePilot/blob/queen-picture-audit/picture-audit/2pac/source-status.md"
+  },
+  "proposedIds": {
+    "first": "music_19719",
+    "last": "music_19766",
+    "status": "Provisional"
+  }
+}
