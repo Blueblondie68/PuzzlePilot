@@ -9392,5 +9392,51 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2014"
         ]
+    },
+    {
+        "id": "film_10898",
+        "question": "Which other Michael Giacchino score beat Star Trek to the soundtrack Grammy at the 2010 ceremony?",
+        "answers": [
+            "Ratatouille",
+            "Up",
+            "The Incredibles",
+            "Mission: Impossible III"
+        ],
+        "correctAnswer": "Up",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Star Trek (2009)",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek (2009)",
+            "2009",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-album-for-motion-picture-television-or-other-visual-media/2010/"
+        ]
+    },
+    {
+        "id": "film_10899",
+        "question": "Which spacecraft from Star Trek Beyond earned a model nomination at the 2017 Visual Effects Society Awards?",
+        "answers": [
+            "USS Franklin",
+            "USS Enterprise",
+            "USS Kelvin",
+            "USS Excelsior"
+        ],
+        "correctAnswer": "USS Enterprise",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Star Trek Beyond",
+        "category": "Film",
+        "tags": [
+            "Star Trek franchise",
+            "Film: Star Trek Beyond",
+            "2016",
+            "Science Fiction",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2017/01/vesawardsnominees2017.pdf"
+        ]
     }
 ];
