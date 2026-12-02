@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 160 written questions, 17 missing titles. Newer master and other music staging reference/ID scans completed. Final factual completeness, exhaustive semantic comparison and licensed pictures outstanding. Not connected.",
+  "status": "STAGING — 164 written questions, 17 missing titles. Targeted source verification and new honours added; new questions require cross-bank comparisons; comprehensive catalogue and semantic review and licensed picture remain outstanding. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -29,7 +29,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur_discography"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -51,7 +51,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/Tupac_Shakur_discography"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -1085,7 +1085,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/2Pacalypse_Now"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -1115,7 +1115,7 @@
       "id": "music_19769",
       "category": "Music",
       "topic": "2Pac",
-      "question": "Which producer is credited on the opening track of 2Pacalypse Now?",
+      "question": "According to 2Pac's official vinyl reissue track listing, who produced Young Black Male?",
       "answers": [
         "Johnny J",
         "Dr. Dre",
@@ -1129,7 +1129,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/2Pacalypse_Now"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -1151,7 +1151,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Labels",
-        "Source: https://en.wikipedia.org/wiki/2Pacalypse_Now"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -1173,7 +1173,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/2Pacalypse_Now"
+        "Source: https://www.2pac.com/story/2pacalypse-now-available-on-vinyl/"
       ],
       "dailyEligible": true
     },
@@ -2680,18 +2680,18 @@
       "question": "Which guest performer appears on the opening track of Still I Rise, Letter to the President?",
       "answers": [
         "Nate Dogg",
-        "Big Skye",
+        "Big Syke",
         "George Clinton",
         "Danny Boy"
       ],
-      "correctAnswer": "Big Skye",
+      "correctAnswer": "Big Syke",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "2Pac",
         "Artist: 2Pac",
         "Collaborations",
-        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+        "Source: https://www.amoeba.com/still-i-rise-cd-2pac/albums/89876/"
       ],
       "dailyEligible": true
     },
@@ -3530,6 +3530,94 @@
         "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19879",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac album was inducted into the Grammy Hall of Fame in 2026?",
+      "answers": [
+        "All Eyez on Me",
+        "Me Against the World",
+        "2Pacalypse Now",
+        "Strictly 4 My N.I.G.G.A.Z."
+      ],
+      "correctAnswer": "All Eyez on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/awards/hall-of-fame-award/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19880",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which Grammy category was the documentary series Dear Mama nominated at the 2024 awards?",
+      "answers": [
+        "Best Music Video",
+        "Best Music Film",
+        "Best Rap Album",
+        "Best Rap Song"
+      ],
+      "correctAnswer": "Best Music Film",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-music-film/2024/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19881",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Francis Ford Coppola film inspired the title of 2Pac's debut album 2Pacalypse Now?",
+      "answers": [
+        "The Conversation",
+        "The Outsiders",
+        "Apocalypse Now",
+        "Rumble Fish"
+      ],
+      "correctAnswer": "Apocalypse Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film links",
+        "Source: https://en.wikipedia.org/wiki/2Pacalypse_Now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19882",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which artist produced the Thug Life track Pour Out a Little Liquor?",
+      "answers": [
+        "Warren G",
+        "DJ Pooh",
+        "Tony Pizarro",
+        "Johnny J"
+      ],
+      "correctAnswer": "Johnny J",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3618,6 +3706,15 @@
       "highestMusicIdInOtherStagingFiles": 19718,
       "method": "Case-insensitive text scan of full fetched file contents for 2Pac, 2 Pac, Tupac, Makaveli, Digital Underground, Thug Life, Afeni Shakur, All Eyez on Me, 2Pacalypse, Thugz Mansion, Ghetto Gospel, California Love, Dear Mama, Roland Bishop and Lesane Parish Crooks; numerical music ID maximum scan.",
       "limitations": "Candidate retrieval only; not an exhaustive semantic comparison, not a live database check, and no separate review of film-franchise-audits changes."
+    },
+    "targetedReleaseReview": {
+      "added": 4,
+      "checked": "Official 2Pac debut album vinyl reissue confirms studio, year, label, opening track and production listing; MusicBrainz Thug Life original release confirms Spice 1, Curtis Mayfield, Warren G and production credit; Qobuz and Amoeba corroborate Still I Rise credits. Recording Academy confirms 2026 Hall of Fame induction and 2024 documentary nomination (credited to filmmakers, not counted among the artist's six nominations).",
+      "revisedIds": [
+        "music_19769",
+        "music_19840"
+      ],
+      "limitations": "New IDs internally unique; new questions still require comparison with saved archive, other packs and live bank where accessible. Full catalogue and semantic certification not performed."
     }
   },
   "lyrics": {
@@ -3629,7 +3726,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19878",
+    "last": "music_19882",
     "status": "No conflicts found in 92 newer master files and 37 other staging files; provisional until complete integration validation."
   }
 }
