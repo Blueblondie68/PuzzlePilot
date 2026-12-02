@@ -6534,5 +6534,28 @@ module.exports = [
             "Production",
             "Source: https://www.crew-united.com/en/A-Good-Day-to-Die-Hard__158349.html"
         ]
+    },
+    {
+        "id": "film_10858",
+        "question": "Who shared the Oscar nomination for editing the original Die Hard?",
+        "answers": [
+            "Stuart Baird and Dallas Puett",
+            "Frank J. Urioste and John F. Link",
+            "John Wright and Peter Honess",
+            "Mark Goldblatt and Richard Francis-Bruce"
+        ],
+        "correctAnswer": "Frank J. Urioste and John F. Link",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard",
+            "1988",
+            "Action",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1989/L"
+        ]
     }
 ];
