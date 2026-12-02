@@ -8982,5 +8982,29 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
         ]
+    },
+    {
+        "id": "film_10857",
+        "question": "Which Golden Globe category nominated Mission: Impossible – The Final Reckoning in 2026?",
+        "answers": [
+            "Best Motion Picture – Drama",
+            "Best Director – Motion Picture",
+            "Cinematic and Box Office Achievement",
+            "Best Original Score – Motion Picture"
+        ],
+        "correctAnswer": "Cinematic and Box Office Achievement",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/mission-impossible-the-final-reckoning/"
+        ]
     }
 ];
