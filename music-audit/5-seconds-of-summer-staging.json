@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — second catalogue, awards, solo and 2026 release pass; further coverage and full-bank checks pending. Not connected.",
+  "status": "STAGING — third catalogue, chart, production and awards pass including 2026 ARIA nomination; full-bank checks and remaining catalogue review pending. Not connected.",
   "originalPacks": [
     123,
     148
@@ -1349,6 +1349,512 @@
         "Source: https://www.allmusic.com/artist/5-seconds-of-summer-mn0003185359/biography"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20044",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "How many UK number-one studio albums had 5 Seconds of Summer achieved by November 2025?",
+      "answers": [
+        "Four",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": "Four",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/5-seconds-of-summer-everyones-a-star-number-1-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20045",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Singles Chart peak of Good Girls by 5 Seconds of Summer?",
+      "answers": [
+        "9",
+        "19",
+        "14",
+        "29"
+      ],
+      "correctAnswer": "19",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20046",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Singles Chart peak of She's Kinda Hot by 5 Seconds of Summer?",
+      "answers": [
+        "4",
+        "24",
+        "14",
+        "34"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20047",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "In which category were 5 Seconds of Summer nominated for their album Everyone's a Star! at the 2026 ARIA Awards?",
+      "answers": [
+        "Best Solo Artist",
+        "Best Dance Release",
+        "Best Hard Rock/Heavy Metal Album",
+        "Best Group"
+      ],
+      "correctAnswer": "Best Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/tame-impala-tops-the-40th-aria-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20048",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which band beat 5 Seconds of Summer to Best Group at the 2026 ARIA Awards?",
+      "answers": [
+        "DMA'S",
+        "Gang of Youths",
+        "Teen Jesus and the Jean Teasers",
+        "Vika & Linda"
+      ],
+      "correctAnswer": "DMA'S",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/tame-impala-tops-the-40th-aria-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20049",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which category did 5 Seconds of Summer win at the 2014 American Music Awards?",
+      "answers": [
+        "Artist of the Year",
+        "New Artist of the Year",
+        "Favourite Pop/Rock Album",
+        "Single of the Year"
+      ],
+      "correctAnswer": "New Artist of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20050",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer song was nominated for Best New Artist at the 2014 MTV Video Music Awards?",
+      "answers": [
+        "Don't Stop",
+        "Good Girls",
+        "She Looks So Perfect",
+        "Amnesia"
+      ],
+      "correctAnswer": "She Looks So Perfect",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_New_Artist"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20051",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which Swedish production and songwriting duo worked with 5 Seconds of Summer on much of Youngblood?",
+      "answers": [
+        "Bloodshy & Avant",
+        "Stargate",
+        "Stock and Aitken",
+        "Carl and Rami"
+      ],
+      "correctAnswer": "Carl and Rami",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Production",
+        "Source: https://5sos.com/products/youngblood-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20052",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who produced the 5 Seconds of Summer album Calm, according to the band's official album notes?",
+      "answers": [
+        "Andrew Watt",
+        "Max Martin",
+        "Jack Antonoff",
+        "Greg Kurstin"
+      ],
+      "correctAnswer": "Andrew Watt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Production",
+        "Source: https://5sos.com/products/calm-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20053",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which record label made its album debut with 5 Seconds of Summer on Calm?",
+      "answers": [
+        "Republic Records",
+        "Interscope Records",
+        "BMG",
+        "Capitol Records"
+      ],
+      "correctAnswer": "Interscope Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Releases",
+        "Source: https://5sos.com/products/calm-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20054",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which singer duets with Luke Hemmings on Older from 5SOS5?",
+      "answers": [
+        "Julia Michaels",
+        "Halsey",
+        "Sierra Deaton",
+        "Bebe Rexha"
+      ],
+      "correctAnswer": "Sierra Deaton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/5sos5/1620992558"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20055",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "On which 5 Seconds of Summer album does Best Friends appear?",
+      "answers": [
+        "Calm",
+        "Youngblood",
+        "Sounds Good Feels Good",
+        "5SOS5"
+      ],
+      "correctAnswer": "5SOS5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://music.apple.com/us/album/5sos5/1620992558"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20056",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album includes both No Shame and Old Me?",
+      "answers": [
+        "Calm",
+        "Youngblood",
+        "5SOS5",
+        "Sounds Good Feels Good"
+      ],
+      "correctAnswer": "Calm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://5sos.com/products/calm-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20057",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album contains the songs Valentine and Talk Fast?",
+      "answers": [
+        "5SOS5",
+        "Youngblood",
+        "Calm",
+        "Everyone's a Star!"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://5sos.com/products/youngblood-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20058",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which band provided the Madden brothers who collaborated on 5 Seconds of Summer's debut album?",
+      "answers": [
+        "Green Day",
+        "Fall Out Boy",
+        "Good Charlotte",
+        "Sum 41"
+      ],
+      "correctAnswer": "Good Charlotte",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20059",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: English Love ___.",
+      "answers": [
+        "Story",
+        "Song",
+        "Letter",
+        "Affair"
+      ],
+      "correctAnswer": "Affair",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20060",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: If Walls Could ___.",
+      "answers": [
+        "Talk",
+        "Speak",
+        "Move",
+        "Fall"
+      ],
+      "correctAnswer": "Talk",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://music.apple.com/us/album/youngblood/1369109843"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20061",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Woke Up in ___.",
+      "answers": [
+        "London",
+        "Japan",
+        "Paris",
+        "Sydney"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://5sos.com/products/youngblood-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20062",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer EP included Out of My Limit?",
+      "answers": [
+        "Unplugged",
+        "She's Kinda Hot",
+        "Somewhere New",
+        "CLUBSOS VOL. 1"
+      ],
+      "correctAnswer": "Somewhere New",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20063",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the title of the acoustic EP released by 5 Seconds of Summer in June 2012?",
+      "answers": [
+        "Somewhere New",
+        "Amnesia",
+        "She's Kinda Hot",
+        "Unplugged"
+      ],
+      "correctAnswer": "Unplugged",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20064",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which Japanese rock band collaborated with 5 Seconds of Summer on Take What You Want?",
+      "answers": [
+        "One OK Rock",
+        "Babymetal",
+        "X Japan",
+        "Radwimps"
+      ],
+      "correctAnswer": "One OK Rock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20065",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album was their third consecutive number-one album on the US Billboard 200?",
+      "answers": [
+        "Calm",
+        "Youngblood",
+        "5SOS5",
+        "Everyone's a Star!"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Charts",
+        "Source: https://5sos.com/products/calm-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20066",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which song was the second single released from the self-titled 5 Seconds of Summer debut album?",
+      "answers": [
+        "Good Girls",
+        "Amnesia",
+        "Don't Stop",
+        "She Looks So Perfect"
+      ],
+      "correctAnswer": "Don't Stop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1376,7 +1882,17 @@
       "https://open.spotify.com/album/2ejUtBlylCqiRtKVNqbxeS",
       "https://billboardphilippines.com/music/news/5sos-clubsos-vol-1-new-ep/",
       "https://climatepledgearena.com/5-seconds-of-summer-announce-everyones-a-star-world-tour-kicking-off-in-march/",
-      "https://www.aria.com.au/awards/news/5-seconds-of-summer-return-to-australia-to-perform-at-the-aria-awards-2018-with-apple-music"
+      "https://www.aria.com.au/awards/news/5-seconds-of-summer-return-to-australia-to-perform-at-the-aria-awards-2018-with-apple-music",
+      "https://www.officialcharts.com/chart-news/5-seconds-of-summer-everyones-a-star-number-1-album/",
+      "https://www.officialcharts.com/artist/27225/5-seconds-of-summer/",
+      "https://www.aria.com.au/awards/news/tame-impala-tops-the-40th-aria-awards",
+      "https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_New_Artist",
+      "https://5sos.com/products/youngblood-cd",
+      "https://5sos.com/products/calm-vinyl",
+      "https://music.apple.com/us/album/5sos5/1620992558",
+      "https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/",
+      "https://music.apple.com/us/album/youngblood/1369109843",
+      "https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
     ],
     "wholeBank": "pending"
   },
@@ -1389,7 +1905,7 @@
   },
   "proposedIds": {
     "first": "music_19983",
-    "last": "music_20043",
+    "last": "music_20066",
     "status": "Provisional pending full cross-bank checks."
   },
   "pictureQuestions": [
