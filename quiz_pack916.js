@@ -4325,5 +4325,28 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Halloween_Ends"
         ]
+    },
+    {
+        "id": "film_10933",
+        "question": "Which musicians released their own version of John Carpenter’s Halloween theme in 2017?",
+        "answers": [
+            "Daft Punk",
+            "Trent Reznor and Atticus Ross",
+            "John Carpenter and Alan Howarth",
+            "Hans Zimmer and Benjamin Wallfisch"
+        ],
+        "correctAnswer": "Trent Reznor and Atticus Ross",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Halloween (1978)",
+        "category": "Film",
+        "tags": [
+            "Halloween franchise",
+            "Film: Halloween (1978)",
+            "1978",
+            "Slasher horror",
+            "Music",
+            "Source: https://www.grammy.com/news/listen-trent-reznor-atticus-ross-haunting-halloween-theme/"
+        ]
     }
 ];
