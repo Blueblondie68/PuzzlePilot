@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — archive duplicate checks passed, two reciprocal facts resolved; current master, revised staging wording, held pictures and targeted factual checks pending. Not connected.",
+  "status": "STAGING — newer master and held picture checks passed; revised staging comparisons and remaining factual/semantic review pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -3869,10 +3869,12 @@
       "https://staging.a-ha.com/music/mtv-unplugged-summer-solstice-2017",
       "https://staging.a-ha.com/story"
     ],
-    "wholeBank": "Archive passed, original index and other staging checked before two wording changes; newer master and held picture checks and remaining factual verification pending.",
+    "wholeBank": "Original index, archive and staging checks previously recorded; newer master and held picture checks now passed. Recheck two revised questions against original index and other staging, plus targeted factual and remaining semantic review before integration.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked.",
     "staging": "40 other staging JSON files checked (5,242 records): no exact normalized wording or explicit ID matches before revisions; reciprocal Alison Moyet fact in music_16806 resolved by repurposing music_20172. Revised questions need staging recheck.",
-    "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match."
+    "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
+    "newerMaster": "All 75 present master packs numbered 805–920 compared for normalized question wording and exact explicit IDs, including both revised questions; no matches. Master tree 314a136cde1884f736e122e9821b34f4fadfb89c, 2 December 2026. No relevant question-text mentions detected by artist/member/title regex.",
+    "heldPictures": "All 31 picture-question JavaScript files on queen-picture-audit checked for normalized wording and explicit IDs. Sole match was intended source copy of musicpic_00041. JPEG pp_cd46b49a46c8.jpg present (133035 bytes); attribution Whistling in the Dark, CC BY-SA 2.0, recorded. Import once only."
   },
   "lyrics": {
     "status": "No eligible lyrics established yet."
