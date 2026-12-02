@@ -3037,5 +3037,28 @@ module.exports = [
             "Awards",
             "Source: https://newikis.com/en/Furiosa%3A_A_Mad_Max_Saga"
         ]
+    },
+    {
+        "id": "film_10925",
+        "question": "Which innovation earned Furiosa: A Mad Max Saga a 2025 Visual Effects Society Emerging Technology nomination?",
+        "answers": [
+            "A real-time dust simulator",
+            "An artist-driven machine-learning character",
+            "A remote motion-control camera rig",
+            "A digital vehicle design tool"
+        ],
+        "correctAnswer": "An artist-driven machine-learning character",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Furiosa: A Mad Max Saga",
+        "category": "Film",
+        "tags": [
+            "Mad Max franchise",
+            "Film: Furiosa: A Mad Max Saga",
+            "2024",
+            "Post-apocalyptic action",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2025/01/23rd-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
+        ]
     }
 ];
