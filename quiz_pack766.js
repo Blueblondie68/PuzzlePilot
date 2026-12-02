@@ -6190,5 +6190,53 @@ module.exports = [
             "Production",
             "Source: https://www.rottentomatoes.com/m/pirates_of_the_caribbean_dead_men_tell_no_tales/cast-and-crew"
         ]
+    },
+    {
+        "id": "film_10878",
+        "question": "Which film won the 2007 score soundtrack Grammy ahead of Pirates of the Caribbean: Dead Man’s Chest?",
+        "answers": [
+            "Brokeback Mountain",
+            "The Da Vinci Code",
+            "Memoirs of a Geisha",
+            "Munich"
+        ],
+        "correctAnswer": "Memoirs of a Geisha",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: Dead Man's Chest",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: Dead Man's Chest",
+            "2006",
+            "Adventure",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-album-for-motion-picture-television-or-other-visual-media/2007/"
+        ]
+    },
+    {
+        "id": "film_10879",
+        "question": "Which acting award did Johnny Depp win at the 2004 Screen Actors Guild Awards for playing Jack Sparrow?",
+        "answers": [
+            "Outstanding Performance by a Male Actor in a Supporting Role",
+            "Outstanding Performance by a Cast",
+            "Outstanding Performance by a Stunt Ensemble",
+            "Outstanding Performance by a Male Actor in a Leading Role"
+        ],
+        "correctAnswer": "Outstanding Performance by a Male Actor in a Leading Role",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: The Curse of the Black Pearl",
+            "2003",
+            "Adventure",
+            "Fantasy",
+            "Awards",
+            "Source: https://www.actorawards.org/node/1715"
+        ]
     }
 ];
