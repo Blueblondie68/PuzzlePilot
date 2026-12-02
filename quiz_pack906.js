@@ -2439,5 +2439,28 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Underworld:_Blood_Wars"
         ]
+    },
+    {
+        "id": "film_10928",
+        "question": "Which Budapest studio was used to film Underworld?",
+        "answers": [
+            "Origo Studios",
+            "Korda Studios",
+            "Stern Film Studio",
+            "Mafilm"
+        ],
+        "correctAnswer": "Mafilm",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Underworld",
+        "category": "Film",
+        "tags": [
+            "Underworld franchise",
+            "Film: Underworld",
+            "2003",
+            "Supernatural action",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0320691/locations/"
+        ]
     }
 ];
