@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — legacy replacement targeted review passed; 12 additional catalogue questions prepared, external checks pending for those only. Broader catalogue completeness not certified. Not connected.",
+  "status": "STAGING — 227 written plus 1 picture; 36 latest catalogue additions await external checks. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -4460,7 +4460,7 @@
       "id": "music_20298",
       "category": "Music",
       "topic": "a-ha",
-      "question": "What was the title of a-ha's 2001 concert video recorded at Vallhall?",
+      "question": "What was the title of a-ha's concert video filmed at Oslo's Vallhall arena in March 2001?",
       "answers": [
         "Live in South America",
         "Homecoming: Live at Vallhall",
@@ -4474,7 +4474,7 @@
         "a-ha",
         "Artist: a-ha",
         "Catalogue",
-        "Source: https://www.staging.a-ha.com/music"
+        "Source: https://staging.a-ha.com/music/homecoming-live-at-vallhall"
       ],
       "dailyEligible": true
     },
@@ -4521,6 +4521,534 @@
         "Source: https://www.staging.a-ha.com/music"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20301",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which track appeared as the B-side of a-ha's 1986 Cry Wolf single?",
+      "answers": [
+        "Maybe Maybe",
+        "The Swing of Things",
+        "October",
+        "Scoundrel Days"
+      ],
+      "correctAnswer": "Maybe Maybe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://a-hadiscography.com/a-ha/cw.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20302",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song appeared as an original demo on the reverse of the 1986 UK Hunting High and Low single?",
+      "answers": [
+        "Love Is Reason",
+        "The Blue Sky",
+        "Here I Stand and Face the Rain",
+        "Living a Boy's Adventure Tale"
+      ],
+      "correctAnswer": "The Blue Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://a-hadiscography.com/a-ha/hhal.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20303",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song's live performance was used as the B-side of Manhattan Skyline in 1987?",
+      "answers": [
+        "October",
+        "Cry Wolf",
+        "We're Looking for the Whales",
+        "The Swing of Things"
+      ],
+      "correctAnswer": "We're Looking for the Whales",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://a-hadiscography.com/a-ha/ms.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20304",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which previously unreleased track appeared on the limited German CD single of Analogue (All I Want)?",
+      "answers": [
+        "Dragonfly",
+        "The Bandstand",
+        "White Canvas",
+        "Case Closed on Silver Shore"
+      ],
+      "correctAnswer": "Case Closed on Silver Shore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://a-hadiscography.com/a-ha/analogue.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20305",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which trio of bonus tracks appears on a-ha's 2026 deluxe edition of Analogue?",
+      "answers": [
+        "Slanted Floor, Windfalls and With You - With Me",
+        "Dragonfly, Solace and White Canvas",
+        "The Bandstand, Shadowside and Real Meaning",
+        "Little Black Heart, The Company Man and Velvet"
+      ],
+      "correctAnswer": "Slanted Floor, Windfalls and With You - With Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://www.roughtrade.com/product/a-ha/analogue-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20306",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo song was issued as a Norwegian CD single in March 1996?",
+      "answers": [
+        "Spanish Steps",
+        "Los Angeles",
+        "Movies",
+        "Lightning"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20307",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Earth Affair collaboration featuring Morten Harket appeared on a German CD single in 2004?",
+      "answers": [
+        "A Jester in Our Town",
+        "Jungle of Beliefs",
+        "Gildas Prayer",
+        "The Secret"
+      ],
+      "correctAnswer": "Gildas Prayer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20308",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket single appeared in Norway in November 2007?",
+      "answers": [
+        "Darkspace",
+        "Scared of Heights",
+        "Lightning",
+        "Movies"
+      ],
+      "correctAnswer": "Movies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20309",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete Morten Harket's 2008 single title: Darkspace (You're With ___).",
+      "answers": [
+        "Me",
+        "Her",
+        "Him",
+        "Us"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20310",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket song became a Norwegian digital single in June 2008?",
+      "answers": [
+        "Movies",
+        "We'll Never Speak Again",
+        "Lightning",
+        "I'm the One"
+      ],
+      "correctAnswer": "We'll Never Speak Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20311",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket song was released digitally in Norway in March 2012?",
+      "answers": [
+        "Spanish Steps",
+        "Brother",
+        "Lightning",
+        "There Is a Place"
+      ],
+      "correctAnswer": "Lightning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20312",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo single appeared on CD in Germany in March 2012?",
+      "answers": [
+        "Brother",
+        "Movies",
+        "Darkspace",
+        "Scared of Heights"
+      ],
+      "correctAnswer": "Scared of Heights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20313",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket track was a UK promotional single in October 2012?",
+      "answers": [
+        "Burn Money Burn",
+        "Spanish Steps",
+        "Lightning",
+        "Brother"
+      ],
+      "correctAnswer": "Burn Money Burn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20314",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo song was issued as a digital single in November 2013?",
+      "answers": [
+        "Los Angeles",
+        "There Is a Place",
+        "Movies",
+        "Lightning"
+      ],
+      "correctAnswer": "There Is a Place",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20315",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket song was promoted as a single in May 2014?",
+      "answers": [
+        "Movies",
+        "Spanish Steps",
+        "Do You Remember Me?",
+        "Lightning"
+      ],
+      "correctAnswer": "Do You Remember Me?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20316",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which Russian city did a-ha perform their last concert before their extended mid-1990s break?",
+      "answers": [
+        "Moscow",
+        "Kazan",
+        "Sochi",
+        "St Petersburg"
+      ],
+      "correctAnswer": "St Petersburg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20317",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which city hosted a-ha's appearance at Live 8 in 2005?",
+      "answers": [
+        "Berlin",
+        "London",
+        "Paris",
+        "Rome"
+      ],
+      "correctAnswer": "Berlin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20318",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Oslo park hosted a-ha's free concert for Hydro's centenary in August 2005?",
+      "answers": [
+        "Ekebergparken",
+        "Frognerparken",
+        "St Hanshaugen",
+        "Tøyenparken"
+      ],
+      "correctAnswer": "Frognerparken",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20319",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which English town was the video for Analogue (All I Want) filmed at Littlebrook Power Station?",
+      "answers": [
+        "Dover",
+        "Rochester",
+        "Dartford",
+        "Canterbury"
+      ],
+      "correctAnswer": "Dartford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20320",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which British concert hall hosted a-ha performing Hunting High and Low in full with an orchestra in October 2010?",
+      "answers": [
+        "Royal Festival Hall",
+        "Barbican Centre",
+        "Wigmore Hall",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "Royal Albert Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20321",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha track was released in a Steve Osborne version in December 2015?",
+      "answers": [
+        "Cast in Steel",
+        "The Wake",
+        "Forest Fire",
+        "Under the Makeup"
+      ],
+      "correctAnswer": "Cast in Steel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20322",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha live single was issued in March 2011 with Scoundrel Days as its second track?",
+      "answers": [
+        "Crying in the Rain",
+        "Summer Moved On",
+        "Stay on These Roads",
+        "Hunting High and Low"
+      ],
+      "correctAnswer": "Summer Moved On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20323",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian filmmaker's short film provided the footage for a-ha's Lifelines video?",
+      "answers": [
+        "Stian Andersen",
+        "Thomas Robsahm",
+        "Morten Skallerud",
+        "Erik Poppe"
+      ],
+      "correctAnswer": "Morten Skallerud",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20324",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which record company did a-ha announce a worldwide deal with in May 2004?",
+      "answers": [
+        "EMI",
+        "Island Records",
+        "Virgin Records",
+        "Universal Records"
+      ],
+      "correctAnswer": "Universal Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -4556,11 +5084,11 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20300",
-    "status": "New range music_20289–music_20300 provisional; external checks pending."
+    "last": "music_20324",
+    "status": "Provisional additions music_20289–music_20324 await external duplicate/ID checks; earlier checks retained."
   },
   "validation": {
-    "internalFormatAndIds": "192 records: unique IDs and normalised stems, four distinct choices and correct answer present after release-month correction.",
+    "internalFormatAndIds": "228 records passed internal unique IDs/stems and four distinct answers including correct answer.",
     "originalIndex": "14,100 original index records checked; all 171 passed before revisions, both revised questions music_20138 and music_20172 rechecked on 2 December 2026 with no normalized wording or ID conflicts. Original duplicate pair music_0047/music_0201 remains flagged; no master edits.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
@@ -4640,7 +5168,8 @@
       "https://a-ha-live.com/2024/11/",
       "https://www.officialcharts.com/artist/31907/morten-harket/",
       "https://norwegiancharts.com/showperson.asp?name=Morten+Harket",
-      "https://a-ha-live.com/morten-harket-singles/"
+      "https://a-ha-live.com/morten-harket-singles/",
+      null
     ],
     "wholeBank": "Recorded exact/normalised stem and explicit ID checks passed for original records and 21 additions across archive, newer master, staging and held pictures. Original master duplicate remains flagged; broader semantic/completeness not certified.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
@@ -4681,8 +5210,19 @@
         "music_20289",
         "music_20300"
       ],
-      "sourceCheck": "Cross-referenced remaining named releases with a-ha live singles listing and official music catalogue on 2 December 2026. All 12 internally validated. External duplicate and ID checks pending for these additions.",
+      "sourceCheck": "All 12 prior additions reviewed against a-ha live singles chronology and official music catalogue/timeline. Clarified Homecoming question to distinguish 2001 recording date from later DVD releases. Revised wording requires external comparison with the new batch.",
       "remaining": "B-side and deluxe rarity sweep, solo singles and tours, broader cross-topic semantic review."
+    },
+    "finalCatalogueBatch": {
+      "count": 24,
+      "range": [
+        "music_20301",
+        "music_20324"
+      ],
+      "sources": [
+        null
+      ],
+      "status": "Source-backed catalogue additions covering B-sides, 2026 Analogue deluxe bonus material, Harket solo singles, tours, videos and further band releases. Internal checks passed for all questions. External comparisons outstanding for additions from music_20289 onwards. Further solo and international chart completeness not certified."
     }
   },
   "lyrics": {
