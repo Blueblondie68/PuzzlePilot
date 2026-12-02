@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 148 written questions, 16 missing titles. Targeted factual and awards checks completed; further catalogue coverage, licensed picture and cross-bank duplicate checks pending. Not connected.",
+  "status": "STAGING — 160 written questions, 17 missing titles. Saved archive candidate comparison completed; newer repository and staging comparisons, comprehensive catalogue verification and licensed pictures remain pending. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -3266,6 +3266,270 @@
         "Source: https://www.televisionacademy.com/shows/dear-mama"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19867",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which singer from Y.N.V. features on Thug Life's Bury Me a G?",
+      "answers": [
+        "Natasha Walker",
+        "Danny Boy",
+        "Faith Evans",
+        "Lil' Mo"
+      ],
+      "correctAnswer": "Natasha Walker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19868",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which funk and soul group is sampled on Thug Life's Bury Me a G?",
+      "answers": [
+        "The Temptations",
+        "The Isley Brothers",
+        "The Four Tops",
+        "The Commodores"
+      ],
+      "correctAnswer": "The Isley Brothers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19869",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper supplies additional vocals on Thug Life's Pour Out a Little Liquor?",
+      "answers": [
+        "Nas",
+        "Ice Cube",
+        "Spice 1",
+        "Warren G"
+      ],
+      "correctAnswer": "Spice 1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19870",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Curtis Mayfield recording is sampled on Thug Life's Stay True?",
+      "answers": [
+        "Move On Up",
+        "Freddie's Dead",
+        "Superfly",
+        "Just Want to Be With You"
+      ],
+      "correctAnswer": "Just Want to Be With You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19871",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper co-produced Thug Life's How Long Will They Mourn Me? with Nate Dogg?",
+      "answers": [
+        "Warren G",
+        "Dr. Dre",
+        "Ice Cube",
+        "Snoop Dogg"
+      ],
+      "correctAnswer": "Warren G",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19872",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Danish production partnership produced 2Pac's Do for Love?",
+      "answers": [
+        "Stargate",
+        "Soulshock & Karlin",
+        "The Neptunes",
+        "Stock and Waterman"
+      ],
+      "correctAnswer": "Soulshock & Karlin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.chartsurfer.de/artist/2pac-feat-eric-williams/do-for-love-song_chuch.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19873",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which singer from Blackstreet is credited as a guest on Do for Love?",
+      "answers": [
+        "Teddy Riley",
+        "Chauncey Hannibal",
+        "Eric Williams",
+        "Dave Hollister"
+      ],
+      "correctAnswer": "Eric Williams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.chartsurfer.de/artist/2pac-feat-eric-williams/do-for-love-song_chuch.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19874",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Bobby Caldwell recording supplied the vocal sample on Do for Love?",
+      "answers": [
+        "My Flame",
+        "Open Your Eyes",
+        "Coming Down from Love",
+        "What You Won't Do for Love"
+      ],
+      "correctAnswer": "What You Won't Do for Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/9c275061-f765-467d-b6da-249832e9da99"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19875",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who produced 2Pac's Dear Mama?",
+      "answers": [
+        "Tony Pizarro",
+        "DJ Quik",
+        "Dr. Dre",
+        "Rick Rubin"
+      ],
+      "correctAnswer": "Tony Pizarro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://musicbrainz.org/release/77bc680f-f96d-4965-8bee-17f41cfd0dbb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19876",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of R U Still Down? (Remember Me)?",
+      "answers": [
+        "24",
+        "44",
+        "34",
+        "54"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/2-pac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19877",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of Better Dayz?",
+      "answers": [
+        "28",
+        "48",
+        "68",
+        "88"
+      ],
+      "correctAnswer": "68",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/2-pac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19878",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the title of the Thug Life track: Cradle to the ___.",
+      "answers": [
+        "End",
+        "Sky",
+        "World",
+        "Grave"
+      ],
+      "correctAnswer": "Grave",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3319,6 +3583,28 @@
         "music_19833"
       ],
       "findings": "Contemporary Billboard archive reports corroborate both Soul Train award results; contemporary Philstar report corroborates 2003 MTV nomination. Library of Congress confirms Dear Mama is in the 2009 registry class, announced 2010. Uncertain Paul Simon sample claim replaced with documented co-production credit. Biography, soundtrack and Emmy questions sourced to published biography, Death Row, release credits, FX and Television Academy. Full-bank semantic review not yet performed."
+    },
+    "savedArchiveComparison": {
+      "archive": "PuzzlePilot-master(1).zip",
+      "packFiles": 804,
+      "rows": 81965,
+      "errors": 0,
+      "aliasAndTitleMatches": 28,
+      "relevantMatches": 10,
+      "method": "Loaded all quiz_pack JS exports via isolated Node vm. Searched question, correct answer, topic and tags using artist aliases, selected associated acts, distinctive song titles and film titles; reviewed candidate matches.",
+      "result": "10 original 2Pac music questions in 85, 91, 158, 159 and 160; 18 unrelated television hits. New questions do not repeat the identified artist-attribution facts. Existing California Love overlap in packs 85 and 158 remains flagged; no original records changed.",
+      "limitations": "Keyword-based candidate retrieval; not exhaustive semantic proof. Newer master and other staging files remain to be checked."
+    },
+    "thugLifePass": {
+      "added": 12,
+      "sources": [
+        "https://www.officialcharts.com/artist/29168/2-pac/",
+        "https://musicbrainz.org/release/9a7fbc51-4683-3ad3-80c9-154e4e19fd05",
+        "https://musicbrainz.org/release/9c275061-f765-467d-b6da-249832e9da99",
+        "https://musicbrainz.org/release/77bc680f-f96d-4965-8bee-17f41cfd0dbb",
+        "https://www.chartsurfer.de/artist/2pac-feat-eric-williams/do-for-love-song_chuch.html"
+      ],
+      "scope": "Thug Life original release credits, Do for Love, Dear Mama and UK album peaks."
     }
   },
   "lyrics": {
@@ -3330,7 +3616,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19866",
+    "last": "music_19878",
     "status": "Provisional"
   }
 }
