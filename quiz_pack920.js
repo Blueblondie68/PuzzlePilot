@@ -3251,14 +3251,14 @@ module.exports = [
     },
     {
         "id": "film_10818",
-        "question": "Besides the Critics Award, what recognition did the original A Nightmare on Elm Street receive at Avoriaz in 1985?",
+        "question": "What recognition did Heather Langenkamp receive at Avoriaz in 1985 for A Nightmare on Elm Street?",
         "answers": [
             "Best Actress",
             "Best Make-up",
-            "Special Mention",
+            "Special Mention for Acting",
             "Best Music"
         ],
-        "correctAnswer": "Special Mention",
+        "correctAnswer": "Special Mention for Acting",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "A Nightmare on Elm Street (1984)",
@@ -3269,7 +3269,7 @@ module.exports = [
             "1984",
             "Supernatural horror",
             "Awards",
-            "Source: https://www.filmaffinity.com/us/movie-awards.php?movie-id=183669"
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street"
         ]
     },
     {
@@ -4052,6 +4052,29 @@ module.exports = [
             "Supernatural horror",
             "Awards",
             "Source: https://www.imdb.com/title/tt1179056/awards/"
+        ]
+    },
+    {
+        "id": "film_10853",
+        "question": "Which actress received a Young Artist Award nomination in 1985 for the original A Nightmare on Elm Street?",
+        "answers": [
+            "Amanda Wyss",
+            "Heather Langenkamp",
+            "Ronee Blakley",
+            "Lin Shaye"
+        ],
+        "correctAnswer": "Heather Langenkamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.imdb.com/name/nm0000486/awards/"
         ]
     }
 ];
