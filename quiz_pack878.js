@@ -1657,5 +1657,28 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Equalizer_3"
         ]
+    },
+    {
+        "id": "film_10913",
+        "question": "Which awards organisation recognised the score for The Equalizer 2 at its 2019 London ceremony?",
+        "answers": [
+            "ASCAP",
+            "BAFTA",
+            "The Recording Academy",
+            "BMI"
+        ],
+        "correctAnswer": "BMI",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Equalizer 2",
+        "category": "Film",
+        "tags": [
+            "The Equalizer franchise",
+            "Film: The Equalizer 2",
+            "2018",
+            "Action",
+            "Awards",
+            "Source: https://www.bmi.com/news/2019-bmi-london-awards"
+        ]
     }
 ];
