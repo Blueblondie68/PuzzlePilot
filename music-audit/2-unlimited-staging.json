@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 121 new questions; further line-up, multimedia, international and release-variant coverage added. Remaining individual source checks, full-bank duplicate checks and ID allocation pending.",
+  "status": "STAGING — 125 written questions; main UK singles chart correction and additional award, career and US chart facts. Individual source checks and whole-bank duplicate verification remain incomplete.",
   "originalPacks": [
     23,
     25,
@@ -1825,7 +1825,7 @@
         "9",
         "4"
       ],
-      "correctAnswer": "9",
+      "correctAnswer": "6",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2549,12 +2549,101 @@
         "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "How many consecutive World Music Awards did 2 Unlimited win between 1993 and 1995?",
+      "answers": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/2_Unlimited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "In which city did 2 Unlimited receive their third World Music Award in 1995?",
+      "answers": [
+        "Amsterdam",
+        "London",
+        "Monaco",
+        "Berlin"
+      ],
+      "correctAnswer": "Monaco",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Awards",
+        "Source: https://partyflock.nl/artist/51242/archive"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "What was the name of Anita Doth's all-female group before she joined 2 Unlimited?",
+      "answers": [
+        "The Weather Girls",
+        "The Belle Stars",
+        "Sister Sledge",
+        "Trouble Sisters"
+      ],
+      "correctAnswer": "Trouble Sisters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "Career",
+        "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/2-unlimited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "category": "Music",
+      "topic": "2 Unlimited",
+      "question": "Which 2 Unlimited single reached number 49 on the US Billboard Hot 100?",
+      "answers": [
+        "Twilight Zone",
+        "No Limit",
+        "Faces",
+        "Tribal Dance"
+      ],
+      "correctAnswer": "Twilight Zone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2 Unlimited",
+        "Artist: 2 Unlimited",
+        "International Charts",
+        "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
     "internalWordingAndAnswerFormat": "passed",
     "existingIndex": "14 artist-identification questions reviewed; new tested facts distinct",
-    "wholeBank": "pending"
+    "wholeBank": "pending",
+    "chartPass": {
+      "source": "https://www.officialcharts.com/artist/27208/2-unlimited/",
+      "correction": "Let the Beat Control Your Body: official singles peak 6, physical singles peak 9; corrected answer to 6.",
+      "nearMissRuns": "Official Charts track histories confirm Get Ready for This two non-consecutive weeks at number 2, Twilight Zone one week."
+    }
   },
   "lyrics": {
     "status": "No public-domain or expressly licensed lyrics identified yet; no lyric questions added."
