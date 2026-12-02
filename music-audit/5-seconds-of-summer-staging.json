@@ -1,0 +1,882 @@
+{
+  "artist": "5 Seconds of Summer",
+  "proposedPack": 863,
+  "status": "STAGING — initial catalogue and chart pass; further coverage and duplicate checks pending. Not connected.",
+  "originalPacks": [
+    123,
+    148
+  ],
+  "originalIndexedCount": 7,
+  "questions": [
+    {
+      "id": "music_19983",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "In which Australian city was 5 Seconds of Summer formed?",
+      "answers": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane",
+        "Perth"
+      ],
+      "correctAnswer": "Sydney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19984",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "In which year did 5 Seconds of Summer form?",
+      "answers": [
+        "2008",
+        "2011",
+        "2013",
+        "2015"
+      ],
+      "correctAnswer": "2011",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19985",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who is the lead vocalist and rhythm guitarist of 5 Seconds of Summer?",
+      "answers": [
+        "Calum Hood",
+        "Ashton Irwin",
+        "Luke Hemmings",
+        "Michael Clifford"
+      ],
+      "correctAnswer": "Luke Hemmings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19986",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who plays lead guitar in 5 Seconds of Summer?",
+      "answers": [
+        "Luke Hemmings",
+        "Ashton Irwin",
+        "Calum Hood",
+        "Michael Clifford"
+      ],
+      "correctAnswer": "Michael Clifford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19987",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who plays bass in 5 Seconds of Summer?",
+      "answers": [
+        "Calum Hood",
+        "Michael Clifford",
+        "Luke Hemmings",
+        "Ashton Irwin"
+      ],
+      "correctAnswer": "Calum Hood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19988",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who is the drummer of 5 Seconds of Summer?",
+      "answers": [
+        "Calum Hood",
+        "Ashton Irwin",
+        "Luke Hemmings",
+        "Michael Clifford"
+      ],
+      "correctAnswer": "Ashton Irwin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19989",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which video-sharing platform helped 5 Seconds of Summer build their early following?",
+      "answers": [
+        "Vimeo",
+        "Dailymotion",
+        "YouTube",
+        "Twitch"
+      ],
+      "correctAnswer": "YouTube",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19990",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which group took 5 Seconds of Summer on their Take Me Home Tour?",
+      "answers": [
+        "The Wanted",
+        "Little Mix",
+        "The Vamps",
+        "One Direction"
+      ],
+      "correctAnswer": "One Direction",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19991",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "In which year was the self-titled debut studio album by 5 Seconds of Summer released?",
+      "answers": [
+        "2014",
+        "2011",
+        "2012",
+        "2016"
+      ],
+      "correctAnswer": "2014",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19992",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the title of the second studio album by 5 Seconds of Summer?",
+      "answers": [
+        "Youngblood",
+        "Sounds Good Feels Good",
+        "5SOS5",
+        "Calm"
+      ],
+      "correctAnswer": "Sounds Good Feels Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19993",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which studio album did 5 Seconds of Summer release in 2018?",
+      "answers": [
+        "Calm",
+        "5SOS5",
+        "Youngblood",
+        "Sounds Good Feels Good"
+      ],
+      "correctAnswer": "Youngblood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19994",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "In which year was Calm by 5 Seconds of Summer released?",
+      "answers": [
+        "2017",
+        "2019",
+        "2022",
+        "2020"
+      ],
+      "correctAnswer": "2020",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19995",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the title of the fifth studio album by 5 Seconds of Summer?",
+      "answers": [
+        "5SOS5",
+        "Calm",
+        "Everyone's a Star!",
+        "Youngblood"
+      ],
+      "correctAnswer": "5SOS5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19996",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which studio album did 5 Seconds of Summer release in November 2025?",
+      "answers": [
+        "Youngblood",
+        "Everyone's a Star!",
+        "5SOS5",
+        "Calm"
+      ],
+      "correctAnswer": "Everyone's a Star!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Albums",
+        "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19997",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which record label issued Everyone's a Star!, the band's first album for that label?",
+      "answers": [
+        "Capitol Records",
+        "Interscope Records",
+        "Republic Records",
+        "Atlantic Records"
+      ],
+      "correctAnswer": "Republic Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Releases",
+        "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19998",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which single led the Everyone's a Star! album campaign?",
+      "answers": [
+        "Boyband",
+        "Telephone Busy",
+        "Teeth",
+        "NOT OK"
+      ],
+      "correctAnswer": "NOT OK",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Singles",
+        "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19999",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who directed the music video for Telephone Busy?",
+      "answers": [
+        "Frank Borin",
+        "Thibaut Duverneix",
+        "Hannah Lux Davis",
+        "Colin Tilley"
+      ],
+      "correctAnswer": "Frank Borin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Music videos",
+        "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20000",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which guitarist features on Teeth by 5 Seconds of Summer?",
+      "answers": [
+        "Slash",
+        "Tom Morello",
+        "John Frusciante",
+        "Matt Bellamy"
+      ],
+      "correctAnswer": "Tom Morello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20001",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which Netflix drama's third-season soundtrack features Teeth by 5 Seconds of Summer?",
+      "answers": [
+        "Stranger Things",
+        "Sex Education",
+        "13 Reasons Why",
+        "Riverdale"
+      ],
+      "correctAnswer": "13 Reasons Why",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "TV",
+        "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20002",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Who directed the official music video for Teeth by 5 Seconds of Summer?",
+      "answers": [
+        "Frank Borin",
+        "Joseph Kahn",
+        "Dave Meyers",
+        "Thibaut Duverneix"
+      ],
+      "correctAnswer": "Thibaut Duverneix",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Music videos",
+        "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20003",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer single topped the UK Singles Chart in 2014?",
+      "answers": [
+        "She Looks So Perfect",
+        "Amnesia",
+        "Don't Stop",
+        "Good Girls"
+      ],
+      "correctAnswer": "She Looks So Perfect",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20004",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Singles Chart peak of Amnesia by 5 Seconds of Summer?",
+      "answers": [
+        "1",
+        "7",
+        "14",
+        "27"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20005",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Singles Chart peak of Youngblood by 5 Seconds of Summer?",
+      "answers": [
+        "1",
+        "8",
+        "4",
+        "14"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20006",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Singles Chart peak of Teeth by 5 Seconds of Summer?",
+      "answers": [
+        "16",
+        "26",
+        "66",
+        "46"
+      ],
+      "correctAnswer": "46",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20007",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 5 Seconds of Summer album was their first UK number one album?",
+      "answers": [
+        "Sounds Good Feels Good",
+        "5 Seconds of Summer",
+        "Youngblood",
+        "5SOS5"
+      ],
+      "correctAnswer": "Sounds Good Feels Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20008",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Albums Chart peak of their self-titled debut?",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20009",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the UK Albums Chart peak of the album Youngblood?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20010",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "What was the title of their live album which entered the UK Albums Chart in December 2014?",
+      "answers": [
+        "The Feeling of Falling Upwards",
+        "5SOS5",
+        "Calm",
+        "LIVESOS"
+      ],
+      "correctAnswer": "LIVESOS",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Live albums",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20011",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which electronic duo collaborated with 5 Seconds of Summer on Who Do You Love?",
+      "answers": [
+        "The Chainsmokers",
+        "Disclosure",
+        "Daft Punk",
+        "The Chemical Brothers"
+      ],
+      "correctAnswer": "The Chainsmokers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20012",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which 2024 single credits Galantis, David Guetta and 5 Seconds of Summer?",
+      "answers": [
+        "Higher",
+        "Lighter",
+        "Closer",
+        "Fire"
+      ],
+      "correctAnswer": "Lighter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20013",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which song won 5 Seconds of Summer their first ARIA Award in the Song of the Year category?",
+      "answers": [
+        "Amnesia",
+        "Don't Stop",
+        "She Looks So Perfect",
+        "Youngblood"
+      ],
+      "correctAnswer": "She Looks So Perfect",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Awards",
+        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20014",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer album title: Sounds Good Feels ___.",
+      "answers": [
+        "Great",
+        "Fine",
+        "Right",
+        "Good"
+      ],
+      "correctAnswer": "Good",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20015",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Jet Black ___.",
+      "answers": [
+        "Heart",
+        "Sky",
+        "Night",
+        "Eyes"
+      ],
+      "correctAnswer": "Heart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20016",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: She's Kinda ___.",
+      "answers": [
+        "Cool",
+        "Hot",
+        "Crazy",
+        "Sweet"
+      ],
+      "correctAnswer": "Hot",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20017",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Telephone ___.",
+      "answers": [
+        "Line",
+        "Call",
+        "Busy",
+        "Box"
+      ],
+      "correctAnswer": "Busy",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20018",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Girls Talk ___.",
+      "answers": [
+        "Back",
+        "Too",
+        "Music",
+        "Boys"
+      ],
+      "correctAnswer": "Boys",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20019",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Complete the 5 Seconds of Summer song title: Who Do You ___?",
+      "answers": [
+        "Love",
+        "Know",
+        "Want",
+        "Trust"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "5 Seconds of Summer",
+        "Artist: 5 Seconds of Summer",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "validation": {
+    "internalFormatAndIds": "passed",
+    "originalIndex": "Seven existing artist-identification records reviewed; no identical tested facts in initial additions.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/5_Seconds_of_Summer",
+      "https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/",
+      "https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography",
+      "https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/",
+      "https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/",
+      "https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+    ],
+    "wholeBank": "pending"
+  },
+  "lyrics": {
+    "status": "No eligible source established; research pending."
+  },
+  "pictures": {
+    "status": "Existing licensed photograph integrated in staging only.",
+    "id": "musicpic_00040"
+  },
+  "proposedIds": {
+    "first": "music_19983",
+    "last": "music_20019",
+    "status": "Provisional pending full cross-bank checks."
+  },
+  "pictureQuestions": [
+    {
+      "id": "musicpic_00040",
+      "category": "Music",
+      "topic": "5 Seconds of Summer",
+      "question": "Which band is pictured performing at the Forum in 2014?",
+      "answers": [
+        "5 Seconds of Summer",
+        "The Vamps",
+        "All Time Low",
+        "Why Don’t We"
+      ],
+      "correctAnswer": "5 Seconds of Summer",
+      "difficulty": "Medium",
+      "tags": [
+        "5 Seconds of Summer",
+        "Music",
+        "Picture Identification",
+        "Artist: 5 Seconds of Summer",
+        "Picture Round"
+      ],
+      "picture": {
+        "file": "pp_ffe33cf9ec44.jpg"
+      },
+      "dailyEligible": true
+    }
+  ],
+  "pictureAssets": {
+    "directory": "picture-audit/5-seconds-of-summer/quiz-images",
+    "attribution": "picture-audit/5-seconds-of-summer/attribution.md"
+  }
+}
