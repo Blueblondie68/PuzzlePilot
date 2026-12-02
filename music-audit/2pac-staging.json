@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 120 written questions, 14 missing titles. Full-bank duplicate checks, further catalogue and awards verification, licensed pictures pending. Not connected.",
+  "status": "STAGING — 134 written questions, 16 missing titles. Main UK chart peaks and six artist-profile Grammy nominations verified; further catalogue checks, lesser awards, licensed pictures and cross-bank duplicate checks pending. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -667,7 +667,7 @@
         "2Pac",
         "Artist: 2Pac",
         "Awards",
-        "Source: https://www.2pac.com/bio/"
+        "Source: https://rockhall.com/inductees/tupac-shakur/"
       ],
       "dailyEligible": true
     },
@@ -2650,6 +2650,314 @@
         "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19839",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which single from Still I Rise was subtitled Keep Ya Head Up II?",
+      "answers": [
+        "Baby Don't Cry",
+        "Letter to the President",
+        "Secretz of War",
+        "High Speed"
+      ],
+      "correctAnswer": "Baby Don't Cry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Singles",
+        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19840",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which guest performer appears on the opening track of Still I Rise, Letter to the President?",
+      "answers": [
+        "Nate Dogg",
+        "Big Skye",
+        "George Clinton",
+        "Danny Boy"
+      ],
+      "correctAnswer": "Big Skye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19841",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who produced the title track on the 1999 album Still I Rise?",
+      "answers": [
+        "Easy Mo Bee",
+        "Dr. Dre",
+        "Johnny J",
+        "DJ Quik"
+      ],
+      "correctAnswer": "Johnny J",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19842",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which producer worked on Killuminati from Still I Rise?",
+      "answers": [
+        "DJ Premier",
+        "Rick Rubin",
+        "Dr. Dre",
+        "Tony Pizarro"
+      ],
+      "correctAnswer": "Tony Pizarro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19843",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the track title from Still I Rise: Teardrops and Closed ___.",
+      "answers": [
+        "Caskets",
+        "Doors",
+        "Windows",
+        "Books"
+      ],
+      "correctAnswer": "Caskets",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19844",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which TLC member appears on the remix of Let 'Em Have It from Until the End of Time?",
+      "answers": [
+        "T-Boz",
+        "Left Eye",
+        "Chilli",
+        "Pebbles"
+      ],
+      "correctAnswer": "Left Eye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://polydor.co.uk/products/until-the-end-of-time-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19845",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which group appears on Words 2 My First Born from Until the End of Time?",
+      "answers": [
+        "Public Enemy",
+        "Digital Underground",
+        "Above the Law",
+        "De La Soul"
+      ],
+      "correctAnswer": "Above the Law",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://polydor.co.uk/products/until-the-end-of-time-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19846",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Mr. Mister singer appears on the RP Remix of Until the End of Time?",
+      "answers": [
+        "Steve George",
+        "Pat Mastelotto",
+        "Steve Farris",
+        "Richard Page"
+      ],
+      "correctAnswer": "Richard Page",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://polydor.co.uk/products/until-the-end-of-time-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19847",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which singer features on the remix of Niggaz Nature from Until the End of Time?",
+      "answers": [
+        "Lil' Mo",
+        "Ashanti",
+        "Faith Evans",
+        "Mary J. Blige"
+      ],
+      "correctAnswer": "Lil' Mo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://polydor.co.uk/products/until-the-end-of-time-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19848",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac track title: My Closest ___.",
+      "answers": [
+        "Friends",
+        "Roaddogz",
+        "Homiez",
+        "Alliez"
+      ],
+      "correctAnswer": "Roaddogz",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://polydor.co.uk/products/until-the-end-of-time-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19849",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which of 2Pac's songs from 2Pacalypse Now is highlighted by the Rock & Roll Hall of Fame for its commentary on police brutality?",
+      "answers": [
+        "Dear Mama",
+        "Changes",
+        "Trapped",
+        "California Love"
+      ],
+      "correctAnswer": "Trapped",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Legacy",
+        "Source: https://rockhall.com/inductees/tupac-shakur/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19850",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What UK Albums Chart peak did the 1999 collaborative album Still I Rise achieve?",
+      "answers": [
+        "15",
+        "35",
+        "55",
+        "75"
+      ],
+      "correctAnswer": "75",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19851",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of Until the End of Time?",
+      "answers": [
+        "31",
+        "11",
+        "21",
+        "41"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19852",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What UK singles chart peak did the 1998 release of Runnin' by 2Pac and the Notorious B.I.G. achieve?",
+      "answers": [
+        "5",
+        "15",
+        "25",
+        "35"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2678,6 +2986,18 @@
       "added": 21,
       "scope": "Official Charts main singles and album listings, release credits, MOBO, Soul Train and MTV awards. Previous numerical singles peaks checked against main singles chart; earlier factual coverage not fully reverified.",
       "limitations": "Soul Train and MTV award questions need independent corroboration where available; MOBO history page search listing corroborates video but direct page unavailable."
+    },
+    "labelAndChartPass": {
+      "added": 14,
+      "sources": [
+        "https://www.officialcharts.com/artist/29168/TUPAC/",
+        "https://www.qobuz.com/pt-pt/album/still-i-rise-2pac-the-outlawz/0060694904132",
+        "https://polydor.co.uk/products/until-the-end-of-time-2cd",
+        "https://rockhall.com/inductees/tupac-shakur/",
+        "https://www.grammy.com/artists/2pac/7233/",
+        "https://mobo.com/history/1996"
+      ],
+      "findings": "Main Official Singles and Albums Chart existing numerical questions agree with the main chart listings. Recording Academy artist profile confirms six nominations and all six nominated works. MOBO official history confirms California Love Best Video. New questions use Qobuz label-supplied credits, Polydor official store, Hall of Fame and Official Charts. Other lesser awards and cross-bank semantic checks still pending."
     }
   },
   "lyrics": {
@@ -2689,7 +3009,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19838",
+    "last": "music_19852",
     "status": "Provisional"
   }
 }
