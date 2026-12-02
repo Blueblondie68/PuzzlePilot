@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — targeted factual corrections saved; final held picture branch and revised wording checks pending. Not connected.",
+  "status": "STAGING — written and picture audit with targeted factual and duplicate checks recorded; held for integration, remaining exhaustive factual/semantic and current-head checks not certified. Not connected.",
   "originalPacks": [
     123,
     148
@@ -2598,11 +2598,13 @@
       "https://www.qobuz.com/dk-en/album/evolve-5-seconds-of-summer/keh4dbtrr9k8o",
       "https://www.theguardian.com/music/live/2018/nov/28/aria-awards-2018-red-carpet-5-seconds-of-summer-amy-shark-courtney-barnett-all-winners-live?filterKeyEvents=false&page=with%3Ablock-5bfe58efe4b0de80e896e094"
     ],
-    "wholeBank": "Prior index, archive, music staging and newer master exact-wording/ID checks recorded. Revised wording requires rerun; held picture branch and exhaustive factual/semantic checks remain outstanding.",
+    "wholeBank": "Recorded archive, original index, 39 music staging files, 75 newer master packs and 31 held picture files checks. Scope is exact wording and explicit IDs with targeted semantic comparisons, not exhaustive semantic certification. Recheck current master and revised wording on integration.",
     "archive": "Passed normalized wording fingerprint and exact ID checks for all 115 written questions and 1 picture question against 81,965 questions in 804 packs in the 30 November library ZIP PuzzlePilot-master(1).zip. No collisions; all packs loaded.",
     "staging": "Passed normalized wording and explicit ID comparisons against 39 other JSON staging files containing 5,126 question records (including records without assigned IDs). No explicit ID references within music_19983–music_20097 found. Related Aloe Blacc chart question tests a distinct fact.",
     "newerMaster": "Passed normalized wording and exact ID comparisons against 75 present master packs numbered 805–920, checked 2 December 2026; no collisions or question-text references to the band or four members detected.",
-    "targetedFactual": "2 Dec: ARIA 2018 and 2026 results, MTV and Kerrang awards, Royal Albert Hall recording, solo UK chart peak, 2012 EPs, Youngblood producers, fourth UK number one, and 2026 remix count/date checked against named sources. Clarified the two 2012 EPs; updated source links. Other factual claims not independently reverified in this pass."
+    "targetedFactual": "2 Dec: ARIA 2018 and 2026 results, MTV and Kerrang awards, Royal Albert Hall recording, solo UK chart peak, 2012 EPs, Youngblood producers, fourth UK number one, and 2026 remix count/date checked against named sources. Clarified the two 2012 EPs; updated source links. Other factual claims not independently reverified in this pass. Subsequent direct verification: BMG live album gospel choir and venue, Official Charts fourth number one and Luke Hemmings peak, Universal/official store Youngblood producers, 2014 MTV lyric video win, ARIA Kerrang newcomer, Apple Music six-track October 2026 EP and contemporary 2018 opening performance report. Not a certification of all 115 facts.",
+    "heldPictures": "Compared wording and IDs with all 31 picture-question JS files present on queen-picture-audit. Only intended matching record musicpic_00040 in the original 5 Seconds of Summer file; identical content. JPEG blob present (77,669 bytes) and attribution by Txssy, CC BY-SA 4.0, recorded. Import only once.",
+    "revisedEP": "music_20036 December 2012 wording checked against all 81,965 questions in 804 loaded ZIP packs; no exact normalized wording match. December release and distinction from June EP supported by discography. Later master/staging comparisons were run before this wording change; recheck at integration."
   },
   "lyrics": {
     "status": "No eligible source established; research pending."
@@ -2614,7 +2616,7 @@
   "proposedIds": {
     "first": "music_19983",
     "last": "music_20097",
-    "status": "Provisional pending full cross-bank checks."
+    "status": "Reserved in staging; recheck at integration."
   },
   "pictureQuestions": [
     {
