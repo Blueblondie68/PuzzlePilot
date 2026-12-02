@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 227 written plus 1 picture; 36 latest catalogue additions await external checks. Nothing connected.",
+  "status": "STAGING — 251 written plus one picture; most recent 60 questions await remaining external checks. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -4262,7 +4262,7 @@
       "id": "music_20289",
       "category": "Music",
       "topic": "a-ha",
-      "question": "Which a-ha song was issued as a Norway-only single in March 1985?",
+      "question": "Which a-ha song was issued on a Norwegian 7-inch single in March 1985?",
       "answers": [
         "Love Is Reason",
         "The Blue Sky",
@@ -4276,7 +4276,7 @@
         "a-ha",
         "Artist: a-ha",
         "Singles",
-        "Source: https://a-ha-live.com/a-ha-singles/"
+        "Source: https://a-hadiscography.com/a-ha/lir.htm"
       ],
       "dailyEligible": true
     },
@@ -4528,12 +4528,12 @@
       "topic": "a-ha",
       "question": "Which track appeared as the B-side of a-ha's 1986 Cry Wolf single?",
       "answers": [
-        "Maybe Maybe",
+        "Maybe, Maybe",
         "The Swing of Things",
         "October",
         "Scoundrel Days"
       ],
-      "correctAnswer": "Maybe Maybe",
+      "correctAnswer": "Maybe, Maybe",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -5049,6 +5049,536 @@
         "Source: https://www.staging.a-ha.com/story"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20325",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the US Billboard 200 peak of a-ha's debut album Hunting High and Low?",
+      "answers": [
+        "15",
+        "5",
+        "25",
+        "35"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/428/a-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20326",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the US Billboard Hot 100 peak of a-ha's The Sun Always Shines on T.V.?",
+      "answers": [
+        "2",
+        "20",
+        "10",
+        "40"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/428/a-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20327",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song topped the Norwegian singles chart in 2002 before the release of Lifelines?",
+      "answers": [
+        "Lifelines",
+        "Did Anyone Approach You?",
+        "Forever Not Yours",
+        "Celice"
+      ],
+      "correctAnswer": "Forever Not Yours",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20328",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song reached number one in Norway in October 2005?",
+      "answers": [
+        "Analogue (All I Want)",
+        "Cosy Prisons",
+        "Birthright",
+        "Celice"
+      ],
+      "correctAnswer": "Celice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20329",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was their first studio album not to top the Norwegian chart?",
+      "answers": [
+        "Foot of the Mountain",
+        "Lifelines",
+        "Analogue",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Foot of the Mountain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20330",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the Norwegian album chart peak of a-ha's True North?",
+      "answers": [
+        "1",
+        "3",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20331",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single reached number two in Norway in 1991?",
+      "answers": [
+        "Early Morning",
+        "Waiting for Her",
+        "Move to Memphis",
+        "Dark Is the Night"
+      ],
+      "correctAnswer": "Move to Memphis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20332",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha Bond theme reached number one on the Norwegian singles chart?",
+      "answers": [
+        "Shapes That Go Together",
+        "Stay on These Roads",
+        "The Sun Always Shines on T.V.",
+        "The Living Daylights"
+      ],
+      "correctAnswer": "The Living Daylights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "International Charts",
+        "Source: https://norwegiancharts.com/artist/a-ha-61"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20333",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Kjetil Bjerkestrand collaboration with Magne Furuholmen was released as a Norwegian promotional single in December 1996?",
+      "answers": [
+        "In the Hands of Fools",
+        "Kryptonite",
+        "2cu Shine",
+        "Troubled Times"
+      ],
+      "correctAnswer": "In the Hands of Fools",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20334",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Magne Furuholmen track was issued as a UK CD single in March 2005?",
+      "answers": [
+        "All the Time",
+        "Kryptonite",
+        "Father Christmas",
+        "Troubled Times"
+      ],
+      "correctAnswer": "Kryptonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20335",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the 2005 Magne Furuholmen single title: 2cu ___.",
+      "answers": [
+        "Smile",
+        "Dance",
+        "Shine",
+        "Sing"
+      ],
+      "correctAnswer": "Shine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20336",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Apparatjik single was issued digitally in November 2009 and on vinyl in February 2010?",
+      "answers": [
+        "Datascroller",
+        "Julia",
+        "Do It Myself",
+        "Electric Eye"
+      ],
+      "correctAnswer": "Electric Eye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20337",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the title of Apparatjik's 2010 EP: 4 Can Keep a Secret If 3 of Them Are ___.",
+      "answers": [
+        "Dead",
+        "Gone",
+        "Asleep",
+        "Silent"
+      ],
+      "correctAnswer": "Dead",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20338",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Magne Furuholmen Christmas single refers to the day after Christmas?",
+      "answers": [
+        "Father Christmas",
+        "A Punch-Up on Boxing Day",
+        "The Light We Lost",
+        "There Goes Another Year"
+      ],
+      "correctAnswer": "A Punch-Up on Boxing Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20339",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the title of Magne Furuholmen's August 2019 single: This Is Now ___.",
+      "answers": [
+        "Europe",
+        "Christmas",
+        "America",
+        "England"
+      ],
+      "correctAnswer": "America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20340",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy Christmas-themed promotional single appeared in December 1997?",
+      "answers": [
+        "Foreign Film",
+        "I Still Cry",
+        "Underground",
+        "Xmas Time (Blows My Mind)"
+      ],
+      "correctAnswer": "Xmas Time (Blows My Mind)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20341",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy single has the subtitle I'm Not Stupid Baby?",
+      "answers": [
+        "Star",
+        "Rain",
+        "Grind You Down",
+        "Whalebone"
+      ],
+      "correctAnswer": "Star",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20342",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy promotional single appeared in September 2001?",
+      "answers": [
+        "Empty of Feeling",
+        "You Won't Come to the Party",
+        "Karma Boomerang",
+        "Best Western Beauty"
+      ],
+      "correctAnswer": "You Won't Come to the Party",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20343",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Waaktaar's February 2014 digital single?",
+      "answers": [
+        "Beautiful Burnout",
+        "Tearful Girl",
+        "Manmade Lake",
+        "Open Face"
+      ],
+      "correctAnswer": "Manmade Lake",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20344",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Waaktaar & Zoe single appeared on digital and vinyl formats in September 2016?",
+      "answers": [
+        "Tearful Girl",
+        "Open Face",
+        "Laundromat",
+        "Beautiful Burnout"
+      ],
+      "correctAnswer": "Beautiful Burnout",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20345",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy single followed Night Watch in January 2018?",
+      "answers": [
+        "January Thaw",
+        "Digital River",
+        "Coming Down",
+        "Lonely Surfer"
+      ],
+      "correctAnswer": "January Thaw",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20346",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy song followed Lonely Surfer as a single in August 2023?",
+      "answers": [
+        "Coming Down",
+        "Digital River",
+        "January Thaw",
+        "Night Watch"
+      ],
+      "correctAnswer": "Digital River",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20347",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo track was issued as a UK promotional single in July 2012?",
+      "answers": [
+        "Burn Money Burn",
+        "Movies",
+        "I'm the One",
+        "Spanish Steps"
+      ],
+      "correctAnswer": "I'm the One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20348",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 2005 Morten Harket promotional single was a remix of a film song?",
+      "answers": [
+        "Gildas Prayer",
+        "Jungle of Beliefs",
+        "The Secret",
+        "Kamilla og Tyven"
+      ],
+      "correctAnswer": "Kamilla og Tyven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -5084,11 +5614,11 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20324",
-    "status": "Provisional additions music_20289–music_20324 await external duplicate/ID checks; earlier checks retained."
+    "last": "music_20348",
+    "status": "Provisional: music_20289 onwards require external checks; previous validation retained."
   },
   "validation": {
-    "internalFormatAndIds": "228 records passed internal unique IDs/stems and four distinct answers including correct answer.",
+    "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
     "originalIndex": "14,100 original index records checked; all 171 passed before revisions, both revised questions music_20138 and music_20172 rechecked on 2 December 2026 with no normalized wording or ID conflicts. Original duplicate pair music_0047/music_0201 remains flagged; no master edits.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
@@ -5220,9 +5750,31 @@
         "music_20324"
       ],
       "sources": [
-        null
+        "https://a-hadiscography.com/a-ha/cw.htm",
+        "https://a-hadiscography.com/a-ha/hhal.htm",
+        "https://a-hadiscography.com/a-ha/ms.htm",
+        "https://a-hadiscography.com/a-ha/analogue.htm",
+        "https://www.roughtrade.com/product/a-ha/analogue-1",
+        "https://a-ha-live.com/morten-harket-singles/",
+        "https://www.staging.a-ha.com/story",
+        "https://a-ha-live.com/a-ha-singles/"
       ],
-      "status": "Source-backed catalogue additions covering B-sides, 2026 Analogue deluxe bonus material, Harket solo singles, tours, videos and further band releases. Internal checks passed for all questions. External comparisons outstanding for additions from music_20289 onwards. Further solo and international chart completeness not certified."
+      "status": "Checked release chronology, B-sides, 2026 deluxe tracklisting, Harket solo singles and tours against cited discographies, official timeline and corroborating sources. Clarified Norwegian-only release claim (later Philippines issue) and corrected Maybe, Maybe punctuation. Archive source-text scan of 804 pack files found no conflicting IDs for music_20289–20324, and no related question stems beyond previously flagged artist-identification questions. Exact normalized comparison and remaining external comparisons still outstanding."
+    },
+    "internationalAndSolo": {
+      "count": 24,
+      "range": [
+        "music_20325",
+        "music_20348"
+      ],
+      "sources": [
+        "https://norwegiancharts.com/artist/a-ha-61",
+        "https://www.chartvault.fm/artist/428/a-ha",
+        "https://a-ha-live.com/magne-furuholmen-singles/",
+        "https://a-ha-live.com/paul-waaktaar-savoy-singles/",
+        "https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "status": "Added from checked Norwegian chart table, US chart archive and individual members' singles discographies. All passed internal checks; external checks pending."
     }
   },
   "lyrics": {
