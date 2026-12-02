@@ -6332,5 +6332,97 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/albums/indiana-jones-and-the-kingdom-of-the-crystal-skull/"
         ]
+    },
+    {
+        "id": "film_10973",
+        "question": "What is the name of Captain Katanga’s ship in Raiders of the Lost Ark?",
+        "answers": [
+            "Bantu Wind",
+            "SS Coronado",
+            "SS Venture",
+            "The Marmara"
+        ],
+        "correctAnswer": "Bantu Wind",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Action",
+            "Storyline",
+            "Source: https://f004.backblazeb2.com/file/screenplays/posts/raiders-of-the-lost-ark-1981/scripts/Raiders%20of%20the%20Lost%20Ark%20-%20Draft.pdf"
+        ]
+    },
+    {
+        "id": "film_10974",
+        "question": "What does the boy who escapes from Pankot bring back to Mayapore that helps Indy identify the stolen stone?",
+        "answers": [
+            "A piece of broken jewellery",
+            "A fragment of an illustrated manuscript",
+            "A drawing of the palace tunnels",
+            "An old coin"
+        ],
+        "correctAnswer": "A fragment of an illustrated manuscript",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Temple of Doom",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Temple of Doom",
+            "1984",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/67251-INDIANA-JONESANDTHETEMPLEOFDOOM"
+        ]
+    },
+    {
+        "id": "film_10975",
+        "question": "Whom does Indy ask to hold the Grail diary before he and Elsa descend further into the Venice catacombs?",
+        "answers": [
+            "Walter Donovan",
+            "Henry Jones Sr.",
+            "Marcus Brody",
+            "Sallah"
+        ],
+        "correctAnswer": "Marcus Brody",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/67198-INDIANA-JONESANDTHELASTCRUSADE"
+        ]
+    },
+    {
+        "id": "film_10976",
+        "question": "From which New York college is Indy retiring in Indiana Jones and the Dial of Destiny?",
+        "answers": [
+            "Marshall College",
+            "Barnard College",
+            "Fordham University",
+            "Hunter College"
+        ],
+        "correctAnswer": "Hunter College",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Dial of Destiny",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Dial of Destiny",
+            "2023",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Dial_of_Destiny"
+        ]
     }
 ];
