@@ -1,0 +1,18 @@
+ABBA picture assets — source credits and licensing
+
+Group photograph: AVRO, via Beeld & Geluid and Wikimedia Commons. ABBA1974TopPop.jpg, 26 April 1974. CC BY 3.0 Unported: https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:ABBA1974TopPop.jpg
+Changes: resized and JPEG re-encoded.
+
+Four portrait crops: Bert Verhoeff / Anefo, Dutch National Archives and Spaarnestad Photo, via Wikimedia Commons. ABBA Schiphol montage.png, 19 November 1976. CC BY-SA 3.0 Netherlands: https://creativecommons.org/licenses/by-sa/3.0/nl/
+Source: https://commons.wikimedia.org/wiki/File:ABBA_Schiphol_montage.png
+Changes: four separate quadrant crops, JPEG encoding. Cropped versions are distributed under the same CC BY-SA 3.0 NL licence.
+
+File mapping (position only):
+group: pp_375d291f82f0.jpg (795 x 800)
+top_left: pp_9151b36ed428.jpg (544 x 544)
+top_right: pp_76f69ebf515e.jpg (543 x 544)
+bottom_left: pp_5e3632e83776.jpg (543 x 542)
+bottom_right: pp_6fbec0004fc7.jpg (543 x 543)
+
+Album sleeves remain outstanding. Reuse and masking permission for the full artwork could not be verified.
