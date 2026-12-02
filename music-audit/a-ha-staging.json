@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — Norwegian awards, later catalogue, chart history and side projects expanded; further gaps and full-bank verification pending. Not connected.",
+  "status": "STAGING — further international awards, 2026 BMI honour, side projects and film coverage; catalogue and full-bank checks pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -2751,6 +2751,558 @@
         "Source: https://staging.a-ha.com/de/music/lifelines"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20222",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "For how many consecutive weeks did Take On Me occupy number two on the UK Singles Chart in 1985?",
+      "answers": [
+        "One",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://en.wikipedia.org/wiki/Take_On_Me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20223",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Where did Take On Me place in the UK's best-selling singles of 1985, according to Official Charts?",
+      "answers": [
+        "First",
+        "Third",
+        "Twentieth",
+        "Ninth"
+      ],
+      "correctAnswer": "Ninth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1985__32861/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20224",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which category was Take On Me nominated at the 1986 American Music Awards?",
+      "answers": [
+        "Favourite Pop/Rock Video",
+        "Favourite Pop/Rock Album",
+        "Favourite Soul/R&B Video",
+        "Favourite Pop/Rock Band"
+      ],
+      "correctAnswer": "Favourite Pop/Rock Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20225",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha Bond theme received a 1988 Ivor Novello nomination for Best Film Score Theme or Song?",
+      "answers": [
+        "A View to a Kill",
+        "The Living Daylights",
+        "Licence to Kill",
+        "For Your Eyes Only"
+      ],
+      "correctAnswer": "The Living Daylights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20226",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album won an international album award at the 1989 Japan Gold Disc Awards?",
+      "answers": [
+        "Scoundrel Days",
+        "Memorial Beach",
+        "Stay on These Roads",
+        "Hunting High and Low"
+      ],
+      "correctAnswer": "Stay on These Roads",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20227",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which British music magazine presented a-ha with its Inspiration Award in 2006?",
+      "answers": [
+        "Mojo",
+        "Kerrang!",
+        "NME",
+        "Q"
+      ],
+      "correctAnswer": "Q",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.theguardian.com/media/2006/oct/31/pressandpublishing.musicnews"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20228",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which year were a-ha inducted into the Norwegian Music Hall of Fame at Rockheim?",
+      "answers": [
+        "2011",
+        "2000",
+        "2006",
+        "2019"
+      ],
+      "correctAnswer": "2011",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Honours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20229",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Australian music television awards named a-ha Most Popular International Act?",
+      "answers": [
+        "ARIA Hall of Fame",
+        "Countdown Awards",
+        "MTV Australia Awards",
+        "APRA Music Awards"
+      ],
+      "correctAnswer": "Countdown Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20230",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At the 2026 BMI London Awards, how many US broadcast performances of Take On Me were recognised?",
+      "answers": [
+        "5 million",
+        "8 million",
+        "11 million",
+        "20 million"
+      ],
+      "correctAnswer": "11 million",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.bmi.com/award-show/london-2026"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20231",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 2000 a-ha single was nominated for Song of the Year at the Spellemann awards?",
+      "answers": [
+        "Velvet",
+        "Forever Not Yours",
+        "Lifelines",
+        "Summer Moved On"
+      ],
+      "correctAnswer": "Summer Moved On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20232",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 2002 a-ha music video received a Spellemann nomination?",
+      "answers": [
+        "Lifelines",
+        "Celice",
+        "Cosy Prisons",
+        "Analogue (All I Want)"
+      ],
+      "correctAnswer": "Lifelines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20233",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 1993 a-ha album received a Spellemann pop album nomination?",
+      "answers": [
+        "Lifelines",
+        "Memorial Beach",
+        "Cast in Steel",
+        "Analogue"
+      ],
+      "correctAnswer": "Memorial Beach",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20234",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Pitbull and Christina Aguilera hit incorporates the distinctive synthesiser riff from Take On Me?",
+      "answers": [
+        "Give Me Everything",
+        "Timber",
+        "Feel This Moment",
+        "International Love"
+      ],
+      "correctAnswer": "Feel This Moment",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Collaborations",
+        "Source: https://www.capitalfm.com/artists/pitbull/videos/feel-this-moment/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20235",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which awards ceremony in 2013 did Morten Harket join Pitbull and Christina Aguilera on stage?",
+      "answers": [
+        "BRIT Awards",
+        "Grammy Awards",
+        "MTV Europe Music Awards",
+        "Billboard Music Awards"
+      ],
+      "correctAnswer": "Billboard Music Awards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live performances",
+        "Source: https://a-ha-live.com/2013/05/20/morten-appears-at-billboard-music-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20236",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which supergroup features Magne Furuholmen alongside Guy Berryman, Jonas Bjerre and Martin Terefe?",
+      "answers": [
+        "Apparatjik",
+        "Savoy",
+        "Bridges",
+        "Electronic"
+      ],
+      "correctAnswer": "Apparatjik",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20237",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Apparatjik's debut album in 2010?",
+      "answers": [
+        "Under",
+        "We Are Here",
+        "White Xmas Lies",
+        "Fakkeltog"
+      ],
+      "correctAnswer": "We Are Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20238",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Danish band supplied Apparatjik vocalist Jonas Bjerre?",
+      "answers": [
+        "Aqua",
+        "D-A-D",
+        "Mew",
+        "Lukas Graham"
+      ],
+      "correctAnswer": "Mew",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20239",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Magne Furuholmen's 2019 Christmas-themed solo album?",
+      "answers": [
+        "Christmas Lights",
+        "Winter Solstice",
+        "December Songs",
+        "White Xmas Lies"
+      ],
+      "correctAnswer": "White Xmas Lies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/wxl-live-concert-available-online-now",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20240",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song by Magne Furuholmen was the Salvation Army's official Christmas song in 2019?",
+      "answers": [
+        "There Goes Another Year",
+        "White Christmas",
+        "Lonely Surfer",
+        "January Thaw"
+      ],
+      "correctAnswer": "There Goes Another Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://www.staging.a-ha.com/news/there-goes-another-year-live-video",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20241",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Savoy's 2018 studio album?",
+      "answers": [
+        "Mary Is Coming",
+        "See the Beauty in Your Drab Hometown",
+        "Under",
+        "Reasons to Stay Indoors"
+      ],
+      "correctAnswer": "See the Beauty in Your Drab Hometown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/savoy-album-release-week"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20242",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song was Savoy's first single in nearly a decade, preceding their 2018 album?",
+      "answers": [
+        "January Thaw",
+        "Lonely Surfer",
+        "Night Watch",
+        "Velvet"
+      ],
+      "correctAnswer": "Night Watch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/night-watch-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20243",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Savoy's studio album released on 2 February 2024?",
+      "answers": [
+        "Over",
+        "Above",
+        "Below",
+        "Under"
+      ],
+      "correctAnswer": "Under",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/questions-and-answers-1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20244",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which record label did Savoy use for their 2023 single Lonely Surfer?",
+      "answers": [
+        "Eleventeen Records",
+        "Warner Bros. Records",
+        "Parlophone",
+        "Island Records"
+      ],
+      "correctAnswer": "Eleventeen Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side projects",
+        "Source: https://www.staging.a-ha.com/news/savoy-are-back-with-new-single-lonely-surfer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20245",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who directed the 2021 documentary a-ha: The Movie with co-director Aslaug Holm?",
+      "answers": [
+        "Stian Andersen",
+        "Thomas Robsahm",
+        "Steve Barron",
+        "Alan Tarney"
+      ],
+      "correctAnswer": "Thomas Robsahm",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Film",
+        "Source: https://ica.art/films/a-ha-the-movie"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20246",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which film festival did a-ha: The Movie receive its world premiere in June 2021?",
+      "answers": [
+        "Cannes Film Festival",
+        "Venice Film Festival",
+        "Tribeca Film Festival",
+        "Sundance Film Festival"
+      ],
+      "correctAnswer": "Tribeca Film Festival",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Film",
+        "Source: https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -2786,7 +3338,7 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20221",
+    "last": "music_20246",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
@@ -2824,7 +3376,23 @@
       "https://staging.a-ha.com/music/memorial-beach-1",
       "https://staging.a-ha.com/de/music/lifelines",
       "https://www.staging.a-ha.com/de/music/analogue",
-      "https://staging.a-ha.com/news/vakenatt-by-bridges-is-released"
+      "https://staging.a-ha.com/news/vakenatt-by-bridges-is-released",
+      "https://en.wikipedia.org/wiki/Take_On_Me",
+      "https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1985__32861/",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha",
+      "https://www.theguardian.com/media/2006/oct/31/pressandpublishing.musicnews",
+      "https://www.bmi.com/award-show/london-2026",
+      "https://www.capitalfm.com/artists/pitbull/videos/feel-this-moment/",
+      "https://a-ha-live.com/2013/05/20/morten-appears-at-billboard-music-awards/",
+      "https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/",
+      "https://www.staging.a-ha.com/news/wxl-live-concert-available-online-now",
+      "https://www.staging.a-ha.com/news/there-goes-another-year-live-video",
+      "https://www.staging.a-ha.com/news/savoy-album-release-week",
+      "https://www.staging.a-ha.com/news/night-watch-out-now",
+      "https://www.staging.a-ha.com/news/questions-and-answers-1",
+      "https://www.staging.a-ha.com/news/savoy-are-back-with-new-single-lonely-surfer",
+      "https://ica.art/films/a-ha-the-movie",
+      "https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie"
     ],
     "wholeBank": "Pending"
   },
