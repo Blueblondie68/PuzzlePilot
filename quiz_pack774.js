@@ -5105,5 +5105,53 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2022"
         ]
+    },
+    {
+        "id": "film_10885",
+        "question": "In which year was the original Ghostbusters added to the US National Film Registry?",
+        "answers": [
+            "2007",
+            "2012",
+            "2015",
+            "2019"
+        ],
+        "correctAnswer": "2015",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ghostbusters (1984)",
+        "category": "Film",
+        "tags": [
+            "Ghostbusters franchise",
+            "Film: Ghostbusters (1984)",
+            "1984",
+            "Comedy",
+            "Supernatural",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10886",
+        "question": "Which Grammy category nominated Ray Parker Jr.’s instrumental version of Ghostbusters in 1985?",
+        "answers": [
+            "Best Instrumental Arrangement",
+            "Best Rock Instrumental Performance",
+            "Best Pop Instrumental Performance",
+            "Best Instrumental Composition"
+        ],
+        "correctAnswer": "Best Pop Instrumental Performance",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Ghostbusters (1984)",
+        "category": "Film",
+        "tags": [
+            "Ghostbusters franchise",
+            "Film: Ghostbusters (1984)",
+            "1984",
+            "Comedy",
+            "Supernatural",
+            "Awards",
+            "Source: https://www.grammy.com/songs/ghostbusters-instrumental/"
+        ]
     }
 ];
