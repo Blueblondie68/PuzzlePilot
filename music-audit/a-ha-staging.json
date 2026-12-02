@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 191 written + 1 picture; legacy duplicate replacement drafted separately for Pack 21; replacement awaits final current-bank checks and integration. Broader catalogue completeness not certified. Not connected.",
+  "status": "STAGING — legacy replacement targeted review passed; 12 additional catalogue questions prepared, external checks pending for those only. Broader catalogue completeness not certified. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -19,7 +19,7 @@
         "music_0201"
       ],
       "fact": "Artist identification for Take On Me",
-      "action": "Retain music_0047 in Pack 7 unchanged. Replace music_0201 in Pack 21 at integration, preserving ID and pack. Proposed replacement stored below; not applied to master.",
+      "action": "Retain music_0047 in Pack 7 unchanged; apply replacement to music_0201 in Pack 21 at integration only, preserving the ID and pack. Targeted comparisons passed.",
       "replacementPack": 21,
       "expectedOldQuestion": "Which artist recorded Take on Me?",
       "replacementQuestion": {
@@ -48,7 +48,7 @@
         ],
         "dailyEligible": true
       },
-      "validation": "Replacement fact confirmed by Chartiversary US Billboard Hot 100 history (one week at number one, 19 October 1985). No matching stem within Pack 865; targeted scan of question lines in all 804 archived quiz pack source files found no existing a-ha/Take On Me US number-one chart question. Current master and other staging comparisons for replacement still required; existing ID intentionally reused, not appended to Pack 865."
+      "validation": "One week at US number one confirmed by Chartiversary, chart dated 19 October 1985. Targeted question-line search of all 804 archived quiz pack source files returned only the two original artist-identification questions for Take On Me/a-ha. All 75 newer master packs (tree 314a136cde1884f736e122e9821b34f4fadfb89c) scanned for Take On Me question/chart lines, no matches; all 40 other staging JSON files searched for Take On Me question stems, no matches. No exact replacement stem within Pack 865. Intended ID reuse in Pack 21 only; no new ID assigned. Targeted review, not exhaustive semantic comparison; replacement remains staged."
     }
   ],
   "questions": [
@@ -4257,6 +4257,270 @@
         "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20289",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song was issued as a Norway-only single in March 1985?",
+      "answers": [
+        "Love Is Reason",
+        "The Blue Sky",
+        "And You Tell Me",
+        "Living a Boy's Adventure Tale"
+      ],
+      "correctAnswer": "Love Is Reason",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20290",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song from Lifelines was released as a single in September 2002?",
+      "answers": [
+        "White Canvas",
+        "Did Anyone Approach You?",
+        "Solace",
+        "Dragonfly"
+      ],
+      "correctAnswer": "Did Anyone Approach You?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20291",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song from Foot of the Mountain was released as a single in October 2009?",
+      "answers": [
+        "The Bandstand",
+        "Real Meaning",
+        "Shadowside",
+        "Mother Nature Goes to Heaven"
+      ],
+      "correctAnswer": "Shadowside",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20292",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song from Foot of the Mountain was released as a single in November 2009?",
+      "answers": [
+        "Riding the Crest",
+        "The Bandstand",
+        "Real Meaning",
+        "Nothing Is Keeping You Here"
+      ],
+      "correctAnswer": "Nothing Is Keeping You Here",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20293",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Cast in Steel track was released as a UK single in August 2015?",
+      "answers": [
+        "The Wake",
+        "Door Ajar",
+        "Goodbye Thompson",
+        "Mythomania"
+      ],
+      "correctAnswer": "The Wake",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20294",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Cast in Steel track was released as a single in September 2015?",
+      "answers": [
+        "Door Ajar",
+        "Forest Fire",
+        "Goodbye Thompson",
+        "Living at the End of the World"
+      ],
+      "correctAnswer": "Forest Fire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20295",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Cast in Steel track was released in a Steve Osborne version as a UK single in February 2016?",
+      "answers": [
+        "Door Ajar",
+        "Goodbye Thompson",
+        "Objects in the Mirror",
+        "Shadow Endeavors"
+      ],
+      "correctAnswer": "Objects in the Mirror",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20296",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which True North song followed I'm In as a single in September 2022?",
+      "answers": [
+        "As If",
+        "Bumblebee",
+        "Between the Halo and the Horn",
+        "You Have What It Takes"
+      ],
+      "correctAnswer": "You Have What It Takes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20297",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the name of a-ha's 2016 career-spanning compilation?",
+      "answers": [
+        "Time and Again: The Ultimate a-ha",
+        "Headlines and Deadlines",
+        "25",
+        "The Singles 1984–2004"
+      ],
+      "correctAnswer": "Time and Again: The Ultimate a-ha",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Catalogue",
+        "Source: https://www.staging.a-ha.com/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20298",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of a-ha's 2001 concert video recorded at Vallhall?",
+      "answers": [
+        "Live in South America",
+        "Homecoming: Live at Vallhall",
+        "Ending on a High Note",
+        "Summer Solstice"
+      ],
+      "correctAnswer": "Homecoming: Live at Vallhall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Catalogue",
+        "Source: https://www.staging.a-ha.com/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20299",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha compilation of demo recordings was released in 2004?",
+      "answers": [
+        "25",
+        "Hits South America",
+        "The Demo Tapes",
+        "Headlines and Deadlines"
+      ],
+      "correctAnswer": "The Demo Tapes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Catalogue",
+        "Source: https://www.staging.a-ha.com/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20300",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of a-ha's 2011 live release documenting their 2010 farewell concerts?",
+      "answers": [
+        "Summer Solstice",
+        "How Can I Sleep with Your Voice in My Head",
+        "Homecoming",
+        "Ending on a High Note"
+      ],
+      "correctAnswer": "Ending on a High Note",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Catalogue",
+        "Source: https://www.staging.a-ha.com/music"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -4292,8 +4556,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20288",
-    "status": "Provisional pending integration; recorded archive, staging, newer master and held picture normalised wording and explicit ID comparisons passed."
+    "last": "music_20300",
+    "status": "New range music_20289–music_20300 provisional; external checks pending."
   },
   "validation": {
     "internalFormatAndIds": "192 records: unique IDs and normalised stems, four distinct choices and correct answer present after release-month correction.",
@@ -4410,6 +4674,15 @@
         "https://a-hadiscography.com/mharket/hnfs.htm"
       ],
       "checks": "All 21 additions source-checked on 2 December 2026: Official Charts for all ten chart figures; a-ha live singles and solo discography for three promotional releases and solo chronology; Spellemann official archive for two Savoy wins; label announcement for World of Trouble; a-ha live dated report for Whalebone reissue. Corrected music_20286 release month to May 1996. All 21 passed normalized stem and explicit ID comparison against 81,965 records from 804 executable quiz packs in PuzzlePilot-master(1).zip, and against 5,242 question records in 40 other staging JSON files. No matching archive artist-related facts identified in targeted keyword review. Newer master packs and held picture files still require comparisons for these 21 only. All 75 newer master quiz files (805–920 present on master tree 314a136cde1884f736e122e9821b34f4fadfb89c) and all 31 held picture-question files on queen-picture-audit tree a20292f19ff97e5566d2402f9ca51ad3ff6536e6 compared for normalised stem and explicit ID matches: none. Archive independently reloaded all 804 quiz pack exports, 81,965 records, zero load failures, no matching IDs or normalised stems in source text. Official Charts, official Spellemann archive, AllMusic and a-ha live discography corroborate chart peaks, Savoy awards and catalogue additions."
+    },
+    "lateCatalogue": {
+      "added": 12,
+      "range": [
+        "music_20289",
+        "music_20300"
+      ],
+      "sourceCheck": "Cross-referenced remaining named releases with a-ha live singles listing and official music catalogue on 2 December 2026. All 12 internally validated. External duplicate and ID checks pending for these additions.",
+      "remaining": "B-side and deluxe rarity sweep, solo singles and tours, broader cross-topic semantic review."
     }
   },
   "lyrics": {
