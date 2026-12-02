@@ -4946,5 +4946,51 @@ module.exports = [
             "Music",
             "Source: https://www.warnerbros.com/movies/lord-rings-war-rohirrim"
         ]
+    },
+    {
+        "id": "film_10916",
+        "question": "Which Lord of the Rings film did the Library of Congress add to the US National Film Registry in 2021?",
+        "answers": [
+            "The Return of the King",
+            "The Two Towers",
+            "The Fellowship of the Ring",
+            "The Lord of the Rings (1978)"
+        ],
+        "correctAnswer": "The Fellowship of the Ring",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Fellowship of the Ring",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Fellowship of the Ring",
+            "2001",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/item/2024697801/"
+        ]
+    },
+    {
+        "id": "film_10917",
+        "question": "What did Into the West from The Lord of the Rings: The Return of the King win at the 2005 Grammys?",
+        "answers": [
+            "Best Female Pop Vocal Performance",
+            "Best Song Written for a Motion Picture, Television or Other Visual Media",
+            "Record of the Year",
+            "Best Music Video"
+        ],
+        "correctAnswer": "Best Song Written for a Motion Picture, Television or Other Visual Media",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Lord of the Rings: The Return of the King",
+        "category": "Film",
+        "tags": [
+            "The Lord of the Rings franchise",
+            "Film: The Lord of the Rings: The Return of the King",
+            "2003",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/into-the-west-from-the-lord-of-the-rings-the-return-of-the-king/"
+        ]
     }
 ];
