@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — revised original-index and staging comparisons passed; further targeted factual and semantic review pending. Not connected.",
+  "status": "STAGING — 21 catalogue gaps added; previous 170 written and one picture validation retained; new additions require external duplicate/ID checks. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -3765,6 +3765,469 @@
         "Source: https://www.officialcharts.com/artist/26315/a-ha/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20268",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's The Blood That Moves the Body in 1988?",
+      "answers": [
+        "25",
+        "15",
+        "35",
+        "45"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20269",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of You Are the One by a-ha?",
+      "answers": [
+        "3",
+        "13",
+        "23",
+        "33"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20270",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of I Call Your Name by a-ha?",
+      "answers": [
+        "14",
+        "24",
+        "44",
+        "34"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20271",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Early Morning by a-ha?",
+      "answers": [
+        "18",
+        "38",
+        "58",
+        "78"
+      ],
+      "correctAnswer": "78",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20272",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Move to Memphis by a-ha?",
+      "answers": [
+        "47",
+        "17",
+        "27",
+        "37"
+      ],
+      "correctAnswer": "47",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20273",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single reached number 19 in the UK in June 1993?",
+      "answers": [
+        "Angel",
+        "Dark Is the Night",
+        "Move to Memphis",
+        "Shapes That Go Together"
+      ],
+      "correctAnswer": "Dark Is the Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20274",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's 2002 single Lifelines?",
+      "answers": [
+        "18",
+        "38",
+        "78",
+        "58"
+      ],
+      "correctAnswer": "78",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20275",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's 2009 single Foot of the Mountain?",
+      "answers": [
+        "6",
+        "26",
+        "46",
+        "66"
+      ],
+      "correctAnswer": "66",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20276",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song from Memorial Beach was issued as a US promotional single in September 1993?",
+      "answers": [
+        "Lie Down in Darkness",
+        "Cold as Stone",
+        "Locust",
+        "Lamb to the Slaughter"
+      ],
+      "correctAnswer": "Lie Down in Darkness",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20277",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single was issued as a promotional release in Germany in January 2001?",
+      "answers": [
+        "Velvet",
+        "The Sun Never Shone That Day",
+        "Summer Moved On",
+        "Forever Not Yours"
+      ],
+      "correctAnswer": "The Sun Never Shone That Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20278",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha track was issued as a Norwegian promotional single in October 2005?",
+      "answers": [
+        "Cosy Prisons",
+        "Celice",
+        "Birthright",
+        "Analogue (All I Want)"
+      ],
+      "correctAnswer": "Birthright",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://a-ha-live.com/a-ha-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20279",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Savoy's second album, released in 1997?",
+      "answers": [
+        "Mary Is Coming",
+        "Mountains of Time",
+        "Under",
+        "Lackluster Me"
+      ],
+      "correctAnswer": "Lackluster Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20280",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy album won the 1999 Spellemann award for pop group?",
+      "answers": [
+        "Mountains of Time",
+        "Lackluster Me",
+        "Mary Is Coming",
+        "Savoy"
+      ],
+      "correctAnswer": "Mountains of Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?order=artist&pg=27"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20281",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Savoy album won the 2001 Spellemann award for pop group?",
+      "answers": [
+        "Mary Is Coming",
+        "Reasons to Stay Indoors",
+        "Lackluster Me",
+        "Savoy"
+      ],
+      "correctAnswer": "Reasons to Stay Indoors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?order=artist&pg=27"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20282",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Savoy's 2007 double-CD retrospective?",
+      "answers": [
+        "Savoy Sessions",
+        "The Savoy Collection",
+        "Savoy Songbook Vol. 1",
+        "Savoy Live"
+      ],
+      "correctAnswer": "Savoy Songbook Vol. 1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20283",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of the 2017 album by Waaktaar & Zoe?",
+      "answers": [
+        "World of Dreams",
+        "World of Silence",
+        "World of Wonders",
+        "World of Trouble"
+      ],
+      "correctAnswer": "World of Trouble",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20284",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Under what title was Savoy's self-titled 2004 album digitally reissued in 2024?",
+      "answers": [
+        "Whalebone",
+        "Night Watch",
+        "Lonely Surfer",
+        "Digital River"
+      ],
+      "correctAnswer": "Whalebone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/2024/11/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20285",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 1995 Morten Harket solo single reached number 53 on the UK Singles Chart?",
+      "answers": [
+        "Spanish Steps",
+        "A Kind of Christmas Card",
+        "Scared of Heights",
+        "Movies"
+      ],
+      "correctAnswer": "A Kind of Christmas Card",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/31907/morten-harket/",
+        "christmas"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20286",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Morten Harket solo single was released in June 1996 under the subtitle Let It Go?",
+      "answers": [
+        "Spanish Steps",
+        "Darkspace",
+        "Heaven's Not for Saints",
+        "Burn Money Burn"
+      ],
+      "correctAnswer": "Heaven's Not for Saints",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://norwegiancharts.com/showperson.asp?name=Morten+Harket"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20287",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song followed A Kind of Christmas Card as a single from Morten Harket's Wild Seed?",
+      "answers": [
+        "Brother",
+        "Scared of Heights",
+        "Movies",
+        "Spanish Steps"
+      ],
+      "correctAnswer": "Spanish Steps",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Solo careers",
+        "Source: https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20288",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Downloads Chart peak of Morten and Tomine Harket's Hold Me in October 2026?",
+      "answers": [
+        "47",
+        "17",
+        "27",
+        "37"
+      ],
+      "correctAnswer": "47",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "2026 releases",
+        "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -3800,11 +4263,11 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20267",
-    "status": "Provisional, full-bank checks pending."
+    "last": "music_20288",
+    "status": "Provisional: new range music_20268–music_20288 requires full-bank checks before integration."
   },
   "validation": {
-    "internalFormatAndIds": "171 records: unique IDs, unique normalised stems, four distinct choices and correct answer present (rechecked after distractor correction).",
+    "internalFormatAndIds": "192 records: unique IDs and normalised stems, four distinct choices and correct answer present. External checks pending for additions only.",
     "originalIndex": "14,100 original index records checked; all 171 passed before revisions, both revised questions music_20138 and music_20172 rechecked on 2 December 2026 with no normalized wording or ID conflicts. Original duplicate pair music_0047/music_0201 remains flagged; no master edits.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
@@ -3878,7 +4341,13 @@
       "https://www.guinnessworldrecords.com/world-records/636448-longest-held-vocal-note-in-a-uk-hit-single",
       "https://www.staging.a-ha.com/news/true-north-out-this-friday",
       "https://a-hadiscography.com/video.htm",
-      "https://spellemann.no/arkiv/?aar=1985&artist-tittel=&klasse=&vinner=1"
+      "https://spellemann.no/arkiv/?aar=1985&artist-tittel=&klasse=&vinner=1",
+      "https://a-ha-live.com/paul-waaktaar-savoy-albums/",
+      "https://spellemann.no/arkiv/?order=artist&pg=27",
+      "https://a-ha-live.com/2024/11/",
+      "https://www.officialcharts.com/artist/31907/morten-harket/",
+      "https://norwegiancharts.com/showperson.asp?name=Morten+Harket",
+      "https://a-ha-live.com/morten-harket-singles/"
     ],
     "wholeBank": "Original index, archive, newer master, held pictures and other staging comparisons recorded; both revised questions now passed index and staging rechecks. Remaining factual and broader semantic review before integration; original master duplicate flagged separately.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
@@ -3886,7 +4355,25 @@
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
     "newerMaster": "All 75 present master packs numbered 805–920 compared for normalized question wording and exact explicit IDs, including both revised questions; no matches. Master tree 314a136cde1884f736e122e9821b34f4fadfb89c, 2 December 2026. No relevant question-text mentions detected by artist/member/title regex.",
     "heldPictures": "All 31 picture-question JavaScript files on queen-picture-audit checked for normalized wording and explicit IDs. Sole match was intended source copy of musicpic_00041. JPEG pp_cd46b49a46c8.jpg present (133035 bytes); attribution Whistling in the Dark, CC BY-SA 2.0, recorded. Import once only.",
-    "semanticReview": "Reviewed all 170 written stems and 13 original index questions for obvious repeated facts. No new reciprocal duplicate identified in that comparison; original music_0047/music_0201 pair remains flagged. Missing-title formats intentionally retained as distinct task type. Broader cross-topic semantic review and unverified factual claims remain open."
+    "semanticReview": "Reviewed all 170 written stems and 13 original index questions for obvious repeated facts. No new reciprocal duplicate identified in that comparison; original music_0047/music_0201 pair remains flagged. Missing-title formats intentionally retained as distinct task type. Broader cross-topic semantic review and unverified factual claims remain open.",
+    "catalogueAdditions": {
+      "count": 21,
+      "range": [
+        "music_20268",
+        "music_20288"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/26315/a-ha/",
+        "https://a-ha-live.com/a-ha-singles/",
+        "https://a-ha-live.com/paul-waaktaar-savoy-albums/",
+        "https://spellemann.no/arkiv/?order=artist&pg=27",
+        "https://a-ha-live.com/2024/11/",
+        "https://www.officialcharts.com/artist/31907/morten-harket/",
+        "https://norwegiancharts.com/showperson.asp?name=Morten+Harket",
+        "https://a-ha-live.com/morten-harket-singles/"
+      ],
+      "checks": "All new stems compared internally with existing pack; all records passed unique IDs/stems and distinct answers. New questions require full-bank checks; existing original 170 written + picture validation not repeated."
+    }
   },
   "lyrics": {
     "status": "No eligible lyrics established yet."
