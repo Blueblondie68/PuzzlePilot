@@ -3800,5 +3800,258 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Never_Sleep_Again:_The_Elm_Street_Legacy"
         ]
+    },
+    {
+        "id": "film_10842",
+        "question": "In which year was the original A Nightmare on Elm Street selected for preservation in the United States National Film Registry?",
+        "answers": [
+            "2021",
+            "2001",
+            "2011",
+            "2016"
+        ],
+        "correctAnswer": "2021",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (1984)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (1984)",
+            "1984",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10843",
+        "question": "At which festival did Chuck Russell receive a special mention from the critics in 1988 for A Nightmare on Elm Street 3: Dream Warriors?",
+        "answers": [
+            "Sundance",
+            "Fantasporto",
+            "Sitges",
+            "Cannes"
+        ],
+        "correctAnswer": "Fantasporto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.filmaffinity.com/en/film229708.html"
+        ]
+    },
+    {
+        "id": "film_10844",
+        "question": "Which filmmaker was nominated for the International Fantasy Film Award for Best Film at Fantasporto for A Nightmare on Elm Street 3: Dream Warriors?",
+        "answers": [
+            "Renny Harlin",
+            "Wes Craven",
+            "Chuck Russell",
+            "Jack Sholder"
+        ],
+        "correctAnswer": "Chuck Russell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 3: Dream Warriors",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 3: Dream Warriors",
+            "1987",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+        ]
+    },
+    {
+        "id": "film_10845",
+        "question": "Which main competition prize nominated A Nightmare on Elm Street 4: The Dream Master at the Sitges Film Festival in 1988?",
+        "answers": [
+            "Best Director",
+            "Best Screenplay",
+            "Best Music",
+            "Best Film"
+        ],
+        "correctAnswer": "Best Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10846",
+        "question": "Which film-level prize did A Nightmare on Elm Street 4: The Dream Master win at the Young Artist Awards?",
+        "answers": [
+            "Teenage Choice for Best Horror Motion Picture",
+            "Best Family Motion Picture",
+            "Best Animated Feature",
+            "Best Television Movie"
+        ],
+        "correctAnswer": "Teenage Choice for Best Horror Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10847",
+        "question": "Which two actors received Young Artist Award nominations for A Nightmare on Elm Street 4: The Dream Master in 1989?",
+        "answers": [
+            "Andras Jones and Robert Englund",
+            "Rodney Eastman and Andras Jones",
+            "Ken Sagoes and Danny Hassel",
+            "Robert Englund and Ken Sagoes"
+        ],
+        "correctAnswer": "Rodney Eastman and Andras Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10848",
+        "question": "Which actress from A Nightmare on Elm Street 4: The Dream Master received a Young Artist Award nomination in 1989?",
+        "answers": [
+            "Tuesday Knight",
+            "Toy Newkirk",
+            "Brooke Theiss",
+            "Lisa Wilcox"
+        ],
+        "correctAnswer": "Brooke Theiss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street 4: The Dream Master",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street 4: The Dream Master",
+            "1988",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_4:_The_Dream_Master"
+        ]
+    },
+    {
+        "id": "film_10849",
+        "question": "Which main genre category nominated Wes Craven's New Nightmare at the 1995 Saturn Awards?",
+        "answers": [
+            "Best Science Fiction Film",
+            "Best Fantasy Film",
+            "Best Action Film",
+            "Best Horror Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0111686/awards/"
+        ]
+    },
+    {
+        "id": "film_10850",
+        "question": "Which film category nominated Wes Craven's New Nightmare at the 1995 Fangoria Chainsaw Awards?",
+        "answers": [
+            "Best Wide-Release Film",
+            "Best Limited-Release Film",
+            "Best Documentary",
+            "Best Short Film"
+        ],
+        "correctAnswer": "Best Wide-Release Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wes Craven's New Nightmare",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: Wes Craven's New Nightmare",
+            "1994",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/1995_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10851",
+        "question": "Which actress from A Nightmare on Elm Street (2010) was nominated for Choice Movie Actress: Horror/Thriller at the 2010 Teen Choice Awards?",
+        "answers": [
+            "Lia Mortensen",
+            "Katie Cassidy",
+            "Rooney Mara",
+            "Connie Britton"
+        ],
+        "correctAnswer": "Katie Cassidy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.imdb.com/name/nm1556320/awards/"
+        ]
+    },
+    {
+        "id": "film_10852",
+        "question": "In which film category did the 2010 remake of A Nightmare on Elm Street receive a Scream Award nomination?",
+        "answers": [
+            "Best Science Fiction Movie",
+            "Best Comic Book Movie",
+            "Best Horror Movie",
+            "Best Fantasy Movie"
+        ],
+        "correctAnswer": "Best Horror Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Nightmare on Elm Street (2010)",
+        "category": "Film",
+        "tags": [
+            "A Nightmare on Elm Street franchise",
+            "Film: A Nightmare on Elm Street (2010)",
+            "2010",
+            "Supernatural horror",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1179056/awards/"
+        ]
     }
 ];
