@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 275 written plus one picture; routine wording and ID checks complete. Comprehensive factual/catalogue certification remains separate; nothing connected.",
+  "status": "STAGING — 289 written plus one picture. Prior 275 retain recorded checks; final fourteen await external validation. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -6109,6 +6109,314 @@
         "Source: https://a-ha-live.com/magne-furuholmen-albums/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20373",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's 1993 single Angel?",
+      "answers": [
+        "41",
+        "19",
+        "27",
+        "65"
+      ],
+      "correctAnswer": "41",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/songs/a-ha-angel/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20374",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's 2010 single Butterfly, Butterfly (The Last Hurrah)?",
+      "answers": [
+        "24",
+        "98",
+        "39",
+        "66"
+      ],
+      "correctAnswer": "98",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://hitstory.app/artist/a-ha"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20375",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian award did a-ha win in the pop category in 2008?",
+      "answers": [
+        "Peer Gynt Prize",
+        "Edvard Prize",
+        "Rolf Gammleng Prize",
+        "Polar Music Prize"
+      ],
+      "correctAnswer": "Rolf Gammleng Prize",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.ffuk.no/gammleng-prisvinnere-alfabetisk.6615108-596794.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20376",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At the 2015 German Radio Awards, what honour did a-ha receive?",
+      "answers": [
+        "Best international newcomer",
+        "Best radio presenter",
+        "Best live radio programme",
+        "Special award from the advisory board"
+      ],
+      "correctAnswer": "Special award from the advisory board",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.ndr.de/der_ndr/presse/mitteilungen/Deutscher-Radiopreis-2015-die-Sieger%2Cpressemeldungndr16204.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20377",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which award did a-ha receive at the 2016 Radio Regenbogen ceremony in Germany?",
+      "answers": [
+        "Comeback of the Year",
+        "Best Newcomer",
+        "Best National Artist",
+        "Best Dance Act"
+      ],
+      "correctAnswer": "Comeback of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://archiv.speyer-kurier.de/medien-kurier.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20378",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album was nominated at Hungary's 2010 Fonogram awards?",
+      "answers": [
+        "Analogue",
+        "Foot of the Mountain",
+        "Cast in Steel",
+        "Lifelines"
+      ],
+      "correctAnswer": "Foot of the Mountain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://www.fonogram.hu/jeloltek-2010"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20379",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song did a-ha perform at the World Music Awards in Monaco in May 1993?",
+      "answers": [
+        "Celice",
+        "Summer Moved On",
+        "Dark Is the Night",
+        "Forever Not Yours"
+      ],
+      "correctAnswer": "Dark Is the Night",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20380",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song was the title song of the 2009 World Championships in Athletics in Berlin?",
+      "answers": [
+        "Celice",
+        "Summer Moved On",
+        "Shapes That Go Together",
+        "Foot of the Mountain"
+      ],
+      "correctAnswer": "Foot of the Mountain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "sport",
+        "Source: https://worldathletics.org/news/news/monumental-welcome-night-at-brandenburg-gate"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20381",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What span of years appears in the title of a-ha's singles compilation The Singles, first released in 2004?",
+      "answers": [
+        "1984–2004",
+        "1985–2000",
+        "1982–2002",
+        "1990–2004"
+      ],
+      "correctAnswer": "1984–2004",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Compilations",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20382",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which continent features in the title of a-ha's 1993 concert VHS?",
+      "answers": [
+        "North America",
+        "South America",
+        "Europe",
+        "Asia"
+      ],
+      "correctAnswer": "South America",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live releases",
+        "Source: https://staging.a-ha.com/de/music/live-in-south-america-vhs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20383",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who directed the video for a-ha's 2003 live single The Sun Always Shines on T.V.?",
+      "answers": [
+        "Steve Barron",
+        "Howard Greenhalgh",
+        "Lauren Savoy",
+        "Barry Maguire"
+      ],
+      "correctAnswer": "Lauren Savoy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://a-hadiscography.com/video.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20384",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song was released as The Gun Mix in 1992?",
+      "answers": [
+        "I Call Your Name",
+        "Move to Memphis",
+        "Early Morning",
+        "The Blood That Moves the Body"
+      ],
+      "correctAnswer": "The Blood That Moves the Body",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Singles",
+        "Source: https://lescharts.com/showinterpret.asp?interpret=a-ha&order=year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20385",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha music video won the German Golden Europa best video award in 1986?",
+      "answers": [
+        "Take On Me",
+        "Cry Wolf",
+        "Train of Thought",
+        "Hunting High and Low"
+      ],
+      "correctAnswer": "Take On Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20386",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Oslo concert venue hosted its first act, a-ha, in January 1991?",
+      "answers": [
+        "Ullevaal Stadium",
+        "Oslo Spektrum",
+        "Vallhall Arena",
+        "Rockefeller Music Hall"
+      ],
+      "correctAnswer": "Oslo Spektrum",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Tours",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -6144,8 +6452,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20372",
-    "status": "External wording and ID checks passed through music_20372; provisional pending integration."
+    "last": "music_20386",
+    "status": "Recorded validation through music_20372; latest fourteen provisional pending external checks."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6431,6 +6739,29 @@
         "staging": "40 other staging JSON files fetched and checked for seven normalized stems and explicit IDs: zero matches.",
         "heldPictures": "31 held picture question JS files fetched and checked for seven normalized stems and explicit IDs: zero matches."
       }
+    },
+    "finalAwardsAndSingles": {
+      "count": 14,
+      "range": [
+        "music_20373",
+        "music_20386"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/songs/a-ha-angel/",
+        "https://hitstory.app/artist/a-ha",
+        "https://www.ffuk.no/gammleng-prisvinnere-alfabetisk.6615108-596794.html",
+        "https://www.ndr.de/der_ndr/presse/mitteilungen/Deutscher-Radiopreis-2015-die-Sieger%2Cpressemeldungndr16204.html",
+        "https://archiv.speyer-kurier.de/medien-kurier.html",
+        "https://www.fonogram.hu/jeloltek-2010",
+        "https://staging.a-ha.com/story",
+        "https://worldathletics.org/news/news/monumental-welcome-night-at-brandenburg-gate",
+        "https://media.rhino.com/press-release/ha-singles-1984-2004",
+        "https://staging.a-ha.com/de/music/live-in-south-america-vhs",
+        "https://a-hadiscography.com/video.htm",
+        "https://lescharts.com/showinterpret.asp?interpret=a-ha&order=year",
+        "https://www.staging.a-ha.com/story"
+      ],
+      "status": "Facts reviewed against Official Charts and chart archives, award organiser archives, NDR, Speyer Kurier, official band chronology, World Athletics, Rhino and specialist video discography. Internal stem/ID/answer format checks passed. External checks outstanding; do not claim full completion."
     }
   },
   "lyrics": {
