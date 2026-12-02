@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — initial written audit; sources require direct verification; not connected.",
+  "status": "STAGING — 54 written questions, 8 missing titles, one picture question staged. Further written coverage and full-bank checks pending. Not connected.",
   "originalPacks": [
     111
   ],
@@ -908,24 +908,361 @@
         "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19924",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the main UK Singles Chart peak of Here Without You?",
+      "answers": [
+        "77",
+        "27",
+        "47",
+        "57"
+      ],
+      "correctAnswer": "77",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7039/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19925",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the main UK Albums Chart peak of Time of My Life?",
+      "answers": [
+        "25",
+        "65",
+        "45",
+        "85"
+      ],
+      "correctAnswer": "65",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7039/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19926",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the main UK Albums Chart peak of Us and the Night?",
+      "answers": [
+        "20",
+        "40",
+        "60",
+        "80"
+      ],
+      "correctAnswer": "60",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7039/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19927",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down song received nominations for both Best Rock Song and Best Rock Performance by a Duo or Group with Vocal at the 2003 Grammys?",
+      "answers": [
+        "Kryptonite",
+        "Here Without You",
+        "Loser",
+        "When I'm Gone"
+      ],
+      "correctAnswer": "When I'm Gone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.grammy.com/songs/when-im-gone/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19928",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year did 3 Doors Down release their first greatest hits collection?",
+      "answers": [
+        "2012",
+        "2008",
+        "2010",
+        "2016"
+      ],
+      "correctAnswer": "2012",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://redlightmanagement.com/3-doors-down-to-release-greatest-hits-with-three-new-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19929",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which new single promoted the 2012 greatest hits collection by 3 Doors Down?",
+      "answers": [
+        "When You're Young",
+        "One Light",
+        "In the Dark",
+        "Citizen/Soldier"
+      ],
+      "correctAnswer": "One Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Singles",
+        "Source: https://redlightmanagement.com/3-doors-down-to-release-greatest-hits-with-three-new-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19930",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which pair of additional new songs appeared alongside One Light on the band's 2012 greatest hits collection?",
+      "answers": [
+        "When You're Young and Every Time You Go",
+        "In the Dark and Still Alive",
+        "There's a Life and Goodbyes",
+        "Loser and Duck and Run"
+      ],
+      "correctAnswer": "There's a Life and Goodbyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://redlightmanagement.com/3-doors-down-to-release-greatest-hits-with-three-new-songs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19931",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "How many songs made up the Escatawpa Sessions included in The Better Life anniversary vinyl box set?",
+      "answers": [
+        "Five",
+        "Seven",
+        "Eleven",
+        "Nine"
+      ],
+      "correctAnswer": "Nine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19932",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year was the 20th anniversary edition of The Better Life released?",
+      "answers": [
+        "2021",
+        "2018",
+        "2020",
+        "2023"
+      ],
+      "correctAnswer": "2021",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19933",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which drummer played on the recording of When I'm Gone by 3 Doors Down?",
+      "answers": [
+        "Daniel Adair",
+        "Josh Freese",
+        "Greg Upchurch",
+        "Richard Liles"
+      ],
+      "correctAnswer": "Josh Freese",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19934",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who mixed the recording of When I'm Gone by 3 Doors Down?",
+      "answers": [
+        "Bob Clearmountain",
+        "Chris Lord-Alge",
+        "Randy Staub",
+        "Andy Wallace"
+      ],
+      "correctAnswer": "Randy Staub",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19935",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which city was London Bridge Studios, used to record Away from the Sun, located?",
+      "answers": [
+        "Vancouver",
+        "Memphis",
+        "Nashville",
+        "Seattle"
+      ],
+      "correctAnswer": "Seattle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19936",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which Canadian city was home to Armory Studios, where When I'm Gone was mixed?",
+      "answers": [
+        "Vancouver",
+        "Toronto",
+        "Montreal",
+        "Calgary"
+      ],
+      "correctAnswer": "Vancouver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
     "internalFormatAndIds": "passed",
     "originalIndex": "10 artist-identification questions reviewed; no identical wording. Full semantic and factual review pending.",
-    "wholeBank": "pending"
+    "wholeBank": "pending",
+    "releasePass": {
+      "added": 13,
+      "sources": [
+        "https://www.officialcharts.com/artist/7039/3-doors-down/",
+        "https://www.grammy.com/songs/when-im-gone/",
+        "https://redlightmanagement.com/3-doors-down-to-release-greatest-hits-with-three-new-songs/",
+        "https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/",
+        "https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "unresolved": [
+        "Formation year differs between management (1996) and Universal Music Canada (1995); existing question music_19884 needs clarification before integration.",
+        "Full factual and cross-bank semantic checks pending."
+      ]
+    },
+    "picturePass": {
+      "id": "musicpic_00039",
+      "filename": "pp_e8dc24ada7ba.jpg",
+      "checks": "JPEG header and filename, answer format and within-pack ID and wording checks; reused existing licensed image blob."
+    }
   },
   "lyrics": {
     "status": "No licensed or public-domain lyric source established."
   },
   "pictures": {
-    "status": "Prepared on queen-picture-audit; integration pending.",
+    "status": "Integrated in audit staging only.",
     "id": "musicpic_00039",
     "reference": "https://github.com/Blueblondie68/PuzzlePilot/tree/queen-picture-audit/picture-audit/3-doors-down"
   },
   "proposedIds": {
     "first": "music_19883",
-    "last": "music_19923",
+    "last": "music_19936",
     "status": "Provisional; allocated after 2Pac staging range."
+  },
+  "pictureQuestions": [
+    {
+      "id": "musicpic_00039",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which rock singer is pictured performing in Laredo, Texas?",
+      "answers": [
+        "Chris Daughtry",
+        "Jason Wade",
+        "Brad Arnold",
+        "Scott Stapp"
+      ],
+      "correctAnswer": "Brad Arnold",
+      "difficulty": "Medium",
+      "tags": [
+        "3 Doors Down",
+        "Music",
+        "Picture Identification",
+        "Artist: 3 Doors Down",
+        "Picture Round"
+      ],
+      "picture": {
+        "file": "pp_e8dc24ada7ba.jpg"
+      },
+      "dailyEligible": true
+    }
+  ],
+  "pictureAssets": {
+    "directory": "picture-audit/3-doors-down/quiz-images",
+    "attribution": "picture-audit/3-doors-down/attribution.md",
+    "status": "Existing picture and attribution staged; not deployed."
   }
 }
