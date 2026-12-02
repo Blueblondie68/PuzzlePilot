@@ -7870,14 +7870,14 @@ module.exports = [
     },
     {
         "id": "film_10918",
-        "question": "Which location from The Hobbit: The Battle of the Five Armies received a model nomination at the 2015 Visual Effects Society Awards?",
+        "question": "Which work on The Hobbit: The Battle of the Five Armies earned Jon Allitt, David Caeiro and Ronnie Menahem a 2015 Visual Effects Society nomination?",
         "answers": [
-            "Dale",
-            "Rivendell",
-            "Lake-town",
-            "Dol Guldur"
+            "Model making",
+            "Compositing",
+            "Effects simulations",
+            "Virtual cinematography"
         ],
-        "correctAnswer": "Lake-town",
+        "correctAnswer": "Effects simulations",
         "difficulty": "Hard",
         "dailyEligible": true,
         "topic": "The Hobbit: The Battle of the Five Armies",
