@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — 70 written questions, 8 missing titles, one picture question staged. Further catalogue and cross-bank checks pending. Not connected.",
+  "status": "STAGING — 88 written questions, 11 missing titles, one staged picture. Further catalogue and cross-bank checks pending. Not connected.",
   "originalPacks": [
     111
   ],
@@ -1546,6 +1546,402 @@
         "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19953",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who mixed the XX Mix of The Better Life for its 2021 anniversary release?",
+      "answers": [
+        "Chris Lord-Alge",
+        "Randy Staub",
+        "Andy Wallace",
+        "Bob Clearmountain"
+      ],
+      "correctAnswer": "Chris Lord-Alge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19954",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which year were the band's original Escatawpa Sessions recorded?",
+      "answers": [
+        "1998",
+        "1996",
+        "2000",
+        "2002"
+      ],
+      "correctAnswer": "1996",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19955",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which instrument is mentioned in the title of a bonus version of Wasted Me on The Better Life anniversary edition?",
+      "answers": [
+        "Cello",
+        "Piano",
+        "Harp",
+        "Flute"
+      ],
+      "correctAnswer": "Harp",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19956",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album received a digital deluxe reissue in August 2023?",
+      "answers": [
+        "Seventeen Days",
+        "Time of My Life",
+        "Us and the Night",
+        "Away from the Sun"
+      ],
+      "correctAnswer": "Away from the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19957",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which pair of bonus recordings made their digital debut on the 2023 Away from the Sun reissue?",
+      "answers": [
+        "Pop Song and Living a Lie",
+        "One Light and Goodbyes",
+        "Dead Love and Man in My Mind",
+        "Heaven and My Way"
+      ],
+      "correctAnswer": "Pop Song and Living a Lie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19958",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which Alabama city was the early demo of Here Without You recorded?",
+      "answers": [
+        "Birmingham",
+        "Mobile",
+        "Montgomery",
+        "Huntsville"
+      ],
+      "correctAnswer": "Mobile",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19959",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "How many bonus tracks were included on the 2023 digital deluxe edition of Away from the Sun?",
+      "answers": [
+        "Four",
+        "Six",
+        "Ten",
+        "Eight"
+      ],
+      "correctAnswer": "Ten",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19960",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Who is credited with strings on the title track of Away from the Sun?",
+      "answers": [
+        "Paul Buckmaster",
+        "Giles Martin",
+        "Patrick Warren",
+        "David Campbell"
+      ],
+      "correctAnswer": "David Campbell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19961",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the title of the six-track acoustic EP issued by 3 Doors Down in February 2019?",
+      "answers": [
+        "Acoustic Back Porch Jam",
+        "Another 700 Miles",
+        "Acoustic Sessions",
+        "Live from the Sun"
+      ],
+      "correctAnswer": "Acoustic Back Porch Jam",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://music.apple.com/us/album/acoustic-back-porch-jam-ep/1451141760"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19962",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which album by 3 Doors Down includes Heaven and Race for the Sun?",
+      "answers": [
+        "Away from the Sun",
+        "Time of My Life",
+        "Seventeen Days",
+        "Us and the Night"
+      ],
+      "correctAnswer": "Time of My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19963",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which song closes the original twelve-track edition of Time of My Life?",
+      "answers": [
+        "Heaven",
+        "My Way",
+        "Believer",
+        "Back to Me"
+      ],
+      "correctAnswer": "Believer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19964",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which song from the self-titled 2008 3 Doors Down album appears in demo form on the Time of My Life deluxe edition?",
+      "answers": [
+        "Citizen/Soldier",
+        "Let Me Be Myself",
+        "These Days",
+        "Train"
+      ],
+      "correctAnswer": "Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19965",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which songwriter co-wrote Heaven and What's Left with members of 3 Doors Down?",
+      "answers": [
+        "Zac Maloy",
+        "Bobby Huff",
+        "Paul Ebersold",
+        "Rick Parashar"
+      ],
+      "correctAnswer": "Zac Maloy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19966",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which US city was home to both Rivergate and Blackbird studios used for Us and the Night?",
+      "answers": [
+        "Seattle",
+        "Nashville",
+        "Memphis",
+        "Los Angeles"
+      ],
+      "correctAnswer": "Nashville",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19967",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which album was the first to feature both Chet Roberts and Justin Biltonen as members of 3 Doors Down?",
+      "answers": [
+        "Time of My Life",
+        "Seventeen Days",
+        "Us and the Night",
+        "3 Doors Down"
+      ],
+      "correctAnswer": "Us and the Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Line-up",
+        "Source: https://en.wikipedia.org/wiki/Us_and_the_Night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19968",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down track title: Race for the ___.",
+      "answers": [
+        "Moon",
+        "Stars",
+        "Sky",
+        "Sun"
+      ],
+      "correctAnswer": "Sun",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19969",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down track title: The Silence ___.",
+      "answers": [
+        "Remains",
+        "Ends",
+        "Falls",
+        "Breaks"
+      ],
+      "correctAnswer": "Remains",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19970",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Complete the 3 Doors Down track title: The Road I'm ___.",
+      "answers": [
+        "Taking",
+        "On",
+        "Walking",
+        "Leaving"
+      ],
+      "correctAnswer": "On",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Missing Title",
+        "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1577,6 +1973,18 @@
       ],
       "findings": "Conflicting founding year (1995 BMI and Universal, 1996 AllMusic and Reuters) replaced with documented 2026 death year. All three existing main UK chart peaks verified. Added Grammy, AMA, BMI, Billboard, film soundtrack and label-announced concert facts.",
       "limitations": "Cross-bank duplicate checks and remaining catalogue verification pending."
+    },
+    "raritiesPass": {
+      "added": 18,
+      "sources": [
+        "https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/",
+        "https://www.udiscovermusic.com/news/3-doors-down-away-from-the-sun-reissue/",
+        "https://music.apple.com/us/album/acoustic-back-porch-jam-ep/1451141760",
+        "https://en.wikipedia.org/wiki/Time_of_My_Life_(3_Doors_Down_album)",
+        "https://en.wikipedia.org/wiki/Us_and_the_Night",
+        "https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
+      ],
+      "scope": "2021 and 2023 anniversary releases, early recordings, acoustic EP, album tracks, credits and three missing titles; cross-bank checks pending. Label press release disagrees internally on Escatawpa demo counts, so no new question uses a count of unreleased tracks."
     }
   },
   "lyrics": {
@@ -1589,7 +1997,7 @@
   },
   "proposedIds": {
     "first": "music_19883",
-    "last": "music_19952",
+    "last": "music_19970",
     "status": "Provisional; allocated after 2Pac staging range."
   },
   "pictureQuestions": [
