@@ -1657,5 +1657,28 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt1515091/awards/"
         ]
+    },
+    {
+        "id": "film_10924",
+        "question": "For what work on Sherlock Holmes (2009) did Hans Zimmer receive a 2011 Grammy nomination?",
+        "answers": [
+            "The film’s original song",
+            "The score soundtrack album",
+            "A live concert recording",
+            "A remix of the title music"
+        ],
+        "correctAnswer": "The score soundtrack album",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Sherlock Holmes (2009)",
+        "category": "Film",
+        "tags": [
+            "Sherlock Holmes franchise",
+            "Film: Sherlock Holmes (2009)",
+            "2009",
+            "Mystery adventure",
+            "Awards",
+            "Source: https://www.grammy.com/albums/sherlock-holmes/"
+        ]
     }
 ];
