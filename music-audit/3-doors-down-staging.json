@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — 88 written questions, 11 missing titles, one staged picture. Further catalogue and cross-bank checks pending. Not connected.",
+  "status": "STAGING — 100 written questions, 11 missing titles, one staged picture. Further factual and cross-bank checks pending. Not connected.",
   "originalPacks": [
     111
   ],
@@ -1942,6 +1942,271 @@
         "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19971",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down single won both Rock Track and Modern Rock Track of the Year at the 2000 Billboard Music Awards?",
+      "answers": [
+        "Kryptonite",
+        "Loser",
+        "Duck and Run",
+        "Be Like That"
+      ],
+      "correctAnswer": "Kryptonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2000"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19972",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which group award did 3 Doors Down win at the 2000 Billboard Music Awards?",
+      "answers": [
+        "Duo/Group of the Year",
+        "New Group of the Year",
+        "Country Duo/Group of the Year",
+        "Albums Artist Duo/Group of the Year"
+      ],
+      "correctAnswer": "New Group of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://abcnews.com/Entertainment/story?id=112461&page=1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19973",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down song was used in a 2007 US National Guard advertising campaign?",
+      "answers": [
+        "Train",
+        "One Light",
+        "Citizen/Soldier",
+        "Still Alive"
+      ],
+      "correctAnswer": "Citizen/Soldier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Career",
+        "Source: https://www.nationalguard.mil/News/Article/573475/kid-rock-earnhardt-featured-in-army-guard-advertising-campaign/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19974",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the title of Brad Arnold's debut solo single, released in 2020?",
+      "answers": [
+        "One Light",
+        "In the Dark",
+        "The Broken",
+        "Wicked Man"
+      ],
+      "correctAnswer": "Wicked Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Solo career",
+        "Source: https://loudwire.com/3-doors-down-brad-arnold-debut-solo-single-wicked-man/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19975",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which festive EP did 3 Doors Down release in 2009?",
+      "answers": [
+        "Where My Christmas Lives",
+        "Christmas Lights",
+        "Christmas Time Again",
+        "Home for Christmas"
+      ],
+      "correctAnswer": "Where My Christmas Lives",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Christmas",
+        "christmas",
+        "Source: https://music.apple.com/us/album/where-my-christmas-lives-ep/1443780783"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19976",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "How many tracks were included on the 2009 Where My Christmas Lives EP?",
+      "answers": [
+        "Four",
+        "Eight",
+        "Six",
+        "Ten"
+      ],
+      "correctAnswer": "Eight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://music.apple.com/us/album/where-my-christmas-lives-ep/1443780783"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19977",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which acoustic recording appears as the final track of the 13-track digital bonus edition of Seventeen Days?",
+      "answers": [
+        "Let Me Go",
+        "Away from the Sun",
+        "Be Somebody",
+        "Here Without You"
+      ],
+      "correctAnswer": "Be Somebody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://musicbrainz.org/release/18677f45-32c9-46db-aee5-947e33eaed7a"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19978",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "How many acoustic bonus recordings were included on the 15-track UK special edition of Seventeen Days?",
+      "answers": [
+        "One",
+        "Two",
+        "Five",
+        "Three"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Releases",
+        "Source: https://us.rarevinyl.com/products/3-doors-down-seventeen-days-uk-bonus-edition-uk-cd-album-cdlp-9882728-369589"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19979",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which Nashville studio was Seventeen Days recorded?",
+      "answers": [
+        "Ocean Way Studios",
+        "Blackbird Studio",
+        "Sound Emporium",
+        "RCA Studio B"
+      ],
+      "correctAnswer": "Ocean Way Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Production",
+        "Source: https://us.rarevinyl.com/products/3-doors-down-seventeen-days-uk-bonus-edition-uk-cd-album-cdlp-9882728-369589"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19980",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the Billboard Hot 100 peak of Be Like That?",
+      "answers": [
+        "4",
+        "24",
+        "14",
+        "34"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19981",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the Billboard Mainstream Rock Songs chart peak of In the Dark in 2016?",
+      "answers": [
+        "6",
+        "12",
+        "2",
+        "20"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19982",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the Billboard 200 peak of the live EP Another 700 Miles?",
+      "answers": [
+        "11",
+        "31",
+        "41",
+        "21"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1985,6 +2250,11 @@
         "https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
       ],
       "scope": "2021 and 2023 anniversary releases, early recordings, acoustic EP, album tracks, credits and three missing titles; cross-bank checks pending. Label press release disagrees internally on Escatawpa demo counts, so no new question uses a count of unreleased tracks."
+    },
+    "additionalAwardsReleases": {
+      "added": 12,
+      "scope": "Official Billboard awards archive and contemporary ABC report, National Guard account, label-supplied Apple Music listing, specified Seventeen Days editions, contemporary solo release report and ChartVault chart history.",
+      "limitations": "New questions passed internal validation only. Cross-bank semantic and ID comparisons pending. Further awards nominations and complete factual coverage not certified."
     }
   },
   "lyrics": {
@@ -1997,7 +2267,7 @@
   },
   "proposedIds": {
     "first": "music_19883",
-    "last": "music_19970",
+    "last": "music_19982",
     "status": "Provisional; allocated after 2Pac staging range."
   },
   "pictureQuestions": [
