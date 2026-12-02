@@ -2163,5 +2163,28 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt3410834/awards/"
         ]
+    },
+    {
+        "id": "film_10922",
+        "question": "What position did Ellie Goulding’s Beating Heart from Divergent reach on the UK Singles Chart?",
+        "answers": [
+            "3",
+            "9",
+            "17",
+            "24"
+        ],
+        "correctAnswer": "9",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Divergent",
+        "category": "Film",
+        "tags": [
+            "Divergent franchise",
+            "Film: Divergent",
+            "2014",
+            "Dystopian science fiction",
+            "Music",
+            "Source: https://www.officialcharts.com/songs/ellie-goulding-beating-heart/"
+        ]
     }
 ];
