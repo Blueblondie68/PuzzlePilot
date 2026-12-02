@@ -3635,5 +3635,28 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe_(1967_TV_serial)"
         ]
+    },
+    {
+        "id": "film_10919",
+        "question": "What Grammy category nominated Imogen Heap’s Can’t Take It In from The Chronicles of Narnia: The Lion, the Witch and the Wardrobe?",
+        "answers": [
+            "Best Female Pop Vocal Performance",
+            "Best Instrumental Composition",
+            "Best Pop Collaboration with Vocals",
+            "Best Song Written for Motion Picture, Television or Other Visual Media"
+        ],
+        "correctAnswer": "Best Song Written for Motion Picture, Television or Other Visual Media",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+        "category": "Film",
+        "tags": [
+            "The Chronicles of Narnia franchise",
+            "Film: The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+            "2005",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/cant-take-it-in-from-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/"
+        ]
     }
 ];
