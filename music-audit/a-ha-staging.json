@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 251 written plus one picture; most recent 60 questions await remaining external checks. Not connected.",
+  "status": "STAGING — 251 written plus one picture; recorded wording and ID checks complete. Further factual/semantic/catalogue completeness review outstanding. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -5615,7 +5615,7 @@
   "proposedIds": {
     "first": "music_20098",
     "last": "music_20348",
-    "status": "Provisional: music_20289 onwards require external checks; previous validation retained."
+    "status": "Recorded full archive, newer master, staging and picture wording/ID comparisons passed; provisional until integration."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -5701,7 +5701,7 @@
       "https://a-ha-live.com/morten-harket-singles/",
       null
     ],
-    "wholeBank": "Recorded exact/normalised stem and explicit ID checks passed for original records and 21 additions across archive, newer master, staging and held pictures. Original master duplicate remains flagged; broader semantic/completeness not certified.",
+    "wholeBank": "All 251 written and one picture record have recorded archive, newer master, staging and held picture checks for exact IDs and normalised wording; legacy duplicate replacement separately staged. Comprehensive factual, semantic and catalogue completeness not certified.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
     "staging": "All 40 other staging JSON files (5,242 question records) passed before revisions; both revised questions rechecked across all 40 on 2 December 2026 with no normalized wording or explicit ID conflicts and no matching related facts under targeted artist/Perth/Ormestad/concert search. Reciprocal Alison Moyet fact resolved by repurposing music_20172.",
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
@@ -5775,6 +5775,25 @@
         "https://a-ha-live.com/morten-harket-singles/"
       ],
       "status": "Added from checked Norwegian chart table, US chart archive and individual members' singles discographies. All passed internal checks; external checks pending."
+    },
+    "latestExternalChecks": {
+      "range": [
+        "music_20289",
+        "music_20348"
+      ],
+      "count": 60,
+      "archive": "Loaded all 804 exported quiz arrays from PuzzlePilot-master(1).zip; 81,965 question records, zero loading failures and no normalised stem or exact ID matches. Reviewed related a-ha/member/Savoy question and answer matches; no obvious duplicate fact in this batch.",
+      "master": "75 newer master packs 805–920 present checked for normalized stem and ID matches; none.",
+      "staging": "All 40 other staging JSON files, 5,242 question records, checked; no normalized stem or ID conflicts.",
+      "heldPictures": "All 31 held picture-question JS files checked; no normalized stem or ID conflicts.",
+      "additionalSourceVerification": [
+        "https://norwegiancharts.com/artist/a-ha-61",
+        "https://musicchartsarchive.com/artists/a-ha",
+        "https://www.staging.a-ha.com/music",
+        "https://staging.a-ha.com/news/a-ha-returns-to-royal-albert-hall-in-2019",
+        "https://a-ha-live.com/analogue-tour-2005-2007/"
+      ],
+      "limitations": "These checks establish normalised wording and ID uniqueness in checked sources, not comprehensive factual or semantic certification. Further review of original unverified claims and catalogue completeness remains outstanding."
     }
   },
   "lyrics": {
