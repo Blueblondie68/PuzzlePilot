@@ -4514,5 +4514,120 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt0104714/awards/"
         ]
+    },
+    {
+        "id": "film_10943",
+        "question": "Why does Murtaugh tackle Riggs when they first meet at the police station in Lethal Weapon?",
+        "answers": [
+            "He sees Riggs with a gun and mistakes him for a criminal",
+            "Riggs is holding a suspect outside his office",
+            "Riggs has just insulted his family",
+            "He thinks Riggs is about to flee a line-up"
+        ],
+        "correctAnswer": "He sees Riggs with a gun and mistakes him for a criminal",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon",
+            "1987",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/68361-"
+        ]
+    },
+    {
+        "id": "film_10944",
+        "question": "What does Michael Hunsaker ask Murtaugh to do when they meet about Amanda’s death in Lethal Weapon?",
+        "answers": [
+            "Tell Dixie what happened",
+            "Keep Amanda’s death out of the newspapers",
+            "Kill the people responsible",
+            "Ask for a new partner"
+        ],
+        "correctAnswer": "Kill the people responsible",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon",
+            "1987",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/68361-"
+        ]
+    },
+    {
+        "id": "film_10945",
+        "question": "Whose new station wagon is battered in the opening pursuit in Lethal Weapon 2?",
+        "answers": [
+            "Trish Murtaugh’s",
+            "Rika van den Haas’s",
+            "Captain Murphy’s",
+            "Leo Getz’s"
+        ],
+        "correctAnswer": "Trish Murtaugh’s",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon 2",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon 2",
+            "1989",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58168-LETHAL-WEAPON2"
+        ]
+    },
+    {
+        "id": "film_10946",
+        "question": "What is the name of Jack Travis’s construction company in Lethal Weapon 3?",
+        "answers": [
+            "Pacific Crest Construction",
+            "Mesa Verde Construction",
+            "Rancho Arroyo Construction",
+            "Sunset Valley Construction"
+        ],
+        "correctAnswer": "Mesa Verde Construction",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon 3",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon 3",
+            "1992",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/59301-LETHAL-WEAPON3"
+        ]
+    },
+    {
+        "id": "film_10948",
+        "question": "What happens to the sprinklers when Riggs sets off the alarm at Uncle Benny’s restaurant in Lethal Weapon 4?",
+        "answers": [
+            "They turn on and the diners leave",
+            "They remain off and Benny locks up",
+            "They flood the kitchen after the diners leave",
+            "They activate only in the basement"
+        ],
+        "correctAnswer": "They turn on and the diners leave",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Lethal Weapon 4",
+        "category": "Film",
+        "tags": [
+            "Lethal Weapon franchise",
+            "Film: Lethal Weapon 4",
+            "1998",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Lethal_Weapon_4"
+        ]
     }
 ];
