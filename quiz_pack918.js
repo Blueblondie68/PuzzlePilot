@@ -3865,5 +3865,143 @@ module.exports = [
             "Awards",
             "Source: https://www.aceshowbiz.com/news/view/00024632.html"
         ]
+    },
+    {
+        "id": "film_10810",
+        "question": "Who was nominated for Best Actor at the 2004 Fangoria Chainsaw Awards for Freddy vs. Jason?",
+        "answers": [
+            "Robert Englund",
+            "Ken Kirzinger",
+            "Jason Ritter",
+            "Brendan Fletcher"
+        ],
+        "correctAnswer": "Robert Englund",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://newikis.com/en/2004_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10811",
+        "question": "Which make-up effects artist won a 2004 Fangoria Chainsaw Award for Freddy vs. Jason?",
+        "answers": [
+            "Kevin Yagher",
+            "Bill Terezakis",
+            "Tom Savini",
+            "Greg Nicotero"
+        ],
+        "correctAnswer": "Bill Terezakis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://newikis.com/en/2004_Fangoria_Chainsaw_Awards"
+        ]
+    },
+    {
+        "id": "film_10812",
+        "question": "Which actor from Freddy vs. Jason received a Cinescape Genre Face of the Future nomination in 2004?",
+        "answers": [
+            "Ken Kirzinger",
+            "Lochlyn Munro",
+            "Jason Ritter",
+            "Robert Englund"
+        ],
+        "correctAnswer": "Jason Ritter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://www.imdb.com/name/nm0728762/awards/"
+        ]
+    },
+    {
+        "id": "film_10813",
+        "question": "In which category were Freddy vs. Jason stunt performers Doug Chapman and Glenn Ennis nominated at the 2004 Taurus World Stunt Awards?",
+        "answers": [
+            "Best High Work",
+            "Best Work with a Vehicle",
+            "Best Fight",
+            "Best Fire Stunt"
+        ],
+        "correctAnswer": "Best Fire Stunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Slasher horror",
+            "Awards",
+            "Source: https://newikis.com/en/Freddy_vs._Jason"
+        ]
+    },
+    {
+        "id": "film_10814",
+        "question": "Which category nominated Friday the 13th (2009) at the 2009 Scream Awards?",
+        "answers": [
+            "Best Horror Movie",
+            "Best Fantasy Movie",
+            "Best Science Fiction Movie",
+            "Best Comic Book Movie"
+        ],
+        "correctAnswer": "Best Horror Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/2009_Scream_Awards"
+        ]
+    },
+    {
+        "id": "film_10815",
+        "question": "Which category did Friday the 13th (2009) win at the 2010 Fangoria Chainsaw Awards?",
+        "answers": [
+            "Best Score",
+            "Worst Film",
+            "Best Wide Release",
+            "Best Screenplay"
+        ],
+        "correctAnswer": "Worst Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th (2009)",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th (2009)",
+            "2009",
+            "Slasher horror",
+            "Awards",
+            "Source: https://newikis.com/en/2010_Fangoria_Chainsaw_Awards"
+        ]
     }
 ];
