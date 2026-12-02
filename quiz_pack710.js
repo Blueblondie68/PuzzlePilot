@@ -10357,5 +10357,30 @@ module.exports = [
             "Production",
             "Source: https://www.007magazine.co.uk/factfiles/factfiles_ltk.htm"
         ]
+    },
+    {
+        "id": "film_10856",
+        "question": "How did the effects crew guide the aircraft prop over the cars during the snowy chase in Spectre?",
+        "answers": [
+            "They ran it along high wires",
+            "They used a crane-mounted arm",
+            "They towed it on a concealed ground rig",
+            "They attached it to a camera helicopter"
+        ],
+        "correctAnswer": "They ran it along high wires",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Spectre",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Spectre",
+            "2015",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/page/44/?cat=posters&id=dad"
+        ]
     }
 ];

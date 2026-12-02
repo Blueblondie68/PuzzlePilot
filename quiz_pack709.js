@@ -8808,5 +8808,30 @@ module.exports = [
             "Production",
             "Source: https://www.007magazine.co.uk/factfiles/factfiles_mr.htm"
         ]
+    },
+    {
+        "id": "film_10855",
+        "question": "Where was the golf match between Bond and Auric Goldfinger filmed?",
+        "answers": [
+            "Sunningdale",
+            "Stoke Poges",
+            "Wentworth",
+            "Walton Heath"
+        ],
+        "correctAnswer": "Stoke Poges",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Spy Films",
+            "Production",
+            "Source: https://www.007.com/goldfinger-2/"
+        ]
     }
 ];
