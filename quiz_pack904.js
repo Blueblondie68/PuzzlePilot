@@ -2094,5 +2094,28 @@ module.exports = [
             "Production",
             "Source: https://moviearchive.phase9.tv/dvdvideo/blade-houseofchthon.shtml"
         ]
+    },
+    {
+        "id": "film_10927",
+        "question": "Who was the cinematographer on Blade (1998)?",
+        "answers": [
+            "Matthew F. Leonetti",
+            "Gabriel Beristain",
+            "Theo van de Sande",
+            "Peter Menzies Jr."
+        ],
+        "correctAnswer": "Theo van de Sande",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Blade (1998)",
+        "category": "Film",
+        "tags": [
+            "Blade franchise",
+            "Film: Blade (1998)",
+            "1998",
+            "Supernatural action",
+            "Production",
+            "Source: https://catalog.afi.com/Film/60650-BLADE"
+        ]
     }
 ];
