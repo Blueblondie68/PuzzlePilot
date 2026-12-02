@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 21 catalogue gaps added; previous 170 written and one picture validation retained; new additions require external duplicate/ID checks. Not connected.",
+  "status": "STAGING — 21 additions source verified and archive/staging checks passed; newer master and held picture checks for additions pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -4167,7 +4167,7 @@
       "id": "music_20286",
       "category": "Music",
       "topic": "a-ha",
-      "question": "Which Morten Harket solo single was released in June 1996 under the subtitle Let It Go?",
+      "question": "Which Morten Harket solo single was released in May 1996 under the subtitle Let It Go?",
       "answers": [
         "Spanish Steps",
         "Darkspace",
@@ -4181,7 +4181,7 @@
         "a-ha",
         "Artist: a-ha",
         "Solo careers",
-        "Source: https://norwegiancharts.com/showperson.asp?name=Morten+Harket"
+        "Source: https://a-ha-live.com/morten-harket-singles/"
       ],
       "dailyEligible": true
     },
@@ -4264,10 +4264,10 @@
   "proposedIds": {
     "first": "music_20098",
     "last": "music_20288",
-    "status": "Provisional: new range music_20268–music_20288 requires full-bank checks before integration."
+    "status": "Provisional: music_20268–music_20288 passed ZIP and other staging; newer master and held pictures pending."
   },
   "validation": {
-    "internalFormatAndIds": "192 records: unique IDs and normalised stems, four distinct choices and correct answer present. External checks pending for additions only.",
+    "internalFormatAndIds": "192 records: unique IDs and normalised stems, four distinct choices and correct answer present after release-month correction.",
     "originalIndex": "14,100 original index records checked; all 171 passed before revisions, both revised questions music_20138 and music_20172 rechecked on 2 December 2026 with no normalized wording or ID conflicts. Original duplicate pair music_0047/music_0201 remains flagged; no master edits.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
@@ -4370,9 +4370,11 @@
         "https://a-ha-live.com/2024/11/",
         "https://www.officialcharts.com/artist/31907/morten-harket/",
         "https://norwegiancharts.com/showperson.asp?name=Morten+Harket",
-        "https://a-ha-live.com/morten-harket-singles/"
+        "https://a-ha-live.com/morten-harket-singles/",
+        "https://a-ha-live.com/2024/11/22/savoys-2004-album-reissued-as-whalebone/",
+        "https://kommunikasjon.ntb.no/pressemelding/15521606/world-of-trouble-by-waaktaar-zoe?publisherId=15441173"
       ],
-      "checks": "All new stems compared internally with existing pack; all records passed unique IDs/stems and distinct answers. New questions require full-bank checks; existing original 170 written + picture validation not repeated."
+      "checks": "All 21 additions source-checked on 2 December 2026: Official Charts for all ten chart figures; a-ha live singles and solo discography for three promotional releases and solo chronology; Spellemann official archive for two Savoy wins; label announcement for World of Trouble; a-ha live dated report for Whalebone reissue. Corrected music_20286 release month to May 1996. All 21 passed normalized stem and explicit ID comparison against 81,965 records from 804 executable quiz packs in PuzzlePilot-master(1).zip, and against 5,242 question records in 40 other staging JSON files. No matching archive artist-related facts identified in targeted keyword review. Newer master packs and held picture files still require comparisons for these 21 only."
     }
   },
   "lyrics": {
