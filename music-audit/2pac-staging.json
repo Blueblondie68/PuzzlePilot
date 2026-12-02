@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 75 written questions, 11 missing titles; further catalogue and film coverage, licensed pictures and cross-bank checks pending. Not connected.",
+  "status": "STAGING — 99 written questions, 13 missing titles. Further catalogue, production, honours, licensed pictures and full-bank duplicate checks pending. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -1660,6 +1660,534 @@
         "Source: https://www.grammy.com/artists/2pac/7233/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19794",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous 2Pac album includes I Wonder If Heaven Got a Ghetto and Do for Love?",
+      "answers": [
+        "R U Still Down? (Remember Me)",
+        "Better Dayz",
+        "Pac's Life",
+        "Still I Rise"
+      ],
+      "correctAnswer": "R U Still Down? (Remember Me)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://shop.2pac.com/products/ru-still-down-remember-me-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19795",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What is the opening track on R U Still Down? (Remember Me)?",
+      "answers": [
+        "Open Fire",
+        "Redemption",
+        "Thug Style",
+        "Hold On Be Strong"
+      ],
+      "correctAnswer": "Redemption",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://shop.2pac.com/products/ru-still-down-remember-me-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19796",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac track title: Hold On Be ___.",
+      "answers": [
+        "Free",
+        "True",
+        "Strong",
+        "Real"
+      ],
+      "correctAnswer": "Strong",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://shop.2pac.com/products/ru-still-down-remember-me-2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19797",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous 2Pac album includes Hail Mary and Toss It Up?",
+      "answers": [
+        "Until the End of Time",
+        "Better Dayz",
+        "Loyal to the Game",
+        "The Don Killuminati: The 7 Day Theory"
+      ],
+      "correctAnswer": "The Don Killuminati: The 7 Day Theory",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://shop.2pac.com/collections/selected-products/products/the-don-killuminati-the-7-day-theory-2lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19798",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the title of Makaveli's track: To Live & Die in ___.",
+      "answers": [
+        "LA",
+        "NY",
+        "Vegas",
+        "Detroit"
+      ],
+      "correctAnswer": "LA",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://shop.2pac.com/collections/selected-products/products/the-don-killuminati-the-7-day-theory-2lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19799",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which track closes the original twelve-track edition of The Don Killuminati: The 7 Day Theory?",
+      "answers": [
+        "Krazy",
+        "Against All Odds",
+        "Blasphemy",
+        "Hold Ya Head"
+      ],
+      "correctAnswer": "Against All Odds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Albums",
+        "Source: https://shop.2pac.com/collections/selected-products/products/the-don-killuminati-the-7-day-theory-2lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19800",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Dear Mama?",
+      "answers": [
+        "11",
+        "18",
+        "27",
+        "35"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19801",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Wanted Dead or Alive by 2Pac and Snoop Doggy Dogg?",
+      "answers": [
+        "5",
+        "12",
+        "29",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19802",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of I Wonder If Heaven Got a Ghetto?",
+      "answers": [
+        "21",
+        "7",
+        "14",
+        "33"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19803",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Happy Home?",
+      "answers": [
+        "6",
+        "17",
+        "23",
+        "31"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19804",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Letter 2 My Unborn?",
+      "answers": [
+        "5",
+        "12",
+        "21",
+        "34"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19805",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Thugz Mansion?",
+      "answers": [
+        "8",
+        "15",
+        "39",
+        "24"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19806",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Runnin' (Dying to Live) in 2004?",
+      "answers": [
+        "17",
+        "3",
+        "9",
+        "26"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19807",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which Oscar category was Tupac: Resurrection nominated at the 2005 ceremony?",
+      "answers": [
+        "Original Song",
+        "Documentary (Feature)",
+        "Film Editing",
+        "Documentary (Short Subject)"
+      ],
+      "correctAnswer": "Documentary (Feature)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.oscars.org/oscars/ceremonies/2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19808",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which pair received the Academy Award nomination for Tupac: Resurrection?",
+      "answers": [
+        "Morgan Spurlock and Michael Moore",
+        "Kirby Dick and Eddie Schmidt",
+        "Lauren Lazin and Karolyn Ali",
+        "Luigi Falorni and Byambasuren Davaa"
+      ],
+      "correctAnswer": "Lauren Lazin and Karolyn Ali",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.oscars.org/oscars/ceremonies/2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19809",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac recording was selected for the US National Recording Registry's 2009 class?",
+      "answers": [
+        "Changes",
+        "California Love",
+        "Ghetto Gospel",
+        "Dear Mama"
+      ],
+      "correctAnswer": "Dear Mama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Honours",
+        "Source: https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2009/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19810",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous award did 2Pac receive at the 1997 American Music Awards?",
+      "answers": [
+        "Favourite Rap/Hip-Hop Artist",
+        "Favourite Pop/Rock Male Artist",
+        "Favourite Soul/R&B Male Artist",
+        "Favourite Rap/Hip-Hop New Artist"
+      ],
+      "correctAnswer": "Favourite Rap/Hip-Hop Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://www.washingtonpost.com/archive/lifestyle/1997/01/28/shakur-honored-at-music-awards/1fd93466-b751-484c-bea5-4768eb1f1791/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19811",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Roland Bishop?",
+      "answers": [
+        "Above the Rim",
+        "Juice",
+        "Gridlock'd",
+        "Bullet"
+      ],
+      "correctAnswer": "Juice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19812",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Lucky?",
+      "answers": [
+        "Juice",
+        "Gang Related",
+        "Poetic Justice",
+        "Bullet"
+      ],
+      "correctAnswer": "Poetic Justice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19813",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Birdie?",
+      "answers": [
+        "Juice",
+        "Gridlock'd",
+        "Poetic Justice",
+        "Above the Rim"
+      ],
+      "correctAnswer": "Above the Rim",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19814",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Tank?",
+      "answers": [
+        "Bullet",
+        "Juice",
+        "Above the Rim",
+        "Gang Related"
+      ],
+      "correctAnswer": "Bullet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19815",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Spoon?",
+      "answers": [
+        "Bullet",
+        "Gridlock'd",
+        "Juice",
+        "Poetic Justice"
+      ],
+      "correctAnswer": "Gridlock'd",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19816",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "In which film did 2Pac portray Detective Rodriguez?",
+      "answers": [
+        "Gridlock'd",
+        "Above the Rim",
+        "Gang Related",
+        "Juice"
+      ],
+      "correctAnswer": "Gang Related",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Film",
+        "Source: https://watch.plex.tv/en-GB/person/tupac-shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19817",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which stage name did 2Pac use before his breakthrough with Digital Underground?",
+      "answers": [
+        "MC Hammer",
+        "MC Ren",
+        "MC Shan",
+        "MC New York"
+      ],
+      "correctAnswer": "MC New York",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Career",
+        "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1670,6 +2198,19 @@
     "albumPass": {
       "added": 27,
       "scope": "Selected original album recording credits, samples, posthumous guest appearances, charts and exact Grammy nominees. Internal format, ID and wording checks passed; cross-bank comparisons pending."
+    },
+    "filmChartAwardsPass": {
+      "added": 24,
+      "sources": [
+        "https://shop.2pac.com/products/ru-still-down-remember-me-2cd",
+        "https://shop.2pac.com/collections/selected-products/products/the-don-killuminati-the-7-day-theory-2lp",
+        "https://www.officialcharts.com/artist/29168/TUPAC/",
+        "https://www.oscars.org/oscars/ceremonies/2005",
+        "https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/registry-by-induction-years/2009/",
+        "https://watch.plex.tv/en-GB/person/tupac-shakur",
+        "https://www.washingtonpost.com/archive/lifestyle/1997/01/28/shakur-honored-at-music-awards/1fd93466-b751-484c-bea5-4768eb1f1791/"
+      ],
+      "scope": "Official shop track lists, Official Charts peaks, Academy Awards, Library of Congress and contemporary AMA report; film roles from Plex corroborated with AFI title listings. Film facts still require cross-category duplicate comparison."
     }
   },
   "lyrics": {
@@ -1681,7 +2222,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19793",
+    "last": "music_19817",
     "status": "Provisional"
   }
 }
