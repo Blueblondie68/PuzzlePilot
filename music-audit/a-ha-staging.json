@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — initial discography, UK chart, history and awards pass. Not connected.",
+  "status": "STAGING — second singles, B-sides, production, chart and video history pass. Further catalogue, awards and full-bank checks pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -836,6 +836,601 @@
         "Source: https://www.staging.a-ha.com/music/albums"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20135",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who produced the original 1984 recording of Take On Me by a-ha?",
+      "answers": [
+        "Alan Tarney",
+        "Trevor Horn",
+        "Stephen Hague",
+        "Tony Mansfield"
+      ],
+      "correctAnswer": "Tony Mansfield",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20136",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who produced the breakthrough 1985 recording of Take On Me by a-ha?",
+      "answers": [
+        "Alan Tarney",
+        "Tony Mansfield",
+        "Steve Lillywhite",
+        "Hugh Padgham"
+      ],
+      "correctAnswer": "Alan Tarney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Production",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20137",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who directed a-ha's famous animated and live-action 1985 Take On Me video?",
+      "answers": [
+        "David Fincher",
+        "Steve Barron",
+        "Russell Mulcahy",
+        "Godley & Creme"
+      ],
+      "correctAnswer": "Steve Barron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://staging.a-ha.com/de/neuigkeiten/a-ha-reaches-one-billion-views-with-take-on-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20138",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which actress played the woman who enters the comic-book world in a-ha's Take On Me video?",
+      "answers": [
+        "Tawny Kitaen",
+        "Courteney Cox",
+        "Bunty Bailey",
+        "Paulina Porizkova"
+      ],
+      "correctAnswer": "Bunty Bailey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://www.imdb.com/title/tt4645418/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20139",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which year did a-ha's Take On Me music video reach one billion views on YouTube?",
+      "answers": [
+        "2015",
+        "2018",
+        "2023",
+        "2020"
+      ],
+      "correctAnswer": "2020",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Music videos",
+        "Source: https://staging.a-ha.com/de/neuigkeiten/a-ha-reaches-one-billion-views-with-take-on-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20140",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song was the B-side of the original 1984 UK Take On Me single?",
+      "answers": [
+        "And You Tell Me",
+        "Love Is Reason",
+        "Driftwood",
+        "The Blue Sky"
+      ],
+      "correctAnswer": "And You Tell Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://a-hadiscography.com/a-ha/tom.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20141",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song was on the B-side of the successful 1985 UK 7-inch release of Take On Me?",
+      "answers": [
+        "And You Tell Me",
+        "Love Is Reason",
+        "Cry Wolf",
+        "This Alone Is Love"
+      ],
+      "correctAnswer": "Love Is Reason",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://www.45cat.com/record/w9006"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20142",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Under what title was the autumn 1982 demo of Take On Me included on the deluxe Hunting High and Low album?",
+      "answers": [
+        "Dot the I",
+        "Go to Sleep",
+        "Lesson One",
+        "Monday Mourning"
+      ],
+      "correctAnswer": "Lesson One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20143",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which B-side appears among the rarities on the 2010 deluxe edition of Hunting High and Low?",
+      "answers": [
+        "Touchy!",
+        "Move to Memphis",
+        "Summer Moved On",
+        "Driftwood"
+      ],
+      "correctAnswer": "Driftwood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20144",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which early version of a song appeared as the B-side of I've Been Losing You?",
+      "answers": [
+        "This Alone Is Love",
+        "The Swing of Things",
+        "Maybe, Maybe",
+        "The Weight of the Wind"
+      ],
+      "correctAnswer": "This Alone Is Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://theseconddisc.com/2010/03/29/reissue-theory-a-ha-scoundrel-days/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20145",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song appeared on the B-side of Stay on These Roads in its original mix?",
+      "answers": [
+        "October",
+        "Soft Rains of April",
+        "The Blue Sky",
+        "Love Is Reason"
+      ],
+      "correctAnswer": "Soft Rains of April",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Stay_on_These_Roads_%28song%29"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20146",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which duo originally recorded Crying in the Rain, covered by a-ha in 1990?",
+      "answers": [
+        "Simon & Garfunkel",
+        "The Righteous Brothers",
+        "The Everly Brothers",
+        "Peter and Gordon"
+      ],
+      "correctAnswer": "The Everly Brothers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Cover versions",
+        "Source: https://a-hadiscography.com/a-ha/citr.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20147",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Who composed Crying in the Rain with lyricist Howard Greenfield?",
+      "answers": [
+        "Joni Mitchell",
+        "Carly Simon",
+        "Dusty Springfield",
+        "Carole King"
+      ],
+      "correctAnswer": "Carole King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Songwriting",
+        "Source: https://a-hadiscography.com/a-ha/citr.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20148",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song was recorded as the official song of the 1994 Winter Paralympics?",
+      "answers": [
+        "Shapes That Go Together",
+        "Summer Moved On",
+        "Move to Memphis",
+        "Dark Is the Night for All"
+      ],
+      "correctAnswer": "Shapes That Go Together",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Sport",
+        "Source: https://www.staging.a-ha.com/story",
+        "sport"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20149",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "At which event in Oslo did a-ha reunite on stage in December 1998?",
+      "answers": [
+        "Eurovision Song Contest",
+        "Nobel Peace Prize Concert",
+        "Spellemann Awards",
+        "Live Aid"
+      ],
+      "correctAnswer": "Nobel Peace Prize Concert",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "History",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20150",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which new song did a-ha perform at their 1998 Nobel Peace Prize Concert reunion?",
+      "answers": [
+        "Forever Not Yours",
+        "Lifelines",
+        "Summer Moved On",
+        "Analogue (All I Want)"
+      ],
+      "correctAnswer": "Summer Moved On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Live performances",
+        "Source: https://www.staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20151",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha single returned the band to the UK singles top ten in 2006?",
+      "answers": [
+        "Cosy Prisons",
+        "Lifelines",
+        "Summer Moved On",
+        "Analogue (All I Want)"
+      ],
+      "correctAnswer": "Analogue (All I Want)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20152",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of a-ha's James Bond theme The Living Daylights?",
+      "answers": [
+        "5",
+        "1",
+        "11",
+        "21"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20153",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Stay on These Roads by a-ha?",
+      "answers": [
+        "2",
+        "5",
+        "13",
+        "25"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20154",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Touchy! by a-ha?",
+      "answers": [
+        "4",
+        "7",
+        "11",
+        "21"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20155",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Singles Chart peak of Crying in the Rain by a-ha?",
+      "answers": [
+        "3",
+        "8",
+        "33",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20156",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "On which a-ha studio album do The Blue Sky and And You Tell Me appear?",
+      "answers": [
+        "Hunting High and Low",
+        "Scoundrel Days",
+        "Memorial Beach",
+        "Lifelines"
+      ],
+      "correctAnswer": "Hunting High and Low",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20157",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album opens with its title track followed by The Swing of Things?",
+      "answers": [
+        "Stay on These Roads",
+        "Scoundrel Days",
+        "Hunting High and Low",
+        "Memorial Beach"
+      ],
+      "correctAnswer": "Scoundrel Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Album tracks",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20158",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which English town were the live bonus recordings on the 2010 Scoundrel Days deluxe edition made?",
+      "answers": [
+        "Brighton",
+        "Reading",
+        "Croydon",
+        "Watford"
+      ],
+      "correctAnswer": "Croydon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20159",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha song title: The Blood That Moves the ___.",
+      "answers": [
+        "Heart",
+        "Soul",
+        "World",
+        "Body"
+      ],
+      "correctAnswer": "Body",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20160",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha song title: Here I Stand and Face the ___.",
+      "answers": [
+        "Rain",
+        "Wind",
+        "Sun",
+        "Night"
+      ],
+      "correctAnswer": "Rain",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20161",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Complete the a-ha song title: We're Looking for the ___.",
+      "answers": [
+        "Stars",
+        "Whales",
+        "Waves",
+        "Birds"
+      ],
+      "correctAnswer": "Whales",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Missing Title",
+        "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -871,11 +1466,11 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20134",
+    "last": "music_20161",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
-    "internalFormatAndIds": "Passed within pack.",
+    "internalFormatAndIds": "Passed within pack for all written and picture questions; external comparisons pending.",
     "originalIndex": "13 indexed questions reviewed; duplicate pair flagged.",
     "sources": [
       "https://www.officialcharts.com/artist/26315/a-ha/",
@@ -883,7 +1478,16 @@
       "https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition",
       "https://staging.a-ha.com/de/music/true-north-2022",
       "https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert",
-      "https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
+      "https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k",
+      "https://www.staging.a-ha.com/story",
+      "https://staging.a-ha.com/de/neuigkeiten/a-ha-reaches-one-billion-views-with-take-on-me",
+      "https://www.imdb.com/title/tt4645418/",
+      "https://a-hadiscography.com/a-ha/tom.htm",
+      "https://www.45cat.com/record/w9006",
+      "https://media.rhino.com/press-release/ha-singles-1984-2004",
+      "https://theseconddisc.com/2010/03/29/reissue-theory-a-ha-scoundrel-days/",
+      "https://en.wikipedia.org/wiki/Stay_on_These_Roads_%28song%29",
+      "https://a-hadiscography.com/a-ha/citr.htm"
     ],
     "wholeBank": "Pending"
   },
