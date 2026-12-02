@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — later singles and album tracks plus Morten Harket November 2026 Human Grace release added; full-bank and targeted factual review pending. Not connected.",
+  "status": "STAGING — 40 other staging files checked; reciprocal collaboration question repurposed; full archive and current-master checks pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -1656,21 +1656,21 @@
       "id": "music_20172",
       "category": "Music",
       "topic": "a-ha",
-      "question": "Who sang Summer Moved On with Morten Harket for a-ha's 2017 MTV Unplugged recording?",
+      "question": "Which musician played acoustic bass in the backing band for a-ha's 2017 MTV Unplugged concerts?",
       "answers": [
-        "Alison Moyet",
-        "Annie Lennox",
-        "Kate Bush",
-        "Kim Wilde"
+        "Even Ormestad",
+        "Morten Qvenild",
+        "Karl Oluf Wennerberg",
+        "Lars Horntveth"
       ],
-      "correctAnswer": "Alison Moyet",
+      "correctAnswer": "Even Ormestad",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "a-ha",
         "Artist: a-ha",
-        "Collaborations",
-        "Source: https://staging.a-ha.com/news/mtv-unplugged-summer-solstice-out-now"
+        "Live recordings",
+        "Source: https://staging.a-ha.com/music/mtv-unplugged-summer-solstice-2017"
       ],
       "dailyEligible": true
     },
@@ -3865,10 +3865,12 @@
       "https://a-ha-live.com/a-ha-singles/",
       "https://www.staging.a-ha.com/music/foot-of-the-mountain",
       "https://www.staging.a-ha.com/music/cast-in-steel",
-      "https://staging.a-ha.com/music/minor-earth-major-sky"
+      "https://staging.a-ha.com/music/minor-earth-major-sky",
+      "https://staging.a-ha.com/music/mtv-unplugged-summer-solstice-2017"
     ],
     "wholeBank": "Pending",
-    "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked."
+    "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked.",
+    "staging": "40 other staging JSON files (5,242 question records) checked: no exact normalized wording or explicit ID conflicts. Reciprocal Alison Moyet collaboration question music_16806 identified; a-ha question music_20172 repurposed to acoustic bass personnel, retaining ID. Revised wording comparison pending."
   },
   "lyrics": {
     "status": "No eligible lyrics established yet."
