@@ -2232,5 +2232,28 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt4500922/awards/"
         ]
+    },
+    {
+        "id": "film_10921",
+        "question": "Which sports venue was used as a filming location for Maze Runner: The Death Cure?",
+        "answers": [
+            "Cape Town Stadium",
+            "Ellis Park Stadium",
+            "Loftus Versfeld",
+            "Moses Mabhida Stadium"
+        ],
+        "correctAnswer": "Cape Town Stadium",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Maze Runner: The Death Cure",
+        "category": "Film",
+        "tags": [
+            "The Maze Runner franchise",
+            "Film: Maze Runner: The Death Cure",
+            "2018",
+            "Science fiction",
+            "Production",
+            "Source: https://www.whereitwas.com/works/maze-runner-the-death-cure"
+        ]
     }
 ];
