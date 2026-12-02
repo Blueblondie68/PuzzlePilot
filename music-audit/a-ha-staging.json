@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — further international awards, 2026 BMI honour, side projects and film coverage; catalogue and full-bank checks pending. Not connected.",
+  "status": "STAGING — Norwegian group award archive reconciled, Japanese award category clarified, additional chart and live releases covered; further catalogue, factual and full-bank checks pending. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -2594,7 +2594,7 @@
         "a-ha",
         "Artist: a-ha",
         "Rarities",
-        "Source: https://www.staging.a-ha.com/story"
+        "Source: https://recordstoreday.com/SpecialRelease/8334"
       ],
       "dailyEligible": true
     },
@@ -2770,7 +2770,7 @@
         "a-ha",
         "Artist: a-ha",
         "UK Charts",
-        "Source: https://en.wikipedia.org/wiki/Take_On_Me"
+        "Source: https://www.officialcharts.com/songs/a-ha-take-on-me/"
       ],
       "dailyEligible": true
     },
@@ -2836,7 +2836,7 @@
         "a-ha",
         "Artist: a-ha",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
+        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)"
       ],
       "dailyEligible": true
     },
@@ -2844,7 +2844,7 @@
       "id": "music_20226",
       "category": "Music",
       "topic": "a-ha",
-      "question": "Which a-ha album won an international album award at the 1989 Japan Gold Disc Awards?",
+      "question": "Which a-ha album won the international pop-group Album of the Year category at the 1989 Japan Gold Disc Awards?",
       "answers": [
         "Scoundrel Days",
         "Memorial Beach",
@@ -2858,7 +2858,7 @@
         "a-ha",
         "Artist: a-ha",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
+        "Source: https://golddisc.jp/award/03/"
       ],
       "dailyEligible": true
     },
@@ -2902,7 +2902,7 @@
         "a-ha",
         "Artist: a-ha",
         "Honours",
-        "Source: https://www.staging.a-ha.com/story"
+        "Source: https://rockheim.no/aha"
       ],
       "dailyEligible": true
     },
@@ -3303,6 +3303,182 @@
         "Source: https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20247",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which award year did a-ha receive the Spellemann jury's honorary award alongside their wins for Scoundrel Days and Hunting High and Low?",
+      "answers": [
+        "1985",
+        "1988",
+        "1993",
+        "1986"
+      ],
+      "correctAnswer": "1986",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20248",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which two award years did a-ha receive the Spellemann Honorary Award, distinct from their 1986 jury honour?",
+      "answers": [
+        "2000 and 2010",
+        "1990 and 2000",
+        "2002 and 2015",
+        "1988 and 1993"
+      ],
+      "correctAnswer": "2000 and 2010",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20249",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha album received a pop-group nomination at the 2000 Spellemann awards?",
+      "answers": [
+        "Lifelines",
+        "Minor Earth Major Sky",
+        "Memorial Beach",
+        "Analogue"
+      ],
+      "correctAnswer": "Minor Earth Major Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20250",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which a-ha song was nominated for the Norwegian hit of all time at the 2001 Spellemann awards?",
+      "answers": [
+        "The Living Daylights",
+        "Summer Moved On",
+        "Take On Me",
+        "Velvet"
+      ],
+      "correctAnswer": "Take On Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20251",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of the five-track a-ha live EP released for Record Store Day in 2016?",
+      "answers": [
+        "Summer Solstice",
+        "Live at Wembley",
+        "Ending on a High Note",
+        "Hits South America"
+      ],
+      "correctAnswer": "Hits South America",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Rarities",
+        "Source: https://recordstoreday.com/SpecialRelease/8334"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20252",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's 2017 MTV Unplugged: Summer Solstice album?",
+      "answers": [
+        "6",
+        "2",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20253",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of True North by a-ha in 2022?",
+      "answers": [
+        "1",
+        "12",
+        "6",
+        "24"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20254",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What number appears as the title of a-ha's 2010 compilation celebrating a quarter-century of their recording career?",
+      "answers": [
+        "10",
+        "20",
+        "25",
+        "30"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Compilations",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -3338,7 +3514,7 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20246",
+    "last": "music_20254",
     "status": "Provisional, full-bank checks pending."
   },
   "validation": {
@@ -3392,9 +3568,15 @@
       "https://www.staging.a-ha.com/news/questions-and-answers-1",
       "https://www.staging.a-ha.com/news/savoy-are-back-with-new-single-lonely-surfer",
       "https://ica.art/films/a-ha-the-movie",
-      "https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie"
+      "https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie",
+      "https://recordstoreday.com/SpecialRelease/8334",
+      "https://www.officialcharts.com/songs/a-ha-take-on-me/",
+      "https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)",
+      "https://golddisc.jp/award/03/",
+      "https://rockheim.no/aha"
     ],
-    "wholeBank": "Pending"
+    "wholeBank": "Pending",
+    "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked."
   },
   "lyrics": {
     "status": "No eligible lyrics established yet."
