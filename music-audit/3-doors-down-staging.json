@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — 54 written questions, 8 missing titles, one picture question staged. Further written coverage and full-bank checks pending. Not connected.",
+  "status": "STAGING — 70 written questions, 8 missing titles, one picture question staged. Further catalogue and cross-bank checks pending. Not connected.",
   "originalPacks": [
     111
   ],
@@ -33,21 +33,21 @@
       "id": "music_19884",
       "category": "Music",
       "topic": "3 Doors Down",
-      "question": "In which year was 3 Doors Down formed?",
+      "question": "In which year did founding 3 Doors Down vocalist Brad Arnold die?",
       "answers": [
-        "1992",
-        "1996",
-        "1999",
-        "2002"
+        "2022",
+        "2024",
+        "2026",
+        "2025"
       ],
-      "correctAnswer": "1996",
+      "correctAnswer": "2026",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "3 Doors Down",
         "Artist: 3 Doors Down",
         "Career",
-        "Source: https://en.wikipedia.org/wiki/3_Doors_Down"
+        "Source: https://www.bmi.com/news/bmi-remembers-brad-arnold-of-3-doors-down"
       ],
       "dailyEligible": true
     },
@@ -1194,6 +1194,358 @@
         "Source: https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19937",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down single was nominated for Best Rock Song at the 2001 Grammy Awards?",
+      "answers": [
+        "Kryptonite",
+        "Loser",
+        "Be Like That",
+        "Duck and Run"
+      ],
+      "correctAnswer": "Kryptonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.grammy.com/songs/kryptonite-track/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19938",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which award did 3 Doors Down win at the 2001 American Music Awards?",
+      "answers": [
+        "Favourite Pop/Rock Band",
+        "Favourite Pop/Rock New Artist",
+        "Favourite Alternative Artist",
+        "Favourite Pop/Rock Album"
+      ],
+      "correctAnswer": "Favourite Pop/Rock New Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.cbsnews.com/news/music-fans-award-their-favorites/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19939",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down song was named Song of the Year at the 2005 BMI Pop Awards?",
+      "answers": [
+        "Kryptonite",
+        "Let Me Go",
+        "Here Without You",
+        "When I'm Gone"
+      ],
+      "correctAnswer": "Here Without You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.bmi.com/press-release/bmi_pop_awards_reward_top_hitmakers_press_release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19940",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down song was recognised as BMI's most-performed song on college radio in 2004?",
+      "answers": [
+        "Duck and Run",
+        "Loser",
+        "Be Like That",
+        "Here Without You"
+      ],
+      "correctAnswer": "Here Without You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.bmi.com/press-release/bmi_pop_awards_reward_top_hitmakers_press_release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19941",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which single besides Kryptonite was recognised at the 2002 BMI Pop Awards?",
+      "answers": [
+        "Loser",
+        "When I'm Gone",
+        "Landing in London",
+        "Let Me Go"
+      ],
+      "correctAnswer": "Loser",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Awards",
+        "Source: https://www.bmi.com/news/20020514_bmi_salutes_rock_n_roll_past_and_present_at_50th_annual_pop_awa"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19942",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the US Billboard Hot 100 peak of Kryptonite?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19943",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the US Billboard Hot 100 peak of When I'm Gone?",
+      "answers": [
+        "1",
+        "7",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/song/6131/when-im-gone"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19944",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the US Billboard Hot 100 peak of Here Without You?",
+      "answers": [
+        "2",
+        "8",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.chartvault.fm/artist/1598/3-doors-down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19945",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the US Billboard Hot 100 peak of Let Me Go?",
+      "answers": [
+        "14",
+        "4",
+        "24",
+        "34"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://musicchartsarchive.cheneyweb.com/artists/3-doors-down"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19946",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which two consecutive studio albums by 3 Doors Down reached number one on the Billboard 200?",
+      "answers": [
+        "The Better Life and Away from the Sun",
+        "Seventeen Days and 3 Doors Down",
+        "Away from the Sun and Seventeen Days",
+        "Time of My Life and Us and the Night"
+      ],
+      "correctAnswer": "Seventeen Days and 3 Doors Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.rocklists.com/artists/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19947",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 2001 comedy film featured a specially edited version of Be Like That?",
+      "answers": [
+        "Road Trip",
+        "American Wedding",
+        "American Pie 2",
+        "EuroTrip"
+      ],
+      "correctAnswer": "American Pie 2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Soundtracks",
+        "Source: https://en.wikipedia.org/wiki/Be_Like_That_(3_Doors_Down_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19948",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down single reached number nine on the UK Rock & Metal Singles Chart in 2001?",
+      "answers": [
+        "Loser",
+        "Here Without You",
+        "When I'm Gone",
+        "Kryptonite"
+      ],
+      "correctAnswer": "Kryptonite",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7039/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19949",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down album reached number three on the UK Rock & Metal Albums Chart in July 2011?",
+      "answers": [
+        "Time of My Life",
+        "The Better Life",
+        "Us and the Night",
+        "Seventeen Days"
+      ],
+      "correctAnswer": "Time of My Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/7039/3-doors-down/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19950",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "What was the title of the band's three-concert pay-per-view series in 2021?",
+      "answers": [
+        "3 X Acoustic",
+        "3 X LIVE",
+        "Better Life Live",
+        "Rock the Night"
+      ],
+      "correctAnswer": "3 X LIVE",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Tours",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19951",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "In which Tennessee city were the 2021 3 X LIVE concerts performed?",
+      "answers": [
+        "Memphis",
+        "Knoxville",
+        "Nashville",
+        "Chattanooga"
+      ],
+      "correctAnswer": "Nashville",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "Tours",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19952",
+      "category": "Music",
+      "topic": "3 Doors Down",
+      "question": "Which 3 Doors Down song followed Kryptonite as the band's second US Mainstream Rock number one from The Better Life?",
+      "answers": [
+        "Duck and Run",
+        "Be Like That",
+        "Down Poison",
+        "Loser"
+      ],
+      "correctAnswer": "Loser",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "3 Doors Down",
+        "Artist: 3 Doors Down",
+        "US Charts",
+        "Source: https://www.universalmusic.ca/2021/02/05/3-doors-down-announce-the-better-life-20th-anniversary-3lp-box-set/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1210,7 +1562,6 @@
         "https://musicbrainz.org/release/f8440791-4783-455c-92fb-54920fcccdc5"
       ],
       "unresolved": [
-        "Formation year differs between management (1996) and Universal Music Canada (1995); existing question music_19884 needs clarification before integration.",
         "Full factual and cross-bank semantic checks pending."
       ]
     },
@@ -1218,6 +1569,14 @@
       "id": "musicpic_00039",
       "filename": "pp_e8dc24ada7ba.jpg",
       "checks": "JPEG header and filename, answer format and within-pack ID and wording checks; reused existing licensed image blob."
+    },
+    "awardChartPass": {
+      "added": 16,
+      "changed": [
+        "music_19884"
+      ],
+      "findings": "Conflicting founding year (1995 BMI and Universal, 1996 AllMusic and Reuters) replaced with documented 2026 death year. All three existing main UK chart peaks verified. Added Grammy, AMA, BMI, Billboard, film soundtrack and label-announced concert facts.",
+      "limitations": "Cross-bank duplicate checks and remaining catalogue verification pending."
     }
   },
   "lyrics": {
@@ -1230,7 +1589,7 @@
   },
   "proposedIds": {
     "first": "music_19883",
-    "last": "music_19936",
+    "last": "music_19952",
     "status": "Provisional; allocated after 2Pac staging range."
   },
   "pictureQuestions": [
