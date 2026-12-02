@@ -10382,5 +10382,124 @@ module.exports = [
             "Production",
             "Source: https://www.007.com/page/44/?cat=posters&id=dad"
         ]
+    },
+    {
+        "id": "film_10965",
+        "question": "Where do the knife-throwing twins first encounter 009 in Octopussy?",
+        "answers": [
+            "East Berlin",
+            "West Berlin",
+            "Vienna",
+            "Prague"
+        ],
+        "correctAnswer": "East Berlin",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Octopussy",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Octopussy",
+            "1983",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Octopussy"
+        ]
+    },
+    {
+        "id": "film_10966",
+        "question": "At which racecourse does Bond go to observe Max Zorin in A View to a Kill?",
+        "answers": [
+            "Epsom",
+            "Aintree",
+            "Newmarket",
+            "Ascot"
+        ],
+        "correctAnswer": "Ascot",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "A View to a Kill",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: A View to a Kill",
+            "1985",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_View_to_a_Kill"
+        ]
+    },
+    {
+        "id": "film_10967",
+        "question": "In which Spanish city does Bond recover Sir Robert King’s money at the start of The World Is Not Enough?",
+        "answers": [
+            "Barcelona",
+            "Bilbao",
+            "Madrid",
+            "Seville"
+        ],
+        "correctAnswer": "Bilbao",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The World Is Not Enough",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The World Is Not Enough",
+            "1999",
+            "Action",
+            "Storyline",
+            "Source: https://www.007.com/focus-week-world-not-enough-boat-chase/"
+        ]
+    },
+    {
+        "id": "film_10968",
+        "question": "In which Italian city does Bond deliver Mr White to M for questioning in Quantum of Solace?",
+        "answers": [
+            "Siena",
+            "Rome",
+            "Florence",
+            "Venice"
+        ],
+        "correctAnswer": "Siena",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Quantum of Solace",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Quantum of Solace",
+            "2008",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Quantum_of_Solace"
+        ]
+    },
+    {
+        "id": "film_10969",
+        "question": "Why does M send Bond to a health clinic at the start of Never Say Never Again?",
+        "answers": [
+            "Bond has failed a training exercise",
+            "Bond is recovering from a car accident",
+            "Bond has requested medical leave",
+            "Bond has been ordered to question a surgeon"
+        ],
+        "correctAnswer": "Bond has failed a training exercise",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Never Say Never Again",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Never Say Never Again",
+            "1983",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Never_Say_Never_Again"
+        ]
     }
 ];

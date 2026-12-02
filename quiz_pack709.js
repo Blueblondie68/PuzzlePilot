@@ -8833,5 +8833,364 @@ module.exports = [
             "Production",
             "Source: https://www.007.com/goldfinger-2/"
         ]
+    },
+    {
+        "id": "film_10950",
+        "question": "What does the man posing as a chauffeur in Dr. No use to avoid being questioned after Bond overpowers him?",
+        "answers": [
+            "A poisoned cigarette",
+            "A forged diplomatic pass",
+            "A hidden radio",
+            "A false police badge"
+        ],
+        "correctAnswer": "A poisoned cigarette",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dr._No_(film)"
+        ]
+    },
+    {
+        "id": "film_10951",
+        "question": "Whom does Bond recognise in a photograph with Strangways at his home in Dr. No?",
+        "answers": [
+            "Professor Dent",
+            "Quarrel",
+            "Felix Leiter",
+            "Pleydell-Smith"
+        ],
+        "correctAnswer": "Quarrel",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Dr. No",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Dr. No",
+            "1962",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dr._No_(film)"
+        ]
+    },
+    {
+        "id": "film_10952",
+        "question": "Which film is advertised on the enormous poster concealing Krilencu’s escape window in From Russia with Love?",
+        "answers": [
+            "The Road to Hong Kong",
+            "Call Me Bwana",
+            "The Millionairess",
+            "The Grass Is Greener"
+        ],
+        "correctAnswer": "Call Me Bwana",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "From Russia with Love",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: From Russia with Love",
+            "1963",
+            "Action",
+            "Storyline",
+            "Source: https://www.mi6-hq.com/sections/articles/gaming_frwl_screens_sniper?id=0931&s=frwlgame"
+        ]
+    },
+    {
+        "id": "film_10953",
+        "question": "Near which Kentucky city is Goldfinger’s stud farm, where Pussy Galore takes the captive Bond?",
+        "answers": [
+            "Louisville",
+            "Lexington",
+            "Bowling Green",
+            "Paducah"
+        ],
+        "correctAnswer": "Lexington",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Goldfinger_(film)"
+        ]
+    },
+    {
+        "id": "film_10954",
+        "question": "Whose pocket does Bond slip a transmitter into as the man leaves Goldfinger’s meeting of mob bosses?",
+        "answers": [
+            "Pussy Galore’s",
+            "Oddjob’s",
+            "Mr Solo’s",
+            "Mr Ling’s"
+        ],
+        "correctAnswer": "Mr Solo’s",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Goldfinger",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Goldfinger",
+            "1964",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Goldfinger_(film)"
+        ]
+    },
+    {
+        "id": "film_10955",
+        "question": "Which physicist frees Domino after Largo discovers her deception in Thunderball?",
+        "answers": [
+            "Count Lippe",
+            "Angelo Palazzi",
+            "Ladislav Kutze",
+            "François Derval"
+        ],
+        "correctAnswer": "Ladislav Kutze",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Thunderball",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Thunderball",
+            "1965",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Thunderball_(film)"
+        ]
+    },
+    {
+        "id": "film_10956",
+        "question": "Which Japanese port do Aki and Bond visit to investigate the Ning-Po in You Only Live Twice?",
+        "answers": [
+            "Kobe",
+            "Yokohama",
+            "Nagasaki",
+            "Osaka"
+        ],
+        "correctAnswer": "Kobe",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "You Only Live Twice",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: You Only Live Twice",
+            "1967",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+        ]
+    },
+    {
+        "id": "film_10957",
+        "question": "What does Moneypenny turn Bond’s resignation letter into in On Her Majesty’s Secret Service?",
+        "answers": [
+            "A request for leave",
+            "An application for promotion",
+            "A transfer request",
+            "A report on Draco"
+        ],
+        "correctAnswer": "A request for leave",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "On Her Majesty's Secret Service",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: On Her Majesty's Secret Service",
+            "1969",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"
+        ]
+    },
+    {
+        "id": "film_10958",
+        "question": "Why does Shady Tree stop the cremation before Bond is killed in Diamonds Are Forever?",
+        "answers": [
+            "He discovers the diamonds were fake",
+            "He recognises Bond as Felix Leiter",
+            "He has been promised a cut by Tiffany",
+            "He learns the police are outside"
+        ],
+        "correctAnswer": "He discovers the diamonds were fake",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Diamonds Are Forever",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Diamonds Are Forever",
+            "1971",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Diamonds_Are_Forever_(film)"
+        ]
+    },
+    {
+        "id": "film_10959",
+        "question": "Who is secretly receiving intelligence from CIA field agent Rosie Carver in Live and Let Die?",
+        "answers": [
+            "Felix Leiter",
+            "Sheriff Pepper",
+            "Kananga",
+            "Quarrel Jr."
+        ],
+        "correctAnswer": "Kananga",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Live and Let Die",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Live and Let Die",
+            "1973",
+            "Action",
+            "Storyline",
+            "Source: https://www.007.com/focus-of-the-week-rosie-carver/"
+        ]
+    },
+    {
+        "id": "film_10960",
+        "question": "Which MI6 armaments expert helps Bond trace the maker of a golden bullet in The Man with the Golden Gun?",
+        "answers": [
+            "Colthorpe",
+            "Lieutenant Hip",
+            "Dikko Henderson",
+            "Sir Donald Munger"
+        ],
+        "correctAnswer": "Colthorpe",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Man with the Golden Gun",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Man with the Golden Gun",
+            "1974",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Gun_(film)"
+        ]
+    },
+    {
+        "id": "film_10961",
+        "question": "Which old friend does Bond visit in a desert tent while searching for the microfilm in The Spy Who Loved Me?",
+        "answers": [
+            "Aziz Fekkesh",
+            "Max Kalba",
+            "Sheikh Hosein",
+            "General Gogol"
+        ],
+        "correctAnswer": "Sheikh Hosein",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Spy Who Loved Me",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: The Spy Who Loved Me",
+            "1977",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/56112-THE-SPY-WHO-LOVED-ME"
+        ]
+    },
+    {
+        "id": "film_10962",
+        "question": "Which Venetian glassworks does Bond investigate while tracing the vials in Moonraker?",
+        "answers": [
+            "Salviati",
+            "Venini",
+            "Barovier and Toso",
+            "Pauly and Company"
+        ],
+        "correctAnswer": "Venini",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Moonraker",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: Moonraker",
+            "1979",
+            "Action",
+            "Storyline",
+            "Source: https://mapsofmovies.com/f/moonraker/"
+        ]
+    },
+    {
+        "id": "film_10963",
+        "question": "What is the name of the computerised system Bond and Q use to identify Locque in For Your Eyes Only?",
+        "answers": [
+            "Identigraph",
+            "Lektor",
+            "ATAC",
+            "GoldenEye"
+        ],
+        "correctAnswer": "Identigraph",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "For Your Eyes Only",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Eon Productions James Bond series",
+            "Film: For Your Eyes Only",
+            "1981",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(film)"
+        ]
+    },
+    {
+        "id": "film_10964",
+        "question": "What is being sold at Le Chiffre’s auction that Mata Bond breaks up in the 1967 Casino Royale?",
+        "answers": [
+            "Paintings",
+            "Jewels",
+            "Passports",
+            "Photographs"
+        ],
+        "correctAnswer": "Photographs",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Casino Royale (1967)",
+        "category": "Film",
+        "tags": [
+            "James Bond franchise",
+            "Film: Casino Royale (1967)",
+            "1967",
+            "Action",
+            "Storyline",
+            "Source: https://extranet.transworldconsortium.co.uk/films/casino-royale-1967/"
+        ]
     }
 ];
