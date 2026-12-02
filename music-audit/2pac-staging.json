@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 99 written questions, 13 missing titles. Further catalogue, production, honours, licensed pictures and full-bank duplicate checks pending. Not connected.",
+  "status": "STAGING — 120 written questions, 14 missing titles. Full-bank duplicate checks, further catalogue and awards verification, licensed pictures pending. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -2188,6 +2188,468 @@
         "Source: https://www.officialcharts.com/artist/29168/TUPAC/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_19818",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which Mr. Mister hit provided the basis for 2Pac's Until the End of Time?",
+      "answers": [
+        "Broken Wings",
+        "Kyrie",
+        "Is It Love",
+        "Something Real"
+      ],
+      "correctAnswer": "Broken Wings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/bf637175-beff-4a22-8561-40c40c0db9f7"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19819",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which member of Next supplied guest vocals on Until the End of Time?",
+      "answers": [
+        "T-Low",
+        "R.L. Huggar",
+        "Tweety",
+        "Ralph Tresvant"
+      ],
+      "correctAnswer": "R.L. Huggar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://musicbrainz.org/release/bf637175-beff-4a22-8561-40c40c0db9f7"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19820",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper contributed to One Day at a Time (Em's Version) alongside 2Pac and the Outlawz?",
+      "answers": [
+        "Jay-Z",
+        "Snoop Dogg",
+        "Eminem",
+        "Nas"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19821",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which musician's Dying to Live was sampled in Runnin' (Dying to Live)?",
+      "answers": [
+        "Johnny Winter",
+        "Steve Winwood",
+        "Joe Cocker",
+        "Edgar Winter"
+      ],
+      "correctAnswer": "Edgar Winter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Samples",
+        "Source: https://musicbrainz.org/release/b3b9eb98-046e-4e5e-bb78-949bea8dc2c0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19822",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper features on The Realist Killaz, the closing track on the Resurrection soundtrack?",
+      "answers": [
+        "50 Cent",
+        "Ludacris",
+        "Nelly",
+        "Ja Rule"
+      ],
+      "correctAnswer": "50 Cent",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19823",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who is credited as producer on Str8 Ballin' on the Resurrection soundtrack?",
+      "answers": [
+        "DJ Premier",
+        "Easy Mo Bee",
+        "Dr. Dre",
+        "DJ Quik"
+      ],
+      "correctAnswer": "Easy Mo Bee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19824",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which producer from Digital Underground is credited on Panther Power on the Resurrection soundtrack?",
+      "answers": [
+        "Shock G",
+        "Money-B",
+        "Chopmaster J",
+        "DJ Fuze"
+      ],
+      "correctAnswer": "Chopmaster J",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19825",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which group features on the 2004 version of the title track of Loyal to the Game?",
+      "answers": [
+        "Outlawz",
+        "Public Enemy",
+        "D12",
+        "G-Unit"
+      ],
+      "correctAnswer": "G-Unit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.amoeba.com/loyal-to-the-game-cd-2pac/albums/88719/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19826",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which guest vocalist features on Thugs Get Lonely Too?",
+      "answers": [
+        "Nate Dogg",
+        "Danny Boy",
+        "R. Kelly",
+        "Joe"
+      ],
+      "correctAnswer": "Nate Dogg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.amoeba.com/loyal-to-the-game-cd-2pac/albums/88719/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19827",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which rapper features on the 2004 album version of Hennessey?",
+      "answers": [
+        "Lloyd Banks",
+        "Obie Trice",
+        "Young Buck",
+        "Tony Yayo"
+      ],
+      "correctAnswer": "Obie Trice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Collaborations",
+        "Source: https://www.amoeba.com/loyal-to-the-game-cd-2pac/albums/88719/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19828",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Who remixed the title track of Loyal to the Game for the album's closing bonus track?",
+      "answers": [
+        "DJ Premier",
+        "DJ Pooh",
+        "DJ Quik",
+        "DJ Muggs"
+      ],
+      "correctAnswer": "DJ Quik",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Remixes",
+        "Source: https://www.qobuz.com/us-en/album/loyal-to-the-game-2pac/0007502103291"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19829",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac music video won Best Video at the first MOBO Awards in 1996?",
+      "answers": [
+        "Dear Mama",
+        "I Get Around",
+        "Keep Ya Head Up",
+        "California Love"
+      ],
+      "correctAnswer": "California Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://mobo.com/history/1996"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19830",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac album won Best Rap Album at the 1996 Soul Train Awards?",
+      "answers": [
+        "Me Against the World",
+        "All Eyez on Me",
+        "2Pacalypse Now",
+        "Strictly 4 My N.I.G.G.A.Z."
+      ],
+      "correctAnswer": "Me Against the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19831",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac album received the 1997 Soul Train award for R&B/Soul or Rap Album of the Year?",
+      "answers": [
+        "Me Against the World",
+        "All Eyez on Me",
+        "Still I Rise",
+        "R U Still Down? (Remember Me)"
+      ],
+      "correctAnswer": "All Eyez on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19832",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which posthumous 2Pac video received MTV nominations for Best Rap Video and Best Editing in 1999?",
+      "answers": [
+        "Do for Love",
+        "Happy Home",
+        "Changes",
+        "I Wonder If Heaven Got a Ghetto"
+      ],
+      "correctAnswer": "Changes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19833",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Which 2Pac video featuring Nas was nominated for Best Rap Video at the 2003 MTV Video Music Awards?",
+      "answers": [
+        "Until the End of Time",
+        "Ghetto Gospel",
+        "Letter 2 My Unborn",
+        "Thugz Mansion"
+      ],
+      "correctAnswer": "Thugz Mansion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Tupac_Shakur"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19834",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of All Eyez on Me?",
+      "answers": [
+        "32",
+        "12",
+        "22",
+        "42"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/tupac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19835",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of Greatest Hits?",
+      "answers": [
+        "7",
+        "17",
+        "27",
+        "37"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/tupac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19836",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK Albums Chart peak of Loyal to the Game?",
+      "answers": [
+        "10",
+        "30",
+        "20",
+        "40"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/tupac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19837",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "What was the UK singles chart peak of Pac's Life?",
+      "answers": [
+        "11",
+        "31",
+        "41",
+        "21"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/29168/tupac/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_19838",
+      "category": "Music",
+      "topic": "2Pac",
+      "question": "Complete the 2Pac track title: Starin' Through My Rear ___.",
+      "answers": [
+        "View",
+        "Window",
+        "Mirror",
+        "Door"
+      ],
+      "correctAnswer": "View",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "2Pac",
+        "Artist: 2Pac",
+        "Missing Title",
+        "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2211,6 +2673,11 @@
         "https://www.washingtonpost.com/archive/lifestyle/1997/01/28/shakur-honored-at-music-awards/1fd93466-b751-484c-bea5-4768eb1f1791/"
       ],
       "scope": "Official shop track lists, Official Charts peaks, Academy Awards, Library of Congress and contemporary AMA report; film roles from Plex corroborated with AFI title listings. Film facts still require cross-category duplicate comparison."
+    },
+    "posthumousAwardsPass": {
+      "added": 21,
+      "scope": "Official Charts main singles and album listings, release credits, MOBO, Soul Train and MTV awards. Previous numerical singles peaks checked against main singles chart; earlier factual coverage not fully reverified.",
+      "limitations": "Soul Train and MTV award questions need independent corroboration where available; MOBO history page search listing corroborates video but direct page unavailable."
     }
   },
   "lyrics": {
@@ -2222,7 +2689,7 @@
   },
   "proposedIds": {
     "first": "music_19719",
-    "last": "music_19817",
+    "last": "music_19838",
     "status": "Provisional"
   }
 }
