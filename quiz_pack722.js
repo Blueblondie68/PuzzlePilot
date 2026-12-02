@@ -6236,5 +6236,101 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Film/67198-INDIANA-JONESANDTHELASTCRUSADE"
         ]
+    },
+    {
+        "id": "film_10860",
+        "question": "What did John Williams’s Raiders of the Lost Ark soundtrack win at the 1982 Grammys?",
+        "answers": [
+            "Best album of original score for a film or television special",
+            "Best instrumental performance by an orchestra",
+            "Best classical album",
+            "Best arrangement on an instrumental recording"
+        ],
+        "correctAnswer": "Best album of original score for a film or television special",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Adventure",
+            "Artefacts",
+            "Awards",
+            "Source: https://www.grammy.com/albums/raiders-of-the-lost-ark/"
+        ]
+    },
+    {
+        "id": "film_10861",
+        "question": "Which Indiana Jones film did the Library of Congress select for the US National Film Registry in 1999?",
+        "answers": [
+            "Indiana Jones and the Last Crusade",
+            "Indiana Jones and the Temple of Doom",
+            "Raiders of the Lost Ark",
+            "Indiana Jones and the Kingdom of the Crystal Skull"
+        ],
+        "correctAnswer": "Raiders of the Lost Ark",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Raiders of the Lost Ark",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Raiders of the Lost Ark",
+            "1981",
+            "Adventure",
+            "Artefacts",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10862",
+        "question": "Which Indiana Jones soundtrack earned John Williams a Grammy nomination for original background score in 1990?",
+        "answers": [
+            "Indiana Jones and the Temple of Doom",
+            "Indiana Jones and the Last Crusade",
+            "Raiders of the Lost Ark",
+            "Indiana Jones and the Kingdom of the Crystal Skull"
+        ],
+        "correctAnswer": "Indiana Jones and the Last Crusade",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Last Crusade",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Last Crusade",
+            "1989",
+            "Adventure",
+            "Artefacts",
+            "Awards",
+            "Source: https://www.grammy.com/albums/indiana-jones-and-the-last-crusade/"
+        ]
+    },
+    {
+        "id": "film_10863",
+        "question": "At which awards ceremony was John Williams’s Kingdom of the Crystal Skull score nominated in 2009?",
+        "answers": [
+            "The Golden Globes",
+            "The Oscars",
+            "The BAFTAs",
+            "The Grammys"
+        ],
+        "correctAnswer": "The Grammys",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Indiana Jones and the Kingdom of the Crystal Skull",
+        "category": "Film",
+        "tags": [
+            "Indiana Jones franchise",
+            "Film: Indiana Jones and the Kingdom of the Crystal Skull",
+            "2008",
+            "Adventure",
+            "Artefacts",
+            "Awards",
+            "Source: https://www.grammy.com/albums/indiana-jones-and-the-kingdom-of-the-crystal-skull/"
+        ]
     }
 ];
