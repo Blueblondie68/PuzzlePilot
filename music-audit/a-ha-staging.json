@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — all 192 records retained; all recorded normalised wording/ID comparisons passed, including 21 catalogue additions. Original master duplicate remains flagged and exhaustive semantic/catalogue coverage not certified. Not connected.",
+  "status": "STAGING — 191 written + 1 picture; legacy duplicate replacement drafted separately for Pack 21; replacement awaits final current-bank checks and integration. Broader catalogue completeness not certified. Not connected.",
   "originalPacks": [
     7,
     9,
@@ -19,7 +19,36 @@
         "music_0201"
       ],
       "fact": "Artist identification for Take On Me",
-      "action": "Retain one; repurpose the other after review, preserving IDs. No master changes made."
+      "action": "Retain music_0047 in Pack 7 unchanged. Replace music_0201 in Pack 21 at integration, preserving ID and pack. Proposed replacement stored below; not applied to master.",
+      "replacementPack": 21,
+      "expectedOldQuestion": "Which artist recorded Take on Me?",
+      "replacementQuestion": {
+        "id": "music_0201",
+        "category": "Music",
+        "topic": "a-ha",
+        "question": "For how many weeks did a-ha's Take On Me top the US Billboard Hot 100 in 1985?",
+        "answers": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correctAnswer": "One",
+        "difficulty": "Medium",
+        "tags": [
+          "1980s",
+          "synth-pop",
+          "songs",
+          "norwegian",
+          "bands",
+          "a-ha",
+          "Artist: a-ha",
+          "US Charts",
+          "Source: https://chartiversary.com/songs/take-on-me--a-ha/"
+        ],
+        "dailyEligible": true
+      },
+      "validation": "Replacement fact confirmed by Chartiversary US Billboard Hot 100 history (one week at number one, 19 October 1985). No matching stem within Pack 865; targeted scan of question lines in all 804 archived quiz pack source files found no existing a-ha/Take On Me US number-one chart question. Current master and other staging comparisons for replacement still required; existing ID intentionally reused, not appended to Pack 865."
     }
   ],
   "questions": [
