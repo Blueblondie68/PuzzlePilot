@@ -1,7 +1,7 @@
 {
   "artist": "2Pac",
   "proposedPack": 859,
-  "status": "STAGING — 160 written questions, 17 missing titles. Saved archive candidate comparison completed; newer repository and staging comparisons, comprehensive catalogue verification and licensed pictures remain pending. Not connected.",
+  "status": "STAGING — 160 written questions, 17 missing titles. Newer master and other music staging reference/ID scans completed. Final factual completeness, exhaustive semantic comparison and licensed pictures outstanding. Not connected.",
   "originalPacks": [
     85,
     91,
@@ -3605,6 +3605,19 @@
         "https://www.chartsurfer.de/artist/2pac-feat-eric-williams/do-for-love-song_chuch.html"
       ],
       "scope": "Thug Life original release credits, Do for Love, Dear Mama and UK album peaks."
+    },
+    "newerRepositoryComparison": {
+      "masterCommit": "314a136cde1884f736e122e9821b34f4fadfb89c",
+      "masterPackFiles": 92,
+      "masterPackRange": "788–920 (all present pack files within range)",
+      "stagingCommit": "b57c6ff249318128efeea0e216917f0246008ce6",
+      "otherStagingFiles": 37,
+      "readErrors": 0,
+      "matchingLines": 0,
+      "highestMusicIdInMasterFiles": 19580,
+      "highestMusicIdInOtherStagingFiles": 19718,
+      "method": "Case-insensitive text scan of full fetched file contents for 2Pac, 2 Pac, Tupac, Makaveli, Digital Underground, Thug Life, Afeni Shakur, All Eyez on Me, 2Pacalypse, Thugz Mansion, Ghetto Gospel, California Love, Dear Mama, Roland Bishop and Lesane Parish Crooks; numerical music ID maximum scan.",
+      "limitations": "Candidate retrieval only; not an exhaustive semantic comparison, not a live database check, and no separate review of film-franchise-audits changes."
     }
   },
   "lyrics": {
@@ -3617,6 +3630,6 @@
   "proposedIds": {
     "first": "music_19719",
     "last": "music_19878",
-    "status": "Provisional"
+    "status": "No conflicts found in 92 newer master files and 37 other staging files; provisional until complete integration validation."
   }
 }
