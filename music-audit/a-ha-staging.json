@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 251 written plus one picture; recorded wording and ID checks complete. Further factual/semantic/catalogue completeness review outstanding. Nothing connected.",
+  "status": "STAGING — 269 written plus one picture; latest 18 require external ID and normalized wording comparisons and cross-topic semantic review. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -5579,6 +5579,402 @@
         "Source: https://a-ha-live.com/morten-harket-singles/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20349",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's East of the Sun, West of the Moon?",
+      "answers": [
+        "12",
+        "4",
+        "21",
+        "32"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20350",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Memorial Beach?",
+      "answers": [
+        "7",
+        "17",
+        "25",
+        "40"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20351",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Minor Earth Major Sky?",
+      "answers": [
+        "9",
+        "16",
+        "27",
+        "49"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20352",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Lifelines?",
+      "answers": [
+        "23",
+        "38",
+        "52",
+        "67"
+      ],
+      "correctAnswer": "67",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20353",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Analogue?",
+      "answers": [
+        "24",
+        "8",
+        "36",
+        "48"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20354",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Cast in Steel?",
+      "answers": [
+        "3",
+        "8",
+        "14",
+        "25"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20355",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's The Definitive Singles Collection?",
+      "answers": [
+        "4",
+        "29",
+        "14",
+        "43"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20356",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Headlines and Deadlines?",
+      "answers": [
+        "5",
+        "23",
+        "41",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20357",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's 25?",
+      "answers": [
+        "10",
+        "3",
+        "19",
+        "32"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20358",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Ending on a High Note – The Final Concert?",
+      "answers": [
+        "12",
+        "43",
+        "27",
+        "65"
+      ],
+      "correctAnswer": "43",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20359",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the UK Albums Chart peak of a-ha's Time and Again: The Ultimate a-ha?",
+      "answers": [
+        "15",
+        "35",
+        "75",
+        "55"
+      ],
+      "correctAnswer": "75",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/26315/a-ha/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20360",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of Apparatjik's second studio album, commercially released in 2012?",
+      "answers": [
+        "We Are Here",
+        "White Xmas Lies",
+        "Living With Ourselves",
+        "Square Peg in a Round Hole"
+      ],
+      "correctAnswer": "Square Peg in a Round Hole",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Side Projects",
+        "Source: https://magnefuruholmen.com/biography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20361",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Under what name did Magne Furuholmen and Kjetil Bjerkestrand compose film and television music together?",
+      "answers": [
+        "Timbersound",
+        "Apparatjik",
+        "Bridges",
+        "Savoy"
+      ],
+      "correctAnswer": "Timbersound",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://www.nationaltheatret.no/om-oss/arkiv-skuespillere-og-kunstnerisk-lag/kjetil-bjerkestrand"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20362",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 1997 Norwegian television series featured music by Timbersound?",
+      "answers": [
+        "Lilyhammer",
+        "Hotel Oslo",
+        "Occupied",
+        "Norsemen"
+      ],
+      "correctAnswer": "Hotel Oslo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://www.dagbladet.no/kultur/hotel-oslo/65419947"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20363",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which song did Morten Harket record for the 1993 film Coneheads?",
+      "answers": [
+        "Only You",
+        "The Look of Love",
+        "Can't Take My Eyes Off You",
+        "Unchained Melody"
+      ],
+      "correctAnswer": "Can't Take My Eyes Off You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://a-hadiscography.com/mharket/othermh.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20364",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which 2014 Norwegian film had a soundtrack album by Magne Furuholmen?",
+      "answers": [
+        "Kon-Tiki",
+        "The Wave",
+        "The King's Choice",
+        "Beatles"
+      ],
+      "correctAnswer": "Beatles",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://a-ha-live.com/magne-furuholmen-albums/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20365",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian singer co-presented the 1996 Eurovision Song Contest with Ingvild Bryn?",
+      "answers": [
+        "Morten Harket",
+        "Magne Furuholmen",
+        "Jan Werner Danielsen",
+        "Alexander Rybak"
+      ],
+      "correctAnswer": "Morten Harket",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "eurovision",
+        "Source: https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20366",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian film released in 1994 featured a score by Magne Furuholmen and Kjetil Bjerkestrand?",
+      "answers": [
+        "Orions belte",
+        "Ti kniver i hjertet",
+        "Veiviseren",
+        "Elling"
+      ],
+      "correctAnswer": "Ti kniver i hjertet",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://a-hadiscography.com/magne/tkihal.htm"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -5614,8 +6010,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20348",
-    "status": "Recorded full archive, newer master, staging and picture wording/ID comparisons passed; provisional until integration."
+    "last": "music_20366",
+    "status": "First 251 written questions and picture have recorded external validation; newest 18 have only internal and targeted archive content review; IDs provisional pending external checks."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -5701,7 +6097,7 @@
       "https://a-ha-live.com/morten-harket-singles/",
       null
     ],
-    "wholeBank": "All 251 written and one picture record have recorded archive, newer master, staging and held picture checks for exact IDs and normalised wording; legacy duplicate replacement separately staged. Comprehensive factual, semantic and catalogue completeness not certified.",
+    "wholeBank": "Recorded full external checks cover first 251 written questions and one picture only; 18 latest additions await external comparisons.",
     "targetedFactual": "Verified group Spellemann results against official archive; Japan Gold Disc pop group award against official 1989 archive; Official Charts three-week Take On Me number-two run, 1985 sales ranking, Cosy Prisons peak, later album chart peaks; BMI 2026 11 million milestone; original 1984/1985 UK Take On Me B-sides; Rockheim 2011 induction; 2016 live EP against Record Store Day. Remaining claims not comprehensively independently checked. Further checks on 2 December 2026: official a-ha timeline confirms Perth first live concert and Australian Countdown award; official MTV Unplugged release confirms Even Ormestad acoustic bass; official Spellemann 1995 archive confirms Harket's four awards; official a-ha video description confirms AMA nomination; contemporary Music Week text dated 9 April 1988 confirms Ivor nomination (PDF screenshot unavailable); Guardian interview, official Hold Me video and retailer track list corroborate Human Grace date, label and daughters' contributions. Other claims still require review. Additional targeted checks confirmed UK singles peaks and first three album peaks against Official Charts, 1987 BRIT nomination, Bodø recording, six-LP box, Driftwood on the 2010 deluxe edition, Paralympics song, 1985 Spellemann entries, Memorial Beach and Lifelines production details, Analogue producers, Foot of the Mountain mixing, MTV 1986 six plus two awards, Norwegian-language solo albums and Guinness 20.2-second note. Corrected reversed duplicate distractor in music_20181 and improved two source tags. No question stems, correct answers or IDs changed.",
     "staging": "All 40 other staging JSON files (5,242 question records) passed before revisions; both revised questions rechecked across all 40 on 2 December 2026 with no normalized wording or explicit ID conflicts and no matching related facts under targeted artist/Perth/Ormestad/concert search. Reciprocal Alison Moyet fact resolved by repurposing music_20172.",
     "archive": "All 171 records checked against 81,965 questions in 804 loaded ZIP packs using normalized wording fingerprints and exact IDs: no matches. 14 related records reviewed, including 13 original music questions and tv_55358 (Bunty Bailey reciprocal video fact). music_20138 repurposed to first live concert city; replacement wording independently checked against all 81,965 archive records with no match.",
@@ -5826,6 +6222,24 @@
         }
       ],
       "status": "Verified candidate omissions in staging only; additions not assigned IDs or included until targeted archive and staging semantic comparisons. No questions changed. Comprehensive audit still open."
+    },
+    "coverageGapAdditions": {
+      "count": 18,
+      "range": [
+        "music_20349",
+        "music_20366"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/26315/a-ha/",
+        "https://magnefuruholmen.com/biography/",
+        "https://www.nationaltheatret.no/om-oss/arkiv-skuespillere-og-kunstnerisk-lag/kjetil-bjerkestrand",
+        "https://www.dagbladet.no/kultur/hotel-oslo/65419947",
+        "https://a-hadiscography.com/mharket/othermh.htm",
+        "https://a-ha-live.com/magne-furuholmen-albums/",
+        "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996",
+        "https://a-hadiscography.com/magne/tkihal.htm"
+      ],
+      "status": "Source checked using Official Charts main albums chart (not midweek, physical or downloads charts), Furuholmen biography, Nationaltheatret, contemporary Dagbladet, solo discographies and Eurovision contest reference. Targeted raw-text search of archived quiz pack files for artist, member and project names found no matching new facts. Internal normalized stem/ID and answer-option checks passed. Full external normalized wording and ID comparisons against archive, newer master, other staging, held pictures outstanding for these 18 only. Cross-topic semantic review for Eurovision and soundtracks still required, including alternate title wording."
     }
   },
   "lyrics": {
