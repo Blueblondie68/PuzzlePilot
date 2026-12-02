@@ -4374,5 +4374,29 @@ module.exports = [
             "Production",
             "Source: https://amblin.com/movie/men-in-black-international/"
         ]
+    },
+    {
+        "id": "film_10882",
+        "question": "Which Grammy category nominated Danny Elfman’s instrumental main theme from Men in Black in 1998?",
+        "answers": [
+            "Best Pop Instrumental Performance",
+            "Best Instrumental Composition Written for a Motion Picture or for Television",
+            "Best Rap Solo Performance",
+            "Best Song Written Specifically for a Motion Picture or for Television"
+        ],
+        "correctAnswer": "Best Instrumental Composition Written for a Motion Picture or for Television",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Men in Black",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black",
+            "1997",
+            "Science Fiction",
+            "Comedy",
+            "Awards",
+            "Source: https://www.grammy.com/songs/men-in-black-main-theme-track/"
+        ]
     }
 ];
