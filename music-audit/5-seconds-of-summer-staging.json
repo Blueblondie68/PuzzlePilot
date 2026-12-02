@@ -1,7 +1,7 @@
 {
   "artist": "5 Seconds of Summer",
   "proposedPack": 863,
-  "status": "STAGING — newer master comparisons passed; held-pack and targeted factual/semantic checks pending. Not connected.",
+  "status": "STAGING — targeted factual corrections saved; final held picture branch and revised wording checks pending. Not connected.",
   "originalPacks": [
     123,
     148
@@ -1178,7 +1178,7 @@
       "id": "music_20036",
       "category": "Music",
       "topic": "5 Seconds of Summer",
-      "question": "Which four-track EP did 5 Seconds of Summer release in 2012?",
+      "question": "Which four-track EP did 5 Seconds of Summer release in December 2012?",
       "answers": [
         "Somewhere New",
         "She's Kinda Hot",
@@ -1192,7 +1192,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "EPs",
-        "Source: https://music.apple.com/us/album/somewhere-new-ep/1440876270"
+        "Source: https://en.wikipedia.org/wiki/Somewhere_New_(EP)"
       ],
       "dailyEligible": true
     },
@@ -1786,7 +1786,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "EPs",
-        "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
+        "Source: https://music.apple.com/us/album/unplugged-ep/1440899778"
       ],
       "dailyEligible": true
     },
@@ -1984,7 +1984,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "Live releases",
-        "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
+        "Source: https://tv.apple.com/gb/movie/how-did-we-end-up-here-live-at-wembley-arena/umc.cmc.5mj2v2gkihhjxc1x6882gljb7"
       ],
       "dailyEligible": true
     },
@@ -2270,7 +2270,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "2026 releases",
-        "Source: https://www.universalmusic.ca/2026/08/14/5-seconds-of-summer-bring-clubsos-to-life-with-evolve-clubsos-vol-1-out-now/"
+        "Source: https://www.qobuz.com/dk-en/album/evolve-5-seconds-of-summer/keh4dbtrr9k8o"
       ],
       "dailyEligible": true
     },
@@ -2292,7 +2292,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "2026 releases",
-        "Source: https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0"
+        "Source: https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859"
       ],
       "dailyEligible": true
     },
@@ -2534,7 +2534,7 @@
         "5 Seconds of Summer",
         "Artist: 5 Seconds of Summer",
         "Live performances",
-        "Source: https://www.aria.com.au/awards/news/and-the-aria-award-goes-to"
+        "Source: https://www.theguardian.com/music/live/2018/nov/28/aria-awards-2018-red-carpet-5-seconds-of-summer-amy-shark-courtney-barnett-all-winners-live?filterKeyEvents=false&page=with%3Ablock-5bfe58efe4b0de80e896e094"
       ],
       "dailyEligible": true
     }
@@ -2591,12 +2591,18 @@
       "https://en.wikipedia.org/wiki/Calm_(album)",
       "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer",
       "https://www.aria.com.au/awards/news/and-the-aria-award-goes-to",
-      "https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0"
+      "https://readdork.com/news/5-seconds-of-summer-clubsos-vol-1-remix-ep-7dbb66e0e0",
+      "https://en.wikipedia.org/wiki/Somewhere_New_(EP)",
+      "https://music.apple.com/us/album/unplugged-ep/1440899778",
+      "https://tv.apple.com/gb/movie/how-did-we-end-up-here-live-at-wembley-arena/umc.cmc.5mj2v2gkihhjxc1x6882gljb7",
+      "https://www.qobuz.com/dk-en/album/evolve-5-seconds-of-summer/keh4dbtrr9k8o",
+      "https://www.theguardian.com/music/live/2018/nov/28/aria-awards-2018-red-carpet-5-seconds-of-summer-amy-shark-courtney-barnett-all-winners-live?filterKeyEvents=false&page=with%3Ablock-5bfe58efe4b0de80e896e094"
     ],
-    "wholeBank": "Original index, archive, other music staging and newer master pack comparisons passed; held packs outside checked branches and targeted semantic/factual verification still pending. Not connected.",
+    "wholeBank": "Prior index, archive, music staging and newer master exact-wording/ID checks recorded. Revised wording requires rerun; held picture branch and exhaustive factual/semantic checks remain outstanding.",
     "archive": "Passed normalized wording fingerprint and exact ID checks for all 115 written questions and 1 picture question against 81,965 questions in 804 packs in the 30 November library ZIP PuzzlePilot-master(1).zip. No collisions; all packs loaded.",
     "staging": "Passed normalized wording and explicit ID comparisons against 39 other JSON staging files containing 5,126 question records (including records without assigned IDs). No explicit ID references within music_19983–music_20097 found. Related Aloe Blacc chart question tests a distinct fact.",
-    "newerMaster": "Passed normalized wording and exact ID comparisons against 75 present master packs numbered 805–920, checked 2 December 2026; no collisions or question-text references to the band or four members detected."
+    "newerMaster": "Passed normalized wording and exact ID comparisons against 75 present master packs numbered 805–920, checked 2 December 2026; no collisions or question-text references to the band or four members detected.",
+    "targetedFactual": "2 Dec: ARIA 2018 and 2026 results, MTV and Kerrang awards, Royal Albert Hall recording, solo UK chart peak, 2012 EPs, Youngblood producers, fourth UK number one, and 2026 remix count/date checked against named sources. Clarified the two 2012 EPs; updated source links. Other factual claims not independently reverified in this pass."
   },
   "lyrics": {
     "status": "No eligible source established; research pending."
