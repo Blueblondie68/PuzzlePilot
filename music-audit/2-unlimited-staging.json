@@ -1,7 +1,7 @@
 {
   "artist": "2 Unlimited",
   "proposedPack": 857,
-  "status": "STAGING — 129 written questions. Official UK chart peaks checked, awards sources strengthened, Monte Carlo wording clarified. Saved ZIP exported without errors and artist-specific references reviewed. Current newer packs, individual release claims, final IDs and pictures integration outstanding.",
+  "status": "STAGING — 129 written questions, 19 missing titles; no eligible lyrics identified. Provisional IDs allocated; final release-specific factual checks and picture integration pending. Not connected.",
   "originalPacks": [
     23,
     25,
@@ -10,6 +10,7 @@
   "originalIndexedCount": 14,
   "questions": [
     {
+      "id": "music_19581",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which Belgian city was the 2 Unlimited project founded?",
@@ -31,6 +32,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19582",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which two Belgian producers created 2 Unlimited?",
@@ -52,6 +54,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19583",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who was the original male rapper in 2 Unlimited?",
@@ -73,6 +76,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19584",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who was the original female vocalist in 2 Unlimited?",
@@ -94,6 +98,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19585",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which project did De Coster and Wilde work on before 2 Unlimited?",
@@ -115,6 +120,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19586",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which year was 2 Unlimited formed?",
@@ -136,6 +142,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19587",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What form did Get Ready for This originally take before vocals were added?",
@@ -157,6 +164,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19588",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What job did Anita Doth have before joining 2 Unlimited?",
@@ -178,6 +186,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19589",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Belgian record label originally signed 2 Unlimited?",
@@ -199,6 +208,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19590",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which UK label released the early 2 Unlimited singles?",
@@ -220,6 +230,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19591",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which year did Ray Slijngaard and Anita Doth first leave 2 Unlimited?",
@@ -241,6 +252,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19592",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which two singers fronted the 1998 incarnation of 2 Unlimited?",
@@ -262,6 +274,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19593",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which Belgian town did Ray and Anita reunite on stage in April 2009?",
@@ -283,6 +296,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19594",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Under what name did the original 2 Unlimited performers release music together in 2010?",
@@ -304,6 +318,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19595",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of Ray & Anita's 2010 comeback single?",
@@ -325,6 +340,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19596",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which year did Ray and Anita regain the use of the 2 Unlimited name for their performances?",
@@ -346,6 +362,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19597",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "At which Antwerp venue did the reunited 2 Unlimited give their first full band concert in March 2013?",
@@ -367,6 +384,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19598",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who was announced as Anita Doth's replacement in August 2016?",
@@ -388,6 +406,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19599",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of 2 Unlimited's debut studio album?",
@@ -409,6 +428,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19600",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which year did 2 Unlimited release their fourth studio album, II?",
@@ -430,6 +450,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19601",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of 2 Unlimited's first greatest hits album, released in 1995?",
@@ -451,6 +472,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19602",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album introduced No Limit, Tribal Dance and Faces?",
@@ -472,6 +494,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19603",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited studio album features No One and Nothing Like the Rain?",
@@ -493,6 +516,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19604",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which single introduced the 1998 line-up of 2 Unlimited?",
@@ -514,6 +538,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19605",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single followed Jump for Joy in 1996?",
@@ -535,6 +560,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19606",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single spent five weeks at number one in the UK in 1993?",
@@ -556,6 +582,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19607",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many separate weeks did Get Ready for This spend at number two in the UK in 1991?",
@@ -577,6 +604,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19608",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which record was at number one when Get Ready for This first reached number two in October 1991?",
@@ -598,6 +626,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19609",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which record kept Get Ready for This at number two on its return to that position in November 1991?",
@@ -619,6 +648,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19610",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Wet Wet Wet single prevented Twilight Zone from reaching UK number one in 1992?",
@@ -640,6 +670,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19611",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many weeks did Twilight Zone spend at number two in the UK?",
@@ -661,6 +692,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19612",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which was the first 2 Unlimited album to top the UK Albums Chart?",
@@ -682,6 +714,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19613",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 1994 2 Unlimited studio album also topped the UK Albums Chart?",
@@ -703,6 +736,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19614",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the UK Albums Chart peak of 2 Unlimited's debut Get Ready?",
@@ -724,6 +758,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19615",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the UK Albums Chart peak of Hits Unlimited?",
@@ -745,6 +780,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19616",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Dutch music prize did 2 Unlimited win in 1994?",
@@ -766,6 +802,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19617",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Smash Hits award did 2 Unlimited win in 1992?",
@@ -787,6 +824,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19618",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Smash Hits award did 2 Unlimited win in 1993?",
@@ -808,6 +846,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19619",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "At the 1995 World Music Awards, 2 Unlimited won an award for the best-selling artist from which region?",
@@ -829,6 +868,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19620",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited song reached number 38 on the US Billboard Hot 100?",
@@ -850,6 +890,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19621",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 1992 2 Unlimited single reached number one in the Netherlands?",
@@ -871,6 +912,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19622",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited compilation released exclusively in Japan in 2001 contained new remixes?",
@@ -892,6 +934,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19623",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of the 2003 reworking of No Limit?",
@@ -913,6 +956,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19624",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which DJ released a remix of Get Ready for This in 2013?",
@@ -934,6 +978,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19625",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited song appears in Just Dance 3?",
@@ -955,6 +1000,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19626",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited song appears in Just Dance 4?",
@@ -976,6 +1022,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19627",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which film featured Ray & Anita's Nothing 2 Lose as its lead soundtrack track?",
@@ -997,6 +1044,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19628",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: Get Ready for ___.",
@@ -1018,6 +1066,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19629",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: The Magic ___.",
@@ -1039,6 +1088,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19630",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Rougher Than the ___.",
@@ -1060,6 +1110,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19631",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Eternally ___.",
@@ -1081,6 +1132,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19632",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: Tribal ___.",
@@ -1102,6 +1154,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19633",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: Maximum ___.",
@@ -1123,6 +1176,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19634",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: Let the Beat Control Your ___.",
@@ -1144,6 +1198,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19635",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Break the ___.",
@@ -1165,6 +1220,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19636",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Invite Me to ___.",
@@ -1186,6 +1242,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19637",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Kiss Me ___ Me.",
@@ -1207,6 +1264,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19638",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Throw the ___ Down.",
@@ -1228,6 +1286,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19639",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: Nothing Like the ___.",
@@ -1249,6 +1308,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19640",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Burning Like ___.",
@@ -1270,6 +1330,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19641",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Tuning Into Something ___.",
@@ -1291,6 +1352,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19642",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Escape in ___.",
@@ -1312,6 +1374,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19643",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Info ___.",
@@ -1333,6 +1396,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19644",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited single title: The Edge of ___.",
@@ -1354,6 +1418,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19645",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Back into the ___.",
@@ -1375,6 +1440,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19646",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Complete the 2 Unlimited track title: Be Free ___.",
@@ -1396,6 +1462,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19647",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album includes the track Contrast?",
@@ -1417,6 +1484,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19648",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album contains the track Mysterious?",
@@ -1438,6 +1506,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19649",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album features the track R.U.O.K.?",
@@ -1459,6 +1528,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19650",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album contains Hypnotised and Sensuality?",
@@ -1480,6 +1550,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19651",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited album features Closer 2U and Move On Up?",
@@ -1501,6 +1572,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19652",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which track closes the original ten-track edition of 2 Unlimited's album II?",
@@ -1522,6 +1594,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19653",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "At which studio was the 2 Unlimited album II recorded?",
@@ -1543,6 +1616,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19654",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who played guitar on selected tracks of 2 Unlimited's album II?",
@@ -1564,6 +1638,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19655",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who is credited with programming and arranging the album II?",
@@ -1585,6 +1660,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19656",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who mixed 2 Unlimited's album II?",
@@ -1606,6 +1682,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19657",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Who is credited as vocal producer on the 2 Unlimited album II?",
@@ -1627,6 +1704,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19658",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single featured Get Ready for No Limits (Murphy's Megamix Part 2)?",
@@ -1648,6 +1726,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19659",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single featured the Trance Thing and Tribal Thing mixes?",
@@ -1669,6 +1748,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19660",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which German dance act remixed Wanna Get Up by 2 Unlimited?",
@@ -1690,6 +1770,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19661",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Belgian dance act supplied a remix of 2 Unlimited's Never Surrender?",
@@ -1711,6 +1792,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19662",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Workaholic by 2 Unlimited achieve?",
@@ -1732,6 +1814,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19663",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did The Magic Friend by 2 Unlimited achieve?",
@@ -1753,6 +1836,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19664",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Tribal Dance by 2 Unlimited achieve?",
@@ -1774,6 +1858,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19665",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Faces by 2 Unlimited achieve?",
@@ -1795,6 +1880,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19666",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Maximum Overdrive by 2 Unlimited achieve?",
@@ -1816,6 +1902,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19667",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Let the Beat Control Your Body by 2 Unlimited achieve?",
@@ -1837,6 +1924,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19668",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did The Real Thing by 2 Unlimited achieve?",
@@ -1858,6 +1946,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19669",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did No One by 2 Unlimited achieve?",
@@ -1879,6 +1968,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19670",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Here I Go by 2 Unlimited achieve?",
@@ -1900,6 +1990,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19671",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Do What's Good for Me by 2 Unlimited achieve?",
@@ -1921,6 +2012,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19672",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What UK singles chart peak did Wanna Get Up by 2 Unlimited achieve?",
@@ -1942,6 +2034,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19673",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What position did Wanna Get Up reach on the UK Independent Singles Chart?",
@@ -1963,6 +2056,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19674",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which category were 2 Unlimited nominated at the inaugural MTV Europe Music Awards in 1994?",
@@ -1984,6 +2078,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19675",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which act won the Best Dance category at the 1994 MTV Europe Music Awards ahead of nominees including 2 Unlimited?",
@@ -2005,6 +2100,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19676",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many new songs were included on the 1995 greatest hits collection Hits Unlimited?",
@@ -2026,6 +2122,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19677",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which singer was introduced as the newest member of 2 Unlimited on their official YouTube channel in 2022?",
@@ -2047,6 +2144,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19678",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Bizz Nizz single reached the UK top ten before the formation of 2 Unlimited?",
@@ -2068,6 +2166,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19679",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of the unreleased Bizz Nizz recording on which the producers had previously worked with Ray Slijngaard?",
@@ -2089,6 +2188,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19680",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which classical composer's Toccata and Fugue in D minor inspired The Real Thing by 2 Unlimited?",
@@ -2110,6 +2210,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19681",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which word replaced Beat in the French-market title of Let the Beat Control Your Body?",
@@ -2131,6 +2232,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19682",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Where was the release party for Real Things held in 1994?",
@@ -2152,6 +2254,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19683",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Australian island was used as a location for the No One music video?",
@@ -2173,6 +2276,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19684",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of the interactive CD-i release featuring 2 Unlimited videos, music and background information?",
@@ -2194,6 +2298,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19685",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which organisation received the prize money from 2 Unlimited's 1994 Popprijs award?",
@@ -2215,6 +2320,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19686",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which earlier 2 Unlimited song was reworked for the 1995 promotional single Kids Like You and Me?",
@@ -2236,6 +2342,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19687",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which British sitcom did 2 Unlimited make an appearance in the 1990s?",
@@ -2257,6 +2364,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19688",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which country's Pinnacle Desert and Wave Rock appear in the video for The Magic Friend?",
@@ -2278,6 +2386,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19689",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single included a Speedaumatic remix?",
@@ -2299,6 +2408,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19690",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which single featured Murphy's Megamix and the Automatic Megamix on a release?",
@@ -2320,6 +2430,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19691",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single included the Doc Baron remix?",
@@ -2341,6 +2452,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19692",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single featured the MTV Partyzone Megamix?",
@@ -2362,6 +2474,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19693",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 1998 single was issued with a Fiocco remix?",
@@ -2383,6 +2496,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19694",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single included the Aural Pleasure Mix?",
@@ -2404,6 +2518,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19695",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the title of the 2004 CD and DVD retrospective by 2 Unlimited?",
@@ -2425,6 +2540,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19696",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited hit was reworked under a title ending in 2.4 in 2004?",
@@ -2446,6 +2562,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19697",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which year did 2 Unlimited release the digital compilation Unlimited Hits and Remixes?",
@@ -2467,6 +2584,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19698",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many weeks did No Limits spend at number one on the official UK Albums Chart?",
@@ -2488,6 +2606,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19699",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 1994 single by 2 Unlimited reached number one on the Dutch Top 40?",
@@ -2509,6 +2628,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19700",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which European country gave Wanna Get Up a number three chart peak in 1998?",
@@ -2530,6 +2650,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19701",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 1993 2 Unlimited single topped the Spanish singles chart?",
@@ -2551,6 +2672,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19702",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many consecutive World Music Awards did 2 Unlimited win between 1993 and 1995?",
@@ -2572,6 +2694,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19703",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "In which city did 2 Unlimited receive their third World Music Award in 1995?",
@@ -2593,6 +2716,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19704",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "What was the name of Anita Doth's all-female group before she joined 2 Unlimited?",
@@ -2614,6 +2738,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19705",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which 2 Unlimited single reached number 49 on the US Billboard Hot 100?",
@@ -2635,6 +2760,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19706",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Where did Get Ready for This finish in the official list of the UK's best-selling singles of 1991?",
@@ -2656,6 +2782,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19707",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which nationality was specified in the best-selling artist category won by 2 Unlimited at the 1993 World Music Awards?",
@@ -2677,6 +2804,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19708",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "Which Super Nintendo game used reworked tracks from 2 Unlimited's debut album for its American soundtrack?",
@@ -2698,6 +2826,7 @@
       "dailyEligible": true
     },
     {
+      "id": "music_19709",
       "category": "Music",
       "topic": "2 Unlimited",
       "question": "How many weeks did Real Things spend at number one on the main UK Albums Chart?",
@@ -2741,9 +2870,21 @@
       "https://www.musicianguide.com/biographies/1608000002/2-Unlimited.html",
       "https://en.wikipedia.org/wiki/1994_MTV_Europe_Music_Awards",
       "https://3voor12.vpro.nl/artikelen/voorpublicatie-mary-go-wild-over-de-grootste-dance-hits-van-de-90s"
-    ]
+    ],
+    "newerPackReview": {
+      "scope": "59 master packs numbered 788–855 and 36 other music-audit JSON files",
+      "method": "artist and core personnel string scan; music ID maximum checked",
+      "matches": 0,
+      "maxMusicId": 19580,
+      "limitations": "Not a complete semantic duplicate audit; no direct live database access."
+    }
   },
   "lyrics": {
     "status": "No public-domain or expressly licensed lyrics identified yet; no lyric questions added."
+  },
+  "proposedIds": {
+    "first": "music_19581",
+    "last": "music_19709",
+    "status": "Provisional; highest music ID in compared master music packs and staging files was 19580"
   }
 }
