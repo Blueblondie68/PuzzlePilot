@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 269 written plus one picture; factual review clarified one stem (music_20188), external check required for that stem only. Remaining specific coverage gaps recorded. Nothing connected.",
+  "status": "STAGING — 275 written plus one picture; six additional questions and one revised stem require external validation. Nothing connected.",
   "originalPacks": [
     7,
     9,
@@ -5977,6 +5977,138 @@
         "Source: https://magnefuruholmen.com/biography/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20367",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian prize did Morten Harket accept on behalf of a-ha in August 1987?",
+      "answers": [
+        "Peer Gynt Prize",
+        "Edvard Prize",
+        "Polar Music Prize",
+        "Nordic Council Music Prize"
+      ],
+      "correctAnswer": "Peer Gynt Prize",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://staging.a-ha.com/story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20368",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the title of the soundtrack album by Magne Furuholmen, Kjetil Bjerkestrand and Freddie Wadling for the film 1732 Høtten?",
+      "answers": [
+        "Hotel Oslo",
+        "Hermetic",
+        "Dragonfly",
+        "Beatles"
+      ],
+      "correctAnswer": "Hermetic",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20369",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Swedish singer collaborated with Magne Furuholmen and Kjetil Bjerkestrand on Hermetic?",
+      "answers": [
+        "Mikael Rickfors",
+        "Björn Skifs",
+        "Freddie Wadling",
+        "Tomas Ledin"
+      ],
+      "correctAnswer": "Freddie Wadling",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20370",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "Which Norwegian music prize did the composers of Hotel Oslo receive in 1998?",
+      "answers": [
+        "Peer Gynt Prize",
+        "Polar Music Prize",
+        "Grammy Award",
+        "Edvard Prize"
+      ],
+      "correctAnswer": "Edvard Prize",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20371",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "In which category was Hermetic nominated at the 1999 Spellemann awards?",
+      "answers": [
+        "Open category",
+        "Pop group",
+        "Rock",
+        "Jazz"
+      ],
+      "correctAnswer": "Open category",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Awards",
+        "Source: https://spellemann.no/arkiv/?order=klasse&pg=24"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20372",
+      "category": "Music",
+      "topic": "a-ha",
+      "question": "What was the English title of the 2001 soundtrack album for Øyenstikker by Magne Furuholmen and Kjetil Bjerkestrand?",
+      "answers": [
+        "Butterfly",
+        "Dragonfly",
+        "Hermetic",
+        "Hotel Oslo"
+      ],
+      "correctAnswer": "Dragonfly",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "a-ha",
+        "Artist: a-ha",
+        "Soundtracks",
+        "Source: https://a-ha-live.com/magne-furuholmen-albums/"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureQuestions": [
@@ -6012,8 +6144,8 @@
   },
   "proposedIds": {
     "first": "music_20098",
-    "last": "music_20366",
-    "status": "Recorded external wording and ID checks passed through music_20366; provisional pending integration."
+    "last": "music_20372",
+    "status": "Prior IDs validated through music_20366; six additional IDs provisional pending external checks."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -6278,6 +6410,21 @@
         "Peer Gynt award (1987, confirmed in official band timeline), further awards list entries and additional Timbersound catalogue (Hermetic, Dragonfly) not yet represented. Check existing bank and verify individual claims before adding.",
         "No exhaustive track-by-track or independent verification of every earlier question claimed."
       ]
+    },
+    "awardsAndSoundtrackClosure": {
+      "count": 6,
+      "range": [
+        "music_20367",
+        "music_20372"
+      ],
+      "sources": [
+        "https://staging.a-ha.com/story",
+        "https://vinterfestspill.no/kjetil-bjerkestrand-2026/",
+        "https://spellemann.no/arkiv/?order=klasse&pg=24",
+        "https://a-ha-live.com/magne-furuholmen-albums/"
+      ],
+      "checked": "Official band timeline, Norwegian festival artist biography, Spellemann official archive and specialist album catalogue confirm facts. Targeted raw-text search across 804 archive pack files for Peer Gynt, Timbersound, Hermetic, Bjerkestrand, 1732 Høtten, Øyenstikker, Freddie Wadling, Edvard Prize, Living With Ourselves and proposed IDs yielded no matches. Internal uniqueness and format checks passed.",
+      "remaining": "External wording and ID checks for six additions plus revised stem music_20188 only; no claim of exhaustive coverage."
     }
   },
   "lyrics": {
