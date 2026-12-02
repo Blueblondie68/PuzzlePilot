@@ -1,7 +1,7 @@
 {
   "artist": "3 Doors Down",
   "proposedPack": 861,
-  "status": "STAGING — 100 written questions, 11 missing titles, one picture question. Saved archive candidate comparison and targeted factual checks complete; newer pack, staging and exhaustive semantic comparisons and remaining factual coverage pending. Not connected.",
+  "status": "STAGING — 100 written questions, 11 missing titles, one picture question. Saved archive and newer master/staging reference comparisons completed. Exhaustive semantic and catalogue completeness not certified. Not connected.",
   "originalPacks": [
     111
   ],
@@ -2289,6 +2289,19 @@
         "music_19979",
         "music_19982"
       ]
+    },
+    "newerRepositoryComparison": {
+      "masterCommit": "314a136cde1884f736e122e9821b34f4fadfb89c",
+      "masterPackFiles": 92,
+      "masterPackRange": "788–920 (all existing files within range)",
+      "stagingCommit": "efb9dea04f25f7df5d71a30c307a8d3314faf5be",
+      "otherStagingFiles": 38,
+      "readErrors": 0,
+      "matchingLines": 0,
+      "highestMusicIdInMasterFiles": 19580,
+      "highestMusicIdInOtherStagingFiles": 19882,
+      "method": "Full-file case-insensitive scans for 3 Doors Down, three doors down, member names, Escatawpa, selected distinctive releases and songs; numerical music ID maximum comparison.",
+      "limitations": "Reference-based candidate retrieval, not exhaustive semantic equivalence or direct live database validation. Does not independently scan film audit branch changes."
     }
   },
   "lyrics": {
@@ -2302,7 +2315,7 @@
   "proposedIds": {
     "first": "music_19883",
     "last": "music_19982",
-    "status": "Provisional; allocated after 2Pac staging range."
+    "status": "No conflict in compared master and staging files; provisional pending deployment validation."
   },
   "pictureQuestions": [
     {
