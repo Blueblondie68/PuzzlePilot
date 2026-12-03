@@ -674,11 +674,11 @@ module.exports = [
         "correctAnswer": "Alice’s sister",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -696,11 +696,11 @@ module.exports = [
         "correctAnswer": "Dinah",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -718,11 +718,11 @@ module.exports = [
         "correctAnswer": "Her tears",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -740,11 +740,11 @@ module.exports = [
         "correctAnswer": "The Dodo",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -762,11 +762,11 @@ module.exports = [
         "correctAnswer": "Mary Ann",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -784,11 +784,11 @@ module.exports = [
         "correctAnswer": "They decide she is a weed",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -806,11 +806,11 @@ module.exports = [
         "correctAnswer": "Pieces of his mushroom",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -828,11 +828,11 @@ module.exports = [
         "correctAnswer": "White roses",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -850,11 +850,11 @@ module.exports = [
         "correctAnswer": "Her sister",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Storyline",
             "Source: https://catalog.afi.com/Film/50010-ALICE-INWONDERLAND"
@@ -872,11 +872,11 @@ module.exports = [
         "correctAnswer": "Verna Felton",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Cast",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -894,11 +894,11 @@ module.exports = [
         "correctAnswer": "Bill Thompson",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Cast",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -916,11 +916,11 @@ module.exports = [
         "correctAnswer": "Jerry Colonna",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Cast",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -938,11 +938,11 @@ module.exports = [
         "correctAnswer": "Clyde Geronimi, Hamilton Luske and Wilfred Jackson",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Production",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -960,11 +960,11 @@ module.exports = [
         "correctAnswer": "Mary Pickford",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Production",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -982,11 +982,11 @@ module.exports = [
         "correctAnswer": "Bob Hilliard and Sammy Fain",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (1951)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (1951)",
             "1951",
             "Music",
             "Source: https://d23.com/a-to-z/alice-in-wonderland-film/"
@@ -1004,11 +1004,11 @@ module.exports = [
         "correctAnswer": "The Oraculum",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1026,11 +1026,11 @@ module.exports = [
         "correctAnswer": "A cake labelled Eat Me",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1048,11 +1048,11 @@ module.exports = [
         "correctAnswer": "Bayard",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1070,11 +1070,11 @@ module.exports = [
         "correctAnswer": "She returns its eye",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1092,11 +1092,11 @@ module.exports = [
         "correctAnswer": "The Cheshire Cat",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1114,11 +1114,11 @@ module.exports = [
         "correctAnswer": "The Jabberwocky’s blood",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1136,11 +1136,11 @@ module.exports = [
         "correctAnswer": "Exile with the Knave of Hearts",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1158,11 +1158,11 @@ module.exports = [
         "correctAnswer": "Anne Hathaway",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Cast",
             "Source: https://movies.disney.com/alice-in-wonderland-2010"
@@ -1180,11 +1180,11 @@ module.exports = [
         "correctAnswer": "Johnny Depp",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Cast",
             "Source: https://movies.disney.com/alice-in-wonderland-2010"
@@ -1202,11 +1202,11 @@ module.exports = [
         "correctAnswer": "Matt Lucas",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1224,11 +1224,11 @@ module.exports = [
         "correctAnswer": "Linda Woolverton",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Production",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
@@ -1246,11 +1246,11 @@ module.exports = [
         "correctAnswer": "Johnny Depp",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Alice in Wonderland",
+        "topic": "Alice in Wonderland (2010)",
         "category": "Film",
         "tags": [
             "Alice in Wonderland franchise",
-            "Film: Alice in Wonderland",
+            "Film: Alice in Wonderland (2010)",
             "2010",
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Alice_in_Wonderland_%282010_film%29"
