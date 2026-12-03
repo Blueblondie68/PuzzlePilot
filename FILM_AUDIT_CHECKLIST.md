@@ -129,7 +129,7 @@ Availability checked across repository branches before drafting. Continuing seri
 | 940 | Annabelle | 28 | 38 | 66 | Expanded the three solo films, including the Creation credits tag, the Higgins and Mullins links, and the Warrens’ artefacts. |
 | 942 | Ant-Man | 31 | 38 | 69 | Expanded all three films, including both credits sequences in the first film and Quantumania, and the sequel’s Ava and Janet storyline. |
 | 944 | Aquaman | 29 | 39 | 68 | Expanded both live-action films and both animated releases, including the two live-action credits scenes. |
-| 946 | Atlantis: The Lost Empire | 23 | — | — | Pending |
+| 946 | Atlantis: The Lost Empire | 23 | 30 | 53 | Expanded the original and all three Milo’s Return stories, with additional cast, music, production and sound award coverage. |
 | 948 | Avatar | 38 | — | — | Pending |
 | 950 | The Avengers | 62 | — | — | Pending |
 
