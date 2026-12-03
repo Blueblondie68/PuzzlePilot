@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "171 written questions and one recovered picture question staged. Archive and changed master/staging written ID and wording checks recorded. Wider factual, semantic and picture-bank checks pending; not deployed.",
+  "status": "171 written + 1 picture staged. Earlier archive, changed master and staging checks retained. Recovered JPEG renders successfully and 69 picture files checked at pinned snapshot. Targeted factual checks passed; comprehensive factual and cross-bank semantic certification still not established. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -4302,6 +4302,34 @@
         "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg"
       ],
       "scope": "Rechecked UK singles charts, three Kevin Godley Grammy nominations, official band history and film uses, and Commons photo attribution/licence. Branch comparisons at master ddce1d6, film cf31217, neon 410b24a and picture ca719e2 found no new music question files on film/neon branches; picture branch music-audit JSON blobs match music-audit-index. Historical picture files missing from picture branch; recovered 10cc only. Full cross-picture ID/wording review not completed; no full pixel decode. No written question changes."
+    },
+    "pictureFinal": {
+      "snapshot": "498920a6cba8c68e4f9efe18211413794272eaa0",
+      "filesCompared": 69,
+      "result": "No matching ID musicpic_00048, filename pp_98fd1cfa0160.jpg or revised exact stem in current picture snapshot. JPEG displayed successfully; 433 x 650, 53,213 bytes; source and licence confirmed.",
+      "source": "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg",
+      "scope": "Pinned snapshot only. Historical picture files absent from branch tree include 10cc; its own assets are now on music-audit-index."
+    },
+    "factualFinalFollowup": {
+      "date": "2026-12-03",
+      "checked": [
+        "Official Charts UK chart entries and official 2024 box-set details",
+        "Graham Gouldman official 18-date 2026 tour announcement",
+        "Recording Academy 1986, 1987 and 1989 Kevin Godley nominations",
+        "Official band biography and album commentary, late-era album production and soundtrack credits",
+        "Contemporary Billboard report and auction documentation corroborate Ivor Most Performed British Work and Best Pop Song; auction documentation also lists International Hit of the Year. Avoid total award-count item pending reconciliation."
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release",
+        "https://www.grahamgouldman.info/graham-gouldman-announces-heart-full-of-songs-tour-for-2026",
+        "https://www.grammy.com/artists/kevin-godley/12757/",
+        "https://www.10cc.world/biography",
+        "https://www.10cc.world/music",
+        "https://hansonsauctioneers.co.uk/music-fans-pay-thousands-for-10ccs-ivor-novello-award-and-mark-e-smiths-godlike-genius-award/",
+        "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+      ],
+      "remaining": "Broader semantic review, independent verification of remaining source-tagged questions and possible coverage gaps including further film/TV links, Ivor category and compilation/live catalogue. No extra questions added pending cross-bank checks."
     }
   },
   "pictureCandidate": {
@@ -4312,7 +4340,7 @@
     "licence": "CC BY 2.0",
     "author": "Brian Marks",
     "source": "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg",
-    "status": "Recovered from original historical commit 8791927162dd50e59ff9aa460b23f88c11e933bd. Restored original image and attribution on music-audit-index; revised stem to require the photograph. JPEG base64 retrieval, 53,213-byte count, SOI/EOI and 433 x 650 SOF dimensions checked; full pixel decode and cross-picture-bank ID review pending."
+    "status": "Recovered from 8791927162dd50e59ff9aa460b23f88c11e933bd. Recovered JPEG renders successfully from actual base64 bytes; attribution and CC BY 2.0 corroborated on Commons. No ID, filename or revised stem match in 69 picture-question files at 498920a6cba8c68e4f9efe18211413794272eaa0. Earlier archive check recorded no musicpic_00048 ID. Other historical missing picture files not restored here."
   },
   "pictureQuestions": [
     {
