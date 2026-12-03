@@ -1608,6 +1608,32 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17821"
+  },
+  {
+    "id": "musicpic_00025",
+    "category": "Music",
+    "topic": "Alvvays",
+    "question": "Which Canadian indie band is pictured performing at the Moore Theatre in Seattle?",
+    "answers": [
+      "Metric",
+      "Alvvays",
+      "Stars",
+      "The New Pornographers"
+    ],
+    "correctAnswer": "Alvvays",
+    "difficulty": "Medium",
+    "tags": [
+      "Alvvays",
+      "Music",
+      "Picture Identification",
+      "Artist: Alvvays",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Alvvays_(52517316141"
+    ],
+    "picture": {
+      "file": "pp_f4000fe5a224.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 module.exports = questions;

@@ -1650,6 +1650,32 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17395"
+  },
+  {
+    "id": "musicpic_00042",
+    "category": "Music",
+    "topic": "Allan Clarke",
+    "question": "Which singer from the Hollies is pictured in this 1974 TopPop still?",
+    "answers": [
+      "Graham Nash",
+      "Allan Clarke",
+      "Tony Hicks",
+      "Terry Sylvester"
+    ],
+    "correctAnswer": "Allan Clarke",
+    "difficulty": "Medium",
+    "tags": [
+      "Allan Clarke",
+      "Music",
+      "Picture Identification",
+      "Artist: Allan Clarke",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Allan_Clarke_-_TopPop_1974_4.png"
+    ],
+    "picture": {
+      "file": "pp_6eb45e66bb0e.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids=new Set(),texts=new Set();

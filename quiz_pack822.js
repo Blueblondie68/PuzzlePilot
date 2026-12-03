@@ -2235,6 +2235,32 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_17504"
+  },
+  {
+    "id": "musicpic_00032",
+    "category": "Music",
+    "topic": "Aloe Blacc",
+    "question": "Which singer is pictured performing at the Festival du Bout du Monde in Crozon in 2011?",
+    "answers": [
+      "John Legend",
+      "Aloe Blacc",
+      "Raphael Saadiq",
+      "Anthony Hamilton"
+    ],
+    "correctAnswer": "Aloe Blacc",
+    "difficulty": "Medium",
+    "tags": [
+      "Aloe Blacc",
+      "Music",
+      "Picture Identification",
+      "Artist: Aloe Blacc",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Festival_du_bout_du_Monde_2011_-_Aloe_Blacc_en_concert_le_6_ao%C3%BBt-_005.jpg"
+    ],
+    "picture": {
+      "file": "pp_32e3c393f613.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids=new Set(),texts=new Set();

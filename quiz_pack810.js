@@ -4392,6 +4392,32 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_16760"
+  },
+  {
+    "id": "musicpic_00021",
+    "category": "Music",
+    "topic": "Altered Images",
+    "question": "Which Altered Images singer is pictured at Let’s Rock Belfast?",
+    "answers": [
+      "Hazel O’Connor",
+      "Clare Grogan",
+      "Toyah Willcox",
+      "Kim Wilde"
+    ],
+    "correctAnswer": "Clare Grogan",
+    "difficulty": "Medium",
+    "tags": [
+      "Altered Images",
+      "Music",
+      "Picture Identification",
+      "Artist: Altered Images",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Altered_Images_at_Let's_Rock_Belfast.jpg"
+    ],
+    "picture": {
+      "file": "pp_abbaffcc5978.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids = new Set(), texts = new Set();
