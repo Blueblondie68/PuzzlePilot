@@ -268,7 +268,7 @@ module.exports = [
     },
     {
         "id": "film_12048",
-        "question": "Who produced Carry On Sergeant and the subsequent films in the series?",
+        "question": "Who produced Carry On Sergeant and the other 29 releases before the 1992 revival?",
         "answers": [
             "Peter Rogers",
             "Gerald Thomas",
