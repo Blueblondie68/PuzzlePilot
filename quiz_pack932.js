@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 23521)
-Total output lines: 2843
-
 // PuzzlePilot — Pack 932: The Addams Family
 'use strict';
 
@@ -1403,7 +1400,68 @@ module.exports = [
         "correctAnswer": "In empty graves",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "t…521 tokens truncated…   "Carel Struycken"
+        "topic": "The Addams Family (1991)",
+        "category": "Film",
+        "tags": [
+            "The Addams Family franchise",
+            "Film: The Addams Family (1991)",
+            "1991",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
+        ]
+    },
+    {
+        "id": "film_11570",
+        "question": "What restores Fester’s memory during the library storm in The Addams Family (1991)?",
+        "answers": [
+            "A blow from a falling bookcase",
+            "A potion from Granny",
+            "A lightning strike",
+            "An old home movie"
+        ],
+        "correctAnswer": "A lightning strike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Addams Family (1991)",
+        "category": "Film",
+        "tags": [
+            "The Addams Family franchise",
+            "Film: The Addams Family (1991)",
+            "1991",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
+        ]
+    },
+    {
+        "id": "film_11571",
+        "question": "What does Morticia show Gomez to announce her pregnancy in the final scene in The Addams Family (1991)?",
+        "answers": [
+            "A family portrait",
+            "A miniature coffin",
+            "A christening invitation",
+            "A knitted baby garment"
+        ],
+        "correctAnswer": "A knitted baby garment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Addams Family (1991)",
+        "category": "Film",
+        "tags": [
+            "The Addams Family franchise",
+            "Film: The Addams Family (1991)",
+            "1991",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
+        ]
+    },
+    {
+        "id": "film_11572",
+        "question": "Who plays the family’s neighbour Judge George Womack in The Addams Family (1991)?",
+        "answers": [
+            "Paul Benedict",
+            "Dan Hedaya",
+            "Christopher Lloyd",
+            "Carel Struycken"
         ],
         "correctAnswer": "Paul Benedict",
         "difficulty": "Medium",
