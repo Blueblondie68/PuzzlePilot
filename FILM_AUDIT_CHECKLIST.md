@@ -87,7 +87,7 @@ Pack numbers were checked against the current repository branches before draftin
 | Pack | Franchise | Progress |
 |---:|---|---|
 | 922 | 2001: A Space Odyssey / 2010 | Initial audit signed off for both released films. 47 verified questions (`c28aade`). Prior Kubrick directing question retained in Pack 14. |
-| 924 | 28 Days Later | Pending |
+| 924 | 28 Days Later | 50 sourced questions across all four released films (`b8c26ef`). Final location and coverage sign-off remains open. |
 | 926 | 48 Hrs. | Pending |
 | 928 | A Quiet Place | Pending |
 | 930 | Ace Ventura | Pending |
