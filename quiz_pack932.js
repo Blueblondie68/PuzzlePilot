@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 23521)
+Total output lines: 2843
+
 // PuzzlePilot — Pack 932: The Addams Family
 'use strict';
 
@@ -1158,11 +1161,11 @@ module.exports = [
         "correctAnswer": "Holding a séance",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1180,11 +1183,11 @@ module.exports = [
         "correctAnswer": "Psychiatrist",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1202,11 +1205,11 @@ module.exports = [
         "correctAnswer": "The Bermuda Triangle",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1224,11 +1227,11 @@ module.exports = [
         "correctAnswer": "Flora and Fauna Amor",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1246,11 +1249,11 @@ module.exports = [
         "correctAnswer": "The children’s school play",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1268,11 +1271,11 @@ module.exports = [
         "correctAnswer": "Vines",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1290,11 +1293,11 @@ module.exports = [
         "correctAnswer": "The graveyard",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1312,11 +1315,11 @@ module.exports = [
         "correctAnswer": "Cousin Itt",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1334,11 +1337,11 @@ module.exports = [
         "correctAnswer": "A motel",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1356,11 +1359,11 @@ module.exports = [
         "correctAnswer": "Thing",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1378,11 +1381,11 @@ module.exports = [
         "correctAnswer": "Hurricane Irene",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Storyline",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1400,77 +1403,16 @@ module.exports = [
         "correctAnswer": "In empty graves",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
-        "category": "Film",
-        "tags": [
-            "The Addams Family franchise",
-            "Film: The Addams Family",
-            "1991",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
-        ]
-    },
-    {
-        "id": "film_11570",
-        "question": "What restores Fester’s memory during the library storm in The Addams Family (1991)?",
-        "answers": [
-            "A blow from a falling bookcase",
-            "A potion from Granny",
-            "A lightning strike",
-            "An old home movie"
-        ],
-        "correctAnswer": "A lightning strike",
-        "difficulty": "Medium",
-        "dailyEligible": true,
-        "topic": "The Addams Family",
-        "category": "Film",
-        "tags": [
-            "The Addams Family franchise",
-            "Film: The Addams Family",
-            "1991",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
-        ]
-    },
-    {
-        "id": "film_11571",
-        "question": "What does Morticia show Gomez to announce her pregnancy in the final scene in The Addams Family (1991)?",
-        "answers": [
-            "A family portrait",
-            "A miniature coffin",
-            "A christening invitation",
-            "A knitted baby garment"
-        ],
-        "correctAnswer": "A knitted baby garment",
-        "difficulty": "Medium",
-        "dailyEligible": true,
-        "topic": "The Addams Family",
-        "category": "Film",
-        "tags": [
-            "The Addams Family franchise",
-            "Film: The Addams Family",
-            "1991",
-            "Storyline",
-            "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
-        ]
-    },
-    {
-        "id": "film_11572",
-        "question": "Who plays the family’s neighbour Judge George Womack in The Addams Family (1991)?",
-        "answers": [
-            "Paul Benedict",
-            "Dan Hedaya",
-            "Christopher Lloyd",
-            "Carel Struycken"
+        "t…521 tokens truncated…   "Carel Struycken"
         ],
         "correctAnswer": "Paul Benedict",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Cast",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1488,11 +1430,11 @@ module.exports = [
         "correctAnswer": "Dana Ivey",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Cast",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1510,11 +1452,11 @@ module.exports = [
         "correctAnswer": "Christopher Hart",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Cast",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1532,11 +1474,11 @@ module.exports = [
         "correctAnswer": "Caroline Thompson and Larry Wilson",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Production",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1554,11 +1496,11 @@ module.exports = [
         "correctAnswer": "Los Angeles",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Production",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -1576,11 +1518,11 @@ module.exports = [
         "correctAnswer": "Marc Shaiman",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (1991)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (1991)",
             "1991",
             "Music",
             "Source: https://catalog.afi.com/Film/58747-THE-ADDAMS-FAMILY"
@@ -2170,11 +2112,11 @@ module.exports = [
         "correctAnswer": "Gomez and Morticia’s wedding",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2192,11 +2134,11 @@ module.exports = [
         "correctAnswer": "New Jersey",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2214,11 +2156,11 @@ module.exports = [
         "correctAnswer": "An asylum",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2236,11 +2178,11 @@ module.exports = [
         "correctAnswer": "Thing",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2258,11 +2200,11 @@ module.exports = [
         "correctAnswer": "Frogs",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2280,11 +2222,11 @@ module.exports = [
         "correctAnswer": "Bethany",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2302,11 +2244,11 @@ module.exports = [
         "correctAnswer": "She starts wearing brighter colours",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2324,11 +2266,11 @@ module.exports = [
         "correctAnswer": "The attic",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2346,11 +2288,11 @@ module.exports = [
         "correctAnswer": "A trebuchet",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2368,11 +2310,11 @@ module.exports = [
         "correctAnswer": "A living tree",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2390,11 +2332,11 @@ module.exports = [
         "correctAnswer": "She livestreams them on her phone",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2412,11 +2354,11 @@ module.exports = [
         "correctAnswer": "Fester",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2434,11 +2376,11 @@ module.exports = [
         "correctAnswer": "Finn Wolfhard",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Cast",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_film%29"
@@ -2456,11 +2398,11 @@ module.exports = [
         "correctAnswer": "Charlize Theron",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Cast",
             "Source: https://cinesite.com/the-addams-family/"
@@ -2478,11 +2420,11 @@ module.exports = [
         "correctAnswer": "Cinesite",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Production",
             "Source: https://cinesite.com/the-addams-family/"
@@ -2500,11 +2442,11 @@ module.exports = [
         "correctAnswer": "Greg Tiernan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Production",
             "Source: https://cinesite.com/the-addams-family/"
@@ -2522,11 +2464,11 @@ module.exports = [
         "correctAnswer": "A skull",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Production",
             "Source: https://cinesite.com/the-addams-family/"
@@ -2544,11 +2486,11 @@ module.exports = [
         "correctAnswer": "Christina Aguilera",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Music",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_soundtrack%29"
@@ -2566,11 +2508,11 @@ module.exports = [
         "correctAnswer": "Migos",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "The Addams Family",
+        "topic": "The Addams Family (2019)",
         "category": "Film",
         "tags": [
             "The Addams Family franchise",
-            "Film: The Addams Family",
+            "Film: The Addams Family (2019)",
             "2019",
             "Music",
             "Source: https://en.wikipedia.org/wiki/The_Addams_Family_%282019_soundtrack%29"
