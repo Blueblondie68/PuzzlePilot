@@ -140,6 +140,9 @@ Prepared from the artist index, including artists with written audits still pend
 | Ben Folds | musicpic_00117 | [Asset and credits](../ben-folds/attribution.md) |
 | Ben Gibbard | musicpic_00118 | [Asset and credits](../ben-gibbard/attribution.md) |
 | Benson Boone | musicpic_00119 | [Asset and credits](../benson-boone/attribution.md) |
+| Berlin | musicpic_00120 | [Asset and credits](../berlin/attribution.md) |
+| Bert Jansch | musicpic_00121 | [Asset and credits](../bert-jansch/attribution.md) |
+| Beth Ditto | musicpic_00122 | [Asset and credits](../beth-ditto/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
