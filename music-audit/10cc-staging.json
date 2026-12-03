@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "171 written questions staged. Targeted factual corrections and archive ID check completed; full wording, current branch and wider factual checks remain. Picture held separately. Nothing connected.",
+  "status": "171 written questions pass archive, changed master pack and 42 other artist staging exact wording/ID comparisons. Further factual/semantic review and picture integration outstanding; not deployed.",
   "originalPacks": [
     22,
     25,
@@ -4228,6 +4228,70 @@
         "https://www.officialcharts.com/artist/14703/10cc/",
         "https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
       ]
+    },
+    "bankComparison": {
+      "archive": {
+        "commit": "e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c",
+        "files": 899,
+        "records": 94206,
+        "loadErrors": 0,
+        "method": "Loaded all pack arrays in Node; compared normalized question hashes and exact ID range; no matches."
+      },
+      "master": {
+        "commit": "ddce1d673622d2517b9807f9044397c2b77f2904",
+        "changedQuestionPacks": [
+          823,
+          827,
+          867
+        ],
+        "recordsCompared": 454,
+        "result": "No exact normalized stems or assigned IDs matched. quiz_bank.js is the only other changed file."
+      },
+      "staging": {
+        "snapshot": "99666e16594671940f7f3e544aec26d3aaefbe49",
+        "files": 42,
+        "method": "Compared JSON question strings and explicit id fields in all other artist staging, verification and handover files; files without assigned IDs still compared by wording.",
+        "result": "No matches."
+      },
+      "scope": "Exact normalised wording and ID comparisons, plus targeted related-artist semantic review; not an exhaustive independent factual or semantic re-audit. Other active branches and picture integration remain pending."
+    },
+    "relatedOriginalPacks": {
+      "direct10cc": [
+        22,
+        25,
+        27,
+        31
+      ],
+      "wax": [
+        55
+      ],
+      "godleyCreme": [
+        31,
+        34
+      ],
+      "mindbenders": [
+        39,
+        156
+      ],
+      "crossReferences": [
+        821,
+        855
+      ]
+    },
+    "factualFollowup": {
+      "checked": [
+        "Official Charts album peaks and 1995 single peak",
+        "Sound On Sound recording interview (whisper and music box)",
+        "Official band Sheet Music track list",
+        "Original UK single discography and 1977 Music Week sleeve award reporting"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love",
+        "https://www.10cc.world/music",
+        "https://progrography.com/10cc/10cc-discography/"
+      ],
+      "remaining": "Wider source and cross-branch review; picture path currently absent from latest picture-branch tree. Do not connect to live bank."
     }
   },
   "pictureCandidate": {
