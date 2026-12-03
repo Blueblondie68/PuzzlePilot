@@ -7189,5 +7189,51 @@ module.exports = [
             "Awards",
             "Source: https://vesglobal.org/wp-content/uploads/2023/01/21st-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
         ]
+    },
+    {
+        "id": "film_10979",
+        "question": "What kind of attraction does Hammond tell Ellie he built in Petticoat Lane before Jurassic Park?",
+        "answers": [
+            "A puppet theatre",
+            "A hall of mirrors",
+            "A flea circus",
+            "A miniature railway"
+        ],
+        "correctAnswer": "A flea circus",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic Park",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic Park",
+            "1993",
+            "Action",
+            "Storyline",
+            "Source: https://static1.squarespace.com/static/5a1c2452268b96d901cd3471/t/5aca7336f950b742520b0b82/1523217206399/jurassicpark_script_final_12_92%2B%281%29.pdf#page=79"
+        ]
+    },
+    {
+        "id": "film_10980",
+        "question": "What discarded object causes the containment door to malfunction in the opening of Jurassic World Rebirth?",
+        "answers": [
+            "A plastic key card",
+            "A loose glove",
+            "A chocolate bar wrapper",
+            "A page from a clipboard"
+        ],
+        "correctAnswer": "A chocolate bar wrapper",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Jurassic World Rebirth",
+        "category": "Film",
+        "tags": [
+            "Jurassic Park franchise",
+            "Film: Jurassic World Rebirth",
+            "2025",
+            "Action",
+            "Storyline",
+            "Source: https://www.jurassicwiki.com/wiki/Jurassic_World_Rebirth_%282025_Film%29"
+        ]
     }
 ];
