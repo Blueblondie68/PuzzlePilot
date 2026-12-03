@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "62 written questions staged; full archive, factual and branch validation outstanding. Not deployed.",
+  "status": "88 written questions staged; full archive, independent factual and branch validation outstanding. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -28,7 +28,7 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20767",
+    "last": "music_20793",
     "status": "Provisional pending complete ID comparisons."
   },
   "questions": [
@@ -1457,6 +1457,604 @@
         "Source: https://www.allmusic.com/album/mw0002093291"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20768",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 1999 film soundtrack includes 50 Cent's early single How to Rob?",
+      "answers": [
+        "In Too Deep",
+        "The Wood",
+        "Belly",
+        "The Best Man"
+      ],
+      "correctAnswer": "In Too Deep",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Early career",
+        "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20769",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper performs alongside 50 Cent on How to Rob?",
+      "answers": [
+        "Ja Rule",
+        "The Madd Rapper",
+        "Fat Joe",
+        "Busta Rhymes"
+      ],
+      "correctAnswer": "The Madd Rapper",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Early career",
+        "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20770",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which production duo produced How to Rob?",
+      "answers": [
+        "The Neptunes",
+        "Cool & Dre",
+        "Poke and Tone",
+        "The Runners"
+      ],
+      "correctAnswer": "Poke and Tone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Early career",
+        "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20771",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which girl group features on 50 Cent's early single Thug Love?",
+      "answers": [
+        "TLC",
+        "En Vogue",
+        "SWV",
+        "Destiny's Child"
+      ],
+      "correctAnswer": "Destiny's Child",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Early career",
+        "Source: https://musicbrainz.org/release-group/6015740b-cc20-48e3-a783-b89019f8e93d"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20772",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which label issued the original US single Thug Love with Track Masters?",
+      "answers": [
+        "Columbia",
+        "Def Jam",
+        "Bad Boy",
+        "Roc-A-Fella"
+      ],
+      "correctAnswer": "Columbia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Early career",
+        "Source: https://musicbrainz.org/release-group/6015740b-cc20-48e3-a783-b89019f8e93d"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20773",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2011 mixtape by 50 Cent has a number in its title?",
+      "answers": [
+        "The Lost Tape",
+        "The Big 10",
+        "War Angel LP",
+        "Forever King"
+      ],
+      "correctAnswer": "The Big 10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20774",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which DJ hosted 50 Cent's 2012 release The Lost Tape?",
+      "answers": [
+        "DJ Premier",
+        "DJ Khaled",
+        "DJ Drama",
+        "DJ Clue"
+      ],
+      "correctAnswer": "DJ Drama",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.xxlmag.com/50-cent-drops-new-mixtape-the-lost-tape-hosted-by-dj-drama-download-now/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20775",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2012 mixtape by 50 Cent is subtitled Murder by Numbers?",
+      "answers": [
+        "10",
+        "21",
+        "50",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20776",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2009 mixtape by 50 Cent has a title combining a celestial figure and a military term?",
+      "answers": [
+        "War Angel LP",
+        "Forever King",
+        "The Big 10",
+        "The Kanan Tape"
+      ],
+      "correctAnswer": "War Angel LP",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20777",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2015 mixtape takes its title from 50 Cent's character in Power?",
+      "answers": [
+        "The Lost Tape",
+        "The Kanan Tape",
+        "Forever King",
+        "War Angel LP"
+      ],
+      "correctAnswer": "The Kanan Tape",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20778",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced Body Bags on The Kanan Tape?",
+      "answers": [
+        "Dr. Dre",
+        "DJ Premier",
+        "The Alchemist",
+        "Swizz Beatz"
+      ],
+      "correctAnswer": "The Alchemist",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20779",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper and producer features on I'm the Man from The Kanan Tape?",
+      "answers": [
+        "Metro Boomin",
+        "Mike Will Made It",
+        "DJ Mustard",
+        "Sonny Digital"
+      ],
+      "correctAnswer": "Sonny Digital",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20780",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer worked on On Everything from The Kanan Tape?",
+      "answers": [
+        "Illmind",
+        "Scott Storch",
+        "Timbaland",
+        "Just Blaze"
+      ],
+      "correctAnswer": "Illmind",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20781",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "How many weeks did In Da Club spend at number one on the US Billboard Hot 100?",
+      "answers": [
+        "4",
+        "9",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20782",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which single featuring Nate Dogg became 50 Cent's second US Billboard Hot 100 number one?",
+      "answers": [
+        "P.I.M.P.",
+        "Wanksta",
+        "21 Questions",
+        "Disco Inferno"
+      ],
+      "correctAnswer": "21 Questions",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20783",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the US Billboard Hot 100 peak of Lil' Kim's Magic Stick featuring 50 Cent?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20784",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which collaboration with The Game reached number two on the US Billboard Hot 100 in 2005?",
+      "answers": [
+        "Hate It or Love It",
+        "How We Do",
+        "Westside Story",
+        "Church for Thugs"
+      ],
+      "correctAnswer": "Hate It or Love It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20785",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the US Billboard Hot 100 peak of Wanksta?",
+      "answers": [
+        "3",
+        "13",
+        "7",
+        "20"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20786",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Ed Sheeran song features Eminem and 50 Cent?",
+      "answers": [
+        "Cross Me",
+        "Antisocial",
+        "Remember the Name",
+        "Take Me Back to London"
+      ],
+      "correctAnswer": "Remember the Name",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20787",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Alicia Keys collaboration also features Dr. Dre alongside 50 Cent?",
+      "answers": [
+        "My Life",
+        "Right There",
+        "Baby by Me",
+        "New Day"
+      ],
+      "correctAnswer": "New Day",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20788",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Ciara single featuring 50 Cent peaked at number 40 on the US Billboard Hot 100?",
+      "answers": [
+        "Can't Leave 'Em Alone",
+        "Like a Boy",
+        "Promise",
+        "Get Up"
+      ],
+      "correctAnswer": "Can't Leave 'Em Alone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20789",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which year was 50 Cent nominated for the Grammy Award for Best New Artist?",
+      "answers": [
+        "2002",
+        "2004",
+        "2006",
+        "2008"
+      ],
+      "correctAnswer": "2004",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20790",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent album was nominated for Best Rap Album at the 2006 Grammy Awards?",
+      "answers": [
+        "Curtis",
+        "Animal Ambition",
+        "The Massacre",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "The Massacre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20791",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent single received a Best Rap Solo Performance nomination at the 2006 Grammys?",
+      "answers": [
+        "Window Shopper",
+        "Just a Lil Bit",
+        "Outta Control",
+        "Disco Inferno"
+      ],
+      "correctAnswer": "Disco Inferno",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20792",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2007 50 Cent single received a Best Rap Song nomination at the 2008 Grammys?",
+      "answers": [
+        "Ayo Technology",
+        "I Get Money",
+        "Straight to the Bank",
+        "Amusement Park"
+      ],
+      "correctAnswer": "Ayo Technology",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20793",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "At which British music awards ceremony did 50 Cent win three awards in 2003?",
+      "answers": [
+        "BRIT Awards",
+        "MOBO Awards",
+        "Ivor Novello Awards",
+        "Mercury Prize"
+      ],
+      "correctAnswer": "MOBO Awards",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://mobo.com/history/2003"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -1486,6 +2084,20 @@
         "https://www.allmusic.com/album/mw0002093291"
       ],
       "scope": "Original album tracks, guest vocals, recording and production credits, G-Unit albums, soundtrack and international collaboration. Internal ID and wording checks passed; cross-bank checks pending."
+    },
+    "earlyMixtapeAwardsExpansion": {
+      "added": 26,
+      "sources": [
+        "https://www.billboard.com/artist/50-cent/chart-history/hsi/",
+        "https://www.grammy.com/artists/50-cent/2468/",
+        "https://www.youtube.com/watch?v=0mYmdD7Wq3o",
+        "https://musicbrainz.org/release-group/6015740b-cc20-48e3-a783-b89019f8e93d",
+        "https://www.xxlmag.com/50-cent-drops-new-mixtape-the-lost-tape-hosted-by-dj-drama-download-now/",
+        "https://livemixtapes.com/mixtape/50-cent-the-kanan-tape",
+        "https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape",
+        "https://mobo.com/history/2003"
+      ],
+      "scope": "1999–2000 soundtrack and single credits, mixtape releases and personnel, US chart history, Recording Academy nominations and official MOBO history. Source excerpts examined for additions; full cross-bank ID, wording and semantic checks pending. Earlier 62 questions not independently reverified during this pass."
     }
   }
 }
