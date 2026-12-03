@@ -132,6 +132,10 @@ Prepared from the artist index, including artists with written audits still pend
 | Bastille | musicpic_00109 | [Asset and credits](../bastille/attribution.md) |
 | Bauhaus | musicpic_00110 | [Asset and credits](../bauhaus/attribution.md) |
 | Beach House | musicpic_00111 | [Asset and credits](../beach-house/attribution.md) |
+| Bebe Rexha | musicpic_00112 | [Asset and credits](../bebe-rexha/attribution.md) |
+| Beck | musicpic_00113 | [Asset and credits](../beck/attribution.md) |
+| Becky Hill | musicpic_00114 | [Asset and credits](../becky-hill/attribution.md) |
+| Ben E. King | musicpic_00115 | [Asset and credits](../ben-e-king/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -149,3 +153,5 @@ Prepared from the artist index, including artists with written audits still pend
 - Aston Barrett and Athlete: downloads succeeded on retry and are staged. Audioslave: the downloaded Montreux frame is too distant to identify the band. Ava Max: the downloaded studio image still needs independent confirmation that the uploader controls its rights. Ayra Starr: the Nairobi image download was rate-limited.
 
 - Baby Lasagna: the licensed semi-final image downloaded on retry and is staged. [Source](https://commons.wikimedia.org/wiki/File:Baby_Lasagna,_semi-finals,_Eurovision_2024_04.jpg).
+
+- beabadoobee: the inspected London arena frame is too distant to identify the performer. Seek a closer licensed photograph.
