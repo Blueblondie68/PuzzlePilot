@@ -105,8 +105,15 @@ Availability checked across repository branches before drafting. Continuing seri
 | 936 | Alice in Wonderland | Disney’s 1951 animated film and both live-action films covered. 30 questions (`15b6664`). Standalone Carroll adaptations remain separate. |
 | 938 | Anchorman | Both theatrical films and the feature-length Lost Movie covered. 27 questions (`9d04c66`). |
 | 940 | Annabelle | All three solo films covered. 28 questions (`1c101a8`). Wider Conjuring entries remain separate. |
-| 942 | Ant-Man | Pending |
-| 944 | Aquaman | Pending |
-| 946 | Atlantis: The Lost Empire | Pending |
-| 948 | Avatar | Pending |
-| 950 | The Avengers | Pending |
+| 942 | Ant-Man | Three MCU solo films signed off. 31 questions (`8d1dd81`). Ensemble stories remain with their own films. |
+| 944 | Aquaman | Two live-action solo films, the King of Atlantis feature edit and LEGO’s Rage of Atlantis signed off. 29 questions (`e77b6c9`). Justice League crossovers remain separate. |
+| 946 | Atlantis: The Lost Empire | Both Disney films signed off, including all three stories in Milo’s Return. 23 questions (`a56c329`). |
+| 948 | Avatar | The three released James Cameron films signed off, including Fire and Ash. 38 questions (`efda271`). The unrelated Last Airbender franchise remains separate. |
+| 950 | The Avengers | The four released MCU films and the three Avengers-led Lionsgate animated films signed off. 62 questions (`2d0622c`). See scope notes below. |
+
+### Scope and verification
+
+- The Avengers audit covers the MCU features, Ultimate Avengers, Ultimate Avengers 2 and Next Avengers: Heroes of Tomorrow. LEGO Marvel Avengers television and streaming specials remain with the LEGO Marvel series. Avengers Confidential follows Black Widow and Punisher and remains outside the ensemble pack. Avengers: Doomsday was unreleased as of 3 December 2026. [Disney UK release announcement](https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here)
+- Aladdin and Alice in Wonderland cover Disney’s connected film adaptations. Independent adaptations and separate television series are outside these two packs.
+- All 344 added questions passed the four-option, answer, ID and normalised wording checks across the structured repository quiz packs. Existing title matches and likely same-answer semantic candidates were reviewed. Master was checked at `07cdd2f` and again for the delta through `36762e0`. The master delta affected six music packs and contained no conflicts with the film batch.
+- The audit commits change only the ten quiz pack files and this checklist. No live loader files changed.
