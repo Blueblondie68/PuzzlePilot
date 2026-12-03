@@ -8,7 +8,7 @@ Baseline checked on 3 December 2026 against master `7194cda` and film-franchise-
 - [x] Reconcile the three explicitly flagged coverage points against the existing questions and adaptation evidence.
 - [x] Check for same-title, same-answer paraphrases with substantially shared wording. No additional candidates met that threshold.
 - [x] Record individual dispositions using the prior film-by-film audits, source citations and recorded duplicate review.
-- [ ] Verify adaptation-specific scenes from the missing episodes of the 1967 ITV Narnia serial if archival material becomes available.
+- [x] Close the previous assignment with the accepted 1967 ITV Narnia archival exception.
 
 ## Close-out
 
@@ -57,7 +57,7 @@ Signed off on recorded evidence means the previous film-by-film and factual work
 | 882 | The Godfather | 185 | 5/5 | 0 | Signed off on recorded evidence | The existing Vito opening question is specific to the chronological recut. Retagged as Storyline in `f5c1ef1`. |
 | 884 | The Lord of the Rings | 217 | 6/6 | 7 | Signed off on recorded evidence | No specific storyline gap surfaced in this pass. |
 | 886 | The Hobbit | 343 | 7/7 | 5 | Signed off on recorded evidence | Treasures Under the Mountain is represented by its surviving fragment. |
-| 888 | The Chronicles of Narnia | 160 | 5/6 | 2 | Exception recorded | Added a BBC Silver Chair scene in `6c82ce5`. The 1967 ITV serial has an archival exception below. |
+| 888 | The Chronicles of Narnia | 160 | 5/6 | 2 | Closed with accepted archival exception | Added a BBC Silver Chair scene in `6c82ce5`. The 1967 ITV serial has an archival exception below. |
 | 890 | The Twilight Saga | 169 | 5/5 | 13 | Signed off on recorded evidence | No specific storyline gap surfaced in this pass. |
 | 892 | The Maze Runner | 98 | 3/3 | 0 | Signed off on recorded evidence | No specific storyline gap surfaced in this pass. |
 | 894 | Divergent | 95 | 3/3 | 0 | Signed off on recorded evidence | No specific storyline gap surfaced in this pass. |
@@ -79,3 +79,15 @@ Signed off on recorded evidence means the previous film-by-film and factual work
 - **Pack 888, The Lion, the Witch and the Wardrobe (1967 ITV).** The archive index lists two surviving episodes out of ten. Existing credits and adaptation questions are retained. Storyline details unique to the missing episodes remain unverified. [British TV Missing Episodes Index](https://www.missingepisodes.thiswaydown.org/lion.htm)
 
 Packs 918 and 920 are outside this audit. The changes remain on the audit branch.
+
+## New franchise audits
+
+Pack numbers were checked against the current repository branches before drafting.
+
+| Pack | Franchise | Progress |
+|---:|---|---|
+| 922 | 2001: A Space Odyssey / 2010 | Initial audit signed off for both released films. 47 verified questions (`c28aade`). Prior Kubrick directing question retained in Pack 14. |
+| 924 | 28 Days Later | Pending |
+| 926 | 48 Hrs. | Pending |
+| 928 | A Quiet Place | Pending |
+| 930 | Ace Ventura | Pending |
