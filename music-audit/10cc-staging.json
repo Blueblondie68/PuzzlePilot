@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "68 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
+  "status": "84 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20578",
+    "last": "music_20594",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -1657,10 +1657,394 @@
         "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20579",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song backed 10cc's 1980 UK single One-Two-Five?",
+      "answers": [
+        "Tomorrow's World Today",
+        "Only Child",
+        "She Gives Me Pain",
+        "Man with a Mission"
+      ],
+      "correctAnswer": "Only Child",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20580",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which track appeared on the B-side of 10cc's 1981 UK single Don't Turn Me Away?",
+      "answers": [
+        "Only Child",
+        "You're Coming Home Again",
+        "Tomorrow's World Today",
+        "Lost in Love"
+      ],
+      "correctAnswer": "Tomorrow's World Today",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20581",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's 1982 UK single The Power of Love?",
+      "answers": [
+        "Only Child",
+        "She Gives Me Pain",
+        "The Secret Life of Henry",
+        "You're Coming Home Again"
+      ],
+      "correctAnswer": "You're Coming Home Again",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20582",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song backed 10cc's 1983 UK single Feel the Love?",
+      "answers": [
+        "She Gives Me Pain",
+        "Only Child",
+        "Man with a Mission",
+        "Tomorrow's World Today"
+      ],
+      "correctAnswer": "She Gives Me Pain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20583",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song was the B-side of the European single Food for Thought in 1983?",
+      "answers": [
+        "Only Child",
+        "The Secret Life of Henry",
+        "Lost in Love",
+        "She Gives Me Pain"
+      ],
+      "correctAnswer": "The Secret Life of Henry",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20584",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which pair of non-album tracks appeared on the 1992 UK CD single Welcome to Paradise?",
+      "answers": [
+        "Only Child and She Gives Me Pain",
+        "Run Away and Memories",
+        "Don't and Lost in Love",
+        "Man with a Mission and Hot to Trot"
+      ],
+      "correctAnswer": "Don't and Lost in Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20585",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song backed 10cc's 1992 UK single Woman in Love?",
+      "answers": [
+        "Only Child",
+        "Lost in Love",
+        "Run Away",
+        "Man with a Mission"
+      ],
+      "correctAnswer": "Man with a Mission",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20586",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc album was their last to be recorded at Strawberry North in Stockport?",
+      "answers": [
+        "Windows in the Jungle",
+        "Look Hear?",
+        "Ten Out of 10",
+        "...Meanwhile"
+      ],
+      "correctAnswer": "Windows in the Jungle",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20587",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which bassist played on 10cc's 1992 album ...Meanwhile, according to Graham Gouldman's recollections?",
+      "answers": [
+        "Nathan East",
+        "Freddie Washington",
+        "Tony Levin",
+        "John Deacon"
+      ],
+      "correctAnswer": "Freddie Washington",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20588",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which city did Graham Gouldman and Eric Stewart begin recording ...Meanwhile with producer Gary Katz?",
+      "answers": [
+        "Los Angeles",
+        "Nashville",
+        "New York",
+        "Chicago"
+      ],
+      "correctAnswer": "New York",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20589",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc album included Overdraft in Overdrive and Notell Hotel?",
+      "answers": [
+        "Look Hear?",
+        "Windows in the Jungle",
+        "...Meanwhile",
+        "Ten Out of 10"
+      ],
+      "correctAnswer": "Ten Out of 10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20590",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc album includes Green Eyed Monster and Charity Begins at Home?",
+      "answers": [
+        "...Meanwhile",
+        "Ten Out of 10",
+        "Windows in the Jungle",
+        "Mirror Mirror"
+      ],
+      "correctAnswer": "...Meanwhile",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20591",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which track from Mirror Mirror was described by Graham Gouldman as the band's last single?",
+      "answers": [
+        "Code of Silence",
+        "Ready to Go Home",
+        "Blue Bird",
+        "Age of Consent"
+      ],
+      "correctAnswer": "Ready to Go Home",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Singles",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20592",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of The Original Soundtrack?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "9"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20593",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "How many consecutive UK top-ten studio albums did 10cc achieve from Sheet Music to Bloody Tourists?",
+      "answers": [
+        "Three",
+        "Four",
+        "Six",
+        "Five"
+      ],
+      "correctAnswer": "Five",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20594",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which member of 10cc sang the Mindbenders' 1966 hit A Groovy Kind of Love?",
+      "answers": [
+        "Eric Stewart",
+        "Graham Gouldman",
+        "Kevin Godley",
+        "Lol Creme"
+      ],
+      "correctAnswer": "Eric Stewart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Early career",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "68 questions pass unique IDs, normalized stems and four-option validation within staging.",
+    "internal": "84 questions pass unique IDs, normalized stems and four-option validation within staging.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
     "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
     "earlyReleases": {
@@ -1672,6 +2056,16 @@
         "https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
       ],
       "scope": "Original UK single pairings, early album tracks, chart positions, live album recording locations and 2024 reissue. Full cross-bank checks still required."
+    },
+    "laterCatalogue": {
+      "date": "2026-12-03",
+      "added": 16,
+      "sources": [
+        "https://www.10cc.world/music",
+        "https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
+      ],
+      "scope": "1980–1992 original single pairings checked against detailed 2024 reissue annotations; studio location, personnel, album contents and chart information checked against official band commentary. Cross-bank and full factual checks remain outstanding."
     }
   }
 }
