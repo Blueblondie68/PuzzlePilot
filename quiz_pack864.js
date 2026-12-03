@@ -1384,14 +1384,14 @@ module.exports = [
     },
     {
         "id": "film_9263",
-        "question": "In Beverly Hills Cop, which group performs Neutron Dance in the film?",
+        "question": "What does Axel send to Taggart and Rosewood while they are watching his hotel in Beverly Hills Cop?",
         "answers": [
-            "The Jets",
-            "Klymaxx",
-            "The Pointer Sisters",
-            "The Bangles"
+            "Room service",
+            "A parking ticket",
+            "A signed magazine",
+            "A bundle of seized paperwork"
         ],
-        "correctAnswer": "The Pointer Sisters",
+        "correctAnswer": "Room service",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Beverly Hills Cop",
@@ -1401,7 +1401,7 @@ module.exports = [
             "Film: Beverly Hills Cop",
             "1984",
             "Action comedy",
-            "Music",
+            "Storyline",
             "Source: https://catalog.afi.com/Film/68338-BEVERLY-HILLS-COP"
         ]
     },
