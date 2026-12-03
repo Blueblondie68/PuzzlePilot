@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "43 written questions staged; external comparisons and final factual/coverage review pending.",
+  "status": "55 written questions staged; external comparisons and final factual/coverage review pending.",
   "originalPacks": [
     140
   ],
@@ -1038,15 +1038,304 @@
         "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20458",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Vigiland collaboration with Alexander Tidebrink received a Song of the Year nomination at the 2019 P3 Guld awards?",
+      "answers": [
+        "Be Your Friend",
+        "Addicted",
+        "We're the Same",
+        "Strangers"
+      ],
+      "correctAnswer": "Be Your Friend",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://www.sverigesradio.se/artikel/7099177"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20459",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What was the UK Singles Chart peak of Clean Bandit's Everything But You featuring A7S?",
+      "answers": [
+        "75",
+        "55",
+        "15",
+        "35"
+      ],
+      "correctAnswer": "55",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/songs/clean-bandit-ft-a7s-everything-but-you/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20460",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which rapper featured on A7S's 2022 single On & On?",
+      "answers": [
+        "Wes Nelson",
+        "Aitch",
+        "S1mba",
+        "Lil Baby"
+      ],
+      "correctAnswer": "S1mba",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/chart-news/a7s-im-such-a-perfectionist-i-cant-commit-to-an-album-yet__36182/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20461",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which electronic music act originally released the hit whose melody was reworked for Topic and A7S's Kernkraft 400 (A Better Day)?",
+      "answers": [
+        "Faithless",
+        "Darude",
+        "Scooter",
+        "Zombie Nation"
+      ],
+      "correctAnswer": "Zombie Nation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Cover versions",
+        "Source: https://zombienation.com/discography/kernkraft-400/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20462",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2018 Alle Farben, YouNotUs and Kelvin Jones single did Alexander Tidebrink co-write?",
+      "answers": [
+        "Only Thing We Know",
+        "Please Tell Rosie",
+        "Bad Ideas",
+        "Little Hollywood"
+      ],
+      "correctAnswer": "Only Thing We Know",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/only-thing-we-know-alle-farben-younotus-kelvin-jones/xrcu0u76kt6oc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20463",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Clean Bandit, Topic and Wes Nelson single lists Alexander Tidebrink among its songwriters?",
+      "answers": [
+        "Symphony",
+        "Drive",
+        "Everything But You",
+        "Rather Be"
+      ],
+      "correctAnswer": "Drive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20464",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Topic and Bebe Rexha single is listed on A7S's publisher-managed Spotify songwriter page?",
+      "answers": [
+        "Sacrifice",
+        "Heart Wants What It Wants",
+        "Chain My Heart",
+        "Call You Mine"
+      ],
+      "correctAnswer": "Chain My Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20465",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Smith & Thell song did Alexander Tidebrink co-write?",
+      "answers": [
+        "Forgive Me Friend",
+        "Goliath",
+        "Year of the Young",
+        "Hotel Walls"
+      ],
+      "correctAnswer": "Hotel Walls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20466",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which HUGEL, Topic and Arash single featuring Daecolm did A7S co-write?",
+      "answers": [
+        "I Adore You",
+        "Breaking Me",
+        "Saving Me",
+        "Lucid Dream"
+      ],
+      "correctAnswer": "I Adore You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20467",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Formula One driver's name is credited alongside Topic and A7S on their 2024 single Motivation (Show Me Your Heart)?",
+      "answers": [
+        "Niki Lauda",
+        "Ayrton Senna",
+        "Michael Schumacher",
+        "Alain Prost"
+      ],
+      "correctAnswer": "Ayrton Senna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR",
+        "sport"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20468",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which record label released A7S's 2023 single Dumb?",
+      "answers": [
+        "Motown",
+        "Def Jam",
+        "FFRR",
+        "Island"
+      ],
+      "correctAnswer": "FFRR",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Record labels",
+        "Source: https://www.qobuz.com/gb-en/album/dumb-a7s/h8bdwnrx991ic"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20469",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Swedish collaboration with Vigiland from 2019 earned a platinum certification according to AllMusic?",
+      "answers": [
+        "Addicted",
+        "Be Your Friend",
+        "Nice to Meet You",
+        "We're the Same"
+      ],
+      "correctAnswer": "We're the Same",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Certifications",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20457",
+    "last": "music_20469",
     "status": "Provisional pending bank-wide ID comparison."
   },
   "validation": {
-    "internal": "43 records pass internal format, exact ID and normalised stem checks.",
+    "internal": "55 records pass internal format, exact ID and normalised stem checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -1057,6 +1346,20 @@
         "https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
       ],
       "status": "Award categories verified directly with award organisers; release and remix credits corroborated by MusicBrainz catalogue. External checks pending."
+    },
+    "songwritingAndAwards": {
+      "count": 12,
+      "sources": [
+        "https://www.sverigesradio.se/artikel/7099177",
+        "https://www.officialcharts.com/songs/clean-bandit-ft-a7s-everything-but-you/",
+        "https://www.officialcharts.com/chart-news/a7s-im-such-a-perfectionist-i-cant-commit-to-an-album-yet__36182/",
+        "https://zombienation.com/discography/kernkraft-400/",
+        "https://www.qobuz.com/gb-en/album/only-thing-we-know-alle-farben-younotus-kelvin-jones/xrcu0u76kt6oc",
+        "https://artists.spotify.com/songwriter/4bTUAJeepvnq6KS0omlnWR",
+        "https://www.qobuz.com/gb-en/album/dumb-a7s/h8bdwnrx991ic",
+        "https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "status": "P3 Guld ceremony year confirmed as 2019 by Sveriges Radio. Official Charts confirms Everything But You peak and S1mba feature. Publisher-managed Spotify page confirms listed songwriting credits. One platinum claim supported by AllMusic; additional certification levels and dates require primary verification. External checks pending."
     }
   },
   "lyrics": {
