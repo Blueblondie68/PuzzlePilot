@@ -2810,14 +2810,14 @@ module.exports = [
     },
     {
         "id": "film_9208",
-        "question": "In The Next Karate Kid, which group performs Moving On Up in the film?",
+        "question": "How do the Alpha Elite make their entrance at Julie’s prom in The Next Karate Kid?",
         "answers": [
-            "Soul II Soul",
-            "The Cranberries",
-            "M People",
-            "The Pointer Sisters"
+            "They rappel from a helicopter",
+            "They bungee-jump in",
+            "They arrive on motorbikes",
+            "They emerge from beneath the stage"
         ],
-        "correctAnswer": "M People",
+        "correctAnswer": "They bungee-jump in",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "The Next Karate Kid",
@@ -2827,8 +2827,8 @@ module.exports = [
             "Film: The Next Karate Kid",
             "1994",
             "Martial arts",
-            "Music",
-            "Source: https://www.imdb.com/title/tt0110657/soundtrack/"
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Next_Karate_Kid"
         ]
     },
     {

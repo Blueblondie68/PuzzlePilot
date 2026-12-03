@@ -6238,5 +6238,51 @@ module.exports = [
             "Awards",
             "Source: https://www.actorawards.org/node/1715"
         ]
+    },
+    {
+        "id": "film_10985",
+        "question": "Which member of Jack’s crew relies on his parrot to speak for him in The Curse of the Black Pearl?",
+        "answers": [
+            "Gibbs",
+            "Ragetti",
+            "Cotton",
+            "Pintel"
+        ],
+        "correctAnswer": "Cotton",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: The Curse of the Black Pearl",
+            "2003",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters"
+        ]
+    },
+    {
+        "id": "film_10986",
+        "question": "Which astronomer’s diary does Carina consult to decipher the map in Pirates of the Caribbean: Salazar’s Revenge?",
+        "answers": [
+            "Johannes Kepler",
+            "Galileo Galilei",
+            "Tycho Brahe",
+            "Nicolaus Copernicus"
+        ],
+        "correctAnswer": "Galileo Galilei",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Pirates of the Caribbean: Salazar's Revenge",
+        "category": "Film",
+        "tags": [
+            "Pirates of the Caribbean franchise",
+            "Film: Pirates of the Caribbean: Salazar's Revenge",
+            "2017",
+            "Action",
+            "Storyline",
+            "Source: https://assets.scriptslug.com/live/pdf/scripts/pirates-of-the-caribbean-dead-men-tell-no-tales-2017.pdf#page=33"
+        ]
     }
 ];

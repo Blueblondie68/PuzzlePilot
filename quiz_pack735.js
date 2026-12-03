@@ -6786,5 +6786,28 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-album-for-a-motion-picture-television-or-other-visual-media/2004/"
         ]
+    },
+    {
+        "id": "film_10981",
+        "question": "How does Hermione draw the werewolf’s attention away from Harry and Sirius near the Whomping Willow in Harry Potter and the Prisoner of Azkaban?",
+        "answers": [
+            "She throws a stone at a tree",
+            "She calls Lupin by name",
+            "She imitates a howl",
+            "She lights the tip of her wand"
+        ],
+        "correctAnswer": "She imitates a howl",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Harry Potter and the Prisoner of Azkaban",
+        "category": "Film",
+        "tags": [
+            "Harry Potter film series",
+            "Film: Harry Potter and the Prisoner of Azkaban",
+            "2004",
+            "Action",
+            "Storyline",
+            "Source: https://www.hpheadquarter.com/films/3/script"
+        ]
     }
 ];

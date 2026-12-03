@@ -2045,7 +2045,7 @@ module.exports = [
             "Film: Biohazard 4: Incubate",
             "2006",
             "Survival horror",
-            "Production",
+            "Storyline",
             "Source: https://www.hlj.com/incubate-biohazard-4-film-dvd-book-cap33080"
         ]
     },

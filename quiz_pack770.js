@@ -4398,5 +4398,28 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/songs/men-in-black-main-theme-track/"
         ]
+    },
+    {
+        "id": "film_10988",
+        "question": "In which Massachusetts town does J find K working at the post office in Men in Black II?",
+        "answers": [
+            "Provincetown",
+            "Truro",
+            "Chatham",
+            "Wellfleet"
+        ],
+        "correctAnswer": "Truro",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Men in Black II",
+        "category": "Film",
+        "tags": [
+            "Men in Black franchise",
+            "Film: Men in Black II",
+            "2002",
+            "Action",
+            "Storyline",
+            "Source: https://clip.cafe/men-in-black-ii-2002/people-of-truro-may-i-kindly-have-attention/"
+        ]
     }
 ];
