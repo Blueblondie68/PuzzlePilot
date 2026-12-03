@@ -93,3 +93,20 @@ Pack numbers were checked against the current repository branches before draftin
 | 930 | Ace Ventura | Signed off for three films including the 2009 television sequel. 42 questions (`7b0be02`). Awards coverage records the first two films’ MTV results. |
 
 All 213 added questions passed answer-format, source-tag, duplicate-ID and normalised wording checks against the audit branch and master `606904c`. Existing franchise title mentions were inspected before drafting. The original 2001 director question remains in Pack 14. No loader files were changed.
+
+## Packs 932–950
+
+Availability checked across repository branches before drafting. Continuing series and unrelated adaptations are tracked separately from their film franchises.
+
+| Pack | Franchise | Disposition |
+|---:|---|---|
+| 932 | The Addams Family | Six films covered, including the 1977 TV reunion and 1998 film. 41 questions (`0ccd3a5`). The television series are outside this pack. |
+| 934 | Aladdin | Four Disney franchise films covered. 35 questions (`194bae1`). Independent versions of the folktale are outside this film-franchise pack. The legacy duet question remains in Pack 158. |
+| 936 | Alice in Wonderland | Pending |
+| 938 | Anchorman | Pending |
+| 940 | Annabelle | Pending |
+| 942 | Ant-Man | Pending |
+| 944 | Aquaman | Pending |
+| 946 | Atlantis: The Lost Empire | Pending |
+| 948 | Avatar | Pending |
+| 950 | The Avengers | Pending |
