@@ -118,6 +118,11 @@ Prepared from the artist index, including artists with written audits still pend
 | Arturo Sandoval | musicpic_00095 | [Asset and credits](../arturo-sandoval/attribution.md) |
 | Aswad | musicpic_00096 | [Asset and credits](../aswad/attribution.md) |
 | Atomic Kitten | musicpic_00097 | [Asset and credits](../atomic-kitten/attribution.md) |
+| Aston Barrett | musicpic_00098 | [Asset and credits](../aston-barrett/attribution.md) |
+| Athlete | musicpic_00099 | [Asset and credits](../athlete/attribution.md) |
+| Axl Rose | musicpic_00100 | [Asset and credits](../axl-rose/attribution.md) |
+| B.B. King | musicpic_00101 | [Asset and credits](../bb-king/attribution.md) |
+| B.o.B | musicpic_00102 | [Asset and credits](../bob/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -132,4 +137,4 @@ Prepared from the artist index, including artists with written audits still pend
 
 - Arthur Brown: the licensed 2025 concert portrait remains open after the original download returned HTTP 429. Asia: the John Wetton solo photograph does not document an Asia performance. [Arthur Brown source](https://commons.wikimedia.org/wiki/File:Arthur_Brown_2025.jpg) · [John Wetton source](https://commons.wikimedia.org/wiki/File:John_Wetton_playing_bass_live.jpg).
 
-- Aston Barrett, Athlete, Audioslave and Ava Max: licensed source candidates identified. Original downloads returned HTTP 429, so these four assets remain open.
+- Aston Barrett and Athlete: downloads succeeded on retry and are staged. Audioslave: the downloaded Montreux frame is too distant to identify the band. Ava Max: the downloaded studio image still needs independent confirmation that the uploader controls its rights. Ayra Starr: the Nairobi image download was rate-limited.
