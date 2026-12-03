@@ -156,6 +156,9 @@ Prepared from the artist index, including artists with written audits still pend
 | Bloc Party | musicpic_00133 | [Asset and credits](../bloc-party/attribution.md) |
 | Blossoms | musicpic_00134 | [Asset and credits](../blossoms/attribution.md) |
 | Bob Marley | musicpic_00135 | [Asset and credits](../bob-marley/attribution.md) |
+| Bon Iver | musicpic_00136 | [Asset and credits](../bon-iver/attribution.md) |
+| Bonnie Tyler | musicpic_00137 | [Asset and credits](../bonnie-tyler/attribution.md) |
+| Booker T. Jones | musicpic_00138 | [Asset and credits](../booker-t-jones/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -179,3 +182,5 @@ Prepared from the artist index, including artists with written audits still pend
 - Bill Withers: the Carnegie Hall album sleeve lists a US-only public-domain rationale. UK reuse and masking remain unresolved. [Source](https://commons.wikimedia.org/wiki/File:Bill_Withers_-_Live_at_Carnegie_Hall.jpg).
 
 - Billy Joel: the Intuit Dome frame is too distant. Billy Ray Cyrus: the reviewed Navy image had a US public-domain rationale. Both leads remain open pending a suitable verified image.
+
+- Bob Seger and Bon Jovi: the downloaded live frames are too distant to identify the performers reliably. Closer licensed images remain outstanding.
