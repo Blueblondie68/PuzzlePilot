@@ -136,3 +136,15 @@ Availability checked across repository branches before drafting. Continuing seri
 The Addams Family expansion adds the 1977 reunion’s party plot, the 1991 film’s vault scheme and the consequences of the takeover, the camp and honeymoon arcs in Values, the wrong-family reunion and its subplots, and the stories from the animated films’ opening scenes through their resolutions. It also adds cast, production and music coverage and the 2021 Hollywood Music in Media Awards score win. No award result was added for either television film.
 
 The expansion retains all 344 original question records and adds 489, bringing the ten packs to 833. New IDs run from `film_11547` to `film_12035`. The final comparison indexed 94,221 distinct structured question records across the audit files, master and the other three repository branches. All additions passed checks for unique IDs, normalised wording, four distinct options, one correct answer, film tags and source links. All 14 same-answer wording candidates were reviewed and tested distinct facts. Award questions are limited to results that could be supported by the sources. The feature-edit coverage for King of Atlantis is based on the three component chapters. No quiz loader files were edited.
+
+## Carry On film audit
+
+All three pack numbers were available across the five repository branches at the start of the audit. The scope is the 31 cinema releases. Television, Christmas specials and stage productions have their own future audits. The compilation is limited to its new framing material, credits and release history.
+
+| Pack | Release years | Films | Questions | Status |
+|---:|---|---:|---:|---|
+| 952 | 1958–1964 | 10 | 149 | Completed |
+| 954 | 1965–1970 | 10 | — | Pending |
+| 956 | 1971–1992 | 11 | — | Pending |
+
+Pack 952 covers Carry On Sergeant (24), Nurse (17), Teacher (14), Constable (12), Regardless (14), Cruising (13), Cabby (13), Jack (15), Spying (13) and Cleo (14). The initial search of the five branches found referring mentions of the performers, unrelated song titles and an episode title. No existing questions about these ten films surfaced. The 149 additions passed four-option, ID and normalised wording checks against 94,221 distinct structured records. IDs are `film_12036`–`film_12184`. The audit records verifiable franchise milestones in this pack. No film award result was added for these ten titles.
