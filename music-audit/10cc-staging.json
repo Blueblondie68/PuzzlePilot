@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "Initial written audit; provisional IDs and full-bank validation pending; nothing connected.",
+  "status": "68 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20557",
+    "last": "music_20578",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -1147,11 +1147,531 @@
         "Source: https://www.10cc.world/biography"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20558",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Donna?",
+      "answers": [
+        "Hot Sun Rock",
+        "4% of Something",
+        "Gismo My Way",
+        "Good News"
+      ],
+      "correctAnswer": "Hot Sun Rock",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20559",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Johnny, Don't Do It!?",
+      "answers": [
+        "Bee in My Bonnet",
+        "4% of Something",
+        "18 Carat Man of Means",
+        "Get It While You Can"
+      ],
+      "correctAnswer": "4% of Something",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20560",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single The Dean and I?",
+      "answers": [
+        "Waterfall",
+        "Channel Swimmer",
+        "Bee in My Bonnet",
+        "Hot to Trot"
+      ],
+      "correctAnswer": "Bee in My Bonnet",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20561",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Rubber Bullets?",
+      "answers": [
+        "Gismo My Way",
+        "Good News",
+        "Don't Squeeze Me Like Toothpaste",
+        "Waterfall"
+      ],
+      "correctAnswer": "Waterfall",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20562",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single The Wall Street Shuffle?",
+      "answers": [
+        "Gismo My Way",
+        "18 Carat Man of Means",
+        "Get It While You Can",
+        "I'm So Laid Back, I'm Laid Out"
+      ],
+      "correctAnswer": "Gismo My Way",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20563",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single The Worst Band in the World?",
+      "answers": [
+        "Channel Swimmer",
+        "18 Carat Man of Means",
+        "Hot to Trot",
+        "Nothing Can Move Me"
+      ],
+      "correctAnswer": "18 Carat Man of Means",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20564",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Life Is a Minestrone?",
+      "answers": [
+        "Good News",
+        "Don't Squeeze Me Like Toothpaste",
+        "Channel Swimmer",
+        "Hot Sun Rock"
+      ],
+      "correctAnswer": "Channel Swimmer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20565",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single I'm Not in Love?",
+      "answers": [
+        "Get It While You Can",
+        "I'm So Laid Back, I'm Laid Out",
+        "4% of Something",
+        "Good News"
+      ],
+      "correctAnswer": "Good News",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20566",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Art for Art's Sake?",
+      "answers": [
+        "Get It While You Can",
+        "Hot to Trot",
+        "Nothing Can Move Me",
+        "Bee in My Bonnet"
+      ],
+      "correctAnswer": "Get It While You Can",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20567",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single The Things We Do for Love?",
+      "answers": [
+        "Don't Squeeze Me Like Toothpaste",
+        "Hot to Trot",
+        "Hot Sun Rock",
+        "Waterfall"
+      ],
+      "correctAnswer": "Hot to Trot",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20568",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Good Morning Judge?",
+      "answers": [
+        "I'm So Laid Back, I'm Laid Out",
+        "4% of Something",
+        "Don't Squeeze Me Like Toothpaste",
+        "Gismo My Way"
+      ],
+      "correctAnswer": "Don't Squeeze Me Like Toothpaste",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20569",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single People in Love?",
+      "answers": [
+        "Nothing Can Move Me",
+        "Bee in My Bonnet",
+        "18 Carat Man of Means",
+        "I'm So Laid Back, I'm Laid Out"
+      ],
+      "correctAnswer": "I'm So Laid Back, I'm Laid Out",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20570",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Dreadlock Holiday?",
+      "answers": [
+        "Nothing Can Move Me",
+        "Hot Sun Rock",
+        "Waterfall",
+        "Channel Swimmer"
+      ],
+      "correctAnswer": "Nothing Can Move Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20571",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of 10cc's 1974 album Sheet Music?",
+      "answers": [
+        "3",
+        "9",
+        "5",
+        "14"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20572",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of 10cc's How Dare You!?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "9"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20573",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which two cities supplied the live recordings for 10cc's 1977 album Live and Let Live?",
+      "answers": [
+        "Liverpool and Glasgow",
+        "Birmingham and Leeds",
+        "Bristol and Cardiff",
+        "Manchester and London"
+      ],
+      "correctAnswer": "Manchester and London",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20574",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who wrote the extensive essay accompanying the 2024 10cc box set 20 Years: 1972–1992?",
+      "answers": [
+        "Liam Newton",
+        "Mark Lewisohn",
+        "David Hepworth",
+        "Paul Du Noyer"
+      ],
+      "correctAnswer": "Liam Newton",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Reissues",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20575",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "How many CDs are included in 10cc's 2024 box set 20 Years: 1972–1992?",
+      "answers": [
+        "6",
+        "14",
+        "10",
+        "20"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Reissues",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20576",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which track closes 10cc's original 1974 album Sheet Music?",
+      "answers": [
+        "Hotel",
+        "Silly Love",
+        "Oh Effendi",
+        "Old Wild Men"
+      ],
+      "correctAnswer": "Oh Effendi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20577",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which track opens 10cc's original 1973 debut album?",
+      "answers": [
+        "Donna",
+        "Rubber Bullets",
+        "Sand in My Face",
+        "Johnny, Don't Do It!"
+      ],
+      "correctAnswer": "Johnny, Don't Do It!",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20578",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which track closes the original 1973 10cc album?",
+      "answers": [
+        "Fresh Air for My Mama",
+        "Speed Kills",
+        "The Hospital Song",
+        "Headline Hustler"
+      ],
+      "correctAnswer": "Fresh Air for My Mama",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "47 distinct stems, IDs and four-option sets; source-tagged.",
+    "internal": "68 questions pass unique IDs, normalized stems and four-option validation within staging.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
-    "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain."
+    "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
+    "earlyReleases": {
+      "date": "2026-12-03",
+      "added": 21,
+      "sources": [
+        "https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition",
+        "https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/",
+        "https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+      ],
+      "scope": "Original UK single pairings, early album tracks, chart positions, live album recording locations and 2024 reissue. Full cross-bank checks still required."
+    }
   }
 }
