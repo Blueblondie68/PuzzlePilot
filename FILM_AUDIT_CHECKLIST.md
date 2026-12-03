@@ -154,3 +154,13 @@ Pack 954 covers Carry On Cowboy (11), Screaming! (14), Don’t Lose Your Head (1
 Pack 956 covers Carry On Henry (11), At Your Convenience (13), Matron (11), Abroad (12), Girls (10), Dick (13), Behind (10), England (9), That’s Carry On! (7), Emmannuelle (11) and Columbus (18), plus one franchise award question. The compilation questions cover its framing sequence, presenters and release. The Critics’ Circle entry recognises Peter Rogers for the series. Columbus credits distinguish producer John Goldstone from executive producer Peter Rogers.
 
 The 31-film audit adds 393 questions, with IDs `film_12036`–`film_12428`. The final check indexed 94,753 distinct structured records across the five branch snapshots, including the three new packs. The additions passed ID, normalised wording, option and source-tag checks. All eight flagged same-answer pairs were reviewed and cover different films, events or credits. The three packs are held on this branch.
+
+## Film franchise audits of Packs 958–976
+
+All ten requested numbers (958, 960, 962, 964, 966, 968, 970, 972, 974 and 976) were available across the five GitHub branches checked before drafting.
+
+| Pack | Franchise | Released films | Questions | Status |
+|---:|---|---|---:|---|
+| 958 | Babe | Babe (1995) and Babe: Pig in the City (1998) | 45 | Completed |
+
+Pack 958 covers the farm and sheepdog trials, the Christmas and alarm-clock subplots, the sequel’s mortgage and hotel storylines, both casts, production and score credits, the original film’s Oscar and Golden Globe results, and the sequel’s Original Song nomination. IDs are `film_12429`–`film_12473`. The check indexed 95,070 distinct question records from 1,032 files across the five branch snapshots and found no ID or normalised wording clashes. Film-title and character matches were reviewed for repeated facts. The pack is held on this audit branch.
