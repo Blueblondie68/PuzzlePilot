@@ -104,6 +104,8 @@ Prepared from the artist index, including artists with written audits still pend
 | Andy Mackay | musicpic_00081 | [Asset and credits](../andy-mackay/attribution.md) |
 | Andy Rourke | musicpic_00082 | [Asset and credits](../andy-rourke/attribution.md) |
 | Andy Summers | musicpic_00083 | [Asset and credits](../andy-summers/attribution.md) |
+| Andy Fletcher | musicpic_00084 | [Asset and credits](../andy-fletcher/attribution.md) |
+| Angus and Julia Stone | musicpic_00085 | [Asset and credits](../angus-and-julia-stone/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -111,3 +113,5 @@ Prepared from the artist index, including artists with written audits still pend
 - ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
 
 - Alien Ant Farm: the inspected Milwaukee concert image is too distant to identify the performers reliably. Seek a clearer frame. [Source](https://commons.wikimedia.org/wiki/File:Alien_Ant_Farm.jpg).
+
+- Andy Taylor’s 1983 publicity crop relies on US publication history. UK reuse remains unresolved. Angels & Airwaves’ Hyde Park file needs the original Flickr revision verified because the current file history shows a replacement. Anita Baker’s initial result depicts a different person.
