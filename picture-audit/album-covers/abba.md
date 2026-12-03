@@ -10,7 +10,7 @@ Ring Ring, Waterloo, ABBA, Arrival, The Album, Voulez-Vous, Super Trouper, The V
 
 The studio sleeves remain unresolved for reuse and masking. Commons applies public-domain typography labels to its exact scans of Gold and The Albums. The artwork consists of release/artist typography on plain backgrounds, so the reviewed editions are unavailable as masked visual clues. Standalone album logos do not document rights in the full sleeves.
 
-[Official discography](https://abbasite.com/discography/) · [Gold rights statement](https://commons.wikimedia.org/wiki/File:ABBA_Gold_cover.png) · [The Albums rights statement](https://commons.wikimedia.org/wiki/File:ABBA_-_The_Albums_(album_cover).jpg)
+[Official discography](https://abbasite.com/discography/) · [Gold rights statement](https://commons.wikimedia.org/wiki/File:ABBA_Gold.jpg) · [The Albums rights statement](https://commons.wikimedia.org/wiki/File:ABBA_-_The_Albums_(album_cover).jpg)
 
 ## Staging
 
