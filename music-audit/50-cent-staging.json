@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "88 written questions staged; full archive, independent factual and branch validation outstanding. Not deployed.",
+  "status": "110 written questions staged; full cross-bank and independent factual review outstanding. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -28,7 +28,7 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20793",
+    "last": "music_20815",
     "status": "Provisional pending complete ID comparisons."
   },
   "questions": [
@@ -2055,6 +2055,512 @@
         "Source: https://mobo.com/history/2003"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20794",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Eminem track featuring Dr. Dre and 50 Cent was nominated for Best Rap Performance by a Duo or Group at the 2006 Grammys?",
+      "answers": [
+        "Encore",
+        "Crack a Bottle",
+        "Forgot About Dre",
+        "You Don't Know"
+      ],
+      "correctAnswer": "Encore",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20795",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Game collaboration received nominations for both Best Rap Song and Best Rap Performance by a Duo or Group at the 2006 Grammys?",
+      "answers": [
+        "How We Do",
+        "Hate It or Love It",
+        "Westside Story",
+        "Church for Thugs"
+      ],
+      "correctAnswer": "Hate It or Love It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20796",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent debut album was nominated for Best Rap Album at the 2004 Grammys?",
+      "answers": [
+        "The Massacre",
+        "Curtis",
+        "Get Rich or Die Tryin'",
+        "Animal Ambition"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20797",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which single received both Best Male Rap Solo Performance and Best Rap Song nominations for 50 Cent at the 2004 Grammys?",
+      "answers": [
+        "21 Questions",
+        "P.I.M.P.",
+        "Wanksta",
+        "In Da Club"
+      ],
+      "correctAnswer": "In Da Club",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20798",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which category did 50 Cent share an Emmy win in 2022 for the Super Bowl LVI halftime show?",
+      "answers": [
+        "Outstanding Variety Special (Live)",
+        "Outstanding Music Direction",
+        "Outstanding Variety Talk Series",
+        "Outstanding Choreography"
+      ],
+      "correctAnswer": "Outstanding Variety Special (Live)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.televisionacademy.com/bios/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20799",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which year did 50 Cent receive his Hollywood Walk of Fame star?",
+      "answers": [
+        "2010",
+        "2020",
+        "2015",
+        "2024"
+      ],
+      "correctAnswer": "2020",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://walkoffame.com/curtis-50-cent-jackson/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20800",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Besides Best New Artist, which individual category did 50 Cent win at the 2003 BET Awards?",
+      "answers": [
+        "Best Male R&B Artist",
+        "Best Actor",
+        "Best Male Hip-Hop Artist",
+        "Best Gospel Artist"
+      ],
+      "correctAnswer": "Best Male Hip-Hop Artist",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.bet.com/bet-awards/articles/eg5thp/the-top-5-illustrious-artists-debut-performances-at-the-bet-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20801",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the name of 50 Cent's 2023 tour celebrating the 20th anniversary of his major-label debut?",
+      "answers": [
+        "The Massacre Tour",
+        "The Reunion Tour",
+        "The Animal Ambition Tour",
+        "The Final Lap Tour"
+      ],
+      "correctAnswer": "The Final Lap Tour",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Touring",
+        "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20802",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper was announced as a special guest across all dates of 50 Cent's Final Lap Tour?",
+      "answers": [
+        "Busta Rhymes",
+        "Ludacris",
+        "Nas",
+        "Rick Ross"
+      ],
+      "correctAnswer": "Busta Rhymes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Touring",
+        "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20803",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer was announced as support on the North American dates of The Final Lap Tour?",
+      "answers": [
+        "Usher",
+        "Jeremih",
+        "Ne-Yo",
+        "Akon"
+      ],
+      "correctAnswer": "Jeremih",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Touring",
+        "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20804",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2014 G-Unit EP contains Watch Me and Digital Scale?",
+      "answers": [
+        "The Beast Is G Unit",
+        "Terminate on Sight",
+        "The Beauty of Independence",
+        "Beg for Mercy"
+      ],
+      "correctAnswer": "The Beauty of Independence",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.gunitbrands.com/products/g-unit-the-beauty-of-independence-ep"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20805",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which G-Unit EP was released in March 2015?",
+      "answers": [
+        "The Beauty of Independence",
+        "Beg for Mercy",
+        "Terminate on Sight",
+        "The Beast Is G Unit"
+      ],
+      "correctAnswer": "The Beast Is G Unit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20806",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer worked on Bring My Bottles from The Beast Is G Unit?",
+      "answers": [
+        "Swiff D",
+        "Dr. Dre",
+        "Scott Storch",
+        "Timbaland"
+      ],
+      "correctAnswer": "Swiff D",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20807",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which track opens The Beast Is G Unit?",
+      "answers": [
+        "I'm Grown",
+        "Ballin'",
+        "Choose One",
+        "Boy Boy"
+      ],
+      "correctAnswer": "Ballin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20808",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What is the name of 50 Cent's character in the Escape Plan films?",
+      "answers": [
+        "Rottmayer",
+        "Breslin",
+        "Hush",
+        "Jules"
+      ],
+      "correctAnswer": "Hush",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20809",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which character does 50 Cent play in the 2018 film Den of Thieves?",
+      "answers": [
+        "Nick O'Brien",
+        "Donnie Wilson",
+        "Ray Merrimen",
+        "Enson Levoux"
+      ],
+      "correctAnswer": "Enson Levoux",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20810",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which character does 50 Cent portray in the 2015 film Southpaw?",
+      "answers": [
+        "Jordan Mains",
+        "Billy Hope",
+        "Tick Wills",
+        "Miguel Escobar"
+      ],
+      "correctAnswer": "Jordan Mains",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20811",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which 2011 film does 50 Cent play a character named Deon?",
+      "answers": [
+        "Setup",
+        "All Things Fall Apart",
+        "Blood Out",
+        "Gun"
+      ],
+      "correctAnswer": "All Things Fall Apart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20812",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2008 crime film features 50 Cent as Spider?",
+      "answers": [
+        "Streets of Blood",
+        "Dead Man Running",
+        "Righteous Kill",
+        "The Frozen Ground"
+      ],
+      "correctAnswer": "Righteous Kill",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20813",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which legal drama, first broadcast in 2020, credits 50 Cent as an executive producer?",
+      "answers": [
+        "Suits",
+        "The Good Wife",
+        "The Lincoln Lawyer",
+        "For Life"
+      ],
+      "correctAnswer": "For Life",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://abc7.com/post/50-cent-given-star-on-hollywood-walk-of-fame/5893011/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20814",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which character does 50 Cent portray in For Life?",
+      "answers": [
+        "Cassius Dawkins",
+        "Aaron Wallace",
+        "Jamal Bishop",
+        "Glen Maskins"
+      ],
+      "correctAnswer": "Cassius Dawkins",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://watch.plex.tv/en-GB/person/50-cent"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20815",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent song featuring NLE Choppa and Rileyy Lanez is the theme to Power Book III: Raising Kanan?",
+      "answers": [
+        "Big Rich Town",
+        "Part of the Game",
+        "New Day",
+        "My Life"
+      ],
+      "correctAnswer": "Part of the Game",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film and television",
+        "Source: https://www.youtube.com/watch?v=AjaR9tpIkLM"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2098,6 +2604,29 @@
         "https://mobo.com/history/2003"
       ],
       "scope": "1999–2000 soundtrack and single credits, mixtape releases and personnel, US chart history, Recording Academy nominations and official MOBO history. Source excerpts examined for additions; full cross-bank ID, wording and semantic checks pending. Earlier 62 questions not independently reverified during this pass."
+    },
+    "screenAwardsExpansion": {
+      "added": 22,
+      "sources": [
+        "https://www.grammy.com/artists/50-cent/2468/",
+        "https://www.televisionacademy.com/bios/50-cent",
+        "https://walkoffame.com/curtis-50-cent-jackson/",
+        "https://www.bet.com/bet-awards/articles/eg5thp/the-top-5-illustrious-artists-debut-performances-at-the-bet-awards",
+        "https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62",
+        "https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/",
+        "https://www.gunitbrands.com/products/g-unit-the-beauty-of-independence-ep",
+        "https://abc7.com/post/50-cent-given-star-on-hollywood-walk-of-fame/5893011/",
+        "https://watch.plex.tv/en-GB/person/50-cent",
+        "https://www.youtube.com/watch?v=AjaR9tpIkLM"
+      ],
+      "scope": "All fourteen Grammy nominations represented across this and earlier batches, with additional Emmy, BET, Hollywood Walk of Fame, tour, G-Unit EP and screen credits. Newly added facts checked against cited sources. Existing bank comparisons and comprehensive review pending."
     }
+  },
+  "pictureCandidate": {
+    "source": "https://commons.wikimedia.org/wiki/File:50_cent_in_concert.jpg",
+    "author": "Alex Const",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "status": "Source and Flickr licence review corroborated on Commons. Actual JPEG, ID and question not yet staged."
   }
 }
