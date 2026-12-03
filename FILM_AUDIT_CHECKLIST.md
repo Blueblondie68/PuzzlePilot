@@ -102,9 +102,9 @@ Availability checked across repository branches before drafting. Continuing seri
 |---:|---|---|
 | 932 | The Addams Family | Six films covered, including the 1977 TV reunion and 1998 film. 41 questions (`0ccd3a5`). The television series are outside this pack. |
 | 934 | Aladdin | Four Disney franchise films covered. 35 questions (`194bae1`). Independent versions of the folktale are outside this film-franchise pack. The legacy duet question remains in Pack 158. |
-| 936 | Alice in Wonderland | Pending |
-| 938 | Anchorman | Pending |
-| 940 | Annabelle | Pending |
+| 936 | Alice in Wonderland | Disney’s 1951 animated film and both live-action films covered. 30 questions (`15b6664`). Standalone Carroll adaptations remain separate. |
+| 938 | Anchorman | Both theatrical films and the feature-length Lost Movie covered. 27 questions (`9d04c66`). |
+| 940 | Annabelle | All three solo films covered. 28 questions (`1c101a8`). Wider Conjuring entries remain separate. |
 | 942 | Ant-Man | Pending |
 | 944 | Aquaman | Pending |
 | 946 | Atlantis: The Lost Empire | Pending |
