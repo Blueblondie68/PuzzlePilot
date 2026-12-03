@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "122 written questions held. 12 new sourced additions and two edited stems require refreshed duplicate checks. Prior 110 comparisons recorded. Not deployed.",
+  "status": "122 written questions passed recorded archive, master delta and 43 other staging file ID/normalised wording comparisons. Ready for user review of the written batch. No exhaustive factual/semantic or catalogue sign-off. Picture download and wider award/catalogue coverage held. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -29,7 +29,7 @@
   "proposedIds": {
     "first": "music_20706",
     "last": "music_20827",
-    "status": "music_20706–music_20815 passed recorded archive, master delta and artist staging ID comparisons; recheck if branches or questions change."
+    "status": "122 IDs music_20706–music_20827 passed tested archive, master delta and music staging comparisons."
   },
   "questions": [
     {
@@ -2962,6 +2962,55 @@
         "https://www.grammy.com/artists/50-cent/2468/"
       ],
       "notes": "Official Charts checked In Da Club, 21 Questions, P.I.M.P., Candy Shop, Just a Lil Bit, Window Shopper, Ayo Technology, Outta Control and first two album chart peaks; Grammy category list matches staged nominations. G-Unit line-up, lead single, early mixtape, specific MOBO wins and title completion added. No exhaustive semantic or discography sign-off. Picture unavailable."
+    },
+    "finalWrittenBatch": {
+      "archive": {
+        "file": "PuzzlePilot-master (1).zip",
+        "snapshot": "e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c",
+        "files": 899,
+        "records": 94206,
+        "loadErrors": 0,
+        "matches": 0,
+        "method": "Node: 122 FNV-1a hashes of normalised stems and range of proposed written IDs compared to all archived questions. Targeted 50 Cent/Curtis Jackson/G-Unit search returned only the 3 recorded related questions."
+      },
+      "master": {
+        "snapshot": "54ca0d78bd88c4c4ff1ebb500424b741cddfb038",
+        "changedPacks": [
+          823,
+          827,
+          867,
+          869
+        ],
+        "matches": 0
+      },
+      "staging": {
+        "snapshot": "7f35f93693c1627b39cd1006fdb391d57335d308",
+        "files": 43,
+        "matches": 0
+      },
+      "internal": "122 unique IDs and normalized stems; four distinct options, correct answer present.",
+      "targetedSourceRecheck": [
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://www.officialcharts.com/songs/50-cent-just-a-lil-bit/",
+        "https://www.officialcharts.com/songs/50-cent-window-shopper/",
+        "https://www.officialcharts.com/songs/50-cent-21-questions/",
+        "https://www.officialcharts.com/songs/50-centtimberlaketimbaland-ayo-technology/",
+        "https://www.grammy.com/artists/50-cent/2468/",
+        "https://mobo.com/history/2003",
+        "https://www.nme.com/news/music/50-cent-170-1383681",
+        "https://www.bet.com/bet-awards/articles/eg5thp/the-top-5-illustrious-artists-debut-performances-at-the-bet-awards",
+        "https://www.qobuz.com/gb-en/album/in-da-club-50-cent/0060249863114",
+        "https://www.allmusic.com/artist/mn0000192537",
+        "https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits",
+        "https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
+        "https://www.mixtapemonkey.com/463/50-cent-5-murder-by-numbers",
+        "https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
+      ],
+      "exceptions": [
+        "Exact wording comparison is not exhaustive semantic matching; film branch delta not exhaustively compared.",
+        "Full discography and wider awards are not certified complete; individual facts outside targeted checks still require independent review.",
+        "Concert JPEG unavailable; no picture question included. Album cover rights and lyric clearance outstanding."
+      ]
     }
   },
   "pictureCandidate": {
