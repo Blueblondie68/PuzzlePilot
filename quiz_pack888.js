@@ -3658,5 +3658,28 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/songs/cant-take-it-in-from-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/"
         ]
+    },
+    {
+        "id": "film_10989",
+        "question": "Whom do Jill, Eustace and Puddleglum encounter underground in the fifth episode of the BBC’s The Silver Chair?",
+        "answers": [
+            "A talking beaver",
+            "A masked man under a spell",
+            "A prince turned into a dragon",
+            "A giant disguised as a soldier"
+        ],
+        "correctAnswer": "A masked man under a spell",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Chronicles of Narnia (BBC serials)",
+        "category": "Film",
+        "tags": [
+            "The Chronicles of Narnia franchise",
+            "Film: The Chronicles of Narnia (BBC serials)",
+            "1990",
+            "Action",
+            "Storyline",
+            "Source: https://era.org.uk/lit-resource/the-chronicles-of-narnia-the-silver-chair-episode-5/"
+        ]
     }
 ];
