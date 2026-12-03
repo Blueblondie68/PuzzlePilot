@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "55 written questions staged; external comparisons and final factual/coverage review pending.",
+  "status": "60 written questions staged; external comparisons and final factual review pending.",
   "originalPacks": [
     140
   ],
@@ -1327,15 +1327,135 @@
         "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20470",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What Canadian certification did Breaking Me by Topic and A7S achieve on 27 November 2025?",
+      "answers": [
+        "Five times platinum",
+        "Double platinum",
+        "Seven times platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Seven times platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=A7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20471",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What Canadian certification did Your Love (9PM) by ATB, Topic and A7S achieve in February 2023?",
+      "answers": [
+        "Gold",
+        "Triple platinum",
+        "Double platinum",
+        "Diamond"
+      ],
+      "correctAnswer": "Double platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=A7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20472",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Topic and A7S single was certified gold in Canada on 7 October 2024?",
+      "answers": [
+        "Breaking Me",
+        "Your Love (9PM)",
+        "Kernkraft 400 (A Better Day)",
+        "Out My Head"
+      ],
+      "correctAnswer": "Kernkraft 400 (A Better Day)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Certifications",
+        "Source: https://musiccanada.com/gold-platinum/?_gp_search=A7S"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20473",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "How many weeks did Breaking Me by Topic featuring A7S spend in the UK singles top ten?",
+      "answers": [
+        "Two",
+        "Five",
+        "Seven",
+        "Ten"
+      ],
+      "correctAnswer": "Seven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/songs/topic-ft-a7s-breaking-me/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20474",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What was the UK Official Dance Singles Chart peak of Your Love (9PM)?",
+      "answers": [
+        "1",
+        "8",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/57654/a7s/"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20469",
+    "last": "music_20474",
     "status": "Provisional pending bank-wide ID comparison."
   },
   "validation": {
-    "internal": "55 records pass internal format, exact ID and normalised stem checks.",
+    "internal": "60 records pass internal format, exact ID and normalised stem checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -1360,10 +1480,20 @@
         "https://www.allmusic.com/artist/a7s-mn0003812514"
       ],
       "status": "P3 Guld ceremony year confirmed as 2019 by Sveriges Radio. Official Charts confirms Everything But You peak and S1mba feature. Publisher-managed Spotify page confirms listed songwriting credits. One platinum claim supported by AllMusic; additional certification levels and dates require primary verification. External checks pending."
+    },
+    "primaryCertification": {
+      "count": 5,
+      "sources": [
+        "https://musiccanada.com/gold-platinum/?_gp_search=A7S",
+        "https://www.officialcharts.com/artist/57654/a7s/",
+        "https://www.officialcharts.com/songs/topic-ft-a7s-breaking-me/"
+      ],
+      "status": "Three date-specific Canadian certification questions directly confirmed by Music Canada and two chart questions by Official Charts. Main UK singles chart peaks and year-end rankings in initial batch reconfirmed."
     }
   },
   "lyrics": {
     "status": "No eligible lyrics established."
   },
-  "pictureQuestions": []
+  "pictureQuestions": [],
+  "pictureStatus": "Search of Wikimedia Commons and Flickr using A7S and Alexander Tidebrink did not establish a suitable openly licensed artist photograph; no photo used."
 }
