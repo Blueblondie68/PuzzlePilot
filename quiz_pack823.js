@@ -4992,6 +4992,32 @@ const questions = [
       "Source: https://www.cillablack.com/discography/the-very-best-of-cilla-black/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00014",
+    "category": "Music",
+    "topic": "Cilla Black",
+    "question": "Which British singer is pictured in the snow in Amsterdam in 1970?",
+    "answers": [
+      "Sandie Shaw",
+      "Cilla Black",
+      "Lulu",
+      "Petula Clark"
+    ],
+    "correctAnswer": "Cilla Black",
+    "difficulty": "Medium",
+    "tags": [
+      "Cilla Black",
+      "Music",
+      "Picture Identification",
+      "Artist: Cilla Black",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Engelse_zangeres_Cilla_Black_hield_persconferentie_in_Apollo_hotel_Amsterdam._Ci,_Bestanddeelnr_923-2593.jpg"
+    ],
+    "picture": {
+      "file": "pp_4eec7642820b.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids = new Set();
