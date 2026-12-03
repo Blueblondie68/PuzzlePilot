@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "110 written questions staged; full cross-bank and independent factual review outstanding. Not deployed.",
+  "status": "110 written questions staged; ID and normalised wording comparisons completed against archived bank, changed master packs and 43 other artist staging files. Wider factual and semantic review, other branch checks and picture integration pending. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -29,7 +29,7 @@
   "proposedIds": {
     "first": "music_20706",
     "last": "music_20815",
-    "status": "Provisional pending complete ID comparisons."
+    "status": "music_20706–music_20815 passed recorded archive, master delta and artist staging ID comparisons; recheck if branches or questions change."
   },
   "questions": [
     {
@@ -2620,6 +2620,33 @@
         "https://www.youtube.com/watch?v=AjaR9tpIkLM"
       ],
       "scope": "All fourteen Grammy nominations represented across this and earlier batches, with additional Emmy, BET, Hollywood Walk of Fame, tour, G-Unit EP and screen credits. Newly added facts checked against cited sources. Existing bank comparisons and comprehensive review pending."
+    },
+    "bankComparison": {
+      "archive": {
+        "commit": "e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c",
+        "files": 899,
+        "records": 94206,
+        "loadErrors": 0,
+        "method": "Node loaded all quiz pack arrays and compared FNV-1a hashes of normalized question stems plus the proposed written ID range.",
+        "result": "No matches."
+      },
+      "master": {
+        "commit": "54ca0d78bd88c4c4ff1ebb500424b741cddfb038",
+        "changedPacks": [
+          823,
+          827,
+          867,
+          869
+        ],
+        "result": "No explicit ID or normalized question stem matches."
+      },
+      "staging": {
+        "commit": "fa104ffa809c2cf2d65b25df66279e38e0c22c8a",
+        "files": 43,
+        "result": "No ID or normalized question stem matches in the other artist JSON files; first eight compared by ID range and normalized stem hash; remaining 35 by exact extracted ID and normalized stem."
+      },
+      "internal": "110 distinct IDs, distinct normalized stems and four distinct options containing the correct answer.",
+      "scope": "Exact normalized wording and ID comparison, not a comprehensive semantic duplicate or factual review. Other branch delta and picture checks remain."
     }
   },
   "pictureCandidate": {
