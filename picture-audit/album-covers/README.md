@@ -75,8 +75,12 @@ Prepared from the artist index, including artists with written audits still pend
 | Aaliyah | musicpic_00045 | [Asset and credits](../aaliyah/attribution.md) |
 | A Flock of Seagulls | musicpic_00046 | [Asset and credits](../a-flock-of-seagulls/attribution.md) |
 | ABC | musicpic_00047 | [Asset and credits](../abc/attribution.md) |
+| Aaron Neville | musicpic_00055 | [Asset and credits](../aaron-neville/attribution.md) |
+| Adam Faith | musicpic_00056 | [Asset and credits](../adam-faith/attribution.md) |
+| Adamski | musicpic_00057 | [Asset and credits](../adamski/attribution.md) |
+| Addison Rae | musicpic_00058 | [Asset and credits](../addison-rae/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
 - 070 Shake: confirm the photographer and the grant behind the concert image before use. [Source](https://commons.wikimedia.org/wiki/File:070shake.jpg).
-- ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S, Aaron Neville and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
+- ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
