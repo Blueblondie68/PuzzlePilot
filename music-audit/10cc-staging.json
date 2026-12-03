@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "156 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
+  "status": "171 written questions staged; full factual and cross-bank validation pending. Picture candidate held separately. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20666",
+    "last": "music_20681",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -3769,10 +3769,370 @@
         "Source: https://www.10cc.world/biography"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20667",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who supplied the whispered voice on 10cc's original recording of I'm Not in Love?",
+      "answers": [
+        "Kathy Redfern",
+        "Sarah Vaughan",
+        "Linda McCartney",
+        "Gillian Gilbert"
+      ],
+      "correctAnswer": "Kathy Redfern",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20668",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What small musical object was recorded over the fade-out of I'm Not in Love?",
+      "answers": [
+        "A toy trumpet",
+        "A child's music box",
+        "A harmonica",
+        "A handbell"
+      ],
+      "correctAnswer": "A child's music box",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20669",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1980 10cc studio album reached number 35 on the UK Albums Chart?",
+      "answers": [
+        "Ten Out of 10",
+        "Windows in the Jungle",
+        "Look Hear?",
+        "Bloody Tourists"
+      ],
+      "correctAnswer": "Look Hear?",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20670",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of Windows in the Jungle?",
+      "answers": [
+        "24",
+        "35",
+        "50",
+        "70"
+      ],
+      "correctAnswer": "70",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20671",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of Greatest Hits 1972–1978?",
+      "answers": [
+        "5",
+        "1",
+        "9",
+        "14"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20672",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from Sheet Music: Somewhere in ___.",
+      "answers": [
+        "London",
+        "Hollywood",
+        "Paris",
+        "Memphis"
+      ],
+      "correctAnswer": "Hollywood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20673",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from Sheet Music: Baron ___.",
+      "answers": [
+        "Saturday",
+        "Sunday",
+        "Samedi",
+        "Friday"
+      ],
+      "correctAnswer": "Samedi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20674",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from How Dare You!: Rock 'n' Roll ___.",
+      "answers": [
+        "Dream",
+        "Fantasy",
+        "Holiday",
+        "Lullaby"
+      ],
+      "correctAnswer": "Lullaby",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20675",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from Deceptive Bends: Honeymoon with B ___.",
+      "answers": [
+        "Troop",
+        "Company",
+        "Squad",
+        "Platoon"
+      ],
+      "correctAnswer": "Troop",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://progrography.com/10cc/10cc-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20676",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from Bloody Tourists: Reds in My ___.",
+      "answers": [
+        "Head",
+        "Bed",
+        "Room",
+        "House"
+      ],
+      "correctAnswer": "Bed",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://progrography.com/10cc/10cc-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20677",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Complete the title of a 10cc song from Look Hear?: Lovers ___.",
+      "answers": [
+        "Together",
+        "Forever",
+        "Anonymous",
+        "Apart"
+      ],
+      "correctAnswer": "Anonymous",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Missing title",
+        "Source: https://progrography.com/10cc/10cc-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20678",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which musician was recording an album with Paul McCartney at Strawberry Studios while 10cc made Sheet Music?",
+      "answers": [
+        "Denny Laine",
+        "Ringo Starr",
+        "Harry Nilsson",
+        "Mike McGear"
+      ],
+      "correctAnswer": "Mike McGear",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20679",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which artist produced the 1981 Ramones album Pleasant Dreams?",
+      "answers": [
+        "Graham Gouldman",
+        "Eric Stewart",
+        "Kevin Godley",
+        "Lol Creme"
+      ],
+      "correctAnswer": "Graham Gouldman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.10cc.world/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20680",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single Silly Love?",
+      "answers": [
+        "Hot Sun Rock",
+        "The Sacro-Iliac",
+        "Waterfall",
+        "Gismo My Way"
+      ],
+      "correctAnswer": "The Sacro-Iliac",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://progrography.com/10cc/10cc-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20681",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the B-side of 10cc's original UK single I'm Mandy Fly Me?",
+      "answers": [
+        "Good News",
+        "Channel Swimmer",
+        "How Dare You",
+        "Get It While You Can"
+      ],
+      "correctAnswer": "How Dare You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "B-sides",
+        "Source: https://progrography.com/10cc/10cc-discography/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "156 questions pass unique IDs, normalized stems and four-option validation within staging.",
+    "internal": "171 questions pass internal unique ID, normalized stem and four-option checks.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
     "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
     "earlyReleases": {
@@ -3841,6 +4201,27 @@
         "https://en.wikipedia.org/wiki/The_Things_We_Do_for_Love_(song)"
       ],
       "scope": "UK and North American chart positions, 2025 honours and lineup changes, 2026 touring and live release; Ivor awards supported by secondary archive pending primary corroboration; full-bank comparison and factual review outstanding."
+    },
+    "finalCatalogue": {
+      "added": 15,
+      "sources": [
+        "https://www.10cc.world/music",
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love",
+        "https://www.10cc.world/graham-gouldman",
+        "https://progrography.com/10cc/10cc-discography/"
+      ],
+      "scope": "Further chart, recording, production, B-side and missing-title items. No lyric quotations. Ivor award count requires reconciliation because official band bio says two while secondary award list says three."
     }
+  },
+  "pictureCandidate": {
+    "id": "musicpic_00048",
+    "branch": "queen-picture-audit",
+    "path": "picture-audit/10cc/picture-questions.js",
+    "file": "pp_98fd1cfa0160.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Brian Marks",
+    "source": "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg",
+    "status": "Question, JPEG blob and attribution present. Revise stem to remove subject's name before integration so photo is necessary. Binary decode and cross-bank check outstanding."
   }
 }
