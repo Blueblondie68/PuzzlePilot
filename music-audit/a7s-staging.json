@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "95 written questions retained, including fourteen verified wider songwriting, production and award additions; final factual review and master integration outstanding. Nothing connected.",
+  "status": "96 written questions retained; targeted final review complete, pending Render approval and loader connection.",
   "originalPacks": [
     140
   ],
@@ -559,6 +559,7 @@
         "Dance",
         "Collaborations",
         "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://spinninrecords.com/releases/fire-4/details",
         "Source: https://spinninrecords.com/releases/fire-4/details"
       ],
       "dailyEligible": true
@@ -855,12 +856,12 @@
       "id": "music_20450",
       "category": "Music",
       "topic": "A7S",
-      "question": "Which A7S single released in 2024 shares its title with a malevolent supernatural being?",
+      "question": "Which solo A7S single listed in his 2024 discography is named after a malevolent supernatural being?",
       "answers": [
         "Ghost",
         "Shadow",
         "Demon",
-        "Monster"
+        "Midnight"
       ],
       "correctAnswer": "Demon",
       "difficulty": "Medium",
@@ -1730,12 +1731,12 @@
       "topic": "A7S",
       "question": "Who remixed Vigiland and Alexander Tidebrink's Be Your Friend for a 2018 release?",
       "answers": [
-        "Santti Remix",
-        "Tiësto Remix",
-        "HUGEL Remix",
-        "Hypaton Remix"
+        "Santti",
+        "Tiësto",
+        "HUGEL",
+        "Hypaton"
       ],
-      "correctAnswer": "Santti Remix",
+      "correctAnswer": "Santti",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -2321,15 +2322,39 @@
         "Source: https://music.apple.com/us/song/1893925803"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20510",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2018 Christopher single features Alexander Tidebrink as a co-writer and backing vocalist?",
+      "answers": [
+        "Bad",
+        "Heartbeat",
+        "Irony",
+        "My Blood"
+      ],
+      "correctAnswer": "Bad",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Songwriting",
+        "Backing Vocals",
+        "Source: https://www.qobuz.com/us-en/album/bad-christopher/qjzq0tafmf7jc",
+        "Source: https://www.youtube.com/watch?v=E5CnBSImVqM"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20509",
-    "status": "Generated-ID scan of uploaded master through pack 950 clear for music_20415–20509. Targeted explicit ID/alias scans of 41 other staging JSONs and 31 picture JS files clear for new range. Current master head and final integration still to check."
+    "last": "music_20510",
+    "status": "Generated IDs in all 899 downloaded master files checked, and explicit ID ranges compared with 41 other audit files and 31 picture-question files. No conflicts found."
   },
   "validation": {
-    "internal": "95 records pass internal exact unique-ID, normalized stem and four-option checks.",
+    "internal": "96 questions pass internal unique ID, normalized stem and four-option checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -2568,6 +2593,15 @@
       "count": 14,
       "status": "Added fourteen sourced songwriting, production and award questions. Label-supplied release credits and official award nominee archives preferred. Master ZIP executed pack-by-pack in isolated VM: 899 arrays, 94,206 questions, zero duplicate IDs or load errors; generated IDs music_20415–20509 absent. New range and aliases checked in all 41 other staging and 31 picture files; zero matches. Targeted master question/correct-answer title matches reviewed; Pack 140 artist-identification questions not repeated; two production-credit questions test distinct facts. Not a full semantic or factual re-verification of earlier questions.",
       "remaining": "Final review of any remaining release/credit or award omissions and current master head before pack integration. The 2026 1LIVE Krone nomination is confirmed; no award result asserted."
+    },
+    "finalReview": {
+      "date": "2026-12-03",
+      "masterHead": "e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c",
+      "status": "Targeted final review: checked all 899 master pack exports (94,206 questions, no errors or duplicate IDs); original A7S questions in pack 140 retained; no generated ID clashes for 20415–20510. Christopher Bad credit confirmed directly from Parlophone release credits and Qobuz; no relevant master match. New ID absent in 41 audit files and 31 picture files. Removed ambiguity from Demon stem/distractor and corrected Santti answer to artist name. Reconfirmed selected chart and recent release facts. Full exhaustive independent re-verification of every source or semantic duplicate not claimed.",
+      "exceptions": [
+        "No licensed photo or eligible missing lyrics established.",
+        "Denniz Pop nomination and uncertain 2026 Charlie Who? release excluded."
+      ]
     }
   },
   "lyrics": {
