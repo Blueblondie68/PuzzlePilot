@@ -143,6 +143,9 @@ Prepared from the artist index, including artists with written audits still pend
 | Berlin | musicpic_00120 | [Asset and credits](../berlin/attribution.md) |
 | Bert Jansch | musicpic_00121 | [Asset and credits](../bert-jansch/attribution.md) |
 | Beth Ditto | musicpic_00122 | [Asset and credits](../beth-ditto/attribution.md) |
+| Better Than Ezra | musicpic_00123 | [Asset and credits](../better-than-ezra/attribution.md) |
+| Beyoncé | musicpic_00124 | [Asset and credits](../beyonce/attribution.md) |
+| Big Country | musicpic_00125 | [Asset and credits](../big-country/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -162,3 +165,5 @@ Prepared from the artist index, including artists with written audits still pend
 - Baby Lasagna: the licensed semi-final image downloaded on retry and is staged. [Source](https://commons.wikimedia.org/wiki/File:Baby_Lasagna,_semi-finals,_Eurovision_2024_04.jpg).
 
 - beabadoobee: the inspected London arena frame is too distant to identify the performer. Seek a closer licensed photograph.
+
+- Bill Withers: the Carnegie Hall album sleeve lists a US-only public-domain rationale. UK reuse and masking remain unresolved. [Source](https://commons.wikimedia.org/wiki/File:Bill_Withers_-_Live_at_Carnegie_Hall.jpg).
