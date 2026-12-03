@@ -110,6 +110,10 @@ Prepared from the artist index, including artists with written audits still pend
 | Ann Wilson | musicpic_00087 | [Asset and credits](../ann-wilson/attribution.md) |
 | Anne-Marie | musicpic_00088 | [Asset and credits](../anne-marie/attribution.md) |
 | Arcade Fire | musicpic_00089 | [Asset and credits](../arcade-fire/attribution.md) |
+| Arctic Monkeys | musicpic_00090 | [Asset and credits](../arctic-monkeys/attribution.md) |
+| Aretha Franklin | musicpic_00091 | [Asset and credits](../aretha-franklin/attribution.md) |
+| Ariana Grande | musicpic_00092 | [Asset and credits](../ariana-grande/attribution.md) |
+| Armand Van Helden | musicpic_00093 | [Asset and credits](../armand-van-helden/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -120,4 +124,4 @@ Prepared from the artist index, including artists with written audits still pend
 
 - Andy Taylor’s 1983 publicity crop relies on US publication history. UK reuse remains unresolved. Angels & Airwaves’ Hyde Park file needs the original Flickr revision verified because the current file history shows a replacement. A later search located the credited Anita Baker portrait now staged.
 
-- Angus Young: the Leicester image is too distant for individual identification. Arctic Monkeys: the original image download returned HTTP 429. The lead remains open.
+- Angus Young: the Leicester image is too distant for individual identification. Arctic Monkeys: the previously rate-limited download succeeded and the photo is staged.
