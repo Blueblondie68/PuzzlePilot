@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "104 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
+  "status": "136 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20614",
+    "last": "music_20646",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -2521,10 +2521,778 @@
         "Source: https://www.grahamgouldman.info/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20615",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "How many vinyl LPs comprised the original edition of Godley & Creme's debut Consequences?",
+      "answers": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20616",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which comedian voiced the characters in the play on Godley & Creme's Consequences?",
+      "answers": [
+        "Dudley Moore",
+        "Spike Milligan",
+        "Peter Cook",
+        "John Cleese"
+      ],
+      "correctAnswer": "Peter Cook",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20617",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which jazz singer guests on Lost Weekend on Consequences?",
+      "answers": [
+        "Ella Fitzgerald",
+        "Nina Simone",
+        "Peggy Lee",
+        "Sarah Vaughan"
+      ],
+      "correctAnswer": "Sarah Vaughan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20618",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "What was the UK Singles Chart peak of Godley & Creme's Under Your Thumb?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "19"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20619",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "What was the UK Singles Chart peak of Godley & Creme's Wedding Bells?",
+      "answers": [
+        "2",
+        "7",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20620",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "What was the UK Singles Chart peak of the original 1985 release of Godley & Creme's Cry?",
+      "answers": [
+        "3",
+        "7",
+        "19",
+        "16"
+      ],
+      "correctAnswer": "19",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20621",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which Godley & Creme studio album reached number 29 on the UK Albums Chart in 1981?",
+      "answers": [
+        "L",
+        "Freeze Frame",
+        "Birds of Prey",
+        "Ismism"
+      ],
+      "correctAnswer": "Ismism",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20622",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which Godley & Creme album reached number 47 on the UK Albums Chart in 1978?",
+      "answers": [
+        "L",
+        "Consequences",
+        "Freeze Frame",
+        "Ismism"
+      ],
+      "correctAnswer": "L",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20623",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which song was the subject of Godley & Creme's first self-directed music video?",
+      "answers": [
+        "Cry",
+        "An Englishman in New York",
+        "Under Your Thumb",
+        "Wedding Bells"
+      ],
+      "correctAnswer": "An Englishman in New York",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Music videos",
+        "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20624",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "In which year did Kevin Godley receive an honorary doctorate from Staffordshire University?",
+      "answers": [
+        "2008",
+        "2012",
+        "2018",
+        "2022"
+      ],
+      "correctAnswer": "2018",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Honours",
+        "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20625",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "What subject did Kevin Godley study at Stoke-on-Trent Regional College of Art?",
+      "answers": [
+        "Architecture",
+        "Photography",
+        "Fine art sculpture",
+        "Graphic design"
+      ],
+      "correctAnswer": "Graphic design",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Early career",
+        "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20626",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "Which George Harrison video earned Kevin Godley a Best Concept Music Video Grammy nomination in 1989?",
+      "answers": [
+        "When We Was Fab",
+        "Got My Mind Set on You",
+        "This Is Love",
+        "All Those Years Ago"
+      ],
+      "correctAnswer": "When We Was Fab",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/kevin-godley/12757/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20627",
+      "category": "Music",
+      "topic": "Godley & Creme",
+      "question": "Which anti-apartheid music film earned Kevin Godley and Lol Creme a Grammy nomination in 1987?",
+      "answers": [
+        "Live Aid",
+        "Sun City",
+        "Free Nelson Mandela",
+        "Do They Know It's Christmas?"
+      ],
+      "correctAnswer": "Sun City",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Godley & Creme",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/kevin-godley/12757/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20628",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "Which Police concert film earned Kevin Godley a Best Music Film Grammy nomination in 1986?",
+      "answers": [
+        "Around the World",
+        "The Police: Certifiable",
+        "The Police Synchronicity Concert",
+        "The Police: Live in Paris"
+      ],
+      "correctAnswer": "The Police Synchronicity Concert",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/kevin-godley/12757/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20629",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "What is the title of Kevin Godley's solo album released in December 2020?",
+      "answers": [
+        "I Have Notes",
+        "Do Not Bend",
+        "Viva la Difference",
+        "Muscle Memory"
+      ],
+      "correctAnswer": "Muscle Memory",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.kevin-godley.com/news"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20630",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "Which song opened Kevin Godley's 2020 solo album Muscle Memory?",
+      "answers": [
+        "Expecting a Message",
+        "Hit the Street",
+        "One Day",
+        "Periscope"
+      ],
+      "correctAnswer": "Expecting a Message",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.kevin-godley.com/news"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20631",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "Which song closed Kevin Godley's 2020 solo album Muscle Memory?",
+      "answers": [
+        "Song of Hate",
+        "Bulletholes in the Sky",
+        "Cut to the Cat",
+        "All Bones are White"
+      ],
+      "correctAnswer": "Bulletholes in the Sky",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.kevin-godley.com/news"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20632",
+      "category": "Music",
+      "topic": "Kevin Godley",
+      "question": "Which 10cc reunion track on ...Meanwhile featured Kevin Godley on lead vocals?",
+      "answers": [
+        "Woman in Love",
+        "Welcome to Paradise",
+        "The Stars Didn't Show",
+        "Green Eyed Monster"
+      ],
+      "correctAnswer": "The Stars Didn't Show",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Kevin Godley",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://www.allmusic.com/artist/p4378"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20633",
+      "category": "Music",
+      "topic": "Lol Creme",
+      "question": "Which 1999 Art of Noise album features Lol Creme alongside Anne Dudley, Trevor Horn and Paul Morley?",
+      "answers": [
+        "In Visible Silence",
+        "In No Sense? Nonsense!",
+        "Below the Waste",
+        "The Seduction of Claude Debussy"
+      ],
+      "correctAnswer": "The Seduction of Claude Debussy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Lol Creme",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://musicbrainz.org/release/11a16eeb-7c89-39a1-a7e5-00e37e639c99"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20634",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which 1980 solo album was Eric Stewart's first?",
+      "answers": [
+        "Girls",
+        "Frooty Rooties",
+        "Do Not Bend",
+        "Viva la Difference"
+      ],
+      "correctAnswer": "Girls",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20635",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which Eric Stewart solo album was originally released in 1982?",
+      "answers": [
+        "Girls",
+        "Frooty Rooties",
+        "Do Not Bend",
+        "Viva la Difference"
+      ],
+      "correctAnswer": "Frooty Rooties",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20636",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which Eric Stewart solo album was released in January 2009?",
+      "answers": [
+        "Girls",
+        "Frooty Rooties",
+        "Viva la Difference",
+        "Do Not Bend"
+      ],
+      "correctAnswer": "Viva la Difference",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20637",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which Eric Stewart solo album includes Doris the Florist and Strictly Business?",
+      "answers": [
+        "Girls",
+        "Do Not Bend",
+        "Viva la Difference",
+        "Frooty Rooties"
+      ],
+      "correctAnswer": "Frooty Rooties",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://burningshed.com/eric-stewart_10cc_anthology_2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20638",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which Eric Stewart solo album contains A Human, Being and A Friend in Need?",
+      "answers": [
+        "Do Not Bend",
+        "Frooty Rooties",
+        "Girls",
+        "Viva la Difference"
+      ],
+      "correctAnswer": "Do Not Bend",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://burningshed.com/eric-stewart_10cc_anthology_2cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20639",
+      "category": "Music",
+      "topic": "Eric Stewart",
+      "question": "Which 1986 Paul McCartney album features collaborations with Eric Stewart?",
+      "answers": [
+        "Flowers in the Dirt",
+        "Press to Play",
+        "McCartney II",
+        "Off the Ground"
+      ],
+      "correctAnswer": "Press to Play",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Eric Stewart",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.paulmccartney.com/discography/albums/press-to-play"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20640",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Which record label released the original three studio albums by Wax?",
+      "answers": [
+        "Polydor",
+        "Island",
+        "RCA",
+        "Virgin"
+      ],
+      "correctAnswer": "RCA",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Record labels",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20641",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Who was the principal producer of Wax's 1986 debut album Magnetic Heaven?",
+      "answers": [
+        "Christopher Neil",
+        "Peter Collins",
+        "Trevor Horn",
+        "Phil Thornalley"
+      ],
+      "correctAnswer": "Phil Thornalley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20642",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Who was the principal producer of Wax's 1987 album American English?",
+      "answers": [
+        "Christopher Neil",
+        "Phil Thornalley",
+        "Peter Collins",
+        "Alan Parsons"
+      ],
+      "correctAnswer": "Christopher Neil",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20643",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Who was the principal producer of Wax's 1989 album A Hundred Thousand in Fresh Notes?",
+      "answers": [
+        "Christopher Neil",
+        "Peter Collins",
+        "Phil Thornalley",
+        "Hugh Padgham"
+      ],
+      "correctAnswer": "Peter Collins",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20644",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Which Wax album includes Shadows of Love and Marie Claire?",
+      "answers": [
+        "American English",
+        "A Hundred Thousand in Fresh Notes",
+        "Magnetic Heaven",
+        "Love & Work"
+      ],
+      "correctAnswer": "Magnetic Heaven",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20645",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Which Wax album includes Share the Glory and Bug in the Machine?",
+      "answers": [
+        "Magnetic Heaven",
+        "A Hundred Thousand in Fresh Notes",
+        "Love & Work",
+        "American English"
+      ],
+      "correctAnswer": "American English",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20646",
+      "category": "Music",
+      "topic": "Wax",
+      "question": "Which Wax album includes Railroad to Heaven and Pictures of Paris?",
+      "answers": [
+        "A Hundred Thousand in Fresh Notes",
+        "Magnetic Heaven",
+        "American English",
+        "Love & Work"
+      ],
+      "correctAnswer": "A Hundred Thousand in Fresh Notes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: Wax",
+        "British music",
+        "Rock",
+        "Album tracks",
+        "Source: https://www.andrewgold.com/discography"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "104 questions pass unique IDs, normalized stems and four-option validation within staging.",
+    "internal": "136 questions pass unique IDs, normalized stems and four-option validation within staging.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
     "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
     "earlyReleases": {
@@ -2560,6 +3328,23 @@
         "https://www.grahamgouldman.info/"
       ],
       "scope": "Gouldman songwriting, solo releases, collaborations, production, awards and 2026 tour announcement. Targeted archive text searches identified existing Wax and Godley & Creme song questions and Queen Ivor award item; these were not repeated. Full-bank checks remain outstanding. Detailed Godley & Creme, Wax and other members' solo coverage still open."
+    },
+    "sideProjects": {
+      "added": 32,
+      "sources": [
+        "https://www.officialcharts.com/artist/19218/godley-and-creme/",
+        "https://burningshed.com/godley-and-creme_consequences_boxset",
+        "https://www.andrewgold.com/discography",
+        "https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley",
+        "https://www.kevin-godley.com/news",
+        "https://www.grammy.com/artists/kevin-godley/12757/",
+        "https://burningshed.com/eric-stewart_10cc_anthology_2cd",
+        "https://www.allmusic.com/artist/eric-stewart-mn0000157299",
+        "https://www.paulmccartney.com/discography/albums/press-to-play",
+        "https://musicbrainz.org/release/11a16eeb-7c89-39a1-a7e5-00e37e639c99",
+        "https://www.allmusic.com/artist/p4378"
+      ],
+      "scope": "Side-project catalogue, UK charts, collaborations and verified award nominations. Existing archive song-to-artist questions and Wax membership question excluded after targeted searches. Further catalogue and full-bank checks remain."
     }
   }
 }
