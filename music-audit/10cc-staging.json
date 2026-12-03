@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "179 written and one picture staged. Eight latest additions fact-checked and compared against 94,206 archived records, three changed master packs and 42 other staging files. Targeted semantic review only; comprehensive independent factual/semantic certification not established. Not deployed.",
+  "status": "186 written and one picture staged. Latest seven source-checked and compared against 94,206 archived questions, three changed master packs and 42 other artist staging files. Extensive targeted coverage; not an exhaustive independent audit of every recording or award. Not deployed.",
   "originalPacks": [
     22,
     25,
@@ -16,8 +16,8 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20689",
-    "status": "All 179 written IDs passed archived and pinned changed-master/staging comparisons. Recheck if branch changes before integration."
+    "last": "music_20696",
+    "status": "186 written IDs passed archive, pinned changed-master and staging comparisons."
   },
   "questions": [
     {
@@ -4306,6 +4306,161 @@
         "Source: https://www.officialcharts.com/albums/10-cc-the-essential/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20690",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Godley & Creme hit received its first live performance at 10cc's March 2024 Royal Albert Hall concert?",
+      "answers": [
+        "Cry",
+        "Wedding Bells",
+        "Under Your Thumb",
+        "Snack Attack"
+      ],
+      "correctAnswer": "Cry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Concerts",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20691",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Everly Brothers song did Graham Gouldman and Kevin Godley perform in their 2025 Radio 2 Piano Room session?",
+      "answers": [
+        "Bye Bye Love",
+        "All I Have to Do Is Dream",
+        "Cathy's Clown",
+        "Wake Up Little Susie"
+      ],
+      "correctAnswer": "All I Have to Do Is Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Television and Radio",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20692",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which new Gouldman and Godley composition did the pair perform in their 2025 Radio 2 Piano Room session?",
+      "answers": [
+        "Say the Word",
+        "Heart Full of Songs",
+        "Don't Want to Go to Heaven",
+        "Ready to Go Home"
+      ],
+      "correctAnswer": "Don't Want to Go to Heaven",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Television and Radio",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20693",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which year did Graham Gouldman tour with Ringo Starr's All-Starr Band?",
+      "answers": [
+        "2008",
+        "2012",
+        "2023",
+        "2018"
+      ],
+      "correctAnswer": "2018",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Touring",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20694",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc song features in the 2009 horror film Halloween II?",
+      "answers": [
+        "The Things We Do for Love",
+        "Dreadlock Holiday",
+        "Rubber Bullets",
+        "I'm Mandy Fly Me"
+      ],
+      "correctAnswer": "The Things We Do for Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Film Soundtracks",
+        "Source: https://www.10cc.world/biography",
+        "halloween"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20695",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc song was used in the third series of Ricky Gervais's After Life?",
+      "answers": [
+        "Good Morning Judge",
+        "The Things We Do for Love",
+        "Donna",
+        "I'm Not in Love"
+      ],
+      "correctAnswer": "The Things We Do for Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Television",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20696",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc single was named Most Performed British Work at the 1976 Ivor Novello Awards?",
+      "answers": [
+        "The Wall Street Shuffle",
+        "Life Is a Minestrone",
+        "I'm Not in Love",
+        "Art for Art's Sake"
+      ],
+      "correctAnswer": "I'm Not in Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Awards",
+        "Source: https://hansonsauctioneers.co.uk/best-love-song-ever-ivor-novello-award-honouring-10ccs-uk-number-one-hit-could-be-yours/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -4551,6 +4706,39 @@
         "internal": "180 distinct IDs and normalized stems; four distinct answers and one correct answer per record.",
         "remaining": "Wider independent semantic and factual coverage review, including any remaining awards, early/side-project catalogue, and track-level gaps. No connection to live bank."
       }
+    },
+    "finalCoveragePass": {
+      "added": 7,
+      "ids": "music_20690–music_20696",
+      "sources": [
+        "https://www.10cc.world/biography",
+        "https://hansonsauctioneers.co.uk/best-love-song-ever-ivor-novello-award-honouring-10ccs-uk-number-one-hit-could-be-yours/",
+        "https://www.grahamgouldman.info/",
+        "https://www.10cc.world/music",
+        "https://www.officialcharts.com/albums/10-cc-the-essential/"
+      ],
+      "archive": {
+        "files": 899,
+        "records": 94206,
+        "loadErrors": 0,
+        "result": "Node loaded all pack arrays, normalized question stems and checked ID range; no hits. Reviewed matching Royal Albert Hall, Halloween II, After Life, All-Starr, Piano Room and award text."
+      },
+      "master": {
+        "commit": "ddce1d673622d2517b9807f9044397c2b77f2904",
+        "packs": [
+          823,
+          827,
+          867
+        ],
+        "result": "No matches."
+      },
+      "staging": {
+        "commit": "a1bfdc7a0eaff7f32fd6a69aef031c72fc68646c",
+        "files": 42,
+        "result": "No matching normalized stems or IDs. Queen Best Pop Song Ivor question is a different award category; retained."
+      },
+      "internal": "187 unique IDs and normalized stems; four distinct answers, correct answer present.",
+      "coverage": "All 11 original studio albums represented, plus early career, singles and B-sides, charts, recording, touring, solo/side projects, film/TV, awards, compilations and picture. Remaining limitations: no comprehensive independent certification of every catalogue entry and nomination; no cleared album-cover artwork, and no verified public-domain missing lyrics. No padding. Do not deploy."
     }
   },
   "pictureCandidate": {
