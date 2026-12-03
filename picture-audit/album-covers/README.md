@@ -87,8 +87,16 @@ Prepared from the artist index, including artists with written audits still pend
 | Akon | musicpic_00064 | [Asset and credits](../akon/attribution.md) |
 | Alanis Morissette | musicpic_00065 | [Asset and credits](../alanis-morissette/attribution.md) |
 | Alex Turner | musicpic_00066 | [Asset and credits](../alex-turner/attribution.md) |
+| Alex Van Halen | musicpic_00067 | [Asset and credits](../alex-van-halen/attribution.md) |
+| Alexander O'Neal | musicpic_00068 | [Asset and credits](../alexander-oneal/attribution.md) |
+| Alexandra Burke | musicpic_00069 | [Asset and credits](../alexandra-burke/attribution.md) |
+| Alice Cooper | musicpic_00070 | [Asset and credits](../alice-cooper/attribution.md) |
+| Alice in Chains | musicpic_00071 | [Asset and credits](../alice-in-chains/attribution.md) |
+| Alicia Keys | musicpic_00072 | [Asset and credits](../alicia-keys/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
 - 070 Shake: confirm the photographer and the grant behind the concert image before use. [Source](https://commons.wikimedia.org/wiki/File:070shake.jpg).
 - ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
+
+- Alien Ant Farm: the inspected Milwaukee concert image is too distant to identify the performers reliably. Seek a clearer frame. [Source](https://commons.wikimedia.org/wiki/File:Alien_Ant_Farm.jpg).
