@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "171 written questions pass archive, changed master pack and 42 other artist staging exact wording/ID comparisons. Further factual/semantic review and picture integration outstanding; not deployed.",
+  "status": "171 written questions and one recovered picture question staged. Archive and changed master/staging written ID and wording checks recorded. Wider factual, semantic and picture-bank checks pending; not deployed.",
   "originalPacks": [
     22,
     25,
@@ -4292,6 +4292,16 @@
         "https://progrography.com/10cc/10cc-discography/"
       ],
       "remaining": "Wider source and cross-branch review; picture path currently absent from latest picture-branch tree. Do not connect to live bank."
+    },
+    "recoveryReview": {
+      "date": "2026-12-03",
+      "sources": [
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.grammy.com/artists/kevin-godley/12757/",
+        "https://www.10cc.world/biography",
+        "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg"
+      ],
+      "scope": "Rechecked UK singles charts, three Kevin Godley Grammy nominations, official band history and film uses, and Commons photo attribution/licence. Branch comparisons at master ddce1d6, film cf31217, neon 410b24a and picture ca719e2 found no new music question files on film/neon branches; picture branch music-audit JSON blobs match music-audit-index. Historical picture files missing from picture branch; recovered 10cc only. Full cross-picture ID/wording review not completed; no full pixel decode. No written question changes."
     }
   },
   "pictureCandidate": {
@@ -4302,6 +4312,37 @@
     "licence": "CC BY 2.0",
     "author": "Brian Marks",
     "source": "https://commons.wikimedia.org/wiki/File:Graham_Gouldman_10cc.jpg",
-    "status": "Question, JPEG blob and attribution present. Revise stem to remove subject's name before integration so photo is necessary. Binary decode and cross-bank check outstanding."
+    "status": "Recovered from original historical commit 8791927162dd50e59ff9aa460b23f88c11e933bd. Restored original image and attribution on music-audit-index; revised stem to require the photograph. JPEG base64 retrieval, 53,213-byte count, SOI/EOI and 433 x 650 SOF dimensions checked; full pixel decode and cross-picture-bank ID review pending."
+  },
+  "pictureQuestions": [
+    {
+      "id": "musicpic_00048",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which band featured the musician pictured here as a founding member?",
+      "answers": [
+        "Supertramp",
+        "10cc",
+        "Pilot",
+        "Sailor"
+      ],
+      "correctAnswer": "10cc",
+      "difficulty": "Medium",
+      "tags": [
+        "10cc",
+        "Music",
+        "Picture Identification",
+        "Artist: 10cc",
+        "Picture Round"
+      ],
+      "picture": {
+        "file": "pp_98fd1cfa0160.jpg"
+      },
+      "dailyEligible": true
+    }
+  ],
+  "pictureAssets": {
+    "directory": "picture-audit/10cc/quiz-images",
+    "attribution": "picture-audit/10cc/attribution.md"
   }
 }
