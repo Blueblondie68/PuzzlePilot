@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "60 written questions staged; external comparisons and final factual review pending.",
+  "status": "60 written questions; external newer-master, audit and picture source-text comparisons complete. Targeted factual review and award-gap follow-up outstanding. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -123,7 +123,8 @@
         "Swedish music",
         "Dance",
         "Collaborations",
-        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514",
+        "Source: https://www.qobuz.com/ie-en/album/addicted-ted-nights/0060254768359"
       ],
       "dailyEligible": true
     },
@@ -195,7 +196,8 @@
         "Swedish music",
         "Dance",
         "Singles",
-        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514",
+        "Source: https://www.qobuz.com/ie-en/album/strangers-vigiland-a7s/fksu8pvh0o52a"
       ],
       "dailyEligible": true
     },
@@ -483,7 +485,8 @@
         "Swedish music",
         "Dance",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://spinninrecords.com/releases/dreaming-2/details"
       ],
       "dailyEligible": true
     },
@@ -555,7 +558,8 @@
         "Swedish music",
         "Dance",
         "Collaborations",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://spinninrecords.com/releases/fire-4/details"
       ],
       "dailyEligible": true
     },
@@ -891,7 +895,8 @@
         "Swedish music",
         "Dance",
         "Remixes",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://umg.lnk.to/BreakingMeRemixes"
       ],
       "dailyEligible": true
     },
@@ -915,7 +920,8 @@
         "Swedish music",
         "Dance",
         "Remixes",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://umg.lnk.to/BreakingMeRemixes"
       ],
       "dailyEligible": true
     },
@@ -939,7 +945,8 @@
         "Swedish music",
         "Dance",
         "Remixes",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://musicbrainz.org/artist/c2a0f405-2761-4177-95f0-d7031043f1ee"
       ],
       "dailyEligible": true
     },
@@ -963,7 +970,8 @@
         "Swedish music",
         "Dance",
         "Remixes",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://musicbrainz.org/artist/c2a0f405-2761-4177-95f0-d7031043f1ee"
       ],
       "dailyEligible": true
     },
@@ -1035,7 +1043,8 @@
         "Swedish music",
         "Dance",
         "Remixes",
-        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128",
+        "Source: https://music.apple.com/us/album/lighter-hypaton-remix-single/1829843928"
       ],
       "dailyEligible": true
     },
@@ -1489,6 +1498,17 @@
         "https://www.officialcharts.com/songs/topic-ft-a7s-breaking-me/"
       ],
       "status": "Three date-specific Canadian certification questions directly confirmed by Music Canada and two chart questions by Official Charts. Main UK singles chart peaks and year-end rankings in initial batch reconfirmed."
+    },
+    "external": {
+      "master": "95 newer packs numbered 805–950 on e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c, normalised source-text stem and explicit ID comparisons, zero matches.",
+      "staging": "41 other audit JSON files, excluding original source indexes, on 7d5496ce5a4d1c2f71fde22dbaead1d47763dc09; zero matches.",
+      "pictures": "31 picture-question JS files on queen-picture-audit; zero matches.",
+      "scope": "Exact wording and explicit ID comparisons; not exhaustive semantic certification."
+    },
+    "targetedFactual": {
+      "date": "2026-12-03",
+      "status": "Reconfirmed main UK chart peaks/year-end rankings and dance peak using Official Charts; early biography and Strangers using AllMusic and Qobuz label credits; Dreaming and Fire via Spinnin' Records; Lighter credits and Hypaton remix via Qobuz and Apple Music; Breaking Me remix credits via Universal and Topic MusicBrainz catalogue. Additional source tags only; no changed stems, IDs or answers.",
+      "remaining": "Investigate Denniz Pop, Musikförläggarnas pris and 1LIVE Krone nominations; check additional early releases and potentially ambiguous or platform-specific dates before final approval."
     }
   },
   "lyrics": {
