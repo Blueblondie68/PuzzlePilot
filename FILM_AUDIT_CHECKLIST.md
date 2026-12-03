@@ -127,7 +127,7 @@ Availability checked across repository branches before drafting. Continuing seri
 | 936 | Alice in Wonderland | 30 | 41 | 71 | Expanded the animated film and both live-action films, including the Hatter family and time paradox storylines. |
 | 938 | Anchorman | 27 | 34 | 61 | Expanded both theatrical films and the Lost Movie, including the observatory rescue and the sequel’s family storyline. |
 | 940 | Annabelle | 28 | 38 | 66 | Expanded the three solo films, including the Creation credits tag, the Higgins and Mullins links, and the Warrens’ artefacts. |
-| 942 | Ant-Man | 31 | — | — | Pending |
+| 942 | Ant-Man | 31 | 38 | 69 | Expanded all three films, including both credits sequences in the first film and Quantumania, and the sequel’s Ava and Janet storyline. |
 | 944 | Aquaman | 29 | — | — | Pending |
 | 946 | Atlantis: The Lost Empire | 23 | — | — | Pending |
 | 948 | Avatar | 38 | — | — | Pending |
