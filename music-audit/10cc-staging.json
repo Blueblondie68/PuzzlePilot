@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "171 written questions staged; full factual and cross-bank validation pending. Picture candidate held separately. Nothing connected.",
+  "status": "171 written questions staged. Targeted factual corrections and archive ID check completed; full wording, current branch and wider factual checks remain. Picture held separately. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -312,14 +312,14 @@
       "id": "music_20523",
       "category": "Music",
       "topic": "10cc",
-      "question": "Which band featured Eric Stewart as lead guitarist and singer before 10cc?",
+      "question": "Which 1977 10cc album received a Music Week award for its sleeve design?",
       "answers": [
-        "The Mindbenders",
-        "The Hollies",
-        "The Animals",
-        "The Kinks"
+        "How Dare You!",
+        "Deceptive Bends",
+        "Bloody Tourists",
+        "Sheet Music"
       ],
-      "correctAnswer": "The Mindbenders",
+      "correctAnswer": "Deceptive Bends",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -328,7 +328,7 @@
         "British music",
         "Rock",
         "Early career",
-        "Source: https://www.10cc.world/biography"
+        "Source: https://hansonsauctioneers.co.uk/music-fans-pay-thousands-for-10ccs-ivor-novello-award-and-mark-e-smiths-godlike-genius-award/"
       ],
       "dailyEligible": true
     },
@@ -2022,14 +2022,14 @@
       "id": "music_20594",
       "category": "Music",
       "topic": "10cc",
-      "question": "Which member of 10cc sang the Mindbenders' 1966 hit A Groovy Kind of Love?",
+      "question": "What was the UK Albums Chart peak of 10cc's Deceptive Bends?",
       "answers": [
-        "Eric Stewart",
-        "Graham Gouldman",
-        "Kevin Godley",
-        "Lol Creme"
+        "1",
+        "3",
+        "5",
+        "9"
       ],
-      "correctAnswer": "Eric Stewart",
+      "correctAnswer": "3",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -2038,7 +2038,7 @@
         "British music",
         "Rock",
         "Early career",
-        "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
       ],
       "dailyEligible": true
     },
@@ -3534,14 +3534,14 @@
       "id": "music_20657",
       "category": "Music",
       "topic": "10cc",
-      "question": "How many Ivor Novello Awards did I'm Not in Love receive in 1976?",
+      "question": "What was the B-side of 10cc's 1982 UK single Run Away?",
       "answers": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
+        "Only Child",
+        "Action Man in a Motown Suit",
+        "The Secret Life of Henry",
+        "She Gives Me Pain"
       ],
-      "correctAnswer": "Three",
+      "correctAnswer": "Action Man in a Motown Suit",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -3550,7 +3550,7 @@
         "British music",
         "Rock",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)"
+        "Source: https://progrography.com/10cc/10cc-discography/"
       ],
       "dailyEligible": true
     },
@@ -4212,6 +4212,22 @@
         "https://progrography.com/10cc/10cc-discography/"
       ],
       "scope": "Further chart, recording, production, B-side and missing-title items. No lyric quotations. Ivor award count requires reconciliation because official band bio says two while secondary award list says three."
+    },
+    "targetedReview": {
+      "archive": "94,206 records loaded from 899 ZIP pack files; no IDs in proposed written range or musicpic_00048 present. Targeted semantic overlap found with existing Mindbenders frontman question in pack 156; revised two potential overlaps. Full exact-wording comparison and newer branches remain outstanding.",
+      "revisions": [
+        "music_20523",
+        "music_20594",
+        "music_20657"
+      ],
+      "award": "Avoid conflicting Ivor award-count claim and existing Queen pack 855 Best Pop Song question. Music Week sleeve award documented by auctioneer.",
+      "release": "Cherry Red product page currently lists 15 January 2027 for Stockport Shuffle, despite earlier November 2026 listing. No new release-date question retained.",
+      "sources": [
+        "https://progrography.com/10cc/10cc-discography/",
+        "https://hansonsauctioneers.co.uk/music-fans-pay-thousands-for-10ccs-ivor-novello-award-and-mark-e-smiths-godlike-genius-award/",
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
+      ]
     }
   },
   "pictureCandidate": {
