@@ -163,7 +163,10 @@ All ten requested numbers (958, 960, 962, 964, 966, 968, 970, 972, 974 and 976) 
 |---:|---|---|---:|---|
 | 958 | Babe | Babe (1995) and Babe: Pig in the City (1998) | 45 | Completed |
 | 960 | Backdraft | Backdraft (1991) and Backdraft 2 (2019) | 40 | Completed |
+| 962 | Bad Santa | Bad Santa (2003) and Bad Santa 2 (2016) | 43 | Completed |
 
 Pack 958 covers the farm and sheepdog trials, the Christmas and alarm-clock subplots, the sequel’s mortgage and hotel storylines, both casts, production and score credits, the original film’s Oscar and Golden Globe results, and the sequel’s Original Song nomination. IDs are `film_12429`–`film_12473`. The check indexed 95,070 distinct question records from 1,032 files across the five branch snapshots and found no ID or normalised wording clashes. Film-title and character matches were reviewed for repeated facts. The pack is held on this audit branch.
 
 Pack 960 covers both investigations and their outcomes, supporting characters, cast, production, scores and soundtrack, and the original film’s Academy and BAFTA nominations. IDs are `film_12474`–`film_12513`. The ID and wording checks used 95,137 bank records across five branch snapshots. Franchise title and character matches were reviewed. No verified award result was added for the sequel.
+
+Pack 962 covers both robberies, Thurman’s story, the principal and supporting casts, the original film’s alternate edits, production and music, and the original’s Golden Globe and Artios nominations. IDs are `film_12514`–`film_12556`. The bank comparison covered 95,177 distinct records across the five branches and found no conflicting IDs, normalised wording or franchise title and character matches. No verified award result was added for the sequel.
