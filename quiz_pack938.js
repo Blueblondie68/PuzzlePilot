@@ -595,5 +595,753 @@ module.exports = [
             "Awards",
             "Source: https://www.washingtonpost.com/news/arts-and-entertainment/wp/2014/04/14/mtv-movie-awards-channing-tatum-shirtless-zac-efron-and-a-paul-walker-tribute/"
         ]
+    },
+    {
+        "id": "film_11731",
+        "question": "What does Ron accidentally hit a passing motorcyclist with before the confrontation on the bridge in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "A cup of coffee",
+            "A microphone",
+            "A baseball",
+            "A burrito"
+        ],
+        "correctAnswer": "A burrito",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11732",
+        "question": "Why does Veronica get her first chance to anchor the news in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Ron fails to get to the studio on time",
+            "Ed leaves to work in New York",
+            "Brick walks out on air",
+            "The station starts a morning programme"
+        ],
+        "correctAnswer": "Ron fails to get to the studio on time",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11733",
+        "question": "Which rival news anchor leads the Channel 9 team in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Frank Vitchard",
+            "Wes Mantooth",
+            "Arturo Mendes",
+            "Bill Lawson"
+        ],
+        "correctAnswer": "Wes Mantooth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11734",
+        "question": "What makes the crews break off their street fight in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "A breaking news bulletin",
+            "A fire at Channel 4",
+            "Police sirens",
+            "A call from the mayor"
+        ],
+        "correctAnswer": "Police sirens",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11735",
+        "question": "Where is Veronica trapped during the zoo coverage in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "The panda enclosure",
+            "The penguin pool",
+            "The lion enclosure",
+            "The bear enclosure"
+        ],
+        "correctAnswer": "The bear enclosure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11736",
+        "question": "Who persuades the bears to spare Veronica and Ron in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Baxter",
+            "Wes Mantooth",
+            "The zookeeper",
+            "Brick"
+        ],
+        "correctAnswer": "Baxter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0357413/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11737",
+        "question": "Who plays sportscaster Champ Kind in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Paul Rudd",
+            "David Koechner",
+            "Steve Carell",
+            "Chris Parnell"
+        ],
+        "correctAnswer": "David Koechner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Cast",
+            "Source: https://www.paramount.com/movies/anchorman-the-legend-of-ron-burgundy"
+        ]
+    },
+    {
+        "id": "film_11738",
+        "question": "Who plays newsroom employee Garth Holiday in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Seth Rogen",
+            "Fred Armisen",
+            "Chris Parnell",
+            "David Koechner"
+        ],
+        "correctAnswer": "Chris Parnell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Cast",
+            "Source: https://www.paramount.com/movies/anchorman-the-legend-of-ron-burgundy"
+        ]
+    },
+    {
+        "id": "film_11739",
+        "question": "Who appears as the eager cameraman in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Jack Black",
+            "Luke Wilson",
+            "Vince Vaughn",
+            "Seth Rogen"
+        ],
+        "correctAnswer": "Seth Rogen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Cast",
+            "Source: https://www.paramount.com/movies/anchorman-the-legend-of-ron-burgundy"
+        ]
+    },
+    {
+        "id": "film_11740",
+        "question": "Who co-wrote the screenplay with director Adam McKay in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Will Ferrell",
+            "Judd Apatow",
+            "Paul Rudd",
+            "Steve Carell"
+        ],
+        "correctAnswer": "Will Ferrell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Production",
+            "Source: https://www.paramount.com/movies/anchorman-the-legend-of-ron-burgundy"
+        ]
+    },
+    {
+        "id": "film_11741",
+        "question": "What is the name of the dog that plays Baxter in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "Doby",
+            "Peanut",
+            "Toto",
+            "Moose"
+        ],
+        "correctAnswer": "Peanut",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Production",
+            "Source: https://www.americanhumane.org/production/anchorman/"
+        ]
+    },
+    {
+        "id": "film_11742",
+        "question": "How was Baxter’s interaction with the bear created for the zoo sequence in Anchorman: The Legend of Ron Burgundy?",
+        "answers": [
+            "A trained bear cub stood in for Baxter",
+            "The dog performed opposite a hand puppet",
+            "The dog and bear were filmed separately",
+            "Both animals were entirely computer-generated"
+        ],
+        "correctAnswer": "The dog and bear were filmed separately",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman: The Legend of Ron Burgundy",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman: The Legend of Ron Burgundy",
+            "2004",
+            "Production",
+            "Source: https://www.americanhumane.org/production/anchorman/"
+        ]
+    },
+    {
+        "id": "film_11743",
+        "question": "What kind of story is Veronica covering when Paul Hauser approaches her to ask about television in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "A dog agility contest",
+            "A beauty pageant",
+            "A mayoral debate",
+            "A cat fashion show"
+        ],
+        "correctAnswer": "A cat fashion show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11744",
+        "question": "How does Veronica identify Hauser from a recording of the attempted robbery in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "He repeats a motto he told her earlier",
+            "She recognises his bank uniform",
+            "He calls her by her first name",
+            "His voice is on the police radio"
+        ],
+        "correctAnswer": "He repeats a motto he told her earlier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11745",
+        "question": "What does Hauser steal when Ron and the team try to interview him in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "The station’s teleprompter",
+            "The news van",
+            "Ron’s press pass",
+            "A tape of the evening news"
+        ],
+        "correctAnswer": "The news van",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11746",
+        "question": "Where does Ron deduce the Alarm Clock will broadcast after kidnapping Veronica in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "The Channel 9 studio",
+            "The San Diego Zoo",
+            "The San Diego Observatory",
+            "The city hall steps"
+        ],
+        "correctAnswer": "The San Diego Observatory",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11747",
+        "question": "Who is the mentor Ron visits after being fired in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "Wes Mantooth",
+            "Ed Harken",
+            "Mack Tannen",
+            "Jess Moondragon"
+        ],
+        "correctAnswer": "Jess Moondragon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11748",
+        "question": "What form of music does Ron use as a model when he has to improvise without a teleprompter in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "Jazz",
+            "Country",
+            "Disco",
+            "Opera"
+        ],
+        "correctAnswer": "Jazz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11749",
+        "question": "Who is offered the network job by Ron after the rescue in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "Brian",
+            "Veronica",
+            "Champ",
+            "Brick"
+        ],
+        "correctAnswer": "Veronica",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11750",
+        "question": "What product are the Alarm Clock members said to invent after their prison terms in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "The compact disc",
+            "The video cassette recorder",
+            "The Macintosh computer",
+            "The satellite dish"
+        ],
+        "correctAnswer": "The Macintosh computer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wake_Up%2C_Ron_Burgundy%3A_The_Lost_Movie"
+        ]
+    },
+    {
+        "id": "film_11751",
+        "question": "Who is credited for the score of the feature-length alternate film in Wake Up, Ron Burgundy: The Lost Movie?",
+        "answers": [
+            "John Nau",
+            "Andrew Feltenstein",
+            "Theodore Shapiro",
+            "Alex Wurman"
+        ],
+        "correctAnswer": "Alex Wurman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Wake Up, Ron Burgundy: The Lost Movie",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Wake Up, Ron Burgundy: The Lost Movie",
+            "2004",
+            "Music",
+            "Source: https://www.paramount.com/movies/wake-up-ron-burgundy-the-lost-movie"
+        ]
+    },
+    {
+        "id": "film_11752",
+        "question": "Which retiring anchor promotes Veronica and fires Ron before the couple split in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Mack Tannen",
+            "Ed Harken",
+            "Wes Mantooth",
+            "Freddie Shapp"
+        ],
+        "correctAnswer": "Mack Tannen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11753",
+        "question": "Where is Ron fired from before accepting Freddie Shapp’s offer in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "The San Diego Zoo",
+            "SeaWorld",
+            "The city observatory",
+            "A bowling alley"
+        ],
+        "correctAnswer": "SeaWorld",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11754",
+        "question": "What time slot do Ron and his team initially get at the cable news station in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Breakfast",
+            "Midday",
+            "Late night",
+            "Prime time"
+        ],
+        "correctAnswer": "Late night",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11755",
+        "question": "What is the name of Ron and Veronica’s son in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Freddie",
+            "Mack",
+            "Gary",
+            "Walter"
+        ],
+        "correctAnswer": "Walter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11756",
+        "question": "Why has Veronica kept messages from Ron’s eye doctor from him in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "She thinks his time away from the newsroom has brought the family closer",
+            "She has been told the operation is impossible",
+            "She believes the letters are meant for Walter",
+            "She wants Jack Lime to replace Ron permanently"
+        ],
+        "correctAnswer": "She thinks his time away from the newsroom has brought the family closer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11757",
+        "question": "What family event does Ron leave the GNN studio to attend in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Walter’s school graduation",
+            "Walter’s piano recital",
+            "Brick and Chani’s wedding",
+            "Veronica’s retirement dinner"
+        ],
+        "correctAnswer": "Walter’s piano recital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11758",
+        "question": "Who comes to Ron’s aid against Jack Lime’s news crew during the final fight in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Mack Tannen",
+            "Freddie Shapp",
+            "Wes Mantooth",
+            "Ed Harken"
+        ],
+        "correctAnswer": "Wes Mantooth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11759",
+        "question": "Whose wedding is taking place when Ron spots Doby again in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Ron and Veronica’s",
+            "Brian and Linda’s",
+            "Champ and Chani’s",
+            "Brick and Chani’s"
+        ],
+        "correctAnswer": "Brick and Chani’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11760",
+        "question": "Who saves Ron when Doby attacks him at the beach in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Baxter",
+            "Walter",
+            "Brick",
+            "Veronica"
+        ],
+        "correctAnswer": "Baxter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11761",
+        "question": "On which Georgia island did the crew build the mock lighthouse in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Tybee Island",
+            "St Simons Island",
+            "Jekyll Island",
+            "Cumberland Island"
+        ],
+        "correctAnswer": "St Simons Island",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11762",
+        "question": "Which Georgia city stood in for much of New York in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Savannah",
+            "Augusta",
+            "Atlanta",
+            "Macon"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Anchorman_2%3A_The_Legend_Continues"
+        ]
+    },
+    {
+        "id": "film_11763",
+        "question": "Which Neil Diamond recording is heard during the lighthouse scenes in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Sweet Caroline",
+            "Cracklin’ Rosie",
+            "Song Sung Blue",
+            "Shilo"
+        ],
+        "correctAnswer": "Shilo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Music",
+            "Source: https://www.whatsong.org/movie/anchorman-2-the-legend-continues"
+        ]
+    },
+    {
+        "id": "film_11764",
+        "question": "What is the title of the song Ron sings when he and Walter release the shark in Anchorman 2: The Legend Continues?",
+        "answers": [
+            "Doby",
+            "Baxter",
+            "Walter’s Sonata",
+            "Lonesome Billy"
+        ],
+        "correctAnswer": "Doby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Anchorman 2: The Legend Continues",
+        "category": "Film",
+        "tags": [
+            "Anchorman franchise",
+            "Film: Anchorman 2: The Legend Continues",
+            "2013",
+            "Music",
+            "Source: https://www.whatsong.org/movie/anchorman-2-the-legend-continues"
+        ]
     }
 ];
