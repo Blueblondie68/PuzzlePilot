@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "72 written questions retained; seven catalogue additions verified and cross-checked. Early alias catalogue review outstanding. Nothing connected.",
+  "status": "81 written questions retained; nine Charlie Who? project additions checked. Broader songwriting and production review and final integration remain. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1748,15 +1748,249 @@
         "Source: https://www.youtube.com/watch?v=nHYh_IjXDFQ"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20487",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which dance music duo collaborated with Charlie Who? on the 2015 single Russian Roulette?",
+      "answers": [
+        "Tungevaag & Raaban",
+        "Vigiland",
+        "Galantis",
+        "YouNotUs"
+      ],
+      "correctAnswer": "Tungevaag & Raaban",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.qobuz.com/us-en/album/russian-roulette-tungevaag-raaban-charlie-who/dsybal4a9kpka",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20488",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which country did Russian Roulette by Tungevaag & Raaban and Charlie Who? reach number one on the official singles chart?",
+      "answers": [
+        "United Kingdom",
+        "Finland",
+        "Germany",
+        "Norway"
+      ],
+      "correctAnswer": "Finland",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Charts",
+        "Source: https://ifpi.fi/lista/artistit/charlie-who/",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20489",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Charlie Who? single was released in May 2015?",
+      "answers": [
+        "Louder",
+        "Feel It",
+        "Bloody Mary",
+        "Thinking of You"
+      ],
+      "correctAnswer": "Bloody Mary",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://music.apple.com/us/album/bloody-mary-single/994626261",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20490",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2016 Charlie Who? single peaked at number 24 on the official Finnish streaming chart?",
+      "answers": [
+        "Feel It",
+        "Bloody Mary",
+        "Get It Together",
+        "Louder"
+      ],
+      "correctAnswer": "Louder",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Charts",
+        "Source: https://ifpi.fi/lista/artistit/charlie-who/",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20491",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Charlie Who? single was released on 25 November 2016?",
+      "answers": [
+        "Feel It",
+        "Louder",
+        "Bloody Mary",
+        "Thinking of You"
+      ],
+      "correctAnswer": "Feel It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://music.apple.com/us/album/feel-it/1175441866?i=1175442474",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20492",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which featured artist appeared on Charlie Who?'s 2017 single Get It Together?",
+      "answers": [
+        "Moa Lisa",
+        "Nomi",
+        "Loreen",
+        "Bebe Rexha"
+      ],
+      "correctAnswer": "Nomi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://music.apple.com/us/artist/charlie-who/984508264",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20493",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Charlie Who? single co-written by Alexander Tidebrink was released in 2018?",
+      "answers": [
+        "Bloody Mary",
+        "Feel It",
+        "Thinking of You",
+        "Louder"
+      ],
+      "correctAnswer": "Thinking of You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://musicbase.net/thinking-of-you-396cv81",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20494",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which vocalist was featured on the 2019 Charlie Who? single Animals, co-written by Alexander Tidebrink?",
+      "answers": [
+        "Nomi",
+        "Loreen",
+        "Ava Max",
+        "Moa Lisa"
+      ],
+      "correctAnswer": "Moa Lisa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://musicbase.net/animals-30bqc53",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20495",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which pair of remixes appeared on the December 2019 Charlie Who? release Animals (Remixes)?",
+      "answers": [
+        "Alora & Senii and ESH",
+        "Tiësto and HUGEL",
+        "Luude and Hypaton",
+        "Mike Williams and Bruno Martini"
+      ],
+      "correctAnswer": "Alora & Senii and ESH",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Charlie Who?",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://music.apple.com/us/album/animals-feat-moa-lisa-esh-remix/1488319481?i=1488319502",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20486",
-    "status": "Explicit ID checks passed for latest seven across fresh master ZIP, 41 other staging JSON files and earlier recorded scan of 31 held picture files. Generated ID expansion and final integration remain."
+    "last": "music_20495",
+    "status": "Explicit ID and artist-alias scans passed for nine additions against all 899 master ZIP packs, 41 other staging files and 31 picture question files. Generated-ID expansion and final integration remain."
   },
   "validation": {
-    "internal": "72 records pass internal format, unique ID, normalised stem and answer-option checks.",
+    "internal": "81 records pass internal format, unique ID, normalised stem and answer-option checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -1976,6 +2210,19 @@
       ],
       "awardException": "Denniz Pop 2020 rookie songwriter/producer nomination appears in derivative sources but no primary or independent contemporary confirmation established; not included.",
       "remaining": "Early Charlie Who? catalogue and other release/credit omissions remain for review; Denniz Pop nomination excluded unless reliably verified."
+    },
+    "earlyAlias": {
+      "date": "2026-12-03",
+      "count": 9,
+      "status": "Added nine project/release/chart/remix questions sourced to label-supplied catalogue and IFPI Finland. Checked explicit IDs music_20487–20495 and Charlie Who?/Alexander Tidebrink names against 899 master pack files, 41 other staging JSON files and 31 held picture JS files; zero matches. Internal exact stem, unique ID and answer checks pass. Alias keyword checks are not exhaustive semantic comparison.",
+      "scope": "Early Charlie Who? project association is supported by AllMusic; 2026 Die Tomorrow excluded because the revived project is reported to be fronted by Claudia Pavel and Tidebrink's involvement was not established.",
+      "sources": [
+        "https://www.allmusic.com/artist/a7s-mn0003812514",
+        "https://ifpi.fi/lista/artistit/charlie-who/",
+        "https://music.apple.com/us/artist/charlie-who/984508264",
+        "https://songstats.com/artist/04vem57b/charlie-who"
+      ],
+      "remaining": "Further songwriting/production catalogue and direct label/credit verification, generated ID check, and final integration. No verified Denniz Pop nomination or licensed picture."
     }
   },
   "lyrics": {
