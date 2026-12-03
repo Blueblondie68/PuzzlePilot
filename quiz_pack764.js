@@ -8549,5 +8549,28 @@ module.exports = [
             "Source: https://www.grammy.com/songs/see-you-again/",
             "Source: https://en.wikipedia.org/wiki/See_You_Again"
         ]
+    },
+    {
+        "id": "film_10984",
+        "question": "Who persuades Dom to let Brian keep his job at the garage after the fight at Toretto’s market in The Fast and the Furious?",
+        "answers": [
+            "Mia",
+            "Jesse",
+            "Harry",
+            "Leon"
+        ],
+        "correctAnswer": "Harry",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Fast and the Furious",
+        "category": "Film",
+        "tags": [
+            "Fast & Furious franchise",
+            "Film: The Fast and the Furious",
+            "2001",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)"
+        ]
     }
 ];
