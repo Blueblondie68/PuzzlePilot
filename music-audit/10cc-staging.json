@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "195 written plus one recovered picture staged. Nine latest additions verified and checked against 94,206 archived questions, three changed master packs and 42 other artist staging files. Broad coverage; not exhaustively certified. Not deployed.",
+  "status": "195 written and one picture retained for review. Pack 869 available on checked master. Extensive targeted audit and recorded duplicate checks; comprehensive independent catalogue/awards certification, album-cover and lyric clearance remain open. Not deployed.",
   "originalPacks": [
     22,
     25,
@@ -4971,6 +4971,26 @@
       },
       "internal": "196 unique IDs and normalized stems; four distinct answers and correct answer present.",
       "remaining": "No comprehensive independent verification of every catalogue entry or nomination; album-cover and public-domain lyrics clearance unresolved. Further coverage may be possible. No deployment."
+    },
+    "approvalReview": {
+      "date": "2026-12-03",
+      "master": "ddce1d673622d2517b9807f9044397c2b77f2904",
+      "stage": "2912e5614b27fc6958dea6ba70ab38220aca1dea",
+      "pack869Available": true,
+      "internal": "196 unique IDs and normalized stems, four distinct options, correct answer present; picture assets retained.",
+      "sources": [
+        "https://www.officialcharts.com/albums/10-cc-the-essential/",
+        "https://www.10cc.world/biography",
+        "https://www.10cc.world/music",
+        "https://www.10cc.world/graham-gouldman",
+        "https://www.demonmusicgroup.co.uk/catalogue/releases/godley-creme-parts-of-the-process-11cd/",
+        "https://www.loudersound.com/news/godley-creme-box-set-out-now",
+        "https://www.loudersound.com/features/the-godley-and-creme-story",
+        "https://www.10cc.world/10cc-join-the-beach-boys-to-celebrate-60-years-of-pet-sounds",
+        "https://www.10cc.world/10cc-partner-with-on-air-to-stream-their-ultimate-greatest-hits-tour-2022",
+        "https://superdeluxeedition.com/news/10cc-tenology-40th-anniversary-career-spanning-five-disc-box-set/"
+      ],
+      "scope": "Verified selected prior additions against the sources above. Independently loaded archive again (94,206 records, zero load errors) and inspected direct 10cc/Godley & Creme/Wax/Mindbenders and related cross-artist questions. No new questions or edits to stems/IDs; prior validations retained. No claim that every possible album track, international chart, award or nomination is exhausted; artist remains ongoing. No approved album cover or public-domain lyric found in recorded work. Ready for user review as a staged batch, not full audit sign-off."
     }
   },
   "pictureCandidate": {
