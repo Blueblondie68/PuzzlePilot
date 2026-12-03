@@ -1,0 +1,625 @@
+{
+  "artist": "A7S",
+  "proposedPack": 867,
+  "status": "Initial source-backed staging; full-bank external checks, further coverage and award verification outstanding. Nothing connected.",
+  "originalPacks": [
+    140
+  ],
+  "originalIndexedCount": 4,
+  "questions": [
+    {
+      "id": "music_20415",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What is the professional name of Swedish musician Alexander Tidebrink?",
+      "answers": [
+        "A7S",
+        "Avicii",
+        "Alesso",
+        "Salvatore Ganacci"
+      ],
+      "correctAnswer": "A7S",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "History",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20416",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which Swedish town did A7S grow up?",
+      "answers": [
+        "Kiruna",
+        "Ulricehamn",
+        "Uppsala",
+        "Lund"
+      ],
+      "correctAnswer": "Ulricehamn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "History",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20417",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which pair of instruments did A7S learn to write songs on?",
+      "answers": [
+        "Trumpet and drums",
+        "Flute and saxophone",
+        "Guitar and piano",
+        "Violin and cello"
+      ],
+      "correctAnswer": "Guitar and piano",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.beatport.com/artist/a7s/757309"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20418",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Under which earlier stage name did A7S release singles?",
+      "answers": [
+        "Mike Perry",
+        "Otto Knows",
+        "Tungevaag",
+        "Charlie Who?"
+      ],
+      "correctAnswer": "Charlie Who?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "History",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20419",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Swedish dance duo collaborated with A7S on Addicted in 2015?",
+      "answers": [
+        "Vigiland",
+        "Galantis",
+        "Icona Pop",
+        "Rebecca & Fiona"
+      ],
+      "correctAnswer": "Vigiland",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20420",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2018 single united Vigiland, Ted Nights and Alexander Tidebrink?",
+      "answers": [
+        "We're the Same",
+        "Be Your Friend",
+        "Addicted",
+        "Nice to Meet You"
+      ],
+      "correctAnswer": "Be Your Friend",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20421",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Complete the title of A7S's collaboration with Vigiland: Nice to Meet ___.",
+      "answers": [
+        "Them",
+        "Us",
+        "You",
+        "Me"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Missing Title",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20422",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2019 collaboration with Vigiland was released under the A7S name?",
+      "answers": [
+        "Be Your Friend",
+        "Addicted",
+        "Nice to Meet You",
+        "Strangers"
+      ],
+      "correctAnswer": "Strangers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20423",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What was the UK Singles Chart peak of Breaking Me by Topic featuring A7S?",
+      "answers": [
+        "3",
+        "1",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/57654/a7s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20424",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "What was the UK Singles Chart peak of Your Love (9PM) by ATB, Topic and A7S?",
+      "answers": [
+        "16",
+        "8",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/57654/a7s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20425",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Where did Breaking Me finish in the UK year-end singles chart for 2020?",
+      "answers": [
+        "29",
+        "45",
+        "15",
+        "5"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/57654/a7s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20426",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Where did Your Love (9PM) finish in the UK year-end singles chart for 2021?",
+      "answers": [
+        "9",
+        "15",
+        "49",
+        "29"
+      ],
+      "correctAnswer": "29",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "UK Charts",
+        "Source: https://www.officialcharts.com/artist/57654/a7s/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20427",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which earlier ATB trance hit was reworked as Your Love (9PM)?",
+      "answers": [
+        "9 PM (Till I Come)",
+        "Don't Stop!",
+        "Ecstasy",
+        "Let U Go"
+      ],
+      "correctAnswer": "9 PM (Till I Come)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Cover versions",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20428",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which A7S solo single released in 2021 shares its name with an American rock band?",
+      "answers": [
+        "Jumpstart",
+        "Nirvana",
+        "Monster",
+        "Flashback"
+      ],
+      "correctAnswer": "Nirvana",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20429",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which animated television series features A7S's song By My Side on its soundtrack?",
+      "answers": [
+        "Castlevania",
+        "Cyberpunk: Edgerunners",
+        "Blade Runner: Black Lotus",
+        "Arcane"
+      ],
+      "correctAnswer": "Blade Runner: Black Lotus",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Soundtracks",
+        "Source: https://store.crunchyroll.com/products/blade-runner-black-lotus-vinyl-soundtrack-810041486981.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20430",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Clean Bandit single features A7S?",
+      "answers": [
+        "Rather Be",
+        "Symphony",
+        "Solo",
+        "Everything But You"
+      ],
+      "correctAnswer": "Everything But You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.beatport.com/artist/a7s/757309"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20431",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which single did A7S and David Guetta release with Wizkid in June 2025?",
+      "answers": [
+        "Lighter",
+        "Dreaming",
+        "Flashback",
+        "Fire"
+      ],
+      "correctAnswer": "Lighter",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.qobuz.com/us-en/album/lighter-a7s-x-david-guetta-x-wizkid/rotarwhntehgb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20432",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which British singer-songwriter is credited as a co-writer of A7S's Lighter?",
+      "answers": [
+        "James Arthur",
+        "Ed Sheeran",
+        "Lewis Capaldi",
+        "George Ezra"
+      ],
+      "correctAnswer": "Ed Sheeran",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.qobuz.com/us-en/album/lighter-a7s-x-david-guetta-x-wizkid/rotarwhntehgb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20433",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which artist's name appears in the title of the extended version of Lighter released in August 2025?",
+      "answers": [
+        "Ed Sheeran",
+        "Topic",
+        "Wizkid",
+        "David Guetta"
+      ],
+      "correctAnswer": "Wizkid",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://music.apple.com/us/album/lighter-wizkid-extended-single/1831136879"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20434",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which act collaborated with A7S on Dreaming in 2025?",
+      "answers": [
+        "Vigiland",
+        "Galantis",
+        "Clean Bandit",
+        "HEADER"
+      ],
+      "correctAnswer": "HEADER",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20435",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which A7S solo single appeared on Spinnin' Records in 2026?",
+      "answers": [
+        "Flashback",
+        "Nirvana",
+        "By My Side",
+        "Jumpstart"
+      ],
+      "correctAnswer": "Flashback",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://www.beatport.com/artist/a7s/757309"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20436",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2026 single brought A7S and Topic together with Shimza?",
+      "answers": [
+        "Out My Head",
+        "Missing You",
+        "Fire",
+        "Lighter"
+      ],
+      "correctAnswer": "Missing You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.beatport.com/artist/a7s/757309"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20437",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Swedish Eurovision winner collaborated with A7S on Fire?",
+      "answers": [
+        "Charlotte Perrelli",
+        "Cornelia Jakobs",
+        "Loreen",
+        "Carola"
+      ],
+      "correctAnswer": "Loreen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20438",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which David Guetta, Alphaville and Ava Max collaboration received an A7S remix?",
+      "answers": [
+        "Sweet Dreams",
+        "I'm Good (Blue)",
+        "When We Were Young",
+        "Forever Young"
+      ],
+      "correctAnswer": "Forever Young",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://www.beatstats.com/artist/a7s/757309?genre=112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20439",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which DJ collaborated with A7S on Lose It?",
+      "answers": [
+        "Paul Oakenfold",
+        "Armin van Buuren",
+        "Tiësto",
+        "Ferry Corsten"
+      ],
+      "correctAnswer": "Paul Oakenfold",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.beatstats.com/artist/a7s/757309?genre=112"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "proposedIds": {
+    "first": "music_20415",
+    "last": "music_20439",
+    "status": "Provisional pending bank-wide ID comparison."
+  },
+  "validation": {
+    "internal": "25 unique IDs, normalised stems and four-option records validated; source references attached.",
+    "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
+    "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing."
+  },
+  "lyrics": {
+    "status": "No eligible lyrics established."
+  },
+  "pictureQuestions": []
+}
