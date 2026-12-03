@@ -117,3 +117,20 @@ Availability checked across repository branches before drafting. Continuing seri
 - Aladdin and Alice in Wonderland cover Disney’s connected film adaptations. Independent adaptations and separate television series are outside these two packs.
 - All 344 added questions passed the four-option, answer, ID and normalised wording checks across the structured repository quiz packs. Existing title matches and likely same-answer semantic candidates were reviewed. Master was checked at `07cdd2f` and again for the delta through `36762e0`. The master delta affected six music packs and contained no conflicts with the film batch.
 - The audit commits change only the ten quiz pack files and this checklist. No live loader files changed.
+
+## Detailed coverage expansion of Packs 932–950
+
+| Pack | Franchise | Original | Added | Total | Progress |
+|---:|---|---:|---:|---:|---|
+| 932 | The Addams Family | 41 | 88 | 129 | Expanded across all six films. The original questions and IDs were retained. |
+| 934 | Aladdin | 35 | — | — | Pending |
+| 936 | Alice in Wonderland | 30 | — | — | Pending |
+| 938 | Anchorman | 27 | — | — | Pending |
+| 940 | Annabelle | 28 | — | — | Pending |
+| 942 | Ant-Man | 31 | — | — | Pending |
+| 944 | Aquaman | 29 | — | — | Pending |
+| 946 | Atlantis: The Lost Empire | 23 | — | — | Pending |
+| 948 | Avatar | 38 | — | — | Pending |
+| 950 | The Avengers | 62 | — | — | Pending |
+
+The Addams Family expansion adds the 1977 reunion’s party plot, the 1991 film’s vault scheme and the consequences of the takeover, the camp and honeymoon arcs in Values, the wrong-family reunion and its subplots, and the stories from the animated films’ opening scenes through their resolutions. It also adds cast, production and music coverage and the 2021 Hollywood Music in Media Awards score win. No award result was added for either television film.
