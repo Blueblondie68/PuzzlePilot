@@ -79,6 +79,14 @@ Prepared from the artist index, including artists with written audits still pend
 | Adam Faith | musicpic_00056 | [Asset and credits](../adam-faith/attribution.md) |
 | Adamski | musicpic_00057 | [Asset and credits](../adamski/attribution.md) |
 | Addison Rae | musicpic_00058 | [Asset and credits](../addison-rae/attribution.md) |
+| Aerosmith | musicpic_00059 | [Asset and credits](../aerosmith/attribution.md) |
+| Air | musicpic_00060 | [Asset and credits](../air/attribution.md) |
+| Airto Moreira | musicpic_00061 | [Asset and credits](../airto-moreira/attribution.md) |
+| Alabama Shakes | musicpic_00062 | [Asset and credits](../alabama-shakes/attribution.md) |
+| Aimee Mann | musicpic_00063 | [Asset and credits](../aimee-mann/attribution.md) |
+| Akon | musicpic_00064 | [Asset and credits](../akon/attribution.md) |
+| Alanis Morissette | musicpic_00065 | [Asset and credits](../alanis-morissette/attribution.md) |
+| Alex Turner | musicpic_00066 | [Asset and credits](../alex-turner/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
