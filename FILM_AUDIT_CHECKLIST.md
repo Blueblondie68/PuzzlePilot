@@ -87,7 +87,9 @@ Pack numbers were checked against the current repository branches before draftin
 | Pack | Franchise | Progress |
 |---:|---|---|
 | 922 | 2001: A Space Odyssey / 2010 | Initial audit signed off for both released films. 47 verified questions (`c28aade`). Prior Kubrick directing question retained in Pack 14. |
-| 924 | 28 Days Later | 50 sourced questions across all four released films (`b8c26ef`). Final location and coverage sign-off remains open. |
-| 926 | 48 Hrs. | Pending |
-| 928 | A Quiet Place | Pending |
-| 930 | Ace Ventura | Pending |
+| 924 | 28 Days Later | Signed off for all four released films. 53 questions, including The Bone Temple (`b8c26ef`, `7a5e5bf`). |
+| 926 | 48 Hrs. | Signed off for both released films. 29 questions (`40a6e5c`). Awards coverage includes the original film’s Golden Globe nomination. |
+| 928 | A Quiet Place | Signed off for the three released films. 42 questions (`3502369`). Part III was unreleased at this audit date. |
+| 930 | Ace Ventura | Signed off for three films including the 2009 television sequel. 42 questions (`7b0be02`). Awards coverage records the first two films’ MTV results. |
+
+All 213 added questions passed answer-format, source-tag, duplicate-ID and normalised wording checks against the audit branch and master `606904c`. Existing franchise title mentions were inspected before drafting. The original 2001 director question remains in Pack 14. No loader files were changed.
