@@ -75,19 +75,8 @@ Prepared from the artist index, including artists with written audits still pend
 | Aaliyah | musicpic_00045 | [Asset and credits](../aaliyah/attribution.md) |
 | A Flock of Seagulls | musicpic_00046 | [Asset and credits](../a-flock-of-seagulls/attribution.md) |
 | ABC | musicpic_00047 | [Asset and credits](../abc/attribution.md) |
-| 10cc | musicpic_00048 | [Asset and credits](../10cc/attribution.md) |
-| 38 Special | musicpic_00049 | [Asset and credits](../38-special/attribution.md) |
-| A Day to Remember | musicpic_00050 | [Asset and credits](../a-day-to-remember/attribution.md) |
-| Ace Frehley | musicpic_00051 | [Asset and credits](../ace-frehley/attribution.md) |
-| Adam Ant | musicpic_00052 | [Asset and credits](../adam-ant/attribution.md) |
-| Adam Levine | musicpic_00053 | [Asset and credits](../adam-levine/attribution.md) |
-| Adele | musicpic_00054 | [Asset and credits](../adele/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
-- 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. A separately licensed Graham Gouldman portrait is staged for 10cc. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
+- 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
 - 070 Shake: confirm the photographer and the grant behind the concert image before use. [Source](https://commons.wikimedia.org/wiki/File:070shake.jpg).
-- ? and the Mysterians, 38 Special, A Taste of Honey, A7S, Aaron Neville and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
-
-- AC/DC: the reviewed Angus Young frame is too distant for identification. Seek a clearer licensed frame. [Source](https://commons.wikimedia.org/wiki/File:DC_guitar_hero_Angus_Young.jpg).
-- The Question Mark result depicts a butterfly, and the A Taste of Honey result depicts a film poster. Portraits for both acts remain open. The Abi Flynn search result refers to another singer.
-- Continue at the earliest unresolved entry. The forward search has reached Adele, with gaps still open among earlier entries, including Ace, Ace of Base and several Adam credits.
+- ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S, Aaron Neville and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
