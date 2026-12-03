@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "179 written (171 previously validated plus eight provisional additions) and one picture staged. Full bank semantic certification pending. Not deployed.",
+  "status": "179 written and one picture staged. Eight latest additions fact-checked and compared against 94,206 archived records, three changed master packs and 42 other staging files. Targeted semantic review only; comprehensive independent factual/semantic certification not established. Not deployed.",
   "originalPacks": [
     22,
     25,
@@ -17,7 +17,7 @@
   "proposedIds": {
     "first": "music_20511",
     "last": "music_20689",
-    "status": "First 171 checked as recorded; eight new IDs provisional pending changed master and all staging checks."
+    "status": "All 179 written IDs passed archived and pinned changed-master/staging comparisons. Recheck if branch changes before integration."
   },
   "questions": [
     {
@@ -4200,7 +4200,7 @@
       "id": "music_20685",
       "category": "Music",
       "topic": "10cc",
-      "question": "Which 1975 Justin Hayward single was recorded with members of 10cc?",
+      "question": "Which 1975 single credited to Justin Hayward and John Lodge was recorded with members of 10cc?",
       "answers": [
         "Forever Autumn",
         "I Dreamed Last Night",
@@ -4214,7 +4214,8 @@
         "10cc",
         "Artist: 10cc",
         "Collaborations",
-        "Source: https://justinhayward.com/pages/bio"
+        "Source: https://justinhayward.com/pages/bio",
+        "Source: https://progrography.com/justin-hayward/justin-hayward-discography/"
       ],
       "dailyEligible": true
     },
@@ -4280,7 +4281,7 @@
         "10cc",
         "Artist: 10cc",
         "Film Soundtracks",
-        "Source: https://www.bullmoose.com/p/64456/indecent-proposal-soundtrack-pretenders-stansfield-gill-orbison-ferry-seal-easton"
+        "Source: https://catalog.afi.com/Film/67156-INDECENT-PROPOSAL"
       ],
       "dailyEligible": true
     },
@@ -4519,7 +4520,37 @@
         "Charts"
       ],
       "archive": "Original ZIP e06dba5 recovered from Library; loaded all 94,206 questions from 899 quiz packs with no load errors. Targeted title, artist, documentary, concert, soundtrack, chart and ID search found no matching tested fact for new items. Exact normalization against all archive stems and new master/staging checks still pending.",
-      "scope": "Box sets, collaboration, 2022 concert, documentary, cover soundtrack and sales chart. No new lyric quotation."
+      "scope": "Box sets, collaboration, 2022 concert, documentary, cover soundtrack and sales chart. No new lyric quotation.",
+      "final": {
+        "archive": {
+          "commit": "e06dba5311aa36c844cf0a8ec96502e9b0ea3e7c",
+          "files": 899,
+          "records": 94206,
+          "errors": 0,
+          "result": "No matching normalized stem or ID for eight additions including revised 20685. Targeted 10cc/box set/collaboration/soundtrack hits reviewed."
+        },
+        "master": {
+          "commit": "ddce1d673622d2517b9807f9044397c2b77f2904",
+          "packs": [
+            823,
+            827,
+            867
+          ],
+          "result": "No normalized stem or ID matches."
+        },
+        "staging": {
+          "commit": "45d4aece0e6cfb165d0159c1dbd998992d8da8c0",
+          "files": 42,
+          "result": "No normalized stem or ID matches."
+        },
+        "pictureBranch": {
+          "commit": "d0d75b318304688c1b8e72ac3eb5df874f4fb37a",
+          "differentMusicJsonPaths": []
+        },
+        "factual": "All eight checked using cited catalogue, band, artist, filmmaker, AFI and Official Charts sources. Revised Blue Guitar single credit to include John Lodge.",
+        "internal": "180 distinct IDs and normalized stems; four distinct answers and one correct answer per record.",
+        "remaining": "Wider independent semantic and factual coverage review, including any remaining awards, early/side-project catalogue, and track-level gaps. No connection to live bank."
+      }
     }
   },
   "pictureCandidate": {
