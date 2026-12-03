@@ -2529,6 +2529,31 @@ const questions = [
       "Source: https://www.theguardian.com/music/live/2018/nov/28/aria-awards-2018-red-carpet-5-seconds-of-summer-amy-shark-courtney-barnett-all-winners-live?filterKeyEvents=false&page=with%3Ablock-5bfe58efe4b0de80e896e094"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00040",
+    "category": "Music",
+    "topic": "5 Seconds of Summer",
+    "question": "Which band is pictured performing at the Forum in 2014?",
+    "answers": [
+      "5 Seconds of Summer",
+      "The Vamps",
+      "All Time Low",
+      "Why Don’t We"
+    ],
+    "correctAnswer": "5 Seconds of Summer",
+    "difficulty": "Medium",
+    "tags": [
+      "5 Seconds of Summer",
+      "Music",
+      "Picture Identification",
+      "Artist: 5 Seconds of Summer",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ffe33cf9ec44.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 module.exports = questions;

@@ -2200,6 +2200,31 @@ const questions = [
       "Source: https://www.chartvault.fm/album/21884/another-700-miles-ep-3-doors-down"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00039",
+    "category": "Music",
+    "topic": "3 Doors Down",
+    "question": "Which rock singer is pictured performing in Laredo, Texas?",
+    "answers": [
+      "Chris Daughtry",
+      "Jason Wade",
+      "Brad Arnold",
+      "Scott Stapp"
+    ],
+    "correctAnswer": "Brad Arnold",
+    "difficulty": "Medium",
+    "tags": [
+      "3 Doors Down",
+      "Music",
+      "Picture Identification",
+      "Artist: 3 Doors Down",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e8dc24ada7ba.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
