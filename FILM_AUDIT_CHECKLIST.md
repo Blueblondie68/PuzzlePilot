@@ -145,8 +145,12 @@ All three pack numbers were available across the five repository branches at the
 |---:|---|---:|---:|---|
 | 952 | 1958–1964 | 10 | 149 | Completed |
 | 954 | 1965–1970 | 10 | 118 | Completed |
-| 956 | 1971–1992 | 11 | — | Pending |
+| 956 | 1971–1992 | 11 | 126 | Completed |
 
 Pack 952 covers Carry On Sergeant (24), Nurse (17), Teacher (14), Constable (12), Regardless (14), Cruising (13), Cabby (13), Jack (15), Spying (13) and Cleo (14). The initial search of the five branches found referring mentions of the performers, unrelated song titles and an episode title. No existing questions about these ten films surfaced. The 149 additions passed four-option, ID and normalised wording checks against 94,221 distinct structured records. IDs are `film_12036`–`film_12184`. The audit records verifiable franchise milestones in this pack. No film award result was added for these ten titles.
 
 Pack 954 covers Carry On Cowboy (11), Screaming! (14), Don’t Lose Your Head (12), Follow That Camel (11), Doctor (12), Up the Khyber (13), Camping (12), Again Doctor (11), Up the Jungle (10) and Loving (12). The audit uses the December 1966 UK release listed by British Comedy Guide for Don’t Lose Your Head. Some catalogues use 1967. All 118 questions passed four-option, ID and normalised wording checks against 94,370 distinct structured records. IDs are `film_12185`–`film_12302`. The BFI list placing is a franchise distinction.
+
+Pack 956 covers Carry On Henry (11), At Your Convenience (13), Matron (11), Abroad (12), Girls (10), Dick (13), Behind (10), England (9), That’s Carry On! (7), Emmannuelle (11) and Columbus (18), plus one franchise award question. The compilation questions cover its framing sequence, presenters and release. The Critics’ Circle entry recognises Peter Rogers for the series. Columbus credits distinguish producer John Goldstone from executive producer Peter Rogers.
+
+The 31-film audit adds 393 questions, with IDs `film_12036`–`film_12428`. The final check indexed 94,753 distinct structured records across the five branch snapshots, including the three new packs. The additions passed ID, normalised wording, option and source-tag checks. All eight flagged same-answer pairs were reviewed and cover different films, events or credits. The three packs are held on this branch.
