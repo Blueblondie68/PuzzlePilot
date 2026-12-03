@@ -1,0 +1,761 @@
+{
+  "artist": "50 Cent",
+  "proposedPack": 871,
+  "status": "Initial 31 written questions staged; full catalogue, awards, archive and branch duplicate validation and pictures outstanding; not deployed.",
+  "originalPacks": [
+    859
+  ],
+  "relatedPacks": [
+    870
+  ],
+  "originalIndexedCount": 2,
+  "originalQuestions": [
+    {
+      "pack": 859,
+      "id": "music_19822",
+      "fact": "50 Cent features on The Realist Killaz"
+    },
+    {
+      "pack": 859,
+      "id": "music_19825",
+      "fact": "G-Unit features on 2004 Loyal to the Game title track"
+    },
+    {
+      "pack": 870,
+      "id": "film_9474",
+      "fact": "50 Cent plays Easy Day in Expend4bles"
+    }
+  ],
+  "proposedIds": {
+    "first": "music_20706",
+    "last": "music_20736",
+    "status": "Provisional pending complete ID comparisons."
+  },
+  "questions": [
+    {
+      "id": "music_20706",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What is 50 Cent's real name?",
+      "answers": [
+        "Curtis James Jackson III",
+        "Calvin Cordozar Broadus Jr.",
+        "Christopher Wallace",
+        "Marshall Bruce Mathers III"
+      ],
+      "correctAnswer": "Curtis James Jackson III",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "History",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20707",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which New York City borough was 50 Cent raised?",
+      "answers": [
+        "Brooklyn",
+        "Queens",
+        "The Bronx",
+        "Manhattan"
+      ],
+      "correctAnswer": "Queens",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "History",
+        "Source: https://www.allmusic.com/artist/50-mn0000919805"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20708",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which mixtape helped bring 50 Cent to Eminem's attention?",
+      "answers": [
+        "The Big 10",
+        "The Kanan Tape",
+        "Guess Who's Back?",
+        "The Lost Tape"
+      ],
+      "correctAnswer": "Guess Who's Back?",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20709",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper signed 50 Cent to Shady Records?",
+      "answers": [
+        "Nas",
+        "Jay-Z",
+        "Ludacris",
+        "Eminem"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "History",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20710",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which major-label debut studio album did 50 Cent release in 2003?",
+      "answers": [
+        "Get Rich or Die Tryin'",
+        "The Massacre",
+        "Curtis",
+        "Animal Ambition"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20711",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Albums Chart peak of Get Rich or Die Tryin'?",
+      "answers": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20712",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which album gave 50 Cent his first UK Albums Chart number one?",
+      "answers": [
+        "Curtis",
+        "Before I Self Destruct",
+        "The Massacre",
+        "Animal Ambition"
+      ],
+      "correctAnswer": "The Massacre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20713",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of In Da Club?",
+      "answers": [
+        "1",
+        "5",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20714",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of 21 Questions?",
+      "answers": [
+        "6",
+        "2",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20715",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of the main 2003 release of P.I.M.P.?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20716",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of Candy Shop?",
+      "answers": [
+        "1",
+        "2",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20717",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of Just a Lil Bit?",
+      "answers": [
+        "3",
+        "6",
+        "14",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20718",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent single with Justin Timberlake and Timbaland reached number two in the UK in 2007?",
+      "answers": [
+        "Ayo Technology",
+        "I Get Money",
+        "Straight to the Bank",
+        "Amusement Park"
+      ],
+      "correctAnswer": "Ayo Technology",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20719",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which duo was credited alongside 50 Cent on the 2005 UK top-ten hit Outta Control?",
+      "answers": [
+        "Outkast",
+        "Mobb Deep",
+        "M.O.P.",
+        "The Clipse"
+      ],
+      "correctAnswer": "Mobb Deep",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20720",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of Window Shopper?",
+      "answers": [
+        "2",
+        "5",
+        "11",
+        "16"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20721",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer featured on 50 Cent's 2009 single Baby by Me?",
+      "answers": [
+        "Akon",
+        "Usher",
+        "Chris Brown",
+        "Ne-Yo"
+      ],
+      "correctAnswer": "Ne-Yo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20722",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2010 Jeremih single featured 50 Cent?",
+      "answers": [
+        "Down on Me",
+        "Birthday Sex",
+        "Don't Tell 'Em",
+        "Oui"
+      ],
+      "correctAnswer": "Down on Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20723",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2011 UK top-ten hit by Mann featured 50 Cent?",
+      "answers": [
+        "The Mack",
+        "Buzzin",
+        "Get It Girl",
+        "Text"
+      ],
+      "correctAnswer": "Buzzin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20724",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Maroon 5 singer featured with Eminem on 50 Cent's My Life?",
+      "answers": [
+        "Brandon Flowers",
+        "Chris Martin",
+        "Adam Levine",
+        "Ryan Tedder"
+      ],
+      "correctAnswer": "Adam Levine",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20725",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2020 Pop Smoke single featured both 50 Cent and Roddy Ricch?",
+      "answers": [
+        "Dior",
+        "Mood Swings",
+        "For the Night",
+        "The Woo"
+      ],
+      "correctAnswer": "The Woo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20726",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2007 studio album by 50 Cent is named after his first name?",
+      "answers": [
+        "Curtis",
+        "The Massacre",
+        "Animal Ambition",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "Curtis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/50-mn0000919805"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20727",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2009 studio album followed Curtis?",
+      "answers": [
+        "The Massacre",
+        "Before I Self Destruct",
+        "Animal Ambition",
+        "Get Rich or Die Tryin'"
+      ],
+      "correctAnswer": "Before I Self Destruct",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/50-mn0000919805"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20728",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2014 studio album has the subtitle An Untamed Desire to Win?",
+      "answers": [
+        "Curtis",
+        "The Massacre",
+        "Animal Ambition",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "Animal Ambition",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Albums",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20729",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which song earned 50 Cent a Grammy win alongside Eminem and Dr. Dre in 2010?",
+      "answers": [
+        "Encore",
+        "Forgot About Dre",
+        "You Don't Know",
+        "Crack a Bottle"
+      ],
+      "correctAnswer": "Crack a Bottle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20730",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent song with Olivia was nominated for Best Rap Song at the 2006 Grammys?",
+      "answers": [
+        "Candy Shop",
+        "Disco Inferno",
+        "Just a Lil Bit",
+        "Window Shopper"
+      ],
+      "correctAnswer": "Candy Shop",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20731",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent track was nominated for Best Rap Solo Performance at the 2008 Grammys?",
+      "answers": [
+        "Ayo Technology",
+        "I Get Money",
+        "Get Up",
+        "Baby by Me"
+      ],
+      "correctAnswer": "I Get Money",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20732",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Lil' Kim collaboration earned 50 Cent a Grammy nomination in 2004?",
+      "answers": [
+        "The Jump Off",
+        "Crush on You",
+        "Magic Stick",
+        "No Matter What They Say"
+      ],
+      "correctAnswer": "Magic Stick",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20733",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which film character did 50 Cent play in Get Rich or Die Tryin'?",
+      "answers": [
+        "Bama",
+        "Majestic",
+        "Levar",
+        "Marcus"
+      ],
+      "correctAnswer": "Marcus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film",
+        "Source: https://www.paramount.com/movies/get-rich-or-die-tryin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20734",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who directed the 2005 film Get Rich or Die Tryin'?",
+      "answers": [
+        "Jim Sheridan",
+        "Antoine Fuqua",
+        "John Singleton",
+        "F. Gary Gray"
+      ],
+      "correctAnswer": "Jim Sheridan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film",
+        "Source: https://www.paramount.com/movies/get-rich-or-die-tryin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20735",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which actor played Bama alongside 50 Cent in Get Rich or Die Tryin'?",
+      "answers": [
+        "Bill Duke",
+        "Terrence Howard",
+        "Omar Epps",
+        "Mekhi Phifer"
+      ],
+      "correctAnswer": "Terrence Howard",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Film",
+        "Source: https://www.paramount.com/movies/get-rich-or-die-tryin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20736",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which STARZ drama features 50 Cent as Kanan and credits him as an executive producer?",
+      "answers": [
+        "Snowfall",
+        "The Wire",
+        "Power",
+        "Empire"
+      ],
+      "correctAnswer": "Power",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Television",
+        "Source: https://www.starz.com/us/en/series/power/season-2/bonus/power-kanan/23999"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "validation": {
+    "sources": [
+      "https://www.officialcharts.com/artist/12550/50-cent/",
+      "https://www.grammy.com/artists/50-cent/2468/",
+      "https://www.allmusic.com/artist/50-mn0000919805",
+      "https://www.paramount.com/movies/get-rich-or-die-tryin",
+      "https://www.starz.com/us/en/series/power/season-2/bonus/power-kanan/23999"
+    ],
+    "archive": "Loaded 94,206 records from 899 packs from e06dba5; targeted 50 Cent, Curtis Jackson, G-Unit and key title search found two relevant music questions and one film question. No deliberate repeat of those facts. Full normalised stem/ID and semantic review outstanding.",
+    "internal": "31 unique IDs and stems, four distinct options and correct answer present.",
+    "coverage": "Initial core biography, five studio albums, selected UK singles, collaborations, Grammy nominations and film/TV. Deeper discography, features, G-Unit, mixtapes, album tracks, productions, international charts, awards and licensed image sourcing remain."
+  }
+}
