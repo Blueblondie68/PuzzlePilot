@@ -6175,5 +6175,53 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2025"
         ]
+    },
+    {
+        "id": "film_10887",
+        "question": "What preservation honour did the original Planet of the Apes receive from the US Library of Congress in 2001?",
+        "answers": [
+            "Selection for the National Film Registry",
+            "Selection for the National Recording Registry",
+            "The AFI Life Achievement Award",
+            "An Academy Honorary Award"
+        ],
+        "correctAnswer": "Selection for the National Film Registry",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Planet of the Apes (1968)",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: Planet of the Apes (1968)",
+            "1968",
+            "Science Fiction",
+            "Adventure",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10888",
+        "question": "Which ape from Kingdom of the Planet of the Apes was nominated for Outstanding Character in a Photoreal Feature at the 2025 Visual Effects Society Awards?",
+        "answers": [
+            "Noa",
+            "Raka",
+            "Proximus Caesar",
+            "Soona"
+        ],
+        "correctAnswer": "Noa",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Kingdom of the Planet of the Apes",
+        "category": "Film",
+        "tags": [
+            "Planet of the Apes franchise",
+            "Film: Kingdom of the Planet of the Apes",
+            "2024",
+            "Science Fiction",
+            "Adventure",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2025/01/23rd-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
+        ]
     }
 ];

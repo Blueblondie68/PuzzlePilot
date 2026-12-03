@@ -2554,5 +2554,51 @@ module.exports = [
             "Music",
             "Source: https://www.whatsong.org/movie/beverly-hills-cop-iii"
         ]
+    },
+    {
+        "id": "film_10907",
+        "question": "Which Beverly Hills Cop film entered the US National Film Registry in 2024?",
+        "answers": [
+            "Beverly Hills Cop",
+            "Beverly Hills Cop II",
+            "Beverly Hills Cop III",
+            "Beverly Hills Cop: Axel F"
+        ],
+        "correctAnswer": "Beverly Hills Cop",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Beverly Hills Cop",
+        "category": "Film",
+        "tags": [
+            "Beverly Hills Cop franchise",
+            "Film: Beverly Hills Cop",
+            "1984",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10908",
+        "question": "Alongside Best Instrumental Composition, which Grammy category nominated Harold Faltermeyer’s Axel F in 1986?",
+        "answers": [
+            "Best Instrumental Arrangement",
+            "Best Jazz Fusion Performance",
+            "Best Pop Instrumental Performance",
+            "Best Rock Instrumental Performance"
+        ],
+        "correctAnswer": "Best Pop Instrumental Performance",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Beverly Hills Cop",
+        "category": "Film",
+        "tags": [
+            "Beverly Hills Cop franchise",
+            "Film: Beverly Hills Cop",
+            "1984",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/axel-f-single/"
+        ]
     }
 ];

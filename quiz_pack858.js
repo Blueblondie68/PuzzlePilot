@@ -6441,5 +6441,28 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/The_Mummy:_Tomb_of_the_Dragon_Emperor"
         ]
+    },
+    {
+        "id": "film_10903",
+        "question": "Which film won the 2000 Sound Oscar ahead of The Mummy?",
+        "answers": [
+            "Sleepy Hollow",
+            "The Sixth Sense",
+            "The Matrix",
+            "The Green Mile"
+        ],
+        "correctAnswer": "The Matrix",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Mummy (1999)",
+        "category": "Film",
+        "tags": [
+            "The Mummy franchise",
+            "Film: The Mummy (1999)",
+            "1999",
+            "Action",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2000/S?qt-honorees=1"
+        ]
     }
 ];

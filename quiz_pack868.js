@@ -2002,5 +2002,28 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Rush_Hour_3"
         ]
+    },
+    {
+        "id": "film_10909",
+        "question": "Which Grammy category nominated Area Codes from the Rush Hour 2 soundtrack in 2002?",
+        "answers": [
+            "Best Rap Song",
+            "Best Rap/Sung Collaboration",
+            "Best Rap Solo Performance",
+            "Best Music Video"
+        ],
+        "correctAnswer": "Best Rap/Sung Collaboration",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Rush Hour 2",
+        "category": "Film",
+        "tags": [
+            "Rush Hour franchise",
+            "Film: Rush Hour 2",
+            "2001",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/area-codes/"
+        ]
     }
 ];

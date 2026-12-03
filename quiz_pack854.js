@@ -5337,5 +5337,28 @@ module.exports = [
             "Production",
             "Source: https://filmcommission.gov.cz/en/film/ballerina/"
         ]
+    },
+    {
+        "id": "film_10901",
+        "question": "In which category did John Wick: Chapter 4 receive a 2024 Visual Effects Society nomination?",
+        "answers": [
+            "Outstanding Supporting Visual Effects in a Photoreal Feature",
+            "Outstanding Character in a Photoreal Feature",
+            "Outstanding Effects Simulations in a Photoreal Feature",
+            "Outstanding Model in a Photoreal or Animated Project"
+        ],
+        "correctAnswer": "Outstanding Supporting Visual Effects in a Photoreal Feature",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "John Wick: Chapter 4",
+        "category": "Film",
+        "tags": [
+            "John Wick franchise",
+            "Film: John Wick: Chapter 4",
+            "2023",
+            "Action",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2024/02/22nd-ANNUAL-VES-AWARDS-Nominees-Release_updated.pdf"
+        ]
     }
 ];

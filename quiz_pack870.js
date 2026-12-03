@@ -2232,5 +2232,28 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Catalog/MovieDetails/70708"
         ]
+    },
+    {
+        "id": "film_10910",
+        "question": "Which Taurus World Stunt Award did The Expendables win in 2011?",
+        "answers": [
+            "Best High Work",
+            "Best Fight",
+            "Best Fire Work",
+            "Best Work with a Vehicle"
+        ],
+        "correctAnswer": "Best Fire Work",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Expendables",
+        "category": "Film",
+        "tags": [
+            "The Expendables franchise",
+            "Film: The Expendables",
+            "2010",
+            "Action",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1320253/awards/"
+        ]
     }
 ];

@@ -8057,5 +8057,74 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/film/?award-year=2018"
         ]
+    },
+    {
+        "id": "film_10895",
+        "question": "Which Star Wars film entered the US National Film Registry in 2021?",
+        "answers": [
+            "A New Hope",
+            "The Empire Strikes Back",
+            "Return of the Jedi",
+            "The Phantom Menace"
+        ],
+        "correctAnswer": "Return of the Jedi",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Star Wars: Return of the Jedi",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: Return of the Jedi",
+            "1983",
+            "Science Fiction",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10896",
+        "question": "Which Star Wars sequel won John Williams the 2017 Grammy for Best Score Soundtrack for Visual Media?",
+        "answers": [
+            "The Force Awakens",
+            "The Last Jedi",
+            "The Rise of Skywalker",
+            "Revenge of the Sith"
+        ],
+        "correctAnswer": "The Force Awakens",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Star Wars: The Force Awakens",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: The Force Awakens",
+            "2015",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-for-visual-media/2017/"
+        ]
+    },
+    {
+        "id": "film_10897",
+        "question": "Which film beat Star Wars: The Rise of Skywalker to the 2021 Grammy for Best Score Soundtrack for Visual Media?",
+        "answers": [
+            "1917",
+            "Ad Astra",
+            "Little Women",
+            "Joker"
+        ],
+        "correctAnswer": "Joker",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Star Wars: The Rise of Skywalker",
+        "category": "Film",
+        "tags": [
+            "Star Wars franchise",
+            "Film: Star Wars: The Rise of Skywalker",
+            "2019",
+            "Science Fiction",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-score-soundtrack-for-visual-media/2021/"
+        ]
     }
 ];

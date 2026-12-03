@@ -2186,5 +2186,28 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/The_Forever_Purge"
         ]
+    },
+    {
+        "id": "film_10930",
+        "question": "Which Los Angeles neighbourhood was a filming location for the first Purge film?",
+        "answers": [
+            "Chatsworth",
+            "Silver Lake",
+            "Westwood",
+            "Eagle Rock"
+        ],
+        "correctAnswer": "Chatsworth",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Purge",
+        "category": "Film",
+        "tags": [
+            "The Purge franchise",
+            "Film: The Purge",
+            "2013",
+            "Dystopian horror",
+            "Production",
+            "Source: https://www.imdb.com/title/tt2184339/locations/"
+        ]
     }
 ];

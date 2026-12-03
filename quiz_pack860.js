@@ -1933,5 +1933,28 @@ module.exports = [
             "Awards",
             "Source: https://www.bmi.com/news/2008_bmi_film_tv_awards"
         ]
+    },
+    {
+        "id": "film_10904",
+        "question": "In which US state did the crew film the Arctic sequence for National Treasure?",
+        "answers": [
+            "Utah",
+            "Alaska",
+            "Colorado",
+            "Montana"
+        ],
+        "correctAnswer": "Utah",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "National Treasure",
+        "category": "Film",
+        "tags": [
+            "National Treasure franchise",
+            "Film: National Treasure",
+            "2004",
+            "Action",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0368891/locations?item=lc0223395"
+        ]
     }
 ];

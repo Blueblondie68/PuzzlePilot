@@ -3865,5 +3865,28 @@ module.exports = [
             "Awards",
             "Source: https://abcnews.com/Entertainment/razzies-awards-2013-honor-worst-actors-films-year/story?id=18574089"
         ]
+    },
+    {
+        "id": "film_10920",
+        "question": "Which Grammy category nominated Paramore’s Decode from Twilight in 2010?",
+        "answers": [
+            "Song of the Year",
+            "Best Rock Song",
+            "Best Song Written for Motion Picture, Television or Other Visual Media",
+            "Best Music Video"
+        ],
+        "correctAnswer": "Best Song Written for Motion Picture, Television or Other Visual Media",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Twilight",
+        "category": "Film",
+        "tags": [
+            "The Twilight Saga franchise",
+            "Film: Twilight",
+            "2008",
+            "Romantic fantasy",
+            "Awards",
+            "Source: https://www.grammy.com/songs/decode/"
+        ]
     }
 ];

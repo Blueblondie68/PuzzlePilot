@@ -5331,5 +5331,53 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Catalog/moviedetails/62831"
         ]
+    },
+    {
+        "id": "film_10883",
+        "question": "Which Matrix film entered the US National Film Registry in 2012?",
+        "answers": [
+            "The Matrix Reloaded",
+            "The Matrix",
+            "The Matrix Revolutions",
+            "The Animatrix"
+        ],
+        "correctAnswer": "The Matrix",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Matrix",
+        "category": "Film",
+        "tags": [
+            "Matrix franchise",
+            "Film: The Matrix",
+            "1999",
+            "Science Fiction",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10884",
+        "question": "Alongside its overall visual effects nomination, what additional craft earned The Matrix Resurrections a 2022 Visual Effects Society nomination?",
+        "answers": [
+            "Digital environments",
+            "Practical effects",
+            "Digital character animation",
+            "Compositing"
+        ],
+        "correctAnswer": "Practical effects",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Matrix Resurrections",
+        "category": "Film",
+        "tags": [
+            "Matrix franchise",
+            "Film: The Matrix Resurrections",
+            "2021",
+            "Science Fiction",
+            "Action",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2022/01/20TH-ANNUAL-VES-AWARDS-Nominees-Release03.pdf"
+        ]
     }
 ];

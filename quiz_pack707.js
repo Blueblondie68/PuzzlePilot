@@ -2967,7 +2967,7 @@ module.exports = [
     },
     {
         "id": "film_0408",
-        "question": "Why is Thornberg supposed to keep his distance from Holly in Die Hard 2?",
+        "question": "Why is Thornburg supposed to keep his distance from Holly in Die Hard 2?",
         "answers": [
             "He has promised his editor to avoid her",
             "She has a restraining order against him",
@@ -6533,6 +6533,236 @@ module.exports = [
             "Action",
             "Production",
             "Source: https://www.crew-united.com/en/A-Good-Day-to-Die-Hard__158349.html"
+        ]
+    },
+    {
+        "id": "film_10858",
+        "question": "Who shared the Oscar nomination for editing the original Die Hard?",
+        "answers": [
+            "Stuart Baird and Dallas Puett",
+            "Frank J. Urioste and John F. Link",
+            "John Wright and Peter Honess",
+            "Mark Goldblatt and Richard Francis-Bruce"
+        ],
+        "correctAnswer": "Frank J. Urioste and John F. Link",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard",
+            "1988",
+            "Action",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1989/L"
+        ]
+    },
+    {
+        "id": "film_10934",
+        "question": "What does John throw through an office window to try to attract Al Powell’s attention before Powell enters Nakatomi Plaza?",
+        "answers": [
+            "A fire extinguisher",
+            "A chair",
+            "A desk telephone",
+            "A briefcase"
+        ],
+        "correctAnswer": "A chair",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard",
+            "1988",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/55749-DIE-HARD"
+        ]
+    },
+    {
+        "id": "film_10935",
+        "question": "How does Holly introduce herself to Al Powell when she and John leave Nakatomi Plaza at the end of Die Hard?",
+        "answers": [
+            "Holly McClane",
+            "Holly Gennero",
+            "Mrs Takagi",
+            "Miss Ellis"
+        ],
+        "correctAnswer": "Holly McClane",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard",
+            "1988",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/55749-DIE-HARD"
+        ]
+    },
+    {
+        "id": "film_10936",
+        "question": "What does McClane use to take Cochrane’s fingerprints in Die Hard 2?",
+        "answers": [
+            "A baggage sticker",
+            "An airline desk’s stamp pad",
+            "A photographer’s developing kit",
+            "A security guard’s notebook"
+        ],
+        "correctAnswer": "An airline desk’s stamp pad",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard 2",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard 2",
+            "1990",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/67916-DIE-HARD-2"
+        ]
+    },
+    {
+        "id": "film_10937",
+        "question": "Why does Esperanza tell Stuart he needs to land quickly in Die Hard 2?",
+        "answers": [
+            "The runway lights have gone out",
+            "His radio has stopped working",
+            "The aircraft has run out of fuel",
+            "Air pressure is dropping after a cockpit window is damaged"
+        ],
+        "correctAnswer": "Air pressure is dropping after a cockpit window is damaged",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard 2",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard 2",
+            "1990",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/67916-DIE-HARD-2"
+        ]
+    },
+    {
+        "id": "film_10938",
+        "question": "Which department store is hit by the opening explosion in Die Hard with a Vengeance?",
+        "answers": [
+            "Macy’s",
+            "Bloomingdale’s",
+            "Bonwit Teller",
+            "Saks Fifth Avenue"
+        ],
+        "correctAnswer": "Bonwit Teller",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard with a Vengeance",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard with a Vengeance",
+            "1995",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Die_Hard_with_a_Vengeance"
+        ]
+    },
+    {
+        "id": "film_10939",
+        "question": "In which Canadian province is the truck stop where Simon’s aspirin was bought in Die Hard with a Vengeance?",
+        "answers": [
+            "Ontario",
+            "Quebec",
+            "New Brunswick",
+            "Manitoba"
+        ],
+        "correctAnswer": "Quebec",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard with a Vengeance",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard with a Vengeance",
+            "1995",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Die_Hard_with_a_Vengeance"
+        ]
+    },
+    {
+        "id": "film_10940",
+        "question": "How does Mai Linh disguise her role when she redirects McClane and Farrell towards an ambush in Die Hard 4.0?",
+        "answers": [
+            "She poses as a dispatcher",
+            "She claims to be an FBI medic",
+            "She impersonates a television reporter",
+            "She pretends to be a toll operator"
+        ],
+        "correctAnswer": "She poses as a dispatcher",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard 4.0",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard 4.0",
+            "2007",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Live_Free_or_Die_Hard"
+        ]
+    },
+    {
+        "id": "film_10941",
+        "question": "Where did Matt Farrell first meet the Warlock before the events of Die Hard 4.0?",
+        "answers": [
+            "At university",
+            "At an FBI training course",
+            "At a computer repair shop",
+            "At space camp"
+        ],
+        "correctAnswer": "At space camp",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Die Hard 4.0",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: Die Hard 4.0",
+            "2007",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Die_Hard_characters"
+        ]
+    },
+    {
+        "id": "film_10942",
+        "question": "What was Jack arrested for doing before he agreed to testify against Komarov in A Good Day to Die Hard?",
+        "answers": [
+            "Breaking into a police station",
+            "Taking part in an assassination attempt",
+            "Smuggling a prisoner out of Russia",
+            "Stealing Chagarin’s paperwork"
+        ],
+        "correctAnswer": "Taking part in an assassination attempt",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "A Good Day to Die Hard",
+        "category": "Film",
+        "tags": [
+            "Die Hard franchise",
+            "Film: A Good Day to Die Hard",
+            "2013",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Good_Day_to_Die_Hard"
         ]
     }
 ];

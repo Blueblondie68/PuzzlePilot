@@ -4210,5 +4210,51 @@ module.exports = [
             "Production",
             "Source: https://www.imdb.com/title/tt0071562/locations/"
         ]
+    },
+    {
+        "id": "film_10914",
+        "question": "What did Nino Rota win at the 1973 Grammys for The Godfather?",
+        "answers": [
+            "Best Instrumental Composition",
+            "Best Pop Instrumental Performance",
+            "Best Original Score Written for a Motion Picture or a Television Special",
+            "Best Instrumental Arrangement"
+        ],
+        "correctAnswer": "Best Original Score Written for a Motion Picture or a Television Special",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Godfather",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather",
+            "1972",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/awards/categories/best-original-score-written-for-a-motion-picture-or-a-television-special/1973/"
+        ]
+    },
+    {
+        "id": "film_10915",
+        "question": "Which Godfather sequel entered the US National Film Registry in 1993?",
+        "answers": [
+            "The Godfather Part III",
+            "The Godfather Part II",
+            "The Godfather, Coda",
+            "The Godfather: A Novel for Television"
+        ],
+        "correctAnswer": "The Godfather Part II",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Godfather Part II",
+        "category": "Film",
+        "tags": [
+            "The Godfather franchise",
+            "Film: The Godfather Part II",
+            "1974",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
     }
 ];

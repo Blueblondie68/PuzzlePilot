@@ -4110,5 +4110,30 @@ module.exports = [
             "Production",
             "Source: https://www.fantasticbeasts.com/"
         ]
+    },
+    {
+        "id": "film_10872",
+        "question": "Which category nominated Fantastic Beasts: The Secrets of Dumbledore at the 2023 Visual Effects Society Awards?",
+        "answers": [
+            "Outstanding Character in a Photoreal Feature",
+            "Outstanding Environment in a Photoreal Feature",
+            "Outstanding Visual Effects in a Photoreal Feature",
+            "Outstanding Compositing and Lighting in a Feature"
+        ],
+        "correctAnswer": "Outstanding Visual Effects in a Photoreal Feature",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Fantastic Beasts: The Secrets of Dumbledore",
+        "category": "Film",
+        "tags": [
+            "Fantastic Beasts franchise",
+            "Wizarding World",
+            "Film: Fantastic Beasts: The Secrets of Dumbledore",
+            "2022",
+            "Fantasy",
+            "Adventure",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2023/01/21st-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
+        ]
     }
 ];

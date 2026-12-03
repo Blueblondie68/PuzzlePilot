@@ -7867,5 +7867,28 @@ module.exports = [
             "Awards",
             "Source: https://filmmusiccritics.org/awards-archive/ifmca-awards-2014/"
         ]
+    },
+    {
+        "id": "film_10918",
+        "question": "Which work on The Hobbit: The Battle of the Five Armies earned Jon Allitt, David Caeiro and Ronnie Menahem a 2015 Visual Effects Society nomination?",
+        "answers": [
+            "Model making",
+            "Compositing",
+            "Effects simulations",
+            "Virtual cinematography"
+        ],
+        "correctAnswer": "Effects simulations",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Hobbit: The Battle of the Five Armies",
+        "category": "Film",
+        "tags": [
+            "The Hobbit franchise",
+            "Film: The Hobbit: The Battle of the Five Armies",
+            "2014",
+            "Action",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2019/03/vesawardsnominees2015.pdf"
+        ]
     }
 ];

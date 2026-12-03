@@ -3934,5 +3934,28 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Resident_Evil:_Death_Island"
         ]
+    },
+    {
+        "id": "film_10929",
+        "question": "Which Berlin underground station was used as a filming location for Resident Evil (2002)?",
+        "answers": [
+            "Alexanderplatz",
+            "Bundestag",
+            "Potsdamer Platz",
+            "Wittenbergplatz"
+        ],
+        "correctAnswer": "Bundestag",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Resident Evil (2002)",
+        "category": "Film",
+        "tags": [
+            "Resident Evil franchise",
+            "Film: Resident Evil (2002)",
+            "2002",
+            "Survival horror",
+            "Production",
+            "Source: https://www.whereitwas.com/locations/bundestag-metro-station-bezirk-mitte"
+        ]
     }
 ];

@@ -2186,5 +2186,28 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt3062096/awards/"
         ]
+    },
+    {
+        "id": "film_10923",
+        "question": "Which Grammy category nominated Hans Zimmer’s music for The Da Vinci Code in 2007?",
+        "answers": [
+            "Best Instrumental Composition",
+            "Best Compilation Soundtrack Album",
+            "Best Score Soundtrack Album for Motion Picture, Television or Other Visual Media",
+            "Best Instrumental Arrangement"
+        ],
+        "correctAnswer": "Best Score Soundtrack Album for Motion Picture, Television or Other Visual Media",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Da Vinci Code",
+        "category": "Film",
+        "tags": [
+            "Robert Langdon franchise",
+            "Film: The Da Vinci Code",
+            "2006",
+            "Mystery thriller",
+            "Awards",
+            "Source: https://www.grammy.com/albums/the-da-vinci-code/"
+        ]
     }
 ];

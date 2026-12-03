@@ -8982,5 +8982,98 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Film/70559-MISSION-IMPOSSIBLE-ROGUENATION"
         ]
+    },
+    {
+        "id": "film_10857",
+        "question": "Which Golden Globe category nominated Mission: Impossible – The Final Reckoning in 2026?",
+        "answers": [
+            "Best Motion Picture – Drama",
+            "Best Director – Motion Picture",
+            "Cinematic and Box Office Achievement",
+            "Best Original Score – Motion Picture"
+        ],
+        "correctAnswer": "Cinematic and Box Office Achievement",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Spy Films",
+            "Awards",
+            "Source: https://goldenglobes.com/film/mission-impossible-the-final-reckoning/"
+        ]
+    },
+    {
+        "id": "film_10970",
+        "question": "To which US city is Nekhorvich flying when Ambrose impersonates Ethan Hunt in Mission: Impossible 2?",
+        "answers": [
+            "Atlanta",
+            "Boston",
+            "Chicago",
+            "Washington, DC"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible 2",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible 2",
+            "2000",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_2"
+        ]
+    },
+    {
+        "id": "film_10971",
+        "question": "Who gives Ethan the team’s next assignment when they reunite in Seattle at the end of Mission: Impossible – Ghost Protocol?",
+        "answers": [
+            "Jane Carter",
+            "Luther Stickell",
+            "William Brandt",
+            "Benji Dunn"
+        ],
+        "correctAnswer": "Luther Stickell",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – Ghost Protocol",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – Ghost Protocol",
+            "2011",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
+        ]
+    },
+    {
+        "id": "film_10972",
+        "question": "What installation on St Matthew Island detected the sinking of the Sevastopol in Mission: Impossible – The Final Reckoning?",
+        "answers": [
+            "A satellite relay",
+            "A coastguard radar station",
+            "A Cold War naval sonar array",
+            "A weather monitoring station"
+        ],
+        "correctAnswer": "A Cold War naval sonar array",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Mission: Impossible – The Final Reckoning",
+        "category": "Film",
+        "tags": [
+            "Mission: Impossible franchise",
+            "Film: Mission: Impossible – The Final Reckoning",
+            "2025",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Mission:_Impossible_–_The_Final_Reckoning"
+        ]
     }
 ];

@@ -4816,5 +4816,53 @@ module.exports = [
             "Cast",
             "Source: https://www.backtothefuture.com/movies/credits-1990"
         ]
+    },
+    {
+        "id": "film_10864",
+        "question": "Alongside its pop performance nomination, what major Grammy was The Power of Love from Back to the Future nominated for in 1986?",
+        "answers": [
+            "Song of the Year",
+            "Record of the Year",
+            "Best Music Video",
+            "Best Rock Song"
+        ],
+        "correctAnswer": "Record of the Year",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Awards",
+            "Source: https://www.grammy.com/songs/the-power-of-love-single/"
+        ]
+    },
+    {
+        "id": "film_10865",
+        "question": "Which US institution selected the original Back to the Future for the National Film Registry in 2007?",
+        "answers": [
+            "The Smithsonian Institution",
+            "The Library of Congress",
+            "The National Archives",
+            "The Academy of Motion Picture Arts and Sciences"
+        ],
+        "correctAnswer": "The Library of Congress",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Science Fiction",
+            "Time Travel",
+            "Film Preservation",
+            "Source: https://www.loc.gov/item/prn-07-254/librarian-of-congress-announces-2007-film-registry"
+        ]
     }
 ];

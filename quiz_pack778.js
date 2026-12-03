@@ -5358,5 +5358,53 @@ module.exports = [
             "Awards",
             "Source: https://www.oscars.org/oscars/ceremonies/2025"
         ]
+    },
+    {
+        "id": "film_10889",
+        "question": "Which Alien film was selected for the US National Film Registry in 2002?",
+        "answers": [
+            "Aliens",
+            "Alien 3",
+            "Alien Resurrection",
+            "Alien"
+        ],
+        "correctAnswer": "Alien",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Alien",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Alien",
+            "1979",
+            "Science Fiction",
+            "Horror",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10890",
+        "question": "Which spacecraft or facility from Alien: Romulus earned a model nomination at the 2025 Visual Effects Society Awards?",
+        "answers": [
+            "The Corbelan IV",
+            "Renaissance Space Station",
+            "Jackson’s Star colony",
+            "The Nostromo"
+        ],
+        "correctAnswer": "Renaissance Space Station",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Alien: Romulus",
+        "category": "Film",
+        "tags": [
+            "Alien franchise",
+            "Film: Alien: Romulus",
+            "2024",
+            "Science Fiction",
+            "Horror",
+            "Awards",
+            "Source: https://vesglobal.org/wp-content/uploads/2025/01/23rd-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
+        ]
     }
 ];

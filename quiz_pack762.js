@@ -7468,5 +7468,53 @@ module.exports = [
             "Production",
             "Source: https://catalog.afi.com/Catalog/moviedetails/64007"
         ]
+    },
+    {
+        "id": "film_10875",
+        "question": "Which film in the Rocky and Creed series entered the US National Film Registry in 2006?",
+        "answers": [
+            "Rocky II",
+            "Rocky",
+            "Rocky III",
+            "Rocky IV"
+        ],
+        "correctAnswer": "Rocky",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Rocky",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Film: Rocky",
+            "1976",
+            "Sports Drama",
+            "Boxing",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
+    },
+    {
+        "id": "film_10876",
+        "question": "Which lyricist shared the 1978 Grammy nomination for Best Instrumental Composition with Bill Conti and Carol Connors for the Rocky theme?",
+        "answers": [
+            "Diane Warren",
+            "Marilyn Bergman",
+            "Ayn Robbins",
+            "Cynthia Weil"
+        ],
+        "correctAnswer": "Ayn Robbins",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Rocky",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Film: Rocky",
+            "1976",
+            "Sports Drama",
+            "Boxing",
+            "Awards",
+            "Source: https://www.grammy.com/songs/gonna-fly-now-theme-from-rocky/"
+        ]
     }
 ];

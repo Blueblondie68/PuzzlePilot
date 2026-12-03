@@ -2646,5 +2646,28 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/RoboCop_(2014_film)"
         ]
+    },
+    {
+        "id": "film_10926",
+        "question": "How did the effects team make Dallas City Hall look taller as OCP’s headquarters in RoboCop (1987)?",
+        "answers": [
+            "They extended it with a matte painting",
+            "They filmed a full miniature instead",
+            "They built additional storeys on location",
+            "They combined it with footage of a taller office block"
+        ],
+        "correctAnswer": "They extended it with a matte painting",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "RoboCop (1987)",
+        "category": "Film",
+        "tags": [
+            "RoboCop franchise",
+            "Film: RoboCop (1987)",
+            "1987",
+            "Science fiction action",
+            "Production",
+            "Source: https://gov.texas.gov/film/trail/dallas-city-hall"
+        ]
     }
 ];

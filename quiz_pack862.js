@@ -3727,5 +3727,51 @@ module.exports = [
             "Awards",
             "Source: https://www.bmi.com/award-show/film-tv-2026"
         ]
+    },
+    {
+        "id": "film_10905",
+        "question": "Which Grammy performance category nominated Peter Cetera for Glory of Love from The Karate Kid Part II?",
+        "answers": [
+            "Best Male Rock Vocal Performance",
+            "Best Pop Vocal Performance by a Duo or Group",
+            "Best Male Pop Vocal Performance",
+            "Best Male R&B Vocal Performance"
+        ],
+        "correctAnswer": "Best Male Pop Vocal Performance",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Karate Kid Part II",
+        "category": "Film",
+        "tags": [
+            "The Karate Kid franchise",
+            "Film: The Karate Kid Part II",
+            "1986",
+            "Action",
+            "Awards",
+            "Source: https://www.grammy.com/songs/glory-of-love-theme-from-the-karate-kid-part-ii-single/"
+        ]
+    },
+    {
+        "id": "film_10906",
+        "question": "Which Karate Kid film entered the US National Film Registry in 2025?",
+        "answers": [
+            "The Karate Kid (2010)",
+            "The Karate Kid Part II",
+            "The Next Karate Kid",
+            "The Karate Kid (1984)"
+        ],
+        "correctAnswer": "The Karate Kid (1984)",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "The Karate Kid (1984)",
+        "category": "Film",
+        "tags": [
+            "The Karate Kid franchise",
+            "Film: The Karate Kid (1984)",
+            "1984",
+            "Action",
+            "Film Preservation",
+            "Source: https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/"
+        ]
     }
 ];
