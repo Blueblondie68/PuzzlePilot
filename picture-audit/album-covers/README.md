@@ -15,12 +15,12 @@ These are preliminary search results. A missing lead is an open research item. A
 
 | Artist | Status | Lead |
 | --- | --- | --- |
-| 2 Unlimited | No qualifying album sleeve in the initial result. Further research pending. | [Search lead](https://commons.wikimedia.org/wiki/File%3A2_Unlimited.jpg) |
-| 2Pac | Single, record label or logo lead. Album sleeve still to verify. | [Search lead](https://commons.wikimedia.org/wiki/File%3AUntouchable-2Pac_Cover.JPEG) |
-| 3 Doors Down | Catalogue lead. Reuse and masking unresolved. | [Search lead](https://musicbrainz.org/release/d0beb89f-c30a-4813-ad6c-f080f3bcb6e5/cover-art) |
-| 4 Non Blondes | Catalogue lead. Reuse and masking unresolved. | [Search lead](https://musicbrainz.org/release/d23154d8-d252-41a4-b9f0-6da84298e942/cover-art) |
-| 5 Seconds of Summer | Catalogue lead. Reuse and masking unresolved. | [Search lead](https://musicbrainz.org/release/b26e8c51-bbf9-454b-a99e-6ed61773d68c/cover-art) |
-| a-ha | Single, record label or logo lead. Album sleeve still to verify. | [Search lead](https://musicbrainz.org/release/1932b1b2-9066-4ee8-adf6-113a624531e6/cover-art) |
+| 2 Unlimited | Release review recorded. Reuse and masking unresolved. | [Release notes](2-unlimited.md) |
+| 2Pac | Release review recorded. Reuse and masking unresolved. | [Release notes](2pac.md) |
+| 3 Doors Down | Release review recorded. Reuse and masking unresolved. | [Release notes](3-doors-down.md) |
+| 4 Non Blondes | Release review recorded. Reuse and masking unresolved. | [Release notes](4-non-blondes.md) |
+| 5 Seconds of Summer | Release review recorded. Reuse and masking unresolved. | [Release notes](5-seconds-of-summer.md) |
+| a-ha | Release review recorded. Reuse and masking unresolved. | [Release notes](a-ha.md) |
 | A7S | No qualifying album sleeve in the initial result. Further research pending. | [Search lead](https://commons.wikimedia.org/wiki/File%3AAgricultores_chirg%C3%BCe%C3%B1os.jpg) |
 | Ace | Catalogue lead. Reuse and masking unresolved. | [Search lead](https://musicbrainz.org/release/2d32ad31-2de9-4ff8-a549-445a7bd3359f/cover-art) |
 | Alison Moyet | Catalogue lead. Reuse and masking unresolved. | [Search lead](https://musicbrainz.org/release/f9bbd83c-e7da-49e9-bee2-fe260e3da8fb/cover-art) |
