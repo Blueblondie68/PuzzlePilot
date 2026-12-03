@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "110 written questions staged; prior normalized wording and ID checks recorded, with one subsequent edition-specific correction requiring refreshed staging/master wording checks. Targeted factual verification, picture licence confirmed; binary download unavailable. Not deployed.",
+  "status": "122 written questions held. 12 new sourced additions and two edited stems require refreshed duplicate checks. Prior 110 comparisons recorded. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -28,7 +28,7 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20815",
+    "last": "music_20827",
     "status": "music_20706–music_20815 passed recorded archive, master delta and artist staging ID comparisons; recheck if branches or questions change."
   },
   "questions": [
@@ -864,7 +864,7 @@
       "id": "music_20742",
       "category": "Music",
       "topic": "50 Cent",
-      "question": "Which bonus track appears as track three on the 2003 four-track In Da Club CD single?",
+      "question": "Which recording is the second track on the two-track 2003 In Da Club release listed by Qobuz?",
       "answers": [
         "Heat",
         "Wanksta",
@@ -879,7 +879,7 @@
         "Artist: 50 Cent",
         "Hip-hop",
         "Catalogue",
-        "Source: https://musicbrainz.org/release/03c1c6d0-3080-4d25-a769-cc65ef30e091"
+        "Source: https://www.qobuz.com/gb-en/album/in-da-club-50-cent/0060249863114"
       ],
       "dailyEligible": true
     },
@@ -1002,7 +1002,7 @@
       "id": "music_20748",
       "category": "Music",
       "topic": "50 Cent",
-      "question": "Which former Pussycat Dolls singer appears with Young Buck on Fire?",
+      "question": "Which Pussycat Dolls singer appears with Young Buck on Fire?",
       "answers": [
         "Melody Thornton",
         "Carmit Bachar",
@@ -2561,6 +2561,282 @@
         "Source: https://www.youtube.com/watch?v=AjaR9tpIkLM"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20816",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which pair formed the original G-Unit trio with 50 Cent?",
+      "answers": [
+        "Lloyd Banks and Tony Yayo",
+        "Young Buck and The Game",
+        "Dr. Dre and Eminem",
+        "Kidd Kidd and Mavado"
+      ],
+      "correctAnswer": "Lloyd Banks and Tony Yayo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/artist/mn0000192537"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20817",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper joined G-Unit while original member Tony Yayo was in prison?",
+      "answers": [
+        "The Game",
+        "Young Buck",
+        "Kidd Kidd",
+        "Nas"
+      ],
+      "correctAnswer": "Young Buck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/artist/mn0000192537"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20818",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper appeared on the G-Unit remix of P.I.M.P. alongside the group?",
+      "answers": [
+        "Nelly",
+        "Ludacris",
+        "Snoop Dogg",
+        "T.I."
+      ],
+      "correctAnswer": "Snoop Dogg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/mn0000192537"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20819",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the lead single from G-Unit's debut album Beg for Mercy?",
+      "answers": [
+        "Smile",
+        "Poppin' Them Thangs",
+        "Wanna Get to Know You",
+        "Stunt 101"
+      ],
+      "correctAnswer": "Stunt 101",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Singles",
+        "Source: https://www.allmusic.com/artist/mn0000192537"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20820",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "On which G-Unit mixtape did Wanksta originally appear?",
+      "answers": [
+        "No Mercy, No Fear",
+        "God's Plan",
+        "Automatic Gunfire",
+        "50 Cent Is the Future"
+      ],
+      "correctAnswer": "No Mercy, No Fear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://www.allmusic.com/artist/cent-mn0000919805"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20821",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent single won Best Single at the 2003 MOBO Awards?",
+      "answers": [
+        "21 Questions",
+        "In Da Club",
+        "P.I.M.P.",
+        "Wanksta"
+      ],
+      "correctAnswer": "In Da Club",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://mobo.com/history/2003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20822",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent album won Best Album at the 2003 MOBO Awards?",
+      "answers": [
+        "Curtis",
+        "The Massacre",
+        "Get Rich or Die Tryin'",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://mobo.com/history/2003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20823",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Complete the 2006 UK hit title by 50 Cent: Hustler's ___.",
+      "answers": [
+        "Dream",
+        "Paradise",
+        "Life",
+        "Ambition"
+      ],
+      "correctAnswer": "Ambition",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Missing title",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20824",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Complete the title of the 2005 UK chart hit by Tony Yayo featuring 50 Cent: So ___.",
+      "answers": [
+        "Seductive",
+        "Smooth",
+        "Fly",
+        "Good"
+      ],
+      "correctAnswer": "Seductive",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Missing title",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20825",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Complete the title of the 2007 Eminem, 50 Cent and Lloyd Banks UK chart hit: You Don't ___.",
+      "answers": [
+        "Care",
+        "Know",
+        "Understand",
+        "Mind"
+      ],
+      "correctAnswer": "Know",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Missing title",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20826",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which song opens 50 Cent's 2012 release 5 (Murder by Numbers)?",
+      "answers": [
+        "United Nations",
+        "NY",
+        "My Crown",
+        "Business Mind"
+      ],
+      "correctAnswer": "My Crown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20827",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper features on Business Mind from 5 (Murder by Numbers)?",
+      "answers": [
+        "Kidd Kidd",
+        "ScHoolboy Q",
+        "Lloyd Banks",
+        "Hayes"
+      ],
+      "correctAnswer": "Hayes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Mixtapes",
+        "Source: https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -2669,6 +2945,23 @@
         "scope": "File-level branch comparisons only; no exhaustive question comparisons on changed film files. Neon changes confined to sync script."
       },
       "remaining": "Check revised stem against master and staging, broader factual coverage and cross-branch semantic matches. No picture bytes downloaded; do not activate an image question."
+    },
+    "lastCoveragePass": {
+      "added": 12,
+      "edited": [
+        "music_20742",
+        "music_20748"
+      ],
+      "sources": [
+        "https://www.allmusic.com/artist/mn0000192537",
+        "https://mobo.com/history/2003",
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://www.allmusic.com/artist/cent-mn0000919805",
+        "https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers",
+        "https://www.qobuz.com/gb-en/album/in-da-club-50-cent/0060249863114",
+        "https://www.grammy.com/artists/50-cent/2468/"
+      ],
+      "notes": "Official Charts checked In Da Club, 21 Questions, P.I.M.P., Candy Shop, Just a Lil Bit, Window Shopper, Ayo Technology, Outta Control and first two album chart peaks; Grammy category list matches staged nominations. G-Unit line-up, lead single, early mixtape, specific MOBO wins and title completion added. No exhaustive semantic or discography sign-off. Picture unavailable."
     }
   },
   "pictureCandidate": {
