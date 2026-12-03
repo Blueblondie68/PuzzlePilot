@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "60 retained written questions; five verified award-gap candidates recorded separately pending validation. Nothing connected.",
+  "status": "65 written questions retained; five additional awards incorporated after verification and master ZIP and staging checks. Final catalogue and new-picture checks outstanding. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1456,15 +1456,137 @@
         "Source: https://www.officialcharts.com/artist/57654/a7s/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20475",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which song co-written by A7S was nominated for Best Single at the 2018 1LIVE Krone awards?",
+      "answers": [
+        "Only Thing We Know",
+        "Breaking Me",
+        "Your Love (9PM)",
+        "Kernkraft 400 (A Better Day)"
+      ],
+      "correctAnswer": "Only Thing We Know",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://www.djmag.de/einzelnews/1live-krone-felix-jaehn-robin-schulz-und-alle-farben-nominiert",
+        "Source: https://www.youtube.com/watch?v=REZuAU3KUi4",
+        "Source: https://www.qobuz.com/gb-en/album/only-thing-we-know-alle-farben-younotus-kelvin-jones/xrcu0u76kt6oc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20476",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Topic and A7S track received a Best Single nomination at Germany's 2020 1LIVE Krone awards?",
+      "answers": [
+        "Out My Head",
+        "Breaking Me",
+        "Missing You",
+        "Kernkraft 400 (A Better Day)"
+      ],
+      "correctAnswer": "Breaking Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://presse.wdr.de/plounge/radio/1live/2020/11/20201105_krone_2020.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20477",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which ATB, Topic and A7S single was nominated for Best Single at the 2021 1LIVE Krone awards?",
+      "answers": [
+        "Breaking Me",
+        "Kernkraft 400 (A Better Day)",
+        "Your Love (9PM)",
+        "Nirvana"
+      ],
+      "correctAnswer": "Your Love (9PM)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://presse.wdr.de/plounge/radio/1live/2021/11/20201115_krone_2021.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20478",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Topic and A7S track was nominated for Best Dance Song at the 2022 1LIVE Krone awards?",
+      "answers": [
+        "Breaking Me",
+        "Why Do You Lie to Me",
+        "Out My Head",
+        "Kernkraft 400 (A Better Day)"
+      ],
+      "correctAnswer": "Kernkraft 400 (A Better Day)",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://presse.wdr.de/plounge/radio/1live/2022/11/20221115_krone_2022.html?bgalerie=11_0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20479",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which category was A7S nominated at the Swedish music publishers' 2021 Musikförläggarnas Pris?",
+      "answers": [
+        "International Success of the Year",
+        "Lyricist of the Year",
+        "Breakthrough of the Year",
+        "Composer of the Year"
+      ],
+      "correctAnswer": "International Success of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://musikforlaggarna.se/nyhet/de-ar-nominerade-till-musikforlaggarnas-pris-2021/"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20474",
-    "status": "Provisional pending bank-wide ID comparison."
+    "last": "music_20479",
+    "status": "Provisional; new five IDs checked against all 899 master ZIP packs and 41 other audit staging JSON files. Pending new-picture and final semantic checks."
   },
   "validation": {
-    "internal": "60 records pass internal format, exact ID and normalised stem checks.",
+    "internal": "65 records pass internal format, exact ID and normalised stem checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -1512,7 +1634,7 @@
     },
     "awardGapFollowUp": {
       "date": "2026-12-03",
-      "status": "Five additional nominations verified, draft question candidates pending full staging/picture and semantic comparisons; retained questions unchanged. Fresh master ZIP contained 899 quiz packs through 950; raw text scan found no 1LIVE Krone or Musikförläggarnas references or IDs music_20475–music_20478. No new IDs assigned.",
+      "status": "Five additional nominations verified and incorporated. 899 master ZIP packs and 41 other audit JSON files scanned for all five assigned IDs and award names; no matches. All 65 passed internal unique ID and normalised question wording checks and four distinct options including the correct answer.",
       "candidates": [
         {
           "question": "Which song co-written by A7S was nominated for Best Single at the 2018 1LIVE Krone awards?",
@@ -1524,8 +1646,8 @@
           ],
           "correctAnswer": "Only Thing We Know",
           "sources": [
-            "https://www.djmag.de/einzelnews/1live-krone-robin-schulz-felix-jaehn-und-alle-farben-gehen-leer-aus",
-            "https://news.stefanieheinzmann.com/2018/11/",
+            "https://www.djmag.de/einzelnews/1live-krone-felix-jaehn-robin-schulz-und-alle-farben-nominiert",
+            "https://www.youtube.com/watch?v=REZuAU3KUi4",
             "https://www.qobuz.com/gb-en/album/only-thing-we-know-alle-farben-younotus-kelvin-jones/xrcu0u76kt6oc"
           ]
         },
@@ -1582,7 +1704,7 @@
           ]
         }
       ],
-      "remaining": "Denniz Pop 2020 nomination not independently verified; hold. Final catalogue review and cross-bank checks of five draft candidates remain."
+      "remaining": "Denniz Pop nomination remains unverified; final catalogue review and picture-branch check for five additions remain."
     }
   },
   "lyrics": {
