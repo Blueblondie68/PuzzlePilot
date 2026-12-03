@@ -7516,5 +7516,29 @@ module.exports = [
             "Awards",
             "Source: https://www.grammy.com/songs/gonna-fly-now-theme-from-rocky/"
         ]
+    },
+    {
+        "id": "film_10983",
+        "question": "Whose appearance at the dinner prompts Viktor to walk out in Creed II?",
+        "answers": [
+            "His mother Ludmilla",
+            "Rocky Balboa",
+            "Adonis Creed",
+            "Bianca Taylor"
+        ],
+        "correctAnswer": "His mother Ludmilla",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Creed II",
+        "category": "Film",
+        "tags": [
+            "Rocky franchise",
+            "Creed franchise",
+            "Film: Creed II",
+            "2018",
+            "Action",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt6343314/quotes/?item=qt6597934"
+        ]
     }
 ];
