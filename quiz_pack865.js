@@ -6500,6 +6500,528 @@ const questions = [
       "file": "pp_cd46b49a46c8.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "music_20392",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Norwegian jazz singer duetted with Morten Harket on Where You Are in 1991?",
+    "answers": [
+      "Silje Nergaard",
+      "Anne Grete Preus",
+      "Elvira Nikolaisen",
+      "Sissel Kyrkjebø"
+    ],
+    "correctAnswer": "Silje Nergaard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20393",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "On which song by Pakistani band Junoon did Morten Harket share vocals with Ali Azmat?",
+    "answers": [
+      "Sayonee",
+      "Piya",
+      "Jazba-e-Junoon",
+      "Bulleya"
+    ],
+    "correctAnswer": "Piya",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20394",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Scorpions song did Morten Harket perform with the band for their 2013 MTV Unplugged recording in Athens?",
+    "answers": [
+      "Still Loving You",
+      "Rock You Like a Hurricane",
+      "Wind of Change",
+      "Send Me an Angel"
+    ],
+    "correctAnswer": "Wind of Change",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/2013/09/12/morten-joins-scorpions-at-mtv-unplugged-shows-in-athens/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20395",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Bob Dylan song did Morten Harket record in Norwegian under the title Evig Ung?",
+    "answers": [
+      "Blowin' in the Wind",
+      "Knockin' on Heaven's Door",
+      "Don't Think Twice, It's All Right",
+      "Forever Young"
+    ],
+    "correctAnswer": "Forever Young",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20396",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which musical featured Morten Harket singing A Jester in Our Town in 1998?",
+    "answers": [
+      "Sophie's World",
+      "Chess",
+      "Kristina från Duvemåla",
+      "The Secret Garden"
+    ],
+    "correctAnswer": "Sophie's World",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20397",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Apparatjik track was recorded for the BBC series Amazon with Bruce Parry?",
+    "answers": [
+      "Electric Eye",
+      "Ferreting",
+      "Datascroller",
+      "Combat Disco Music"
+    ],
+    "correctAnswer": "Ferreting",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://www.runoutgrooves.com/apparatjik/",
+      "Source: https://www.survivalinternational.org/about/amazonalbum"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20398",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Apparatjik digital single from 2010 appears on We Are Here?",
+    "answers": [
+      "Time Police",
+      "Combat Disco Music",
+      "Datascroller",
+      "Do It Myself"
+    ],
+    "correctAnswer": "Datascroller",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-hadiscography.com/magne/magstracks.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20399",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Apparatjik single from 2011 appears on Square Peg in a Round Hole?",
+    "answers": [
+      "Electric Eye",
+      "Ferreting",
+      "Datascroller",
+      "Combat Disco Music"
+    ],
+    "correctAnswer": "Combat Disco Music",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-hadiscography.com/magne/magstracks.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20400",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which single followed This Is Now America from Magne Furuholmen's 2019 Christmas album?",
+    "answers": [
+      "The Light We Lost",
+      "Troubled Times",
+      "Kryptonite",
+      "2cu Shine"
+    ],
+    "correctAnswer": "The Light We Lost",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20401",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Savoy song was released as a Norwegian promotional single in October 1997?",
+    "answers": [
+      "Underground",
+      "Foreign Film",
+      "Grind You Down",
+      "Man in the Park"
+    ],
+    "correctAnswer": "Foreign Film",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20402",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Savoy track from Lackluster Me was issued as a Norwegian radio promotional single in 1998?",
+    "answers": [
+      "Unsound",
+      "Flowers for Sylvia",
+      "I Still Cry",
+      "Hey Luchie"
+    ],
+    "correctAnswer": "I Still Cry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Source: https://a-hadiscography.com/savoy/isc.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20403",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which song did the Pet Shop Boys write for Morten Harket's 2012 album Out of My Hands?",
+    "answers": [
+      "Listening",
+      "Lightning",
+      "Burn Money Burn",
+      "I'm the One"
+    ],
+    "correctAnswer": "Listening",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Songwriters",
+      "Source: https://www.petshopboys.co.uk/pet-texts/2012-02-20/morten-harket"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20404",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "What was the UK Albums Chart peak of Morten Harket's Wild Seed?",
+    "answers": [
+      "29",
+      "89",
+      "49",
+      "69"
+    ],
+    "correctAnswer": "89",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "UK Charts",
+      "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20405",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "What was the UK Albums Chart peak of Morten Harket's Out of My Hands?",
+    "answers": [
+      "17",
+      "57",
+      "37",
+      "77"
+    ],
+    "correctAnswer": "37",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "UK Charts",
+      "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20406",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "What was the UK Albums Chart peak of Morten Harket's Brother?",
+    "answers": [
+      "16",
+      "36",
+      "76",
+      "56"
+    ],
+    "correctAnswer": "56",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "UK Charts",
+      "Source: https://www.officialcharts.com/artist/31907/morten-harket/",
+      "Source: https://www.officialcharts.com/albums/morten-harket-brother/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20407",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "For how many weeks did Morten Harket's A Kind of Christmas Card top the Norwegian singles chart in 1995?",
+    "answers": [
+      "Nine",
+      "Three",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": "Nine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Norwegian Charts",
+      "Source: https://norwegiancharts.com/number-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20408",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which song was the first promotional single from Morten Harket's Norwegian-language album Vogts Villa?",
+    "answers": [
+      "Herre I Drømmen",
+      "Tilbake Til Livet",
+      "Vuggevise",
+      "Fremmed Her"
+    ],
+    "correctAnswer": "Tilbake Til Livet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Singles",
+      "Source: https://a-hadiscography.com/mharket/ttl.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20409",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Norwegian-language Morten Harket song followed Tilbake Til Livet as a promotional single from Vogts Villa?",
+    "answers": [
+      "Himmelske Danser",
+      "Søndag Morgen",
+      "Herre I Drømmen",
+      "Gammal Og Vis"
+    ],
+    "correctAnswer": "Herre I Drømmen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Singles",
+      "Source: https://www.electricity-club.co.uk/lifelines-the-side-projects-of-a-ha-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20410",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which singer recorded the 2019 Christmas duet I Look to You This Time of Year with Morten Harket?",
+    "answers": [
+      "Silje Nergaard",
+      "Sissel Kyrkjebø",
+      "Anne Marie Almedal",
+      "Elvira Nikolaisen"
+    ],
+    "correctAnswer": "Elvira Nikolaisen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Christmas",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/",
+      "christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20411",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Savoy song was issued as a Norwegian promotional single in October 1999?",
+    "answers": [
+      "Grind You Down",
+      "Man in the Park",
+      "Underground",
+      "Foreign Film"
+    ],
+    "correctAnswer": "Grind You Down",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Singles",
+      "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20412",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Magne Furuholmen single released in December 2019 has a title referring to Santa Claus?",
+    "answers": [
+      "The Light We Lost",
+      "Father Christmas",
+      "Troubled Times",
+      "Nothing Here to Hold You"
+    ],
+    "correctAnswer": "Father Christmas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Christmas",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/",
+      "christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20413",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which Magne Furuholmen digital single was released in June 2020?",
+    "answers": [
+      "Yesterday",
+      "Kryptonite",
+      "Troubled Times",
+      "Father Christmas"
+    ],
+    "correctAnswer": "Troubled Times",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Singles",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_20414",
+    "category": "Music",
+    "topic": "a-ha",
+    "question": "Which 2020 Apparatjik digital single has a woman's first name as its title?",
+    "answers": [
+      "Anna",
+      "Maria",
+      "Louise",
+      "Julia"
+    ],
+    "correctAnswer": "Julia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "a-ha",
+      "Artist: a-ha",
+      "Solo Projects",
+      "Singles",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;

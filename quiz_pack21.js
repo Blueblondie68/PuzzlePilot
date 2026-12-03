@@ -384,14 +384,31 @@ const questions = [
     },
 
     {
-        id: 'music_0201',
-        category: 'Music',
-        question: 'Which artist recorded Take on Me?',
-        answers: ['Soft Cell', 'Yazoo', 'a-ha', 'The Human League'],
-        correctAnswer: 'a-ha',
-        difficulty: 'Medium',
-        tags: ['1980s', 'synth-pop', 'songs', 'norwegian', 'bands', 'a-ha'],
-        dailyEligible: true
+        "id": "music_0201",
+        "category": "Music",
+        "topic": "a-ha",
+        "question": "For how many weeks did a-ha's Take On Me top the US Billboard Hot 100 in 1985?",
+        "answers": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+        ],
+        "correctAnswer": "One",
+        "difficulty": "Medium",
+        "tags": [
+            "1980s",
+            "synth-pop",
+            "songs",
+            "norwegian",
+            "bands",
+            "a-ha",
+            "Artist: a-ha",
+            "US Charts",
+            "Source: https://chartiversary.com/songs/take-on-me--a-ha/",
+            "Source: https://www.chartvault.fm/song/1174/take-on-me-a-ha"
+        ],
+        "dailyEligible": true
     },
 
     {
