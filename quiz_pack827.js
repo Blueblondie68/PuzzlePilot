@@ -4486,6 +4486,32 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Carpenters"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00037",
+    "category": "Music",
+    "topic": "Carpenters",
+    "question": "Which sibling duo is pictured onstage at the Greek Theatre in Los Angeles in 1975?",
+    "answers": [
+      "The Osmonds",
+      "Carpenters",
+      "The Everly Brothers",
+      "The Captain & Tennille"
+    ],
+    "correctAnswer": "Carpenters",
+    "difficulty": "Medium",
+    "tags": [
+      "Carpenters",
+      "Music",
+      "Picture Identification",
+      "Artist: Carpenters",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:The_Carpenters_at_the_Greek_Theatre%2C_1975.jpg"
+    ],
+    "picture": {
+      "file": "pp_cfd965b6110d.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids = new Set();

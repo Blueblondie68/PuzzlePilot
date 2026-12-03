@@ -3186,6 +3186,32 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Brotherhood_of_Man_discography"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00022",
+    "category": "Music",
+    "topic": "Brotherhood of Man",
+    "question": "Which group is pictured holding flowers at the 1976 Eurovision Song Contest?",
+    "answers": [
+      "ABBA",
+      "Bucks Fizz",
+      "Brotherhood of Man",
+      "Teach-In"
+    ],
+    "correctAnswer": "Brotherhood of Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Brotherhood of Man",
+      "Music",
+      "Picture Identification",
+      "Artist: Brotherhood of Man",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Eurovisie_Songfestival_76_Den_Haag_Brotherhood_of_Man_(Engeland)_in_de_bloemen%2C_Bestanddeelnr_928-5013.jpg"
+    ],
+    "picture": {
+      "file": "pp_04b1fe029542.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids = new Set();
