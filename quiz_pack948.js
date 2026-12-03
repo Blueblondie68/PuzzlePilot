@@ -837,5 +837,907 @@ module.exports = [
             "Awards",
             "Source: https://www.20thcenturystudios.com/movies/avatar-fire-and-ash"
         ]
+    },
+    {
+        "id": "film_11910",
+        "question": "What was Jake Sully’s military service before going to Pandora in Avatar?",
+        "answers": [
+            "He was a naval pilot",
+            "He was an Army doctor",
+            "He was a Marine",
+            "He was an intelligence officer"
+        ],
+        "correctAnswer": "He was a Marine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11911",
+        "question": "What does Quaritch promise Jake in exchange for information about the Na’vi in Avatar?",
+        "answers": [
+            "A place on the RDA board",
+            "A permanent avatar body",
+            "A return journey with his brother",
+            "Treatment to restore the use of his legs"
+        ],
+        "correctAnswer": "Treatment to restore the use of his legs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11912",
+        "question": "What makes Neytiri reconsider killing Jake during their first encounter in Avatar?",
+        "answers": [
+            "Seeds from the sacred tree settle on him",
+            "He shows her the clan’s trident",
+            "Grace calls to her from the forest",
+            "An ikran lands beside him"
+        ],
+        "correctAnswer": "Seeds from the sacred tree settle on him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11913",
+        "question": "Who is Neytiri’s father and the clan leader killed during the destruction of Hometree in Avatar?",
+        "answers": [
+            "Tsu’tey",
+            "Eytukan",
+            "Tonowari",
+            "Norm"
+        ],
+        "correctAnswer": "Eytukan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11914",
+        "question": "Who becomes clan chief after Eytukan’s death in Avatar?",
+        "answers": [
+            "Mo’at",
+            "Jake",
+            "Tsu’tey",
+            "Neytiri"
+        ],
+        "correctAnswer": "Tsu’tey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11915",
+        "question": "What happens when the clan tries to transfer Grace into her avatar in Avatar?",
+        "answers": [
+            "Grace refuses to leave her human body",
+            "Her avatar wakes up but cannot speak",
+            "The Tree of Souls chooses Neytiri instead",
+            "Grace dies before the transfer can succeed"
+        ],
+        "correctAnswer": "Grace dies before the transfer can succeed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11916",
+        "question": "How does Neytiri interpret Pandora’s animals joining the battle in Avatar?",
+        "answers": [
+            "Eywa has answered Jake’s prayer",
+            "Quaritch has lost control of his own animals",
+            "Mo’at has recalled the other clans",
+            "Grace is directing the animals from her avatar"
+        ],
+        "correctAnswer": "Eywa has answered Jake’s prayer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11917",
+        "question": "Who kills the original human Quaritch in Avatar?",
+        "answers": [
+            "Jake",
+            "Neytiri",
+            "Trudy",
+            "Tsu’tey"
+        ],
+        "correctAnswer": "Neytiri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11918",
+        "question": "What does Neytiri do for Jake after Quaritch breaks open his link unit in Avatar?",
+        "answers": [
+            "Carries him to Hometree",
+            "Transfers him into Grace’s avatar",
+            "Fits a breathing mask to his human body",
+            "Closes the valve on his armoured suit"
+        ],
+        "correctAnswer": "Fits a breathing mask to his human body",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11919",
+        "question": "Who plays the scientist and avatar operator Norm Spellman in Avatar?",
+        "answers": [
+            "Giovanni Ribisi",
+            "Stephen Lang",
+            "Laz Alonso",
+            "Joel David Moore"
+        ],
+        "correctAnswer": "Joel David Moore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11920",
+        "question": "Who plays the pilot Trudy Chacón in Avatar?",
+        "answers": [
+            "Michelle Rodriguez",
+            "Zoe Saldaña",
+            "Sigourney Weaver",
+            "CCH Pounder"
+        ],
+        "correctAnswer": "Michelle Rodriguez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11921",
+        "question": "Who portrays Tsu’tey in Avatar?",
+        "answers": [
+            "Wes Studi",
+            "Laz Alonso",
+            "Joel David Moore",
+            "Dileep Rao"
+        ],
+        "correctAnswer": "Laz Alonso",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avatar_%282009_film%29"
+        ]
+    },
+    {
+        "id": "film_11922",
+        "question": "Which Oscar did Rick Carter, Robert Stromberg and Kim Sinclair win for their work in Avatar?",
+        "answers": [
+            "Costume Design",
+            "Film Editing",
+            "Art Direction",
+            "Makeup"
+        ],
+        "correctAnswer": "Art Direction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2010"
+        ]
+    },
+    {
+        "id": "film_11923",
+        "question": "Which category did Joe Letteri, Stephen Rosenbaum, Richard Baneham and Andrew R. Jones win in Avatar?",
+        "answers": [
+            "Sound Editing",
+            "Cinematography",
+            "Art Direction",
+            "Visual Effects"
+        ],
+        "correctAnswer": "Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar",
+            "2009",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2010"
+        ]
+    },
+    {
+        "id": "film_11924",
+        "question": "What makes recombinant Quaritch recognise Spider as his son in Avatar: The Way of Water?",
+        "answers": [
+            "He retains the dead colonel’s memories",
+            "Spider has a tag from the Tree of Souls",
+            "The two share the same avatar pattern",
+            "Jake tells him after the rescue"
+        ],
+        "correctAnswer": "He retains the dead colonel’s memories",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11925",
+        "question": "Why does Jake take his family away from the Omatikaya in Avatar: The Way of Water?",
+        "answers": [
+            "To give Lo’ak a chance to lead the forest clan",
+            "To keep Quaritch from finding the clan through them",
+            "To help the RDA locate Bridgehead",
+            "To return Grace’s avatar to the sea"
+        ],
+        "correctAnswer": "To keep Quaritch from finding the clan through them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11926",
+        "question": "Who strands Lo’ak beyond the reef after inviting him on a hunting trip in Avatar: The Way of Water?",
+        "answers": [
+            "Tsireya and her parents",
+            "Neteyam and Spider",
+            "Aonung and his friends",
+            "Ronal and Tonowari"
+        ],
+        "correctAnswer": "Aonung and his friends",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11927",
+        "question": "What medical emergency does Kiri suffer after connecting with the underwater Spirit Tree in Avatar: The Way of Water?",
+        "answers": [
+            "A broken leg",
+            "An allergic reaction",
+            "Temporary blindness",
+            "A seizure"
+        ],
+        "correctAnswer": "A seizure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11928",
+        "question": "What is the name of Ronal’s tulkun spirit sister killed by the hunters in Avatar: The Way of Water?",
+        "answers": [
+            "Ro’a",
+            "Payakan",
+            "Ta’nok",
+            "Tsireya"
+        ],
+        "correctAnswer": "Ro’a",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11929",
+        "question": "Why is the substance extracted from the tulkun so valuable to the hunters in Avatar: The Way of Water?",
+        "answers": [
+            "It lets humans breathe underwater",
+            "It stops human ageing",
+            "It feeds an avatar without a link",
+            "It makes tulkun easy to track"
+        ],
+        "correctAnswer": "It stops human ageing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11930",
+        "question": "Whom does Neytiri threaten to make Quaritch release Kiri in Avatar: The Way of Water?",
+        "answers": [
+            "Scoresby",
+            "Lo’ak",
+            "Spider",
+            "Garvin"
+        ],
+        "correctAnswer": "Spider",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avatar%3A_The_Way_of_Water"
+        ]
+    },
+    {
+        "id": "film_11931",
+        "question": "Who plays Spider in Avatar: The Way of Water?",
+        "answers": [
+            "Britain Dalton",
+            "Jamie Flatters",
+            "Filip Geljo",
+            "Jack Champion"
+        ],
+        "correctAnswer": "Jack Champion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Cast",
+            "Source: https://www.avatar.com/movies/avatar-the-way-of-water"
+        ]
+    },
+    {
+        "id": "film_11932",
+        "question": "Who plays the marine biologist Dr Ian Garvin in Avatar: The Way of Water?",
+        "answers": [
+            "Jemaine Clement",
+            "Joel David Moore",
+            "Brendan Cowell",
+            "Cliff Curtis"
+        ],
+        "correctAnswer": "Jemaine Clement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Cast",
+            "Source: https://www.avatar.com/movies/avatar-the-way-of-water"
+        ]
+    },
+    {
+        "id": "film_11933",
+        "question": "Who portrays the tulkun hunter Mick Scoresby in Avatar: The Way of Water?",
+        "answers": [
+            "Stephen Lang",
+            "Brendan Cowell",
+            "Jemaine Clement",
+            "Sam Worthington"
+        ],
+        "correctAnswer": "Brendan Cowell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Cast",
+            "Source: https://www.avatar.com/movies/avatar-the-way-of-water"
+        ]
+    },
+    {
+        "id": "film_11934",
+        "question": "Which pair of craft categories nominated the film alongside Best Picture and its Visual Effects win in Avatar: The Way of Water?",
+        "answers": [
+            "Costume Design and Makeup",
+            "Cinematography and Film Editing",
+            "Production Design and Sound",
+            "Original Score and Original Song"
+        ],
+        "correctAnswer": "Production Design and Sound",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: The Way of Water",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: The Way of Water",
+            "2022",
+            "Awards",
+            "Source: https://www.avatar.com/movies/avatar-the-way-of-water"
+        ]
+    },
+    {
+        "id": "film_11935",
+        "question": "What is the clan name of the Ash People in Avatar: Fire and Ash?",
+        "answers": [
+            "Tlalim",
+            "Metkayina",
+            "Omatikaya",
+            "Mangkwan"
+        ],
+        "correctAnswer": "Mangkwan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-3-release-date-cast-trailer-plot/"
+        ]
+    },
+    {
+        "id": "film_11936",
+        "question": "Why do the Sullys initially arrange to send Spider away with the Wind Traders in Avatar: Fire and Ash?",
+        "answers": [
+            "His breathing equipment has nearly failed",
+            "The Metkayina elders exile him",
+            "Quaritch has offered him a place among the traders",
+            "He is about to undergo a tulkun initiation"
+        ],
+        "correctAnswer": "His breathing equipment has nearly failed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-3-release-date-cast-trailer-plot/"
+        ]
+    },
+    {
+        "id": "film_11937",
+        "question": "Why does the RDA want Spider alive after the attack on the traders in Avatar: Fire and Ash?",
+        "answers": [
+            "It wants him to command a tulkun ship",
+            "It wants to reproduce his ability to breathe Pandora’s air",
+            "It believes he knows the coordinates of Earth",
+            "It needs him to pilot Quaritch’s avatar"
+        ],
+        "correctAnswer": "It wants to reproduce his ability to breathe Pandora’s air",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-3-release-date-cast-trailer-plot/"
+        ]
+    },
+    {
+        "id": "film_11938",
+        "question": "Why does Jake surrender to the forces surrounding the Metkayina village in Avatar: Fire and Ash?",
+        "answers": [
+            "To get a chance to join the Ash People",
+            "To replace Garvin as an RDA scientist",
+            "To spare the clan an attack",
+            "To persuade Scoresby to leave Pandora"
+        ],
+        "correctAnswer": "To spare the clan an attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-3-release-date-cast-trailer-plot/"
+        ]
+    },
+    {
+        "id": "film_11939",
+        "question": "Which scientist breaks open Jake’s prison during the escape from the RDA base in Avatar: Fire and Ash?",
+        "answers": [
+            "Norm Spellman",
+            "Max Patel",
+            "Parker Selfridge",
+            "Ian Garvin"
+        ],
+        "correctAnswer": "Ian Garvin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt1757678/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11940",
+        "question": "Who is the surviving relative of Payakan whom the whalers have blinded in Avatar: Fire and Ash?",
+        "answers": [
+            "Ta’nok",
+            "Ro’a",
+            "Tonowari",
+            "Scoresby"
+        ],
+        "correctAnswer": "Ta’nok",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt1757678/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_11941",
+        "question": "Which creature does Jake ride again to lead the clans before the final battle in Avatar: Fire and Ash?",
+        "answers": [
+            "Payakan",
+            "Toruk",
+            "A skimwing",
+            "An ilu"
+        ],
+        "correctAnswer": "Toruk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11942",
+        "question": "Who joins Kiri and Spider underwater to help reach Eywa during the battle in Avatar: Fire and Ash?",
+        "answers": [
+            "Neytiri",
+            "Tsireya",
+            "Tuk",
+            "Ronal"
+        ],
+        "correctAnswer": "Tuk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11943",
+        "question": "What is the name of the squid-like creatures that help turn the final battle in Avatar: Fire and Ash?",
+        "answers": [
+            "Tulkun",
+            "Ilu",
+            "Viperwolves",
+            "Tsyong"
+        ],
+        "correctAnswer": "Tsyong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11944",
+        "question": "Who helps Ronal deliver her child on the battlefield in Avatar: Fire and Ash?",
+        "answers": [
+            "Neytiri",
+            "Kiri",
+            "Tuk",
+            "Varang"
+        ],
+        "correctAnswer": "Neytiri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11945",
+        "question": "Which person falling from the rocks causes Jake and Quaritch to stop fighting and save him in Avatar: Fire and Ash?",
+        "answers": [
+            "Lo’ak",
+            "Spider",
+            "Garvin",
+            "Selfridge"
+        ],
+        "correctAnswer": "Spider",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11946",
+        "question": "What status does Payakan regain by the end in Avatar: Fire and Ash?",
+        "answers": [
+            "Leadership of the Mangkwan",
+            "His original role among the Wind Traders",
+            "Acceptance among the tulkun",
+            "Exile from the Metkayina"
+        ],
+        "correctAnswer": "Acceptance among the tulkun",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Storyline",
+            "Source: https://www.gamesradar.com/entertainment/sci-fi-movies/avatar-fire-and-ash-ending-explained-who-dies/"
+        ]
+    },
+    {
+        "id": "film_11947",
+        "question": "Which Wellington studio complex hosted live-action filming in Avatar: Fire and Ash?",
+        "answers": [
+            "Kumeu Film Studios",
+            "Auckland Film Studios",
+            "Pinewood Studios",
+            "Stone Street Studios"
+        ],
+        "correctAnswer": "Stone Street Studios",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Production",
+            "Source: https://www.nzfilm.co.nz/films/avatar-fire-and-ash-2"
+        ]
+    },
+    {
+        "id": "film_11948",
+        "question": "Who composed the film’s original score in Avatar: Fire and Ash?",
+        "answers": [
+            "Simon Franglen",
+            "James Horner",
+            "Hans Zimmer",
+            "Michael Giacchino"
+        ],
+        "correctAnswer": "Simon Franglen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Music",
+            "Source: https://www.nzfilm.co.nz/films/avatar-fire-and-ash-2"
+        ]
+    },
+    {
+        "id": "film_11949",
+        "question": "Which Oscar did Fire and Ash win in 2026 in Avatar: Fire and Ash?",
+        "answers": [
+            "Costume Design",
+            "Visual Effects",
+            "Production Design",
+            "Sound"
+        ],
+        "correctAnswer": "Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Awards",
+            "Source: https://www.20thcenturystudios.com/movies/avatar-fire-and-ash"
+        ]
+    },
+    {
+        "id": "film_11950",
+        "question": "Which Golden Globe category nominated the film itself alongside the nomination for Dream As One in Avatar: Fire and Ash?",
+        "answers": [
+            "Best Animated Motion Picture",
+            "Best Motion Picture Musical or Comedy",
+            "Cinematic and Box Office Achievement",
+            "Best Original Score"
+        ],
+        "correctAnswer": "Cinematic and Box Office Achievement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avatar: Fire and Ash",
+        "category": "Film",
+        "tags": [
+            "Avatar franchise",
+            "Film: Avatar: Fire and Ash",
+            "2025",
+            "Awards",
+            "Source: https://www.20thcenturystudios.com/movies/avatar-fire-and-ash"
+        ]
     }
 ];

@@ -130,7 +130,7 @@ Availability checked across repository branches before drafting. Continuing seri
 | 942 | Ant-Man | 31 | 38 | 69 | Expanded all three films, including both credits sequences in the first film and Quantumania, and the sequel’s Ava and Janet storyline. |
 | 944 | Aquaman | 29 | 39 | 68 | Expanded both live-action films and both animated releases, including the two live-action credits scenes. |
 | 946 | Atlantis: The Lost Empire | 23 | 30 | 53 | Expanded the original and all three Milo’s Return stories, with additional cast, music, production and sound award coverage. |
-| 948 | Avatar | 38 | — | — | Pending |
+| 948 | Avatar | 38 | 41 | 79 | Expanded all three released films, with additional Sully family, RDA and reef-clan storylines and the 2026 Visual Effects Oscar. |
 | 950 | The Avengers | 62 | — | — | Pending |
 
 The Addams Family expansion adds the 1977 reunion’s party plot, the 1991 film’s vault scheme and the consequences of the takeover, the camp and honeymoon arcs in Values, the wrong-family reunion and its subplots, and the stories from the animated films’ opening scenes through their resolutions. It also adds cast, production and music coverage and the 2021 Hollywood Music in Media Awards score win. No award result was added for either television film.
