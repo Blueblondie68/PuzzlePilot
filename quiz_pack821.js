@@ -9901,7 +9901,8 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: ABBA",
-      "Picture Round"
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:ABBA1974TopPop.jpg"
     ],
     "picture": {
       "file": "pp_375d291f82f0.jpg"
@@ -9926,7 +9927,8 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: ABBA",
-      "Picture Round"
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:ABBA_Schiphol_montage.png"
     ],
     "picture": {
       "file": "pp_9151b36ed428.jpg"
@@ -9951,7 +9953,8 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: ABBA",
-      "Picture Round"
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:ABBA_Schiphol_montage.png"
     ],
     "picture": {
       "file": "pp_76f69ebf515e.jpg"
@@ -9976,7 +9979,8 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: ABBA",
-      "Picture Round"
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:ABBA_Schiphol_montage.png"
     ],
     "picture": {
       "file": "pp_5e3632e83776.jpg"
@@ -10001,7 +10005,8 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: ABBA",
-      "Picture Round"
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:ABBA_Schiphol_montage.png"
     ],
     "picture": {
       "file": "pp_6fbec0004fc7.jpg"
