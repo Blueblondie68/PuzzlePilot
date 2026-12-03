@@ -1793,7 +1793,7 @@ const questions = [
     "id": "music_14808",
     "category": "Music",
     "topic": "Carpenters",
-    "question": "What was the title of Richard Carpenter's 1998 album celebrating his musical roles?",
+    "question": "What was the title of Richard Carpenter's solo album released in the United States on 27 January 1998?",
     "answers": [
       "Time",
       "Piano Songbook",
@@ -1811,7 +1811,8 @@ const questions = [
       "Duos",
       "1998",
       "Solo careers",
-      "Source: https://richardandkarencarpenter.com/recordings_rev.htm"
+      "Source: https://richardandkarencarpenter.com/recordings_rev.htm",
+      "Source: https://www.onamrecords.com/artists/richard-carpenter/discography/united-states/a-m-records/31454-0703/pianist-arranger-composer-conductor"
     ],
     "dailyEligible": true
   },
@@ -3339,11 +3340,11 @@ const questions = [
     "question": "Which Carpenters 2016 compilation tied in with a television programme and reached UK No. 2?",
     "answers": [
       "From the Top",
-      "The Nation's Favourite Songs",
+      "The Nation's Favourite Carpenters Songs",
       "Gold",
       "40/40"
     ],
-    "correctAnswer": "The Nation's Favourite Songs",
+    "correctAnswer": "The Nation's Favourite Carpenters Songs",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -3354,7 +3355,8 @@ const questions = [
       "Duos",
       "2016",
       "Compilations",
-      "Source: https://en.wikipedia.org/wiki/The_Carpenters_discography"
+      "Source: https://www.officialcharts.com/artist/14139/carpenters/",
+      "Source: https://www.qobuz.com/gb-en/album/the-nations-favourite-songs-carpenters/0060075372271"
     ],
     "dailyEligible": true
   },
