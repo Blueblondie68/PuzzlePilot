@@ -64,3 +64,19 @@ These are preliminary search results. A missing lead is an open research item. A
 No new questions, retained quiz JPEGs or reserved IDs in this checkpoint. When the previously audited artists are covered, use music-audit/artist-directory.csv and music-audit/artist-additional.csv on music-audit-index for the alphabetical queue. Check written-audit status before starting each artist. For each candidate record the exact edition or portrait, author, source, licence, masking decision, asset path and reserved ID. Compare prompts, subjects, source URLs and image content against the existing bank and staging before assigning IDs. Stage only proven playable assets and keep deployment separate.
 
 [UK guidance on using images](https://www.gov.uk/government/publications/copyright-notice-digital-images-photographs-and-the-internet/copyright-notice-digital-images-photographs-and-the-internet)
+
+## Alphabetical artist-picture preparation
+
+Prepared from the artist index, including artists with written audits still pending. The IDs below are assigned to staged questions.
+
+| Artist | Question ID | Attribution |
+| --- | --- | --- |
+| 10 Years | musicpic_00044 | [Asset and credits](../10-years/attribution.md) |
+| Aaliyah | musicpic_00045 | [Asset and credits](../aaliyah/attribution.md) |
+| A Flock of Seagulls | musicpic_00046 | [Asset and credits](../a-flock-of-seagulls/attribution.md) |
+| ABC | musicpic_00047 | [Asset and credits](../abc/attribution.md) |
+
+- 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
+- 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
+- 070 Shake: confirm the photographer and the grant behind the concert image before use. [Source](https://commons.wikimedia.org/wiki/File:070shake.jpg).
+- ? and the Mysterians, 38 Special, A Day to Remember, A Taste of Honey, A7S, Aaron Neville and other index entries remain open for portrait review. Album licensing entries remain open where reuse or masking could not be established.
