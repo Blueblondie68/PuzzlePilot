@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "65 retained written questions; award additions passed held picture checks. Seven additional verified catalogue candidates recorded separately pending staging and semantic checks. Nothing connected.",
+  "status": "72 written questions retained; seven catalogue additions verified and cross-checked. Early alias catalogue review outstanding. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1578,15 +1578,185 @@
         "Source: https://musikforlaggarna.se/nyhet/de-ar-nominerade-till-musikforlaggarnas-pris-2021/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20480",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which DJ released the 2017 single We Are One featuring Alexander Tidebrink?",
+      "answers": [
+        "Hardwell",
+        "Tiësto",
+        "Alesso",
+        "Avicii"
+      ],
+      "correctAnswer": "Hardwell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://direct.revealedrecordings.com/releases/hardwell-feat-alexander-tidebrink-we-are-one"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20481",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2018 Topic single featured A7S under his real name, Alexander Tidebrink?",
+      "answers": [
+        "The Less I Know",
+        "Out My Head",
+        "Breaking Me",
+        "Missing You"
+      ],
+      "correctAnswer": "The Less I Know",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/the-less-i-know-feat-alexander-tidebrink-single/1438662063"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20482",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which artist collaborated with A7S on the 2024 single Smile Boy?",
+      "answers": [
+        "Niklas Dee",
+        "Paul Oakenfold",
+        "Alok",
+        "Shimza"
+      ],
+      "correctAnswer": "Niklas Dee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.qobuz.com/ie-en/album/smile-boy-niklas-dee-and-a7s/ze55kgqhpmqp3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20483",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which producer released Work of Art featuring Alexander Tidebrink in 2018?",
+      "answers": [
+        "Wankelmut",
+        "Topic",
+        "ATB",
+        "Hardwell"
+      ],
+      "correctAnswer": "Wankelmut",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://www.youtube.com/watch?v=D5XSSz1oD5o",
+        "Source: https://www.austriancharts.at/showinterpret.asp?interpret=Wankelmut"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20484",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which electronic music act released Letting Go featuring Alexander Tidebrink?",
+      "answers": [
+        "YouNotUs",
+        "Clean Bandit",
+        "Cheat Codes",
+        "Vigiland"
+      ],
+      "correctAnswer": "YouNotUs",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://music.apple.com/us/album/letting-go-feat-alexander-tidebrink-single/1348411407"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20485",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which two producers released Destiny featuring Alexander Tidebrink in 2020?",
+      "answers": [
+        "Nicky Romero and Deniz Koyu",
+        "ATB and Topic",
+        "Alok and HUGEL",
+        "Hardwell and KSHMR"
+      ],
+      "correctAnswer": "Nicky Romero and Deniz Koyu",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://protocol-recordings.com/release/nicky-romero-deniz-koyu-ft-alexander-tidebrink-destiny/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20486",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Who remixed Vigiland and Alexander Tidebrink's Be Your Friend for a 2018 release?",
+      "answers": [
+        "Santti Remix",
+        "Tiësto Remix",
+        "HUGEL Remix",
+        "Hypaton Remix"
+      ],
+      "correctAnswer": "Santti Remix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://www.universalmusic.it/popular-music/album/be-your-friend_32665064164/",
+        "Source: https://www.youtube.com/watch?v=nHYh_IjXDFQ"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20479",
-    "status": "Provisional; new five IDs checked against all 899 master ZIP packs and 41 other audit staging JSON files. Pending new-picture and final semantic checks."
+    "last": "music_20486",
+    "status": "Explicit ID checks passed for latest seven across fresh master ZIP, 41 other staging JSON files and earlier recorded scan of 31 held picture files. Generated ID expansion and final integration remain."
   },
   "validation": {
-    "internal": "65 records pass internal format, exact ID and normalised stem checks.",
+    "internal": "72 records pass internal format, unique ID, normalised stem and answer-option checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -1710,13 +1880,13 @@
       "date": "2026-12-03",
       "master": "Locally scanned 899 quiz_pack JS files in uploaded PuzzlePilot-master (1).zip. No explicit IDs music_20415–music_20489. A7S occurrences restricted to Pack 140 (four track/artist pairs and one tag). Literal ID scan only, not generated IDs or full semantic certification.",
       "pictures": "All 31 picture-question JS files on queen-picture-audit checked for music_20475–music_20489, award names and A7S/Alexander Tidebrink. No matches.",
-      "status": "65 retained. Seven additional catalogue draft candidates verified against label-supplied Apple Music listings; not yet assigned IDs or incorporated pending cross-bank semantic and staging checks. Additional early catalogue review remains.",
+      "status": "Seven candidates incorporated after source confirmation, including original labels Revealed, Protocol and Universal, label-supplied Apple Music listings, and Qobuz. All 899 master pack source files and 41 other staging JSON files searched for new IDs, artist aliases A7S/Alexander Tidebrink and candidate song titles. No relevant conflicts; unrelated Destiny matches reviewed. Earlier picture scan covers new IDs and artist names. All 72 records pass internal checks.",
       "candidates": [
         {
           "question": "Which DJ released the 2017 single We Are One featuring Alexander Tidebrink?",
           "answers": [
             "Hardwell",
-            "Tiesto",
+            "Tiësto",
             "Alesso",
             "Avicii"
           ],
@@ -1791,7 +1961,7 @@
           ]
         },
         {
-          "question": "Which remix of Be Your Friend appears on Alexander Tidebrink's 2018 Apple Music catalogue?",
+          "question": "Who remixed Vigiland and Alexander Tidebrink's Be Your Friend for a 2018 release?",
           "answers": [
             "Santti Remix",
             "Tiësto Remix",
@@ -1804,7 +1974,8 @@
           ]
         }
       ],
-      "awardException": "Denniz Pop 2020 rookie songwriter/producer nomination appears in derivative sources but no primary or independent contemporary confirmation established; not included."
+      "awardException": "Denniz Pop 2020 rookie songwriter/producer nomination appears in derivative sources but no primary or independent contemporary confirmation established; not included.",
+      "remaining": "Early Charlie Who? catalogue and other release/credit omissions remain for review; Denniz Pop nomination excluded unless reliably verified."
     }
   },
   "lyrics": {
