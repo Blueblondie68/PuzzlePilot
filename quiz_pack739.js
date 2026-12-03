@@ -4135,5 +4135,29 @@ module.exports = [
             "Awards",
             "Source: https://vesglobal.org/wp-content/uploads/2023/01/21st-ANNUAL-VES-AWARDS-Nominees-Release-2.pdf"
         ]
+    },
+    {
+        "id": "film_10982",
+        "question": "Who discovers Newt and Tina looking for records at the French Ministry of Magic in Fantastic Beasts: The Crimes of Grindelwald?",
+        "answers": [
+            "Credence and Nagini",
+            "Jacob and Queenie",
+            "Leta and Theseus",
+            "Grindelwald and Rosier"
+        ],
+        "correctAnswer": "Leta and Theseus",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Fantastic Beasts: The Crimes of Grindelwald",
+        "category": "Film",
+        "tags": [
+            "Fantastic Beasts franchise",
+            "Wizarding World",
+            "Film: Fantastic Beasts: The Crimes of Grindelwald",
+            "2018",
+            "Action",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Beasts:_The_Crimes_of_Grindelwald"
+        ]
     }
 ];
