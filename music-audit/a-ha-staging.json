@@ -1,7 +1,7 @@
 {
   "artist": "a-ha",
   "proposedPack": 865,
-  "status": "STAGING — 317 written plus one picture; last 23 written questions fact-checked against cited discography/chart sources, external wording and ID checks pending. Nothing connected.",
+  "status": "STAGING — 317 written plus one picture. All 23 additional written records externally checked for normalised wording and explicit IDs. Existing 294 written and picture connected on master; final 23 and legacy duplicate correction not connected. Comprehensive factual and semantic certification not established.",
   "originalPacks": [
     7,
     9,
@@ -7083,7 +7083,7 @@
   "proposedIds": {
     "first": "music_20098",
     "last": "music_20414",
-    "status": "Recorded external checks through music_20391; music_20392–music_20414 pending external checks."
+    "status": "External exact ID and normalised wording checks complete through music_20414."
   },
   "validation": {
     "internalFormatAndIds": "252 records passed internal unique IDs/stems and four distinct answers including correct answer.",
@@ -7443,6 +7443,21 @@
       ],
       "scope": "Solo UK chart peaks, Norwegian number-one duration, Pet Shop Boys songwriting, Morten Norwegian singles and Christmas duet, Magne and Savoy releases.",
       "checks": "Reviewed cited sources for previous 11 and this batch. Internal exact normalized stems, IDs and distinct four-option format checked for all written questions. No exhaustive semantic or external checks on additions yet. No claim of comprehensive completion."
+    },
+    "latest23ExternalChecks": {
+      "date": "2026-12-03",
+      "range": [
+        "music_20392",
+        "music_20414"
+      ],
+      "count": 23,
+      "archive": "Loaded 804 executable quiz pack arrays, 81,965 records, no load errors or exact ID/normalised stem matches. Six related keyword results reviewed; none tested the proposed facts.",
+      "master": "All 95 newer packs numbered 805–950 present on master 56b55036d70ed1bb9bfbce34a9ae884030b9089d scanned for normalised full-source stem containment and explicit IDs; no conflicts.",
+      "staging": "38 other *-staging.json files and two separately named audit records on music-audit-index scanned; no conflicts.",
+      "pictures": "31 picture-question JavaScript files on queen-picture-audit scanned; no conflicts.",
+      "internal": "318 total records pass unique ID and normalised stem and four distinct answer checks.",
+      "factual": "Reconfirmed solo album UK peaks and Listening songwriting against Official Charts and Pet Shop Boys official website. Reconfirmed selected Morten collaborations and Magne/Apparatjik/Savoy singles against a-ha live specialist discographies. Earlier source checks retained. No comprehensive factual/semantic certification claimed.",
+      "remaining": "Final coverage review and legacy duplicate replacement at integration; album cover permissions and eligible missing lyrics not established."
     }
   },
   "lyrics": {
