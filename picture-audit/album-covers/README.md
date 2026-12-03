@@ -150,6 +150,9 @@ Prepared from the artist index, including artists with written audits still pend
 | Billy Cobham | musicpic_00127 | [Asset and credits](../billy-cobham/attribution.md) |
 | Billy Gibbons | musicpic_00128 | [Asset and credits](../billy-gibbons/attribution.md) |
 | Billy Idol | musicpic_00129 | [Asset and credits](../billy-idol/attribution.md) |
+| Birdy | musicpic_00130 | [Asset and credits](../birdy/attribution.md) |
+| Black Eyed Peas | musicpic_00131 | [Asset and credits](../black-eyed-peas/attribution.md) |
+| Blondie | musicpic_00132 | [Asset and credits](../blondie/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
