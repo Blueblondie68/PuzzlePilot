@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "110 written questions staged; ID and normalised wording comparisons completed against archived bank, changed master packs and 43 other artist staging files. Wider factual and semantic review, other branch checks and picture integration pending. Not deployed.",
+  "status": "110 written questions staged; prior normalized wording and ID checks recorded, with one subsequent edition-specific correction requiring refreshed staging/master wording checks. Targeted factual verification, picture licence confirmed; binary download unavailable. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -864,7 +864,7 @@
       "id": "music_20742",
       "category": "Music",
       "topic": "50 Cent",
-      "question": "Which track appears after In Da Club on the 2003 CD single listed by AllMusic?",
+      "question": "Which bonus track appears as track three on the 2003 four-track In Da Club CD single?",
       "answers": [
         "Heat",
         "Wanksta",
@@ -879,7 +879,7 @@
         "Artist: 50 Cent",
         "Hip-hop",
         "Catalogue",
-        "Source: https://www.allmusic.com/album/in-da-club-mw0000524122"
+        "Source: https://musicbrainz.org/release/03c1c6d0-3080-4d25-a769-cc65ef30e091"
       ],
       "dailyEligible": true
     },
@@ -2647,6 +2647,28 @@
       },
       "internal": "110 distinct IDs, distinct normalized stems and four distinct options containing the correct answer.",
       "scope": "Exact normalized wording and ID comparison, not a comprehensive semantic duplicate or factual review. Other branch delta and picture checks remain."
+    },
+    "targetedFollowup": {
+      "sources": [
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://www.grammy.com/artists/50-cent/2468/",
+        "https://www.mobo.com/history/2003",
+        "https://musicbrainz.org/release/94617919-d91f-4c3e-ae77-662d537d5d91",
+        "https://musicbrainz.org/release/2c7dd8f6-d6f4-425e-968a-bf9efdd2c31a",
+        "https://musicbrainz.org/release/03c1c6d0-3080-4d25-a769-cc65ef30e091",
+        "https://commons.wikimedia.org/wiki/File:50_cent_in_concert.jpg"
+      ],
+      "checked": "Selected UK charts, Grammy nominations, three MOBO wins, Stretch and On Everything production, four-track single listing. Revised music_20742 to specify track three; revised normalized stem checked against 94,206 archive records, no match.",
+      "pictureBranch": {
+        "snapshot": "b62b27192ef0e39b2d2cf72920b728f971a59274",
+        "differentMusicJsonFiles": []
+      },
+      "otherBranches": {
+        "film": "dbda4c01229962a18abb809b5ed1b4b1bf08b9d1",
+        "neon": "410b24a9cc97444f675caf9999c3173f7a51768d",
+        "scope": "File-level branch comparisons only; no exhaustive question comparisons on changed film files. Neon changes confined to sync script."
+      },
+      "remaining": "Check revised stem against master and staging, broader factual coverage and cross-branch semantic matches. No picture bytes downloaded; do not activate an image question."
     }
   },
   "pictureCandidate": {
@@ -2654,6 +2676,6 @@
     "author": "Alex Const",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "status": "Source and Flickr licence review corroborated on Commons. Actual JPEG, ID and question not yet staged."
+    "status": "Commons source confirms Alex Const, CC BY 2.0; working container cannot resolve Commons hostname. JPEG and question not staged."
   }
 }
