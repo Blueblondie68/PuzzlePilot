@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "65 written questions retained; five additional awards incorporated after verification and master ZIP and staging checks. Final catalogue and new-picture checks outstanding. Nothing connected.",
+  "status": "65 retained written questions; award additions passed held picture checks. Seven additional verified catalogue candidates recorded separately pending staging and semantic checks. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1704,7 +1704,107 @@
           ]
         }
       ],
-      "remaining": "Denniz Pop nomination remains unverified; final catalogue review and picture-branch check for five additions remain."
+      "remaining": "Denniz Pop nomination remains unverified; five added awards passed picture-branch keyword and explicit ID checks. Further catalogue work remains."
+    },
+    "finalCataloguePass": {
+      "date": "2026-12-03",
+      "master": "Locally scanned 899 quiz_pack JS files in uploaded PuzzlePilot-master (1).zip. No explicit IDs music_20415–music_20489. A7S occurrences restricted to Pack 140 (four track/artist pairs and one tag). Literal ID scan only, not generated IDs or full semantic certification.",
+      "pictures": "All 31 picture-question JS files on queen-picture-audit checked for music_20475–music_20489, award names and A7S/Alexander Tidebrink. No matches.",
+      "status": "65 retained. Seven additional catalogue draft candidates verified against label-supplied Apple Music listings; not yet assigned IDs or incorporated pending cross-bank semantic and staging checks. Additional early catalogue review remains.",
+      "candidates": [
+        {
+          "question": "Which DJ released the 2017 single We Are One featuring Alexander Tidebrink?",
+          "answers": [
+            "Hardwell",
+            "Tiesto",
+            "Alesso",
+            "Avicii"
+          ],
+          "correctAnswer": "Hardwell",
+          "sources": [
+            "https://music.apple.com/us/album/we-are-one-feat-alexander-tidebrink-single/1261983227"
+          ]
+        },
+        {
+          "question": "Which 2018 Topic single featured A7S under his real name, Alexander Tidebrink?",
+          "answers": [
+            "The Less I Know",
+            "Out My Head",
+            "Breaking Me",
+            "Missing You"
+          ],
+          "correctAnswer": "The Less I Know",
+          "sources": [
+            "https://music.apple.com/us/album/the-less-i-know-feat-alexander-tidebrink-single/1438662063"
+          ]
+        },
+        {
+          "question": "Which artist collaborated with A7S on the 2024 single Smile Boy?",
+          "answers": [
+            "Niklas Dee",
+            "Paul Oakenfold",
+            "Alok",
+            "Shimza"
+          ],
+          "correctAnswer": "Niklas Dee",
+          "sources": [
+            "https://music.apple.com/us/song/1862160707"
+          ]
+        },
+        {
+          "question": "Which producer released Work of Art featuring Alexander Tidebrink in 2018?",
+          "answers": [
+            "Wankelmut",
+            "Topic",
+            "ATB",
+            "Hardwell"
+          ],
+          "correctAnswer": "Wankelmut",
+          "sources": [
+            "https://music.apple.com/us/artist/alexander-tidebrink/1054048770"
+          ]
+        },
+        {
+          "question": "Which electronic music act released Letting Go featuring Alexander Tidebrink?",
+          "answers": [
+            "YouNotUs",
+            "Clean Bandit",
+            "Cheat Codes",
+            "Vigiland"
+          ],
+          "correctAnswer": "YouNotUs",
+          "sources": [
+            "https://music.apple.com/us/artist/alexander-tidebrink/1054048770"
+          ]
+        },
+        {
+          "question": "Which two producers released Destiny featuring Alexander Tidebrink in 2020?",
+          "answers": [
+            "Nicky Romero and Deniz Koyu",
+            "ATB and Topic",
+            "Alok and HUGEL",
+            "Hardwell and KSHMR"
+          ],
+          "correctAnswer": "Nicky Romero and Deniz Koyu",
+          "sources": [
+            "https://music.apple.com/us/artist/alexander-tidebrink/1054048770"
+          ]
+        },
+        {
+          "question": "Which remix of Be Your Friend appears on Alexander Tidebrink's 2018 Apple Music catalogue?",
+          "answers": [
+            "Santti Remix",
+            "Tiësto Remix",
+            "HUGEL Remix",
+            "Hypaton Remix"
+          ],
+          "correctAnswer": "Santti Remix",
+          "sources": [
+            "https://music.apple.com/us/artist/alexander-tidebrink/1054048770"
+          ]
+        }
+      ],
+      "awardException": "Denniz Pop 2020 rookie songwriter/producer nomination appears in derivative sources but no primary or independent contemporary confirmation established; not included."
     }
   },
   "lyrics": {
