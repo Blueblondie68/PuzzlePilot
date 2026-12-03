@@ -1,4 +1,4 @@
-// Pack 869 — 10cc; held pending Render approval and loader connection.
+// Pack 869 — 10cc (195 written questions and one licensed picture).
 const questions = [
   {
     "id": "music_20511",
@@ -4638,6 +4638,31 @@ const questions = [
       "Touring",
       "Source: https://www.10cc.world/10cc-join-the-beach-boys-to-celebrate-60-years-of-pet-sounds"
     ],
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00048",
+    "category": "Music",
+    "topic": "10cc",
+    "question": "Which band featured the musician pictured here as a founding member?",
+    "answers": [
+      "Supertramp",
+      "10cc",
+      "Pilot",
+      "Sailor"
+    ],
+    "correctAnswer": "10cc",
+    "difficulty": "Medium",
+    "tags": [
+      "10cc",
+      "Music",
+      "Picture Identification",
+      "Artist: 10cc",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_98fd1cfa0160.jpg"
+    },
     "dailyEligible": true
   }
 ];
