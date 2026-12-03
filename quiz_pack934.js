@@ -784,11 +784,11 @@ module.exports = [
         "correctAnswer": "As an elderly beggar",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -806,11 +806,11 @@ module.exports = [
         "correctAnswer": "Abu",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -828,11 +828,11 @@ module.exports = [
         "correctAnswer": "Get him out of the Cave of Wonders",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -850,11 +850,11 @@ module.exports = [
         "correctAnswer": "His second wish",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -872,11 +872,11 @@ module.exports = [
         "correctAnswer": "Iago",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -894,11 +894,11 @@ module.exports = [
         "correctAnswer": "Sultan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -916,11 +916,11 @@ module.exports = [
         "correctAnswer": "A genie",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -938,11 +938,11 @@ module.exports = [
         "correctAnswer": "She can choose whom she marries",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%281992_Disney_film%29"
@@ -960,11 +960,11 @@ module.exports = [
         "correctAnswer": "Scott Weinger",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Cast",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -982,11 +982,11 @@ module.exports = [
         "correctAnswer": "Brad Kane",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Cast",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -1004,11 +1004,11 @@ module.exports = [
         "correctAnswer": "Linda Larkin",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Cast",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -1026,11 +1026,11 @@ module.exports = [
         "correctAnswer": "Al Hirschfeld",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Production",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -1048,11 +1048,11 @@ module.exports = [
         "correctAnswer": "The Genie",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Production",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -1070,11 +1070,11 @@ module.exports = [
         "correctAnswer": "Tim Rice",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Music",
             "Source: https://d23.com/a-to-z/aladdin-film/"
@@ -1092,11 +1092,11 @@ module.exports = [
         "correctAnswer": "Sound Effects Editing",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Awards",
             "Source: https://www.oscars.org/oscars/ceremonies/1993"
@@ -1114,11 +1114,11 @@ module.exports = [
         "correctAnswer": "Sound",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Awards",
             "Source: https://www.oscars.org/oscars/ceremonies/1993"
@@ -1136,11 +1136,11 @@ module.exports = [
         "correctAnswer": "Best Musical Album for Children",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (1992)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (1992)",
             "1992",
             "Awards",
             "Source: https://www.grammy.com/awards/36th-annual-grammy-awards/"
@@ -1730,11 +1730,11 @@ module.exports = [
         "correctAnswer": "He wants Aladdin to retrieve the lamp",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%282019_film%29"
@@ -1752,11 +1752,11 @@ module.exports = [
         "correctAnswer": "A cobra staff",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%282019_film%29"
@@ -1774,11 +1774,11 @@ module.exports = [
         "correctAnswer": "Iago",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%282019_film%29"
@@ -1796,11 +1796,11 @@ module.exports = [
         "correctAnswer": "They fly away on the magic carpet",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%282019_film%29"
@@ -1818,11 +1818,11 @@ module.exports = [
         "correctAnswer": "The most powerful being in the universe",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Aladdin_%282019_film%29"
@@ -1840,11 +1840,11 @@ module.exports = [
         "correctAnswer": "Marwan Kenzari",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Cast",
             "Source: https://movies.disney.com/aladdin-2019"
@@ -1862,11 +1862,11 @@ module.exports = [
         "correctAnswer": "Billy Magnussen",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Cast",
             "Source: https://movies.disney.com/aladdin-2019"
@@ -1884,11 +1884,11 @@ module.exports = [
         "correctAnswer": "Nasim Pedrad",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Cast",
             "Source: https://movies.disney.com/aladdin-2019"
@@ -1906,11 +1906,11 @@ module.exports = [
         "correctAnswer": "John August",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Production",
             "Source: https://movies.disney.com/aladdin-2019"
@@ -1928,11 +1928,11 @@ module.exports = [
         "correctAnswer": "Jordan",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Production",
             "Source: https://thewaltdisneycompany.com/news/teaser-trailer-debuts-for-disneys-aladdin/"
@@ -1950,11 +1950,11 @@ module.exports = [
         "correctAnswer": "Gemma Jackson",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Production",
             "Source: https://thewaltdisneycompany.com/news/teaser-trailer-debuts-for-disneys-aladdin/"
@@ -1972,11 +1972,11 @@ module.exports = [
         "correctAnswer": "Hollywood Critics Association",
         "difficulty": "Medium",
         "dailyEligible": true,
-        "topic": "Aladdin",
+        "topic": "Aladdin (2019)",
         "category": "Film",
         "tags": [
             "Aladdin franchise",
-            "Film: Aladdin",
+            "Film: Aladdin (2019)",
             "2019",
             "Awards",
             "Source: https://www.alanmenken.com/awards"
