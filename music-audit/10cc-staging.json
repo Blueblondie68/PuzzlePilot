@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "136 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
+  "status": "156 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20646",
+    "last": "music_20666",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -3289,10 +3289,490 @@
         "Source: https://www.andrewgold.com/discography"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20647",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's The Wall Street Shuffle?",
+      "answers": [
+        "10",
+        "5",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20648",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's The Things We Do for Love?",
+      "answers": [
+        "2",
+        "6",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20649",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's Good Morning Judge?",
+      "answers": [
+        "1",
+        "6",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20650",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1982 10cc single peaked at number 50 on the UK Singles Chart?",
+      "answers": [
+        "24 Hours",
+        "Feel the Love",
+        "Don't Turn Me Away",
+        "Run Away"
+      ],
+      "correctAnswer": "Run Away",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20651",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of 10cc's self-titled 1973 debut?",
+      "answers": [
+        "36",
+        "9",
+        "14",
+        "24"
+      ],
+      "correctAnswer": "36",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20652",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc compilation topped the UK Progressive Albums Chart in August 2022?",
+      "answers": [
+        "The Essential",
+        "The Things We Do for Love – The Ultimate",
+        "Before, During, After",
+        "Greatest Hits and More"
+      ],
+      "correctAnswer": "The Things We Do for Love – The Ultimate",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20653",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the US Billboard Hot 100 peak of 10cc's I'm Not in Love in 1975?",
+      "answers": [
+        "1",
+        "5",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20654",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the US Billboard Hot 100 peak of 10cc's The Things We Do for Love in 1977?",
+      "answers": [
+        "1",
+        "2",
+        "6",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20655",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the US Billboard Hot 100 peak of 10cc's Dreadlock Holiday?",
+      "answers": [
+        "44",
+        "1",
+        "10",
+        "24"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20656",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc single reached number one on Canada's RPM singles chart in 1977?",
+      "answers": [
+        "Good Morning Judge",
+        "The Things We Do for Love",
+        "People in Love",
+        "Art for Art's Sake"
+      ],
+      "correctAnswer": "The Things We Do for Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/The_Things_We_Do_for_Love_(song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20657",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "How many Ivor Novello Awards did I'm Not in Love receive in 1976?",
+      "answers": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Three",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20658",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What honour was Graham Gouldman awarded in the King's Birthday Honours in 2025 for services to music?",
+      "answers": [
+        "OBE",
+        "CBE",
+        "Knighthood",
+        "MBE"
+      ],
+      "correctAnswer": "MBE",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Honours",
+        "Source: https://www.gov.uk/csv-preview/684af225f7c9feb9b0413813/Birthday_Honours_List_2025_PM_List_Transparency_Data.csv"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20659",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which drummer replaced Paul Burgess in 10cc in 2025?",
+      "answers": [
+        "Ben Stone",
+        "Keith Hayman",
+        "Iain Hornal",
+        "Stuart Tosh"
+      ],
+      "correctAnswer": "Ben Stone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Line-ups",
+        "Source: https://www.10cc.world/paul-burgess-steps-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20660",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which US city did Paul Burgess play his final 10cc show in 2025?",
+      "answers": [
+        "Boston, Massachusetts",
+        "Alexandria, Virginia",
+        "Chicago, Illinois",
+        "Austin, Texas"
+      ],
+      "correctAnswer": "Alexandria, Virginia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live",
+        "Source: https://www.10cc.world/paul-burgess-steps-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20661",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which band did Paul Burgess say he would continue to play with after leaving 10cc in 2025?",
+      "answers": [
+        "The Mockingbirds",
+        "The Mindbenders",
+        "The Guilty Men",
+        "The Art of Noise"
+      ],
+      "correctAnswer": "The Guilty Men",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Line-ups",
+        "Source: https://www.10cc.world/paul-burgess-steps-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20662",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the name of 10cc's UK tour announced in August 2025 for 2026?",
+      "answers": [
+        "The Ultimate Ultimate Tour",
+        "The Original Soundtrack Tour",
+        "The Stockport Shuffle Tour",
+        "And Another Bloody Greatest Hits Tour"
+      ],
+      "correctAnswer": "And Another Bloody Greatest Hits Tour",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Tours",
+        "Source: https://www.10cc.world/10cc-announce-2026-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20663",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which former 10cc member joined Graham Gouldman for a BBC Radio 2 Piano Room performance marking the 50th anniversary of The Original Soundtrack in 2025?",
+      "answers": [
+        "Kevin Godley",
+        "Lol Creme",
+        "Eric Stewart",
+        "Paul Burgess"
+      ],
+      "correctAnswer": "Kevin Godley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live",
+        "Source: https://www.10cc.world/10cc-announce-2026-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20664",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which artist was announced in February 2026 as the opening act for 10cc's March and July UK tour dates?",
+      "answers": [
+        "Andrew Gold",
+        "Andrew Park",
+        "Paul Carrack",
+        "Nik Kershaw"
+      ],
+      "correctAnswer": "Andrew Park",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Tours",
+        "Source: https://www.10cc.world/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20665",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which California city supplied the 1975 concert recording for 10cc's February 2026 release Flying Junk – Live 1975?",
+      "answers": [
+        "San Diego",
+        "San Jose",
+        "Santa Monica",
+        "Sacramento"
+      ],
+      "correctAnswer": "Santa Monica",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live albums",
+        "Source: https://propermusic.com/products/10cc-flyingjunklive1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20666",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which musician is credited with playing mandolin in 10cc's touring line-up as listed in December 2026?",
+      "answers": [
+        "Rick Fenn",
+        "Ben Stone",
+        "Keith Hayman",
+        "Iain Hornal"
+      ],
+      "correctAnswer": "Iain Hornal",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Instruments",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "136 questions pass unique IDs, normalized stems and four-option validation within staging.",
+    "internal": "156 questions pass unique IDs, normalized stems and four-option validation within staging.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
     "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
     "earlyReleases": {
@@ -3345,6 +3825,22 @@
         "https://www.allmusic.com/artist/p4378"
       ],
       "scope": "Side-project catalogue, UK charts, collaborations and verified award nominations. Existing archive song-to-artist questions and Wax membership question excluded after targeted searches. Further catalogue and full-bank checks remain."
+    },
+    "awardsChartsTours": {
+      "added": 20,
+      "sources": [
+        "https://www.officialcharts.com/artist/14703/10cc/",
+        "https://www.chartreign.com/artist/10cc?chart=billboard-hot-100",
+        "https://www.gov.uk/csv-preview/684af225f7c9feb9b0413813/Birthday_Honours_List_2025_PM_List_Transparency_Data.csv",
+        "https://www.10cc.world/paul-burgess-steps-back",
+        "https://www.10cc.world/10cc-announce-2026-tour",
+        "https://www.10cc.world/",
+        "https://propermusic.com/products/10cc-flyingjunklive1975",
+        "https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)",
+        "https://www.10cc.world/biography",
+        "https://en.wikipedia.org/wiki/The_Things_We_Do_for_Love_(song)"
+      ],
+      "scope": "UK and North American chart positions, 2025 honours and lineup changes, 2026 touring and live release; Ivor awards supported by secondary archive pending primary corroboration; full-bank comparison and factual review outstanding."
     }
   }
 }
