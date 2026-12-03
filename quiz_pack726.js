@@ -4864,5 +4864,51 @@ module.exports = [
             "Film Preservation",
             "Source: https://www.loc.gov/item/prn-07-254/librarian-of-congress-announces-2007-film-registry"
         ]
+    },
+    {
+        "id": "film_10977",
+        "question": "Why does Uncle Joey miss the family gathering in Back to the Future?",
+        "answers": [
+            "He has been denied parole",
+            "He has missed his train",
+            "He has moved out of Hill Valley",
+            "He has been called into work"
+        ],
+        "correctAnswer": "He has been denied parole",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Back to the Future",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future",
+            "1985",
+            "Action",
+            "Storyline",
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=back-to-the-future"
+        ]
+    },
+    {
+        "id": "film_10978",
+        "question": "What does Griff tell his grandfather Biff to do to his hovercar in Back to the Future Part II?",
+        "answers": [
+            "Replace the windscreen",
+            "Apply another coat of wax",
+            "Change the number plates",
+            "Install a new radio"
+        ],
+        "correctAnswer": "Apply another coat of wax",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Back to the Future Part II",
+        "category": "Film",
+        "tags": [
+            "Back to the Future franchise",
+            "Film: Back to the Future Part II",
+            "1989",
+            "Action",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/57897-BACK-TO-THE-FUTURE-PART-II"
+        ]
     }
 ];
