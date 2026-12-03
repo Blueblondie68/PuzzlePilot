@@ -100,6 +100,10 @@ Prepared from the artist index, including artists with written audits still pend
 | Amy Macdonald | musicpic_00077 | [Asset and credits](../amy-macdonald/attribution.md) |
 | Andrea Bocelli | musicpic_00078 | [Asset and credits](../andrea-bocelli/attribution.md) |
 | Andy Bell | musicpic_00079 | [Asset and credits](../andy-bell/attribution.md) |
+| Andy Fairweather Low | musicpic_00080 | [Asset and credits](../andy-fairweather-low/attribution.md) |
+| Andy Mackay | musicpic_00081 | [Asset and credits](../andy-mackay/attribution.md) |
+| Andy Rourke | musicpic_00082 | [Asset and credits](../andy-rourke/attribution.md) |
+| Andy Summers | musicpic_00083 | [Asset and credits](../andy-summers/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
