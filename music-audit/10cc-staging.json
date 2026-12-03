@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "171 written + 1 picture staged. Earlier archive, changed master and staging checks retained. Recovered JPEG renders successfully and 69 picture files checked at pinned snapshot. Targeted factual checks passed; comprehensive factual and cross-bank semantic certification still not established. Nothing connected.",
+  "status": "179 written (171 previously validated plus eight provisional additions) and one picture staged. Full bank semantic certification pending. Not deployed.",
   "originalPacks": [
     22,
     25,
@@ -16,8 +16,8 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20681",
-    "status": "Provisional; full-bank and other staging comparisons outstanding."
+    "last": "music_20689",
+    "status": "First 171 checked as recorded; eight new IDs provisional pending changed master and all staging checks."
   },
   "questions": [
     {
@@ -4129,6 +4129,182 @@
         "Source: https://progrography.com/10cc/10cc-discography/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20682",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the title of 10cc's 40th-anniversary box set released in 2012?",
+      "answers": [
+        "Tenology",
+        "Changing Faces",
+        "The Essential",
+        "Before, During, After"
+      ],
+      "correctAnswer": "Tenology",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Box Sets",
+        "Source: https://superdeluxeedition.com/news/10cc-tenology-40th-anniversary-career-spanning-five-disc-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20683",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who wrote the essay included in 10cc's 2012 Tenology box set?",
+      "answers": [
+        "Liam Newton",
+        "Paul Lester",
+        "David Hepworth",
+        "Mark Ellen"
+      ],
+      "correctAnswer": "Paul Lester",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Box Sets",
+        "Source: https://superdeluxeedition.com/news/10cc-tenology-40th-anniversary-career-spanning-five-disc-box-set/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20684",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2017 10cc box set includes separate discs devoted to the members' early careers, later projects and collaborations?",
+      "answers": [
+        "Tenology",
+        "Changing Faces",
+        "Before, During, After: The Story of 10cc",
+        "20 Years: 1972–1992"
+      ],
+      "correctAnswer": "Before, During, After: The Story of 10cc",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Box Sets",
+        "Source: https://theseconddisc.com/2017/06/27/art-for-arts-sake-eric-stewart-collection-10cc-godley-creme-box-sets-forthcoming/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20685",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1975 Justin Hayward single was recorded with members of 10cc?",
+      "answers": [
+        "Forever Autumn",
+        "I Dreamed Last Night",
+        "The Voice",
+        "Blue Guitar"
+      ],
+      "correctAnswer": "Blue Guitar",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Collaborations",
+        "Source: https://justinhayward.com/pages/bio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20686",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "At which venue was 10cc's 2022 Ultimate Greatest Hits Tour concert filmed for On Air?",
+      "answers": [
+        "New Theatre, Oxford",
+        "Royal Albert Hall, London",
+        "Symphony Hall, Birmingham",
+        "Bridgewater Hall, Manchester"
+      ],
+      "correctAnswer": "New Theatre, Oxford",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Concerts",
+        "Source: https://www.10cc.world/10cc-partner-with-on-air-to-stream-their-ultimate-greatest-hits-tour-2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20687",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc song provided the title of the band's 2015 BBC Four documentary?",
+      "answers": [
+        "Rubber Bullets",
+        "I'm Not in Love",
+        "Dreadlock Holiday",
+        "The Wall Street Shuffle"
+      ],
+      "correctAnswer": "I'm Not in Love",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Television",
+        "Source: https://www.charlie-thomas.com/film"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20688",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which band covered 10cc's I'm Not in Love for the soundtrack album of the 1993 film Indecent Proposal?",
+      "answers": [
+        "The Bangles",
+        "Fleetwood Mac",
+        "The Pretenders",
+        "Heart"
+      ],
+      "correctAnswer": "The Pretenders",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Film Soundtracks",
+        "Source: https://www.bullmoose.com/p/64456/indecent-proposal-soundtrack-pretenders-stansfield-gill-orbison-ferry-seal-easton"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20689",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the peak position of 10cc's 2021 compilation The Essential on the UK Official Albums Sales Chart?",
+      "answers": [
+        "2",
+        "25",
+        "53",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Charts",
+        "Source: https://www.officialcharts.com/albums/10-cc-the-essential/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -4330,6 +4506,20 @@
         "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
       ],
       "remaining": "Broader semantic review, independent verification of remaining source-tagged questions and possible coverage gaps including further film/TV links, Ivor category and compilation/live catalogue. No extra questions added pending cross-bank checks."
+    },
+    "catalogueFollowup": {
+      "added": 8,
+      "ids": "music_20682–music_20689",
+      "sources": [
+        "Box Sets",
+        "Collaborations",
+        "Concerts",
+        "Television",
+        "Film Soundtracks",
+        "Charts"
+      ],
+      "archive": "Original ZIP e06dba5 recovered from Library; loaded all 94,206 questions from 899 quiz packs with no load errors. Targeted title, artist, documentary, concert, soundtrack, chart and ID search found no matching tested fact for new items. Exact normalization against all archive stems and new master/staging checks still pending.",
+      "scope": "Box sets, collaboration, 2022 concert, documentary, cover soundtrack and sales chart. No new lyric quotation."
     }
   },
   "pictureCandidate": {
