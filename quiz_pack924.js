@@ -1151,5 +1151,74 @@ module.exports = [
             "Storyline",
             "Source: https://www.radiotimes.com/movies/28-years-later-bone-temple-ending-explained/"
         ]
+    },
+    {
+        "id": "film_11087",
+        "question": "Which Thames bridge does Jim cross in the deserted London sequence in 28 Days Later?",
+        "answers": [
+            "Tower Bridge",
+            "Waterloo Bridge",
+            "Westminster Bridge",
+            "Blackfriars Bridge"
+        ],
+        "correctAnswer": "Westminster Bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "28 Days Later",
+        "category": "Film",
+        "tags": [
+            "28 Days Later franchise",
+            "Film: 28 Days Later",
+            "2002",
+            "Horror",
+            "Locations",
+            "Source: https://www.timeout.com/london/news/london-on-screen-how-the-bridge-scene-in-28-days-later-was-filmed-070219"
+        ]
+    },
+    {
+        "id": "film_11088",
+        "question": "Which Essex island stood in for the Lindisfarne Causeway in some shots in 28 Years Later?",
+        "answers": [
+            "Mersea Island",
+            "Canvey Island",
+            "Foulness Island",
+            "Osea Island"
+        ],
+        "correctAnswer": "Osea Island",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "28 Years Later",
+        "category": "Film",
+        "tags": [
+            "28 Days Later franchise",
+            "Film: 28 Years Later",
+            "2025",
+            "Horror",
+            "Locations",
+            "Source: https://www.scotsman.com/arts-and-culture/film-and-tv/28-years-later-the-bone-temple-filming-locations-5477917"
+        ]
+    },
+    {
+        "id": "film_11089",
+        "question": "In which North Yorkshire village was the Bone Temple set built for 28 Years Later: The Bone Temple?",
+        "answers": [
+            "Redmire",
+            "Reeth",
+            "Malham",
+            "Hawes"
+        ],
+        "correctAnswer": "Redmire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "28 Years Later: The Bone Temple",
+        "category": "Film",
+        "tags": [
+            "28 Days Later franchise",
+            "Film: 28 Years Later: The Bone Temple",
+            "2026",
+            "Horror",
+            "Locations",
+            "Source: https://www.scotsman.com/arts-and-culture/film-and-tv/28-years-later-the-bone-temple-filming-locations-5477917"
+        ]
     }
 ];
