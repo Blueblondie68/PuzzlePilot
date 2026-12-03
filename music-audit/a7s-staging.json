@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "Initial source-backed staging; full-bank external checks, further coverage and award verification outstanding. Nothing connected.",
+  "status": "43 written questions staged; external comparisons and final factual/coverage review pending.",
   "originalPacks": [
     140
   ],
@@ -606,17 +606,458 @@
         "Source: https://www.beatstats.com/artist/a7s/757309?genre=112"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20440",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which category was Your Love (9PM) nominated at the 2022 BRIT Awards?",
+      "answers": [
+        "International Song of the Year",
+        "British Single",
+        "International Group",
+        "International Album"
+      ],
+      "correctAnswer": "International Song of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2022/2022-international-song-of-the-year-nominees-announced/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20441",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which category was Breaking Me nominated at the 2021 Billboard Music Awards?",
+      "answers": [
+        "Top Collaboration",
+        "Top Dance/Electronic Song",
+        "Top Radio Song",
+        "Top Hot 100 Song"
+      ],
+      "correctAnswer": "Top Dance/Electronic Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/2021/04/2021-bbmas-finalists-revealed/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20442",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Complete the title of A7S's 2022 single: On & ___.",
+      "answers": [
+        "Away",
+        "Over",
+        "On",
+        "Off"
+      ],
+      "correctAnswer": "On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Missing Title",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20443",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2022 A7S single has a title referring to getting an engine going?",
+      "answers": [
+        "Dumb",
+        "Demon",
+        "Flashback",
+        "Jumpstart"
+      ],
+      "correctAnswer": "Jumpstart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20444",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which one-word single did A7S release in 2023?",
+      "answers": [
+        "Dumb",
+        "Lighter",
+        "Fire",
+        "Nirvana"
+      ],
+      "correctAnswer": "Dumb",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20445",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which American electronic music trio featured A7S on their 2023 single Location?",
+      "answers": [
+        "Krewella",
+        "Cheat Codes",
+        "Major Lazer",
+        "Cash Cash"
+      ],
+      "correctAnswer": "Cheat Codes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20446",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Brazilian DJ collaborated with A7S on Monster in 2024?",
+      "answers": [
+        "Bruno Martini",
+        "KVSH",
+        "Alok",
+        "Vintage Culture"
+      ],
+      "correctAnswer": "Alok",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Collaborations",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20447",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2024 Topic and A7S collaboration has the title Out My ___?",
+      "answers": [
+        "Heart",
+        "Mind",
+        "Hands",
+        "Head"
+      ],
+      "correctAnswer": "Head",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Missing Title",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20448",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Complete the title of A7S's 2024 single: Lost in the ___.",
+      "answers": [
+        "Music",
+        "Night",
+        "Crowd",
+        "Dark"
+      ],
+      "correctAnswer": "Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Missing Title",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20449",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which A7S single released in 2024 has the title Eyes on ___?",
+      "answers": [
+        "Fire",
+        "Me",
+        "You",
+        "Us"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Missing Title",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20450",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which A7S single released in 2024 shares its title with a malevolent supernatural being?",
+      "answers": [
+        "Ghost",
+        "Shadow",
+        "Demon",
+        "Monster"
+      ],
+      "correctAnswer": "Demon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Singles",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20451",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which French DJ released a remix of Breaking Me in 2020?",
+      "answers": [
+        "David Guetta",
+        "Martin Solveig",
+        "Bob Sinclar",
+        "HUGEL"
+      ],
+      "correctAnswer": "HUGEL",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20452",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Dutch DJ remixed Breaking Me in 2020?",
+      "answers": [
+        "Mike Williams",
+        "Afrojack",
+        "Oliver Heldens",
+        "Don Diablo"
+      ],
+      "correctAnswer": "Mike Williams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20453",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Brazilian producer released a remix of Breaking Me in 2020?",
+      "answers": [
+        "KVSH",
+        "Bruno Martini",
+        "Alok",
+        "Vintage Culture"
+      ],
+      "correctAnswer": "Bruno Martini",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20454",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which German production duo remixed Why Do You Lie to Me in 2020?",
+      "answers": [
+        "Cosmic Gate",
+        "Blank & Jones",
+        "twocolors",
+        "Booka Shade"
+      ],
+      "correctAnswer": "twocolors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20455",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Dutch DJ's remix of Your Love (9PM) was released in 2021?",
+      "answers": [
+        "Armin van Buuren",
+        "Hardwell",
+        "Martin Garrix",
+        "Tiësto"
+      ],
+      "correctAnswer": "Tiësto",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20456",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Australian producer remixed Clean Bandit and A7S's Everything But You in 2022?",
+      "answers": [
+        "Luude",
+        "Flume",
+        "Dom Dolla",
+        "Fisher"
+      ],
+      "correctAnswer": "Luude",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20457",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which producer remixed Lighter by A7S, David Guetta and Wizkid in 2025?",
+      "answers": [
+        "HEADER",
+        "Hypaton",
+        "Topic",
+        "ATB"
+      ],
+      "correctAnswer": "Hypaton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Remixes",
+        "Source: https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20439",
+    "last": "music_20457",
     "status": "Provisional pending bank-wide ID comparison."
   },
   "validation": {
-    "internal": "25 unique IDs, normalised stems and four-option records validated; source references attached.",
+    "internal": "43 records pass internal format, exact ID and normalised stem checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
-    "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing."
+    "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
+    "catalogueAwards": {
+      "count": 18,
+      "sources": [
+        "https://www.brits.co.uk/news/2022/2022-international-song-of-the-year-nominees-announced/",
+        "https://www.billboardmusicawards.com/2021/04/2021-bbmas-finalists-revealed/",
+        "https://musicbrainz.org/artist/bcb31fac-a9ee-49ab-bbfe-36b4a4898128"
+      ],
+      "status": "Award categories verified directly with award organisers; release and remix credits corroborated by MusicBrainz catalogue. External checks pending."
+    }
   },
   "lyrics": {
     "status": "No eligible lyrics established."
