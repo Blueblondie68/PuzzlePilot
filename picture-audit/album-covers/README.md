@@ -96,6 +96,10 @@ Prepared from the artist index, including artists with written audits still pend
 | Alison Mosshart | musicpic_00073 | [Asset and credits](../alison-mosshart/attribution.md) |
 | Amy Lee | musicpic_00074 | [Asset and credits](../amy-lee/attribution.md) |
 | Amy Winehouse | musicpic_00075 | [Asset and credits](../amy-winehouse/attribution.md) |
+| Amy Grant | musicpic_00076 | [Asset and credits](../amy-grant/attribution.md) |
+| Amy Macdonald | musicpic_00077 | [Asset and credits](../amy-macdonald/attribution.md) |
+| Andrea Bocelli | musicpic_00078 | [Asset and credits](../andrea-bocelli/attribution.md) |
+| Andy Bell | musicpic_00079 | [Asset and credits](../andy-bell/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
