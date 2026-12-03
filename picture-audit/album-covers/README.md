@@ -159,6 +159,10 @@ Prepared from the artist index, including artists with written audits still pend
 | Bon Iver | musicpic_00136 | [Asset and credits](../bon-iver/attribution.md) |
 | Bonnie Tyler | musicpic_00137 | [Asset and credits](../bonnie-tyler/attribution.md) |
 | Booker T. Jones | musicpic_00138 | [Asset and credits](../booker-t-jones/attribution.md) |
+| Bowling for Soup | musicpic_00139 | [Asset and credits](../bowling-for-soup/attribution.md) |
+| Boy George | musicpic_00140 | [Asset and credits](../boy-george/attribution.md) |
+| Boyz II Men | musicpic_00141 | [Asset and credits](../boyz-ii-men/attribution.md) |
+| Brandon Boyd | musicpic_00142 | [Asset and credits](../brandon-boyd/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
