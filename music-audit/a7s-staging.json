@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "81 written questions retained; nine Charlie Who? project additions checked. Broader songwriting and production review and final integration remain. Nothing connected.",
+  "status": "95 written questions retained, including fourteen verified wider songwriting, production and award additions; final factual review and master integration outstanding. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1982,15 +1982,354 @@
         "Source: https://www.allmusic.com/artist/a7s-mn0003812514"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20496",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2016 Tungevaag & Raaban single lists Alexander Tidebrink as a co-writer?",
+      "answers": [
+        "Samsara",
+        "Bad Boy",
+        "Wolf",
+        "Play"
+      ],
+      "correctAnswer": "Wolf",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.qobuz.com/us-en/album/wolf-tungevaag-raaban/0886445777826"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20497",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which ItaloBrothers single from 2018 credits Alexander Tidebrink Stomberg as a co-writer?",
+      "answers": [
+        "Stamp on the Ground",
+        "Summer Air",
+        "This Is Nightlife",
+        "Looking Back Someday"
+      ],
+      "correctAnswer": "Looking Back Someday",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.qobuz.com/au-en/album/looking-back-someday-italobrothers/y7w4e54agvm4b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20498",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which song on MONSTA X's 2021 album The Dreaming was co-written by Alexander Tidebrink?",
+      "answers": [
+        "Blow Your Mind",
+        "One Day",
+        "You Problem",
+        "Secrets"
+      ],
+      "correctAnswer": "Blow Your Mind",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/the-dreaming-mw0003610229"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20499",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Alok single featuring John Martin credits A7S as a songwriter under his real name?",
+      "answers": [
+        "Hear Me Now",
+        "Wherever You Go",
+        "Deep Down",
+        "Ocean"
+      ],
+      "correctAnswer": "Wherever You Go",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://music.apple.com/sc/song/1589978045",
+        "Source: https://www.allmusic.com/album/wherever-you-go-mw0003639618"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20500",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "On which Álvaro Soler and Topic collaboration did Alexander Tidebrink contribute songwriting and vocal production?",
+      "answers": [
+        "Sofia",
+        "La Cintura",
+        "Solo Para Ti",
+        "Magia"
+      ],
+      "correctAnswer": "Solo Para Ti",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/solo-para-ti-topic-alvaro-soler/az8m5rveac9oa"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20501",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which role did Alexander Tidebrink perform on In Your Arms (For an Angel) alongside his songwriting contribution?",
+      "answers": [
+        "Music video director",
+        "Cover artist",
+        "Tour manager",
+        "Vocal producer"
+      ],
+      "correctAnswer": "Vocal producer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/fi-en/album/in-your-arms-for-an-angel-paul-van-dyk-topic-robin-schulz-nico-santos/d0a3ro8mlq7vc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20502",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Besides songwriting, what role is Alexander Tidebrink credited with on Topic and HRVY's All Or Nothing?",
+      "answers": [
+        "Producer",
+        "Video director",
+        "Photographer",
+        "Choreographer"
+      ],
+      "correctAnswer": "Producer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.universalmusic.it/popular-music/album/all-or-nothing_36035036943/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20503",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2023 Oliver Cronin and Topic single was co-written by Alexander Tidebrink?",
+      "answers": [
+        "Breaking Me",
+        "1, 2, 3",
+        "Out My Head",
+        "Missing You"
+      ],
+      "correctAnswer": "1, 2, 3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Songwriting",
+        "Source: https://www.qobuz.com/us-en/album/1-2-3-with-topic-oliver-cronin/c0djx8u70y7ac"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20504",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2025 Topic and Daecolm single credits Alexander Tidebrink as a producer and co-writer?",
+      "answers": [
+        "Sorry Papi",
+        "All Or Nothing",
+        "Control Of Me",
+        "Your Love (9PM)"
+      ],
+      "correctAnswer": "Control Of Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/control-of-me-topic-daecolm/mwjem19yrxq5b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20505",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2025 Topic, Fireboy DML and Nico Santos single was co-produced by Alexander Tidebrink?",
+      "answers": [
+        "Drive",
+        "Chain My Heart",
+        "Solo Para Ti",
+        "Body"
+      ],
+      "correctAnswer": "Body",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/body-topic-nico-santos-fireboy-dml/hsx1lb0qxzxla"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20506",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which Topic and Becky G single released in April 2026 credits A7S as a producer?",
+      "answers": [
+        "Sorry Papi",
+        "Marathon",
+        "Lucky Ones",
+        "Missing You"
+      ],
+      "correctAnswer": "Sorry Papi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/au-en/album/sorry-papi-topic-becky-g/zukhr6e8qsbpf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20507",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2026 Topic and Carteblanche single features A7S's production and background vocals?",
+      "answers": [
+        "Control Of Me",
+        "Lucky Ones",
+        "Body",
+        "Sorry Papi"
+      ],
+      "correctAnswer": "Lucky Ones",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Production",
+        "Source: https://www.qobuz.com/ca-en/album/lucky-ones-topic-carteblanche/w05mp500alq2t"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20508",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "In which category was Sorry Papi, co-produced by A7S, nominated at the 2026 Premios Juventud?",
+      "answers": [
+        "Best Cumbia Song",
+        "Afrobeat of the Year",
+        "Best Dance Track",
+        "Best Urban Trap Song"
+      ],
+      "correctAnswer": "Best Dance Track",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://www.univision.com/shows/premios-juventud/premios-juventud-2026-la-lista-completa-de-artistas-nominados-y-como-votar/",
+        "Source: https://music.apple.com/us/song/1893925803"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20509",
+      "category": "Music",
+      "topic": "A7S",
+      "question": "Which 2026 song co-produced by A7S was nominated for Best Song at the German 1LIVE Krone awards?",
+      "answers": [
+        "Lucky Ones",
+        "Missing You",
+        "Flashback",
+        "Sorry Papi"
+      ],
+      "correctAnswer": "Sorry Papi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "A7S",
+        "Artist: A7S",
+        "Swedish music",
+        "Dance",
+        "Awards",
+        "Source: https://presse.wdr.de/plounge/radio/1live/2026/11/20261103_1live_krone.html",
+        "Source: https://music.apple.com/us/song/1893925803"
+      ],
+      "dailyEligible": true
     }
   ],
   "proposedIds": {
     "first": "music_20415",
-    "last": "music_20495",
-    "status": "Explicit ID and artist-alias scans passed for nine additions against all 899 master ZIP packs, 41 other staging files and 31 picture question files. Generated-ID expansion and final integration remain."
+    "last": "music_20509",
+    "status": "Generated-ID scan of uploaded master through pack 950 clear for music_20415–20509. Targeted explicit ID/alias scans of 41 other staging JSONs and 31 picture JS files clear for new range. Current master head and final integration still to check."
   },
   "validation": {
-    "internal": "81 records pass internal format, unique ID, normalised stem and answer-option checks.",
+    "internal": "95 records pass internal exact unique-ID, normalized stem and four-option checks.",
     "original": "Pack 140 existing four song/artist questions retained; no duplicate artist identification for those four songs added.",
     "remaining": "Archive, newer master, staging and picture comparisons; primary awards, certifications, wider credits, remixes and picture licensing.",
     "catalogueAwards": {
@@ -2223,6 +2562,12 @@
         "https://songstats.com/artist/04vem57b/charlie-who"
       ],
       "remaining": "Further songwriting/production catalogue and direct label/credit verification, generated ID check, and final integration. No verified Denniz Pop nomination or licensed picture."
+    },
+    "widerCredits": {
+      "date": "2026-12-03",
+      "count": 14,
+      "status": "Added fourteen sourced songwriting, production and award questions. Label-supplied release credits and official award nominee archives preferred. Master ZIP executed pack-by-pack in isolated VM: 899 arrays, 94,206 questions, zero duplicate IDs or load errors; generated IDs music_20415–20509 absent. New range and aliases checked in all 41 other staging and 31 picture files; zero matches. Targeted master question/correct-answer title matches reviewed; Pack 140 artist-identification questions not repeated; two production-credit questions test distinct facts. Not a full semantic or factual re-verification of earlier questions.",
+      "remaining": "Final review of any remaining release/credit or award omissions and current master head before pack integration. The 2026 1LIVE Krone nomination is confirmed; no award result asserted."
     }
   },
   "lyrics": {
