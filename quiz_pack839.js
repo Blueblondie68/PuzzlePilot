@@ -3712,6 +3712,32 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/The_Bangles_discography"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00027",
+    "category": "Music",
+    "topic": "The Bangles",
+    "question": "Which band is pictured at the House of Blues in Anaheim in 2011?",
+    "answers": [
+      "The Go-Go’s",
+      "The Bangles",
+      "The Donnas",
+      "The Runaways"
+    ],
+    "correctAnswer": "The Bangles",
+    "difficulty": "Medium",
+    "tags": [
+      "The Bangles",
+      "Music",
+      "Picture Identification",
+      "Artist: The Bangles",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:The_Bangles_at_House_of_Blues_Anaheim%2C_12_November_2011_(6343560174).jpg"
+    ],
+    "picture": {
+      "file": "pp_5026d9cf268c.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 const ids=new Set(),texts=new Set();

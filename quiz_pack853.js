@@ -2745,6 +2745,32 @@ const questions = [
     ],
     "dailyEligible": true,
     "id": "music_18965"
+  },
+  {
+    "id": "musicpic_00035",
+    "category": "Music",
+    "topic": "alyona alyona",
+    "question": "Which rapper is pictured performing with Jerry Heil in the 2024 Eurovision final?",
+    "answers": [
+      "Jamala",
+      "alyona alyona",
+      "Ruslana",
+      "Kalush Orchestra"
+    ],
+    "correctAnswer": "alyona alyona",
+    "difficulty": "Medium",
+    "tags": [
+      "alyona alyona",
+      "Music",
+      "Picture Identification",
+      "Artist: alyona alyona",
+      "Picture Round",
+      "Source: https://commons.wikimedia.org/wiki/File:Alyona_alyona_and_Jerry_Heil%2C_final%2C%2C_Eurovision_2024_08.jpg"
+    ],
+    "picture": {
+      "file": "pp_85166caafbf2.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
