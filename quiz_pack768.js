@@ -5785,5 +5785,28 @@ module.exports = [
             "Awards",
             "Source: https://vesglobal.org/wp-content/uploads/2020/01/VESAwards-Nominees2020Release-FINAL.pdf"
         ]
+    },
+    {
+        "id": "film_10987",
+        "question": "Who shields Miles Dyson when Sarah confronts him at his home in Terminator 2: Judgment Day?",
+        "answers": [
+            "His wife",
+            "His son",
+            "John Connor",
+            "A Cyberdyne security guard"
+        ],
+        "correctAnswer": "His son",
+        "difficulty": "Hard",
+        "dailyEligible": true,
+        "topic": "Terminator 2: Judgment Day",
+        "category": "Film",
+        "tags": [
+            "Terminator franchise",
+            "Film: Terminator 2: Judgment Day",
+            "1991",
+            "Action",
+            "Storyline",
+            "Source: https://www.filmsite.org/term2D.html"
+        ]
     }
 ];
