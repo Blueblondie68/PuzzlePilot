@@ -114,6 +114,8 @@ Prepared from the artist index, including artists with written audits still pend
 | Aretha Franklin | musicpic_00091 | [Asset and credits](../aretha-franklin/attribution.md) |
 | Ariana Grande | musicpic_00092 | [Asset and credits](../ariana-grande/attribution.md) |
 | Armand Van Helden | musicpic_00093 | [Asset and credits](../armand-van-helden/attribution.md) |
+| Art Blakey | musicpic_00094 | [Asset and credits](../art-blakey/attribution.md) |
+| Arturo Sandoval | musicpic_00095 | [Asset and credits](../arturo-sandoval/attribution.md) |
 
 - 1927 and 911: inspected concert images display the answer on the drumhead and stage backdrop respectively. Seek alternate frames. [1927 source](https://commons.wikimedia.org/wiki/File:1927_(band)_(6891040833).jpg), [911 source](https://commons.wikimedia.org/wiki/File:911_band_(1).jpg).
 - 10cc and 1910 Fruitgum Company: the trade/promotional images located rely on a US-only public-domain rationale. UK reuse remains unresolved. [10cc source](https://commons.wikimedia.org/wiki/File:10cc_(1974).jpg), [1910 Fruitgum Company source](https://commons.wikimedia.org/wiki/File:1910_fruit_gum.jpg).
@@ -125,3 +127,5 @@ Prepared from the artist index, including artists with written audits still pend
 - Andy Taylor’s 1983 publicity crop relies on US publication history. UK reuse remains unresolved. Angels & Airwaves’ Hyde Park file needs the original Flickr revision verified because the current file history shows a replacement. A later search located the credited Anita Baker portrait now staged.
 
 - Angus Young: the Leicester image is too distant for individual identification. Arctic Monkeys: the previously rate-limited download succeeded and the photo is staged.
+
+- Arthur Brown: the licensed 2025 concert portrait remains open after the original download returned HTTP 429. Asia: the John Wetton solo photograph does not document an Asia performance. [Arthur Brown source](https://commons.wikimedia.org/wiki/File:Arthur_Brown_2025.jpg) · [John Wetton source](https://commons.wikimedia.org/wiki/File:John_Wetton_playing_bass_live.jpg).
