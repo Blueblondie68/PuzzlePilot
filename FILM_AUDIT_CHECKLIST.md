@@ -124,7 +124,7 @@ Availability checked across repository branches before drafting. Continuing seri
 |---:|---|---:|---:|---:|---|
 | 932 | The Addams Family | 41 | 88 | 129 | Expanded across all six films. The original questions and IDs were retained. |
 | 934 | Aladdin | 35 | 55 | 90 | Expanded all four films, including the first sequel’s post-credits scene, the second sequel’s music and Annie win, and the remake’s cast and production. |
-| 936 | Alice in Wonderland | 30 | — | — | Pending |
+| 936 | Alice in Wonderland | 30 | 41 | 71 | Expanded the animated film and both live-action films, including the Hatter family and time paradox storylines. |
 | 938 | Anchorman | 27 | — | — | Pending |
 | 940 | Annabelle | 28 | — | — | Pending |
 | 942 | Ant-Man | 31 | — | — | Pending |
