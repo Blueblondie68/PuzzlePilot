@@ -1,7 +1,7 @@
 {
   "artist": "A7S",
   "proposedPack": 867,
-  "status": "60 written questions; external newer-master, audit and picture source-text comparisons complete. Targeted factual review and award-gap follow-up outstanding. Nothing connected.",
+  "status": "60 retained written questions; five verified award-gap candidates recorded separately pending validation. Nothing connected.",
   "originalPacks": [
     140
   ],
@@ -1509,6 +1509,80 @@
       "date": "2026-12-03",
       "status": "Reconfirmed main UK chart peaks/year-end rankings and dance peak using Official Charts; early biography and Strangers using AllMusic and Qobuz label credits; Dreaming and Fire via Spinnin' Records; Lighter credits and Hypaton remix via Qobuz and Apple Music; Breaking Me remix credits via Universal and Topic MusicBrainz catalogue. Additional source tags only; no changed stems, IDs or answers.",
       "remaining": "Investigate Denniz Pop, Musikförläggarnas pris and 1LIVE Krone nominations; check additional early releases and potentially ambiguous or platform-specific dates before final approval."
+    },
+    "awardGapFollowUp": {
+      "date": "2026-12-03",
+      "status": "Five additional nominations verified, draft question candidates pending full staging/picture and semantic comparisons; retained questions unchanged. Fresh master ZIP contained 899 quiz packs through 950; raw text scan found no 1LIVE Krone or Musikförläggarnas references or IDs music_20475–music_20478. No new IDs assigned.",
+      "candidates": [
+        {
+          "question": "Which song co-written by A7S was nominated for Best Single at the 2018 1LIVE Krone awards?",
+          "answers": [
+            "Only Thing We Know",
+            "Breaking Me",
+            "Your Love (9PM)",
+            "Kernkraft 400 (A Better Day)"
+          ],
+          "correctAnswer": "Only Thing We Know",
+          "sources": [
+            "https://www.djmag.de/einzelnews/1live-krone-robin-schulz-felix-jaehn-und-alle-farben-gehen-leer-aus",
+            "https://news.stefanieheinzmann.com/2018/11/",
+            "https://www.qobuz.com/gb-en/album/only-thing-we-know-alle-farben-younotus-kelvin-jones/xrcu0u76kt6oc"
+          ]
+        },
+        {
+          "question": "Which Topic and A7S track received a Best Single nomination at Germany's 2020 1LIVE Krone awards?",
+          "answers": [
+            "Out My Head",
+            "Breaking Me",
+            "Missing You",
+            "Kernkraft 400 (A Better Day)"
+          ],
+          "correctAnswer": "Breaking Me",
+          "sources": [
+            "https://presse.wdr.de/plounge/radio/1live/2020/11/20201105_krone_2020.html"
+          ]
+        },
+        {
+          "question": "Which ATB, Topic and A7S single was nominated for Best Single at the 2021 1LIVE Krone awards?",
+          "answers": [
+            "Breaking Me",
+            "Kernkraft 400 (A Better Day)",
+            "Your Love (9PM)",
+            "Nirvana"
+          ],
+          "correctAnswer": "Your Love (9PM)",
+          "sources": [
+            "https://presse.wdr.de/plounge/radio/1live/2021/11/20201115_krone_2021.html"
+          ]
+        },
+        {
+          "question": "Which Topic and A7S track was nominated for Best Dance Song at the 2022 1LIVE Krone awards?",
+          "answers": [
+            "Breaking Me",
+            "Why Do You Lie to Me",
+            "Out My Head",
+            "Kernkraft 400 (A Better Day)"
+          ],
+          "correctAnswer": "Kernkraft 400 (A Better Day)",
+          "sources": [
+            "https://presse.wdr.de/plounge/radio/1live/2022/11/20221115_krone_2022.html?bgalerie=11_0"
+          ]
+        },
+        {
+          "question": "In which category was A7S nominated at the Swedish music publishers' 2021 Musikförläggarnas Pris?",
+          "answers": [
+            "International Success of the Year",
+            "Lyricist of the Year",
+            "Breakthrough of the Year",
+            "Composer of the Year"
+          ],
+          "correctAnswer": "International Success of the Year",
+          "sources": [
+            "https://musikforlaggarna.se/nyhet/de-ar-nominerade-till-musikforlaggarnas-pris-2021/"
+          ]
+        }
+      ],
+      "remaining": "Denniz Pop 2020 nomination not independently verified; hold. Final catalogue review and cross-bank checks of five draft candidates remain."
     }
   },
   "lyrics": {
