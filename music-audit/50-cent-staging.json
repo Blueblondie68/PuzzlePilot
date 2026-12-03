@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "Initial 31 written questions staged; full catalogue, awards, archive and branch duplicate validation and pictures outstanding; not deployed.",
+  "status": "62 written questions staged; full archive, factual and branch validation outstanding. Not deployed.",
   "originalPacks": [
     859
   ],
@@ -28,7 +28,7 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20736",
+    "last": "music_20767",
     "status": "Provisional pending complete ID comparisons."
   },
   "questions": [
@@ -744,6 +744,719 @@
         "Source: https://www.starz.com/us/en/series/power/season-2/bonus/power-kanan/23999"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20737",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which song follows the short intro on the original Get Rich or Die Tryin' album?",
+      "answers": [
+        "What Up Gangsta",
+        "Patiently Waiting",
+        "Many Men (Wish Death)",
+        "Heat"
+      ],
+      "correctAnswer": "What Up Gangsta",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20738",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent album contains High All the Time and Poor Lil Rich?",
+      "answers": [
+        "Curtis",
+        "Get Rich or Die Tryin'",
+        "The Massacre",
+        "Animal Ambition"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20739",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer and multi-instrumentalist co-wrote In Da Club alongside 50 Cent and Dr. Dre?",
+      "answers": [
+        "Scott Storch",
+        "Just Blaze",
+        "Mike Elizondo",
+        "Kanye West"
+      ],
+      "correctAnswer": "Mike Elizondo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20740",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which musician is credited with Fender Rhodes on Get Rich or Die Tryin'?",
+      "answers": [
+        "Robert Glasper",
+        "Herbie Hancock",
+        "Jeff Lorber",
+        "Theron Feemster"
+      ],
+      "correctAnswer": "Theron Feemster",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20741",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who is credited with photography on Get Rich or Die Tryin'?",
+      "answers": [
+        "Sacha Waldman",
+        "David LaChapelle",
+        "Anton Corbijn",
+        "Mark Seliger"
+      ],
+      "correctAnswer": "Sacha Waldman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20742",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which track appears after In Da Club on the 2003 CD single listed by AllMusic?",
+      "answers": [
+        "Heat",
+        "Wanksta",
+        "Back Down",
+        "21 Questions"
+      ],
+      "correctAnswer": "Wanksta",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/in-da-club-mw0000524122"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20743",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2005 album includes God Gave Me Style and Piggy Bank?",
+      "answers": [
+        "Curtis",
+        "Animal Ambition",
+        "The Massacre",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "The Massacre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20744",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper guests on Gatman and Robbin?",
+      "answers": [
+        "Nas",
+        "Jay-Z",
+        "T.I.",
+        "Eminem"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20745",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which actor and singer guests on Build You Up from The Massacre?",
+      "answers": [
+        "Jamie Foxx",
+        "Tyrese",
+        "Will Smith",
+        "Usher"
+      ],
+      "correctAnswer": "Jamie Foxx",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20746",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer features on Follow My Lead from Curtis?",
+      "answers": [
+        "John Legend",
+        "Robin Thicke",
+        "Ne-Yo",
+        "Akon"
+      ],
+      "correctAnswer": "Robin Thicke",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20747",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer appears on I'll Still Kill from Curtis?",
+      "answers": [
+        "T-Pain",
+        "Nate Dogg",
+        "Akon",
+        "Mario"
+      ],
+      "correctAnswer": "Akon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20748",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which former Pussycat Dolls singer appears with Young Buck on Fire?",
+      "answers": [
+        "Melody Thornton",
+        "Carmit Bachar",
+        "Ashley Roberts",
+        "Nicole Scherzinger"
+      ],
+      "correctAnswer": "Nicole Scherzinger",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20749",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which R&B singer features on All of Me from Curtis?",
+      "answers": [
+        "Mary J. Blige",
+        "Faith Evans",
+        "Keyshia Cole",
+        "Brandy"
+      ],
+      "correctAnswer": "Mary J. Blige",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20750",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which song opens Before I Self Destruct?",
+      "answers": [
+        "Psycho",
+        "The Invitation",
+        "Stretch",
+        "The Days Went By"
+      ],
+      "correctAnswer": "The Invitation",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/before-i-self-destruct-r1451331"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20751",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer worked on Stretch from Before I Self Destruct?",
+      "answers": [
+        "Scott Storch",
+        "Swizz Beatz",
+        "Rick Rock",
+        "DJ Premier"
+      ],
+      "correctAnswer": "Rick Rock",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/before-i-self-destruct-r1451331"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20752",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper shares the vocals with 50 Cent on Psycho?",
+      "answers": [
+        "Lloyd Banks",
+        "Nas",
+        "Young Buck",
+        "Eminem"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/before-i-self-destruct-r1451331"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20753",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which album was issued in a CD and DVD edition containing a film of the same name?",
+      "answers": [
+        "Before I Self Destruct",
+        "Curtis",
+        "The Massacre",
+        "Animal Ambition"
+      ],
+      "correctAnswer": "Before I Self Destruct",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/before-i-self-destruct-r1451331"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20754",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper guests on Don't Worry 'Bout It from Animal Ambition?",
+      "answers": [
+        "Rick Ross",
+        "Yo Gotti",
+        "Lil Wayne",
+        "Future"
+      ],
+      "correctAnswer": "Yo Gotti",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://open.spotify.com/album/4nJq5GDNT7A6KIEIvhRzq2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20755",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer features on Smoke from Animal Ambition?",
+      "answers": [
+        "Ne-Yo",
+        "Chris Brown",
+        "Trey Songz",
+        "Jeremih"
+      ],
+      "correctAnswer": "Trey Songz",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://open.spotify.com/album/4nJq5GDNT7A6KIEIvhRzq2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20756",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which two rappers feature on Irregular Heartbeat?",
+      "answers": [
+        "Nas and Jay-Z",
+        "Lloyd Banks and Tony Yayo",
+        "Rick Ross and Meek Mill",
+        "Jadakiss and Kidd Kidd"
+      ],
+      "correctAnswer": "Jadakiss and Kidd Kidd",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://open.spotify.com/album/4nJq5GDNT7A6KIEIvhRzq2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20757",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which album contains Pilot and Hustler?",
+      "answers": [
+        "Animal Ambition",
+        "Curtis",
+        "The Massacre",
+        "Before I Self Destruct"
+      ],
+      "correctAnswer": "Animal Ambition",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://open.spotify.com/album/4nJq5GDNT7A6KIEIvhRzq2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20758",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the title of G-Unit's debut studio album?",
+      "answers": [
+        "Terminate on Sight",
+        "Beg for Mercy",
+        "The Beauty of Independence",
+        "The Beast Is G Unit"
+      ],
+      "correctAnswer": "Beg for Mercy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/beg-for-mercy-mw0000321260"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20759",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which G-Unit album includes Stunt 101 and Smile?",
+      "answers": [
+        "Terminate on Sight",
+        "Curtis",
+        "Beg for Mercy",
+        "The Massacre"
+      ],
+      "correctAnswer": "Beg for Mercy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/beg-for-mercy-mw0000321260"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20760",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which R&B singer features on G-Unit's Wanna Get to Know You?",
+      "answers": [
+        "Usher",
+        "Mario",
+        "Akon",
+        "Joe"
+      ],
+      "correctAnswer": "Joe",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/release/beg-for-mercy-mr0003701409"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20761",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What does T.O.S. stand for in the title of G-Unit's 2008 album?",
+      "answers": [
+        "Terminate on Sight",
+        "Time of Success",
+        "Tales of Survival",
+        "Trials of Strength"
+      ],
+      "correctAnswer": "Terminate on Sight",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/mw0000790379"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20762",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which track opens G-Unit's 2008 album T.O.S.?",
+      "answers": [
+        "Piano Man",
+        "Straight Outta Southside",
+        "Get Down",
+        "Ready or Not"
+      ],
+      "correctAnswer": "Straight Outta Southside",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/mw0000790379"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20763",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Jamaican dancehall artist features on G-Unit's Let It Go?",
+      "answers": [
+        "Sean Paul",
+        "Shaggy",
+        "Mavado",
+        "Beenie Man"
+      ],
+      "correctAnswer": "Mavado",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/mw0000790379"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20764",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who was credited as executive producer of G-Unit's T.O.S.?",
+      "answers": [
+        "DJ Khaled",
+        "Kanye West",
+        "Timbaland",
+        "50 Cent"
+      ],
+      "correctAnswer": "50 Cent",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "G-Unit",
+        "Source: https://www.allmusic.com/album/mw0000790379"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20765",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Mobb Deep member is credited as a producer on the 2005 Get Rich or Die Tryin' film soundtrack?",
+      "answers": [
+        "Havoc",
+        "Prodigy",
+        "Big Noyd",
+        "DJ Premier"
+      ],
+      "correctAnswer": "Havoc",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-music-from-and-inspired-by-the-motion-picture-mw0002087155"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20766",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who mastered the 2005 Get Rich or Die Tryin' film soundtrack?",
+      "answers": [
+        "Bob Ludwig",
+        "Brian Gardner",
+        "Bernie Grundman",
+        "Ted Jensen"
+      ],
+      "correctAnswer": "Brian Gardner",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-music-from-and-inspired-by-the-motion-picture-mw0002087155"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20767",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Puerto Rican duo recorded No Dejemos Que Se Apague with 50 Cent and T-Pain?",
+      "answers": [
+        "Calle 13",
+        "Zion & Lennox",
+        "Wisin & Yandel",
+        "Jowell & Randy"
+      ],
+      "correctAnswer": "Wisin & Yandel",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Catalogue",
+        "Source: https://www.allmusic.com/album/mw0002093291"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -756,6 +1469,23 @@
     ],
     "archive": "Loaded 94,206 records from 899 packs from e06dba5; targeted 50 Cent, Curtis Jackson, G-Unit and key title search found two relevant music questions and one film question. No deliberate repeat of those facts. Full normalised stem/ID and semantic review outstanding.",
     "internal": "31 unique IDs and stems, four distinct options and correct answer present.",
-    "coverage": "Initial core biography, five studio albums, selected UK singles, collaborations, Grammy nominations and film/TV. Deeper discography, features, G-Unit, mixtapes, album tracks, productions, international charts, awards and licensed image sourcing remain."
+    "coverage": "Initial core biography, five studio albums, selected UK singles, collaborations, Grammy nominations and film/TV. Deeper discography, features, G-Unit, mixtapes, album tracks, productions, international charts, awards and licensed image sourcing remain.",
+    "albumExpansion": {
+      "added": 31,
+      "sources": [
+        "https://www.allmusic.com/album/get-rich-or-die-tryin-mw0000592838/credits",
+        "https://www.shadyrecords.com/album/the-massacre/",
+        "https://www.shadyrecords.com/album/curtis/",
+        "https://www.allmusic.com/album/before-i-self-destruct-r1451331",
+        "https://open.spotify.com/album/4nJq5GDNT7A6KIEIvhRzq2",
+        "https://www.allmusic.com/album/beg-for-mercy-mw0000321260",
+        "https://www.allmusic.com/album/mw0000790379",
+        "https://www.allmusic.com/album/release/beg-for-mercy-mr0003701409",
+        "https://www.allmusic.com/album/get-rich-or-die-tryin-music-from-and-inspired-by-the-motion-picture-mw0002087155",
+        "https://www.allmusic.com/album/in-da-club-mw0000524122",
+        "https://www.allmusic.com/album/mw0002093291"
+      ],
+      "scope": "Original album tracks, guest vocals, recording and production credits, G-Unit albums, soundtrack and international collaboration. Internal ID and wording checks passed; cross-bank checks pending."
+    }
   }
 }
