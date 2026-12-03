@@ -1923,14 +1923,14 @@ const questions = [
     "id": "music_14525",
     "category": "Music",
     "topic": "Cilla Black",
-    "question": "Which Cilla Black studio album involved recording sessions in Los Angeles?",
+    "question": "Who took the cover photograph for Cilla Black's 1976 album It Makes Me Feel Good?",
     "answers": [
-      "Especially for You",
-      "Images",
-      "Cilla's World",
-      "It Makes Me Feel Good"
+      "David Bailey",
+      "Allan Ballard",
+      "Gered Mankowitz",
+      "Terry O'Neill"
     ],
-    "correctAnswer": "It Makes Me Feel Good",
+    "correctAnswer": "Allan Ballard",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -1940,8 +1940,8 @@ const questions = [
       "Pop",
       "Solo artists",
       "1976",
-      "Recording sessions",
-      "Source: https://en.wikipedia.org/wiki/It_Makes_Me_Feel_Good"
+      "Album artwork",
+      "Source: https://www.45cat.com/vinyl/album/emc3108"
     ],
     "dailyEligible": true
   },
