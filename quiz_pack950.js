@@ -1365,5 +1365,1875 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Next_Avengers:_Heroes_of_Tomorrow"
         ]
+    },
+    {
+        "id": "film_11951",
+        "question": "Which scientist does Loki place under his control at the research facility in Marvel Avengers Assemble?",
+        "answers": [
+            "Bruce Banner",
+            "Helen Cho",
+            "Hank Pym",
+            "Erik Selvig"
+        ],
+        "correctAnswer": "Erik Selvig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11952",
+        "question": "What does Fury restart after Loki steals the Tesseract in Marvel Avengers Assemble?",
+        "answers": [
+            "The Avengers Initiative",
+            "Project Insight",
+            "The Ultron programme",
+            "The Sokovia Accords"
+        ],
+        "correctAnswer": "The Avengers Initiative",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11953",
+        "question": "In which city does Natasha find Bruce Banner in Marvel Avengers Assemble?",
+        "answers": [
+            "Mumbai",
+            "Kolkata",
+            "Johannesburg",
+            "Seoul"
+        ],
+        "correctAnswer": "Kolkata",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11954",
+        "question": "Who takes Loki from the Quinjet before the team reaches the Helicarrier in Marvel Avengers Assemble?",
+        "answers": [
+            "Hawkeye",
+            "Nick Fury",
+            "Thor",
+            "The Other"
+        ],
+        "correctAnswer": "Thor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11955",
+        "question": "How does Natasha break Loki’s hold over Clint Barton in Marvel Avengers Assemble?",
+        "answers": [
+            "She touches him with the Tesseract",
+            "She removes a control chip",
+            "She exposes him to gamma radiation",
+            "She knocks him unconscious"
+        ],
+        "correctAnswer": "She knocks him unconscious",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11956",
+        "question": "Who helps Iron Man get the Helicarrier engine working during Loki’s attack in Marvel Avengers Assemble?",
+        "answers": [
+            "Captain America",
+            "Thor",
+            "Natasha Romanoff",
+            "Maria Hill"
+        ],
+        "correctAnswer": "Captain America",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11957",
+        "question": "Whose vintage trading cards does Fury use to rally the team after Coulson is mortally wounded in Marvel Avengers Assemble?",
+        "answers": [
+            "Thor’s",
+            "Captain America’s",
+            "Iron Man’s",
+            "Hawkeye’s"
+        ],
+        "correctAnswer": "Captain America’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11958",
+        "question": "What happens to the Chitauri forces in New York when their command ship is destroyed in Marvel Avengers Assemble?",
+        "answers": [
+            "They turn on Loki",
+            "They retreat into the sewers",
+            "They collapse",
+            "They surrender to the police"
+        ],
+        "correctAnswer": "They collapse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11959",
+        "question": "Where does Thor take Loki and the Tesseract after the battle in Marvel Avengers Assemble?",
+        "answers": [
+            "Wakanda",
+            "Xandar",
+            "Vormir",
+            "Asgard"
+        ],
+        "correctAnswer": "Asgard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11960",
+        "question": "Who is revealed as the figure behind the Other in the first credits scene in Marvel Avengers Assemble?",
+        "answers": [
+            "Thanos",
+            "Ultron",
+            "Red Skull",
+            "Ronan"
+        ],
+        "correctAnswer": "Thanos",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11961",
+        "question": "Who plays the scientist Erik Selvig in Marvel Avengers Assemble?",
+        "answers": [
+            "Samuel L. Jackson",
+            "Stellan Skarsgård",
+            "Clark Gregg",
+            "Jeremy Renner"
+        ],
+        "correctAnswer": "Stellan Skarsgård",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11962",
+        "question": "Who plays the security guard who speaks to Bruce after Hulk falls into an abandoned building in Marvel Avengers Assemble?",
+        "answers": [
+            "Stan Lee",
+            "Powers Boothe",
+            "Harry Dean Stanton",
+            "Alexis Denisof"
+        ],
+        "correctAnswer": "Harry Dean Stanton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29"
+        ]
+    },
+    {
+        "id": "film_11963",
+        "question": "Which American city doubled for Stuttgart in the outdoor confrontation with Loki in Marvel Avengers Assemble?",
+        "answers": [
+            "Chicago",
+            "New York",
+            "Atlanta",
+            "Cleveland"
+        ],
+        "correctAnswer": "Cleveland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0848228/locations/"
+        ]
+    },
+    {
+        "id": "film_11964",
+        "question": "Which band recorded the credits song Live to Rise in Marvel Avengers Assemble?",
+        "answers": [
+            "Soundgarden",
+            "Pearl Jam",
+            "Alice in Chains",
+            "Foo Fighters"
+        ],
+        "correctAnswer": "Soundgarden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Music",
+            "Source: https://www.universalmusic.ca/2012/03/27/soundgarden-records-first-new-song-in-15-years/"
+        ]
+    },
+    {
+        "id": "film_11965",
+        "question": "Which BAFTA category nominated members of the visual effects team in 2013 in Marvel Avengers Assemble?",
+        "answers": [
+            "Production Design",
+            "Special Visual Effects",
+            "Sound",
+            "Editing"
+        ],
+        "correctAnswer": "Special Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marvel Avengers Assemble",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Marvel Avengers Assemble",
+            "2012",
+            "Awards",
+            "Source: https://www.bafta.org/awards/film/special-visual-effects/"
+        ]
+    },
+    {
+        "id": "film_11966",
+        "question": "What object do the Avengers recover from Strucker’s base in Avengers: Age of Ultron?",
+        "answers": [
+            "The Eye of Agamotto",
+            "The Orb",
+            "Loki’s sceptre",
+            "The completed Infinity Gauntlet"
+        ],
+        "correctAnswer": "Loki’s sceptre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11967",
+        "question": "Who helps Tony Stark use the intelligence found in the sceptre’s gem to complete Ultron in Avengers: Age of Ultron?",
+        "answers": [
+            "Steve Rogers",
+            "Erik Selvig",
+            "Helen Cho",
+            "Bruce Banner"
+        ],
+        "correctAnswer": "Bruce Banner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11968",
+        "question": "What separate artificial intelligence survives Ultron’s attack and is used to create Vision in Avengers: Age of Ultron?",
+        "answers": [
+            "J.A.R.V.I.S.",
+            "F.R.I.D.A.Y.",
+            "E.D.I.T.H.",
+            "Karen"
+        ],
+        "correctAnswer": "J.A.R.V.I.S.",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11969",
+        "question": "What causes Wanda and Pietro to turn against Ultron in Avengers: Age of Ultron?",
+        "answers": [
+            "He orders them to steal the Tesseract",
+            "Wanda discovers that he intends to wipe out humanity",
+            "Pietro discovers that he is working for HYDRA",
+            "He takes control of the Hulk"
+        ],
+        "correctAnswer": "Wanda discovers that he intends to wipe out humanity",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11970",
+        "question": "In which city does Ultron use Helen Cho’s laboratory to create his new body in Avengers: Age of Ultron?",
+        "answers": [
+            "Tokyo",
+            "Busan",
+            "Seoul",
+            "Singapore"
+        ],
+        "correctAnswer": "Seoul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11971",
+        "question": "What does Vision lift to earn the team’s trust shortly after he is created in Avengers: Age of Ultron?",
+        "answers": [
+            "Captain America’s shield",
+            "The Hulkbuster suit",
+            "The Regeneration Cradle",
+            "Mjolnir"
+        ],
+        "correctAnswer": "Mjolnir",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11972",
+        "question": "What does Ultron intend to do with the airborne section of Sokovia in Avengers: Age of Ultron?",
+        "answers": [
+            "Drop it to cause a mass extinction",
+            "Take it to another planet",
+            "Trade it for the Infinity Stones",
+            "Use it as a fortress above Wakanda"
+        ],
+        "correctAnswer": "Drop it to cause a mass extinction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11973",
+        "question": "Who destroys the final surviving Ultron body in Avengers: Age of Ultron?",
+        "answers": [
+            "Wanda",
+            "Vision",
+            "Tony Stark",
+            "Thor"
+        ],
+        "correctAnswer": "Vision",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11974",
+        "question": "What type of aircraft does Hulk use to leave the Avengers at the end in Avengers: Age of Ultron?",
+        "answers": [
+            "A Helicarrier",
+            "The Milano",
+            "A Quinjet",
+            "A Wakandan Royal Talon Fighter"
+        ],
+        "correctAnswer": "A Quinjet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11975",
+        "question": "Who portrays Helen Cho in Avengers: Age of Ultron?",
+        "answers": [
+            "Pom Klementieff",
+            "Benedict Wong",
+            "Karen Gillan",
+            "Claudia Kim"
+        ],
+        "correctAnswer": "Claudia Kim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11976",
+        "question": "Who appears as Pietro Maximoff in Avengers: Age of Ultron?",
+        "answers": [
+            "Aaron Taylor-Johnson",
+            "Evan Peters",
+            "Paul Bettany",
+            "Thomas Kretschmann"
+        ],
+        "correctAnswer": "Aaron Taylor-Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+        ]
+    },
+    {
+        "id": "film_11977",
+        "question": "What does Thanos retrieve from a vault in the credits scene in Avengers: Age of Ultron?",
+        "answers": [
+            "The Tesseract",
+            "The Infinity Gauntlet",
+            "Loki’s sceptre",
+            "Stormbreaker"
+        ],
+        "correctAnswer": "The Infinity Gauntlet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Storyline",
+            "Source: https://time.com/5516692/marvel-post-credit-scenes-breakdown/"
+        ]
+    },
+    {
+        "id": "film_11978",
+        "question": "Which Seoul bridge hosted the start of the South Korean shoot in Avengers: Age of Ultron?",
+        "answers": [
+            "Banpo Bridge",
+            "Jamsu Bridge",
+            "Mapo Bridge",
+            "Dongho Bridge"
+        ],
+        "correctAnswer": "Mapo Bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Age of Ultron",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Age of Ultron",
+            "2015",
+            "Production",
+            "Source: https://www.koreanfilm.or.kr/eng/news/location.jsp?blbdComCd=601020&mode=VIEW&pageIndex=1&pageRowSize=5&seq=71"
+        ]
+    },
+    {
+        "id": "film_11979",
+        "question": "Who sends Hulk to Earth from the Asgardian refugees’ ship in Avengers: Infinity War?",
+        "answers": [
+            "Loki",
+            "Thor",
+            "Valkyrie",
+            "Heimdall"
+        ],
+        "correctAnswer": "Heimdall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11980",
+        "question": "Where does Hulk land after being sent back to Earth in Avengers: Infinity War?",
+        "answers": [
+            "The Sanctum Sanctorum",
+            "Stark Tower",
+            "Wakanda’s royal palace",
+            "The Avengers Compound"
+        ],
+        "correctAnswer": "The Sanctum Sanctorum",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11981",
+        "question": "Which of Thanos’s lieutenants takes Doctor Strange prisoner in New York in Avengers: Infinity War?",
+        "answers": [
+            "Cull Obsidian",
+            "Ebony Maw",
+            "Proxima Midnight",
+            "Corvus Glaive"
+        ],
+        "correctAnswer": "Ebony Maw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11982",
+        "question": "What prevents Ebony Maw from taking the Time Stone directly from Strange in Avengers: Infinity War?",
+        "answers": [
+            "A vibranium lock",
+            "Wong’s shield",
+            "An enchantment",
+            "A biometric scanner"
+        ],
+        "correctAnswer": "An enchantment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11983",
+        "question": "From which outpost does Thanos take Gamora after deceiving the Guardians with the Reality Stone in Avengers: Infinity War?",
+        "answers": [
+            "Morag",
+            "Nidavellir",
+            "Xandar",
+            "Knowhere"
+        ],
+        "correctAnswer": "Knowhere",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11984",
+        "question": "Why does Gamora reveal the Soul Stone’s location in Avengers: Infinity War?",
+        "answers": [
+            "To stop Thanos from torturing Nebula",
+            "To protect the Collector",
+            "To get safe passage off Titan",
+            "To keep Thanos from finding Peter Quill"
+        ],
+        "correctAnswer": "To stop Thanos from torturing Nebula",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11985",
+        "question": "Which city is the setting for the attack on Wanda and Vision by two of Thanos’s lieutenants in Avengers: Infinity War?",
+        "answers": [
+            "London",
+            "Edinburgh",
+            "Glasgow",
+            "Dublin"
+        ],
+        "correctAnswer": "Edinburgh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11986",
+        "question": "On which world do Strange, Stark and Parker meet Star-Lord’s group to confront Thanos in Avengers: Infinity War?",
+        "answers": [
+            "Vormir",
+            "Xandar",
+            "Titan",
+            "Sakaar"
+        ],
+        "correctAnswer": "Titan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11987",
+        "question": "What does Doctor Strange receive in exchange for surrendering the Time Stone in Avengers: Infinity War?",
+        "answers": [
+            "Thanos releases Gamora",
+            "Thanos returns Vision’s Mind Stone",
+            "Thanos leaves the Avengers Compound untouched",
+            "Thanos spares Tony Stark"
+        ],
+        "correctAnswer": "Thanos spares Tony Stark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11988",
+        "question": "Which of the Guardians accompanies Thor to the forge and provides the handle for Stormbreaker in Avengers: Infinity War?",
+        "answers": [
+            "Groot",
+            "Rocket",
+            "Drax",
+            "Mantis"
+        ],
+        "correctAnswer": "Groot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11989",
+        "question": "What armour does Banner wear in Wakanda when he cannot transform in Avengers: Infinity War?",
+        "answers": [
+            "War Machine’s Mark IV armour",
+            "The Hulkbuster armour",
+            "The Iron Spider suit",
+            "The Rescue armour"
+        ],
+        "correctAnswer": "The Hulkbuster armour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11990",
+        "question": "Who plays Thanos in Avengers: Infinity War?",
+        "answers": [
+            "Lee Pace",
+            "Michael James Shaw",
+            "Josh Brolin",
+            "Terry Notary"
+        ],
+        "correctAnswer": "Josh Brolin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11991",
+        "question": "Who was the cinematographer for the third MCU Avengers film in Avengers: Infinity War?",
+        "answers": [
+            "Ben Davis",
+            "Seamus McGarvey",
+            "Matthew Libatique",
+            "Trent Opaloch"
+        ],
+        "correctAnswer": "Trent Opaloch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Infinity War",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Infinity War",
+            "2018",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War"
+        ]
+    },
+    {
+        "id": "film_11992",
+        "question": "Which Avenger watches his family disappear in the opening scene in Avengers: Endgame?",
+        "answers": [
+            "Clint Barton",
+            "Scott Lang",
+            "Tony Stark",
+            "Bruce Banner"
+        ],
+        "correctAnswer": "Clint Barton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11993",
+        "question": "Why can the team not reverse the Snap using the Stones when they find Thanos on his farm in Avengers: Endgame?",
+        "answers": [
+            "The Gauntlet will only work on Earth",
+            "Thanos has already destroyed them",
+            "The Stones have been hidden on Vormir",
+            "The Stones have been taken by the Red Skull"
+        ],
+        "correctAnswer": "Thanos has already destroyed them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11994",
+        "question": "How much time does Scott say he experienced in the Quantum Realm during the five years he was missing in Avengers: Endgame?",
+        "answers": [
+            "Five days",
+            "Five months",
+            "Five hours",
+            "Five minutes"
+        ],
+        "correctAnswer": "Five hours",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11995",
+        "question": "Who gives Bruce Banner the Time Stone in the 2012 timeline in Avengers: Endgame?",
+        "answers": [
+            "Doctor Strange",
+            "Wong",
+            "Mordo",
+            "The Ancient One"
+        ],
+        "correctAnswer": "The Ancient One",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11996",
+        "question": "What promise does Banner make to obtain the Time Stone in Avengers: Endgame?",
+        "answers": [
+            "To return the Stones to the points in time from which they were taken",
+            "To destroy the Stones once Thanos has been defeated",
+            "To stop the attack on New York before it begins",
+            "To bring Tony Stark to the Sanctum"
+        ],
+        "correctAnswer": "To return the Stones to the points in time from which they were taken",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11997",
+        "question": "Who escapes with the Tesseract after Tony and Scott’s original attempt to recover it in 2012 fails in Avengers: Endgame?",
+        "answers": [
+            "Thor",
+            "Loki",
+            "Captain America",
+            "Nick Fury"
+        ],
+        "correctAnswer": "Loki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11998",
+        "question": "From whom does Rocket extract the Reality Stone during the time heist in Avengers: Endgame?",
+        "answers": [
+            "Frigga",
+            "Valkyrie",
+            "Jane Foster",
+            "Nebula"
+        ],
+        "correctAnswer": "Jane Foster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_11999",
+        "question": "Which planet do Nebula and Rhodey visit to take the Power Stone before Peter Quill in Avengers: Endgame?",
+        "answers": [
+            "Vormir",
+            "Titan",
+            "Xandar",
+            "Morag"
+        ],
+        "correctAnswer": "Morag",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12000",
+        "question": "How does the 2014 Thanos find out about the Avengers’ plan in Avengers: Endgame?",
+        "answers": [
+            "The two Nebulas’ cybernetic systems link",
+            "The Red Skull intercepts Clint on Vormir",
+            "Loki brings him the Tesseract",
+            "The Ancient One shows him a vision"
+        ],
+        "correctAnswer": "The two Nebulas’ cybernetic systems link",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12001",
+        "question": "Which version of Nebula uses the time machine to bring Thanos’s ship to the Avengers Compound in Avengers: Endgame?",
+        "answers": [
+            "The Nebula from the present",
+            "The Nebula from 2014",
+            "The Nebula from 2012",
+            "The Nebula from the 1970 timeline"
+        ],
+        "correctAnswer": "The Nebula from 2014",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12002",
+        "question": "Who destroys Thanos’s warship during the final battle in Avengers: Endgame?",
+        "answers": [
+            "Thor",
+            "Valkyrie",
+            "Carol Danvers",
+            "Rocket"
+        ],
+        "correctAnswer": "Carol Danvers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12003",
+        "question": "What happens to Tony when he uses the Stones to disintegrate Thanos and his army in Avengers: Endgame?",
+        "answers": [
+            "He is sent to the Soul World permanently",
+            "He loses his memory",
+            "He disappears into the Quantum Realm",
+            "The resulting damage kills him"
+        ],
+        "correctAnswer": "The resulting damage kills him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12004",
+        "question": "Who takes over as ruler of New Asgard in Avengers: Endgame?",
+        "answers": [
+            "Valkyrie",
+            "Korg",
+            "Loki",
+            "Sif"
+        ],
+        "correctAnswer": "Valkyrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12005",
+        "question": "With whom does Steve choose to live after returning the Stones in Avengers: Endgame?",
+        "answers": [
+            "Natasha Romanoff",
+            "Peggy Carter",
+            "Sharon Carter",
+            "Wanda Maximoff"
+        ],
+        "correctAnswer": "Peggy Carter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Avengers%3A_Endgame"
+        ]
+    },
+    {
+        "id": "film_12006",
+        "question": "What sound at the end of the credits recalls Tony making his first armoured suit in Avengers: Endgame?",
+        "answers": [
+            "A jet engine starting",
+            "The J.A.R.V.I.S. boot tone",
+            "Metal striking metal",
+            "A pager beeping"
+        ],
+        "correctAnswer": "Metal striking metal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Avengers: Endgame",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Avengers: Endgame",
+            "2019",
+            "Music",
+            "Source: https://time.com/5516692/marvel-post-credit-scenes-breakdown/"
+        ]
+    },
+    {
+        "id": "film_12007",
+        "question": "What wartime weapon is Steve trying to destroy when he falls into the sea in Ultimate Avengers?",
+        "answers": [
+            "A submarine",
+            "A tank",
+            "A mine",
+            "A rocket"
+        ],
+        "correctAnswer": "A rocket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Storyline",
+            "Source: https://www.youtube.com/watch?v=ZU0JprTT79E"
+        ]
+    },
+    {
+        "id": "film_12008",
+        "question": "Who initially rejects recruitment because he is involved in environmental protests in Ultimate Avengers?",
+        "answers": [
+            "Thor",
+            "Iron Man",
+            "Giant-Man",
+            "Bruce Banner"
+        ],
+        "correctAnswer": "Thor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Storyline",
+            "Source: https://www.youtube.com/watch?v=ZU0JprTT79E"
+        ]
+    },
+    {
+        "id": "film_12009",
+        "question": "Why did Banner pursue the serum research for his own purposes in Ultimate Avengers?",
+        "answers": [
+            "He wanted to revive the frozen Steve Rogers",
+            "He hoped to control the Hulk",
+            "He was trying to weaken vibranium",
+            "He wanted to remove his ability to heal"
+        ],
+        "correctAnswer": "He hoped to control the Hulk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Storyline",
+            "Source: https://www.youtube.com/watch?v=ZU0JprTT79E"
+        ]
+    },
+    {
+        "id": "film_12010",
+        "question": "Who calms the Hulk while the team’s medication takes effect in Ultimate Avengers?",
+        "answers": [
+            "Janet Pym",
+            "Nick Fury",
+            "Betty Ross",
+            "Natasha Romanoff"
+        ],
+        "correctAnswer": "Betty Ross",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Storyline",
+            "Source: https://www.youtube.com/watch?v=ZU0JprTT79E"
+        ]
+    },
+    {
+        "id": "film_12011",
+        "question": "Who voices Nick Fury in the first Lionsgate animated film in Ultimate Avengers?",
+        "answers": [
+            "Justin Gross",
+            "Marc Worden",
+            "Dave Boat",
+            "Andre Ware"
+        ],
+        "correctAnswer": "Andre Ware",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ultimate_Avengers"
+        ]
+    },
+    {
+        "id": "film_12012",
+        "question": "Which actor voices Hulk as well as Edwin Jarvis in Ultimate Avengers?",
+        "answers": [
+            "Fred Tatasciore",
+            "Michael Massee",
+            "Nolan North",
+            "James Arnold Taylor"
+        ],
+        "correctAnswer": "Fred Tatasciore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ultimate_Avengers"
+        ]
+    },
+    {
+        "id": "film_12013",
+        "question": "At which convention did the film premiere before its home-video release in Ultimate Avengers?",
+        "answers": [
+            "Dragon Con",
+            "WonderCon",
+            "San Diego Comic-Con",
+            "New York Comic Con"
+        ],
+        "correctAnswer": "WonderCon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ultimate_Avengers"
+        ]
+    },
+    {
+        "id": "film_12014",
+        "question": "Which category did the film win at the Cinema Audio Society Awards in Ultimate Avengers?",
+        "answers": [
+            "Sound Mixing for a Television Series",
+            "Sound Mixing for Live-Action Features",
+            "Sound Mixing for DVD Original Programming",
+            "Sound Editing for Home Video"
+        ],
+        "correctAnswer": "Sound Mixing for DVD Original Programming",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers",
+            "2006",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Ultimate_Avengers"
+        ]
+    },
+    {
+        "id": "film_12015",
+        "question": "What metal do the Chitauri seek to obtain from Wakanda in Ultimate Avengers 2?",
+        "answers": [
+            "Adamantium",
+            "Uru",
+            "Titanium",
+            "Vibranium"
+        ],
+        "correctAnswer": "Vibranium",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Storyline",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12016",
+        "question": "What does Bruce Banner discover can weaken the metal in the alien ships in Ultimate Avengers 2?",
+        "answers": [
+            "Gamma rays",
+            "Ultraviolet light",
+            "Electricity generated by Thor",
+            "An Atlantean crystal"
+        ],
+        "correctAnswer": "Gamma rays",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Storyline",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12017",
+        "question": "How do Captain America and Black Panther contain Kleiser after his wounds keep healing in Ultimate Avengers 2?",
+        "answers": [
+            "They send him through a portal",
+            "They trap him in liquid vibranium",
+            "They freeze him in a cryogenic chamber",
+            "They imprison him inside the mothership"
+        ],
+        "correctAnswer": "They trap him in liquid vibranium",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Storyline",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12018",
+        "question": "Which Avenger dies in Wasp’s arms after helping take down the mothership in Ultimate Avengers 2?",
+        "answers": [
+            "Thor",
+            "Iron Man",
+            "Giant-Man",
+            "Captain America"
+        ],
+        "correctAnswer": "Giant-Man",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Storyline",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12019",
+        "question": "Who revives Tony after Iron Man sends the crashing mothership away from the city in Ultimate Avengers 2?",
+        "answers": [
+            "Betty Ross",
+            "Nick Fury",
+            "Black Panther",
+            "Thor"
+        ],
+        "correctAnswer": "Thor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Storyline",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12020",
+        "question": "Who voices King T’Chaka in the animated sequel in Ultimate Avengers 2?",
+        "answers": [
+            "Dave Fennoy",
+            "Jeffrey D. Sams",
+            "Chi McBride",
+            "Dwight Schultz"
+        ],
+        "correctAnswer": "Dave Fennoy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12021",
+        "question": "Who supplies the voice of Oiler in Ultimate Avengers 2?",
+        "answers": [
+            "Dave Boat",
+            "Mark Hamill",
+            "Jim Ward",
+            "Marc Worden"
+        ],
+        "correctAnswer": "Mark Hamill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Ultimate_Avengers_2%3A_Rise_of_the_Panther"
+        ]
+    },
+    {
+        "id": "film_12022",
+        "question": "Who composed the score for the animated sequel about the fight for Wakanda in Ultimate Avengers 2?",
+        "answers": [
+            "Alan Silvestri",
+            "Brian Tyler",
+            "Guy Michelmore",
+            "Danny Elfman"
+        ],
+        "correctAnswer": "Guy Michelmore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Music",
+            "Source: https://iucat.iu.edu/iuc/10198464"
+        ]
+    },
+    {
+        "id": "film_12023",
+        "question": "Who received the screenplay credit for the animated sequel in Ultimate Avengers 2?",
+        "answers": [
+            "Craig Kyle",
+            "Boyd Kirkland",
+            "Jay Oliva",
+            "Greg Johnson"
+        ],
+        "correctAnswer": "Greg Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ultimate Avengers 2",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Ultimate Avengers 2",
+            "2006",
+            "Production",
+            "Source: https://iucat.iu.edu/iuc/10198464"
+        ]
+    },
+    {
+        "id": "film_12024",
+        "question": "Where is the fortified refuge in which the children grow up in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Above the Arctic Circle",
+            "Beneath the ruins of New York",
+            "Under the Wakandan palace",
+            "On the Moon"
+        ],
+        "correctAnswer": "Above the Arctic Circle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12025",
+        "question": "Who brings word that Hawkeye’s son has survived in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Thor",
+            "Vision",
+            "Betty Ross",
+            "Bruce Banner"
+        ],
+        "correctAnswer": "Vision",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12026",
+        "question": "What are the robots that imitate the fallen heroes called in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "The Scavengers",
+            "The Chitauri",
+            "The Iron Avengers",
+            "The Sentinels"
+        ],
+        "correctAnswer": "The Iron Avengers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12027",
+        "question": "What is the name of the city Ultron builds over the ruins of New York in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Stark City",
+            "Avengers City",
+            "New Asgard",
+            "Ultra City"
+        ],
+        "correctAnswer": "Ultra City",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12028",
+        "question": "Who is the young Hawkeye who helps rescue Tony in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Francis Barton",
+            "James Rogers",
+            "Henry Pym Jr.",
+            "Azari"
+        ],
+        "correctAnswer": "Francis Barton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12029",
+        "question": "What group of resistance fighters is led by the young Hawkeye in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "The Guardians",
+            "The Scavengers",
+            "The Iron Avengers",
+            "The Defenders"
+        ],
+        "correctAnswer": "The Scavengers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12030",
+        "question": "Why does Bruce Banner live alone in the desert in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "To hide soldiers from Ultron’s scanners",
+            "To build armour for the children",
+            "To keep others safe from the Hulk",
+            "To look for Thor"
+        ],
+        "correctAnswer": "To keep others safe from the Hulk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12031",
+        "question": "Who tears Ultron in two during the final fight in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "James Rogers",
+            "Torunn",
+            "Vision",
+            "Hulk"
+        ],
+        "correctAnswer": "Hulk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12032",
+        "question": "What does Torunn do with Ultron’s two halves to prevent him from reassembling in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Throws them into space",
+            "Melts them in a Wakandan forge",
+            "Buries them in the Arctic",
+            "Places them in separate vaults in Ultra City"
+        ],
+        "correctAnswer": "Throws them into space",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12033",
+        "question": "What does Torunn choose when offered a place in Asgard in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "To train in Asgard for a year",
+            "To return to her family on Earth",
+            "To join the Iron Avengers",
+            "To leave Earth with Tony"
+        ],
+        "correctAnswer": "To return to her family on Earth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Next_Avengers%3A_Heroes_of_Tomorrow"
+        ]
+    },
+    {
+        "id": "film_12034",
+        "question": "Who voices both Tony Stark and Ultron in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Fred Tatasciore",
+            "Marc Worden",
+            "Tom Kane",
+            "Noah Crawford"
+        ],
+        "correctAnswer": "Tom Kane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Cast",
+            "Source: https://www.superheroeslives.com/cartoons/next_avengers_heroes_of_tomorrow_%282008%29.htm"
+        ]
+    },
+    {
+        "id": "film_12035",
+        "question": "Who voices Torunn in Next Avengers: Heroes of Tomorrow?",
+        "answers": [
+            "Nicole Oliver",
+            "Olivia d’Abo",
+            "Grey DeLisle",
+            "Brenna O’Brien"
+        ],
+        "correctAnswer": "Brenna O’Brien",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Next Avengers: Heroes of Tomorrow",
+        "category": "Film",
+        "tags": [
+            "The Avengers franchise",
+            "Film: Next Avengers: Heroes of Tomorrow",
+            "2008",
+            "Cast",
+            "Source: https://www.superheroeslives.com/cartoons/next_avengers_heroes_of_tomorrow_%282008%29.htm"
+        ]
     }
 ];

@@ -131,6 +131,8 @@ Availability checked across repository branches before drafting. Continuing seri
 | 944 | Aquaman | 29 | 39 | 68 | Expanded both live-action films and both animated releases, including the two live-action credits scenes. |
 | 946 | Atlantis: The Lost Empire | 23 | 30 | 53 | Expanded the original and all three Milo’s Return stories, with additional cast, music, production and sound award coverage. |
 | 948 | Avatar | 38 | 41 | 79 | Expanded all three released films, with additional Sully family, RDA and reef-clan storylines and the 2026 Visual Effects Oscar. |
-| 950 | The Avengers | 62 | — | — | Pending |
+| 950 | The Avengers | 62 | 85 | 147 | Expanded four MCU features and three Lionsgate animated films, including time-heist and credits coverage, cast, production, music and awards. |
 
 The Addams Family expansion adds the 1977 reunion’s party plot, the 1991 film’s vault scheme and the consequences of the takeover, the camp and honeymoon arcs in Values, the wrong-family reunion and its subplots, and the stories from the animated films’ opening scenes through their resolutions. It also adds cast, production and music coverage and the 2021 Hollywood Music in Media Awards score win. No award result was added for either television film.
+
+The expansion retains all 344 original question records and adds 489, bringing the ten packs to 833. New IDs run from `film_11547` to `film_12035`. The final comparison indexed 94,221 distinct structured question records across the audit files, master and the other three repository branches. All additions passed checks for unique IDs, normalised wording, four distinct options, one correct answer, film tags and source links. All 14 same-answer wording candidates were reviewed and tested distinct facts. Award questions are limited to results that could be supported by the sources. The feature-edit coverage for King of Atlantis is based on the three component chapters. No quiz loader files were edited.
