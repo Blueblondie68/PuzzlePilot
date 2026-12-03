@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "84 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
+  "status": "104 written questions staged; full-bank checks and wider factual review outstanding. Nothing connected.",
   "originalPacks": [
     22,
     25,
@@ -16,7 +16,7 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20594",
+    "last": "music_20614",
     "status": "Provisional; full-bank and other staging comparisons outstanding."
   },
   "questions": [
@@ -2041,10 +2041,490 @@
         "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20595",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc founder wrote the Hollies' 1966 hit Bus Stop?",
+      "answers": [
+        "Kevin Godley",
+        "Graham Gouldman",
+        "Eric Stewart",
+        "Lol Creme"
+      ],
+      "correctAnswer": "Graham Gouldman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Songwriting",
+        "Source: https://www.songhall.org/profiles/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20596",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc founder wrote No Milk Today for Herman's Hermits?",
+      "answers": [
+        "Eric Stewart",
+        "Kevin Godley",
+        "Graham Gouldman",
+        "Lol Creme"
+      ],
+      "correctAnswer": "Graham Gouldman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Songwriting",
+        "Source: https://www.songhall.org/profiles/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20597",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which artist had a hit with the Graham Gouldman composition Pamela, Pamela?",
+      "answers": [
+        "Peter Noone",
+        "Cliff Richard",
+        "Billy J. Kramer",
+        "Wayne Fontana"
+      ],
+      "correctAnswer": "Wayne Fontana",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Songwriting",
+        "Source: https://www.grahamgouldman.info/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20598",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which guitarist recorded Graham Gouldman's composition Tallyman?",
+      "answers": [
+        "Jeff Beck",
+        "Eric Clapton",
+        "Jimmy Page",
+        "Pete Townshend"
+      ],
+      "correctAnswer": "Jeff Beck",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Songwriting",
+        "Source: https://www.grahamgouldman.info/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20599",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which animated film had a soundtrack composed by Graham Gouldman following his work with 10cc?",
+      "answers": [
+        "The Last Unicorn",
+        "Animalympics",
+        "The Secret of NIMH",
+        "Watership Down"
+      ],
+      "correctAnswer": "Animalympics",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Film music",
+        "Source: https://www.10cc.world/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20600",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which film's title song did Graham Gouldman write following Eric Stewart's 1979 accident?",
+      "answers": [
+        "The Champ",
+        "The Main Event",
+        "Sunburn",
+        "Starting Over"
+      ],
+      "correctAnswer": "Sunburn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Film music",
+        "Source: https://www.10cc.world/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20601",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which year was Graham Gouldman inducted into the Songwriters Hall of Fame?",
+      "answers": [
+        "2005",
+        "2010",
+        "2019",
+        "2014"
+      ],
+      "correctAnswer": "2014",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://www.songhall.org/profiles/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20602",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which songwriting organisation honoured Graham Gouldman with its Icon award in 2015?",
+      "answers": [
+        "BMI",
+        "PRS for Music",
+        "ASCAP",
+        "SESAC"
+      ],
+      "correctAnswer": "BMI",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Awards",
+        "Source: https://www.bmi.com/news/bmi_to_name_graham_gouldman_as_bmi_icon_at_2015_bmi_london_awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20603",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2012 solo album by Graham Gouldman features The Halls of Rock 'N' Roll and Ariella?",
+      "answers": [
+        "Modesty Forbids",
+        "Love & Work",
+        "I Have Notes",
+        "Play Nicely and Share"
+      ],
+      "correctAnswer": "Love & Work",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.grahamgouldman.info/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20604",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2017 EP by Graham Gouldman features Come to Mine and Rave On?",
+      "answers": [
+        "Love & Work",
+        "Modesty Forbids",
+        "Play Nicely and Share",
+        "I Have Notes"
+      ],
+      "correctAnswer": "Play Nicely and Share",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.grahamgouldman.info/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20605",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2020 Graham Gouldman album features Russian Doll and New Star?",
+      "answers": [
+        "Love & Work",
+        "I Have Notes",
+        "Play Nicely and Share",
+        "Modesty Forbids"
+      ],
+      "correctAnswer": "Modesty Forbids",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.grahamgouldman.info/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20606",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2024 Graham Gouldman solo album includes We're Alive and Celestial Light?",
+      "answers": [
+        "I Have Notes",
+        "Modesty Forbids",
+        "Love & Work",
+        "Play Nicely and Share"
+      ],
+      "correctAnswer": "I Have Notes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Solo releases",
+        "Source: https://www.grahamgouldman.info/discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20607",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which former Beatle appears on Graham Gouldman's Couldn't Love You More?",
+      "answers": [
+        "Paul McCartney",
+        "Ringo Starr",
+        "John Lennon",
+        "George Harrison"
+      ],
+      "correctAnswer": "Ringo Starr",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.grahamgouldman.info/i-have-notes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20608",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Shadows guitarist plays on Graham Gouldman's When You Find Love?",
+      "answers": [
+        "Bruce Welch",
+        "Jet Harris",
+        "Hank Marvin",
+        "John Rostill"
+      ],
+      "correctAnswer": "Hank Marvin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.grahamgouldman.info/i-have-notes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20609",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which singer features on Graham Gouldman's festive track A Christmas Affair?",
+      "answers": [
+        "Alison Krauss",
+        "Emmylou Harris",
+        "Kirsty MacColl",
+        "Beth Nielsen Chapman"
+      ],
+      "correctAnswer": "Beth Nielsen Chapman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "christmas",
+        "Source: https://www.grahamgouldman.info/i-have-notes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20610",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which guitarist features on Graham Gouldman's Say You Love Me Tonight?",
+      "answers": [
+        "Albert Lee",
+        "Eric Clapton",
+        "Mark Knopfler",
+        "Peter Frampton"
+      ],
+      "correctAnswer": "Albert Lee",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.grahamgouldman.info/i-have-notes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20611",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who created the artwork for Graham Gouldman's I Have Notes through StormStudios?",
+      "answers": [
+        "Roger Dean",
+        "Peter Curzon",
+        "Peter Blake",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "Peter Curzon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Artwork",
+        "Source: https://www.grahamgouldman.info/announces-new-solo-album-i-have-notesreleased-5th-july-on-lojinx"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20612",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "At which London venue did Graham Gouldman announce the July 2024 launch shows for I Have Notes?",
+      "answers": [
+        "Ronnie Scott's",
+        "The Jazz Café",
+        "PizzaExpress Live in Holborn",
+        "The 100 Club"
+      ],
+      "correctAnswer": "PizzaExpress Live in Holborn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live",
+        "Source: https://www.grahamgouldman.info/announces-new-solo-album-i-have-notesreleased-5th-july-on-lojinx"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20613",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which semi-acoustic project did Graham Gouldman announce an 18-date UK tour for in 2026?",
+      "answers": [
+        "Wax",
+        "Hotlegs",
+        "The Mockingbirds",
+        "Heart Full of Songs"
+      ],
+      "correctAnswer": "Heart Full of Songs",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Tours",
+        "Source: https://www.grahamgouldman.info/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20614",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Gilbert O'Sullivan album did Graham Gouldman produce in 1982?",
+      "answers": [
+        "Life & Rhymes",
+        "Off Centre",
+        "Southpaw",
+        "I'm a Writer, Not a Fighter"
+      ],
+      "correctAnswer": "Life & Rhymes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.grahamgouldman.info/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
-    "internal": "84 questions pass unique IDs, normalized stems and four-option validation within staging.",
+    "internal": "104 questions pass unique IDs, normalized stems and four-option validation within staging.",
     "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
     "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain.",
     "earlyReleases": {
@@ -2066,6 +2546,20 @@
         "https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
       ],
       "scope": "1980–1992 original single pairings checked against detailed 2024 reissue annotations; studio location, personnel, album contents and chart information checked against official band commentary. Cross-bank and full factual checks remain outstanding."
+    },
+    "gouldman": {
+      "added": 20,
+      "sources": [
+        "https://www.songhall.org/profiles/graham-gouldman",
+        "https://www.grahamgouldman.info/biography",
+        "https://www.10cc.world/graham-gouldman",
+        "https://www.grahamgouldman.info/discography",
+        "https://www.grahamgouldman.info/i-have-notes",
+        "https://www.bmi.com/news/bmi_to_name_graham_gouldman_as_bmi_icon_at_2015_bmi_london_awards",
+        "https://www.grahamgouldman.info/announces-new-solo-album-i-have-notesreleased-5th-july-on-lojinx",
+        "https://www.grahamgouldman.info/"
+      ],
+      "scope": "Gouldman songwriting, solo releases, collaborations, production, awards and 2026 tour announcement. Targeted archive text searches identified existing Wax and Godley & Creme song questions and Queen Ivor award item; these were not repeated. Full-bank checks remain outstanding. Detailed Godley & Creme, Wax and other members' solo coverage still open."
     }
   }
 }
