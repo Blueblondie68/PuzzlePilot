@@ -170,6 +170,7 @@ All ten requested numbers (958, 960, 962, 964, 966, 968, 970, 972, 974 and 976) 
 | 970 | Bill & Ted | Excellent Adventure (1989), Bogus Journey (1991) and Face the Music (2020) | 57 | Completed |
 | 972 | Blade Runner | Two features and all three 2017 prequel shorts | 77 | Completed |
 | 974 | Bridget Jones | All four films from Diary (2001) to Mad About the Boy (2025) | 73 | Completed |
+| 976 | Bring It On | All seven released films, 2000–2022 | 95 | Completed |
 
 Pack 958 covers the farm and sheepdog trials, the Christmas and alarm-clock subplots, the sequel’s mortgage and hotel storylines, both casts, production and score credits, the original film’s Oscar and Golden Globe results, and the sequel’s Original Song nomination. IDs are `film_12429`–`film_12473`. The check indexed 95,070 distinct question records from 1,032 files across the five branch snapshots and found no ID or normalised wording clashes. Film-title and character matches were reviewed for repeated facts. The pack is held on this audit branch.
 
@@ -190,3 +191,5 @@ Pack 970 covers the history presentation, the afterlife and robot doubles, the d
 Pack 972 covers Blade Runner’s theatrical releases, Director’s Cut and Final Cut differences, Blade Runner 2049, and Black Out 2022, 2036: Nexus Dawn and 2048: Nowhere to Run. The television series Black Lotus and 2099 remain separate. The questions include Oscar, BAFTA and Golden Globe results. IDs `film_13284`–`film_13360` and normalised wording passed comparison against 95,959 records across five branches. Three existing related questions were reviewed, including the original director and the sequel’s visual effects BAFTA, and their facts were not repeated.
 
 Pack 974 covers the first film’s publishing and television storylines, the Thailand case and proposal, the pregnancy and wedding, and the fourth film’s family, grief and dating storylines through New Year’s Eve. It also covers cast, production, music and verified award nominations through 2026. IDs `film_13361`–`film_13433` passed structural, ID and wording checks against 96,036 records from the five branches. Three related bank questions were reviewed and their facts were not reused.
+
+Pack 976 covers the original theatrical film, all five direct-to-video sequels through Worldwide #Cheersmack (Worldwide Showdown in the UK), and Cheer or Die, which premiered on Syfy after its home-video release. The stage musical is outside the film audit. IDs `film_13434`–`film_13528` passed structural, ID and normalised wording checks against 96,109 records from five branches. The related wording search returned one unrelated music question.
