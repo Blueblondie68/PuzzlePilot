@@ -1,7 +1,7 @@
 {
   "artist": "10cc",
   "proposedPack": 869,
-  "status": "186 written and one picture staged. Latest seven source-checked and compared against 94,206 archived questions, three changed master packs and 42 other artist staging files. Extensive targeted coverage; not an exhaustive independent audit of every recording or award. Not deployed.",
+  "status": "195 written plus one recovered picture staged. Nine latest additions verified and checked against 94,206 archived questions, three changed master packs and 42 other artist staging files. Broad coverage; not exhaustively certified. Not deployed.",
   "originalPacks": [
     22,
     25,
@@ -16,8 +16,8 @@
   ],
   "proposedIds": {
     "first": "music_20511",
-    "last": "music_20696",
-    "status": "186 written IDs passed archive, pinned changed-master and staging comparisons."
+    "last": "music_20705",
+    "status": "195 written IDs passed recorded archive, pinned changed master and staging comparisons."
   },
   "questions": [
     {
@@ -4461,6 +4461,204 @@
         "Source: https://hansonsauctioneers.co.uk/best-love-song-ever-ivor-novello-award-honouring-10ccs-uk-number-one-hit-could-be-yours/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20697",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Pink Floyd drummer recorded the 1985 album Profiles with 10cc guitarist Rick Fenn?",
+      "answers": [
+        "Nick Mason",
+        "David Gilmour",
+        "Richard Wright",
+        "Roger Waters"
+      ],
+      "correctAnswer": "Nick Mason",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Collaborations",
+        "Source: https://www.10cc.world/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20698",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which keyboard player joined 10cc in 2006?",
+      "answers": [
+        "Iain Hornal",
+        "Keith Hayman",
+        "Ben Stone",
+        "Paul Burgess"
+      ],
+      "correctAnswer": "Keith Hayman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Line-up",
+        "Source: https://www.10cc.world/graham-gouldman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20699",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the title of Godley & Creme's 11-CD box set released in February 2025?",
+      "answers": [
+        "Tenology",
+        "Changing Faces",
+        "Parts of the Process",
+        "Images"
+      ],
+      "correctAnswer": "Parts of the Process",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Box Sets",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/godley-creme-parts-of-the-process-11cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20700",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which former Beatle provided backing vocals on Godley & Creme's Get Well Soon?",
+      "answers": [
+        "George Harrison",
+        "Ringo Starr",
+        "John Lennon",
+        "Paul McCartney"
+      ],
+      "correctAnswer": "Paul McCartney",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Collaborations",
+        "Source: https://www.loudersound.com/features/the-godley-and-creme-story"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20701",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Godley & Creme album contains My Body the Car and Save a Mountain for Me?",
+      "answers": [
+        "Birds of Prey",
+        "Freeze Frame",
+        "Ismism",
+        "Goodbye Blue Sky"
+      ],
+      "correctAnswer": "Birds of Prey",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Albums",
+        "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20702",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1988 album was Godley & Creme's final studio release as a duo?",
+      "answers": [
+        "Birds of Prey",
+        "Goodbye Blue Sky",
+        "L",
+        "Freeze Frame"
+      ],
+      "correctAnswer": "Goodbye Blue Sky",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Albums",
+        "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/godley-creme-parts-of-the-process-11cd/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20703",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song was the B-side of Godley & Creme's original UK single Under Your Thumb?",
+      "answers": [
+        "Babies",
+        "Wide Boy",
+        "Power Behind the Throne",
+        "Submarine"
+      ],
+      "correctAnswer": "Power Behind the Throne",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "B-sides",
+        "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20704",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which song was the B-side of Godley & Creme's original UK single Wedding Bells?",
+      "answers": [
+        "Marciano",
+        "Wide Boy",
+        "Submarine",
+        "Babies"
+      ],
+      "correctAnswer": "Babies",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "B-sides",
+        "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20705",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which band announced UK shows with 10cc in support to mark 60 years of Pet Sounds?",
+      "answers": [
+        "The Beach Boys",
+        "The Hollies",
+        "The Kinks",
+        "The Monkees"
+      ],
+      "correctAnswer": "The Beach Boys",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "Touring",
+        "Source: https://www.10cc.world/10cc-join-the-beach-boys-to-celebrate-60-years-of-pet-sounds"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -4739,6 +4937,40 @@
       },
       "internal": "187 unique IDs and normalized stems; four distinct answers, correct answer present.",
       "coverage": "All 11 original studio albums represented, plus early career, singles and B-sides, charts, recording, touring, solo/side projects, film/TV, awards, compilations and picture. Remaining limitations: no comprehensive independent certification of every catalogue entry and nomination; no cleared album-cover artwork, and no verified public-domain missing lyrics. No padding. Do not deploy."
+    },
+    "sideCatalogueReview": {
+      "added": 9,
+      "ids": "music_20697–music_20705",
+      "sources": [
+        "Collaborations",
+        "Line-up",
+        "Box Sets",
+        "Albums",
+        "B-sides",
+        "Touring"
+      ],
+      "archive": {
+        "files": 899,
+        "records": 94206,
+        "loadErrors": 0,
+        "result": "Node loaded archived pack arrays. No exact normalized stems or IDs in candidate range. Targeted related stems reviewed; existing song-to-artist questions on Under Your Thumb and Wedding Bells ask different facts."
+      },
+      "master": {
+        "commit": "ddce1d673622d2517b9807f9044397c2b77f2904",
+        "packs": [
+          823,
+          827,
+          867
+        ],
+        "result": "No matches."
+      },
+      "staging": {
+        "commit": "b394e6b26c03842faf4d81e97fa50fa51cf9df9b",
+        "files": 42,
+        "result": "No matches."
+      },
+      "internal": "196 unique IDs and normalized stems; four distinct answers and correct answer present.",
+      "remaining": "No comprehensive independent verification of every catalogue entry or nomination; album-cover and public-domain lyrics clearance unresolved. Further coverage may be possible. No deployment."
     }
   },
   "pictureCandidate": {
