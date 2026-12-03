@@ -1,0 +1,1157 @@
+{
+  "artist": "10cc",
+  "proposedPack": 869,
+  "status": "Initial written audit; provisional IDs and full-bank validation pending; nothing connected.",
+  "originalPacks": [
+    22,
+    25,
+    27,
+    31,
+    55
+  ],
+  "originalIndexedCount": 7,
+  "relatedPacks": [
+    821,
+    855
+  ],
+  "proposedIds": {
+    "first": "music_20511",
+    "last": "music_20557",
+    "status": "Provisional; full-bank and other staging comparisons outstanding."
+  },
+  "questions": [
+    {
+      "id": "music_20511",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which town was the Strawberry Studios base where the four founding members of 10cc worked?",
+      "answers": [
+        "Stockport",
+        "Bolton",
+        "Liverpool",
+        "Sheffield"
+      ],
+      "correctAnswer": "Stockport",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "History",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20512",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Under which name did Eric Stewart, Kevin Godley and Lol Creme release Neanderthal Man in 1970?",
+      "answers": [
+        "The Mockingbirds",
+        "Hotlegs",
+        "The Mindbenders",
+        "Wax"
+      ],
+      "correctAnswer": "Hotlegs",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "History",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20513",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which musician joined the three members of Hotlegs to form 10cc?",
+      "answers": [
+        "Paul Burgess",
+        "Rick Fenn",
+        "Graham Gouldman",
+        "Stuart Tosh"
+      ],
+      "correctAnswer": "Graham Gouldman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Line-ups",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20514",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which record label signed 10cc in 1972?",
+      "answers": [
+        "Island",
+        "Harvest",
+        "Charisma",
+        "UK Records"
+      ],
+      "correctAnswer": "UK Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "History",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20515",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who ran the label that signed 10cc in 1972?",
+      "answers": [
+        "Jonathan King",
+        "Mickie Most",
+        "George Martin",
+        "Tony Visconti"
+      ],
+      "correctAnswer": "Jonathan King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "History",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20516",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which two founding members of 10cc left the band in 1976?",
+      "answers": [
+        "Eric Stewart and Graham Gouldman",
+        "Kevin Godley and Lol Creme",
+        "Graham Gouldman and Lol Creme",
+        "Eric Stewart and Kevin Godley"
+      ],
+      "correctAnswer": "Kevin Godley and Lol Creme",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Line-ups",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20517",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which guitar effects device did Godley and Creme develop before leaving 10cc?",
+      "answers": [
+        "The Echoplex",
+        "The Talk Box",
+        "The Gizmo",
+        "The Big Muff"
+      ],
+      "correctAnswer": "The Gizmo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Instruments",
+        "Source: https://www.allmusic.com/artist/p50039/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20518",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which drummer recorded Deceptive Bends with Eric Stewart and Graham Gouldman?",
+      "answers": [
+        "Stuart Copeland",
+        "Phil Collins",
+        "Roger Taylor",
+        "Paul Burgess"
+      ],
+      "correctAnswer": "Paul Burgess",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20519",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which Surrey town was Strawberry South, where 10cc recorded Deceptive Bends?",
+      "answers": [
+        "Dorking",
+        "Guildford",
+        "Farnham",
+        "Reigate"
+      ],
+      "correctAnswer": "Dorking",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20520",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "At which festival in 1976 did the original 10cc line-up appear on a bill headlined by the Rolling Stones?",
+      "answers": [
+        "Glastonbury",
+        "Knebworth",
+        "Reading",
+        "Isle of Wight"
+      ],
+      "correctAnswer": "Knebworth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Live",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20521",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which founding member of 10cc was seriously injured in a road accident in 1979?",
+      "answers": [
+        "Graham Gouldman",
+        "Kevin Godley",
+        "Eric Stewart",
+        "Lol Creme"
+      ],
+      "correctAnswer": "Eric Stewart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "History",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20522",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which founding member established the later touring incarnation of 10cc in the early 2000s?",
+      "answers": [
+        "Kevin Godley",
+        "Eric Stewart",
+        "Lol Creme",
+        "Graham Gouldman"
+      ],
+      "correctAnswer": "Graham Gouldman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Line-ups",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20523",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which band featured Eric Stewart as lead guitarist and singer before 10cc?",
+      "answers": [
+        "The Mindbenders",
+        "The Hollies",
+        "The Animals",
+        "The Kinks"
+      ],
+      "correctAnswer": "The Mindbenders",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Early career",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20524",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "In which Manchester band had Kevin Godley and Graham Gouldman played together before 10cc?",
+      "answers": [
+        "The Tremeloes",
+        "The Mockingbirds",
+        "The Searchers",
+        "The Merseybeats"
+      ],
+      "correctAnswer": "The Mockingbirds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Early career",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20525",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which American singer recorded Solitaire and The Tra-La Days Are Over with the musicians who formed 10cc?",
+      "answers": [
+        "Paul Anka",
+        "Bobby Vee",
+        "Neil Sedaka",
+        "Gene Pitney"
+      ],
+      "correctAnswer": "Neil Sedaka",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20526",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Stewart and Gouldman song was initially intended as the A-side before Donna became the lead track?",
+      "answers": [
+        "Headline Hustler",
+        "Clockwork Creep",
+        "Old Wild Men",
+        "Waterfall"
+      ],
+      "correctAnswer": "Waterfall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Singles",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20527",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's Donna?",
+      "answers": [
+        "2",
+        "1",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20528",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1973 single gave 10cc their first UK number one?",
+      "answers": [
+        "Donna",
+        "Rubber Bullets",
+        "The Dean and I",
+        "The Wall Street Shuffle"
+      ],
+      "correctAnswer": "Rubber Bullets",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20529",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "How many weeks did 10cc's original 1975 release of I'm Not in Love spend at number one on the UK Singles Chart?",
+      "answers": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20530",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's The Dean and I?",
+      "answers": [
+        "2",
+        "5",
+        "24",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20531",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's Silly Love?",
+      "answers": [
+        "24",
+        "7",
+        "10",
+        "35"
+      ],
+      "correctAnswer": "24",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20532",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's Life Is a Minestrone?",
+      "answers": [
+        "1",
+        "7",
+        "3",
+        "14"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20533",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's Art for Art's Sake?",
+      "answers": [
+        "2",
+        "10",
+        "5",
+        "20"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20534",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's I'm Mandy Fly Me?",
+      "answers": [
+        "1",
+        "4",
+        "12",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20535",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1978 single gave 10cc their third UK number one?",
+      "answers": [
+        "Dreadlock Holiday",
+        "For You and I",
+        "Reds in My Bed",
+        "Tokyo"
+      ],
+      "correctAnswer": "Dreadlock Holiday",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20536",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Singles Chart peak of 10cc's 1995 release of I'm Not in Love?",
+      "answers": [
+        "1",
+        "29",
+        "6",
+        "50"
+      ],
+      "correctAnswer": "29",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20537",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1974 10cc album includes Clockwork Creep and The Sacro-Iliac?",
+      "answers": [
+        "10cc",
+        "The Original Soundtrack",
+        "Sheet Music",
+        "How Dare You!"
+      ],
+      "correctAnswer": "Sheet Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20538",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Whose drum kit and Mellotron did 10cc use while recording Sheet Music, according to Graham Gouldman?",
+      "answers": [
+        "Elton John's",
+        "Jeff Lynne's",
+        "Pete Townshend's",
+        "Paul McCartney's"
+      ],
+      "correctAnswer": "Paul McCartney's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20539",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 10cc album opens with One Night in Paris?",
+      "answers": [
+        "The Original Soundtrack",
+        "Sheet Music",
+        "Deceptive Bends",
+        "Bloody Tourists"
+      ],
+      "correctAnswer": "The Original Soundtrack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20540",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which record company did 10cc first record an album for with The Original Soundtrack?",
+      "answers": [
+        "EMI",
+        "Phonogram",
+        "Island",
+        "Chrysalis"
+      ],
+      "correctAnswer": "Phonogram",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Recording",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20541",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1976 10cc album includes Lazy Ways and Don't Hang Up?",
+      "answers": [
+        "Sheet Music",
+        "Deceptive Bends",
+        "How Dare You!",
+        "Bloody Tourists"
+      ],
+      "correctAnswer": "How Dare You!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20542",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1977 10cc album includes Feel the Benefit and I Bought a Flat Guitar Tutor?",
+      "answers": [
+        "How Dare You!",
+        "Bloody Tourists",
+        "Look Hear?",
+        "Deceptive Bends"
+      ],
+      "correctAnswer": "Deceptive Bends",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20543",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1978 10cc album includes The Anonymous Alcoholic and From Rochdale to Ocho Rios?",
+      "answers": [
+        "Bloody Tourists",
+        "Deceptive Bends",
+        "Look Hear?",
+        "Windows in the Jungle"
+      ],
+      "correctAnswer": "Bloody Tourists",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20544",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1980 10cc album includes One-Two-Five and L.A. Inflatable?",
+      "answers": [
+        "Bloody Tourists",
+        "Look Hear?",
+        "Windows in the Jungle",
+        "Mirror Mirror"
+      ],
+      "correctAnswer": "Look Hear?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20545",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which design group created the cover for 10cc's Look Hear?",
+      "answers": [
+        "The Designers Republic",
+        "Stylorouge",
+        "Hipgnosis",
+        "StormStudios"
+      ],
+      "correctAnswer": "Hipgnosis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Artwork",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20546",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which American musician collaborated with 10cc on material for Ten Out of 10?",
+      "answers": [
+        "Jackson Browne",
+        "Billy Joel",
+        "Randy Newman",
+        "Andrew Gold"
+      ],
+      "correctAnswer": "Andrew Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Collaborations",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20547",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1983 10cc album includes Americana Panorama and Taxi Taxi?",
+      "answers": [
+        "Windows in the Jungle",
+        "Look Hear?",
+        "Ten Out of 10",
+        "...Meanwhile"
+      ],
+      "correctAnswer": "Windows in the Jungle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20548",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which two drummers contributed to 10cc's Windows in the Jungle?",
+      "answers": [
+        "Jeff Porcaro and Paul Burgess",
+        "Steve Gadd and Simon Phillips",
+        "Phil Collins and Bill Bruford",
+        "Roger Taylor and Stewart Copeland"
+      ],
+      "correctAnswer": "Steve Gadd and Simon Phillips",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20549",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who produced 10cc's 1992 reunion album ...Meanwhile?",
+      "answers": [
+        "Trevor Horn",
+        "Alan Parsons",
+        "Gary Katz",
+        "Hugh Padgham"
+      ],
+      "correctAnswer": "Gary Katz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20550",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Toto drummer played on 10cc's ...Meanwhile?",
+      "answers": [
+        "Simon Phillips",
+        "Mike Portnoy",
+        "Steve Gadd",
+        "Jeff Porcaro"
+      ],
+      "correctAnswer": "Jeff Porcaro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Personnel",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20551",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Who co-produced 10cc's 1995 album Mirror Mirror?",
+      "answers": [
+        "Adrian Lee",
+        "Gary Katz",
+        "Alan Parsons",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Adrian Lee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Production",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20552",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 1995 10cc album includes Yvonne's the One and Ready to Go Home?",
+      "answers": [
+        "...Meanwhile",
+        "Mirror Mirror",
+        "Ten Out of 10",
+        "Windows in the Jungle"
+      ],
+      "correctAnswer": "Mirror Mirror",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Albums",
+        "Source: https://www.10cc.world/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20553",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of the 1987 compilation Changing Faces: The Very Best of 10cc and Godley & Creme?",
+      "answers": [
+        "1",
+        "9",
+        "4",
+        "14"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20554",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "What was the UK Albums Chart peak of 10cc's 1977 live album Live and Let Live?",
+      "answers": [
+        "3",
+        "5",
+        "35",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/14703/10cc/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20555",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which Marvel film features 10cc's I'm Not in Love on its soundtrack?",
+      "answers": [
+        "Guardians of the Galaxy",
+        "Thor",
+        "Iron Man",
+        "Doctor Strange"
+      ],
+      "correctAnswer": "Guardians of the Galaxy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Film",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20556",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2004 romantic comedy features 10cc's I'm Not in Love on its soundtrack?",
+      "answers": [
+        "Love Actually",
+        "Bridget Jones: The Edge of Reason",
+        "Notting Hill",
+        "The Holiday"
+      ],
+      "correctAnswer": "Bridget Jones: The Edge of Reason",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Film",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20557",
+      "category": "Music",
+      "topic": "10cc",
+      "question": "Which 2010 film about the origins of Facebook features 10cc's Dreadlock Holiday?",
+      "answers": [
+        "Jobs",
+        "Steve Jobs",
+        "The Social Network",
+        "The Founder"
+      ],
+      "correctAnswer": "The Social Network",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10cc",
+        "Artist: 10cc",
+        "British music",
+        "Rock",
+        "Film",
+        "Source: https://www.10cc.world/biography"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "validation": {
+    "internal": "47 distinct stems, IDs and four-option sets; source-tagged.",
+    "archive": "Uploaded master ZIP has 899 pack files. Loaded bank index of 94,206 records identifies six direct 10cc song-to-artist questions (22,25,27,31), one Wax member question (55), plus cross-subject questions in 821 and 855. Those facts not repeated in this batch. Exact and broader semantic comparisons remain outstanding.",
+    "coverage": "First pass using official band biography, band discography and UK Official Charts; deeper album tracks, singles/B-sides, pre-band and solo catalogue, awards, international chart history, recordings and picture/lyrics checks remain."
+  }
+}
