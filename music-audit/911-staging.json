@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "138 provisional written questions. Added sourced individual career, theatre, group side-project, international editions and B-side facts. Internal checks passed. Factual review of earlier track credits and complete duplicate validation still outstanding.",
+  "status": "138 provisional written questions. Archive ID and normalized stem hash comparison passed against 94,498 entries; newer master music packs 869, 871, 873 and 112 staging checked. Official Charts UK singles/album/video figures, album credit tables, early career and selected reunion/tour facts reviewed. 24 questions flagged for targeted source review, not deleted. Full newer TV/film/staging comparison and other individual source checks pending.",
   "originalPacks": [
     83
   ],
@@ -3218,9 +3218,9 @@
     }
   ],
   "remaining": [
-    "Review first-pass album credits, ambiguous chart details and current tour facts; confirm individual questions against sources",
-    "Complete archive, newer master and staging duplicate comparisons",
-    "Picture: seek clear logo-free image or mask backdrop while documenting changes and preserving share-alike licence; actual JPEG download unavailable this pass. Album cover permissions outstanding."
+    "Resolve 24 flagged facts and remaining individual factual checks",
+    "Compare newer film and television packs, other artist staging files and semantic candidates",
+    "Pictures: three licensed candidates, actual JPEG unavailable; album-cover permissions unresolved"
   ],
   "validation": [
     {
@@ -3261,6 +3261,76 @@
       ],
       "internal": "All 138 IDs and normalized stems unique; all four-option answers valid.",
       "limitation": "Earlier factual questions and complete bank checks remain open."
+    },
+    {
+      "archive": {
+        "questions": 94498,
+        "packs": 901,
+        "method": "FNV-1a hashes of normalized stems and exact IDs compared for all 138 questions",
+        "conflicts": 0,
+        "related": "Confirmed five artist-answer questions in Pack 83 and Celebrity Juice guest question in 749."
+      },
+      "newerMusicPacks": [
+        {
+          "pack": 869,
+          "count": 196,
+          "stemCount": 196,
+          "conflicts": []
+        },
+        {
+          "pack": 871,
+          "count": 190,
+          "stemCount": 190,
+          "conflicts": []
+        },
+        {
+          "pack": 873,
+          "count": 143,
+          "stemCount": 143,
+          "conflicts": []
+        }
+      ],
+      "staging112": {
+        "count": 161,
+        "conflicts": 0
+      },
+      "sourceReview": [
+        "https://www.officialcharts.com/artist/32786/911/",
+        "https://en.wikipedia.org/wiki/The_Journey_(911_album)",
+        "https://en.wikipedia.org/wiki/Moving_On_(911_album)",
+        "https://en.wikipedia.org/wiki/There_It_Is_(911_album)",
+        "https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)",
+        "https://en.wikipedia.org/wiki/911_discography",
+        "https://www.ukmusicreviews.co.uk/interviews/interview-jimmy-constable/",
+        "https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+      ],
+      "heldForSourceReview": [
+        "music_21141",
+        "music_21156",
+        "music_21163",
+        "music_21165",
+        "music_21166",
+        "music_21167",
+        "music_21168",
+        "music_21169",
+        "music_21178",
+        "music_21180",
+        "music_21181",
+        "music_21183",
+        "music_21184",
+        "music_21185",
+        "music_21186",
+        "music_21187",
+        "music_21188",
+        "music_21127",
+        "music_21126",
+        "music_21132",
+        "music_21133",
+        "music_21137",
+        "music_21142",
+        "music_21143"
+      ],
+      "limitation": "No exhaustive semantic comparison or complete individual source verification claimed; other newer packs and staging files remain."
     }
   ],
   "pictureCandidate": {
@@ -3288,5 +3358,31 @@
         "issue": "Low clarity of performers"
       }
     ]
-  }
+  },
+  "heldForSourceReview": [
+    "music_21141",
+    "music_21156",
+    "music_21163",
+    "music_21165",
+    "music_21166",
+    "music_21167",
+    "music_21168",
+    "music_21169",
+    "music_21178",
+    "music_21180",
+    "music_21181",
+    "music_21183",
+    "music_21184",
+    "music_21185",
+    "music_21186",
+    "music_21187",
+    "music_21188",
+    "music_21127",
+    "music_21126",
+    "music_21132",
+    "music_21133",
+    "music_21137",
+    "music_21142",
+    "music_21143"
+  ]
 }
