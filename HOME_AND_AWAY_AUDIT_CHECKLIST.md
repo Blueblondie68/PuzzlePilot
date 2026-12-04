@@ -1,0 +1,18 @@
+# Home and Away audit checklist
+
+Australian original broadcast dates determine year assignment. The five even packs below were free in the GitHub pack trees, indexes and checklists before drafting. The branch starts from master. Existing questions and IDs are retained.
+
+| Australian year | Pack | New questions | Coverage | Status |
+| --- | --- | ---: | --- | --- |
+| 1988 | 978 | 57 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, cast, credits and theme | Committed |
+| 1989 | 980 | | | Pending |
+| 1990 | 982 | | | Pending |
+| 1991 | 984 | | | Pending |
+| 1992 | 986 | | | Pending |
+
+## 1988
+
+- The pilot is distinguished from numbered episode 1. The Australian premiere is documented in the contemporary TV Week listing reproduced by Television.AU. The NFSA title sequence supplies the music credits. Screen Australia supplies the series development credit.
+- Episode guide and storyline review included early school and foster-family subplots, the Macklin developments, the McPhees, and the end-of-year parentage cliffhanger. The pilot's cast and guest cast are sourced from its individual episode record.
+- The NFSA catalogue identifies a 91-minute telemovie, while a fan-guide note calls the pilot an hour long. The question set omits a running-time question. Awards are assigned by Australian ceremony year.
+- IDs tv_59926–tv_59982 passed structural, unique-ID and normalised wording checks against 96,204 bank records. Related existing facts about Channel 5 scheduling, a 1995 Logie and a 1991 Busman's Holiday crossover were preserved.
