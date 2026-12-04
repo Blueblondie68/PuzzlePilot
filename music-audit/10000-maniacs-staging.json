@@ -3738,6 +3738,105 @@
       ],
       "picture": "Commons source and licence confirmed again at https://commons.wikimedia.org/wiki/File:10,000_Maniacs.jpg. Both curl and direct download failed, DNS unavailable. No JPEG staged.",
       "scope": "Targeted direct source retrieval; no changes to questions, IDs or holds. Full factual/semantic and coverage sign-off remains open."
+    },
+    "dec4AlbumSourceReconciliation": {
+      "date": "2026-12-04",
+      "groups": [
+        {
+          "ids": [
+            "music_21339",
+            "music_21412",
+            "music_21413",
+            "music_21414",
+            "music_21415",
+            "music_21416",
+            "music_21417",
+            "music_21418",
+            "music_21419",
+            "music_21440"
+          ],
+          "sources": [
+            "https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html",
+            "https://www.allmusic.com/album/our-time-in-eden-mw0000085508"
+          ],
+          "note": "Track-level credits directly inspected; producer, horn section, string quartet, harmonica, violin, viola, percussion and songwriting support the existing answers."
+        },
+        {
+          "ids": [
+            "music_21392",
+            "music_21393",
+            "music_21394",
+            "music_21395",
+            "music_21397"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat",
+            "https://www.allmusic.com/album/the-earth-pressed-flat-mw0000666002"
+          ],
+          "note": "Track list, hidden track, lyric credits, packaging credit and prior single releases checked; primary sleeve evidence still desirable."
+        },
+        {
+          "ids": [
+            "music_21346",
+            "music_21347",
+            "music_21348",
+            "music_21377",
+            "music_21427",
+            "music_21428"
+          ],
+          "sources": [
+            "https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition",
+            "https://theseconddisc.com/2024/07/23/10000-maniacs-mtv-unplugged-expanded/"
+          ],
+          "note": "Label announcement and retrospective corroborate expanded edition, guests, covers and recording venue."
+        },
+        {
+          "ids": [
+            "music_21382",
+            "music_21383"
+          ],
+          "sources": [
+            "https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+          ],
+          "note": "Band release description explicitly confirms Erickson and Ramsey/Lombardo facts."
+        },
+        {
+          "ids": [
+            "music_21358",
+            "music_21388"
+          ],
+          "sources": [
+            "https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+          ],
+          "note": "Label release description confirms traditional repertoire and Lombardo's participation."
+        },
+        {
+          "ids": [
+            "music_21430",
+            "music_21431",
+            "music_21432"
+          ],
+          "sources": [
+            "https://recordstoreday.com/SpecialRelease/20288",
+            "https://www.roughtrade.com/product/10-000-maniacs/candy-everybody-wants-the-complete-elektra-studio-albums-record-store-day-black-friday-2026-rp"
+          ],
+          "note": "Release listing and retailer confirm box title, 6LP format and Merchant packaging."
+        },
+        {
+          "ids": [
+            "music_21376",
+            "music_21381",
+            "music_21444"
+          ],
+          "sources": [
+            "https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd",
+            "https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+          ],
+          "note": "Retrospective track list and recording notes corroborate these items."
+        }
+      ],
+      "scope": "31 unique IDs in this review, overlapping earlier checks; no question edits. Source checks based on directly retrieved web results. Not comprehensive sign-off.",
+      "picture": "Retried original Commons JPEG with curl; DNS failure (could not resolve upload.wikimedia.org). No JPEG obtained or ID allocated."
     }
   },
   "reviewHoldIds": [
