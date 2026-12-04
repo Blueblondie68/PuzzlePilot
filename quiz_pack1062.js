@@ -1,0 +1,555 @@
+// PuzzlePilot — Pack 1062: Neighbours television audit
+'use strict';
+
+module.exports = [
+    {
+        "id": "tv_61780",
+        "question": "Who swims towards shore after being stranded during a modelling shoot with Jane and Mike in the 1988 opener?",
+        "answers": [
+            "Scott",
+            "Henry",
+            "Shane",
+            "Paul"
+        ],
+        "correctAnswer": "Scott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Premiere",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61781",
+        "question": "Whose intervention inadvertently gives Malcolm cold feet before he can remarry Eileen?",
+        "answers": [
+            "Madge’s",
+            "Mrs Mangel’s",
+            "Helen’s",
+            "Beverly’s"
+        ],
+        "correctAnswer": "Mrs Mangel’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Relationship",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61782",
+        "question": "What does Madge strike while Henry is teaching her to drive her raffle prize?",
+        "answers": [
+            "A letterbox",
+            "A street sign",
+            "A fire hydrant",
+            "A garden wall"
+        ],
+        "correctAnswer": "A fire hydrant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61783",
+        "question": "Which two children run away when they come to Erinsborough for Jim and Beverly’s wedding?",
+        "answers": [
+            "Nick and Sharon",
+            "Lucy and Scott",
+            "Joe and Toby",
+            "Todd and Katie"
+        ],
+        "correctAnswer": "Todd and Katie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Family",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61784",
+        "question": "What valuable item does Charlene find while working on a customer’s car?",
+        "answers": [
+            "A gold watch",
+            "An old coin",
+            "A pocket compass",
+            "A silver brooch"
+        ],
+        "correctAnswer": "An old coin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61785",
+        "question": "Who are the other occupants of the car in the crash that leaves Daphne in a coma?",
+        "answers": [
+            "Jane and Mike",
+            "Des and Scott",
+            "Gail and Jamie",
+            "Eileen and Malcolm"
+        ],
+        "correctAnswer": "Gail and Jamie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61786",
+        "question": "What financial setback prompts Harold to call off his wedding plans early in 1988?",
+        "answers": [
+            "He loses his Coffee Shop lease",
+            "He has to repay a bank loan",
+            "He loses the deposit on a house",
+            "He loses his shares"
+        ],
+        "correctAnswer": "He loses his shares",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Relationship",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61787",
+        "question": "Who is the mother of Amy, the daughter Paul discovers he has in 1988?",
+        "answers": [
+            "Nina Williams",
+            "Gail Robinson",
+            "Susan Cole",
+            "Melanie Pearson"
+        ],
+        "correctAnswer": "Nina Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Family",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61788",
+        "question": "Under what name does Harold write an advice column for the Erinsborough News?",
+        "answers": [
+            "Dear Marjorie",
+            "Ask Edie",
+            "Dear Georgette",
+            "Ask Nell"
+        ],
+        "correctAnswer": "Dear Georgette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Workplace",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61789",
+        "question": "Who gives Charlene driving lessons in Brisbane and briefly becomes involved with her?",
+        "answers": [
+            "Mark Granger",
+            "John Worthington",
+            "Greg Cooper",
+            "Steve Fisher"
+        ],
+        "correctAnswer": "Steve Fisher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Supporting character",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61790",
+        "question": "What job does Des hire Bronwyn Davies to do when she arrives in 1988?",
+        "answers": [
+            "Babysit Jamie",
+            "Work behind the bar",
+            "Write his correspondence",
+            "Manage the Coffee Shop"
+        ],
+        "correctAnswer": "Babysit Jamie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Occupation",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61791",
+        "question": "Who change the street sign to Robinson Street during the dispute over its name?",
+        "answers": [
+            "Nick and Sharon",
+            "Todd and Katie",
+            "Henry and Joe",
+            "Jane and Mike"
+        ],
+        "correctAnswer": "Todd and Katie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61792",
+        "question": "What household appliance does Madge give Charlene as she packs for Brisbane?",
+        "answers": [
+            "A kettle",
+            "A radio",
+            "An iron",
+            "A hairdryer"
+        ],
+        "correctAnswer": "A hairdryer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1988/0777.htm"
+        ]
+    },
+    {
+        "id": "tv_61793",
+        "question": "Who directed episode 777, Charlene’s departure?",
+        "answers": [
+            "Tony Osicka",
+            "Kendal Flanagan",
+            "Gary Conway",
+            "Roy Hardy"
+        ],
+        "correctAnswer": "Tony Osicka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1988/0777.htm"
+        ]
+    },
+    {
+        "id": "tv_61794",
+        "question": "Whom does a gun found in Nell’s yard belong to?",
+        "answers": [
+            "Harold Bishop",
+            "Joe Mangel",
+            "Henry Ramsay",
+            "Steve Fisher"
+        ],
+        "correctAnswer": "Joe Mangel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Family",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61795",
+        "question": "Who is behind the graffiti at Jim’s workshop?",
+        "answers": [
+            "Todd Landers",
+            "Toby Mangel",
+            "Nick Page",
+            "Steve Fisher"
+        ],
+        "correctAnswer": "Nick Page",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61796",
+        "question": "What starts the Coffee Shop fire after Sharon’s friends give her something at work?",
+        "answers": [
+            "A discarded cigarette",
+            "A faulty kettle",
+            "A candle in the storeroom",
+            "A dropped match"
+        ],
+        "correctAnswer": "A discarded cigarette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61797",
+        "question": "Which aunt tries to make Bronwyn and Sharon return to Narabri?",
+        "answers": [
+            "Nell Mangel",
+            "Edie Chubb",
+            "Hilary Robinson",
+            "Beverly Marshall"
+        ],
+        "correctAnswer": "Edie Chubb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Supporting character",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61798",
+        "question": "What does Sharon put in Mrs Mangel’s contest cake?",
+        "answers": [
+            "Salt",
+            "Mustard",
+            "Vinegar",
+            "Lemon peel"
+        ],
+        "correctAnswer": "Vinegar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61799",
+        "question": "Which bad influence does Todd run off with just before Helen’s stroke?",
+        "answers": [
+            "Nick",
+            "Steve",
+            "Toby",
+            "Skinner"
+        ],
+        "correctAnswer": "Skinner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Supporting character",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61800",
+        "question": "What happens to one of the two valuable matching statuettes when Katie gets hold of it?",
+        "answers": [
+            "She gives it to Edie",
+            "She sells it at a garage sale",
+            "She leaves it at the Coffee Shop",
+            "She loses it in the garden"
+        ],
+        "correctAnswer": "She sells it at a garage sale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/1988.htm"
+        ]
+    },
+    {
+        "id": "tv_61801",
+        "question": "Who proposes to Jane in the Australian 1988 season finale?",
+        "answers": [
+            "Mike Young",
+            "Des Clarke",
+            "Mark Granger",
+            "Henry Ramsay"
+        ],
+        "correctAnswer": "Mark Granger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Finale",
+            "Source: https://perfectblend.net/magic/1988/0876.htm"
+        ]
+    },
+    {
+        "id": "tv_61802",
+        "question": "What kind of present does Noelene send Toby in episode 876?",
+        "answers": [
+            "A toy car",
+            "A football",
+            "A board game",
+            "Clothes"
+        ],
+        "correctAnswer": "Clothes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1988/0876.htm"
+        ]
+    },
+    {
+        "id": "tv_61803",
+        "question": "Which Neighbours performer won a Gold Logie at the age of 19 in 1988?",
+        "answers": [
+            "Kylie Minogue",
+            "Jason Donovan",
+            "Annie Jones",
+            "Guy Pearce"
+        ],
+        "correctAnswer": "Kylie Minogue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Awards",
+            "Source: https://newikis.com/en/List_of_awards_and_nominations_received_by_Neighbours"
+        ]
+    },
+    {
+        "id": "tv_61804",
+        "question": "Which Neighbours actress was a Most Popular New Talent nominee at the 1988 Logies?",
+        "answers": [
+            "Kylie Minogue",
+            "Elaine Smith",
+            "Annie Jones",
+            "Anne Haddy"
+        ],
+        "correctAnswer": "Annie Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Talent"
+        ]
+    }
+];
