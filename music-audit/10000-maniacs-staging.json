@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "135 written candidates ready for user review; two semantic duplicates held. 137 drafts retained with original IDs. Further coverage and licensed photograph outstanding; no live connection.",
+  "status": "135 written questions approved and connected on master; Render deployment unverified. Two semantic duplicates held, photograph and wider research outstanding.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -3186,9 +3186,9 @@
     }
   ],
   "remaining": [
-    "User approval and final current-head validation before connecting written selection.",
-    "Further research into detailed tour history, lesser awards and wider solo discographies; no claim of exhaustive catalogue coverage.",
-    "Licensed photograph JPEG and attribution outstanding; separate picture audit."
+    "Render approval/deployment confirmation.",
+    "Licensed photograph download and attribution.",
+    "Further detailed tours, awards and solo-discography research."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -4266,5 +4266,16 @@
     "licenseReview": "Commons FlickreviewR confirmed on 4 August 2011",
     "dimensions": "444 x 350",
     "status": "Retry 4 December failed: curl could not resolve upload.wikimedia.org. No JPEG or picture ID staged. Keep separate from written selection."
+  },
+  "deployment": {
+    "commit": "90194497a7dc0121e70994c27fdd595df37f82ea",
+    "pack": 836,
+    "approvedWritten": 135,
+    "held": [
+      "music_21433",
+      "music_21349"
+    ],
+    "loaderVerified": true,
+    "renderStatus": "User approval/deployment confirmation pending"
   }
 }
