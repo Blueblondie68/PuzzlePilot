@@ -573,5 +573,49 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/neighbourhood/bio/gaffney-damon.htm"
         ]
+    },
+    {
+        "id": "tv_62746",
+        "question": "What does Toadie claim Joel does for a living when they meet Dee and Vanessa in episode 3459?",
+        "answers": [
+            "Is a famous Argentinian footballer",
+            "Runs a Sydney law firm",
+            "Designs racing cars in Italy",
+            "Presents a sports programme in New Zealand"
+        ],
+        "correctAnswer": "Is a famous Argentinian footballer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2000/3459.htm"
+        ]
+    },
+    {
+        "id": "tv_62747",
+        "question": "Who wrote the episode in which Dione Bliss first appears?",
+        "answers": [
+            "Kelly LeFever",
+            "Jeff Truman",
+            "Piet Collins",
+            "Sarah Mayberry"
+        ],
+        "correctAnswer": "Jeff Truman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2000/3459.htm"
+        ]
     }
 ];
