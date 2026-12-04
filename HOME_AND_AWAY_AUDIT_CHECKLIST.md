@@ -38,3 +38,19 @@ Australian episodes 911–1145. Episode files and the marriage register establis
 The public episode guide varies from full synopses with guest credits to one-line listings; accessible contemporary programme listings were used to corroborate the pilot. The questions use facts supported by the available records. This audit cannot establish scene-level coverage of every instalment from the public synopses. The 1988 Alex Papps Logie is indexed under Home and Away by Screen Australia, but the contemporary TV Week result credits The Henderson Kids II. It is excluded as a Home and Away award.
 
 The 1988 follow-up covers Alf and Ailsa’s off-screen wedding, Miss Molloy, smaller school and relationship scenes, and the direction award listed by Screen Australia. Six questions (tv_60201–tv_60206) passed checks against 96,479 records. The initial 57 questions were retained.
+
+## 1993–1997 continuation
+
+Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and indexes before drafting.
+
+| Australian year | Pack | New questions | Coverage | Status |
+| --- | --- | ---: | --- | --- |
+| 1993 | 988 | 44 | Irene’s return, Shane’s detention, Sarah and Tug, school musical, Dale, Bobby and Greg, newcomer credits and awards | Committed |
+| 1994 | 990 | | | Pending |
+| 1995 | 992 | | | Pending |
+| 1996 | 994 | | | Pending |
+| 1997 | 996 | | | Pending |
+
+### 1993
+
+Australian episodes 1146–1375. The archive provides detailed scripts or summaries for selected school, foster-family and bereavement plots. The finale entry verifies its credits and synopsis, with no extended summary. IDs tv_60207–tv_60250 passed checks against 96,485 bank records. Existing soap questions, including the 1995 Most Popular Series Logie and the 1991 crossover, were retained.
