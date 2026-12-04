@@ -419,5 +419,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2000/3680.htm"
         ]
+    },
+    {
+        "id": "tv_62124",
+        "question": "Which Neighbours performer was nominated for Most Popular New Female Talent in 2000?",
+        "answers": [
+            "Holly Valance",
+            "Madeleine West",
+            "Carla Bonner",
+            "Brooke Satchwell"
+        ],
+        "correctAnswer": "Holly Valance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Awards and production",
+            "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Female_Talent"
+        ]
     }
 ];
