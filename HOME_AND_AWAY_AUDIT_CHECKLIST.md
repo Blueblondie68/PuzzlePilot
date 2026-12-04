@@ -299,17 +299,17 @@ Pack 1054 uses IDs tv_61615–tv_61645. Four distinct options per question, IDs 
 | --- | --- | ---: |
 | 1988–1997 | 978–996 | 527 |
 | 1998–2017 | 998–1036 | 942 |
-| 2018–2026 to 3 December | 1038–1054 | 275 |
-| **Total** | **39 annual packs** | **1,744** |
+| 2018–2026 to 3 December | 1038–1054 | 279 |
+| **Total** | **39 annual packs** | **1,748** |
 
-Counts were reconciled against the exported question arrays. The 39 packs contain one continuous ID range, tv_59926–tv_61669. The continuation preserves all earlier pack files. The totals cover the dedicated annual audit packs and their included specials.
+Counts were reconciled against the exported question arrays. The 39 packs contain one continuous ID range, tv_59926–tv_61673. The continuation preserves all earlier pack files. The totals cover the dedicated annual audit packs and their included specials.
 
 ### Outstanding coverage and update point
 
 - The pilot running-time discrepancy and the conflicting 1988 Alex Papps award attribution remain documented above. These details were excluded from the questions.
 - The 2002 anniversary-number conflict and the 2011 rescheduled episode dating discrepancy remain documented in their respective years.
 - Some public listings provide only short synopses, and the monthly displays can omit instalments present in the year index or individual archive. The annual packs cover selected verified episode facts. Scene-by-scene coverage, full guest billings and minor threads without detailed recaps remain uneven, especially in the early years and later episodes listed only by synopsis.
-- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61670**.
+- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61674**.
 
 ## Targeted episode and guest coverage
 
@@ -322,3 +322,4 @@ The second pass sampled individual instalments outside the original episode-ques
 | 2020 | 1042 | 4 | 28 | tv_61657–tv_61660 | 28 | 28 |
 | 2021 | 1044 | 5 | 31 | tv_61661–tv_61665 | 32 | 25 |
 | 2022 | 1046 | 4 | 30 | tv_61666–tv_61669 | 33 | 25 |
+| 2023 | 1048 | 4 | 32 | tv_61670–tv_61673 | 31 | 24 |

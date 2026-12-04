@@ -617,5 +617,93 @@ module.exports = [
             "Awards",
             "Source: https://www.backtothebay.net/news/2023/06/19/logies-2023-home-and-away-bags-6-nominations/"
         ]
+    },
+    {
+        "id": "tv_61670",
+        "question": "Who plays Andrew Lawrence in 2023?",
+        "answers": [
+            "Joshua Hewson",
+            "Elijah Williams",
+            "Adam Sollis",
+            "Orpheus Pledger"
+        ],
+        "correctAnswer": "Joshua Hewson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2023",
+            "Home and Away (2023)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2023/episode-8032/"
+        ]
+    },
+    {
+        "id": "tv_61671",
+        "question": "Who plays Kate Vella, the woman linked to Andrew Lawrence’s past?",
+        "answers": [
+            "Matilda Brown",
+            "Ruby Maishman",
+            "Amali Golden",
+            "Alex Malone"
+        ],
+        "correctAnswer": "Ruby Maishman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2023",
+            "Home and Away (2023)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2023/episode-8044/"
+        ]
+    },
+    {
+        "id": "tv_61672",
+        "question": "What specially made gift does Bree give Remi before Lyrik’s album launch?",
+        "answers": [
+            "A framed album poster",
+            "An engraved guitar pick",
+            "A vinyl copy of the album",
+            "A printed book of the lyrics"
+        ],
+        "correctAnswer": "A vinyl copy of the album",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2023",
+            "Home and Away (2023)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2023/episode-8089/"
+        ]
+    },
+    {
+        "id": "tv_61673",
+        "question": "Who plays Zara Campbell, who comes to Summer Bay looking for Mali in 2023?",
+        "answers": [
+            "Amali Golden",
+            "Alex Malone",
+            "Ruby Maishman",
+            "Matilda Brown"
+        ],
+        "correctAnswer": "Matilda Brown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2023",
+            "Home and Away (2023)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2023/episode-8135/"
+        ]
     }
 ];
