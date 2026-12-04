@@ -5,7 +5,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 | Australian year | Pack | New questions | Coverage | Status |
 | --- | --- | ---: | --- | --- |
 | 1988 | 978 | 57 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, cast, credits and theme | Committed |
-| 1989 | 980 | | | Pending |
+| 1989 | 980 | 55 | Bobby’s parentage and wedding, Macklin pressure, Dodge and Viv, Duncan, Emma, Image, Morag’s harassment and the shark | Committed |
 | 1990 | 982 | | | Pending |
 | 1991 | 984 | | | Pending |
 | 1992 | 986 | | | Pending |
@@ -16,3 +16,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 - Episode guide and storyline review included early school and foster-family subplots, the Macklin developments, the McPhees, and the end-of-year parentage cliffhanger. The pilot's cast and guest cast are sourced from its individual episode record.
 - The NFSA catalogue identifies a 91-minute telemovie, while a fan-guide note calls the pilot an hour long. The question set omits a running-time question. Awards are assigned by Australian ceremony year.
 - IDs tv_59926–tv_59982 passed structural, unique-ID and normalised wording checks against 96,204 bank records. Related existing facts about Channel 5 scheduling, a 1995 Logie and a 1991 Busman's Holiday crossover were preserved.
+
+## 1989
+
+The Australian opening and closing episodes are 229 and 448. The season review was used with individual records, including the wedding’s guest and production credits, and cast and character lists. The Screen Australia record confirms Nicolle Dickson’s Logie. The 1989 cliffhanger is separated from the 1990 resolution. IDs tv_59983–tv_60037 passed checks against 96,261 records. Guide entries vary in detail across the year.
