@@ -309,5 +309,137 @@ module.exports = [
             "Awards",
             "Source: https://ew.com/2025-daytime-emmy-nominees-full-list-11769454"
         ]
+    },
+    {
+        "id": "tv_62566",
+        "question": "Which two developments compete to attract the Ramsay Street residents in the 2025 finale?",
+        "answers": [
+            "Robinson Towers and Ramsay Hills",
+            "Eirini Rising and Robinson Towers",
+            "Ramsay Hills and Eclipse Apartments",
+            "Robinson Towers and Lassiter’s Village"
+        ],
+        "correctAnswer": "Robinson Towers and Ramsay Hills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Business",
+            "Source: https://en.wikipedia.org/wiki/Episode_9363_%28Neighbours%29"
+        ]
+    },
+    {
+        "id": "tv_62567",
+        "question": "Who tells Susan there may be a way to save Ramsay Street after she leaves the presentation?",
+        "answers": [
+            "Roxy Canning",
+            "Annalise Hartman",
+            "Vera Punt",
+            "Mackenzie Hargreaves"
+        ],
+        "correctAnswer": "Annalise Hartman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Finale",
+            "Source: https://en.wikipedia.org/wiki/Episode_9363_%28Neighbours%29"
+        ]
+    },
+    {
+        "id": "tv_62568",
+        "question": "What name do Holly and Andrew choose for the son they have lost?",
+        "answers": [
+            "Dex",
+            "Jimmy",
+            "River",
+            "Hugo"
+        ],
+        "correctAnswer": "River",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://en.wikipedia.org/wiki/Episode_9363_%28Neighbours%29"
+        ]
+    },
+    {
+        "id": "tv_62569",
+        "question": "Which couple announce a pregnancy to their family in the final instalment?",
+        "answers": [
+            "Mackenzie and Haz",
+            "Cara and Remi",
+            "Holly and Andrew",
+            "Krista and Leo"
+        ],
+        "correctAnswer": "Krista and Leo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://en.wikipedia.org/wiki/Episode_9363_%28Neighbours%29"
+        ]
+    },
+    {
+        "id": "tv_62570",
+        "question": "Which two characters join Susan on Ramsay Street in the final scene?",
+        "answers": [
+            "Shane and Max",
+            "Karl and Paul",
+            "Karl and Shane",
+            "Paul and Jimmy"
+        ],
+        "correctAnswer": "Karl and Paul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Finale",
+            "Source: https://www.nationalworld.com/culture/television/how-did-neighbours-finale-end-australian-soap-opera-concludes-after-36-years-5439079"
+        ]
+    },
+    {
+        "id": "tv_62571",
+        "question": "Who is Eric Linwell’s accomplice when JJ is held captive in the final week?",
+        "answers": [
+            "Sebastian Metcalfe",
+            "Darcy Tyler",
+            "Ricky Denham",
+            "Rafe Fox"
+        ],
+        "correctAnswer": "Ricky Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Supporting character",
+            "Source: https://www.backtothebay.net/news/2025/12/11/neighbours-airs-its-final-ever-episode-with-a-big-cliffhanger/"
+        ]
     }
 ];
