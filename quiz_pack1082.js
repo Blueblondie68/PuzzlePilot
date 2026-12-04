@@ -595,5 +595,27 @@ module.exports = [
             "Family",
             "Source: https://perfectblend.net/magic/1998/3220.htm"
         ]
+    },
+    {
+        "id": "tv_62280",
+        "question": "Who played Lily Madigan, the elderly woman Anne helps resist developers?",
+        "answers": [
+            "Alethea McGrath",
+            "June Salter",
+            "Myra De Groot",
+            "Anne Haddy"
+        ],
+        "correctAnswer": "Alethea McGrath",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/madigan-lily.htm"
+        ]
     }
 ];
