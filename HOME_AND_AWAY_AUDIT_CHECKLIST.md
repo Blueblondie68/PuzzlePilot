@@ -49,7 +49,7 @@ Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and in
 | 1994 | 990 | 48 | Dylan, Nathan, the Ross finances, school and foster stories, guest cast, Rebecca’s recast, Roxy, titles and Logies | Committed |
 | 1995 | 992 | 48 | Wedding and caravan fire, the seaplane crash, the bushfire and Dodge, late-year relationships and cliffhangers, guest cast and awards | Committed |
 | 1996 | 994 | 50 | Shane’s death, the flood and earthquake, Marilyn and Donald’s wedding, school and foster plots, cast and writing awards | Committed |
-| 1997 | 996 | | | Pending |
+| 1997 | 996 | 56 | Chloe and Brad, Irene and baby Paul, the Roberts and Welles families, foster plots, Cyclone Raymond, the beach wedding, titles and awards | Committed |
 
 ### 1993
 
@@ -66,3 +66,9 @@ Australian episodes 1606–1835. The extended wedding summary supplied supportin
 ### 1996
 
 Australian episodes 1836–2065. The Australian Writers’ Guild confirms the AWGIE winner and the episode number. The production and nominations references differ in presentation for the AFI entries, so the question tests a listed nomination. The UK omission of the school hostage episode was recorded separately from Australian chronology. IDs tv_60347–tv_60396 passed checks against 96,625 records.
+
+### 1997
+
+Australian episodes 2066–2295. The opening episode, cyclone listings, the July episode and the wedding finale supplied episode-level details and guest credits. The Australian Writers’ Guild verifies the award for episode 2065, assigned here by ceremony year even though the episode belongs to the 1996 run. Episode entries without extended summaries were used only for the facts supported by their synopses and credits. IDs tv_60397–tv_60452 passed checks against 96,675 records.
+
+The five packs add 246 questions. Pack numbers, question IDs, normalised wording and options were validated against the branch snapshots. Related questions were reviewed for repeated facts. Public records do not provide full scene summaries for every episode.
