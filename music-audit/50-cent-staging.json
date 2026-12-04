@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "190 written questions staged. All 190 passed ZIP archive ID and normalised stem hash comparison (94,498 records), internal checks and new catalogue sources recorded. Latest 39 require master-delta and other staging checks; semantic and wider factual review and actual licensed picture outstanding. No loader connection.",
+  "status": "190 written questions retained; full live-bank and 43 other artist staging checks recorded before a single clarity edit. Revised stem archive checked; remaining branch comparisons, revised-stem delta checks and exhaustive factual/semantic coverage not certified. Picture download failed. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -29,7 +29,7 @@
   "proposedIds": {
     "first": "music_20706",
     "last": "music_20895",
-    "status": "music_20706–music_20895 clear against 94,498 archived questions; latest 39 pending master-delta and other staging checks."
+    "status": "music_20706–music_20895 clear against recorded live-bank snapshot and 43 other artist staging files; other branch versions not exhaustively checked."
   },
   "questions": [
     {
@@ -3394,7 +3394,7 @@
       "id": "music_20852",
       "category": "Music",
       "topic": "50 Cent",
-      "question": "Which singer guests on the closing standard-album track Could've Been You?",
+      "question": "Which singer features on Could've Been You on Shady Records' track listing for Before I Self Destruct?",
       "answers": [
         "Ne-Yo",
         "Akon",
@@ -4625,6 +4625,65 @@
         "matches": 0,
         "method": "Node loaded every quiz pack; compared all 190 FNV-1a normalised stem hashes and IDs music_20706–music_20895."
       }
+    },
+    "dec4ExpandedComparison": {
+      "liveBank": {
+        "archive": {
+          "records": 94498,
+          "files": 901,
+          "newest39Rechecked": true,
+          "matches": 0
+        },
+        "masterDelta": {
+          "ref": "7ffed22ca840306e72f5f47712606289252eac20",
+          "files": 52,
+          "records": 3254,
+          "matches": 0
+        }
+      },
+      "otherArtistStaging": {
+        "ref": "2f27ffd66a9ba2336c88e83853e5b8f48a68721a",
+        "files": 43,
+        "questionRecords": 3045,
+        "matches": 0
+      },
+      "relatedFacts": {
+        "archive": [
+          "music_19822",
+          "music_19825",
+          "film_9474"
+        ],
+        "staging": [
+          "music_19822",
+          "music_19825"
+        ],
+        "newerLivePacks": [],
+        "review": "Three previously recorded facts remain distinct from new question topics."
+      },
+      "revised": {
+        "id": "music_20852",
+        "reason": "Release variants differ; specify label listing rather than standard-album closing track.",
+        "archiveMatches": 0,
+        "internalMatches": 0,
+        "remaining": "Revised stem still needs master delta and staging comparison."
+      },
+      "sourceReview": {
+        "sources": [
+          "https://www.officialcharts.com/artist/12550/50-cent/",
+          "https://www.xxlmag.com/50-cent-animal-ambition-producers-interview/",
+          "https://www.qobuz.com/us-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003",
+          "https://www.qobuz.com/gb-en/album/no-one-told-us-50-cent-feat-leon-thomas/f6g3fo5q9hasq",
+          "https://music.apple.com/us/album/no-one-told-us-extended-version-feat-leon-thomas-fetty/1893128418",
+          "https://www.nme.com/news/music/50-cent-170-1383681",
+          "https://www.shadyrecords.com/album/before-i-self-destruct/",
+          "https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
+          "https://www.theguardian.com/culture/2003/aug/29/awardsandprizes",
+          "https://allhiphop.com/news/50-cent-dominates-billboard-awards/"
+        ],
+        "scope": "Targeted source review; not independent verification of every individual question."
+      },
+      "parallelBranches": "Compared branch file listings. Neighbours checklist reports tv_61687–tv_62563, disjoint namespace; film and Home and Away staged file listings reviewed, not exhaustive comparisons of branch versions. Picture branch has no file named 50 Cent; full picture-file comparison remains outstanding.",
+      "picture": "Commons confirms Alex Const, CC BY 2.0. Direct JPEG download failed. No image staged."
     }
   },
   "pictureCandidate": {
