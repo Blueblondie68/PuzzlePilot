@@ -551,5 +551,49 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1992/1825.htm"
         ]
+    },
+    {
+        "id": "tv_62738",
+        "question": "Who tells the police that she saw someone behind the curtains at number 32 in episode 1592?",
+        "answers": [
+            "Madge Bishop",
+            "Brenda Riley",
+            "Pam Willis",
+            "Dorothy Burke"
+        ],
+        "correctAnswer": "Madge Bishop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1992/1592.htm"
+        ]
+    },
+    {
+        "id": "tv_62739",
+        "question": "Who accompanies Faye to choose her wedding dress in episode 1592?",
+        "answers": [
+            "Helen Daniels",
+            "Pam Willis",
+            "Madge Bishop",
+            "Brenda Riley"
+        ],
+        "correctAnswer": "Pam Willis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1992/1592.htm"
+        ]
     }
 ];
