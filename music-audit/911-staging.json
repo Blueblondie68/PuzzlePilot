@@ -3220,7 +3220,7 @@
   "remaining": [
     "Review first-pass album credits, ambiguous chart details and current tour facts; confirm individual questions against sources",
     "Complete archive, newer master and staging duplicate comparisons",
-    "Download licensed group JPEG, prepare picture question, check album cover permissions"
+    "Picture: seek clear logo-free image or mask backdrop while documenting changes and preserving share-alike licence; actual JPEG download unavailable this pass. Album cover permissions outstanding."
   ],
   "validation": [
     {
@@ -3264,11 +3264,29 @@
     }
   ],
   "pictureCandidate": {
-    "source": "https://commons.wikimedia.org/wiki/File:911_band_(1).jpg",
-    "author": "Ian G Shingler",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "description": "911 performing at Durham Pride, May 2025",
-    "status": "Licence confirmed on Commons; JPEG and question not yet saved. Preserve attribution and share-alike terms."
+    "status": "Three CC-licensed group photographs verified. Durham Pride images both show the band's name on the backdrop; unsuitable unmodified for group identification. Glasgow SECC image has no obvious name but faces are distant and blurred. Original JPEG download failed in current environment; no image/question staged.",
+    "candidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:911_band_(1).jpg",
+        "author": "Ian G Shingler",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "issue": "Prominent 911 logo"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:911_band_(2).jpg",
+        "author": "Ian G Shingler",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "issue": "Prominent 911 logo"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:911_live_at_the_SECC.jpg",
+        "author": "Unreal7",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "issue": "Low clarity of performers"
+      }
+    ]
   }
 }
