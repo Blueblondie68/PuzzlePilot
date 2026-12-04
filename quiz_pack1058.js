@@ -661,5 +661,247 @@ module.exports = [
             "Storyline",
             "Source: https://perfectblend.net/review/1986.htm"
         ]
+    },
+    {
+        "id": "tv_62146",
+        "question": "Who directed the Australian Network Ten premiere of Neighbours in 1986?",
+        "answers": [
+            "Brendan Maher",
+            "Clive Fleury",
+            "Mark Callan",
+            "Peter Andrikidis"
+        ],
+        "correctAnswer": "Brendan Maher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1986/0171.htm"
+        ]
+    },
+    {
+        "id": "tv_62147",
+        "question": "Who tells Mike that her grandfather owns the Coffee Shop where they are working?",
+        "answers": [
+            "Madge",
+            "Daphne",
+            "Susan",
+            "Zoe"
+        ],
+        "correctAnswer": "Daphne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Business",
+            "Source: https://perfectblend.net/magic/1986/0172.htm"
+        ]
+    },
+    {
+        "id": "tv_62148",
+        "question": "Who taught Charlene to box before she arrived in Erinsborough?",
+        "answers": [
+            "Her brother Henry",
+            "Her uncle Max",
+            "Her father",
+            "Her cousin Shane"
+        ],
+        "correctAnswer": "Her father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1986/0235.htm"
+        ]
+    },
+    {
+        "id": "tv_62149",
+        "question": "What does Mike worry he cannot afford after his father withholds financial support?",
+        "answers": [
+            "A plumbing apprenticeship",
+            "Medical school",
+            "Driving lessons",
+            "Teacher training"
+        ],
+        "correctAnswer": "Teacher training",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Occupation",
+            "Source: https://perfectblend.net/magic/1986/0235.htm"
+        ]
+    },
+    {
+        "id": "tv_62150",
+        "question": "What has Lucy been doing when Bradley approaches her about a strange man in the street?",
+        "answers": [
+            "Walking Basil",
+            "Delivering newspapers",
+            "Practising diving",
+            "Collecting for charity"
+        ],
+        "correctAnswer": "Delivering newspapers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1986/0242.htm"
+        ]
+    },
+    {
+        "id": "tv_62151",
+        "question": "Which man arrives in Ramsay Street to take his son Bradley away from Andrea?",
+        "answers": [
+            "Tony",
+            "Fred",
+            "Gavin",
+            "Alex"
+        ],
+        "correctAnswer": "Gavin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/1986/0242.htm"
+        ]
+    },
+    {
+        "id": "tv_62152",
+        "question": "Who wrote the 1986 episode that introduces Mrs Mangel in the Coffee Shop?",
+        "answers": [
+            "Jane Hollowood",
+            "Ray Harding",
+            "Ginny Lowndes",
+            "Ysabelle Dean"
+        ],
+        "correctAnswer": "Ysabelle Dean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1986/0242.htm"
+        ]
+    },
+    {
+        "id": "tv_62153",
+        "question": "Who walks Daphne down the aisle at her wedding to Des?",
+        "answers": [
+            "Clive Gibbons",
+            "Harry Henderson",
+            "Tom Ramsay",
+            "Jim Robinson"
+        ],
+        "correctAnswer": "Clive Gibbons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1986/0295.htm"
+        ]
+    },
+    {
+        "id": "tv_62154",
+        "question": "Which pair walk up the aisle in front of Daphne during the bridal march?",
+        "answers": [
+            "Charlene and Jane",
+            "Madge and Lucy",
+            "Lucy and Zoe",
+            "Nikki and Zoe"
+        ],
+        "correctAnswer": "Lucy and Zoe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1986/0295.htm"
+        ]
+    },
+    {
+        "id": "tv_62155",
+        "question": "Which former boyfriend of Zoe’s turns up at Des and Daphne’s wedding?",
+        "answers": [
+            "Alex Carter",
+            "Gavin McKinley",
+            "Fred Mitchell",
+            "Tony Chapman"
+        ],
+        "correctAnswer": "Tony Chapman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/1986/0295.htm"
+        ]
+    },
+    {
+        "id": "tv_62156",
+        "question": "What gift does Madge give Charlene for getting through her exams in episode 392?",
+        "answers": [
+            "A locket",
+            "A wristwatch",
+            "A jacket",
+            "A toolbox"
+        ],
+        "correctAnswer": "A locket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1986/0392.htm"
+        ]
     }
 ];
