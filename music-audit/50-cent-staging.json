@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "190 written questions staged; 39 additional label, chart, production, release, tour and screen facts checked against cited sources and compared internally. New IDs provisional until cross-bank and staging checks. No picture asset or loader connection.",
+  "status": "190 written questions staged. All 190 passed ZIP archive ID and normalised stem hash comparison (94,498 records), internal checks and new catalogue sources recorded. Latest 39 require master-delta and other staging checks; semantic and wider factual review and actual licensed picture outstanding. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -29,7 +29,7 @@
   "proposedIds": {
     "first": "music_20706",
     "last": "music_20895",
-    "status": "Earlier 151 have recorded comparisons; newest 39 provisional pending bank and branch validation."
+    "status": "music_20706–music_20895 clear against 94,498 archived questions; latest 39 pending master-delta and other staging checks."
   },
   "questions": [
     {
@@ -4616,7 +4616,15 @@
         "https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005",
         "https://www.digitalspy.com/tv/ustv/a28897348/power-theme-song-returning-50-cent/"
       ],
-      "scope": "Label track listings, guest artists, album recording credits, main UK charts and soundtrack chart, early career, first UK headline show, 2014 distribution deal, 2017 compilation, Power theme and 2024–2026 collaborations. Exact internal stem/ID and answer format checks passed. Full-bank/branch comparisons pending. No 50 Cent-named file in queen-picture-audit comparison; image bytes unavailable. No claim of exhaustive coverage."
+      "scope": "Label track listings, guest artists, album recording credits, main UK charts and soundtrack chart, early career, first UK headline show, 2014 distribution deal, 2017 compilation, Power theme and 2024–2026 collaborations. Exact internal stem/ID and answer format checks passed. Full-bank/branch comparisons pending. No 50 Cent-named file in queen-picture-audit comparison; image bytes unavailable. No claim of exhaustive coverage.",
+      "archiveCheck": {
+        "file": "PuzzlePilot-master (2).zip",
+        "packs": 901,
+        "records": 94498,
+        "loadErrors": 0,
+        "matches": 0,
+        "method": "Node loaded every quiz pack; compared all 190 FNV-1a normalised stem hashes and IDs music_20706–music_20895."
+      }
     }
   },
   "pictureCandidate": {
