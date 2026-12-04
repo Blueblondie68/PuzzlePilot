@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "141 written questions; 19 added since prior 122-question batch. All 11 chart additions independently checked against Official Charts and 8 award/event additions checked against listed sources; new IDs and full-bank wording/semantic checks pending. No loader connection.",
+  "status": "151 written questions. 10 further production, guest and release questions checked against label, contemporary credits and artist announcement. 29 additions since the validated 122 remain subject to bank-wide checks. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -28,8 +28,8 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20846",
-    "status": "music_20706–music_20827 previously checked; music_20828–music_20846 provisional pending cross-bank and branch checks."
+    "last": "music_20856",
+    "status": "music_20706–music_20827 previously checked; music_20828–music_20856 provisional."
   },
   "questions": [
     {
@@ -3274,6 +3274,236 @@
         "Source: https://en.wikipedia.org/wiki/2003_MTV_Video_Music_Awards"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20847",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced The Invitation on 50 Cent's Before I Self Destruct?",
+      "answers": [
+        "Ty Fyffe",
+        "Rick Rock",
+        "Havoc",
+        "DJ Khalil"
+      ],
+      "correctAnswer": "Ty Fyffe",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20848",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which production team worked on Crime Wave from Before I Self Destruct?",
+      "answers": [
+        "Tha Bizness",
+        "The Runners",
+        "The Neptunes",
+        "Team Demo"
+      ],
+      "correctAnswer": "Team Demo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20849",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which member of Mobb Deep produced Gangsta's Delight for 50 Cent?",
+      "answers": [
+        "Lloyd Banks",
+        "Tony Yayo",
+        "Havoc",
+        "Prodigy"
+      ],
+      "correctAnswer": "Havoc",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20850",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced Do You Think About Me on Before I Self Destruct?",
+      "answers": [
+        "Scott Storch",
+        "Rocwilder",
+        "Timbaland",
+        "Swizz Beatz"
+      ],
+      "correctAnswer": "Rocwilder",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20851",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer worked with Dr. Dre on both Death to My Enemies and OK, You're Right?",
+      "answers": [
+        "Mark Batson",
+        "Mike Elizondo",
+        "Just Blaze",
+        "Hi-Tek"
+      ],
+      "correctAnswer": "Mark Batson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20852",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer guests on the closing standard-album track Could've Been You?",
+      "answers": [
+        "Ne-Yo",
+        "Akon",
+        "Joe",
+        "R. Kelly"
+      ],
+      "correctAnswer": "R. Kelly",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20853",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which bonus track on Shady Records' Before I Self Destruct track listing has a number in its title?",
+      "answers": [
+        "5 Minutes",
+        "Position 50",
+        "Flight 187",
+        "21 Questions"
+      ],
+      "correctAnswer": "Flight 187",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20854",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which song was launched alongside Don't Worry 'Bout It on 18 March 2014 to promote Animal Ambition?",
+      "answers": [
+        "Irregular Heartbeat",
+        "Hold On",
+        "Smoke",
+        "Hustler"
+      ],
+      "correctAnswer": "Hold On",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://www.prnewswire.com/news-releases/50-cent-debuts-first-songs-off-animal-ambition-250772521.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20855",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which online music store initially offered the first two Animal Ambition tracks exclusively?",
+      "answers": [
+        "iTunes",
+        "Amazon Music",
+        "Beatport",
+        "Bandcamp"
+      ],
+      "correctAnswer": "iTunes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://www.prnewswire.com/news-releases/50-cent-debuts-first-songs-off-animal-ambition-250772521.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20856",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced Hold On from Animal Ambition?",
+      "answers": [
+        "Jake One",
+        "Ty Fyffe",
+        "Polow da Don",
+        "Frank Dukes"
+      ],
+      "correctAnswer": "Frank Dukes",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Recording",
+        "Source: https://www.youtube.com/watch?v=y6LVSfDxrpE"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3466,6 +3696,16 @@
       ],
       "chartRecheck": "All 11 preceding chart questions confirmed against Official Charts: singles, independent albums, soundtrack and Scottish album records.",
       "scope": "BRITs, Billboard, American Music Awards, MTV VMA, Billboard R&B/Hip-Hop awards; internal stem check passed; cross-bank validation pending."
+    },
+    "albumCreditsExpansion20261204": {
+      "added": 10,
+      "sources": [
+        "https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
+        "https://www.shadyrecords.com/album/before-i-self-destruct/",
+        "https://www.prnewswire.com/news-releases/50-cent-debuts-first-songs-off-animal-ambition-250772521.html",
+        "https://www.youtube.com/watch?v=y6LVSfDxrpE"
+      ],
+      "scope": "Before I Self Destruct producers, guest and bonus track; Animal Ambition launch and production. Internal ID/stem check passed; full-bank checks pending."
     }
   },
   "pictureCandidate": {
