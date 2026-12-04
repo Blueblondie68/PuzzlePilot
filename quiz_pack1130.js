@@ -617,5 +617,665 @@ module.exports = [
             "Guest cast",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8856&year=2022"
         ]
+    },
+    {
+        "id": "tv_63694",
+        "question": "Who first played Sadie Rodwell in January 2022?",
+        "answers": [
+            "Etoile Little",
+            "Freya Van Dyke",
+            "Emerald Chan",
+            "Candice Leask"
+        ],
+        "correctAnswer": "Emerald Chan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Arrivals",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2022"
+        ]
+    },
+    {
+        "id": "tv_63695",
+        "question": "Who first played Freya Wozniak in January 2022?",
+        "answers": [
+            "Gemma Bird Matheson",
+            "Freya Van Dyke",
+            "April Rose Pengilly",
+            "Phoebe Roberts"
+        ],
+        "correctAnswer": "Phoebe Roberts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Arrivals",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2022"
+        ]
+    },
+    {
+        "id": "tv_63696",
+        "question": "Who played Zara’s schoolmate Aubrey Laing?",
+        "answers": [
+            "Etoile Little",
+            "Emerald Chan",
+            "Freya Van Dyke",
+            "Jemma Donovan"
+        ],
+        "correctAnswer": "Etoile Little",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "School",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2022"
+        ]
+    },
+    {
+        "id": "tv_63697",
+        "question": "Which teacher apologises to Zara for believing Sadie and Aubrey over her about the fires?",
+        "answers": [
+            "Susan Kennedy",
+            "Jane Harris",
+            "Curtis Perkins",
+            "Elly Conway"
+        ],
+        "correctAnswer": "Jane Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "School",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8804&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63698",
+        "question": "What does Kiri tell Nicolette her middle name, Hua, means?",
+        "answers": [
+            "Star",
+            "River",
+            "Moon",
+            "Sun"
+        ],
+        "correctAnswer": "Moon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8800&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63699",
+        "question": "Who originally played Kiri Durant?",
+        "answers": [
+            "Phoebe Roberts",
+            "Tammin Sursok",
+            "Maria Mercedes",
+            "Gemma Bird Matheson"
+        ],
+        "correctAnswer": "Gemma Bird Matheson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Arrivals",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2022"
+        ]
+    },
+    {
+        "id": "tv_63700",
+        "question": "Which two characters get lost in the bush and spend a night huddling for warmth at River Bend?",
+        "answers": [
+            "Ned and Harlow",
+            "Kyle and Roxy",
+            "Levi and Freya",
+            "Leo and Terese"
+        ],
+        "correctAnswer": "Ned and Harlow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8804&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63701",
+        "question": "Who played Dean Covey, who tries to kiss David during the River Bend fallout?",
+        "answers": [
+            "Jack Pearson",
+            "Travis Cotton",
+            "Laurence Boxhall",
+            "Richard Huggett"
+        ],
+        "correctAnswer": "Travis Cotton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8805&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63702",
+        "question": "Who played fashion mogul Montana Marcel?",
+        "answers": [
+            "Maria Mercedes",
+            "Phoebe Roberts",
+            "Tammin Sursok",
+            "Natalie Imbruglia"
+        ],
+        "correctAnswer": "Tammin Sursok",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8811&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63703",
+        "question": "Who is Montana’s manager when Lassiter’s pitches to host Fashion Week?",
+        "answers": [
+            "Leo Tanaka",
+            "Toadie Rebecchi",
+            "Paul Robinson",
+            "Mick Allsop"
+        ],
+        "correctAnswer": "Mick Allsop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Businesses",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8811&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63704",
+        "question": "Which Ramsay Street house does Kiri move into when she becomes Nicolette’s neighbour?",
+        "answers": [
+            "Number 24",
+            "Number 22",
+            "Number 26",
+            "Number 30"
+        ],
+        "correctAnswer": "Number 24",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Households",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8821&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63705",
+        "question": "What new product line does Montana offer Paul the chance to invest in?",
+        "answers": [
+            "Skincare supplements",
+            "Cosmetics",
+            "Sportswear",
+            "Jewellery"
+        ],
+        "correctAnswer": "Cosmetics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Businesses",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8824&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63706",
+        "question": "What does Montana ask Mackenzie to consider doing for Fashion Week instead of interning?",
+        "answers": [
+            "Photography",
+            "Catering",
+            "Modelling",
+            "Security"
+        ],
+        "correctAnswer": "Modelling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8824&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63707",
+        "question": "How much do David, Aaron and Freya try to raise to pay the blackmailer?",
+        "answers": [
+            "$5,000",
+            "$25,000",
+            "$100,000",
+            "$50,000"
+        ],
+        "correctAnswer": "$50,000",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8826&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63708",
+        "question": "Why do Chloe and Kiri agree to stay friends?",
+        "answers": [
+            "To keep things comfortable as housemates",
+            "Because Kiri plans to go overseas",
+            "Because Chloe is engaged",
+            "Because Nicolette is moving away"
+        ],
+        "correctAnswer": "To keep things comfortable as housemates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Relationships",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8826&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63709",
+        "question": "Who played Corey Smythe-Jones during Harlow’s encounter with the Restoration Order?",
+        "answers": [
+            "Travis Cotton",
+            "Laurence Boxhall",
+            "Jack Pearson",
+            "Nathan Borg"
+        ],
+        "correctAnswer": "Laurence Boxhall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8841&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63710",
+        "question": "Where does Corey take Harlow on the getaway during which he drugs her?",
+        "answers": [
+            "River Bend",
+            "Bourke",
+            "Daylesford",
+            "Wollongong"
+        ],
+        "correctAnswer": "Daylesford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Locations",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8851&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63711",
+        "question": "In which city does Hendrix propose to Mackenzie?",
+        "answers": [
+            "Melbourne",
+            "Canberra",
+            "Brisbane",
+            "Sydney"
+        ],
+        "correctAnswer": "Sydney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Locations",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8851&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63712",
+        "question": "Which director is credited for the Sydney unit in Hendrix’s proposal episode?",
+        "answers": [
+            "Kate Kendall",
+            "Eve Morey",
+            "Kylie Robertson",
+            "Tenika Smith"
+        ],
+        "correctAnswer": "Kate Kendall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8851&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63713",
+        "question": "Why does Glen tell Clive he will refuse opioid painkillers after the vineyard accident?",
+        "answers": [
+            "He has an allergy to them",
+            "He is recovering from addiction",
+            "He is about to drive to Sydney",
+            "He has already taken them"
+        ],
+        "correctAnswer": "He is recovering from addiction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8856&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63714",
+        "question": "Which former Neighbours regular directed episode 8859, after Estelle arrives?",
+        "answers": [
+            "Kate Kendall",
+            "Scott Major",
+            "Eve Morey",
+            "Tony Osicka"
+        ],
+        "correctAnswer": "Eve Morey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8859&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63715",
+        "question": "Who wrote the episode in which Hendrix dies after his lung transplant?",
+        "answers": [
+            "Melanie Sano",
+            "Emma J Steele",
+            "Jo Kasch",
+            "Sarah Mayberry"
+        ],
+        "correctAnswer": "Sarah Mayberry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8867&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63716",
+        "question": "Which Troye Sivan song is used in Hendrix’s death episode?",
+        "answers": [
+            "The Fault In Our Stars",
+            "Youth",
+            "Wild",
+            "Bloom"
+        ],
+        "correctAnswer": "The Fault In Our Stars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Music",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8867&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63717",
+        "question": "What does Andrew ask David to do to help expose a corrupt prison guard?",
+        "answers": [
+            "Write to the prison governor",
+            "Wear a wire",
+            "Search the guard’s locker",
+            "Pose as a new inmate"
+        ],
+        "correctAnswer": "Wear a wire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8889&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63718",
+        "question": "Who holds Freya, Nicolette and Kiri hostage as part of the plot involving the corrupt prison guard?",
+        "answers": [
+            "Montana Marcel",
+            "Estelle Petrides",
+            "Emma McIver",
+            "Aubrey Laing"
+        ],
+        "correctAnswer": "Emma McIver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8889&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63719",
+        "question": "Who returned as Malcolm Kennedy ahead of the original finale?",
+        "answers": [
+            "Jesse Spencer",
+            "Kym Valentine",
+            "Richard Huggett",
+            "Benjie McNair"
+        ],
+        "correctAnswer": "Benjie McNair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Returning cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8891&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63720",
+        "question": "Whom does Malcolm tell Karl and Susan he has separated from?",
+        "answers": [
+            "Catherine",
+            "Izzy",
+            "Libby",
+            "Holly"
+        ],
+        "correctAnswer": "Catherine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8891&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63721",
+        "question": "Who returned as Joel Samuels in the lead-up to the original finale?",
+        "answers": [
+            "Dan Paris",
+            "Daniel MacPherson",
+            "Benjie McNair",
+            "Peter O’Brien"
+        ],
+        "correctAnswer": "Daniel MacPherson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Returning cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8899&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63722",
+        "question": "Who does Terese ask to put number 22 up for sale?",
+        "answers": [
+            "Jane",
+            "Chloe",
+            "Paige",
+            "Nicolette"
+        ],
+        "correctAnswer": "Paige",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8899&year=2022"
+        ]
+    },
+    {
+        "id": "tv_63723",
+        "question": "Which Neighbours performer won Best Daytime Star at the 2022 Inside Soap Awards?",
+        "answers": [
+            "Alan Fletcher",
+            "Ryan Moloney",
+            "Richie Morris",
+            "Stefan Dennis"
+        ],
+        "correctAnswer": "Stefan Dennis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/eastenders/a41648113/inside-soap-awards-2022-winners/"
+        ]
     }
 ];
