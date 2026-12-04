@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "89 provisional written questions; original 24 artist questions confirmed in archive. Album catalogue, EP tracks, credits and awards expansion. Full duplicate and independent factual review still pending; not connected.",
+  "status": "117 provisional written questions. Original 24 artist questions independently located in 901-pack archive. Latest batch source-reviewed UK charts, live releases, videos, NME awards, side projects. Existing items require independent source audit; all IDs provisional; full cross-bank comparison pending. No connection.",
   "originalPacks": [
     117,
     126,
@@ -13,7 +13,7 @@
   "originalIndexedCount": 24,
   "proposedIds": {
     "first": "music_21195",
-    "last": "music_21283",
+    "last": "music_21311",
     "status": "provisional"
   },
   "questions": [
@@ -1554,7 +1554,7 @@
         "Artist: The 1975",
         "UK music",
         "Awards",
-        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+        "Source: https://www.grammy.com/songs/give-yourself-a-try/"
       ],
       "dailyEligible": true
     },
@@ -2063,10 +2063,655 @@
         "Source: https://www.officialcharts.com/artist/27401/1975/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21284",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which single by The 1975 reached number 14 on the UK Singles Chart in 2020?",
+      "answers": [
+        "People",
+        "The Birthday Party",
+        "Frail State of Mind",
+        "If You're Too Shy (Let Me Know)"
+      ],
+      "correctAnswer": "If You're Too Shy (Let Me Know)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21285",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the UK Singles Chart peak of The 1975's The Sound?",
+      "answers": [
+        "25",
+        "35",
+        "15",
+        "5"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21286",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2015 single by The 1975 reached number 20 in the UK?",
+      "answers": [
+        "A Change of Heart",
+        "Love Me",
+        "UGH!",
+        "The Sound"
+      ],
+      "correctAnswer": "Love Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21287",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What UK Singles Chart peak did TOOTIMETOOTIMETOOTIME achieve in 2018?",
+      "answers": [
+        "26",
+        "16",
+        "36",
+        "46"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21288",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which single by The 1975 reached number 33 in the UK in 2018?",
+      "answers": [
+        "Sincerity Is Scary",
+        "Give Yourself a Try",
+        "It's Not Living (If It's Not with You)",
+        "Love It If We Made It"
+      ],
+      "correctAnswer": "Love It If We Made It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21289",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What position did The 1975's 2018 single Give Yourself a Try reach in the UK?",
+      "answers": [
+        "32",
+        "42",
+        "22",
+        "12"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21290",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song by The 1975 topped the Official Independent Singles Chart in November 2014?",
+      "answers": [
+        "Robbers",
+        "Medicine",
+        "Girls",
+        "Heart Out"
+      ],
+      "correctAnswer": "Medicine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21291",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which July 2022 single by The 1975 reached number one on the Official Independent Singles Chart?",
+      "answers": [
+        "Part of the Band",
+        "Happiness",
+        "I'm in Love with You",
+        "All I Need to Hear"
+      ],
+      "correctAnswer": "Part of the Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21292",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the UK Independent Singles Chart peak of Happiness by The 1975?",
+      "answers": [
+        "1",
+        "8",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21293",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of The 1975's 2022 singles reached number three on the Official Independent Singles Chart?",
+      "answers": [
+        "Part of the Band",
+        "All I Need to Hear",
+        "I'm in Love with You",
+        "Happiness"
+      ],
+      "correctAnswer": "I'm in Love with You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21294",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which live album by The 1975 was recorded at London's O2 Arena on 16 December 2016?",
+      "answers": [
+        "Still... At Their Very Best",
+        "DH00278",
+        "Live at Gorilla",
+        "At Their Very Best"
+      ],
+      "correctAnswer": "DH00278",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://music.apple.com/us/album/dh00278-live-from-the-o2-london-12-16-2016/1440903369"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21295",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which year did The 1975 release their O2 concert album DH00278?",
+      "answers": [
+        "2017",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "correctAnswer": "2017",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://readdork.com/features/the-1975-live-albums-guide-ee28121405"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21296",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which American venue did The 1975 record their At Their Very Best live album?",
+      "answers": [
+        "Hollywood Bowl",
+        "Red Rocks Amphitheatre",
+        "Barclays Center",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": "Madison Square Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://readdork.com/features/the-1975-live-albums-guide-ee28121405"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21297",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "On what date was The 1975's At Their Very Best concert album recorded?",
+      "answers": [
+        "7 December 2022",
+        "7 January 2023",
+        "7 November 2022",
+        "7 October 2022"
+      ],
+      "correctAnswer": "7 November 2022",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://readdork.com/features/the-1975-live-albums-guide-ee28121405"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21298",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the UK Albums Chart peak of The 1975's Live with the BBC Philharmonic Orchestra?",
+      "answers": [
+        "10",
+        "2",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21299",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 1993 film inspired the music video for The 1975's Robbers?",
+      "answers": [
+        "True Romance",
+        "The Fugitive",
+        "Carlito's Way",
+        "A Bronx Tale"
+      ],
+      "correctAnswer": "True Romance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Music videos",
+        "Source: https://www.altpress.com/the-1975-robbers-music-video-oral-history"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21300",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who directed The 1975's Robbers music video?",
+      "answers": [
+        "Diane Martel",
+        "Adam Powell",
+        "Spike Jonze",
+        "Tim Mattia"
+      ],
+      "correctAnswer": "Tim Mattia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Music videos",
+        "Source: https://www.altpress.com/the-1975-robbers-music-video-oral-history"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21301",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2016 video by The 1975, directed by Tim Mattia, shares its title with a change of feelings?",
+      "answers": [
+        "The Sound",
+        "UGH!",
+        "A Change of Heart",
+        "Somebody Else"
+      ],
+      "correctAnswer": "A Change of Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Music videos",
+        "Source: https://londonalley.com/work/the-1975-a-change-of-heart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21302",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who directed The 1975's Love Me music video?",
+      "answers": [
+        "Nadia Otaen",
+        "Diane Martel",
+        "Tim Mattia",
+        "Adam Powell"
+      ],
+      "correctAnswer": "Diane Martel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21303",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which special accolade did The 1975 receive at the 2020 NME Awards?",
+      "answers": [
+        "Band of the Decade",
+        "Album of the Decade",
+        "Songwriter of the Decade",
+        "Godlike Genius"
+      ],
+      "correctAnswer": "Band of the Decade",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.nme.com/news/music/the-1975-win-band-of-the-decade-at-nme-awards-2020-2608051"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21304",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which other band category did The 1975 win at the 2020 NME Awards?",
+      "answers": [
+        "Best Band in the World",
+        "Best New British Act",
+        "Best Live Act",
+        "Best British Band"
+      ],
+      "correctAnswer": "Best British Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.nme.com/news/music/the-1975-win-best-british-band-supported-by-pizza-express-at-nme-awards-2020-2607060"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21305",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the title of George Daniel's debut solo single, released in 2024?",
+      "answers": [
+        "Club Classics",
+        "Apple",
+        "Screen Cleaner",
+        "Chlorine"
+      ],
+      "correctAnswer": "Screen Cleaner",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Solo work",
+        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21306",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which singer provided vocals on George Daniel's debut solo single Screen Cleaner?",
+      "answers": [
+        "Robyn",
+        "Tove Lo",
+        "Charli xcx",
+        "Lorde"
+      ],
+      "correctAnswer": "Tove Lo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Solo work",
+        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21307",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2024 Charli xcx album includes George Daniel's production work on Club Classics and Apple?",
+      "answers": [
+        "Brat",
+        "Crash",
+        "Charli",
+        "How I'm Feeling Now"
+      ],
+      "correctAnswer": "Brat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21308",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2022 Charli xcx album title track was co-written and co-produced by George Daniel?",
+      "answers": [
+        "Brat",
+        "Charli",
+        "True Romance",
+        "Crash"
+      ],
+      "correctAnswer": "Crash",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21309",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which college did Matty Healy visit in December 2025 when he discussed two albums in development?",
+      "answers": [
+        "Manchester College",
+        "Leeds City College",
+        "Gateshead College",
+        "Newcastle College"
+      ],
+      "correctAnswer": "Gateshead College",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://www.nme.com/news/music/the-1975-have-two-albums-in-the-works-3915229"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21310",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which former name of The 1975 contains a reference to sleep?",
+      "answers": [
+        "Sleeping at Last",
+        "Bigsleep",
+        "The Big Moon",
+        "Sleep Token"
+      ],
+      "correctAnswer": "Bigsleep",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21311",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which former band name used by The 1975 referred to drawing?",
+      "answers": [
+        "Forever Drawing Six",
+        "Drawing Circles",
+        "The Sketches",
+        "Drawing Pins"
+      ],
+      "correctAnswer": "Forever Drawing Six",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Complete all album track listings, singles, chart peaks, collaborations, credits, music videos, tours, awards, later releases and missing titles; source review and semantic duplicates; licensed pictures; verify IDs across branches."
+    "Complete all album track listings, singles, chart peaks, collaborations, credits, music videos, tours, awards, later releases and missing titles; source review and semantic duplicates; licensed pictures; verify IDs across branches.",
+    "Review earlier weak source tags and potential ambiguity, especially Kerouac title, EP credits and dated chart statements; unreleased album developments not counted as studio releases."
   ],
   "validation": {
     "internalUniqueIds": true,
