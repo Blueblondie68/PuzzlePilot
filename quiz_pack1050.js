@@ -639,5 +639,115 @@ module.exports = [
             "Awards",
             "Source: https://www.nine.com.au/entertainment/celebrity/logies-2024-date-nominees-location-everything-to-know-explainer-20240815-p5pmxi.html"
         ]
+    },
+    {
+        "id": "tv_61674",
+        "question": "Whom did Dana set Harper up with on a blind date that failed to produce a spark?",
+        "answers": [
+            "Xander",
+            "Tane",
+            "Cash",
+            "Mali"
+        ],
+        "correctAnswer": "Xander",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2024",
+            "Home and Away (2024)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2024/episode-8202/"
+        ]
+    },
+    {
+        "id": "tv_61675",
+        "question": "Who plays Levi’s wife Imogen Fowler in 2024?",
+        "answers": [
+            "Courtney Clarke",
+            "Georgia Blizzard",
+            "Mercy Cornwall",
+            "Claire Lovering"
+        ],
+        "correctAnswer": "Georgia Blizzard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2024",
+            "Home and Away (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2024/episode-8247/"
+        ]
+    },
+    {
+        "id": "tv_61676",
+        "question": "Why has Ava’s mother Nina been hospitalised when Justin decides he needs to go to the city?",
+        "answers": [
+            "She broke her wrist in a cycling accident",
+            "She dislocated her shoulder while surfing",
+            "She fractured her pelvis while horse-riding",
+            "She injured her knee while skiing"
+        ],
+        "correctAnswer": "She fractured her pelvis while horse-riding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2024",
+            "Home and Away (2024)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2024/episode-8284/"
+        ]
+    },
+    {
+        "id": "tv_61677",
+        "question": "Who plays Nat Allen in the 2024 storyline involving Iluka and the Allen family?",
+        "answers": [
+            "Courtney Clarke",
+            "Mercy Cornwall",
+            "Georgia Blizzard",
+            "Claire Lovering"
+        ],
+        "correctAnswer": "Claire Lovering",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2024",
+            "Home and Away (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2024/episode-8284/"
+        ]
+    },
+    {
+        "id": "tv_61678",
+        "question": "Who plays Michelle Bowden, whom Eden has a chance to meet through Cash in episode 8358?",
+        "answers": [
+            "Georgia Blizzard",
+            "Mercy Cornwall",
+            "Claire Lovering",
+            "Courtney Clarke"
+        ],
+        "correctAnswer": "Mercy Cornwall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2024",
+            "Home and Away (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2024/episode-8358/"
+        ]
     }
 ];
