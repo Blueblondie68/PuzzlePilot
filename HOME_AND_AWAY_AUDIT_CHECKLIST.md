@@ -88,7 +88,8 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2004 | 1010 | 48 | The two weddings, the twins and kidney donor, baby Pippa, Felix and Sarah, Noah’s death, the Hunters, Kane, Josie, finale, guest cast, production and Logies | Committed |
 | 2005 | 1012 | 46 | Robbie, the Palace fire, the Stalker, Leah and Dan, Alf’s birthday and Chloe’s death, the Holdens, Flynn, Hayley’s baby, the Believers, the storm, cast and awards | Committed |
 | 2006 | 1014 | 46 | Cyclone, Flynn’s farewell, the Believers, Project 56, Josh and Barry, the Stalker and wedding explosion, the helicopter crash, Belle and Drew, Rocco, cast, credits and awards | Committed |
-| 2007 | 1016 | 47 | Sally and Rocco, Ric’s trial, Martha, the Hunters, Amanda and Kelli, the Campbells, Sally and Brad, the hospital attacks, Milco, cast and awards | Committed |
+| 2007 | 1016 | 46 | Sally and Rocco, Ric’s trial, Martha, the Hunters, Amanda and Kelli, the Campbells, Sally and Brad, the hospital attacks, Milco, cast and awards | Committed |
+| 2008 | 1018 | 44 | Reverend Hall, Cassie, Milco, Sally’s farewell, Sam and the Bucktons, Aden and Belle, the Olympic cliffhanger, Kirsty and Kane, the formal, cast and awards | Committed |
 
 ### 1998
 
@@ -148,6 +149,12 @@ Pack 1014 uses IDs tv_60886–tv_60931. New IDs and normalised wording were chec
 
 Australian episodes 4331–4560 ran from 15 January to 30 November. Monthly listings, the season retrospective and individual funeral, school and finale entries cover the aftermath of the 2006 cliffhanger and the following year’s departures, returns and guest characters. The 2007 AWGIE was assigned by ceremony year, with its winning episode from the 2006 run. Scene-level coverage is limited to available recaps.
 
-Pack 1016 uses IDs tv_60932–tv_60978. New IDs and normalised wording were checked against 1,018 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+Pack 1016 uses IDs tv_60932–tv_60977. New IDs and normalised wording were checked against 1,018 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2008, candidate Pack 1018. The next candidate ID is tv_60979.
+### 2008
+
+Australian episodes 4561–4770 ran from 28 January to 28 November. Monthly listings, retrospective parts one and two, and individual milestone and finale records anchor the stories. Jack’s shooting is assigned to 2008 and the aftermath to 2009. Some episodes have only short public synopses. The table and ID range for 2007 were corrected to match the committed pack.
+
+Pack 1018 uses IDs tv_60978–tv_61021. New IDs and normalised wording were checked against 1,019 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2009, candidate Pack 1020. The next candidate ID is tv_61022.
