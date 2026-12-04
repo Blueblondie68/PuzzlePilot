@@ -683,5 +683,797 @@ module.exports = [
             "Relationship",
             "Source: https://www.backtothebay.net/news/2025/09/29/neighbours-spoilers-holly-is-pregnant-and-a-new-character-arrives/"
         ]
+    },
+    {
+        "id": "tv_63782",
+        "question": "What is the name of the light festival where Max activates the trap meant for Holly?",
+        "answers": [
+            "Light the Lake",
+            "Erinsborough After Dark",
+            "Lights Up",
+            "Lassiter’s Illuminated"
+        ],
+        "correctAnswer": "Lights Up",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Community",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9178&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63783",
+        "question": "Who played Sebastian Metcalfe in the storyline involving Krista and Leo?",
+        "answers": [
+            "Axle Whitehead",
+            "Alex Kaan",
+            "Jakob Ambrose",
+            "Rarmian Newton"
+        ],
+        "correctAnswer": "Rarmian Newton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9178&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63784",
+        "question": "Who played Clint Hendry, who works at the school and Eirini Rising?",
+        "answers": [
+            "Jason Wilder",
+            "Gary Sweet",
+            "Troy Larkin",
+            "James Beaufort"
+        ],
+        "correctAnswer": "Jason Wilder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9186&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63785",
+        "question": "What shift does Clint tell Jane he will take at the school after she worries about dating a member of staff?",
+        "answers": [
+            "The morning reception shift",
+            "The night cleaning shift",
+            "The lunchtime canteen shift",
+            "The after-school coaching shift"
+        ],
+        "correctAnswer": "The night cleaning shift",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9186&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63786",
+        "question": "In which country does Karl have a cycling accident while away from Erinsborough?",
+        "answers": [
+            "France",
+            "Spain",
+            "Italy",
+            "Switzerland"
+        ],
+        "correctAnswer": "Italy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9205&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63787",
+        "question": "What does Roxy order in excessive quantities before letting Terese believe Susan is responsible?",
+        "answers": [
+            "Printer ink",
+            "Cleaning fluid",
+            "Tea bags",
+            "Letterhead paper"
+        ],
+        "correctAnswer": "Letterhead paper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9205&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63788",
+        "question": "Who wrote Leo and Krista’s marina wedding episode?",
+        "answers": [
+            "Jason Herbison",
+            "Sarah Mayberry",
+            "Rene Zandveld",
+            "Holly Tosi"
+        ],
+        "correctAnswer": "Jason Herbison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9209&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63789",
+        "question": "Who directed the garage fire episode?",
+        "answers": [
+            "Kate Kendall",
+            "Eugenie Muggleton",
+            "Scott Major",
+            "Grace Feng Fang Juan"
+        ],
+        "correctAnswer": "Eugenie Muggleton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9210&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63790",
+        "question": "To what job does Paul offer to promote Cara?",
+        "answers": [
+            "Hotel manager",
+            "Events coordinator",
+            "Compliance officer",
+            "Head of security"
+        ],
+        "correctAnswer": "Compliance officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9220&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63791",
+        "question": "Which former Neighbours regular played Agnes Adair in 2025?",
+        "answers": [
+            "Briony Behets",
+            "Patti Newton",
+            "Denise Drysdale",
+            "Anne Charleston"
+        ],
+        "correctAnswer": "Anne Charleston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Returning cast",
+            "Source: https://10play.com.au/ip/s3/2025/06/04/6d5b2e2a4352a72b02887cccf6d8b9eb-1381951.pdf"
+        ]
+    },
+    {
+        "id": "tv_63792",
+        "question": "Which Camille Saint-Saëns piece is heard in episode 9224 featuring Harold and Agnes?",
+        "answers": [
+            "The Swan",
+            "Aquarium",
+            "The Elephant",
+            "The Cuckoo in the Depths of the Woods"
+        ],
+        "correctAnswer": "The Swan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Music",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9224&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63793",
+        "question": "What does Harold suggest he and Agnes become after she learns he is leaving?",
+        "answers": [
+            "Business partners",
+            "Pen pals",
+            "Neighbours in Brisbane",
+            "Travel companions"
+        ],
+        "correctAnswer": "Pen pals",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Departures",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9234&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63794",
+        "question": "Who helps Cara train for the physical demands of the police academy?",
+        "answers": [
+            "Andrew",
+            "Felix",
+            "Aaron",
+            "Max"
+        ],
+        "correctAnswer": "Aaron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9238&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63795",
+        "question": "Whom does Chelsea identify as Thomas’s biological father when she tells Paul the truth?",
+        "answers": [
+            "Darcy",
+            "Sebastian",
+            "Taye",
+            "Jeffrey"
+        ],
+        "correctAnswer": "Jeffrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9250&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63796",
+        "question": "What does Sadie agree Byron should become after she takes charge of Amanda’s trust fund?",
+        "answers": [
+            "Joint administrator",
+            "Sole beneficiary",
+            "Property agent",
+            "Executor of Darcy’s estate"
+        ],
+        "correctAnswer": "Joint administrator",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9262&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63797",
+        "question": "Which long-time cast member directed episode 9268, with Chris Adshead as mentor director?",
+        "answers": [
+            "Alan Fletcher",
+            "Ryan Moloney",
+            "Stefan Dennis",
+            "Matt Wilson"
+        ],
+        "correctAnswer": "Ryan Moloney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9268&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63798",
+        "question": "Who played Lydia Hardy, the police academy instructor connected with Taye?",
+        "answers": [
+            "Amelia Bishop",
+            "Florence Gladwin",
+            "Cassandra Magrath",
+            "Anica Calida"
+        ],
+        "correctAnswer": "Cassandra Magrath",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9270&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63799",
+        "question": "Who wrote the episode in which Remi loses her memory?",
+        "answers": [
+            "Gemma Bird Matheson",
+            "Wendy Hanna",
+            "Trystyn Bowe",
+            "Slade Camilleri"
+        ],
+        "correctAnswer": "Slade Camilleri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9282&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63800",
+        "question": "Who returned as Annalise Hartman during the Lassiter’s jewellery expo storyline?",
+        "answers": [
+            "Kimberley Davies",
+            "Melissa Bell",
+            "Jane Hall",
+            "Elise Jansen"
+        ],
+        "correctAnswer": "Kimberley Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Returning cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9290&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63801",
+        "question": "Which organisation does Paul want out of its space to make way for the jewellery expo?",
+        "answers": [
+            "The council library",
+            "The Sonya Foundation",
+            "Erinsborough High",
+            "Eirini Rising"
+        ],
+        "correctAnswer": "The Sonya Foundation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Community",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9290&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63802",
+        "question": "Who takes over as the model for the jewellery expo photoshoot after cancelling the original model?",
+        "answers": [
+            "Krista",
+            "Annalise",
+            "Holly",
+            "Wendy"
+        ],
+        "correctAnswer": "Holly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9294&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63803",
+        "question": "To which city does Rhett suggest Aaron, Nicolette and Isla move after hearing Tilly is going there?",
+        "answers": [
+            "Sydney",
+            "Canberra",
+            "Perth",
+            "Adelaide"
+        ],
+        "correctAnswer": "Adelaide",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9300&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63804",
+        "question": "Where does Remi start working while waiting for her memory to return?",
+        "answers": [
+            "The tram",
+            "The police station",
+            "The hotel",
+            "The garage"
+        ],
+        "correctAnswer": "The tram",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9312&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63805",
+        "question": "Who played Greg Murphy in 2025?",
+        "answers": [
+            "Jason Wilder",
+            "Gary Sweet",
+            "Troy Larkin",
+            "Peter O’Brien"
+        ],
+        "correctAnswer": "Gary Sweet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9320&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63806",
+        "question": "Which former Neighbours actor wrote episode 9320, in which a car heads straight for Elle?",
+        "answers": [
+            "Ryan Moloney",
+            "Kate Kendall",
+            "Gemma Bird Matheson",
+            "Scott Major"
+        ],
+        "correctAnswer": "Gemma Bird Matheson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9320&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63807",
+        "question": "Who played Elle Robinson in the final season?",
+        "answers": [
+            "Pippa Black",
+            "Georgia Walters",
+            "Majella Davis",
+            "Elise Jansen"
+        ],
+        "correctAnswer": "Elise Jansen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Cast",
+            "Source: https://10.com.au/ip/s3/2025/11/12/643f99f554a0a8cd8e8893ef96867a57-1400176.pdf#page=54"
+        ]
+    },
+    {
+        "id": "tv_63808",
+        "question": "Who directed episode 9332 through the VicScreen programme, with Scott Major as mentor director?",
+        "answers": [
+            "Alisha Hnatjuk",
+            "Ash Hamilton",
+            "Lara Köse",
+            "Kylie Robertson"
+        ],
+        "correctAnswer": "Alisha Hnatjuk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://10.com.au/ip/s3/2025/11/12/643f99f554a0a8cd8e8893ef96867a57-1400176.pdf#page=54"
+        ]
+    },
+    {
+        "id": "tv_63809",
+        "question": "Who was credited as composer and music supervisor in the closing credits of episode 9332?",
+        "answers": [
+            "Chris Pettifer",
+            "Jamie Messenger",
+            "Tony Osicka",
+            "Darrell Martin"
+        ],
+        "correctAnswer": "Jamie Messenger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Production",
+            "Source: https://10.com.au/ip/s3/2025/11/12/643f99f554a0a8cd8e8893ef96867a57-1400176.pdf#page=54"
+        ]
+    },
+    {
+        "id": "tv_63810",
+        "question": "Who played Addison Rutherford in the 2025 fostering storyline?",
+        "answers": [
+            "Amelia Bishop",
+            "Elise Jansen",
+            "Florence Gladwin",
+            "Cassandra Magrath"
+        ],
+        "correctAnswer": "Florence Gladwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9336&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63811",
+        "question": "Who does Wendy tell Andrew she thinks is pregnant?",
+        "answers": [
+            "Sadie",
+            "Nicolette",
+            "Krista",
+            "Holly"
+        ],
+        "correctAnswer": "Holly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Relationships",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9344&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63812",
+        "question": "Which Lassiter’s branch was the setting for Zac’s viral tennis-themed video?",
+        "answers": [
+            "Darwin",
+            "Sydney",
+            "Perth",
+            "Adelaide"
+        ],
+        "correctAnswer": "Darwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Storylines",
+            "Source: https://www.backtothebay.net/news/2025/11/10/neighbours-releases-first-spoilers-for-its-final-ever-episodes/"
+        ]
+    },
+    {
+        "id": "tv_63813",
+        "question": "What infrastructure project threatens Ramsay Street after Mayor Brown’s corruption comes to light?",
+        "answers": [
+            "A new railway",
+            "A freeway",
+            "An airport runway",
+            "A tram depot"
+        ],
+        "correctAnswer": "A freeway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9354&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63814",
+        "question": "Who does Krista say wants Addison back just as Clint prepares to ask Addison to live with him?",
+        "answers": [
+            "Her father Hugh",
+            "Her aunt Annalise",
+            "Her mother Shannon",
+            "Her brother Zac"
+        ],
+        "correctAnswer": "Her mother Shannon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9358&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63815",
+        "question": "Which grandson does Paul reunite with in central Melbourne in the final week?",
+        "answers": [
+            "Hendrix",
+            "Ben",
+            "Hugo",
+            "Jimmy"
+        ],
+        "correctAnswer": "Jimmy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Returning cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9358&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63816",
+        "question": "What does Remi announce that she remembers as the story reaches the final episode?",
+        "answers": [
+            "Cara",
+            "Her first day at Lassiter’s",
+            "Harold’s train tour",
+            "Her police training"
+        ],
+        "correctAnswer": "Cara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9363&year=2025"
+        ]
+    },
+    {
+        "id": "tv_63817",
+        "question": "Who won Best Daytime Star for Neighbours at the 2025 Inside Soap Awards?",
+        "answers": [
+            "Xavier Molyneux",
+            "Stefan Dennis",
+            "Alan Fletcher",
+            "Lloyd Will"
+        ],
+        "correctAnswer": "Stefan Dennis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0088580/awards/"
+        ]
     }
 ];
