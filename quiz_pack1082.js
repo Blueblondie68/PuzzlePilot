@@ -419,5 +419,49 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1998/3220.htm"
         ]
+    },
+    {
+        "id": "tv_62121",
+        "question": "Which Neighbours performer received a 1998 Most Popular Actor Logie nomination?",
+        "answers": [
+            "Jesse Spencer",
+            "Ian Smith",
+            "Alan Fletcher",
+            "Ryan Moloney"
+        ],
+        "correctAnswer": "Jesse Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Awards and production",
+            "Source: https://en.wikipedia.org/wiki/Logie_Awards_of_1998"
+        ]
+    },
+    {
+        "id": "tv_62122",
+        "question": "Who won the 1998 Most Popular New Talent Logie for Neighbours?",
+        "answers": [
+            "Rebecca Ritters",
+            "Brooke Satchwell",
+            "Kym Valentine",
+            "Nicola Charles"
+        ],
+        "correctAnswer": "Brooke Satchwell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];

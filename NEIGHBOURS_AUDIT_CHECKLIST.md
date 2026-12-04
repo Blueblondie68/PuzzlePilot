@@ -19,7 +19,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 1995 | 1076 | 17 | tv_61930–tv_61945; tv_62117 | Episodes 2291–2530, aftermath of Mark’s wedding, Ling Mai, the Rebecchis, fashion and school stories, Helen and Reuben, Africa scenes and the finale | The transmission of the Africa Dreaming edit is unconfirmed. Additional individual scenes, credits and award records need review. |
 | 1996 | 1078 | 21 | tv_61946–tv_61964; tv_62118–tv_62119 | Episodes 2531–2770, the Starks, the cancer and shooting arcs, Philip, the Wilkinsons, Sarah, Harold’s return, plus the finale | Season overview supports the plot pass. Additional guest billings, production records and awards remain open. |
 | 1997 | 1080 | 18 | tv_61965–tv_61981; tv_62120 | Episodes 2771–2995, Mal and Catherine, the bus, Café rivalry, Ben and Ruth, Helen’s farewell, school stories, the final races and credits | Guest cast and crew credits outside selected episodes remain open. |
-| 1998 | 1082 | 19 | tv_61982–tv_62000 | Episodes 2996–3220, the Kennedys and Sarah, Joel and Tad, minor threads, the Martins’ wedding, the crash and finale credits | The review covers selected individual events. Additional guest and production credits require episode-level research. |
+| 1998 | 1082 | 21 | tv_61982–tv_62000; tv_62121–tv_62122 | Episodes 2996–3220, the Kennedys and Sarah, Joel and Tad, minor threads, the Martins’ wedding, the crash and finale credits | The review covers selected individual events. Additional guest and production credits require episode-level research. |
 | 1999 | 1084 | 18 | tv_62001–tv_62018 | Episodes 3221–3445, Joel’s rescue, Sarah and the Kennedys, the Martins and Scullys, school and workplace subplots, the theme and Millennium finale | Guest billing and ceremony coverage remain selective. |
 | 2000 | 1086 | 19 | tv_62019–tv_62037 | Episodes 3446–3680, Tess, the teen departures, Grease Monkeys, Libby and Drew, the Scullys, Tad’s family, guests and music credits | The archive distinguishes episode 3670 as the official finale and episode 3680 as the final 2000 Australian broadcast. A full guest and crew pass remains open. |
 | 2001 | 1088 | 16 | tv_62038–tv_62053 | Episodes 3681–3920, Madge, the Hancocks, Libby and Drew, Steph and Woody, school and guest arcs, the title revision and finale | Additional guest cast and awards research remains open. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **434 questions** and use the contiguous ID range **tv_61687–tv_62120**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **436 questions** and use the contiguous ID range **tv_61687–tv_62122**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -46,3 +46,4 @@ The follow-up used the awards archive and ceremony listings to add Australian aw
 | 1995 | Geoff Hunt |
 | 1996 | Emma Harrison / Jenny Lewis |
 | 1997 | 2842 |
+| 1998 | Jesse Spencer / Brooke Satchwell |
