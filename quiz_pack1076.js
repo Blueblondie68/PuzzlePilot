@@ -507,5 +507,49 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1995/2530.htm"
         ]
+    },
+    {
+        "id": "tv_62724",
+        "question": "Where does Mark win a holiday that he offers to share with Sam?",
+        "answers": [
+            "The Whitsundays",
+            "The Gold Coast",
+            "Tasmania",
+            "The Blue Mountains"
+        ],
+        "correctAnswer": "The Whitsundays",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1995/2322.htm"
+        ]
+    },
+    {
+        "id": "tv_62725",
+        "question": "Who directed Jen Handley’s arrival episode?",
+        "answers": [
+            "Geoff Hunt",
+            "Michael Sergi",
+            "Philip East",
+            "Tony Osicka"
+        ],
+        "correctAnswer": "Michael Sergi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1995/2322.htm"
+        ]
     }
 ];
