@@ -6,7 +6,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 | --- | --- | ---: | --- | --- |
 | 1988 | 978 | 57 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, cast, credits and theme | Committed |
 | 1989 | 980 | 55 | Bobby’s parentage and wedding, Macklin pressure, Dodge and Viv, Duncan, Emma, Image, Morag’s harassment and the shark | Committed |
-| 1990 | 982 | | | Pending |
+| 1990 | 982 | 55 | Tom’s death and Pippa’s recast, Carly and Ben, the Newton sisters, school and business subplots, the Deans, Chris and Bobby, and the Ross arrivals | Committed |
 | 1991 | 984 | | | Pending |
 | 1992 | 986 | | | Pending |
 
@@ -20,3 +20,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 ## 1989
 
 The Australian opening and closing episodes are 229 and 448. The season review was used with individual records, including the wedding’s guest and production credits, and cast and character lists. The Screen Australia record confirms Nicolle Dickson’s Logie. The 1989 cliffhanger is separated from the 1990 resolution. IDs tv_59983–tv_60037 passed checks against 96,261 records. Guide entries vary in detail across the year.
+
+## 1990
+
+Australian episodes 449–678. Individual records and month guides cover the temporary care plan for Viv, Celia’s farewell, the surf club concert, the Lucini wedding, Summer Bay High’s ban on corporal punishment and the finale. Opening-title revisions and the exact recast episode were checked against the credits archive. The guide’s condensed entries limit the detail available for some supporting plots. IDs tv_60038–tv_60092 passed checks against 96,316 records.
