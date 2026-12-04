@@ -221,5 +221,71 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2011/6188.htm"
         ]
+    },
+    {
+        "id": "tv_62572",
+        "question": "Who played Emilia Jovanovic in the 2011 Australian finale?",
+        "answers": [
+            "Freya Stafford",
+            "Gemma Pranita",
+            "Paula Duncan",
+            "Natalie Blair"
+        ],
+        "correctAnswer": "Freya Stafford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Guest cast",
+            "Source: https://neighbours-soap-opera.fandom.com/wiki/Episode_6310_-_9_December_2011"
+        ]
+    },
+    {
+        "id": "tv_62573",
+        "question": "Who was credited as Lewis Walton in the 2011 Australian finale?",
+        "answers": [
+            "James Saunders",
+            "Andy McPhee",
+            "Steve Carroll",
+            "Bob Morley"
+        ],
+        "correctAnswer": "Andy McPhee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Guest cast",
+            "Source: https://neighbours-soap-opera.fandom.com/wiki/Episode_6310_-_9_December_2011"
+        ]
+    },
+    {
+        "id": "tv_62574",
+        "question": "Who directed episode 6310, the Australian 2011 finale?",
+        "answers": [
+            "Gary Conway",
+            "Tony Osicka",
+            "Jean-Pierre Mignon",
+            "Lucas Testro"
+        ],
+        "correctAnswer": "Jean-Pierre Mignon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Production",
+            "Source: https://neighbours-soap-opera.fandom.com/wiki/Episode_6310_-_9_December_2011"
+        ]
     }
 ];
