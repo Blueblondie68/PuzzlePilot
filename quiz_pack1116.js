@@ -265,5 +265,71 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=7270&year=2015"
         ]
+    },
+    {
+        "id": "tv_62691",
+        "question": "Who played Nick Petrides, the doctor who falsely tells Paul he has leukaemia?",
+        "answers": [
+            "Damien Fotiou",
+            "David Serafin",
+            "Travis Burns",
+            "Felix Mallard"
+        ],
+        "correctAnswer": "Damien Fotiou",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2015",
+            "Neighbours (2015)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7085&year=2015"
+        ]
+    },
+    {
+        "id": "tv_62692",
+        "question": "What does Nick intend to open in a building beside the hospital?",
+        "answers": [
+            "An aged-care home",
+            "A research centre",
+            "A pharmacy",
+            "A walk-in surgery"
+        ],
+        "correctAnswer": "A research centre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2015",
+            "Neighbours (2015)",
+            "Business",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7085&year=2015"
+        ]
+    },
+    {
+        "id": "tv_62693",
+        "question": "Who goes to the bridal suite to comfort Amber after her wedding plans fall apart?",
+        "answers": [
+            "Daniel",
+            "Mark",
+            "Josh",
+            "Tyler"
+        ],
+        "correctAnswer": "Josh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2015",
+            "Neighbours (2015)",
+            "Relationship",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7085&year=2015"
+        ]
     }
 ];
