@@ -463,5 +463,49 @@ module.exports = [
             "Awards",
             "Source: https://newikis.com/en/List_of_awards_and_nominations_received_by_Neighbours"
         ]
+    },
+    {
+        "id": "tv_62129",
+        "question": "Which Neighbours actress was nominated for the 2004 Gold Logie?",
+        "answers": [
+            "Delta Goodrem",
+            "Natalie Bassingthwaighte",
+            "Stephanie McIntosh",
+            "Jackie Woodburne"
+        ],
+        "correctAnswer": "Delta Goodrem",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
+    },
+    {
+        "id": "tv_62130",
+        "question": "Who was nominated for Most Popular New Female Talent at the 2004 Logies for playing Sky Mangel?",
+        "answers": [
+            "Delta Goodrem",
+            "Stephanie McIntosh",
+            "Natalie Blair",
+            "Kate Keltie"
+        ],
+        "correctAnswer": "Stephanie McIntosh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
