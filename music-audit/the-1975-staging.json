@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "124 provisional written questions. Archive exact-normalised wording fingerprints and IDs compared against 94,498 questions in 901 packs, zero hits before two stem clarifications. Current master packs 869, 871, 873, 911 (615 questions) also checked against original stems and IDs with no hits. Source references reviewed and two stems clarified. Recheck both revised stems; comprehensive source audit and remaining branch checks pending. No master or loader change.",
+  "status": "124 written questions retained provisionally; two earlier revised stems checked against 901 archive packs, no matches; nine staging files checked, no matching IDs or normalised stems. Crash credit clarified; further comparison and independent factual review required before master staging.",
   "originalPacks": [
     117,
     126,
@@ -151,7 +151,7 @@
         "Artist: The 1975",
         "UK music",
         "History",
-        "Source: https://mattschichter.com/interviews/the-1975-matthew-healy"
+        "Source: https://pitchfork.com/features/cover-story/the-1975-interview/"
       ],
       "dailyEligible": true
     },
@@ -1117,7 +1117,7 @@
         "Artist: The 1975",
         "UK music",
         "Production",
-        "Source: https://store.the1975.com/products/the-1975-lp"
+        "Source: https://store.the1975.com/products/the-1975-cd-album"
       ],
       "dailyEligible": true
     },
@@ -1140,7 +1140,7 @@
         "Artist: The 1975",
         "UK music",
         "Production",
-        "Source: https://store.the1975.com/products/the-1975-lp"
+        "Source: https://store.the1975.com/products/the-1975-cd-album"
       ],
       "dailyEligible": true
     },
@@ -1163,7 +1163,7 @@
         "Artist: The 1975",
         "UK music",
         "Release",
-        "Source: https://store.the1975.com/products/the-1975-lp"
+        "Source: https://store.the1975.com/products/the-1975-cd-album"
       ],
       "dailyEligible": true
     },
@@ -1347,7 +1347,7 @@
         "Artist: The 1975",
         "UK music",
         "EP tracks",
-        "Source: https://en.wikipedia.org/wiki/Sex_EP"
+        "Source: https://en.wikipedia.org/wiki/The_1975_(album)"
       ],
       "dailyEligible": true
     },
@@ -1531,7 +1531,7 @@
         "Artist: The 1975",
         "UK music",
         "Awards",
-        "Source: https://www.musicweek.com/talent/read/the-1975-are-double-winners-at-2019-ivor-novello-awards/076284"
+        "Source: https://www.officialcharts.com/chart-news/the-2019-ivor-novello-awards-winners-have-been-announced-including-mariah-carey-wiley-and-the-1975__26406/"
       ],
       "dailyEligible": true
     },
@@ -2589,7 +2589,7 @@
         "Artist: The 1975",
         "UK music",
         "Solo work",
-        "Source: https://www.nme.com/news/music/the-1975s-george-daniel-shares-debut-solo-single-screen-cleaner-3780333"
+        "Source: https://www.hotpress.com/music/the-1975s-george-daniel-shares-debut-solo-single-screen-cleaner-23042575"
       ],
       "dailyEligible": true
     },
@@ -2620,7 +2620,7 @@
       "id": "music_21308",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which 2022 Charli xcx album title track was co-written and co-produced by George Daniel?",
+      "question": "Which 2022 Charli xcx album title track credits George Daniel as a songwriter and for additional production?",
       "answers": [
         "Brat",
         "Charli",
@@ -2635,7 +2635,7 @@
         "Artist: The 1975",
         "UK music",
         "Collaborations",
-        "Source: https://www.qobuz.com/gb-en/album/crash-charli-xcx/mtc07vucc7wnc"
+        "Source: https://www.qobuz.com/us-en/album/crash-charli-xcx/mtc07vucc7wnc"
       ],
       "dailyEligible": true
     },
@@ -2796,7 +2796,7 @@
         "Artist: The 1975",
         "UK music",
         "US charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://en.wikipedia.org/wiki/Me_%26_You_Together_Song"
       ],
       "dailyEligible": true
     },
@@ -2873,7 +2873,8 @@
   "remaining": [
     "Complete all album track listings, singles, chart peaks, collaborations, credits, music videos, tours, awards, later releases and missing titles; source review and semantic duplicates; licensed pictures; verify IDs across branches.",
     "Review earlier weak source tags and potential ambiguity, especially Kerouac title, EP credits and dated chart statements; unreleased album developments not counted as studio releases.",
-    "Confirm question music_21308 title-track production vs additional production credits; verify alternative correct answers in chart questions and remaining detailed credits; compare revised stems."
+    "Confirm question music_21308 title-track production vs additional production credits; verify alternative correct answers in chart questions and remaining detailed credits; compare revised stems.",
+    "Recheck final wording of music_21308; remaining staging and post-archive packs, factual and semantic coverage and licensed photos."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -2926,6 +2927,23 @@
     "revisedStems": [
       "music_21242",
       "music_21306"
-    ]
+    ],
+    "revisedStemsArchiveMatches": 0,
+    "stagingTargetedComparison": {
+      "artists": [
+        "10cc",
+        "112",
+        "2-unlimited",
+        "2pac",
+        "3-doors-down",
+        "4-non-blondes",
+        "5-seconds-of-summer",
+        "50-cent",
+        "911"
+      ],
+      "matches": 0,
+      "scope": "Before clarification of music_21308"
+    },
+    "sourceReviewNote": "Checked official debut release, Pitchfork name interview, Official Charts independent peaks, 2019 Ivors, Screen Cleaner co-writing, Crash additional production and US chart source. Full independent item-by-item review remains open."
   }
 }
