@@ -1392,9 +1392,32 @@ module.exports = [
         "id": "tv_63008",
         "question": "Who wrote Neighbours episode 5430, which was nominated for a Television Serial AWGIE in 2008?",
         "answers": [
-            "Scott Taylor",
             "Anthony Morris",
+            "Scott Taylor",
             "Ben Michael",
+            "David Hannam"
+        ],
+        "correctAnswer": "Scott Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2008",
+            "Neighbours (2008)",
+            "Awards",
+            "Source: https://perfectblend.net/reference/awards.htm",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5430&year=2008"
+        ]
+    },
+    {
+        "id": "tv_63009",
+        "question": "Which Neighbours writer received a 2008 Television Serial AWGIE nomination for episode 5431?",
+        "answers": [
+            "Peter Dick",
+            "Jeff Truman",
+            "Anthony Morris",
             "David Hannam"
         ],
         "correctAnswer": "Anthony Morris",
@@ -1407,29 +1430,8 @@ module.exports = [
             "Australian broadcast: 2008",
             "Neighbours (2008)",
             "Awards",
-            "Source: https://perfectblend.net/news/06-08.htm"
-        ]
-    },
-    {
-        "id": "tv_63009",
-        "question": "Which Scott Taylor script was nominated alongside Anthony Morris’s episode 5430 at the 2008 AWGIE Awards?",
-        "answers": [
-            "Episode 5366",
-            "Episode 5488",
-            "Episode 5431",
-            "Episode 5605"
-        ],
-        "correctAnswer": "Episode 5431",
-        "difficulty": "Medium",
-        "dailyEligible": true,
-        "topic": "Neighbours",
-        "category": "TV",
-        "tags": [
-            "Programme: Neighbours",
-            "Australian broadcast: 2008",
-            "Neighbours (2008)",
-            "Awards",
-            "Source: https://perfectblend.net/news/06-08.htm"
+            "Source: https://perfectblend.net/reference/awards.htm",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5431&year=2008"
         ]
     },
     {
