@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "126 written candidates with recorded item-level factual review; one semantic duplicate held. Source caveat for 2011 EP imprint. Cross-bank exact ID/normalised wording checks previously passed against 98,337 questions. Broader semantic/coverage sign-off and picture outstanding. No master or loader change.",
+  "status": "126 existing written candidates retained (one reworded, duplicate recheck pending); one semantic duplicate held. 10 additional sourced drafts pending ID allocation and bank checks. Picture and comprehensive sign-off outstanding. No master or loader change.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -866,7 +866,7 @@
       "id": "music_21356",
       "category": "Music",
       "topic": "10,000 Maniacs",
-      "question": "Which 2011 EP was issued by 10,000 Maniacs through Ruby Wristwatch Records?",
+      "question": "Which EP did 10,000 Maniacs release in June 2011, ahead of their 30th-anniversary concerts?",
       "answers": [
         "Human Conflict Number Five",
         "You Happy Puppet",
@@ -881,7 +881,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "EPs",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
       ],
       "dailyEligible": true
     },
@@ -2944,8 +2944,8 @@
     }
   ],
   "remaining": [
-    "Review semantic overlap and broader archive song/member aliases; expand any demonstrable catalogue, touring, awards and solo-career coverage gaps before comprehensive sign-off.",
-    "Original sleeve corroboration of the 2011 Triangles EP imprint where available; two separately held research facts remain excluded from candidate bank.",
+    "Recheck revised Triangles stem and ten new drafts against current archive and master, allocate globally unique IDs only after verification.",
+    "Continue comprehensive coverage review, particularly awards, tours and remaining catalogue.",
     "Licensed photograph JPEG and attribution remain outstanding; no live connection."
   ],
   "validation": {
@@ -3932,6 +3932,16 @@
         }
       ],
       "scope": "Reviewed the 18 candidates not named in earlier ID-specific validation entries; no question wording or answers changed. Earlier validation records now collectively name every non-held candidate. Some source evidence is secondary, particularly EP imprint. All 127 draft answer arrays have four distinct alternatives and contain their correct answer. This is consolidation of recorded factual review, not an independent re-verification of every previous claim or proof of comprehensive coverage."
+    },
+    "dec4CoverageExpansion": {
+      "date": "2026-12-04",
+      "reworded": {
+        "id": "music_21356",
+        "old": "Which 2011 EP was issued by 10,000 Maniacs through Ruby Wristwatch Records?",
+        "new": "Which EP did 10,000 Maniacs release in June 2011, ahead of their 30th-anniversary concerts?",
+        "reason": "Avoid uncertain imprint; AllMusic explicitly confirms month and anniversary concerts. Existing ID retained. Repeat duplicate check on changed stem required."
+      },
+      "notes": "Ten additional sourced drafts, not in questions array, no IDs allocated because archive index unavailable in this room. John & Mary facts are limited to directly related side project. Live album details and early UK single also covered. Festive Fifty entry needs corroboration from original chart archive."
     }
   },
   "reviewHoldIds": [
@@ -3949,5 +3959,148 @@
     "licenseReview": "Commons FlickreviewR confirmed on 4 August 2011",
     "dimensions": "444 x 350",
     "status": "Source located; binary download failed. Not staged; no picture ID reserved. Clarify author credit from original Flickr page before publishing."
-  }
+  },
+  "coverageExpansionPending": [
+    {
+      "question": "Which 2006 live album commemorated the 25th anniversary of 10,000 Maniacs?",
+      "correctAnswer": "Live Twenty-Five",
+      "answers": [
+        "Live Twenty-Five",
+        "Playing Favorites",
+        "Time Capsule",
+        "Hope Chest"
+      ],
+      "sources": [
+        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
+        "https://wiki.seekkey.tech/wiki/Live_Twenty-Five"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which U2 song closes 10,000 Maniacs' live album Live Twenty-Five?",
+      "correctAnswer": "Angel of Harlem",
+      "answers": [
+        "One",
+        "Angel of Harlem",
+        "Desire",
+        "All I Want Is You"
+      ],
+      "sources": [
+        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which song opens 10,000 Maniacs' 2006 album Live Twenty-Five?",
+      "correctAnswer": "What's the Matter Here?",
+      "answers": [
+        "Trouble Me",
+        "Candy Everybody Wants",
+        "What's the Matter Here?",
+        "Eden"
+      ],
+      "sources": [
+        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "What was the title of John & Mary's 1991 debut album, featuring former 10,000 Maniacs guitarist John Lombardo?",
+      "correctAnswer": "Victory Gardens",
+      "answers": [
+        "The Weedkiller's Daughter",
+        "Love Among the Ruins",
+        "The Earth Pressed Flat",
+        "Victory Gardens"
+      ],
+      "sources": [
+        "https://www.allmusic.com/artist/john-mary-mn0000214408"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which musician helped produce John & Mary's debut album Victory Gardens?",
+      "correctAnswer": "Mitch Easter",
+      "answers": [
+        "Mitch Easter",
+        "Peter Asher",
+        "Paul Fox",
+        "Joe Boyd"
+      ],
+      "sources": [
+        "https://www.allmusic.com/artist/john-mary-mn0000214408"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which former Big Star musician contributed to John & Mary's second album, The Weedkiller's Daughter?",
+      "correctAnswer": "Alex Chilton",
+      "answers": [
+        "Chris Bell",
+        "Alex Chilton",
+        "Jody Stephens",
+        "Andy Hummel"
+      ],
+      "sources": [
+        "https://www.allmusic.com/artist/john-mary-mn0000214408"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which label issued the 1984 UK 12-inch single of My Mother the War by 10,000 Maniacs?",
+      "correctAnswer": "Reflex",
+      "answers": [
+        "Elektra",
+        "Geffen",
+        "Reflex",
+        "Rough Trade"
+      ],
+      "sources": [
+        "https://eil.com/shop/moreinfo.asp?catalogid=86768"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which 10,000 Maniacs song appeared on the 1983 John Peel Festive Fifty at number 26?",
+      "correctAnswer": "My Mother the War",
+      "answers": [
+        "Tension",
+        "Pit Viper",
+        "Planned Obsolescence",
+        "My Mother the War"
+      ],
+      "sources": [
+        "https://www.rocklists.com/artists/10-000-maniacs/my-mother-the-war/"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "At which Los Angeles venue was the June 1993 performance later issued as In the City of Angels recorded?",
+      "correctAnswer": "Greek Theatre",
+      "answers": [
+        "Greek Theatre",
+        "Hollywood Bowl",
+        "The Forum",
+        "The Roxy Theatre"
+      ],
+      "sources": [
+        "https://jocorecords.com/products/10-000-maniacs-in-the-city-of-angels-1993-broadcast"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    },
+    {
+      "question": "Which 1993 album by John & Mary followed Victory Gardens?",
+      "correctAnswer": "The Weedkiller's Daughter",
+      "answers": [
+        "Twice Told Tales",
+        "The Weedkiller's Daughter",
+        "Hope Chest",
+        "Music from the Motion Picture"
+      ],
+      "sources": [
+        "https://www.allmusic.com/album/the-weedkillers-daughter-mw0000618528"
+      ],
+      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
+    }
+  ]
 }
