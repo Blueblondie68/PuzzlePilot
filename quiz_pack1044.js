@@ -573,5 +573,115 @@ module.exports = [
             "Storyline",
             "Source: https://www.digitalspy.com/soaps/home-and-away/a38354753/home-and-away-spoilers-ryder-jackson-cliffhanger/"
         ]
+    },
+    {
+        "id": "tv_61661",
+        "question": "What does Susie suggest when John says the surf club cannot afford to fix its changing rooms?",
+        "answers": [
+            "Holding a fundraiser",
+            "Selling the club van",
+            "Charging for parking",
+            "Renting out the gym"
+        ],
+        "correctAnswer": "Holding a fundraiser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2021",
+            "Home and Away (2021)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2021/episode-7514/"
+        ]
+    },
+    {
+        "id": "tv_61662",
+        "question": "Who plays modelling agent Sienna Blake in Home and Away in 2021?",
+        "answers": [
+            "Megan Smart",
+            "Rose Riley",
+            "Madeleine Jevic",
+            "Kate Fraser"
+        ],
+        "correctAnswer": "Rose Riley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2021",
+            "Home and Away (2021)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2021/episode-7545/"
+        ]
+    },
+    {
+        "id": "tv_61663",
+        "question": "Who plays photographer Emmett Ellison, who arranges an exhibition with Bella?",
+        "answers": [
+            "Luke Van Os",
+            "Patrick O’Connor",
+            "J.R. Reyne",
+            "Nicholas Cartwright"
+        ],
+        "correctAnswer": "J.R. Reyne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2021",
+            "Home and Away (2021)",
+            "Supporting cast",
+            "Source: https://www.backtothebay.net/episodes/2021/episode-7570/"
+        ]
+    },
+    {
+        "id": "tv_61664",
+        "question": "What kind of photographs does Bella ask Emmett to assess while he is distracted by Mackenzie?",
+        "answers": [
+            "Family portraits",
+            "Sports photographs",
+            "Fashion photographs",
+            "Landscapes"
+        ],
+        "correctAnswer": "Landscapes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2021",
+            "Home and Away (2021)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2021/episode-7570/"
+        ]
+    },
+    {
+        "id": "tv_61665",
+        "question": "Who plays Anne Sherman in the 2021 storyline involving the attack on the surf club?",
+        "answers": [
+            "Rose Riley",
+            "Megan Smart",
+            "Emily Eskell",
+            "Jessica Clarke"
+        ],
+        "correctAnswer": "Megan Smart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2021",
+            "Home and Away (2021)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2021/episode-7673/"
+        ]
     }
 ];
