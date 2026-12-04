@@ -551,5 +551,27 @@ module.exports = [
             "Guest character",
             "Source: https://perfectblend.net/magic/2000/3680.htm"
         ]
+    },
+    {
+        "id": "tv_62283",
+        "question": "What is the first job Damon asks Michelle to do after she puts a Lend A Hand flyer through his door?",
+        "answers": [
+            "Clean his windows",
+            "Cut his lawn",
+            "Walk his dog",
+            "Paint his fence"
+        ],
+        "correctAnswer": "Clean his windows",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/neighbourhood/bio/gaffney-damon.htm"
+        ]
     }
 ];
