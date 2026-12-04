@@ -573,5 +573,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62166",
+        "question": "What is Henry using when he discovers a buried gun in the Mangels’ garden?",
+        "answers": [
+            "A metal detector",
+            "A garden fork",
+            "A spade to plant roses",
+            "A hose to clear a drain"
+        ],
+        "correctAnswer": "A metal detector",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1988/0776.htm"
+        ]
+    },
+    {
+        "id": "tv_62167",
+        "question": "Which family do Madge, Harold and Helen notice moving out of number 30 on the eve of Charlene’s departure?",
+        "answers": [
+            "The Suttons",
+            "The Simpsons",
+            "The Davieses",
+            "The Landerses"
+        ],
+        "correctAnswer": "The Simpsons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Housing",
+            "Source: https://perfectblend.net/magic/1988/0776.htm"
+        ]
+    },
+    {
+        "id": "tv_62168",
+        "question": "Why does Scott say he cannot move to Brisbane immediately with Charlene?",
+        "answers": [
+            "He has promised to finish his apprenticeship",
+            "He is waiting for his driving test",
+            "He cannot afford to be out of work",
+            "He has to stay until his exams are over"
+        ],
+        "correctAnswer": "He cannot afford to be out of work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1988/0776.htm"
+        ]
+    },
+    {
+        "id": "tv_62169",
+        "question": "Where is Beverly going for a conference when Charlene leaves Ramsay Street?",
+        "answers": [
+            "Singapore",
+            "England",
+            "Canada",
+            "New Zealand"
+        ],
+        "correctAnswer": "New Zealand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Workplace",
+            "Source: https://perfectblend.net/magic/1988/0777.htm"
+        ]
+    },
+    {
+        "id": "tv_62170",
+        "question": "Who makes some of the Clarke household’s Christmas decorations in the Australian 1988 finale?",
+        "answers": [
+            "Jane",
+            "Bronwyn",
+            "Des",
+            "Toby"
+        ],
+        "correctAnswer": "Bronwyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1988/0876.htm"
+        ]
+    },
+    {
+        "id": "tv_62171",
+        "question": "Who wrote episode 876, the 1988 finale featuring Mark’s proposal to Jane?",
+        "answers": [
+            "John Davies",
+            "Rick Maier",
+            "Ray Kolle",
+            "Ysabelle Dean"
+        ],
+        "correctAnswer": "Ray Kolle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1988/0876.htm"
+        ]
     }
 ];
