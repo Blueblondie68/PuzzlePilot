@@ -85,6 +85,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2001 | 1004 | 52 | Ailsa’s funeral, the siege, Leah and Vinnie’s wedding, Kane’s trial, the Sutherlands, Seb, Flynn, London, the two births, guest cast, production and Logies | Committed |
 | 2002 | 1006 | 49 | Vinnie and Will’s departures, the school bus rescue and closure campaign, the Mirigini, Kirsty and Kane, Charlotte, the Russells, Jesse and Grigg, surrogacy, cast, production and Logies | Committed |
 | 2003 | 1008 | 47 | Alf’s diagnosis, Angie and Dylan, the nursing home, Flynn and Sally’s wedding, the Hunters, Dani and Kane, Tasha, surrogacy, mineshaft, cast, production and awards | Committed |
+| 2004 | 1010 | 48 | The two weddings, the twins and kidney donor, baby Pippa, Felix and Sarah, Noah’s death, the Hunters, Kane, Josie, finale, guest cast, production and Logies | Committed |
 
 ### 1998
 
@@ -122,4 +123,10 @@ Australian episodes 3421–3650 ran from 13 January to 28 November. Australian m
 
 Pack 1008 uses IDs tv_60745–tv_60791. New IDs and normalised wording were checked against 1,014 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2004, candidate Pack 1010. The next candidate ID is tv_60792.
+### 2004
+
+Australian episodes 3651–3870 ran from 12 January to 26 November. Monthly listings anchor the chronology. The double wedding, the twins, the siege and the finale were checked against individual recaps, cast and credits, including the difference between Noah’s death and his later appearances. Public synopses provide variable detail and do not establish scene-level coverage for the full run.
+
+Pack 1010 uses IDs tv_60792–tv_60839. New IDs and normalised wording were checked against 1,015 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2005, candidate Pack 1012. The next candidate ID is tv_60840.
