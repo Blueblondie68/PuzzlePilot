@@ -573,5 +573,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/fielding-jess.htm"
         ]
+    },
+    {
+        "id": "tv_62748",
+        "question": "Who notices that Lou is having trouble with his back while number 32 is being cleared in episode 3749?",
+        "answers": [
+            "Dee Bliss",
+            "Tess Bell",
+            "Darcy Tyler",
+            "Matt Hancock"
+        ],
+        "correctAnswer": "Dee Bliss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2001/3749.htm"
+        ]
+    },
+    {
+        "id": "tv_62749",
+        "question": "Who directed the Hancocks’ arrival episode, 3749?",
+        "answers": [
+            "Gary Conway",
+            "David Myles",
+            "Tony Osicka",
+            "Jovita O’Shaughnessy"
+        ],
+        "correctAnswer": "David Myles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2001/3749.htm"
+        ]
     }
 ];
