@@ -1233,5 +1233,49 @@ module.exports = [
             "Guest character",
             "Source: https://perfectblend.net/neighbourhood/bio/jones-cleo.htm"
         ]
+    },
+    {
+        "id": "tv_62730",
+        "question": "Who offers to make Des coffee after Lorraine leaves him in episode 2?",
+        "answers": [
+            "Daphne Lawrence",
+            "Julie Robinson",
+            "Helen Daniels",
+            "Maria Ramsay"
+        ],
+        "correctAnswer": "Daphne Lawrence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Episode",
+            "Source: https://perfectblend.net/review/episodes/85/0002.htm"
+        ]
+    },
+    {
+        "id": "tv_62731",
+        "question": "Who offers to tell the wedding guests that Des and Lorraine’s wedding is off?",
+        "answers": [
+            "Max Ramsay",
+            "Paul Robinson",
+            "Shane Ramsay",
+            "Jim Robinson"
+        ],
+        "correctAnswer": "Paul Robinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Episode",
+            "Source: https://perfectblend.net/review/episodes/85/0002.htm"
+        ]
     }
 ];
