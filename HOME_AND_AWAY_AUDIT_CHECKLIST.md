@@ -309,13 +309,13 @@ Counts were reconciled against the exported question arrays. The 39 packs contai
 - The pilot running-time discrepancy and the conflicting 1988 Alex Papps award attribution remain documented above. These details were excluded from the questions.
 - The 2002 anniversary-number conflict and the 2011 rescheduled episode dating discrepancy remain documented in their respective years.
 - Some public listings provide only short synopses, and the monthly displays can omit instalments present in the year index or individual archive. The annual packs cover selected verified episode facts. Scene-by-scene coverage, full guest billings and minor threads without detailed recaps remain uneven, especially in the early years and later episodes listed only by synopsis.
-- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61687**.
+- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. This branch ends at **tv_61686**. Recheck allocation across all branches before adding questions. The Neighbours audit uses **tv_61687–tv_62112**.
 
 ## Targeted episode and guest coverage
 
 The second pass sampled individual instalments outside the original episode-question selection, using their long-form recaps and guest credits where present. All Australian broadcast years and the 2026 cut-off are retained. Some archive pages, particularly in 2026, contain only programme synopses and incomplete guest billings. The sampled pages leave scene-level stories and guests elsewhere in each season outstanding.
 
-| Year | Pack | Added | Pack total | New IDs | Individual archive pages read | Pages with extended recaps |
+| Year | Pack | Added | Pack total | New IDs | Individual archive pages sampled | Pages with extended recaps |
 | --- | --- | ---: | ---: | --- | ---: | ---: |
 | 2018 | 1038 | 6 | 35 | tv_61646–tv_61651 | 35 | 35 |
 | 2019 | 1040 | 5 | 34 | tv_61652–tv_61656 | 33 | 33 |
@@ -326,3 +326,5 @@ The second pass sampled individual instalments outside the original episode-ques
 | 2024 | 1050 | 5 | 34 | tv_61674–tv_61678 | 33 | 27 |
 | 2025 | 1052 | 3 | 32 | tv_61679–tv_61681 | 35 | 28 |
 | 2026 | 1054 | 5 | 36 | tv_61682–tv_61686 | 32 | 0 |
+
+Across the nine years, 292 individual pages were sampled, including 225 with extended recaps. The pass added 41 questions. The previous 251 questions and their IDs were checked against the pre-expansion arrays and retained. The 2026 additions draw on episode synopses and cast listings.
