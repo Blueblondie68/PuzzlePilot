@@ -881,5 +881,335 @@ module.exports = [
             "Production",
             "Source: https://www.ramsay-street.com/titles/open0002.asp"
         ]
+    },
+    {
+        "id": "tv_62131",
+        "question": "Who plays Anna Rossi, the visitor who makes Jim reconsider his life after Anne’s death?",
+        "answers": [
+            "Rosalyn Gentle",
+            "Jenny Young",
+            "Catherine Lynch",
+            "Antoinette Byron"
+        ],
+        "correctAnswer": "Rosalyn Gentle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0015.htm"
+        ]
+    },
+    {
+        "id": "tv_62132",
+        "question": "Whom does Lucy accuse of stealing Helen’s ring after a tense family dinner in episode 15?",
+        "answers": [
+            "Maria Ramsay",
+            "Anna Rossi",
+            "Julie Robinson",
+            "Daphne Lawrence"
+        ],
+        "correctAnswer": "Anna Rossi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/episodes/85/0015.htm"
+        ]
+    },
+    {
+        "id": "tv_62133",
+        "question": "Who proposes to Julie by a swimming pool in episode 15?",
+        "answers": [
+            "Philip Martin",
+            "Des Clarke",
+            "Peter Kirk",
+            "Nick Burman"
+        ],
+        "correctAnswer": "Peter Kirk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Relationship",
+            "Source: https://perfectblend.net/review/episodes/85/0015.htm"
+        ]
+    },
+    {
+        "id": "tv_62134",
+        "question": "Which Robinson child was born shortly before her mother Anne died of complications?",
+        "answers": [
+            "Julie",
+            "Rosemary",
+            "Hannah",
+            "Lucy"
+        ],
+        "correctAnswer": "Lucy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Family history",
+            "Source: https://perfectblend.net/review/episodes/85/0015.htm"
+        ]
+    },
+    {
+        "id": "tv_62135",
+        "question": "Which actor made his first Neighbours appearance as Tim Duncan, the man Maria remembers in episode 60?",
+        "answers": [
+            "Peter Mochrie",
+            "Nick Carrafa",
+            "Christopher Milne",
+            "Rick Ireland"
+        ],
+        "correctAnswer": "Nick Carrafa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0060.htm"
+        ]
+    },
+    {
+        "id": "tv_62136",
+        "question": "Which young mother’s regret prompts Kim Taylor to reconsider giving up her baby for money?",
+        "answers": [
+            "Wendy",
+            "Cleo",
+            "Josie",
+            "Rachel"
+        ],
+        "correctAnswer": "Josie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Supporting character",
+            "Source: https://perfectblend.net/review/episodes/85/0060.htm"
+        ]
+    },
+    {
+        "id": "tv_62137",
+        "question": "Who played Harry Henderson, Daphne’s grandfather, in 1985?",
+        "answers": [
+            "Vic Hawkins",
+            "Peter Flett",
+            "Daryl Pellizzer",
+            "Johnny Lockwood"
+        ],
+        "correctAnswer": "Johnny Lockwood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0060.htm"
+        ]
+    },
+    {
+        "id": "tv_62138",
+        "question": "Who first played Philip Martin during his 1985 relationship with Julie Robinson?",
+        "answers": [
+            "Christopher Milne",
+            "Ian Rawlings",
+            "Paul Keane",
+            "Alan Dale"
+        ],
+        "correctAnswer": "Christopher Milne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Cast",
+            "Source: https://perfectblend.net/review/episodes/85/0079.htm"
+        ]
+    },
+    {
+        "id": "tv_62139",
+        "question": "At which bank does Philip work with Julie and Des in 1985?",
+        "answers": [
+            "Erinsborough Mutual",
+            "Lassiter’s Bank",
+            "Pacific Bank",
+            "State Bank of Victoria"
+        ],
+        "correctAnswer": "Pacific Bank",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Business",
+            "Source: https://perfectblend.net/review/episodes/85/0079.htm"
+        ]
+    },
+    {
+        "id": "tv_62140",
+        "question": "Which visitor leaves Danny and Scott comparing notes about the money she got from both of them?",
+        "answers": [
+            "Kim",
+            "Joan",
+            "Terri",
+            "Wendy"
+        ],
+        "correctAnswer": "Wendy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/episodes/85/0090.htm"
+        ]
+    },
+    {
+        "id": "tv_62141",
+        "question": "Who lets Danny finish his shift at the bank early on the day he considers leaving home?",
+        "answers": [
+            "Des Clarke",
+            "Philip Martin",
+            "Paul Robinson",
+            "Jim Robinson"
+        ],
+        "correctAnswer": "Des Clarke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Occupation",
+            "Source: https://perfectblend.net/magic/1985/0170.htm"
+        ]
+    },
+    {
+        "id": "tv_62142",
+        "question": "Who played Richard Morrison, the man with whom Maria plans a new life overseas?",
+        "answers": [
+            "Vic Hawkins",
+            "Peter Flett",
+            "James Condon",
+            "Christopher Milne"
+        ],
+        "correctAnswer": "Peter Flett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0120.htm"
+        ]
+    },
+    {
+        "id": "tv_62143",
+        "question": "Who played Jim’s mother Bess Robinson in her 1985 visit?",
+        "answers": [
+            "Myra De Groot",
+            "Anne Haddy",
+            "Patsy Martin",
+            "June Salter"
+        ],
+        "correctAnswer": "June Salter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0135.htm"
+        ]
+    },
+    {
+        "id": "tv_62144",
+        "question": "Who plays Douglas Blake, the man who courts Helen while handling her paintings?",
+        "answers": [
+            "James Condon",
+            "Peter Flett",
+            "Ross Thompson",
+            "Andrew Thompson"
+        ],
+        "correctAnswer": "James Condon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest cast",
+            "Source: https://perfectblend.net/review/episodes/85/0150.htm"
+        ]
+    },
+    {
+        "id": "tv_62145",
+        "question": "What upcoming event is Danny preparing for when he talks about positive thinking in episode 160?",
+        "answers": [
+            "A school election",
+            "A music audition",
+            "A bank interview",
+            "A swimming competition"
+        ],
+        "correctAnswer": "A music audition",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/review/episodes/85/0160.htm"
+        ]
     }
 ];

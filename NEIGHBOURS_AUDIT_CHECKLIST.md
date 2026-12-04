@@ -6,7 +6,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 | Australian year | Pack | Questions | IDs | Coverage | Outstanding coverage |
 | --- | --- | ---: | --- | --- | --- |
-| 1985 | 1056 | 40 | tv_61687–tv_61726 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production | Coverage uses selected individual episode scenes and the annual summary. Full guest and crew billings remain open. The first identified programme Logies were in the 1986 ceremony. |
+| 1985 | 1056 | 55 | tv_61687–tv_61726, tv_62131–tv_62145 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production Added episode-level material on Anna, Lucy, Maria’s flashback, Josie, Wendy, the Pacific Bank and guest credits. | Comparison of the rest of the episode-level archive and crew credits remains research work. The episode 60 archive identifies a credit misspelling for Nick Carrafa and gives no name for the speaking nurse. |
 | 1986 | 1058 | 30 | tv_61727–tv_61756 | Episodes 171–400, Network Ten relaunch, the Scott recast, the Ramsays, Des and Daphne, Clive, the Coffee Shop and Lassiter’s, guests, finale, credits and Logies | Full individual scene and guest coverage remains open. Selected detailed episode records corroborate the annual account. |
 | 1987 | 1060 | 24 | tv_61757–tv_61779; tv_62113 | Episodes 401–637, Harold and Henry, Scott and Charlene, the two Robinson weddings, Lassiter’s, Jamie, the garage, guests, finale credits and Logies | Individual recaps support selected episode moments. Full minor storyline, guest and credit extraction remains open. |
 | 1988 | 1062 | 26 | tv_61780–tv_61804; tv_62114 | Episodes 638–876, Daphne, Charlene and Scott, Harold and Madge, the Landers children, the Davies sisters, Joe and Toby, minor stories, the finale and Logies | Guest and crew billings are selective. The annual plot overview and individual departure and finale recaps underpin the questions. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **444 questions** and use the contiguous ID range **tv_61687–tv_62130**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **459 questions** and use the contiguous ID range **tv_61687–tv_62145**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -53,3 +53,11 @@ The follow-up used the awards archive and ceremony listings to add Australian aw
 | 2002 | Blair McDonough |
 | 2003 | 4155 |
 | 2004 | Delta Goodrem / Stephanie McIntosh |
+
+## Episode and character expansion
+
+Coverage is recorded by year. Unreviewed material remains research work. Archival limitations are identified where a consulted source omits or conflicts on a detail.
+
+| Year | Added | IDs |
+| --- | ---: | --- |
+| 1985 | 15 | tv_62131–tv_62145 |
