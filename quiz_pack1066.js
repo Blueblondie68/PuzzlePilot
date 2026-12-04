@@ -705,5 +705,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/lopez-isabella.htm"
         ]
+    },
+    {
+        "id": "tv_62718",
+        "question": "Who is Dorothy’s dinner date on the night of Des’s farewell?",
+        "answers": [
+            "John Brice",
+            "Doug Willis",
+            "Jim Robinson",
+            "Paul Robinson"
+        ],
+        "correctAnswer": "John Brice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1990/1309.htm"
+        ]
+    },
+    {
+        "id": "tv_62719",
+        "question": "Who directed Des Clarke’s 1990 departure episode?",
+        "answers": [
+            "Chris Adshead",
+            "Tony Osicka",
+            "Kendal Flanagan",
+            "Michael Sergi"
+        ],
+        "correctAnswer": "Tony Osicka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1990/1309.htm"
+        ]
     }
 ];
