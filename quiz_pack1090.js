@@ -397,5 +397,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62252",
+        "question": "Who is with Rosie when she first smells smoke from the church in episode 4000?",
+        "answers": [
+            "Lou",
+            "Harold",
+            "Mal",
+            "Karl"
+        ],
+        "correctAnswer": "Lou",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Milestone episode",
+            "Source: https://perfectblend.net/magic/2002/4000.htm"
+        ]
+    },
+    {
+        "id": "tv_62253",
+        "question": "Who wrote the 4,000th episode of Neighbours?",
+        "answers": [
+            "Philippa Burne",
+            "Christopher Gist",
+            "Jeff Truman",
+            "Judith Colquhoun"
+        ],
+        "correctAnswer": "Christopher Gist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2002/4000.htm"
+        ]
+    },
+    {
+        "id": "tv_62254",
+        "question": "Who keeps the seating plan for Steph and Marc’s wedding on a piece of paper?",
+        "answers": [
+            "Joe",
+            "Michelle",
+            "Connor",
+            "Felicity"
+        ],
+        "correctAnswer": "Connor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/2002/4007.htm"
+        ]
+    },
+    {
+        "id": "tv_62255",
+        "question": "What happens to Drew while riding in Oakey, leading to his fatal injuries?",
+        "answers": [
+            "His saddle comes loose at a gate",
+            "His horse stumbles in a creek",
+            "Another horse collides with him",
+            "His horse bucks"
+        ],
+        "correctAnswer": "His horse bucks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Death storyline",
+            "Source: https://perfectblend.net/magic/2002/4091.htm"
+        ]
+    },
+    {
+        "id": "tv_62256",
+        "question": "Who wrote the episode in which Drew Kirk dies?",
+        "answers": [
+            "Christopher Gist",
+            "Judith Colquhoun",
+            "Philippa Burne",
+            "Jeff Truman"
+        ],
+        "correctAnswer": "Judith Colquhoun",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2002/4091.htm"
+        ]
+    },
+    {
+        "id": "tv_62257",
+        "question": "Who calls to thank Harold for $1,500, although Harold gave Ruby $2,000 to pass on?",
+        "answers": [
+            "Marc",
+            "Gino",
+            "Derek",
+            "Stuart"
+        ],
+        "correctAnswer": "Derek",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2002/4155.htm"
+        ]
     }
 ];
