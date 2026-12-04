@@ -309,7 +309,7 @@ Counts were reconciled against the exported question arrays. The 39 packs contai
 - The pilot running-time discrepancy and the conflicting 1988 Alex Papps award attribution remain documented above. These details were excluded from the questions.
 - The 2002 anniversary-number conflict and the 2011 rescheduled episode dating discrepancy remain documented in their respective years.
 - Some public listings provide only short synopses, and the monthly displays can omit instalments present in the year index or individual archive. The annual packs cover selected verified episode facts. Scene-by-scene coverage, full guest billings and minor threads without detailed recaps remain uneven, especially in the early years and later episodes listed only by synopsis.
-- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. This branch ends at **tv_61686**. Recheck allocation across all branches before adding questions. The Neighbours audit uses **tv_61687–tv_62112**.
+- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. This branch ends at **tv_61686**. Recheck allocation across all branches before adding questions. The Neighbours audit starts at **tv_61687**.
 
 ## Targeted episode and guest coverage
 
