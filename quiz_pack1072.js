@@ -485,5 +485,159 @@ module.exports = [
             "Awards and production",
             "Source: https://www.imdb.com/title/tt0088580/awards/"
         ]
+    },
+    {
+        "id": "tv_62201",
+        "question": "Who asks Jim to give her away at her wedding on the day he dies?",
+        "answers": [
+            "Beth",
+            "Gaby",
+            "Annalise",
+            "Phoebe"
+        ],
+        "correctAnswer": "Beth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1993/1904.htm"
+        ]
+    },
+    {
+        "id": "tv_62202",
+        "question": "Whom does Fiona call to try to liquidate Jim’s savings shortly after his death?",
+        "answers": [
+            "Philip, his bank manager",
+            "Jeffrey, his stockbroker",
+            "Paul, his eldest son",
+            "Wayne, his solicitor"
+        ],
+        "correctAnswer": "Jeffrey, his stockbroker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1993/1904.htm"
+        ]
+    },
+    {
+        "id": "tv_62203",
+        "question": "Who directed episode 1904, Jim Robinson’s death episode?",
+        "answers": [
+            "Ian Watson",
+            "Peter Barrett",
+            "Michael Sergi",
+            "Chris Adshead"
+        ],
+        "correctAnswer": "Michael Sergi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1993/1904.htm"
+        ]
+    },
+    {
+        "id": "tv_62204",
+        "question": "Where is Helen’s surprise birthday party held in the 2,000th episode?",
+        "answers": [
+            "The Coffee Shop",
+            "Number 26",
+            "Lassiter’s Lake",
+            "The Waterhole"
+        ],
+        "correctAnswer": "The Waterhole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Milestone episode",
+            "Source: https://perfectblend.net/magic/1993/2000.htm"
+        ]
+    },
+    {
+        "id": "tv_62205",
+        "question": "Which two members of Paul’s family are unable to join him at Helen’s party in episode 2000?",
+        "answers": [
+            "Scott and Charlene",
+            "Christina and Andrew",
+            "Julie and Philip",
+            "Lucy and Jim"
+        ],
+        "correctAnswer": "Christina and Andrew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Milestone episode",
+            "Source: https://perfectblend.net/magic/1993/2000.htm"
+        ]
+    },
+    {
+        "id": "tv_62206",
+        "question": "Which writer is credited on the 2,000th episode of Neighbours?",
+        "answers": [
+            "Lois Booton",
+            "Wayne Doyle",
+            "Ray Kolle",
+            "Karyn Noble"
+        ],
+        "correctAnswer": "Ray Kolle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1993/2000.htm"
+        ]
+    },
+    {
+        "id": "tv_62207",
+        "question": "What kind of accommodation is Michael looking up while planning to leave after Christmas?",
+        "answers": [
+            "Caravan parks",
+            "Farm stays",
+            "Hotels",
+            "Youth hostels"
+        ],
+        "correctAnswer": "Youth hostels",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1993/2068.htm"
+        ]
     }
 ];
