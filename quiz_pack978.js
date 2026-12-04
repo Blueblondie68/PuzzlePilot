@@ -1,4 +1,4 @@
-// PuzzlePilot — Pack 978: Home and Away films
+// PuzzlePilot — Pack 978: Home and Away (1988 Australian broadcast year)
 'use strict';
 
 module.exports = [
@@ -1254,6 +1254,138 @@ module.exports = [
             "Home and Away (1988)",
             "Production",
             "Source: https://www.screenaustralia.gov.au/screen-guide/home-and-away-series-1-4615/"
+        ]
+    },
+    {
+        "id": "tv_60201",
+        "question": "Which couple marry off-screen in Home and Away episode 86 in May 1988?",
+        "answers": [
+            "Frank and Bobby",
+            "Tom and Pippa",
+            "Neville and Floss",
+            "Alf and Ailsa"
+        ],
+        "correctAnswer": "Alf and Ailsa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Storyline",
+            "Source: https://www.backtothebay.net/episodes/1988/episode-86/"
+        ]
+    },
+    {
+        "id": "tv_60202",
+        "question": "Who plays Miss Molloy, who advises Ailsa about her chances of fostering Bobby in Home and Away in 1988?",
+        "answers": [
+            "Gwen Plumb",
+            "Sheila Kennelly",
+            "Barbara Wyndon",
+            "Kay Eklund"
+        ],
+        "correctAnswer": "Barbara Wyndon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Cast",
+            "Source: https://www.backtothebay.net/episodes/1988/episode-86/"
+        ]
+    },
+    {
+        "id": "tv_60203",
+        "question": "Who directed Home and Away episode 86, in which Alf and Ailsa marry off-screen?",
+        "answers": [
+            "Riccardo Pellizzeri",
+            "Mark Piper",
+            "Brendan Maher",
+            "Viktors Ritelis"
+        ],
+        "correctAnswer": "Viktors Ritelis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Production",
+            "Source: https://www.backtothebay.net/episodes/1988/episode-86/"
+        ]
+    },
+    {
+        "id": "tv_60204",
+        "question": "What does Donald order Bobby to tidy for insubordination in Home and Away episode 119?",
+        "answers": [
+            "The playground",
+            "The staff room",
+            "The sports hall",
+            "The school library"
+        ],
+        "correctAnswer": "The playground",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Storyline",
+            "Source: https://www.backtothebay.net/episodes/1988/episode-119/"
+        ]
+    },
+    {
+        "id": "tv_60205",
+        "question": "What score out of ten does Narelle give Frank after he kisses her in Home and Away episode 152?",
+        "answers": [
+            "Ten",
+            "Eight",
+            "Six",
+            "Four"
+        ],
+        "correctAnswer": "Six",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Storyline",
+            "Source: https://www.backtothebay.net/episodes/1988/episode-152/"
+        ]
+    },
+    {
+        "id": "tv_60206",
+        "question": "Who is credited with the Television Society of Australia’s 1988 Best Direction award for Home and Away in Screen Australia’s records?",
+        "answers": [
+            "Riccardo Pellizzeri",
+            "Brendan Maher",
+            "Viktors Ritelis",
+            "Paul Moloney"
+        ],
+        "correctAnswer": "Paul Moloney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 1988",
+            "Home and Away (1988)",
+            "Awards",
+            "Source: https://www.screenaustralia.gov.au/screen-guide/home-and-away-1163/"
         ]
     }
 ];

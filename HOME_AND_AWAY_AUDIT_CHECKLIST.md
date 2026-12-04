@@ -4,7 +4,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 
 | Australian year | Pack | New questions | Coverage | Status |
 | --- | --- | ---: | --- | --- |
-| 1988 | 978 | 57 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, cast, credits and theme | Committed |
+| 1988 | 978 | 63 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, secret wedding, cast, credits, theme and direction award | Committed |
 | 1989 | 980 | 55 | Bobby’s parentage and wedding, Macklin pressure, Dodge and Viv, Duncan, Emma, Image, Morag’s harassment and the shark | Committed |
 | 1990 | 982 | 55 | Tom’s death and Pippa’s recast, Carly and Ben, the Newton sisters, school and business subplots, the Deans, Chris and Bobby, and the Ross arrivals | Committed |
 | 1991 | 984 | 54 | Pippa’s wedding, Carly and Ben’s farm and exit, the Webbs, Sam and Greg, the Crofts, Revhead, school and foster stories, Logies | Committed |
@@ -36,3 +36,5 @@ Australian episodes 911–1145. Episode files and the marriage register establis
 ## Archival limits
 
 The public episode guide varies from full synopses with guest credits to one-line listings; accessible contemporary programme listings were used to corroborate the pilot. The questions use facts supported by the available records. This audit cannot establish scene-level coverage of every instalment from the public synopses. The 1988 Alex Papps Logie is indexed under Home and Away by Screen Australia, but the contemporary TV Week result credits The Henderson Kids II. It is excluded as a Home and Away award.
+
+The 1988 follow-up covers Alf and Ailsa’s off-screen wedding, Miss Molloy, smaller school and relationship scenes, and the direction award listed by Screen Australia. Six questions (tv_60201–tv_60206) passed checks against 96,479 records. The initial 57 questions were retained.
