@@ -229,6 +229,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | Australian year | Pack | New questions | Coverage | Status |
 | --- | --- | ---: | --- | --- |
 | 2018 | 1038 | 29 | Martha’s return, the Morgans, Maggie, the River Boys, Ebony, foster care, IVF, the wedding, cast and Logies | Committed |
+| 2019 | 1040 | 29 | Ross aftermath, the Astonis, Raffy, Bella and Irene, Robbo and Jasmine, Grace, Leah, the hospital siege, cast and awards | Committed |
 
 
 ### 2018
@@ -237,4 +238,10 @@ The Australian run spans episodes 6811–7040, 29 January to 13 December. Monthl
 
 Pack 1038 uses IDs tv_61395–tv_61423. Four distinct options per question, IDs and normalised wording were checked against 1,029 available pack-file versions.
 
-Next year is 2019, candidate Pack 1040. The next candidate ID is tv_61424.
+### 2019
+
+The Australian run spans episodes 7041–7270, 18 February to 27 November. The monthly archive omits some numbers, and individual recaps and reports supply additional detail. The siege death shown on 27 November belongs to 2019, with subsequent deaths assigned by their Australian broadcast.
+
+Pack 1040 uses IDs tv_61424–tv_61452. Four distinct options per question, IDs and normalised wording were checked against 1,030 available pack-file versions.
+
+Next year is 2020, candidate Pack 1042. The next candidate ID is tv_61453.
