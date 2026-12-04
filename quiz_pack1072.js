@@ -661,5 +661,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/merrick-tom.htm"
         ]
+    },
+    {
+        "id": "tv_62722",
+        "question": "Who phones Pam to warn her that Brad is trapped inside the burning Waterhole?",
+        "answers": [
+            "Gaby",
+            "Beth",
+            "Lauren",
+            "Annalise"
+        ],
+        "correctAnswer": "Gaby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/1993/1950.htm"
+        ]
+    },
+    {
+        "id": "tv_62723",
+        "question": "Who wrote the second part of the Waterhole explosion storyline?",
+        "answers": [
+            "Lois Booton",
+            "Barbara Angell",
+            "Ray Kolle",
+            "Karyn Noble"
+        ],
+        "correctAnswer": "Barbara Angell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1993/1950.htm"
+        ]
     }
 ];
