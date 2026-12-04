@@ -48,7 +48,7 @@ Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and in
 | 1993 | 988 | 44 | Irene’s return, Shane’s detention, Sarah and Tug, school musical, Dale, Bobby and Greg, newcomer credits and awards | Committed |
 | 1994 | 990 | 48 | Dylan, Nathan, the Ross finances, school and foster stories, guest cast, Rebecca’s recast, Roxy, titles and Logies | Committed |
 | 1995 | 992 | 48 | Wedding and caravan fire, the seaplane crash, the bushfire and Dodge, late-year relationships and cliffhangers, guest cast and awards | Committed |
-| 1996 | 994 | | | Pending |
+| 1996 | 994 | 50 | Shane’s death, the flood and earthquake, Marilyn and Donald’s wedding, school and foster plots, cast and writing awards | Committed |
 | 1997 | 996 | | | Pending |
 
 ### 1993
@@ -62,3 +62,7 @@ Episodes 1376–1605. Original dates were taken from the Australian episode inde
 ### 1995
 
 Australian episodes 1606–1835. The extended wedding summary supplied supporting episode events. The episode 1705 entry documents guest and production credits but lacks a full recap. The Australian Film Institute award listing and episode guide differ in how production credits are presented, so the award question identifies the winning episode. The existing 1995 Most Popular Series Logie question remains the bank’s coverage of that result. IDs tv_60299–tv_60346 passed checks against 96,577 records.
+
+### 1996
+
+Australian episodes 1836–2065. The Australian Writers’ Guild confirms the AWGIE winner and the episode number. The production and nominations references differ in presentation for the AFI entries, so the question tests a listed nomination. The UK omission of the school hostage episode was recorded separately from Australian chronology. IDs tv_60347–tv_60396 passed checks against 96,625 records.
