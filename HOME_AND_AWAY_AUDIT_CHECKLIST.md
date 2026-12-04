@@ -72,3 +72,19 @@ Australian episodes 1836–2065. The Australian Writers’ Guild confirms the AW
 Australian episodes 2066–2295. The opening episode, cyclone listings, the July episode and the wedding finale supplied episode-level details and guest credits. The Australian Writers’ Guild verifies the award for episode 2065, assigned here by ceremony year even though the episode belongs to the 1996 run. Episode entries without extended summaries were used only for the facts supported by their synopses and credits. IDs tv_60397–tv_60452 passed checks against 96,675 records.
 
 The five packs add 246 questions. Pack numbers, question IDs, normalised wording and options were validated against the branch snapshots. Related questions were reviewed for repeated facts. Public records do not provide full scene summaries for every episode.
+
+## 1998–2017 continuation
+
+The proposed even-numbered packs 998–1036 were free in the available GitHub branch trees and pack references before drafting began. Recheck each number and the available IDs before drafting subsequent years.
+
+| Australian year | Pack | New questions | Coverage | Status |
+| --- | --- | ---: | --- | --- |
+| 1998 | 998 | 69 | Pippa’s departure and foster handover, the Nash and Smith arrivals, Kylie’s trial, Chloe and Lachlan, the diner and Bonza Burgers, the school band and play, Duncan, Daria, the hold-up, Robert, cast, opening titles and awards | Committed |
+
+### 1998
+
+Australian episodes 2296–2525 ran from 12 January to 27 November. Checked the eleven monthly listings and the season retrospective for major and smaller plots, with the episode 2348 guest and cast listing, opening titles archive, Screen Australia and the 1998 Logie nominations supplying credit and awards details. The guide varies in detail. Episode 2348 has cast and guest details but lacks an extended recap. Several intervening episodes are represented by teaser synopses, so scene-level details beyond those records could not be established.
+
+Pack 998 uses IDs tv_60453–tv_60521. New IDs and normalised wording were checked against 1,009 distinct pack-file versions across the audit branch and available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 1999, candidate Pack 1000. The next candidate ID is tv_60522.
