@@ -221,3 +221,20 @@ Regular Australian episodes 6581–6810 ran from 30 January to 18 December. The 
 Pack 1036 uses IDs tv_61352–tv_61394. New IDs and normalised wording were checked against 1,028 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
 The 1998–2017 continuation is complete through the 2017 Australian season finale. The twenty packs add 942 questions across Packs 998–1036, using even pack numbers. The final allocated ID is tv_61394.
+
+## 2018–2026 continuation
+
+The proposed even packs 1038–1054 were available in the GitHub branch trees before drafting.
+
+| Australian year | Pack | New questions | Coverage | Status |
+| --- | --- | ---: | --- | --- |
+| 2018 | 1038 | 29 | Martha’s return, the Morgans, Maggie, the River Boys, Ebony, foster care, IVF, the wedding, cast and Logies | Committed |
+
+
+### 2018
+
+The Australian run spans episodes 6811–7040, 29 January to 13 December. Monthly listings and the anniversary and finale recaps anchor the chronology. Available summaries give uneven scene-level coverage.
+
+Pack 1038 uses IDs tv_61395–tv_61423. Four distinct options per question, IDs and normalised wording were checked against 1,029 available pack-file versions.
+
+Next year is 2019, candidate Pack 1040. The next candidate ID is tv_61424.
