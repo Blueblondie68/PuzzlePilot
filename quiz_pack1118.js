@@ -221,5 +221,225 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=7510&year=2016"
         ]
+    },
+    {
+        "id": "tv_62640",
+        "question": "Which part of Lassiter’s is the source of the 2016 hotel explosion?",
+        "answers": [
+            "The boiler room",
+            "The restaurant kitchen",
+            "The rooftop bar",
+            "The laundry"
+        ],
+        "correctAnswer": "The boiler room",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/2016/7337.htm"
+        ]
+    },
+    {
+        "id": "tv_62641",
+        "question": "Who are trapped together in the hotel lift after the blast?",
+        "answers": [
+            "Josh and Daniel",
+            "Kyle and Amy",
+            "Toadie and Sonya",
+            "Brad and Doug"
+        ],
+        "correctAnswer": "Kyle and Amy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/2016/7337.htm"
+        ]
+    },
+    {
+        "id": "tv_62642",
+        "question": "Who are buried together beneath the rubble in the reception area?",
+        "answers": [
+            "Kyle and Amy",
+            "Paul and Tom",
+            "Josh and Daniel",
+            "Aaron and Nate"
+        ],
+        "correctAnswer": "Josh and Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/2016/7337.htm"
+        ]
+    },
+    {
+        "id": "tv_62643",
+        "question": "Who directed the second episode of the Lassiter’s explosion storyline, episode 7337?",
+        "answers": [
+            "Scott Major",
+            "Chris Adshead",
+            "Gary Conway",
+            "Laurence Wilson"
+        ],
+        "correctAnswer": "Laurence Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2016/7337.htm"
+        ]
+    },
+    {
+        "id": "tv_62644",
+        "question": "Which son is Brad reunited with shortly before Doug suffers a fatal stroke?",
+        "answers": [
+            "Josh",
+            "Ned",
+            "Bradley",
+            "Ben"
+        ],
+        "correctAnswer": "Ned",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2016/7339.htm"
+        ]
+    },
+    {
+        "id": "tv_62645",
+        "question": "Who played hotel executive Julie Quill?",
+        "answers": [
+            "Sue Jones",
+            "Candice Alley",
+            "Gail Easdale",
+            "Tina Bursill"
+        ],
+        "correctAnswer": "Gail Easdale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Guest cast",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2016"
+        ]
+    },
+    {
+        "id": "tv_62646",
+        "question": "Who takes over at Lassiter’s while Terese is on leave after the explosion?",
+        "answers": [
+            "Lucy Robinson",
+            "Cecilia Saint",
+            "Jane Harris",
+            "Sarah Beaumont"
+        ],
+        "correctAnswer": "Sarah Beaumont",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Business",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2016"
+        ]
+    },
+    {
+        "id": "tv_62647",
+        "question": "What does Julie Quill hope to gain by having the boiler destroyed?",
+        "answers": [
+            "An insurance payout",
+            "Planning permission",
+            "A rent reduction",
+            "The hotel restaurant concession"
+        ],
+        "correctAnswer": "An insurance payout",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2016"
+        ]
+    },
+    {
+        "id": "tv_62648",
+        "question": "Which device does Jacka tamper with to cause the hot-air balloon crash?",
+        "answers": [
+            "The altimeter",
+            "The radio",
+            "The gas cylinders",
+            "The rigging winch"
+        ],
+        "correctAnswer": "The gas cylinders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2016"
+        ]
+    },
+    {
+        "id": "tv_62649",
+        "question": "Who is Jacka Hills’s wife?",
+        "answers": [
+            "Elly Conway",
+            "Sarah Beaumont",
+            "Cecilia Saint",
+            "Regan Davis"
+        ],
+        "correctAnswer": "Regan Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2016",
+            "Neighbours (2016)",
+            "Relationship",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2016"
+        ]
     }
 ];
