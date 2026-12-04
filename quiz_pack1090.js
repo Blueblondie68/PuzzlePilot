@@ -529,5 +529,27 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/magic/2002/4155.htm"
         ]
+    },
+    {
+        "id": "tv_62286",
+        "question": "Who played Lassiter’s owner Chloe Lambert, after appearing as Ruth Wilson in 1986?",
+        "answers": [
+            "Stephanie Daniel",
+            "June Salter",
+            "Alethea McGrath",
+            "Anne Haddy"
+        ],
+        "correctAnswer": "Stephanie Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/lambert-chloe.htm"
+        ]
     }
 ];
