@@ -551,5 +551,27 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Talent"
         ]
+    },
+    {
+        "id": "tv_62114",
+        "question": "Which Neighbours actor was nominated for the 1988 Gold Logie alongside Kylie Minogue?",
+        "answers": [
+            "Jason Donovan",
+            "Peter O’Brien",
+            "Guy Pearce",
+            "Stefan Dennis"
+        ],
+        "correctAnswer": "Jason Donovan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
