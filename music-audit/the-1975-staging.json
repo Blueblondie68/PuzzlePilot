@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "124 drafts; three previous holds resolved by source confirmation or replacement. Four other questions held for precise chart, radio or credit confirmation; no master connection. Current verification limited to targeted sources.",
+  "status": "116 written questions selected for initial master staging; eight drafts held for factual ambiguity, semantic overlap or low-value wording. Latest archive and post-archive master comparisons found no conflicting IDs or normalised stems. Targeted source review only, not exhaustive factual/semantic audit. Pictures outstanding; no loader change.",
   "originalPacks": [
     117,
     126,
@@ -289,7 +289,7 @@
         "Artist: The 1975",
         "UK music",
         "EPs",
-        "Source: https://musicbrainz.org/release/0fffcdf3-309b-429a-b34b-f0cbcd71b174"
+        "Source: https://www.qobuz.com/us-en/album/facedown-ep-the-1975/drjxescynuyxa"
       ],
       "dailyEligible": true
     },
@@ -312,7 +312,7 @@
         "Artist: The 1975",
         "UK music",
         "Radio",
-        "Source: https://untitled-magazine.com/?p=63039"
+        "Source: https://www.musicomh.com/features/interviews/qa-the-1975"
       ],
       "dailyEligible": true
     },
@@ -933,7 +933,7 @@
         "Artist: The 1975",
         "UK music",
         "Recording",
-        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+        "Source: https://store.dirtyhit.co.uk/format/1073248-being-funny-in-a-foreign-language"
       ],
       "dailyEligible": true
     },
@@ -956,7 +956,7 @@
         "Artist: The 1975",
         "UK music",
         "Recording",
-        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+        "Source: https://store.dirtyhit.co.uk/format/1073248-being-funny-in-a-foreign-language"
       ],
       "dailyEligible": true
     },
@@ -2359,7 +2359,7 @@
         "Artist: The 1975",
         "UK music",
         "Live releases",
-        "Source: https://music.apple.com/us/artist/the-1975/542640016"
+        "Source: https://www.banquetrecords.com/the-1975/at-their-very-best---live-from-msg/DH1916"
       ],
       "dailyEligible": true
     },
@@ -2382,7 +2382,7 @@
         "Artist: The 1975",
         "UK music",
         "Live releases",
-        "Source: https://music.apple.com/us/artist/the-1975/542640016"
+        "Source: https://www.banquetrecords.com/the-1975/at-their-very-best---live-from-msg/DH1916"
       ],
       "dailyEligible": true
     },
@@ -2589,7 +2589,7 @@
         "Artist: The 1975",
         "UK music",
         "Solo work",
-        "Source: https://ourculturemag.com/2024/08/02/the-1975s-george-daniel-shares-debut-single-screen-cleaner/"
+        "Source: https://www.nme.com/news/music/the-1975s-george-daniel-shares-debut-solo-single-screen-cleaner-3780333"
       ],
       "dailyEligible": true
     },
@@ -2635,7 +2635,7 @@
         "Artist: The 1975",
         "UK music",
         "Collaborations",
-        "Source: https://musicbrainz.org/release/13f2f737-7411-40ab-a8b8-28c88764ba4a/disc/1"
+        "Source: https://www.qobuz.com/us-en/album/crash-charli-xcx/mtc07vucc7wnc"
       ],
       "dailyEligible": true
     },
@@ -2750,7 +2750,7 @@
         "Artist: The 1975",
         "UK music",
         "Irish charts",
-        "Source: https://en.wikipedia.org/wiki/Love_It_If_We_Made_It"
+        "Source: https://www.officialcharts.com/songs/the-1975-love-it-if-we-made-it/"
       ],
       "dailyEligible": true
     },
@@ -2773,7 +2773,7 @@
         "Artist: The 1975",
         "UK music",
         "Irish charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://www.officialcharts.com/songs/the-1975-tootimetootimetootime/"
       ],
       "dailyEligible": true
     },
@@ -2871,8 +2871,7 @@
     }
   ],
   "remaining": [
-    "Complete independent item-by-item factual/semantic review; recheck the Crash revised stem against archive and earlier nine staging files, compare newer master pack versions not yet checked, locate and verify licensed photographs, and extend uncovered collaborations/soundtrack material. No master staging until review.",
-    "Recheck revised stems; resolve held questions before master staging; independently verify remaining detailed items and post-archive bank changes."
+    "Eight held drafts: resolve or replace without padding. Complete detailed source and semantic review, licensed pictures, broader credits and soundtrack coverage; revised stem comparison with earlier staging files still incomplete."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -3038,12 +3037,174 @@
         "music_21293",
         "music_21308"
       ]
+    },
+    "currentArchiveComparison": {
+      "archiveCommit": "54ca0d78bd88c4c4ff1ebb500424b741cddfb038",
+      "packs": 901,
+      "questions": 94498,
+      "candidates": 124,
+      "matches": 0,
+      "idMatches": 0,
+      "method": "Loaded all JS packs; compared 32-bit normalised stem fingerprints and ID range; zero matches."
+    },
+    "postArchiveComparison": {
+      "head": "dae520c99c9fd4d05807c3128a3badb173c4d002",
+      "newPacks": 55,
+      "questions": 3723,
+      "matches": 0,
+      "method": "Exact normalised stems and IDs against all newly added pack files identified by compare-commits."
     }
   },
   "heldForSourceReview": [
+    {
+      "id": "music_21200",
+      "reason": "Conflicting descriptions of Kerouac book; retain for further source research."
+    },
+    {
+      "id": "music_21205",
+      "reason": "Answer is signalled by Roman numeral description; replace with substantive EP fact."
+    },
+    {
+      "id": "music_21241",
+      "reason": "Low-value day-of-week question overlaps the Glastonbury headline coverage."
+    },
+    {
+      "id": "music_21254",
+      "reason": "Capital city clue makes answer trivial independent of band knowledge."
+    },
+    {
+      "id": "music_21262",
+      "reason": "Pronoun clue gives answer without artist knowledge."
+    },
+    {
+      "id": "music_21280",
+      "reason": "Title substantially gives away the orchestra answer; replace with a stronger fact."
+    },
+    {
+      "id": "music_21283",
+      "reason": "Reverse of original pack 153 George Daniel drummer fact; do not duplicate."
+    },
+    {
+      "id": "music_21301",
+      "reason": "Wording effectively gives away song title; replace with substantive video detail."
+    }
+  ],
+  "selectedForMaster": [
+    "music_21195",
+    "music_21196",
+    "music_21197",
+    "music_21198",
+    "music_21199",
+    "music_21201",
+    "music_21202",
+    "music_21203",
+    "music_21204",
+    "music_21206",
     "music_21207",
+    "music_21208",
+    "music_21209",
     "music_21210",
+    "music_21211",
+    "music_21212",
+    "music_21213",
+    "music_21214",
+    "music_21215",
+    "music_21216",
+    "music_21217",
+    "music_21218",
+    "music_21219",
+    "music_21220",
+    "music_21221",
+    "music_21222",
+    "music_21223",
+    "music_21224",
+    "music_21225",
+    "music_21226",
+    "music_21227",
+    "music_21228",
+    "music_21229",
+    "music_21230",
+    "music_21231",
+    "music_21232",
+    "music_21233",
+    "music_21234",
+    "music_21235",
+    "music_21236",
+    "music_21237",
+    "music_21238",
+    "music_21239",
+    "music_21240",
+    "music_21242",
+    "music_21243",
+    "music_21244",
+    "music_21245",
+    "music_21246",
+    "music_21247",
+    "music_21248",
+    "music_21249",
+    "music_21250",
+    "music_21251",
+    "music_21252",
+    "music_21253",
+    "music_21255",
+    "music_21256",
+    "music_21257",
+    "music_21258",
+    "music_21259",
+    "music_21260",
+    "music_21261",
+    "music_21263",
+    "music_21264",
+    "music_21265",
+    "music_21266",
+    "music_21267",
+    "music_21268",
+    "music_21269",
+    "music_21270",
+    "music_21271",
+    "music_21272",
+    "music_21273",
+    "music_21274",
+    "music_21275",
+    "music_21276",
+    "music_21277",
+    "music_21278",
+    "music_21279",
+    "music_21281",
+    "music_21282",
+    "music_21284",
+    "music_21285",
+    "music_21286",
+    "music_21287",
+    "music_21288",
+    "music_21289",
+    "music_21290",
+    "music_21291",
+    "music_21292",
     "music_21293",
-    "music_21308"
+    "music_21294",
+    "music_21295",
+    "music_21296",
+    "music_21297",
+    "music_21298",
+    "music_21299",
+    "music_21300",
+    "music_21302",
+    "music_21303",
+    "music_21304",
+    "music_21305",
+    "music_21306",
+    "music_21307",
+    "music_21308",
+    "music_21309",
+    "music_21310",
+    "music_21311",
+    "music_21312",
+    "music_21313",
+    "music_21314",
+    "music_21315",
+    "music_21316",
+    "music_21317",
+    "music_21318"
   ]
 }
