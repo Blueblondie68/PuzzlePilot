@@ -397,5 +397,93 @@ module.exports = [
             "Awards and production",
             "Source: https://www.imdb.com/title/tt0088580/awards/"
         ]
+    },
+    {
+        "id": "tv_62226",
+        "question": "Who offers Toadie his old Coffee Shop job back on the day Helen dies?",
+        "answers": [
+            "Debbie",
+            "Harold",
+            "Madge",
+            "Lou"
+        ],
+        "correctAnswer": "Debbie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Business",
+            "Source: https://perfectblend.net/magic/1997/2965.htm"
+        ]
+    },
+    {
+        "id": "tv_62227",
+        "question": "Who directed Helen Daniels’s death episode?",
+        "answers": [
+            "Philip East",
+            "Chris Adshead",
+            "Ian Watson",
+            "Tony Osicka"
+        ],
+        "correctAnswer": "Chris Adshead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1997/2965.htm"
+        ]
+    },
+    {
+        "id": "tv_62228",
+        "question": "Why have Billy and Caitlin travelled to Sydney when Anne wants to see Billy in the 1997 finale?",
+        "answers": [
+            "A surfing championship",
+            "A school debate",
+            "A swimming competition",
+            "A charity race"
+        ],
+        "correctAnswer": "A swimming competition",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Sport",
+            "Source: https://perfectblend.net/magic/1997/2995.htm"
+        ]
+    },
+    {
+        "id": "tv_62229",
+        "question": "Which man breaks up with Sarah at the surgery in the 1997 finale?",
+        "answers": [
+            "Ben Atkins",
+            "Steve Van Eck",
+            "Rohan Fitzgerald",
+            "Ian Lewis"
+        ],
+        "correctAnswer": "Ian Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1997/2995.htm"
+        ]
     }
 ];
