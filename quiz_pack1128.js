@@ -243,5 +243,137 @@ module.exports = [
             "Finale",
             "Source: https://www.neighboursepisodes.com/index.php?special=highlights"
         ]
+    },
+    {
+        "id": "tv_62662",
+        "question": "Who played the visiting businesswoman also named Sheila Canning in 2021?",
+        "answers": [
+            "Shareena Clanton",
+            "Colette Mann",
+            "Amanda Harrison",
+            "Montana Cox"
+        ],
+        "correctAnswer": "Shareena Clanton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Guest cast",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2021"
+        ]
+    },
+    {
+        "id": "tv_62663",
+        "question": "Which business did the visiting Sheila Canning own?",
+        "answers": [
+            "The Flamingo Bar",
+            "The Hive",
+            "The Coffee Hut",
+            "The Back Lane Bar"
+        ],
+        "correctAnswer": "The Hive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Business",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2021"
+        ]
+    },
+    {
+        "id": "tv_62664",
+        "question": "Who played Angela Lane, whom Toadie and Melanie suspect of getting him dropped from a case?",
+        "answers": [
+            "Montana Cox",
+            "Shareena Clanton",
+            "Amanda Harrison",
+            "Lucinda Cowden"
+        ],
+        "correctAnswer": "Amanda Harrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8629&year=2021"
+        ]
+    },
+    {
+        "id": "tv_62665",
+        "question": "Who admits responsibility for the manure dumping after Karl and Paul blame Vera?",
+        "answers": [
+            "Nicolette",
+            "Sheila",
+            "Terese",
+            "Melanie"
+        ],
+        "correctAnswer": "Melanie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Minor storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8629&year=2021"
+        ]
+    },
+    {
+        "id": "tv_62666",
+        "question": "Which bar does Harlow go to when she thinks Brent is ignoring her?",
+        "answers": [
+            "The Waterhole",
+            "The Flamingo Bar",
+            "The Back Lane Bar",
+            "The Scarlet Bar"
+        ],
+        "correctAnswer": "The Flamingo Bar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Location",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8629&year=2021"
+        ]
+    },
+    {
+        "id": "tv_62667",
+        "question": "Who directed episode 8629, which features the fallout from the manure dispute?",
+        "answers": [
+            "Kate Kendall",
+            "Tony Osicka",
+            "Declan Eames",
+            "Scott Major"
+        ],
+        "correctAnswer": "Declan Eames",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2021",
+            "Neighbours (2021)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8629&year=2021"
+        ]
     }
 ];
