@@ -243,5 +243,137 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2013/6790.htm"
         ]
+    },
+    {
+        "id": "tv_62668",
+        "question": "Which Queensland town has Rhiannon come from when she surprises Mason in his bedroom?",
+        "answers": [
+            "Mount Isa",
+            "Townsville",
+            "Cairns",
+            "Toowoomba"
+        ],
+        "correctAnswer": "Mount Isa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Arrival",
+            "Source: https://perfectblend.net/magic/2013/6617.htm"
+        ]
+    },
+    {
+        "id": "tv_62669",
+        "question": "Who wrote the episode that introduces Rhiannon Bates?",
+        "answers": [
+            "Sam Meikle",
+            "Phil Lloyd",
+            "Pete McTighe",
+            "Sarah Duffy"
+        ],
+        "correctAnswer": "Phil Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2013/6617.htm"
+        ]
+    },
+    {
+        "id": "tv_62670",
+        "question": "Whom does Karl invite to join The Right Prescription in the episode in which Ajay and Rani leave?",
+        "answers": [
+            "Kate",
+            "Rani",
+            "Georgia",
+            "Vanessa"
+        ],
+        "correctAnswer": "Georgia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Music",
+            "Source: https://perfectblend.net/magic/2013/6685.htm"
+        ]
+    },
+    {
+        "id": "tv_62671",
+        "question": "Where does Ajay plan to go when he learns his grandmother is ill?",
+        "answers": [
+            "Singapore",
+            "Malaysia",
+            "Sri Lanka",
+            "India"
+        ],
+        "correctAnswer": "India",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2013/6685.htm"
+        ]
+    },
+    {
+        "id": "tv_62672",
+        "question": "What name has Imogen given the car Mason is having trouble with?",
+        "answers": [
+            "Betsy",
+            "Hermione",
+            "Alice",
+            "Daphne"
+        ],
+        "correctAnswer": "Hermione",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2013/6685.htm"
+        ]
+    },
+    {
+        "id": "tv_62673",
+        "question": "What is Lucas considering selling when he and Vanessa discuss moving to the country?",
+        "answers": [
+            "The café",
+            "The nursery",
+            "The garage",
+            "The pub"
+        ],
+        "correctAnswer": "The garage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2013",
+            "Neighbours (2013)",
+            "Business",
+            "Source: https://perfectblend.net/magic/2013/6737.htm"
+        ]
     }
 ];
