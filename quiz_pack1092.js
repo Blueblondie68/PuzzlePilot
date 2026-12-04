@@ -617,5 +617,49 @@ module.exports = [
             "Relationship",
             "Source: https://perfectblend.net/magic/2003/4395.htm"
         ]
+    },
+    {
+        "id": "tv_62287",
+        "question": "Who played Alex Argenzio, the barman who dates Steph in 2003?",
+        "answers": [
+            "Marco Pio Venturini",
+            "Simon Mallory",
+            "Ben Barrack",
+            "Ivan Ricart"
+        ],
+        "correctAnswer": "Marco Pio Venturini",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/argenzio-alex.htm"
+        ]
+    },
+    {
+        "id": "tv_62288",
+        "question": "Who played Chris Cousens, the photographer who approaches Serena?",
+        "answers": [
+            "Marco Pio Venturini",
+            "Simon Mallory",
+            "Ben Barrack",
+            "Ivan Ricart"
+        ],
+        "correctAnswer": "Simon Mallory",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/cousens-chris.htm"
+        ]
     }
 ];
