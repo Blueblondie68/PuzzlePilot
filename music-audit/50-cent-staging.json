@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "151 written questions passed live bank snapshot and master delta ID and normalised wording checks (97,752 records); other staging checks, comprehensive semantic/factual audit and pictures outstanding. No loader connection.",
+  "status": "151 written questions passed recorded live-bank snapshot checks and new comparisons against 43 other artist staging JSON files. Other audit branches, semantic/factual review and pictures remain outstanding. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -29,7 +29,7 @@
   "proposedIds": {
     "first": "music_20706",
     "last": "music_20856",
-    "status": "music_20706–music_20856 clear against 97,752 live-bank snapshot records; newer 29 require other staging checks."
+    "status": "music_20706–music_20856 clear against recorded live-bank snapshot and 43 other artist staging files."
   },
   "questions": [
     {
@@ -3728,6 +3728,14 @@
       "internal": "151 distinct IDs and normalised stems; four distinct answers including correct answer.",
       "sourceRecheck": "Rechecked chart additions, 2005 Billboard awards, 2003 AMA and Billboard R&B/Hip-Hop awards, Before I Self Destruct credits and Animal Ambition launch and Hold On producer.",
       "remaining": "Repeat checks against other staging files for the 29 additions; semantic review, wider catalogue/awards and picture licensing/download outstanding."
+    },
+    "dec4StagingComparison": {
+      "files": 43,
+      "questionRecords": 3045,
+      "matches": 0,
+      "method": "Read all 43 other artist staging and verification JSON files from music-audit-index; recursively compared records containing string id and question against all 151 proposed IDs and NFKC lowercase alphanumeric stems.",
+      "snapshot": "4ab82c5e855bb040664af00a38aaa1ae86da162b",
+      "remaining": "Picture branch and other parallel audit branches, semantic and factual checks beyond exact stems, wider catalogue and licensed pictures."
     }
   },
   "pictureCandidate": {
