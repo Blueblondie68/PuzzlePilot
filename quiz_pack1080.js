@@ -507,5 +507,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/myers-jacinta.htm"
         ]
+    },
+    {
+        "id": "tv_62728",
+        "question": "What does Sarah initially think Karl has had delivered to the surgery when it is actually a computer?",
+        "answers": [
+            "A cappuccino machine",
+            "A new telephone",
+            "A printer",
+            "A microwave"
+        ],
+        "correctAnswer": "A cappuccino machine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Workplace",
+            "Source: https://perfectblend.net/magic/1997/2894.htm"
+        ]
+    },
+    {
+        "id": "tv_62729",
+        "question": "Who directed Amy Greenwood’s arrival episode?",
+        "answers": [
+            "Chris Adshead",
+            "Nicholas Bufalo",
+            "Philip East",
+            "Gary Conway"
+        ],
+        "correctAnswer": "Nicholas Bufalo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1997/2894.htm"
+        ]
     }
 ];
