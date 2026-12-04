@@ -463,5 +463,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/review/1993.htm"
         ]
+    },
+    {
+        "id": "tv_62115",
+        "question": "Which Neighbours episode was nominated for an AFI award in 1993?",
+        "answers": [
+            "1859",
+            "1810",
+            "1900",
+            "2000"
+        ],
+        "correctAnswer": "1859",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Awards and production",
+            "Source: https://www.imdb.com/title/tt0088580/awards/"
+        ]
     }
 ];
