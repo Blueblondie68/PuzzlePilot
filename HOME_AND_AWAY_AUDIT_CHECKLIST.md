@@ -98,6 +98,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2014 | 1030 | 43 | Bomb aftermath, the Braxtons and London, Casey and Jake, the 6,000th episode, John and Marilyn, Maddy, Phoebe’s launch, the minibus crash, cast and Logies | Committed |
 | 2015 | 1032 | 39 | Minibus rescue and recovery, Brax and baby Casey, Jett, Charlotte and Denny, Leah and Zac, guest cast, the finale, An Eye for an Eye and Logies | Committed |
 | 2016 | 1034 | 39 | Charlotte’s case, Ricky and Brax, the caravan park explosion, the Morgans, Irene, the plane crash, Billie, the festival, Revenge, cast and awards | Committed |
+| 2017 | 1036 | 43 | Festival aftermath, Billie and Luc, John’s arson trial, Brody, the Astonis, Hunter, Robbo and Kat, All or Nothing, cast, credits and Logies | Committed |
 
 ### 1998
 
@@ -213,4 +214,10 @@ Regular Australian episodes 6351–6580 ran from 1 February to 19 December. The 
 
 Pack 1034 uses IDs tv_61313–tv_61351. New IDs and normalised wording were checked against 1,027 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2017, candidate Pack 1036. The next candidate ID is tv_61352.
+### 2017
+
+Regular Australian episodes 6581–6810 ran from 30 January to 18 December. The monthly and paginated year guides, individual recaps, casting announcements and awards records support the audit. Some episodes are omitted in the monthly display but are available in the broader year listings or as individual records. All or Nothing is assigned to its separate Australian streaming premiere on 26 January. The finale confirms Kat’s death on screen, so it is included here rather than deferred to its aftermath.
+
+Pack 1036 uses IDs tv_61352–tv_61394. New IDs and normalised wording were checked against 1,028 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+The 1998–2017 continuation is complete through the 2017 Australian season finale. The twenty packs add 942 questions across Packs 998–1036, using even pack numbers. The final allocated ID is tv_61394.
