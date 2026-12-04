@@ -1,6 +1,6 @@
 # Neighbours audit checklist
 
-Scope is the Australian original broadcasts from 1985–2004. Awards are assigned to their Australian ceremony year. The episode-year boundary follows [The Perfect Blend Australian transmission index](https://perfectblend.net/review/episodes/all.htm). The dedicated branch was created from master. The twenty proposed even pack numbers 1056–1094 were checked against the available branch file trees and pack records. Existing question files are retained.
+Scope is the Australian original broadcasts from 1985 through the final broadcast in 2025. Awards are assigned to ceremony years. The episode-year boundary follows [The Perfect Blend Australian transmission index](https://perfectblend.net/review/episodes/all.htm). The dedicated branch was created from master. The twenty proposed even pack numbers 1056–1094 were checked against the available branch file trees and pack records. Existing question files are retained.
 
 Questions use UK English, four distinct options and a source tag. ID and normalised wording checks load available pack versions across local and remote branches, including the separate Home and Away audit. Related storyline and cast facts are reviewed for repetition.
 
@@ -106,7 +106,7 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 
 ## Continuation from 2005
 
-Australian original transmission dates determine pack placement. Awards use ceremony years. The final Australian broadcast was Network Ten episode 9363 on 11 December 2025, shown with episode 9362 in a double-length slot. The continuation uses the next available even packs and shared television IDs.
+Australian original transmission dates determine pack placement. Awards use ceremony years. The [final Australian broadcast](https://10.com.au/neighbours) was Network Ten episode 9363 on 11 December 2025, shown with episode 9362 in a double-length slot. The continuation uses the next available even packs and shared television IDs.
 
 | Australian year | Pack | Questions | IDs | Coverage | Outstanding research |
 | --- | --- | ---: | --- | --- | --- |
@@ -130,3 +130,11 @@ Australian original transmission dates determine pack placement. Awards use cere
 | 2022 | 1130 | 10 | tv_62513–tv_62522 | Episodes 8752–8903. Zara, Kyle and Roxy, River Bend, the original finale, returning characters and crew. | The middle and late original run, additional departures and awards still need research. The July finale closes the original run before the 2023 revival. |
 | 2023 | 1132 | 13 | tv_62523–tv_62535 | Episodes 8904–8963. The Australian revival, its weddings and returning guests, the Sinclairs, flashback week, Christmas and the finale. | Additional school and household stories, supporting character biographies and production coverage remain research work. |
 | 2024 | 1134 | 14 | tv_62536–tv_62549 | Episodes 8964–9167. David’s death and funeral, Chelsea, Felix, Haz and Mackenzie, the Devkars, Toadie, the Christmas finale and Emmy nominations. | Other guest arcs and individual coverage of the second half of the season remain open. |
+| 2025 | 1136 | 14 | tv_62550–tv_62563 | Episodes 9168–9363. The anniversary and garage fire, the Varga-Murphys, Leo and Krista, Darcy, the Sebastian case, the two-part 11 December Australian finale and an Emmy nomination. | Additional ordinary episodes, guest histories and production credits remain open. The episode archive shows 160 of 196 recaps in its 2025 index. The remaining listings require alternate-source research before their detail can be assessed. |
+
+
+## Whole-run reconciliation
+
+The 41 annual packs currently contain **877 questions**. The 1985–2004 expansion added **160** to the existing **444**, with all 444 existing questions and IDs retained. The 2005–2025 continuation adds **273**. The shared television IDs for the full Neighbours audit are tv_61687–tv_62563. Four answer options, answer membership, allocation and normalised question wording were checked across the available question files.
+
+The tables distinguish remaining source review from limitations encountered in individual sources. A summary missing from one archive is a lead for alternate-source research. The known broadcast and production-credit discrepancies noted above remain separate from unreviewed cast, story and episode material.
