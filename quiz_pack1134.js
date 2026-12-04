@@ -309,5 +309,291 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Neighbours"
         ]
+    },
+    {
+        "id": "tv_62616",
+        "question": "What job does Terese offer Susan at the retirement village?",
+        "answers": [
+            "Operations manager",
+            "Activities coordinator",
+            "Head nurse",
+            "Financial controller"
+        ],
+        "correctAnswer": "Operations manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Occupation",
+            "Source: https://www.backtothebay.net/news/2024/04/22/new-neighbours-spoilers-and-photos-for-mid-to-late-may/"
+        ]
+    },
+    {
+        "id": "tv_62617",
+        "question": "Which former Ramsay Street resident buys a unit at Eirini Rising in 2024?",
+        "answers": [
+            "Lou Carpenter",
+            "Harold Bishop",
+            "Clive Gibbons",
+            "Des Clarke"
+        ],
+        "correctAnswer": "Harold Bishop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Return",
+            "Source: https://www.backtothebay.net/news/2024/05/06/neighbours-releases-spoilers-and-photos-for-late-may-and-early-june/"
+        ]
+    },
+    {
+        "id": "tv_62618",
+        "question": "On which school’s grounds does the retirement village open?",
+        "answers": [
+            "Anson’s Corner High",
+            "Eden Hills High",
+            "Erinsborough High",
+            "West Waratah High"
+        ],
+        "correctAnswer": "Erinsborough High",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Location",
+            "Source: https://www.backtothebay.net/news/2024/05/06/neighbours-releases-spoilers-and-photos-for-late-may-and-early-june/"
+        ]
+    },
+    {
+        "id": "tv_62619",
+        "question": "Who plays Jane’s former husband Victor Stone?",
+        "answers": [
+            "Stephen Phillips",
+            "Ethan Panizza",
+            "Richard Sutherland",
+            "Craig Hall"
+        ],
+        "correctAnswer": "Craig Hall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/news/2024/05/09/neighbours-jane-unleashes-her-fury-on-ex-husband-victor/"
+        ]
+    },
+    {
+        "id": "tv_62620",
+        "question": "Before running a café, in which industry had Haz run a company?",
+        "answers": [
+            "Construction",
+            "IT",
+            "Hospitality recruitment",
+            "Real estate"
+        ],
+        "correctAnswer": "IT",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Occupation",
+            "Source: https://www.backtothebay.net/news/2024/04/13/neighbours-spoilers-new-faces-and-returnees-on-ramsay-street/"
+        ]
+    },
+    {
+        "id": "tv_62621",
+        "question": "Which couple fly to the outback to look for Holly?",
+        "answers": [
+            "Toadie and Terese",
+            "Andrew and Wendy",
+            "Mackenzie and Haz",
+            "Cara and Remi"
+        ],
+        "correctAnswer": "Mackenzie and Haz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Episode event",
+            "Source: https://www.backtothebay.net/news/2024/08/22/neighbours-airs-shock-death-during-its-special-outback-week/"
+        ]
+    },
+    {
+        "id": "tv_62622",
+        "question": "Where does Justin put Toadie and Melanie after kidnapping them?",
+        "answers": [
+            "Inside a grain silo",
+            "In an abandoned mine",
+            "In the back of a cattle truck",
+            "On a freight train"
+        ],
+        "correctAnswer": "On a freight train",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Episode event",
+            "Source: https://www.backtothebay.net/news/2024/08/22/neighbours-airs-shock-death-during-its-special-outback-week/"
+        ]
+    },
+    {
+        "id": "tv_62623",
+        "question": "Who plays Justin, Tess Carmichael’s henchman in the outback storyline?",
+        "answers": [
+            "Richard Sutherland",
+            "Ethan Panizza",
+            "Craig Hall",
+            "Stephen Phillips"
+        ],
+        "correctAnswer": "Richard Sutherland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/news/2024/08/22/neighbours-airs-shock-death-during-its-special-outback-week/"
+        ]
+    },
+    {
+        "id": "tv_62624",
+        "question": "Which animal kills Heath Royce after Holly pushes him into a pond in self-defence?",
+        "answers": [
+            "A shark",
+            "A snake",
+            "A crocodile",
+            "A wild boar"
+        ],
+        "correctAnswer": "A crocodile",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Death storyline",
+            "Source: https://www.backtothebay.net/news/2024/12/05/neighbours-spoilers-tess-carmichael-returns-in-holly-heath-saga/"
+        ]
+    },
+    {
+        "id": "tv_62625",
+        "question": "What is Yasmine Shields’s relationship to Heath Royce?",
+        "answers": [
+            "She is his mother",
+            "She is his cousin",
+            "She is his aunt",
+            "She is his sister"
+        ],
+        "correctAnswer": "She is his sister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Family",
+            "Source: https://www.backtothebay.net/news/2024/12/05/neighbours-spoilers-tess-carmichael-returns-in-holly-heath-saga/"
+        ]
+    },
+    {
+        "id": "tv_62626",
+        "question": "Who plays Sinclair Group executive Tess Carmichael?",
+        "answers": [
+            "Anica Calida",
+            "Viva Bianca",
+            "Maria Thattil",
+            "Majella Davis"
+        ],
+        "correctAnswer": "Anica Calida",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/news/2024/12/05/neighbours-spoilers-tess-carmichael-returns-in-holly-heath-saga/"
+        ]
+    },
+    {
+        "id": "tv_62627",
+        "question": "Whose cancer diagnosis makes Toadie want Nell to spend time away from Colac?",
+        "answers": [
+            "Angie’s",
+            "Big Kev’s",
+            "Stonie’s",
+            "Shane’s"
+        ],
+        "correctAnswer": "Big Kev’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Family",
+            "Source: https://www.backtothebay.net/news/2024/11/25/neighbours-spoilers-nell-rebecchi-moves-back-to-erinsborough/"
+        ]
+    },
+    {
+        "id": "tv_62628",
+        "question": "At what Lassiter’s event do Cara and Remi win a trip to New York?",
+        "answers": [
+            "A quiz night",
+            "A charity auction",
+            "A ballroom competition",
+            "A lie-in"
+        ],
+        "correctAnswer": "A lie-in",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Community",
+            "Source: https://www.backtothebay.net/news/2024/12/12/neighbours-spoilers-full-details-on-neighbours-2024-season-finale/"
+        ]
     }
 ];
