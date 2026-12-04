@@ -1,7 +1,7 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "161 provisional written questions. Added documented solo releases, interview material, 2017 album tracks and 2026 remixes. Internal checks passed. Archive ID range checked independently; targeted artist/related-question search found only relevant Pack 160 entry, not a complete semantic comparison. Remaining factual and cross-branch validation pending. Loader unchanged.",
+  "status": "161 written provisional questions. Targeted verification against published album track credits, Official Charts, UPI, Apple Music, Rated R&B and Live Nation; four questionable facts replaced. Targeted archive search and master Pack 871 exact wording and ID comparisons passed. Full cross-staging ID and comprehensive semantic validation and remaining individual source checks outstanding. Not connected.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
@@ -657,12 +657,12 @@
       "id": "music_20924",
       "category": "Music",
       "topic": "112",
-      "question": "Which Grandmaster Flash and Melle Mel recording is credited as containing elements replayed in 112's It's Over Now?",
+      "question": "Which recording, co-written by Melvin Glover and Sylvia Robinson, is interpolated in 112's It's Over Now?",
       "answers": [
         "White Lines",
         "The Message",
-        "The Adventures of Grandmaster Flash on the Wheels of Steel",
-        "Beat Street Breakdown"
+        "Planet Rock",
+        "Rapper's Delight"
       ],
       "correctAnswer": "White Lines",
       "difficulty": "Hard",
@@ -1201,7 +1201,7 @@
         "Artist: 112",
         "R&B",
         "Soundtracks",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/Money_Train_(soundtrack)"
       ],
       "dailyEligible": true
     },
@@ -1224,7 +1224,7 @@
         "Artist: 112",
         "R&B",
         "Soundtracks",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/Hoodlum_(soundtrack)"
       ],
       "dailyEligible": true
     },
@@ -2075,7 +2075,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/1650/112/"
+        "Source: https://www.officialcharts.com/songs/notorious-big-ft-112-skys-the-limit/"
       ],
       "dailyEligible": true
     },
@@ -2121,7 +2121,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/1650/112/"
+        "Source: https://www.officialcharts.com/songs/112-love-me/"
       ],
       "dailyEligible": true
     },
@@ -2750,14 +2750,14 @@
       "id": "music_21015",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 album was the first to carry a Parental Advisory label?",
+      "question": "Who produced the track Last to Know on 112's Pleasure & Pain album?",
       "answers": [
-        "Room 112",
-        "Pleasure & Pain",
-        "Part III",
-        "Hot & Wet"
+        "Teddy Riley",
+        "Stevie J",
+        "Tim Kelley",
+        "Mario Winans"
       ],
-      "correctAnswer": "Pleasure & Pain",
+      "correctAnswer": "Mario Winans",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -2834,7 +2834,7 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
+        "Source: https://music.apple.com/us/album/forever/1530292822"
       ],
       "dailyEligible": true
     },
@@ -2865,22 +2865,22 @@
       "id": "music_21020",
       "category": "Music",
       "topic": "112",
-      "question": "Which New Edition single from Home Again was co-written by members of 112?",
+      "question": "Which Al B. Sure! contribution was left off 112's debut album, according to Daron Jones's account?",
       "answers": [
-        "I'm Still in Love with You",
-        "Hit Me Off",
-        "You Don't Have to Worry",
-        "One More Day"
+        "Erase the Day",
+        "This Is Your Day",
+        "Cupid",
+        "Call My Name"
       ],
-      "correctAnswer": "You Don't Have to Worry",
+      "correctAnswer": "Erase the Day",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
       ],
       "dailyEligible": true
     },
@@ -3271,7 +3271,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/1650/112/"
+        "Source: https://www.officialcharts.com/songs/112-peaches-cream/"
       ],
       "dailyEligible": true
     },
@@ -3294,7 +3294,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/1650/112/"
+        "Source: https://www.officialcharts.com/songs/112-peaches-cream/"
       ],
       "dailyEligible": true
     },
@@ -3593,7 +3593,7 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://music.apple.com/us/artist/112/1272395"
+        "Source: https://music.apple.com/us/album/dance-with-me-honeyluv-remix-single/6769958567"
       ],
       "dailyEligible": true
     },
@@ -3601,22 +3601,22 @@
       "id": "music_21052",
       "category": "Music",
       "topic": "112",
-      "question": "Which song featuring 112 received a New Jack Swing remix in 2026?",
+      "question": "Who produced Q Parker's song All Night Affair on his 2026 solo album?",
       "answers": [
-        "4 U",
-        "One More Try",
-        "Strawberry",
-        "For Us"
+        "Rico Love",
+        "Babyface",
+        "Teddy Riley",
+        "Mario Winans"
       ],
-      "correctAnswer": "4 U",
+      "correctAnswer": "Rico Love",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Remixes",
-        "Source: https://music.apple.com/us/artist/112/1272395"
+        "Solo",
+        "Source: https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/"
       ],
       "dailyEligible": true
     },
@@ -3714,9 +3714,9 @@
     }
   ],
   "remaining": [
-    "Complete factual review of earlier provisional production, sample, soundtrack and awards claims",
-    "Exact wording and semantic comparison against whole archive and newer master packs, cross-staging ID checks",
-    "Licensed photographs and album covers; no permissions established"
+    "Exact comparison across complete archive and all newer master packs, and cross-staging ID and semantic comparison",
+    "Complete individual verification of remaining solo interview and other provisional facts",
+    "Licensed pictures and album covers"
   ],
   "validation": [
     {
@@ -3760,6 +3760,30 @@
       ],
       "archive": "94,498 archived entries searched for 112, member names, I'll Be Missing You and Peaches & Cream. Only related music question was music_14033. No archived IDs in numeric range 20896–21099.",
       "internal": "Unique IDs and normalized stems, valid options."
+    },
+    {
+      "reviewedSources": [
+        "https://en.wikipedia.org/wiki/112_(album)",
+        "https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/",
+        "https://en.wikipedia.org/wiki/112_discography",
+        "https://www.officialcharts.com/songs/112-peaches-cream/",
+        "https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour",
+        "https://music.apple.com/us/album/dance-with-me-honeyluv-remix-single/6769958567",
+        "https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/",
+        "https://en.wikipedia.org/wiki/Room_112",
+        "https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "replaced": [
+        "music_20924",
+        "music_21015",
+        "music_21020",
+        "music_21052"
+      ],
+      "archive": "94,498 archived records searched for group, members, related hits and remix/album titles using normalised text; no conflicting artist-related facts among returned candidates. Exact full-stem comparison across all archived entries not yet executed.",
+      "master871": "No ID or normalised stem conflicts against 190 questions.",
+      "internal": "161 unique IDs and stems; all four-option answers valid."
     }
   ],
   "relatedPacks": [
