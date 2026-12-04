@@ -7,3 +7,4 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | Australian year | Pack | Questions | IDs | Coverage | Outstanding coverage |
 | --- | --- | ---: | --- | --- | --- |
 | 1985 | 1056 | 40 | tv_61687–tv_61726 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production | Coverage uses selected individual episode scenes and the annual summary. Full guest and crew billings remain open. The first identified programme Logies were in the 1986 ceremony. |
+| 1986 | 1058 | 30 | tv_61727–tv_61756 | Episodes 171–400, Network Ten relaunch, the Scott recast, the Ramsays, Des and Daphne, Clive, the Coffee Shop and Lassiter’s, guests, finale, credits and Logies | Full individual scene and guest coverage remains open. Selected detailed episode records corroborate the annual account. |
