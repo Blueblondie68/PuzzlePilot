@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "190 written questions retained; full live-bank and 43 other artist staging checks recorded before a single clarity edit. Revised stem archive checked; remaining branch comparisons, revised-stem delta checks and exhaustive factual/semantic coverage not certified. Picture download failed. No loader connection.",
+  "status": "190 written questions ready for written-batch review, recorded live-bank and artist-staging exact ID/normalised wording checks including revised stem complete. Targeted source review completed; comprehensive semantic and factual coverage, parallel-branch content checks and pictures remain outstanding. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -3097,12 +3097,12 @@
       "topic": "50 Cent",
       "question": "Which BRIT Award did 50 Cent win in 2004?",
       "answers": [
-        "International Breakthrough Artist",
+        "Best International Breakthrough Act",
         "Best International Male",
         "Best International Album",
         "Best International Group"
       ],
-      "correctAnswer": "International Breakthrough Artist",
+      "correctAnswer": "Best International Breakthrough Act",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -4684,6 +4684,24 @@
       },
       "parallelBranches": "Compared branch file listings. Neighbours checklist reports tv_61687–tv_62563, disjoint namespace; film and Home and Away staged file listings reviewed, not exhaustive comparisons of branch versions. Picture branch has no file named 50 Cent; full picture-file comparison remains outstanding.",
       "picture": "Commons confirms Alex Const, CC BY 2.0. Direct JPEG download failed. No image staged."
+    },
+    "dec4FinalTargetedReview": {
+      "revisedStem": "music_20852 clear against 52 newly connected pack files (3254 questions) and 43 artist staging files (3045 records); prior recorded archive check retained.",
+      "answerEdit": "music_20839 official BRITs category wording Best International Breakthrough Act; no ID or stem change.",
+      "sources": [
+        "https://www.brits.co.uk/history/the-brits-2004/",
+        "https://www.shadyrecords.com/album/before-i-self-destruct/",
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://www.officialcharts.com/songs/50-cent-get-up/",
+        "https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
+        "https://www.xxlmag.com/50-cent-animal-ambition-producers-interview/",
+        "https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005",
+        "https://allhiphop.com/news/50-cent-dominates-billboard-awards/",
+        "https://mobo.com/history/2003",
+        "https://www.nme.com/news/music/50-cent-170-1383681",
+        "https://musicbrainz.org/release-group/1f85dcd7-5134-3d4a-8f6f-c70f0db19090"
+      ],
+      "scope": "Targeted corroboration; no claim of exhaustive factual/semantic sign-off or full parallel-branch question comparison. Licensed photograph still unavailable; album cover clearance outstanding."
     }
   },
   "pictureCandidate": {
