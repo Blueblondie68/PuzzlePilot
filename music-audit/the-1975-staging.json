@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "Initial written research batch; provisional IDs; not approved for master or live bank. Full bank/staging duplicate checks and independent coverage review pending.",
+  "status": "89 provisional written questions; original 24 artist questions confirmed in archive. Album catalogue, EP tracks, credits and awards expansion. Full duplicate and independent factual review still pending; not connected.",
   "originalPacks": [
     117,
     126,
@@ -13,7 +13,7 @@
   "originalIndexedCount": 24,
   "proposedIds": {
     "first": "music_21195",
-    "last": "music_21241",
+    "last": "music_21283",
     "status": "provisional"
   },
   "questions": [
@@ -1097,6 +1097,972 @@
         "Source: https://www.nme.com/news/music/glastonbury-2025-heres-everything-the-1975-played-at-their-headlining-pyramid-stage-set-3873277"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21242",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Where was The 1975's debut album recorded?",
+      "answers": [
+        "The Chapel, Lincolnshire",
+        "The Motor Museum, Liverpool",
+        "Rockfield Studios, Monmouth",
+        "The Town House, London"
+      ],
+      "correctAnswer": "The Motor Museum, Liverpool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Production",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21243",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which producer worked with Matty Healy and George Daniel on The 1975's debut album?",
+      "answers": [
+        "Mike Crossey",
+        "Flood",
+        "Steve Lillywhite",
+        "Paul Epworth"
+      ],
+      "correctAnswer": "Mike Crossey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Production",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21244",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "On which date was The 1975's debut album released in the UK?",
+      "answers": [
+        "2 June 2013",
+        "2 December 2013",
+        "2 March 2013",
+        "2 September 2013"
+      ],
+      "correctAnswer": "2 September 2013",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Release",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21245",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What is the final song on the original standard edition of The 1975's debut album?",
+      "answers": [
+        "She Way Out",
+        "Menswear",
+        "Is There Somebody Who Can Watch You",
+        "Pressure"
+      ],
+      "correctAnswer": "Is There Somebody Who Can Watch You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21246",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of The 1975's debut album tracks has a title consisting entirely of a number?",
+      "answers": [
+        "75",
+        "12",
+        "21",
+        "19"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21247",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which interlude appears between Talk! and Heart Out on The 1975's debut album?",
+      "answers": [
+        "An Encounter",
+        "Streaming",
+        "Please Be Naked",
+        "Petrichor"
+      ],
+      "correctAnswer": "An Encounter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21248",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song immediately precedes the closing track on The 1975's original debut album?",
+      "answers": [
+        "Menswear",
+        "Girls",
+        "Robbers",
+        "Pressure"
+      ],
+      "correctAnswer": "Pressure",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21249",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which EP by The 1975 features the song Undo?",
+      "answers": [
+        "Music for Cars",
+        "IV",
+        "Sex",
+        "Facedown"
+      ],
+      "correctAnswer": "Sex",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EP tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21250",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which EP by The 1975 contains Head.Cars.Bending?",
+      "answers": [
+        "Facedown",
+        "Music for Cars",
+        "Sex",
+        "IV"
+      ],
+      "correctAnswer": "Music for Cars",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EP tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21251",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of The 1975's early EPs features fallingforyou?",
+      "answers": [
+        "IV",
+        "Sex",
+        "Music for Cars",
+        "Facedown"
+      ],
+      "correctAnswer": "IV",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EP tracks",
+        "Source: https://store.the1975.com/products/the-1975-double-cd-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21252",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which hidden song follows You on the original Sex EP by The 1975?",
+      "answers": [
+        "Me",
+        "Woman",
+        "Pressure",
+        "Milk"
+      ],
+      "correctAnswer": "Milk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EP tracks",
+        "Source: https://en.wikipedia.org/wiki/The_1975_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21253",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What is the final track on The 1975's 2016 album I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It?",
+      "answers": [
+        "Paris",
+        "Loving Someone",
+        "She Lays Down",
+        "Nana"
+      ],
+      "correctAnswer": "She Lays Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21254",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song on The 1975's 2016 album has a French capital city as its title?",
+      "answers": [
+        "Madrid",
+        "Paris",
+        "Rome",
+        "Berlin"
+      ],
+      "correctAnswer": "Paris",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21255",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which instrumental track follows If I Believe You on The 1975's second album?",
+      "answers": [
+        "Please Be Naked",
+        "An Encounter",
+        "Streaming",
+        "Having No Head"
+      ],
+      "correctAnswer": "Please Be Naked",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21256",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of these songs appears on The 1975's second studio album?",
+      "answers": [
+        "Playing on My Mind",
+        "Inside Your Mind",
+        "Wintering",
+        "This Must Be My Dream"
+      ],
+      "correctAnswer": "This Must Be My Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21257",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's 2016 album track: The Ballad of Me and My ___.",
+      "answers": [
+        "Soul",
+        "Mind",
+        "Brain",
+        "Heart"
+      ],
+      "correctAnswer": "Brain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21258",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which Skepta album beat The 1975's second album to the 2016 Mercury Prize?",
+      "answers": [
+        "Doin' It Again",
+        "Konnichiwa",
+        "Ignorance Is Bliss",
+        "Blacklisted"
+      ],
+      "correctAnswer": "Konnichiwa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21259",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which album by Dave won the 2019 Mercury Prize ahead of The 1975's A Brief Inquiry into Online Relationships?",
+      "answers": [
+        "Psychodrama",
+        "We're All Alone in This Together",
+        "Six Paths",
+        "Game Over"
+      ],
+      "correctAnswer": "Psychodrama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21260",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was The 1975's second Ivor Novello Award in 2019, alongside Best Contemporary Song?",
+      "answers": [
+        "Best Album",
+        "Best Original Film Score",
+        "Best Television Soundtrack",
+        "Songwriter of the Year"
+      ],
+      "correctAnswer": "Songwriter of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21261",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of The 1975's songs received a Grammy nomination for Best Rock Song?",
+      "answers": [
+        "Chocolate",
+        "Somebody Else",
+        "Give Yourself a Try",
+        "The Sound"
+      ],
+      "correctAnswer": "Give Yourself a Try",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21262",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which of The 1975's 2018 album tracks shares its title with a possessive pronoun?",
+      "answers": [
+        "Theirs",
+        "Mine",
+        "Yours",
+        "Ours"
+      ],
+      "correctAnswer": "Mine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21263",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's song: I Like America & America Likes ___.",
+      "answers": [
+        "Me",
+        "You",
+        "Us",
+        "Them"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21264",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's 2018 album track: Surrounded by Heads and ___.",
+      "answers": [
+        "Hearts",
+        "Hands",
+        "Voices",
+        "Bodies"
+      ],
+      "correctAnswer": "Bodies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21265",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which climate activist speaks on the opening track of The 1975's Notes on a Conditional Form?",
+      "answers": [
+        "Autumn Peltier",
+        "Xiye Bastida",
+        "Greta Thunberg",
+        "Vanessa Nakate"
+      ],
+      "correctAnswer": "Greta Thunberg",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Guest performers",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21266",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who sings alongside Matty Healy on The 1975's Jesus Christ 2005 God Bless America?",
+      "answers": [
+        "Florence Welch",
+        "Phoebe Bridgers",
+        "Clairo",
+        "Lorde"
+      ],
+      "correctAnswer": "Phoebe Bridgers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Guest performers",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21267",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which instrument is Ben Lester credited with playing on The 1975's Jesus Christ 2005 God Bless America?",
+      "answers": [
+        "Pedal steel guitar",
+        "Harp",
+        "Trombone",
+        "Vibraphone"
+      ],
+      "correctAnswer": "Pedal steel guitar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording credits",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21268",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which musician is credited with trumpet and flugelhorn on The 1975's The Birthday Party?",
+      "answers": [
+        "John Waugh",
+        "Bob Reynolds",
+        "Lemar Guillary",
+        "Rashawn Ross"
+      ],
+      "correctAnswer": "Rashawn Ross",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording credits",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21269",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who mixed The 1975's Roadkill?",
+      "answers": [
+        "Mark Ronson",
+        "Nigel Godrich",
+        "Mike Crossey",
+        "Jack Antonoff"
+      ],
+      "correctAnswer": "Mike Crossey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording credits",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21270",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who is credited with engineering The 1975's Me & You Together Song?",
+      "answers": [
+        "Steve Albini",
+        "Jonathan Gilmore",
+        "Alan Moulder",
+        "Tom Elmhirst"
+      ],
+      "correctAnswer": "Jonathan Gilmore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording credits",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21271",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which member of The 1975 plays double bass on Jesus Christ 2005 God Bless America?",
+      "answers": [
+        "Ross MacDonald",
+        "Adam Hann",
+        "Matty Healy",
+        "George Daniel"
+      ],
+      "correctAnswer": "Ross MacDonald",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording credits",
+        "Source: https://pitchfork.com/news/the-1975-share-new-album-notes-on-a-conditional-form-listen-and-read-the-full-credits/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21272",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 1975 album features the instrumental The End (Music for Cars)?",
+      "answers": [
+        "A Brief Inquiry into Online Relationships",
+        "The 1975",
+        "Being Funny in a Foreign Language",
+        "Notes on a Conditional Form"
+      ],
+      "correctAnswer": "Notes on a Conditional Form",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21273",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's song: If You're Too Shy (Let Me ___).",
+      "answers": [
+        "Stay",
+        "Try",
+        "Know",
+        "Go"
+      ],
+      "correctAnswer": "Know",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21274",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's 2020 album track: Shiny ___.",
+      "answers": [
+        "Objects",
+        "Collarbone",
+        "Shoes",
+        "Lights"
+      ],
+      "correctAnswer": "Collarbone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21275",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song on Notes on a Conditional Form has the parenthetical title I Wish I Was Your Boy?",
+      "answers": [
+        "Tonight",
+        "Roadkill",
+        "Don't Worry",
+        "Guys"
+      ],
+      "correctAnswer": "Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21276",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which American producer worked on The 1975's Being Funny in a Foreign Language?",
+      "answers": [
+        "Rick Rubin",
+        "Max Martin",
+        "Danger Mouse",
+        "Jack Antonoff"
+      ],
+      "correctAnswer": "Jack Antonoff",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Production",
+        "Source: https://www.allmusic.com/album/release/being-funny-in-a-foreign-language-mr0005820008"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21277",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the original closing track on The 1975's Being Funny in a Foreign Language?",
+      "answers": [
+        "Happiness",
+        "Wintering",
+        "When We Are Together",
+        "About You"
+      ],
+      "correctAnswer": "When We Are Together",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21278",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's 2022 song: Oh ___.",
+      "answers": [
+        "Louise",
+        "Caroline",
+        "Jane",
+        "Diane"
+      ],
+      "correctAnswer": "Caroline",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21279",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song from Being Funny in a Foreign Language has the parenthetical phrase To Love?",
+      "answers": [
+        "Looking for Somebody",
+        "All I Need to Hear",
+        "Part of the Band",
+        "I'm in Love with You"
+      ],
+      "correctAnswer": "Looking for Somebody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21280",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2023 live release by The 1975 features a British orchestra?",
+      "answers": [
+        "At Their Very Best",
+        "Live at Gorilla",
+        "DH00278",
+        "Live with the BBC Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Live with the BBC Philharmonic Orchestra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21281",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What position did The 1975's 2019 song People reach on the UK Rock & Metal Singles Chart?",
+      "answers": [
+        "5",
+        "10",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21282",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which early song by The 1975 reached number two on the Official Independent Singles Chart in 2013?",
+      "answers": [
+        "Intro/Set3",
+        "Chocolate",
+        "Facedown",
+        "Sex"
+      ],
+      "correctAnswer": "Chocolate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21283",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2022 album by The 1975 topped the Official Independent Albums Chart?",
+      "answers": [
+        "Being Funny in a Foreign Language",
+        "Notes on a Conditional Form",
+        "A Brief Inquiry into Online Relationships",
+        "I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It"
+      ],
+      "correctAnswer": "Being Funny in a Foreign Language",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/27401/1975/"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
@@ -1108,6 +2074,7 @@
     "fourDistinctAnswers": true,
     "archiveOriginalArtistQuestionsReviewed": 24,
     "archiveBankLoaded": 94498,
-    "fullCrossBankComparison": false
+    "fullCrossBankComparison": false,
+    "archivePackCount": 901
   }
 }
