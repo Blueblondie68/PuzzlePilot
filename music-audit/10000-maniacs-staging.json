@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "127 drafts retained; 45 other artist staging files checked with zero matching normalised stems or IDs. Official Charts UK, Billboard chart archive, band release pages, Rhino and Record Store Day independently inspected. Remaining master versions and individual facts still require checking; no master or loader changes.",
+  "status": "127 provisional drafts retained. Targeted source review and two wording refinements; outstanding individual questions, cross-bank recheck and pictures remain. No live connection.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -168,7 +168,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Members",
-        "Source: https://en.wikipedia.org/wiki/Human_Conflict_Number_Five"
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
       ],
       "dailyEligible": true
     },
@@ -927,7 +927,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
       ],
       "dailyEligible": true
     },
@@ -1180,7 +1180,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.marcgindin.com/musiccharts/randr/song.asp?chart=H100&id=3221&wk=1993-04-10&yr=1993"
       ],
       "dailyEligible": true
     },
@@ -1479,7 +1479,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Members",
-        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+        "Source: https://en.wikipedia.org/wiki/Music_from_the_Motion_Picture_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -1502,7 +1502,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Members",
-        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+        "Source: https://en.wikipedia.org/wiki/Music_from_the_Motion_Picture_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -2123,7 +2123,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Film",
-        "Source: https://www.imdb.com/title/tt0163988/soundtrack/"
+        "Source: https://www.soundtrackinfo.com/OST/bringingoutthedead/"
       ],
       "dailyEligible": true
     },
@@ -2169,7 +2169,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
       ],
       "dailyEligible": true
     },
@@ -2284,7 +2284,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
       ],
       "dailyEligible": true
     },
@@ -2568,7 +2568,7 @@
       "id": "music_21430",
       "category": "Music",
       "topic": "10,000 Maniacs",
-      "question": "Complete the title of the 2026 Record Store Day box set: ___: The Complete Elektra Studio Albums.",
+      "question": "Complete the title of the 2026 Record Store Day box set by 10,000 Maniacs: ___ – The Complete Elektra Studio Albums.",
       "answers": [
         "Playing Favorites",
         "Candy Everybody Wants",
@@ -2775,7 +2775,7 @@
       "id": "music_21439",
       "category": "Music",
       "topic": "10,000 Maniacs",
-      "question": "What was the working title of the 10,000 Maniacs album Our Time in Eden?",
+      "question": "In a March 1993 interview, which second working title for Our Time in Eden did Natalie Merchant recall?",
       "answers": [
         "African Violet Society",
         "The Painted Desert",
@@ -2790,7 +2790,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://paperspast.natlib.govt.nz/periodicals/RIU19930301.2.19"
       ],
       "dailyEligible": true
     },
@@ -2813,7 +2813,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
       ],
       "dailyEligible": true
     },
@@ -2859,7 +2859,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Live releases",
-        "Source: https://www.allmusic.com/album/playing-favorites-mw0002937731"
+        "Source: https://10000maniacs1.bandcamp.com/album/playing-favorites"
       ],
       "dailyEligible": true
     },
@@ -3071,6 +3071,65 @@
       "https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)",
       "https://10000maniacs1.bandcamp.com/album/playing-favorites",
       "https://recordstoreday.com/SpecialRelease/20288"
-    ]
+    ],
+    "currentSourceReview": {
+      "date": "2026-12-04",
+      "scope": "Targeted public-source review, not comprehensive factual sign-off",
+      "sourceUpdatedIds": [
+        "music_21325",
+        "music_21337",
+        "music_21338",
+        "music_21350",
+        "music_21365",
+        "music_21367",
+        "music_21368",
+        "music_21370",
+        "music_21420",
+        "music_21434",
+        "music_21361",
+        "music_21362",
+        "music_21363",
+        "music_21364",
+        "music_21435",
+        "music_21436",
+        "music_21437",
+        "music_21359",
+        "music_21441",
+        "music_21442",
+        "music_21347",
+        "music_21348",
+        "music_21349",
+        "music_21377",
+        "music_21427",
+        "music_21428",
+        "music_21371",
+        "music_21375",
+        "music_21376",
+        "music_21378",
+        "music_21379",
+        "music_21381",
+        "music_21358",
+        "music_21387",
+        "music_21388",
+        "music_21389",
+        "music_21390",
+        "music_21391",
+        "music_21430",
+        "music_21431",
+        "music_21432",
+        "music_21439",
+        "music_21410",
+        "music_21412",
+        "music_21417",
+        "music_21440",
+        "music_21382",
+        "music_21383",
+        "music_21384",
+        "music_21385",
+        "music_21386",
+        "music_21369"
+      ],
+      "notes": "Official Charts and US chart archive confirm listed peak figures. Contemporary Rip It Up interview identifies two working titles, so question now specifies second. Record Store Day official listing confirms date, format and packaging. Label and band pages confirm later recordings. Remaining unreviewed individual questions require verification. Earlier archive-wide check is recorded historically but not independently rerun in this pass."
+    }
   }
 }
