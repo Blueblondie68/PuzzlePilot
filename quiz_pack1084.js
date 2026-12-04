@@ -573,5 +573,49 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/neighbourhood/bio/chester-martin.htm"
         ]
+    },
+    {
+        "id": "tv_62744",
+        "question": "What has Bill Kennedy taken six orders for at the Erinsborough fair in episode 3245?",
+        "answers": [
+            "CD racks",
+            "Coffee tables",
+            "Garden benches",
+            "Picture frames"
+        ],
+        "correctAnswer": "CD racks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1999/3245.htm"
+        ]
+    },
+    {
+        "id": "tv_62745",
+        "question": "Which dancer has mastered the routine before the Full Monty performance in episode 3245?",
+        "answers": [
+            "Karl Kennedy",
+            "Drew Kirk",
+            "Joel Samuels",
+            "Harold Bishop"
+        ],
+        "correctAnswer": "Drew Kirk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1999/3245.htm"
+        ]
     }
 ];
