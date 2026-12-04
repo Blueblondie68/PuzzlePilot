@@ -46,7 +46,7 @@ Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and in
 | Australian year | Pack | New questions | Coverage | Status |
 | --- | --- | ---: | --- | --- |
 | 1993 | 988 | 44 | Irene’s return, Shane’s detention, Sarah and Tug, school musical, Dale, Bobby and Greg, newcomer credits and awards | Committed |
-| 1994 | 990 | | | Pending |
+| 1994 | 990 | 48 | Dylan, Nathan, the Ross finances, school and foster stories, guest cast, Rebecca’s recast, Roxy, titles and Logies | Committed |
 | 1995 | 992 | | | Pending |
 | 1996 | 994 | | | Pending |
 | 1997 | 996 | | | Pending |
@@ -54,3 +54,7 @@ Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and in
 ### 1993
 
 Australian episodes 1146–1375. The archive provides detailed scripts or summaries for selected school, foster-family and bereavement plots. The finale entry verifies its credits and synopsis, with no extended summary. IDs tv_60207–tv_60250 passed checks against 96,485 bank records. Existing soap questions, including the 1995 Most Popular Series Logie and the 1991 crossover, were retained.
+
+### 1994
+
+Episodes 1376–1605. Original dates were taken from the Australian episode index. The 7TWO retrospective was used for storylines, and character records supplied guest cast and smaller plots. Repeat transmission dates differ from the 1994 originals. IDs tv_60251–tv_60298 passed checks against 96,529 bank records.
