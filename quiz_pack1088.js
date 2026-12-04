@@ -397,5 +397,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62246",
+        "question": "Which aunt settles Dougal down when he starts causing trouble before Drew and Libby’s wedding?",
+        "answers": [
+            "Minnie",
+            "Rosemary",
+            "Angie",
+            "Valda"
+        ],
+        "correctAnswer": "Minnie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/2001/3708.htm"
+        ]
+    },
+    {
+        "id": "tv_62247",
+        "question": "Which criminal does Woody warn Steph recognises her in episode 3708?",
+        "answers": [
+            "Mitch",
+            "Kev",
+            "Trevor",
+            "Dean"
+        ],
+        "correctAnswer": "Kev",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Storyline",
+            "Source: https://perfectblend.net/magic/2001/3708.htm"
+        ]
+    },
+    {
+        "id": "tv_62248",
+        "question": "Who wrote Drew and Libby’s wedding episode?",
+        "answers": [
+            "John Hanlon",
+            "Ben Marshall",
+            "Louise Le Nay",
+            "Drew Tingwell"
+        ],
+        "correctAnswer": "Louise Le Nay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2001/3708.htm"
+        ]
+    },
+    {
+        "id": "tv_62249",
+        "question": "Why does Lou suddenly need to put together a lunch menu on the day Madge dies?",
+        "answers": [
+            "His food delivery is cancelled",
+            "The customers change their booking",
+            "He has to reopen a closed dining room",
+            "His chef walks out"
+        ],
+        "correctAnswer": "His chef walks out",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Business",
+            "Source: https://perfectblend.net/magic/2001/3740.htm"
+        ]
+    },
+    {
+        "id": "tv_62250",
+        "question": "Who directed Madge Bishop’s death episode?",
+        "answers": [
+            "Robert Meillon",
+            "Anna Johnson",
+            "Gary Conway",
+            "Jovita O’Shaughnessy"
+        ],
+        "correctAnswer": "Anna Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2001/3740.htm"
+        ]
+    },
+    {
+        "id": "tv_62251",
+        "question": "Where is Libby when she goes into labour in the 2001 finale while Drew is at the rodeo?",
+        "answers": [
+            "In a paddock",
+            "At the motel",
+            "In a stable",
+            "In a hospital car park"
+        ],
+        "correctAnswer": "In a stable",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Birth",
+            "Source: https://perfectblend.net/magic/2001/3920.htm"
+        ]
     }
 ];
