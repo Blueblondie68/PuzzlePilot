@@ -683,5 +683,115 @@ module.exports = [
             "Episode",
             "Source: https://www.backtothebay.net/episodes/2026/episode-8861/"
         ]
+    },
+    {
+        "id": "tv_61682",
+        "question": "Who is credited as surf student Lily in episode 8704?",
+        "answers": [
+            "Georgia McGinness",
+            "Shannon Ryan",
+            "Olivia Sawyer",
+            "Kate Bookallil"
+        ],
+        "correctAnswer": "Georgia McGinness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2026",
+            "Home and Away (2026)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2026/episode-8704/"
+        ]
+    },
+    {
+        "id": "tv_61683",
+        "question": "Who plays Dr Ellen Sinclair in episode 8722?",
+        "answers": [
+            "Brigid Zengeni",
+            "Janine Watson",
+            "Mandy Bishop",
+            "Charlotte Friels"
+        ],
+        "correctAnswer": "Janine Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2026",
+            "Home and Away (2026)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2026/episode-8722/"
+        ]
+    },
+    {
+        "id": "tv_61684",
+        "question": "Whom does Remi babysit for the first time in episode 8752?",
+        "answers": [
+            "Casey Braxton",
+            "Grace Morgan",
+            "Archie Matheson",
+            "Cohen Luther"
+        ],
+        "correctAnswer": "Archie Matheson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2026",
+            "Home and Away (2026)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2026/episode-8752/"
+        ]
+    },
+    {
+        "id": "tv_61685",
+        "question": "Who goes fishing with Alf in episode 8758?",
+        "answers": [
+            "Harper",
+            "Jo",
+            "Lacey",
+            "Dana"
+        ],
+        "correctAnswer": "Dana",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2026",
+            "Home and Away (2026)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2026/episode-8758/"
+        ]
+    },
+    {
+        "id": "tv_61686",
+        "question": "Who plays Dr Jeffrey Beckett in episode 8839?",
+        "answers": [
+            "Glenn Hazeldine",
+            "Lani Tupu",
+            "Michael Sheasby",
+            "Gerard Carroll"
+        ],
+        "correctAnswer": "Lani Tupu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2026",
+            "Home and Away (2026)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2026/episode-8839/"
+        ]
     }
 ];
