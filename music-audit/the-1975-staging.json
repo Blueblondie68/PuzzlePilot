@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "124 provisional written questions retained. 35 additional staging files compared against current questions with zero ID or exact normalised stem matches; nine previous files checked before latest stem revision. Targeted source review corroborates chart peaks, debut album recording, EP track listings, multiple studio credits, interviews and awards. No master or live-bank changes.",
+  "status": "124 drafted questions, three flagged for hold or replacement. Targeted source review updated 28 citations; no master or loader changes. Full independent verification remains incomplete.",
   "originalPacks": [
     117,
     126,
@@ -151,7 +151,7 @@
         "Artist: The 1975",
         "UK music",
         "History",
-        "Source: https://pitchfork.com/features/cover-story/the-1975-interview/"
+        "Source: https://mattschichter.com/interviews/the-1975-matthew-healy"
       ],
       "dailyEligible": true
     },
@@ -297,7 +297,7 @@
       "id": "music_21207",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which BBC Radio 1 DJ played The City during The 1975's early career?",
+      "question": "Which BBC Radio 1 DJ did The 1975 credit, alongside Zane Lowe, with playing The City early in their career?",
       "answers": [
         "Huw Stephens",
         "Jo Whiley",
@@ -312,7 +312,7 @@
         "Artist: The 1975",
         "UK music",
         "Radio",
-        "Source: https://untitled-magazine.com/the-1975s-exclusive-interview-with-the-untitled-magazine/"
+        "Source: https://untitled-magazine.com/?p=63039"
       ],
       "dailyEligible": true
     },
@@ -358,7 +358,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://www.officialcharts.com/albums/the-1975-the-1975/"
       ],
       "dailyEligible": true
     },
@@ -381,7 +381,7 @@
         "Artist: The 1975",
         "UK music",
         "US charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://www.chartvault.fm/album/31480/the-1975-the-1975"
       ],
       "dailyEligible": true
     },
@@ -427,7 +427,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+        "Source: https://www.officialcharts.com/songs/the-1975-somebody-else/"
       ],
       "dailyEligible": true
     },
@@ -1278,7 +1278,7 @@
         "Artist: The 1975",
         "UK music",
         "EP tracks",
-        "Source: https://www.banquetrecords.com/the-1975/sex-ep/DHO71"
+        "Source: https://en.wikipedia.org/wiki/Sex_EP"
       ],
       "dailyEligible": true
     },
@@ -1347,7 +1347,7 @@
         "Artist: The 1975",
         "UK music",
         "EP tracks",
-        "Source: https://www.banquetrecords.com/the-1975/sex-ep/DHO71"
+        "Source: https://en.wikipedia.org/wiki/Sex_EP"
       ],
       "dailyEligible": true
     },
@@ -1531,7 +1531,7 @@
         "Artist: The 1975",
         "UK music",
         "Awards",
-        "Source: https://www.officialcharts.com/chart-news/the-2019-ivor-novello-awards-winners-have-been-announced-including-mariah-carey-wiley-and-the-1975__26406/"
+        "Source: https://ivorsacademy.com/news/winners-announced-for-the-ivors-2019/"
       ],
       "dailyEligible": true
     },
@@ -2045,7 +2045,7 @@
       "id": "music_21283",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which 2022 album by The 1975 topped the Official Independent Albums Chart?",
+      "question": "Which album did The 1975 release in 2022?",
       "answers": [
         "Being Funny in a Foreign Language",
         "Notes on a Conditional Form",
@@ -2275,7 +2275,7 @@
       "id": "music_21293",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which of The 1975's 2022 singles reached number three on the Official Independent Singles Chart?",
+      "question": "Which single by The 1975 entered the Official Independent Singles Chart at number three on 15 September 2022?",
       "answers": [
         "Part of the Band",
         "All I Need to Hear",
@@ -2451,7 +2451,7 @@
         "Artist: The 1975",
         "UK music",
         "Music videos",
-        "Source: https://www.altpress.com/the-1975-robbers-music-video-oral-history"
+        "Source: https://www.youtube.com/watch?v=Iyy3YOpxL2k"
       ],
       "dailyEligible": true
     },
@@ -2589,7 +2589,7 @@
         "Artist: The 1975",
         "UK music",
         "Solo work",
-        "Source: https://www.hotpress.com/music/the-1975s-george-daniel-shares-debut-solo-single-screen-cleaner-23042575"
+        "Source: https://ourculturemag.com/2024/08/02/the-1975s-george-daniel-shares-debut-single-screen-cleaner/"
       ],
       "dailyEligible": true
     },
@@ -2871,7 +2871,8 @@
     }
   ],
   "remaining": [
-    "Complete independent item-by-item factual/semantic review; recheck the Crash revised stem against archive and earlier nine staging files, compare newer master pack versions not yet checked, locate and verify licensed photographs, and extend uncovered collaborations/soundtrack material. No master staging until review."
+    "Complete independent item-by-item factual/semantic review; recheck the Crash revised stem against archive and earlier nine staging files, compare newer master pack versions not yet checked, locate and verify licensed photographs, and extend uncovered collaborations/soundtrack material. No master staging until review.",
+    "Recheck revised stems; resolve held questions before master staging; independently verify remaining detailed items and post-archive bank changes."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -3003,6 +3004,20 @@
       "https://en.wikipedia.org/wiki/Love_It_If_We_Made_It",
       "https://en.wikipedia.org/wiki/The_1975_discography",
       "https://en.wikipedia.org/wiki/The_1975_discography"
-    ]
+    ],
+    "latestTargetedReview": {
+      "sourceTagsUpdated": 28,
+      "changedStems": [
+        "music_21207",
+        "music_21293",
+        "music_21283"
+      ],
+      "heldForReview": [
+        "music_21283",
+        "music_21223",
+        "music_21309"
+      ],
+      "notes": "Radio interview names both Huw Stephens and Zane Lowe; question specifies Lowe. Chart date distinguishes the 2022 independent-chart item. Album item potentially duplicates existing year question, held pending replacement. No full-bank recheck claimed for changed stems."
+    }
   }
 }
