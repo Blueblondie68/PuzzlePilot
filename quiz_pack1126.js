@@ -243,5 +243,93 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8527&year=2020"
         ]
+    },
+    {
+        "id": "tv_62585",
+        "question": "Whom does Finn shoot with an arrow during the island storyline?",
+        "answers": [
+            "Gary",
+            "Toadie",
+            "Paul",
+            "Harry"
+        ],
+        "correctAnswer": "Gary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Anniversary storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8326&year=2020"
+        ]
+    },
+    {
+        "id": "tv_62586",
+        "question": "Who finds Toadie unconscious on the beach during the island storyline?",
+        "answers": [
+            "Susan",
+            "Paul",
+            "Elly",
+            "Mark"
+        ],
+        "correctAnswer": "Paul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Episode event",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8326&year=2020"
+        ]
+    },
+    {
+        "id": "tv_62587",
+        "question": "Who played Harry Sinclair in the episode in which Finn dies?",
+        "answers": [
+            "Scott McGregor",
+            "Tim Kano",
+            "Paul Dawber",
+            "Damien Bodie"
+        ],
+        "correctAnswer": "Paul Dawber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8326&year=2020"
+        ]
+    },
+    {
+        "id": "tv_62588",
+        "question": "Who co-directed Finn’s death episode with Laurence Wilson?",
+        "answers": [
+            "Jonathan Dutton",
+            "Tony Osicka",
+            "Scott Major",
+            "Tony Gardiner"
+        ],
+        "correctAnswer": "Tony Gardiner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8326&year=2020"
+        ]
     }
 ];
