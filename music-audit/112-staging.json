@@ -1,7 +1,7 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "161 written questions retained for audit; 8 flagged for further source checks; 153 provisionally eligible for written pack review after remaining semantic and heterogeneous staging comparisons. Not connected.",
+  "status": "161 written questions retained; all eight previously flagged facts corroborated with published sources. Additional album track, production and sample credits verified. Prior exact-match comparisons recorded; two revised stems and older heterogeneous staging records still require final comparison, and individual facts not reviewed in this pass remain subject to verification. Loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
@@ -189,7 +189,7 @@
         "Artist: 112",
         "R&B",
         "History",
-        "Source: https://en.wikipedia.org/wiki/112_(band)"
+        "Source: https://youknowigotsoul.com/tim-kelley-interview-tim-bob-production-origins-finding-112-work-bobby-v-new-label"
       ],
       "dailyEligible": true
     },
@@ -534,7 +534,7 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://en.wikipedia.org/wiki/112_(band)"
+        "Source: https://www.liveabout.com/112-profile-2850620"
       ],
       "dailyEligible": true
     },
@@ -1201,7 +1201,7 @@
         "Artist: 112",
         "R&B",
         "Soundtracks",
-        "Source: https://en.wikipedia.org/wiki/Money_Train_(soundtrack)"
+        "Source: https://www.imdb.com/title/tt0113845/soundtrack/"
       ],
       "dailyEligible": true
     },
@@ -2167,7 +2167,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_R%26B"
+        "Source: https://www.awardsandshows.com/features/mtv-vmas-1997-490.html"
       ],
       "dailyEligible": true
     },
@@ -2259,7 +2259,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.hotnewhiphop.com/750117-112-group-members"
+        "Source: https://ratedrnb.com/2012/10/michael-keith-interview/"
       ],
       "dailyEligible": true
     },
@@ -2857,7 +2857,7 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://media.rhino.com/press-release/faith-evans-and-notorious-big-king-i-available-may-19"
       ],
       "dailyEligible": true
     },
@@ -2903,7 +2903,7 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://www.qobuz.com/us-en/album/hurt-no-more-mario-winans/b04r4r3t1dpqa"
       ],
       "dailyEligible": true
     },
@@ -3409,7 +3409,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://music.apple.com/us/album/evolution-of-romance-volume-one/1849021670"
+        "Source: https://www.urbanmag-online.com/q-parker-announces-24-7-evolution-of-romance-vol-two-ahead-of-30-year-music-milestone/"
       ],
       "dailyEligible": true
     },
@@ -3714,9 +3714,9 @@
     }
   ],
   "remaining": [
-    "Independently corroborate 8 flagged facts before inclusion: music_20903, music_20918, music_20989, music_20993, music_21019, music_21021, music_21042, music_21053",
-    "Repeat wording comparisons for two revised stems; inspect older heterogeneous staging records and semantic duplicates",
-    "Licensed pictures and album covers remain unresolved"
+    "Repeat exact checks for two previously revised stems, inspect heterogeneous staging records and remaining semantic candidates",
+    "Individual factual checks not independently completed across the entire pack",
+    "Licensed pictures and album covers unresolved"
   ],
   "validation": [
     {
@@ -3804,6 +3804,21 @@
         "music_21042",
         "music_21053"
       ]
+    },
+    {
+      "review": "All eight held facts corroborated: Tim Kelley interview, Whitney Houston tour biography and booking agency, 1997 VMA winners, Michael Keith 2012 interview, Rhino label announcement, Qobuz Mario Winans track credits, Q Parker interview, ONErpm release via ThisIsRnB. Additional checks of Room 112, Part III, Hot & Wet, Pleasure & Pain track tables and sample credits, July 2026 HoneyLuv remix and November 2026 Q Parker release.",
+      "cleared": [
+        "music_20903",
+        "music_20918",
+        "music_20947",
+        "music_20989",
+        "music_20993",
+        "music_21019",
+        "music_21021",
+        "music_21042"
+      ],
+      "questionStemsChanged": 0,
+      "sourceTagsUpdated": 12
     }
   ],
   "relatedPacks": [
@@ -3812,14 +3827,5 @@
   "pictureCandidate": {
     "status": "No photograph with confirmed reusable licence found in targeted Wikimedia Commons/Flickr searches. Getty image results excluded. Further licensed image research remains open."
   },
-  "heldForSourceReview": [
-    "music_20903",
-    "music_20918",
-    "music_20989",
-    "music_20993",
-    "music_21019",
-    "music_21021",
-    "music_21042",
-    "music_21053"
-  ]
+  "heldForSourceReview": []
 }
