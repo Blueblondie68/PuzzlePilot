@@ -7,7 +7,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 | 1988 | 978 | 57 | Pilot, Fletcher foster family, Nico, Carly, Roo and Frank, Alan, Alf and Ailsa, Bobby and the diner, cast, credits and theme | Committed |
 | 1989 | 980 | 55 | Bobby’s parentage and wedding, Macklin pressure, Dodge and Viv, Duncan, Emma, Image, Morag’s harassment and the shark | Committed |
 | 1990 | 982 | 55 | Tom’s death and Pippa’s recast, Carly and Ben, the Newton sisters, school and business subplots, the Deans, Chris and Bobby, and the Ross arrivals | Committed |
-| 1991 | 984 | | | Pending |
+| 1991 | 984 | 54 | Pippa’s wedding, Carly and Ben’s farm and exit, the Webbs, Sam and Greg, the Crofts, Revhead, school and foster stories, Logies | Committed |
 | 1992 | 986 | | | Pending |
 
 ## 1988
@@ -24,3 +24,7 @@ The Australian opening and closing episodes are 229 and 448. The season review w
 ## 1990
 
 Australian episodes 449–678. Individual records and month guides cover the temporary care plan for Viv, Celia’s farewell, the surf club concert, the Lucini wedding, Summer Bay High’s ban on corporal punishment and the finale. Opening-title revisions and the exact recast episode were checked against the credits archive. The guide’s condensed entries limit the detail available for some supporting plots. IDs tv_60038–tv_60092 passed checks against 96,316 records.
+
+## 1991
+
+Australian episodes 679–910. The wedding episode fixes the original date at 30 April. Julie’s debut, David’s arrival, the Angus Stewart tree, raffle theft, the school’s leadership crisis and the Roberts arrivals were checked against episode and character records. The 1991 appearance of Jacqy Phillips as Irene precedes Lynne McGranger’s 1993 debut. Some later episodes have only a brief synopsis and cast list. IDs tv_60093–tv_60146 passed checks against 96,371 records.
