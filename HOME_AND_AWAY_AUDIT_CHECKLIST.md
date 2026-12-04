@@ -83,6 +83,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 1999 | 1000 | 65 | Nash house fire, Joey’s illness and exit, Chloe and James, Ken and the Smiths, Peta, Justine’s case, Byron, the film adaptation, Jesse, cast, production and Logies | Committed |
 | 2000 | 1002 | 57 | The Smiths and Ken’s death, Leah, the Nashes, Sally’s wedding, the Sutherlands, drop-in centre, Shauna’s parentage, the mudslide, Ailsa, cast, credits and Logies | Committed |
 | 2001 | 1004 | 52 | Ailsa’s funeral, the siege, Leah and Vinnie’s wedding, Kane’s trial, the Sutherlands, Seb, Flynn, London, the two births, guest cast, production and Logies | Committed |
+| 2002 | 1006 | 49 | Vinnie and Will’s departures, the school bus rescue and closure campaign, the Mirigini, Kirsty and Kane, Charlotte, the Russells, Jesse and Grigg, surrogacy, cast, production and Logies | Committed |
 
 ### 1998
 
@@ -108,4 +109,10 @@ Australian episodes 2961–3190 ran from 15 January to 30 November. The monthly 
 
 Pack 1004 uses IDs tv_60644–tv_60695. New IDs and normalised wording were checked against 1,012 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2002, candidate Pack 1006. The next candidate ID is tv_60696.
+### 2002
+
+Australian episodes 3191–3420 ran from 14 January to 29 November. Monthly listings, the season retrospective, and individual rescue, cruise and finale records support episode and guest details. The episode 3239 record has credits and a short synopsis but no extended recap. The anniversary’s precise number is omitted because the guide labels the events Centenary while the retrospective calls it the 150th anniversary.
+
+Pack 1006 uses IDs tv_60696–tv_60744. New IDs and normalised wording were checked against 1,013 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2003, candidate Pack 1008. The next candidate ID is tv_60745.
