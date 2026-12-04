@@ -683,5 +683,27 @@ module.exports = [
             "Family",
             "Source: https://perfectblend.net/magic/1990/1350.htm"
         ]
+    },
+    {
+        "id": "tv_62276",
+        "question": "Who played Isabella Lopez, whom Paul meets on a trip to Argentina?",
+        "answers": [
+            "Mich White",
+            "Joy Chambers",
+            "Gayle Blakeney",
+            "Gillian Blakeney"
+        ],
+        "correctAnswer": "Mich White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/lopez-isabella.htm"
+        ]
     }
 ];
