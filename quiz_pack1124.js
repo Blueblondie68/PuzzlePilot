@@ -287,5 +287,71 @@ module.exports = [
             "Business",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8186&year=2019"
         ]
+    },
+    {
+        "id": "tv_62694",
+        "question": "Who played Scarlett Brady in the episode in which she stabs Ned?",
+        "answers": [
+            "Christie Whelan Browne",
+            "Amy Christian",
+            "Renai Caruso",
+            "Jacqui Purvis"
+        ],
+        "correctAnswer": "Christie Whelan Browne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8223&year=2019"
+        ]
+    },
+    {
+        "id": "tv_62695",
+        "question": "What does Scarlett know about that gives her leverage when Paul tries to sack her?",
+        "answers": [
+            "A missing hotel master key",
+            "A camera in a hotel room",
+            "A forged lease on the pub",
+            "A stolen takings envelope"
+        ],
+        "correctAnswer": "A camera in a hotel room",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8223&year=2019"
+        ]
+    },
+    {
+        "id": "tv_62696",
+        "question": "Who is credited as Constable Jet Cassidy in Scarlett’s stabbing episode?",
+        "answers": [
+            "Tom Jackson",
+            "Lloyd Will",
+            "Slavko Zwirn",
+            "Paul Ireland"
+        ],
+        "correctAnswer": "Slavko Zwirn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8223&year=2019"
+        ]
     }
 ];
