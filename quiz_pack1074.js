@@ -617,5 +617,49 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1994/2290.htm"
         ]
+    },
+    {
+        "id": "tv_62740",
+        "question": "What celebration does Gaby plan for baby Zac in episode 2224?",
+        "answers": [
+            "A naming day",
+            "A first birthday party",
+            "A christening",
+            "A welcome-home barbecue"
+        ],
+        "correctAnswer": "A naming day",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1994/2224.htm"
+        ]
+    },
+    {
+        "id": "tv_62741",
+        "question": "What promotion is Rick modelling for when he tells Cody about his shoot in episode 2224?",
+        "answers": [
+            "A Coffee Shop relaunch",
+            "Face of Lassiter’s",
+            "A Waterhole music night",
+            "An Erinsborough High fundraiser"
+        ],
+        "correctAnswer": "Face of Lassiter’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1994/2224.htm"
+        ]
     }
 ];
