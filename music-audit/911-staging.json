@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "138 written questions retained; 20 of 24 flagged facts cleared, four held. Exact ID and normalized wording checks passed against 52 newer film/TV master packs and 45 artist staging/verification/handover files (structured question records; raw numeric music ID mentions also checked). Earlier archive and music pack checks recorded. Further factual and semantic review and picture licensing/download remain open. Loader unchanged.",
+  "status": "136 written questions selected for master staging; two early-career facts held for independent corroboration. Targeted final review used Official Charts, album credit transcriptions, original CD listings, Jimmy Constable interview, venue/promoter notices and Malaysian press. Previous exact comparisons retained; no stems or IDs changed. Not an exhaustive independent factual or semantic audit. Pictures held. Loader unchanged.",
   "originalPacks": [
     83
   ],
@@ -1119,7 +1119,7 @@
         "Artist: 911",
         "Pop",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+        "Source: https://www.chartsurfer.de/artist/911/there-it-is-album_fhcueh.html"
       ],
       "dailyEligible": true
     },
@@ -1142,7 +1142,7 @@
         "Artist: 911",
         "Pop",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+        "Source: https://en.wikipedia.org/wiki/Private_Number_(Judy_Clay_and_William_Bell_song)"
       ],
       "dailyEligible": true
     },
@@ -1303,7 +1303,7 @@
         "Artist: 911",
         "Pop",
         "Compilations",
-        "Source: https://en.wikipedia.org/wiki/911_discography"
+        "Source: https://www.qobuz.com/gb-en/album/the-greatest-hits-and-a-little-bit-more-911/0724384854454"
       ],
       "dailyEligible": true
     },
@@ -1395,7 +1395,7 @@
         "Artist: 911",
         "Pop",
         "Television",
-        "Source: https://en.wikipedia.org/wiki/911_(group)"
+        "Source: https://www.ukgameshows.com/ukgs/Hit_Me_Baby_One_More_Time"
       ],
       "dailyEligible": true
     },
@@ -1694,7 +1694,7 @@
         "Artist: 911",
         "Pop",
         "Tours",
-        "Source: https://www.industryliveagency.com/911/"
+        "Source: https://www.bic.co.uk/events/blue-2026"
       ],
       "dailyEligible": true
     },
@@ -1740,7 +1740,7 @@
         "Artist: 911",
         "Pop",
         "Tours",
-        "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+        "Source: https://www.tdpromo.com/artist/911-tour/"
       ],
       "dailyEligible": true
     },
@@ -2016,7 +2016,7 @@
         "Artist: 911",
         "Pop",
         "Remixes",
-        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=160278"
       ],
       "dailyEligible": true
     },
@@ -2729,7 +2729,7 @@
         "Artist: 911",
         "Pop",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+        "Source: https://www.officialcharts.com/songs/upper-street-the-one/"
       ],
       "dailyEligible": true
     },
@@ -3218,9 +3218,9 @@
     }
   ],
   "remaining": [
-    "Resolve four held facts and remaining individual factual verification",
-    "Review semantic candidates and heterogeneous staging wording",
-    "Picture candidates recorded; JPEG download and album-cover permissions unresolved"
+    "Two early-career questions remain held for independent corroboration",
+    "Pictures and album cover permissions; JPEG download outstanding",
+    "Further comprehensive coverage and independent semantic/factual audit not claimed"
   ],
   "validation": [
     {
@@ -3377,6 +3377,37 @@
         "conflicts": 0,
         "method": "Recursive id/question pairs plus raw music numeric ID mentions; heterogeneous nonstandard wording and semantic comparisons not exhaustive."
       }
+    },
+    {
+      "date": "2026-12-04",
+      "sources": [
+        "https://www.chartsurfer.de/artist/911/there-it-is-album_fhcueh.html",
+        "https://en.wikipedia.org/wiki/Private_Number_(Judy_Clay_and_William_Bell_song)",
+        "https://www.qobuz.com/gb-en/album/the-greatest-hits-and-a-little-bit-more-911/0724384854454",
+        "https://www.ukgameshows.com/ukgs/Hit_Me_Baby_One_More_Time",
+        "https://www.cccc.my/911-celebrates-30-years-in-malaysia/",
+        "https://www.bic.co.uk/events/blue-2026",
+        "https://www.tdpromo.com/artist/911-tour/",
+        "https://en.wikipedia.org/wiki/Love_Sensation_(911_song)",
+        "https://en.wikipedia.org/wiki/Love_Sensation_(911_song)",
+        "https://en.wikipedia.org/wiki/Bodyshakin%27",
+        "https://eil.com/shop/moreinfo.asp?catalogid=160278",
+        "https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)",
+        "https://www.officialcharts.com/songs/upper-street-the-one/",
+        "https://www.ukmusicreviews.co.uk/interviews/interview-jimmy-constable/",
+        "https://hype.my/hypes-exclusive-911-talks-about-malaysia-comebacks-bts/"
+      ],
+      "cleared": [
+        "music_21141",
+        "music_21156"
+      ],
+      "held": [
+        "music_21132",
+        "music_21133"
+      ],
+      "selected": 136,
+      "limitations": "Historical certification and studio location supported by cited secondary sources; independent primary confirmation not obtained. Heterogeneous staging and full semantic comparisons remain incomplete.",
+      "originalQuestionsConfirmed": "Pack 83 music_6373–6377; related TV item tv_56501 in Pack 749."
     }
   ],
   "pictureCandidate": {
@@ -3406,8 +3437,6 @@
     ]
   },
   "heldForSourceReview": [
-    "music_21141",
-    "music_21156",
     "music_21132",
     "music_21133"
   ]
