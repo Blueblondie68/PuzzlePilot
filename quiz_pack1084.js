@@ -529,5 +529,49 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/magic/1999/3445.htm"
         ]
+    },
+    {
+        "id": "tv_62281",
+        "question": "What was the name of Karl and Susan’s university band that Martin Chester had played in?",
+        "answers": [
+            "The Right Prescription",
+            "The Dead Doctors",
+            "The Waterhole Band",
+            "The Erinsborough Five"
+        ],
+        "correctAnswer": "The Right Prescription",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Character history",
+            "Source: https://perfectblend.net/neighbourhood/bio/chester-martin.htm"
+        ]
+    },
+    {
+        "id": "tv_62282",
+        "question": "What do the pupils have to look after in Martin Chester’s scheme to teach responsibility?",
+        "answers": [
+            "A classroom pet",
+            "A doll that records neglect",
+            "A vegetable patch",
+            "A fund for school trips"
+        ],
+        "correctAnswer": "A doll that records neglect",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/neighbourhood/bio/chester-martin.htm"
+        ]
     }
 ];
