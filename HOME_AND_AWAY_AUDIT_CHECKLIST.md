@@ -230,6 +230,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | --- | --- | ---: | --- | --- |
 | 2018 | 1038 | 29 | Martha’s return, the Morgans, Maggie, the River Boys, Ebony, foster care, IVF, the wedding, cast and Logies | Committed |
 | 2019 | 1040 | 29 | Ross aftermath, the Astonis, Raffy, Bella and Irene, Robbo and Jasmine, Grace, Leah, the hospital siege, cast and awards | Committed |
+| 2020 | 1042 | 24 | Siege aftermath, the Paratas, the Astonis, Evan and Owen, Colby’s trial, the finale and production shutdown | Committed |
 
 
 ### 2018
@@ -244,4 +245,10 @@ The Australian run spans episodes 7041–7270, 18 February to 27 November. The m
 
 Pack 1040 uses IDs tv_61424–tv_61452. Four distinct options per question, IDs and normalised wording were checked against 1,030 available pack-file versions.
 
-Next year is 2020, candidate Pack 1042. The next candidate ID is tv_61453.
+### 2020
+
+Australian episodes 7271–7475 span 27 January to 30 November. Indexed monthly synopses omit the closing block from their November view, but the individual finale record establishes the last episode. The 2020 Logies were cancelled. Some storylines have synopsis-level coverage only.
+
+Pack 1042 uses IDs tv_61453–tv_61476. Four distinct options per question, IDs and normalised wording were checked against 1,031 available pack-file versions.
+
+Next year is 2021, candidate Pack 1044. The next candidate ID is tv_61477.
