@@ -705,5 +705,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1988/0876.htm"
         ]
+    },
+    {
+        "id": "tv_62274",
+        "question": "Who played Mark Granger, Jane’s fiancé at the end of 1988?",
+        "answers": [
+            "Colin Handley",
+            "Noel Hodda",
+            "Nick Carrafa",
+            "Philip Hyde"
+        ],
+        "correctAnswer": "Colin Handley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/granger-mark.htm"
+        ]
     }
 ];
