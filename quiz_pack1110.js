@@ -1,0 +1,225 @@
+// PuzzlePilot — Pack 1110: Neighbours television audit
+'use strict';
+
+module.exports = [
+    {
+        "id": "tv_62409",
+        "question": "Which meal does Chris order for Lucas after taking away his keys in Vanessa’s arrival episode?",
+        "answers": [
+            "A burger and chips",
+            "A pie and salad",
+            "A pizza and garlic bread",
+            "A steak sandwich"
+        ],
+        "correctAnswer": "A burger and chips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2012/6358.htm"
+        ]
+    },
+    {
+        "id": "tv_62410",
+        "question": "Who wrote Vanessa Villante’s arrival episode?",
+        "answers": [
+            "Eloise Healey",
+            "Emma J Steele",
+            "Emma Gordon",
+            "John Hanlon"
+        ],
+        "correctAnswer": "Emma J Steele",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2012/6358.htm"
+        ]
+    },
+    {
+        "id": "tv_62411",
+        "question": "Who refuses to come to Lucas and Vanessa’s planned wedding in episode 6532?",
+        "answers": [
+            "Rhys",
+            "Kyle",
+            "Chris",
+            "Toadie"
+        ],
+        "correctAnswer": "Chris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/2012/6532.htm"
+        ]
+    },
+    {
+        "id": "tv_62412",
+        "question": "Who directed the episode of Lucas and Vanessa’s first planned wedding in 2012?",
+        "answers": [
+            "Gary Conway",
+            "Alan Hardy",
+            "Chris Adshead",
+            "Laurence Wilson"
+        ],
+        "correctAnswer": "Laurence Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2012/6532.htm"
+        ]
+    },
+    {
+        "id": "tv_62413",
+        "question": "Who takes Vanessa to hospital when she goes into labour?",
+        "answers": [
+            "Lucas",
+            "Rhys",
+            "Callum",
+            "Kyle"
+        ],
+        "correctAnswer": "Rhys",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Birth",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    },
+    {
+        "id": "tv_62414",
+        "question": "What is the first name of Vanessa’s mother, whom Lucas tries to bring to the hospital in the 2012 finale?",
+        "answers": [
+            "Caroline",
+            "Georgia",
+            "Francesca",
+            "Priya"
+        ],
+        "correctAnswer": "Francesca",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    },
+    {
+        "id": "tv_62415",
+        "question": "Who played Vanessa’s mother in the 2012 finale?",
+        "answers": [
+            "Amanda Logan",
+            "Paula Duncan",
+            "Anne Charleston",
+            "Carmelina Di Guglielmo"
+        ],
+        "correctAnswer": "Carmelina Di Guglielmo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Guest cast",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    },
+    {
+        "id": "tv_62416",
+        "question": "Who played midwife Caroline Rosen in the 2012 finale?",
+        "answers": [
+            "Amanda Logan",
+            "Carmelina Di Guglielmo",
+            "Eve Morey",
+            "Paula Duncan"
+        ],
+        "correctAnswer": "Amanda Logan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Guest cast",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    },
+    {
+        "id": "tv_62417",
+        "question": "What gift does Georgia give Aidan at the share house Christmas in the 2012 finale?",
+        "answers": [
+            "A football",
+            "A bottle of wine",
+            "Silly string",
+            "A scarf"
+        ],
+        "correctAnswer": "Silly string",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    },
+    {
+        "id": "tv_62418",
+        "question": "Who wrote episode 6550, the 2012 finale in which Vanessa gives birth?",
+        "answers": [
+            "Emma J Steele",
+            "Eloise Healey",
+            "John Hanlon",
+            "Emma Gordon"
+        ],
+        "correctAnswer": "Emma Gordon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2012/6550.htm"
+        ]
+    }
+];
