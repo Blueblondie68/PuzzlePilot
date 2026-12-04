@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "Initial research pass; provisional pending further factual, duplicate, ID and picture checks. Nothing connected.",
+  "status": "108 provisional questions; 34 additional source-checked facts from album track lists, release listings, chart history and band biographies. Internal validation passed. Earlier batch not exhaustively verified; cross-bank and staging checks outstanding. Loader unchanged.",
   "originalPacks": [
     83
   ],
@@ -38,7 +38,7 @@
   ],
   "proposedIds": {
     "first": "music_21057",
-    "last": "music_21130",
+    "last": "music_21164",
     "status": "Provisional; no collision with 112 staging IDs. Full bank and staging comparisons outstanding."
   },
   "questions": [
@@ -1743,11 +1743,814 @@
         "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21131",
+      "category": "Music",
+      "topic": "911",
+      "question": "At which Carlisle radio station did Jimmy Constable and Spike Dawbarn meet their future manager Steve Gilmour?",
+      "answers": [
+        "CFM",
+        "Radio City",
+        "Metro Radio",
+        "Radio Aire"
+      ],
+      "correctAnswer": "CFM",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21132",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the name of the Carlisle nightclub where 911 held their launch party?",
+      "answers": [
+        "The Hacienda",
+        "Pogoda",
+        "The Cavern",
+        "The Leadmill"
+      ],
+      "correctAnswer": "Pogoda",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21133",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which businessman provided funding for 911's independent record label?",
+      "answers": [
+        "Richard Branson",
+        "Simon Fuller",
+        "Frank Shapiro",
+        "Pete Waterman"
+      ],
+      "correctAnswer": "Frank Shapiro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21134",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the name of the independent label established by 911 and their management?",
+      "answers": [
+        "Innocent Records",
+        "Fascination Records",
+        "WeeJ Records",
+        "Ginga Records"
+      ],
+      "correctAnswer": "Ginga Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21135",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which breakfast television programme ran the Search for the Next Big Thing competition won by 911?",
+      "answers": [
+        "GMTV",
+        "The Big Breakfast",
+        "TV-am",
+        "BBC Breakfast"
+      ],
+      "correctAnswer": "GMTV",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21136",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which group beat 911 in the Smash Hits newcomer poll cited in their early career history?",
+      "answers": [
+        "All Saints",
+        "Spice Girls",
+        "Five",
+        "Hanson"
+      ],
+      "correctAnswer": "Spice Girls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21137",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which future hit was originally the B-side of 911's Love Sensation?",
+      "answers": [
+        "The Journey",
+        "All I Want Is You",
+        "Bodyshakin'",
+        "Private Number"
+      ],
+      "correctAnswer": "Bodyshakin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Love_Sensation_(911_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21138",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which remixer supplied club and dub versions of 911's Love Sensation for its US vinyl release?",
+      "answers": [
+        "Todd Terry",
+        "Junior Vasquez",
+        "David Morales",
+        "Darrin Friedman"
+      ],
+      "correctAnswer": "Darrin Friedman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Love_Sensation_(911_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21139",
+      "category": "Music",
+      "topic": "911",
+      "question": "What position did 911's Love Sensation reach on Billboard's Bubbling Under Hot 100 Singles chart?",
+      "answers": [
+        "3",
+        "8",
+        "21",
+        "38"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Love_Sensation_(911_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21140",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the New Zealand singles chart peak of 911's Bodyshakin'?",
+      "answers": [
+        "3",
+        "19",
+        "22",
+        "67"
+      ],
+      "correctAnswer": "19",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Bodyshakin%27"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21141",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which UK certification did 911's Bodyshakin' receive by 2013?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "Silver",
+        "Diamond"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Bodyshakin%27"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21142",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which named mix appeared alongside the radio mix and 911 Megamix on the limited edition UK Bodyshakin' CD single?",
+      "answers": [
+        "One World Mix",
+        "Top-tastic Mix",
+        "Smash Edit",
+        "Dust Devil & Blair Mix"
+      ],
+      "correctAnswer": "Dust Devil & Blair Mix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21143",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Prince song appeared as a live recording on a UK CD single of 911's All I Want Is You?",
+      "answers": [
+        "Let's Go Crazy",
+        "Kiss",
+        "1999",
+        "Purple Rain"
+      ],
+      "correctAnswer": "Let's Go Crazy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "B-sides",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21144",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which country's edition of 911's The Journey included the Ankorhead Mix of Bodyshakin' and three other bonus mixes?",
+      "answers": [
+        "Australia",
+        "Japan",
+        "Germany",
+        "Canada"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "International editions",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21145",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 song appeared in a One World Mix on the Japanese edition of The Journey?",
+      "answers": [
+        "The Journey",
+        "Don't Make Me Wait",
+        "Love Sensation",
+        "Bodyshakin'"
+      ],
+      "correctAnswer": "Love Sensation",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21146",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who mastered 911's debut album The Journey?",
+      "answers": [
+        "Steve Levine",
+        "Ian Green",
+        "Phil Harding",
+        "Chris Blair"
+      ],
+      "correctAnswer": "Chris Blair",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21147",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which member of 911 co-wrote Take Good Care with Eliot Kennedy?",
+      "answers": [
+        "Lee Brennan",
+        "Jimmy Constable",
+        "Spike Dawbarn",
+        "All three members"
+      ],
+      "correctAnswer": "Lee Brennan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21148",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which track on 911's debut album was co-written by Eliot Kennedy and Mike Shayne?",
+      "answers": [
+        "Can't Stop",
+        "The Swing",
+        "One More Try",
+        "Take Good Care"
+      ],
+      "correctAnswer": "The Swing",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21149",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the peak position of 911's The Journey on the Taiwanese album chart?",
+      "answers": [
+        "1",
+        "8",
+        "6",
+        "13"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21150",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which member of 911 co-wrote Moving On with John McLaughlin and Ian Green?",
+      "answers": [
+        "Lee Brennan",
+        "Spike Dawbarn",
+        "All three members",
+        "Jimmy Constable"
+      ],
+      "correctAnswer": "Jimmy Constable",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21151",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who is credited with choir arrangements on 911's Moving On album?",
+      "answers": [
+        "David Grant",
+        "Gary Barlow",
+        "Rick Astley",
+        "Paul Young"
+      ],
+      "correctAnswer": "David Grant",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21152",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of the third track on 911's Moving On: Baby Come Back to ___.",
+      "answers": [
+        "Us",
+        "Me",
+        "Home",
+        "Life"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21153",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which two producers are credited on 911's A Little Bit More?",
+      "answers": [
+        "Mike Stock and Matt Aitken",
+        "Tim Lever and Mike Percy",
+        "John Holliday and Trevor Steel",
+        "Ian Curnow and Phil Harding"
+      ],
+      "correctAnswer": "John Holliday and Trevor Steel",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21154",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Motown songwriter wrote I Wanna Get Next to You, covered by 911?",
+      "answers": [
+        "Smokey Robinson",
+        "Lamont Dozier",
+        "Barrett Strong",
+        "Norman Whitfield"
+      ],
+      "correctAnswer": "Norman Whitfield",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21155",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced 911's recording of Never Gonna Give You Up?",
+      "answers": [
+        "Nigel Lowis",
+        "Steve Levine",
+        "Ian Green",
+        "Eliot Kennedy"
+      ],
+      "correctAnswer": "Nigel Lowis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21156",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which city was 911's Illuminate recorded at Central Sounds Studio?",
+      "answers": [
+        "London",
+        "Glasgow",
+        "Manchester",
+        "Liverpool"
+      ],
+      "correctAnswer": "Glasgow",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21157",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which songwriter co-wrote Light Me Up with Lee Brennan for 911's Illuminate?",
+      "answers": [
+        "David Thomas",
+        "Jimmy Constable",
+        "Andrew Murray",
+        "Spike Dawbarn"
+      ],
+      "correctAnswer": "Andrew Murray",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21158",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the peak of 911's Illuminate on the UK Official Independent Albums Chart?",
+      "answers": [
+        "10",
+        "13",
+        "92",
+        "37"
+      ],
+      "correctAnswer": "37",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21159",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Album Downloads Chart peak of 911's Illuminate?",
+      "answers": [
+        "92",
+        "37",
+        "40",
+        "13"
+      ],
+      "correctAnswer": "92",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21160",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Christmas song did 911 record as part of the Big Reunion cast in 2013?",
+      "answers": [
+        "Merry Xmas Everybody",
+        "I Wish It Could Be Christmas Everyday",
+        "Last Christmas",
+        "Step Into Christmas"
+      ],
+      "correctAnswer": "I Wish It Could Be Christmas Everyday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21161",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which territory was 911's '99 EP released in May 1999?",
+      "answers": [
+        "Japan",
+        "Australia",
+        "Taiwan",
+        "Canada"
+      ],
+      "correctAnswer": "Taiwan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21162",
+      "category": "Music",
+      "topic": "911",
+      "question": "On which television series broadcast by Living did 911 reunite and perform Bodyshakin'?",
+      "answers": [
+        "Reborn in the USA",
+        "The Big Reunion",
+        "Popstars",
+        "Pop Goes the Band"
+      ],
+      "correctAnswer": "Pop Goes the Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Television",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21163",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which teen magazine's tour did 911 headline in 1998?",
+      "answers": [
+        "Smash Hits",
+        "Top of the Pops",
+        "Big!",
+        "Number One"
+      ],
+      "correctAnswer": "Smash Hits",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://www.kimgloverentertainment.com/lee-brennan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21164",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which English city was 911's Lee Brennan born?",
+      "answers": [
+        "Liverpool",
+        "Carlisle",
+        "Manchester",
+        "Newcastle upon Tyne"
+      ],
+      "correctAnswer": "Carlisle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Lee_Brennan"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
     "Detailed single B-sides, mixes and rarities, individual members, award nominations and latest international releases",
     "Licensed artist photographs and album covers",
     "Complete cross-bank and staging checks; independent verification of sources and semantic review"
+  ],
+  "validation": [
+    {
+      "added": 34,
+      "sources": [
+        "https://en.wikipedia.org/wiki/911_(group)",
+        "https://en.wikipedia.org/wiki/Love_Sensation_(911_song)",
+        "https://www.officialcharts.com/artist/32786/911/",
+        "https://en.wikipedia.org/wiki/The_Journey_(911_album)",
+        "https://en.wikipedia.org/wiki/Moving_On_(911_album)",
+        "https://en.wikipedia.org/wiki/There_It_Is_(911_album)",
+        "https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)",
+        "https://en.wikipedia.org/wiki/911_discography",
+        "https://eil.com/shop/ExtSearch.asp?DiscArtist=911",
+        "https://en.wikipedia.org/wiki/Bodyshakin%27",
+        "https://www.kimgloverentertainment.com/lee-brennan/",
+        "https://en.wikipedia.org/wiki/Lee_Brennan"
+      ],
+      "internal": "Unique IDs, normalised stems, four distinct options and correct answer present.",
+      "limitation": "First batch requires further factual verification, including 2019–26 tour details; no cross-bank comparison carried out in this pass."
+    }
   ]
 }
