@@ -463,5 +463,27 @@ module.exports = [
             "Awards",
             "Source: https://www.perfectblend.net/features/logies/index.htm"
         ]
+    },
+    {
+        "id": "tv_62128",
+        "question": "Which Kennedy wedding episode earned Jeff Truman an AWGIE nomination in 2003?",
+        "answers": [
+            "4155",
+            "4000",
+            "3920",
+            "4189"
+        ],
+        "correctAnswer": "4155",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
