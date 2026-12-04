@@ -3646,6 +3646,98 @@
         }
       ],
       "scope": "19 candidate IDs reviewed; no wording, answers or IDs changed. No duplicate check repeated. Not a full factual or semantic sign-off; picture outstanding."
+    },
+    "dec4SourceConflicts": {
+      "date": "2026-12-04",
+      "notes": [
+        {
+          "ids": [
+            "music_21319",
+            "music_21320",
+            "music_21322",
+            "music_21323",
+            "music_21326",
+            "music_21327",
+            "music_21328",
+            "music_21331",
+            "music_21332",
+            "music_21333",
+            "music_21334",
+            "music_21335",
+            "music_21336",
+            "music_21337",
+            "music_21338",
+            "music_21341",
+            "music_21342",
+            "music_21344",
+            "music_21345",
+            "music_21351",
+            "music_21352",
+            "music_21353",
+            "music_21354",
+            "music_21355",
+            "music_21357",
+            "music_21358",
+            "music_21360"
+          ],
+          "sources": [
+            "https://maniacs.com/about",
+            "https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+          ],
+          "finding": "Artist biography corroborates these history, release and membership facts. Do not use it uncritically for founding drummer, departure chronology, More Than This peak, or Twice Told Tales date."
+        },
+        {
+          "ids": [
+            "music_21324",
+            "music_21325"
+          ],
+          "sources": [
+            "https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+          ],
+          "finding": "AllMusic distinguishes Tim Edborg, Jim Foti and Jerry Augustyniak in chronological order; band biography retroactively includes Augustyniak in founding line-up."
+        },
+        {
+          "ids": [
+            "music_21434"
+          ],
+          "sources": [
+            "https://www.chartvault.fm/song/4204/more-than-this-10-000-maniacs",
+            "https://www.musicchartsarchive.com/artists/10000-maniacs"
+          ],
+          "finding": "Both chart archives confirm Hot 100 peak 25; artist biography says 24 without specifying chart and incorrectly calls it highest-charting single. Retain 25."
+        },
+        {
+          "ids": [
+            "music_21359",
+            "music_21441"
+          ],
+          "sources": [
+            "https://10000maniacs1.bandcamp.com/album/playing-favorites"
+          ],
+          "finding": "Artist release page explicitly confirms first live album with Ramsey on lead and Lombardo singing My Mother the War."
+        }
+      ],
+      "heldFacts": [
+        {
+          "fact": "Early release label",
+          "sources": [
+            "https://maniacs.com/about",
+            "https://en.wikipedia.org/wiki/Human_Conflict_Number_Five"
+          ],
+          "finding": "Band identifies self-created Christian Burial Music imprint; secondary source distinguishes Mark Records as manufacturer. Avoid an ambiguous label question pending original sleeve evidence."
+        },
+        {
+          "fact": "Departure relative to Unplugged release",
+          "sources": [
+            "https://www.latimes.com/archives/la-xpm-1993-09-12-ca-34191-story.html",
+            "https://www.latimes.com/archives/la-xpm-1993-11-21-ca-59227-story.html",
+            "https://www.gdrmusic.com/atnatalie/library/post/940426.htm"
+          ],
+          "finding": "Contemporary September 1993 reporting already describes Merchant as having departed while Unplugged was awaiting October release; subsequent interview distinguishes 1991 private decision and 1993 public announcement. Artist biography reverses chronology. Suitable for a precisely worded future question after duplicate checking, not added here."
+        }
+      ],
+      "picture": "Commons source and licence confirmed again at https://commons.wikimedia.org/wiki/File:10,000_Maniacs.jpg. Both curl and direct download failed, DNS unavailable. No JPEG staged.",
+      "scope": "Targeted direct source retrieval; no changes to questions, IDs or holds. Full factual/semantic and coverage sign-off remains open."
     }
   },
   "reviewHoldIds": [
