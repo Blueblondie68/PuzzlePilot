@@ -353,5 +353,49 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2001/3920.htm"
         ]
+    },
+    {
+        "id": "tv_62125",
+        "question": "Which Neighbours actress was nominated for Most Popular New Female Talent at the 2001 Logies?",
+        "answers": [
+            "Madeleine West",
+            "Holly Valance",
+            "Carla Bonner",
+            "Kym Valentine"
+        ],
+        "correctAnswer": "Madeleine West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Awards and production",
+            "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Female_Talent"
+        ]
+    },
+    {
+        "id": "tv_62126",
+        "question": "Who won the 2001 television serial AWGIE for writing Neighbours episode 3740?",
+        "answers": [
+            "Ben Marshall",
+            "John Hanlon",
+            "Jeff Truman",
+            "Jon Stephens"
+        ],
+        "correctAnswer": "John Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
