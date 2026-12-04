@@ -1,11 +1,11 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "127 provisional written questions. Verified additional album credits against track listings, 1997 nominations against UPI, EP details against Rated R&B, and tour announcement against promoter. Internal uniqueness and schema checks passed; full cross-bank and other staging comparisons and broader factual review remain open. Loader unchanged.",
+  "status": "144 provisional questions. Targeted factual review using Official Charts, album liner-note transcriptions and Apple Music. Corrected eight existing questions and expanded remix, sample and production coverage. Full cross-bank validation and remaining factual review pending. Loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
-    "last": "music_21022",
+    "last": "music_21039",
     "status": "Provisional, beyond archive's highest music ID (20705) and master Pack 871's final ID (20895). Other staging files not yet checked."
   },
   "questions": [
@@ -657,15 +657,15 @@
       "id": "music_20924",
       "category": "Music",
       "topic": "112",
-      "question": "The beat of 112's It's Over Now is adapted from which Mobb Deep single?",
+      "question": "Which Grandmaster Flash and Melle Mel recording is credited as containing elements replayed in 112's It's Over Now?",
       "answers": [
-        "Quiet Storm",
-        "Shook Ones Pt. II",
-        "Survival of the Fittest",
-        "Hell on Earth"
+        "White Lines",
+        "The Message",
+        "The Adventures of Grandmaster Flash on the Wheels of Steel",
+        "Beat Street Breakdown"
       ],
-      "correctAnswer": "Quiet Storm",
-      "difficulty": "Medium",
+      "correctAnswer": "White Lines",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
@@ -772,7 +772,7 @@
       "id": "music_20929",
       "category": "Music",
       "topic": "112",
-      "question": "Which rapper featured on the single version of 112's Dance with Me?",
+      "question": "Which rapper is named in the club mix of Dance with Me on the Gold Remix Edition of Part III?",
       "answers": [
         "Ludacris",
         "Beanie Sigel",
@@ -780,13 +780,13 @@
         "Jay-Z"
       ],
       "correctAnswer": "Beanie Sigel",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Collaborations",
+        "Remixes",
         "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
       ],
       "dailyEligible": true
@@ -887,22 +887,22 @@
       "id": "music_20934",
       "category": "Music",
       "topic": "112",
-      "question": "Which Hot & Wet single was released in April 2004?",
+      "question": "Which 112 single from Hot & Wet charted on the US R&B chart in 2004?",
       "answers": [
-        "What If",
-        "U Already Know",
         "Give It to Me",
-        "Your Letter"
+        "Slip Away",
+        "Right Here for U",
+        "Say Yes"
       ],
-      "correctAnswer": "Give It to Me",
-      "difficulty": "Medium",
+      "correctAnswer": "Right Here for U",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
         "Singles",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/112_discography"
       ],
       "dailyEligible": true
     },
@@ -1278,22 +1278,22 @@
       "id": "music_20951",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 song appeared on the I'll Be Missing You single?",
+      "question": "Which producer is credited on the opening intro of 112's debut album?",
       "answers": [
-        "Cupid",
-        "Your Letter",
-        "Love Me",
-        "Cry On"
+        "Mario Winans",
+        "Teddy Riley",
+        "Jermaine Dupri",
+        "Stevie J"
       ],
-      "correctAnswer": "Cry On",
+      "correctAnswer": "Stevie J",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Rarities",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
       ],
       "dailyEligible": true
     },
@@ -1301,22 +1301,22 @@
       "id": "music_20952",
       "category": "Music",
       "topic": "112",
-      "question": "Which veteran R&B group did 112 tour with in 1997?",
+      "question": "Under which pseudonym did Michael Keith release She's My Superstar and Sexy online?",
       "answers": [
-        "The Isley Brothers",
-        "The Temptations",
-        "The O'Jays",
-        "The Whispers"
+        "Dangerus",
+        "Slim",
+        "J-Dub",
+        "Younglord"
       ],
-      "correctAnswer": "The Isley Brothers",
-      "difficulty": "Medium",
+      "correctAnswer": "Dangerus",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Tours",
-        "Source: https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/112"
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/112_(band)"
       ],
       "dailyEligible": true
     },
@@ -1761,22 +1761,22 @@
       "id": "music_20972",
       "category": "Music",
       "topic": "112",
-      "question": "Which earlier 112 album included the song that gave Pleasure & Pain its title?",
+      "question": "Which 112 album contains a track called Pleasure & Pain, predating the 2005 album of that name?",
       "answers": [
+        "112",
         "Room 112",
         "Part III",
-        "112",
         "Hot & Wet"
       ],
       "correctAnswer": "112",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
       ],
       "dailyEligible": true
     },
@@ -2037,11 +2037,11 @@
       "id": "music_20984",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 single reached number one in Belgium in 2002?",
+      "question": "Which 112 single reached number one on the Flemish Ultratop singles chart?",
       "answers": [
+        "Dance with Me",
         "Cupid",
         "Only You",
-        "Dance with Me",
         "Love Me"
       ],
       "correctAnswer": "Dance with Me",
@@ -2052,7 +2052,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/Dance_with_Me_(112_song)"
       ],
       "dailyEligible": true
     },
@@ -2175,22 +2175,22 @@
       "id": "music_20990",
       "category": "Music",
       "topic": "112",
-      "question": "What was the title of Q Parker's 2012 solo album?",
+      "question": "Which label signed Q Parker for his debut solo album, The MANual?",
       "answers": [
-        "The MANual",
-        "Uncensored",
-        "Re-Fueled",
-        "Love's Crazy"
+        "Def Soul",
+        "Bad Boy",
+        "Malaco",
+        "LaFace"
       ],
-      "correctAnswer": "The MANual",
-      "difficulty": "Medium",
+      "correctAnswer": "Malaco",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+        "Source: https://www.allmusic.com/artist/q-parker-mn0000319118"
       ],
       "dailyEligible": true
     },
@@ -2929,6 +2929,397 @@
         "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21023",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which special edition of Part III contained an eight-track bonus remix disc?",
+      "answers": [
+        "The Gold Remix Edition",
+        "The Silver Collection",
+        "The Platinum Sessions",
+        "The Diamond Anniversary Edition"
+      ],
+      "correctAnswer": "The Gold Remix Edition",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21024",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper joined Lil' Zane on the bonus-disc remix of Anywhere?",
+      "answers": [
+        "Nelly",
+        "Shyne",
+        "Ja Rule",
+        "Twista"
+      ],
+      "correctAnswer": "Shyne",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21025",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper joined Lil' Zane on the bonus-disc remix of It's Over Now?",
+      "answers": [
+        "Mr. Cheeks",
+        "Chingy",
+        "G. Dep",
+        "T.I."
+      ],
+      "correctAnswer": "G. Dep",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21026",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Atlanta rapper is named in a bonus-disc remix of Peaches & Cream?",
+      "answers": [
+        "T.I.",
+        "Andre 3000",
+        "Young Jeezy",
+        "Ludacris"
+      ],
+      "correctAnswer": "Ludacris",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21027",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which singer features on For Awhile from Room 112?",
+      "answers": [
+        "Faith Evans",
+        "Monica",
+        "Brandy",
+        "Toni Braxton"
+      ],
+      "correctAnswer": "Faith Evans",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21028",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which producer is credited on the opening intro of Room 112?",
+      "answers": [
+        "Stevie J",
+        "J-Dub",
+        "Mario Winans",
+        "Anthony Dent"
+      ],
+      "correctAnswer": "J-Dub",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21029",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which renowned R&B singer is credited among the writers of Love Me from Room 112?",
+      "answers": [
+        "Lionel Richie",
+        "Barry White",
+        "Luther Vandross",
+        "Smokey Robinson"
+      ],
+      "correctAnswer": "Luther Vandross",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21030",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which production duo produced Say Yes from Hot & Wet?",
+      "answers": [
+        "Tim & Bob",
+        "The Neptunes",
+        "Jimmy Jam & Terry Lewis",
+        "Dre & Vidal"
+      ],
+      "correctAnswer": "Dre & Vidal",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21031",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which son of Bob Marley appears on the reggae remix of Na Na Na Na?",
+      "answers": [
+        "Damian Marley",
+        "Ziggy Marley",
+        "Stephen Marley",
+        "Julian Marley"
+      ],
+      "correctAnswer": "Damian Marley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21032",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which female dancehall performer appears on the reggae remix of Na Na Na Na?",
+      "answers": [
+        "Spice",
+        "Lady Saw",
+        "Patra",
+        "Tanya Stephens"
+      ],
+      "correctAnswer": "Lady Saw",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21033",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Memphis hip-hop group features on Closing the Club from Pleasure & Pain?",
+      "answers": [
+        "M.O.P.",
+        "Bone Thugs-n-Harmony",
+        "Three 6 Mafia",
+        "Outkast"
+      ],
+      "correctAnswer": "Three 6 Mafia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21034",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Phyllis Hyman recording is sampled on 112's U Already Know?",
+      "answers": [
+        "You Know How to Love Me",
+        "Living All Alone",
+        "Old Friend",
+        "Can We Fall in Love Again"
+      ],
+      "correctAnswer": "Can We Fall in Love Again",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Samples",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21035",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Jay-Z song is interpolated on The Way from Pleasure & Pain?",
+      "answers": [
+        "Change the Game",
+        "Hard Knock Life",
+        "Big Pimpin'",
+        "Izzo (H.O.V.A.)"
+      ],
+      "correctAnswer": "Change the Game",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Samples",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21036",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which soul singer's That Sweet Woman of Mine is sampled in That's How Close We Are?",
+      "answers": [
+        "Al Green",
+        "Leon Haywood",
+        "Curtis Mayfield",
+        "Bobby Womack"
+      ],
+      "correctAnswer": "Leon Haywood",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Samples",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21037",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the UK Official Dance Singles Chart peak of Peaches & Cream by 112?",
+      "answers": [
+        "7",
+        "18",
+        "5",
+        "32"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/1650/112/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21038",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the UK Official Hip Hop and R&B Singles Chart peak of Peaches & Cream by 112?",
+      "answers": [
+        "5",
+        "18",
+        "32",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/1650/112/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21039",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which month of 2020 was 112's Forever EP released?",
+      "answers": [
+        "September",
+        "March",
+        "June",
+        "December"
+      ],
+      "correctAnswer": "September",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "EPs",
+        "Source: https://music.apple.com/us/album/forever/1530292822"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
@@ -2953,6 +3344,21 @@
       "internal": "127 unique IDs and normalized stems; all questions have four distinct answer options and valid correct answers.",
       "sourceCorrections": 10,
       "added": 25
+    },
+    {
+      "review": "Official Charts artist history, original album liner-note transcriptions, discography chart tables, Apple Music release date",
+      "replaced": [
+        "music_20924",
+        "music_20929",
+        "music_20934",
+        "music_20951",
+        "music_20952",
+        "music_20972",
+        "music_20984",
+        "music_20990"
+      ],
+      "added": 17,
+      "internal": "Unique IDs and normalised stems; four distinct options and correct answer present."
     }
   ],
   "relatedPacks": [
