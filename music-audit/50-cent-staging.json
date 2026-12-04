@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "151 written questions passed recorded live-bank snapshot checks and new comparisons against 43 other artist staging JSON files. Other audit branches, semantic/factual review and pictures remain outstanding. No loader connection.",
+  "status": "190 written questions staged; 39 additional label, chart, production, release, tour and screen facts checked against cited sources and compared internally. New IDs provisional until cross-bank and staging checks. No picture asset or loader connection.",
   "originalPacks": [
     859
   ],
@@ -28,8 +28,8 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20856",
-    "status": "music_20706–music_20856 clear against recorded live-bank snapshot and 43 other artist staging files."
+    "last": "music_20895",
+    "status": "Earlier 151 have recorded comparisons; newest 39 provisional pending bank and branch validation."
   },
   "questions": [
     {
@@ -3504,6 +3504,864 @@
         "Source: https://www.youtube.com/watch?v=y6LVSfDxrpE"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20857",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper features on Patiently Waiting from 50 Cent's major-label debut?",
+      "answers": [
+        "Eminem",
+        "Jay-Z",
+        "Snoop Dogg",
+        "Nas"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20858",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which G-Unit member appears on 50 Cent's Blood Hound?",
+      "answers": [
+        "Tony Yayo",
+        "Lloyd Banks",
+        "The Game",
+        "Young Buck"
+      ],
+      "correctAnswer": "Young Buck",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20859",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which member of G-Unit guests on Like My Style?",
+      "answers": [
+        "The Game",
+        "Kidd Kidd",
+        "Tony Yayo",
+        "Young Buck"
+      ],
+      "correctAnswer": "Tony Yayo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20860",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which two rappers feature on Don't Push Me from Get Rich or Die Tryin'?",
+      "answers": [
+        "The Game and Dr. Dre",
+        "Lloyd Banks and Eminem",
+        "Tony Yayo and Snoop Dogg",
+        "Young Buck and Nas"
+      ],
+      "correctAnswer": "Lloyd Banks and Eminem",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20861",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Complete the 50 Cent title: Many Men (Wish ___).",
+      "answers": [
+        "Death",
+        "Life",
+        "Love",
+        "Peace"
+      ],
+      "correctAnswer": "Death",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20862",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent album includes In My Hood and Ryder Music?",
+      "answers": [
+        "Curtis",
+        "Animal Ambition",
+        "Before I Self Destruct",
+        "The Massacre"
+      ],
+      "correctAnswer": "The Massacre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20863",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which G-Unit rapper guests on My Toy Soldier?",
+      "answers": [
+        "The Game",
+        "Kidd Kidd",
+        "Tony Yayo",
+        "Young Buck"
+      ],
+      "correctAnswer": "Tony Yayo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20864",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer appears on So Amazing from The Massacre?",
+      "answers": [
+        "Rihanna",
+        "Olivia",
+        "Mary J. Blige",
+        "Beyoncé"
+      ],
+      "correctAnswer": "Olivia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/the-massacre/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20865",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper guests on Peep Show from Curtis?",
+      "answers": [
+        "Eminem",
+        "Jay-Z",
+        "Kanye West",
+        "Nas"
+      ],
+      "correctAnswer": "Eminem",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20866",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which G-Unit member features on Touch the Sky from Curtis?",
+      "answers": [
+        "Young Buck",
+        "Lloyd Banks",
+        "Kidd Kidd",
+        "Tony Yayo"
+      ],
+      "correctAnswer": "Tony Yayo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20867",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent studio album includes Movin' On Up and Fully Loaded Clip?",
+      "answers": [
+        "Animal Ambition",
+        "Before I Self Destruct",
+        "Curtis",
+        "The Massacre"
+      ],
+      "correctAnswer": "Curtis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/curtis/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20868",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer is credited on Do You Think About Me in the Shady Records track listing?",
+      "answers": [
+        "Trey Songz",
+        "Governor",
+        "Joe",
+        "Akon"
+      ],
+      "correctAnswer": "Governor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20869",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced the title track of Animal Ambition?",
+      "answers": [
+        "Swiff D",
+        "Jake One",
+        "Frank Dukes",
+        "Shamtrax"
+      ],
+      "correctAnswer": "Swiff D",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20870",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced Hustler from Animal Ambition?",
+      "answers": [
+        "Frank Dukes",
+        "Ty Fyffe",
+        "Steve Alien",
+        "Jake One"
+      ],
+      "correctAnswer": "Jake One",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20871",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer features on Twisted from Animal Ambition?",
+      "answers": [
+        "Joe",
+        "Ne-Yo",
+        "Mr. Probz",
+        "Akon"
+      ],
+      "correctAnswer": "Mr. Probz",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20872",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which vocalist guests on Winners Circle?",
+      "answers": [
+        "Robin Thicke",
+        "Guordan Banks",
+        "Trey Songz",
+        "Jeremih"
+      ],
+      "correctAnswer": "Guordan Banks",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20873",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which three rappers feature on Chase the Paper?",
+      "answers": [
+        "Prodigy, Kidd Kidd and Styles P",
+        "Lloyd Banks, Tony Yayo and Young Buck",
+        "Eminem, Dr. Dre and Snoop Dogg",
+        "Nas, Jay-Z and Jadakiss"
+      ],
+      "correctAnswer": "Prodigy, Kidd Kidd and Styles P",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20874",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer is credited on Smoke alongside co-producer Dawaun Parker?",
+      "answers": [
+        "Rick Rubin",
+        "Scott Storch",
+        "Timbaland",
+        "Dr. Dre"
+      ],
+      "correctAnswer": "Dr. Dre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20875",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who produced Everytime I Come Around on Animal Ambition?",
+      "answers": [
+        "Swiff D",
+        "Jake One",
+        "Steve Alien",
+        "Ty Fyffe"
+      ],
+      "correctAnswer": "Steve Alien",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20876",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer worked on Pilot, with additional production from S. Dot, Pro and Ky Miller?",
+      "answers": [
+        "Jake One",
+        "Shamtrax",
+        "Frank Dukes",
+        "Swiff D"
+      ],
+      "correctAnswer": "Shamtrax",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20877",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What UK Singles Chart peak did How We Do by The Game and 50 Cent reach in 2005?",
+      "answers": [
+        "5",
+        "2",
+        "9",
+        "14"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20878",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Albums Chart peak of 50 Cent's Curtis?",
+      "answers": [
+        "1",
+        "5",
+        "12",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20879",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Albums Chart peak of Before I Self Destruct?",
+      "answers": [
+        "32",
+        "42",
+        "22",
+        "12"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20880",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent single reached number 24 in the UK in 2009?",
+      "answers": [
+        "Straight to the Bank",
+        "Get Up",
+        "I Get It In",
+        "Baby by Me"
+      ],
+      "correctAnswer": "Get Up",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20881",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Albums Chart peak of Animal Ambition?",
+      "answers": [
+        "21",
+        "11",
+        "31",
+        "41"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20882",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Albums Chart peak of the 2005 Get Rich or Die Tryin' film soundtrack?",
+      "answers": [
+        "8",
+        "28",
+        "38",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20883",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent video game soundtrack reached number 40 on the UK Soundtrack Albums Chart in 2006?",
+      "answers": [
+        "Get Rich or Die Tryin'",
+        "Escape Plan",
+        "Bulletproof",
+        "Blood on the Sand"
+      ],
+      "correctAnswer": "Bulletproof",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20884",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "In which year was the Best of 50 Cent compilation released by Shady, Aftermath and Interscope?",
+      "answers": [
+        "2021",
+        "2017",
+        "2008",
+        "2012"
+      ],
+      "correctAnswer": "2017",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://music.apple.com/us/album/best-of-50-cent/1440879586"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20885",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer features on the original Power theme Big Rich Town?",
+      "answers": [
+        "Joe",
+        "Ne-Yo",
+        "Usher",
+        "Trey Songz"
+      ],
+      "correctAnswer": "Joe",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.starz.com/us/en/series/power/season-1/bonus/power-50-cents-big-rich-town-music-video/21595"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20886",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which distributor was named in 50 Cent's new worldwide agreement in February 2014?",
+      "answers": [
+        "Island",
+        "Def Jam",
+        "Atlantic",
+        "Caroline"
+      ],
+      "correctAnswer": "Caroline",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.prnewswire.com/news-releases/50-cent-and-g-unit-records-sign-exclusive-worldwide-distribution-agreement-246288751.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20887",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Who features on 50 Cent's March 2026 single No One Told Us?",
+      "answers": [
+        "Ne-Yo",
+        "Usher",
+        "Leon Thomas",
+        "Chris Brown"
+      ],
+      "correctAnswer": "Leon Thomas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.qobuz.com/gb-en/album/no-one-told-us-50-cent-feat-leon-thomas/f6g3fo5q9hasq"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20888",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which additional rapper appears on the April 2026 extended version of No One Told Us?",
+      "answers": [
+        "Future",
+        "Fetty Wap",
+        "Lil Wayne",
+        "Kendrick Lamar"
+      ],
+      "correctAnswer": "Fetty Wap",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://music.apple.com/us/album/no-one-told-us-extended-version-feat-leon-thomas-fetty/1893128418"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20889",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Italian rapper released PHANTOM featuring 50 Cent as a single in January 2026?",
+      "answers": [
+        "Geolier",
+        "Sfera Ebbasta",
+        "Fedez",
+        "Fabri Fibra"
+      ],
+      "correctAnswer": "Geolier",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.youtube.com/watch?v=R8HPTytwHtU"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20890",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Snoop Dogg album features 50 Cent and Eminem on Gunz N Smoke?",
+      "answers": [
+        "BODR",
+        "Algorithm",
+        "Neva Left",
+        "Missionary"
+      ],
+      "correctAnswer": "Missionary",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://interscope.com/products/missionary-digital-album"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20891",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the title of 50 Cent's planned Columbia debut album, which was shelved in 2000?",
+      "answers": [
+        "The Massacre",
+        "Street King Immortal",
+        "Power of the Dollar",
+        "Get Rich or Die Tryin'"
+      ],
+      "correctAnswer": "Power of the Dollar",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://discover.ticketmaster.co.uk/feature/get-rich-or-die-tryin-turns-20-59860/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20892",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which producer did 50 Cent meet while recording Power of the Dollar and later work with on mixtapes?",
+      "answers": [
+        "Rick Rubin",
+        "Sha Money XL",
+        "Timbaland",
+        "Scott Storch"
+      ],
+      "correctAnswer": "Sha Money XL",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://discover.ticketmaster.co.uk/feature/get-rich-or-die-tryin-turns-20-59860/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20893",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "At which London venue did 50 Cent play his first headline UK show in September 2003?",
+      "answers": [
+        "Wembley Arena",
+        "Royal Albert Hall",
+        "Brixton Academy",
+        "Hammersmith Apollo"
+      ],
+      "correctAnswer": "Wembley Arena",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.nme.com/news/music/50-cent-170-1383681"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20894",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which overall artist award did 50 Cent receive at the 2005 Billboard Music Awards?",
+      "answers": [
+        "New Artist of the Year",
+        "Producer of the Year",
+        "Songwriter of the Year",
+        "Artist of the Year"
+      ],
+      "correctAnswer": "Artist of the Year",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20895",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which singer replaced Joe on the short-lived remix of Big Rich Town used in the sixth season of Power?",
+      "answers": [
+        "Usher",
+        "Ne-Yo",
+        "Trey Songz",
+        "Chris Brown"
+      ],
+      "correctAnswer": "Trey Songz",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Source: https://www.digitalspy.com/tv/ustv/a28897348/power-theme-song-returning-50-cent/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3736,6 +4594,29 @@
       "method": "Read all 43 other artist staging and verification JSON files from music-audit-index; recursively compared records containing string id and question against all 151 proposed IDs and NFKC lowercase alphanumeric stems.",
       "snapshot": "4ab82c5e855bb040664af00a38aaa1ae86da162b",
       "remaining": "Picture branch and other parallel audit branches, semantic and factual checks beyond exact stems, wider catalogue and licensed pictures."
+    },
+    "dec4CatalogueExpansion": {
+      "added": 39,
+      "sources": [
+        "https://www.shadyrecords.com/album/get-rich-or-die-tryin/",
+        "https://www.shadyrecords.com/album/the-massacre/",
+        "https://www.shadyrecords.com/album/curtis/",
+        "https://www.shadyrecords.com/album/before-i-self-destruct/",
+        "https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003",
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://music.apple.com/us/album/best-of-50-cent/1440879586",
+        "https://www.starz.com/us/en/series/power/season-1/bonus/power-50-cents-big-rich-town-music-video/21595",
+        "https://www.prnewswire.com/news-releases/50-cent-and-g-unit-records-sign-exclusive-worldwide-distribution-agreement-246288751.html",
+        "https://www.qobuz.com/gb-en/album/no-one-told-us-50-cent-feat-leon-thomas/f6g3fo5q9hasq",
+        "https://music.apple.com/us/album/no-one-told-us-extended-version-feat-leon-thomas-fetty/1893128418",
+        "https://www.youtube.com/watch?v=R8HPTytwHtU",
+        "https://interscope.com/products/missionary-digital-album",
+        "https://discover.ticketmaster.co.uk/feature/get-rich-or-die-tryin-turns-20-59860/",
+        "https://www.nme.com/news/music/50-cent-170-1383681",
+        "https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005",
+        "https://www.digitalspy.com/tv/ustv/a28897348/power-theme-song-returning-50-cent/"
+      ],
+      "scope": "Label track listings, guest artists, album recording credits, main UK charts and soundtrack chart, early career, first UK headline show, 2014 distribution deal, 2017 compilation, Power theme and 2024–2026 collaborations. Exact internal stem/ID and answer format checks passed. Full-bank/branch comparisons pending. No 50 Cent-named file in queen-picture-audit comparison; image bytes unavailable. No claim of exhaustive coverage."
     }
   },
   "pictureCandidate": {
