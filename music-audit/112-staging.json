@@ -1,7 +1,7 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "161 written questions retained; archive and newer-master exact-match checks passed; structured artist-staging check passed. Selected additional factual sources checked. Individual unresolved source checks and exhaustive semantic/older staging checks remain; loader unchanged.",
+  "status": "161 written questions retained for audit; 8 flagged for further source checks; 153 provisionally eligible for written pack review after remaining semantic and heterogeneous staging comparisons. Not connected.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
@@ -327,7 +327,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/Cupid_(112_song)"
       ],
       "dailyEligible": true
     },
@@ -557,7 +557,7 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/112"
+        "Source: https://abcnews.com/Entertainment/story?id=106023"
       ],
       "dailyEligible": true
     },
@@ -741,7 +741,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.grammy.com/artists/112/14644/"
+        "Source: https://www.grammy.com/songs/peaches-cream/"
       ],
       "dailyEligible": true
     },
@@ -1132,7 +1132,7 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
+        "Source: https://music.apple.com/us/album/forever/1530292822"
       ],
       "dailyEligible": true
     },
@@ -1224,7 +1224,7 @@
         "Artist: 112",
         "R&B",
         "Soundtracks",
-        "Source: https://en.wikipedia.org/wiki/Hoodlum_(soundtrack)"
+        "Source: https://www.soundtrackinfo.com/OST/hoodlum/"
       ],
       "dailyEligible": true
     },
@@ -1316,7 +1316,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://en.wikipedia.org/wiki/112_(band)"
+        "Source: https://wbssmedia.com/artists/detail/3182"
       ],
       "dailyEligible": true
     },
@@ -1339,7 +1339,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://en.wikipedia.org/wiki/Slim_(singer)"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
       ],
       "dailyEligible": true
     },
@@ -1362,7 +1362,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://en.wikipedia.org/wiki/112_(band)"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
       ],
       "dailyEligible": true
     },
@@ -1730,7 +1730,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/2005_Soul_Train_Music_Awards"
+        "Source: https://completemusicupdate.com/usher-and-ciara-lead-soul-train-awards-nominations/"
       ],
       "dailyEligible": true
     },
@@ -1753,7 +1753,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/2005_Soul_Train_Music_Awards"
+        "Source: https://www.spokesman.com/stories/2005/mar/02/usher-keys-win-at-soul-train/"
       ],
       "dailyEligible": true
     },
@@ -2190,7 +2190,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.allmusic.com/artist/q-parker-mn0000319118"
+        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist"
       ],
       "dailyEligible": true
     },
@@ -2213,7 +2213,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://youknowigotsoul.com/youknowigotsoul-interview-with-daron-jones-from-112"
+        "Source: https://youknowigotsoul.com/interview-daron-jones-of-112-reinvents-90s-sound-with-current-influences-on-new-album"
       ],
       "dailyEligible": true
     },
@@ -2221,7 +2221,7 @@
       "id": "music_20992",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 member released the solo album Re-Fueled?",
+      "question": "Which 112 member released the solo album Refueled?",
       "answers": [
         "Daron Jones",
         "Q Parker",
@@ -2236,7 +2236,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
       ],
       "dailyEligible": true
     },
@@ -2282,7 +2282,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://creativeloafing.com/content-192195-profile---daron-jones"
+        "Source: https://pitchfork.com/reviews/albums/keyshia-cole-the-way-it-is/"
       ],
       "dailyEligible": true
     },
@@ -2305,7 +2305,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theurbandaily.com/1932131/daron-jones-112-reunion-rb-groups-solo-music/"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
       ],
       "dailyEligible": true
     },
@@ -2788,7 +2788,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.upi.com/Archives/1997/01/30/Soul-Train-Award-nominees/5820854600400/"
+        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
       ],
       "dailyEligible": true
     },
@@ -3409,7 +3409,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://ratedrnb.com/2025/11/q-parker-evolution-of-romance-volume-one-interview/"
+        "Source: https://music.apple.com/us/album/evolution-of-romance-volume-one/1849021670"
       ],
       "dailyEligible": true
     },
@@ -3432,7 +3432,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/"
+        "Source: https://music.apple.com/us/album/evolution-of-romance-volume-2-24-7/6827761059"
       ],
       "dailyEligible": true
     },
@@ -3478,7 +3478,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://youknowigotsoul.com/youknowigotsoul-interview-with-daron-jones-from-112"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
       ],
       "dailyEligible": true
     },
@@ -3509,7 +3509,7 @@
       "id": "music_21048",
       "category": "Music",
       "topic": "112",
-      "question": "Which singer is featured on the Wanna Be interlude on 112's 2017 studio album?",
+      "question": "Which singer is named on the seventh track, an interlude, of 112's 2017 studio album?",
       "answers": [
         "Faith Evans",
         "Monica",
@@ -3524,7 +3524,7 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+        "Source: https://shop.mnrk.com/products/q-mike-slim-daron"
       ],
       "dailyEligible": true
     },
@@ -3547,7 +3547,7 @@
         "Artist: 112",
         "R&B",
         "Albums",
-        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+        "Source: https://music.apple.com/us/album/q-mike-slim-daron/1293342573"
       ],
       "dailyEligible": true
     },
@@ -3570,7 +3570,7 @@
         "Artist: 112",
         "R&B",
         "Missing title",
-        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+        "Source: https://tidal.com/magazine/article/112-q-slim-mike-daron-album/1-45701"
       ],
       "dailyEligible": true
     },
@@ -3593,7 +3593,7 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://music.apple.com/us/album/dance-with-me-honeyluv-remix-single/6769958567"
+        "Source: https://djmag.com/news/honeyluv-remixes-112s-rb-classic-dance-me-listen"
       ],
       "dailyEligible": true
     },
@@ -3662,7 +3662,7 @@
         "Artist: 112",
         "R&B",
         "Missing title",
-        "Source: https://thisisrnb.com/2020/09/112-celebrates-one-billion-career-streams/"
+        "Source: https://open.spotify.com/album/2n917UxTt01h0WFw4skif5"
       ],
       "dailyEligible": true
     },
@@ -3714,9 +3714,9 @@
     }
   ],
   "remaining": [
-    "Complete individual fact/source checks, especially 2025/2026 solo releases/remixes, ambiguous solo and soundtrack material",
-    "Check heterogeneous staging files and semantic candidates before approval",
-    "Licensed pictures and album covers (no confirmed reusable image yet)"
+    "Independently corroborate 8 flagged facts before inclusion: music_20903, music_20918, music_20989, music_20993, music_21019, music_21021, music_21042, music_21053",
+    "Repeat wording comparisons for two revised stems; inspect older heterogeneous staging records and semantic duplicates",
+    "Licensed pictures and album covers remain unresolved"
   ],
   "validation": [
     {
@@ -3791,6 +3791,19 @@
       "artistStaging": "44 other staging/verification/handover JSON files on music-audit-index enumerated and fetched; recursive structured question objects checked for IDs and normalized stems; no matches. Older heterogeneous records lacking id/question pairs were not comprehensively compared. Not an exhaustive semantic or all-branch check.",
       "sourceReview": "Confirmed selected debut, Room 112, Part III, Hot & Wet, Pleasure & Pain and 2017 track credits, Grammy awards, 1997 Soul Train nominee, tour endpoints and Daron Jones interview facts. Updated 13 source tags without changing questions.",
       "internal": "161 questions; unchanged stems and IDs."
+    },
+    {
+      "review": "Corroborated 2025/2026 solo album and remix releases, 2017 official label track list, Billboard chart figures, Official Charts chart types, album liner-note tables, 1997/2005 Soul Train nominations, Grammy database, 2020 EP, solo interview details and official tour announcement. Strengthened 43 source tags and clarified two stems. Eight questions specifically flagged for additional independent verification; no claim of exhaustive factual validation.",
+      "holdIds": [
+        "music_20903",
+        "music_20918",
+        "music_20989",
+        "music_20993",
+        "music_21019",
+        "music_21021",
+        "music_21042",
+        "music_21053"
+      ]
     }
   ],
   "relatedPacks": [
@@ -3798,5 +3811,15 @@
   ],
   "pictureCandidate": {
     "status": "No photograph with confirmed reusable licence found in targeted Wikimedia Commons/Flickr searches. Getty image results excluded. Further licensed image research remains open."
-  }
+  },
+  "heldForSourceReview": [
+    "music_20903",
+    "music_20918",
+    "music_20989",
+    "music_20993",
+    "music_21019",
+    "music_21021",
+    "music_21042",
+    "music_21053"
+  ]
 }
