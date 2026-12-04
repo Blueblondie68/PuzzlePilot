@@ -397,5 +397,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1999/3445.htm"
         ]
+    },
+    {
+        "id": "tv_62123",
+        "question": "Who won Most Popular New Male Talent at the 1999 Logies for Neighbours?",
+        "answers": [
+            "Daniel MacPherson",
+            "Jesse Spencer",
+            "Dan Paris",
+            "Ryan Moloney"
+        ],
+        "correctAnswer": "Daniel MacPherson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Awards and production",
+            "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Male_Talent"
+        ]
     }
 ];
