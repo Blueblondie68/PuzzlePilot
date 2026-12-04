@@ -1,0 +1,1113 @@
+{
+  "artist": "The 1975",
+  "proposedPack": 834,
+  "status": "Initial written research batch; provisional IDs; not approved for master or live bank. Full bank/staging duplicate checks and independent coverage review pending.",
+  "originalPacks": [
+    117,
+    126,
+    127,
+    130,
+    148,
+    153
+  ],
+  "originalIndexedCount": 24,
+  "proposedIds": {
+    "first": "music_21195",
+    "last": "music_21241",
+    "status": "provisional"
+  },
+  "questions": [
+    {
+      "id": "music_21195",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which Cheshire town did The 1975 form?",
+      "answers": [
+        "Wilmslow",
+        "Knutsford",
+        "Northwich",
+        "Nantwich"
+      ],
+      "correctAnswer": "Wilmslow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21196",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In what year did the four members of The 1975 first start performing together?",
+      "answers": [
+        "1997",
+        "2007",
+        "2012",
+        "2002"
+      ],
+      "correctAnswer": "2002",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21197",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who is the lead singer of The 1975?",
+      "answers": [
+        "Ross MacDonald",
+        "George Daniel",
+        "Matty Healy",
+        "Adam Hann"
+      ],
+      "correctAnswer": "Matty Healy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21198",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which member of The 1975 plays lead guitar?",
+      "answers": [
+        "Matty Healy",
+        "Adam Hann",
+        "Ross MacDonald",
+        "George Daniel"
+      ],
+      "correctAnswer": "Adam Hann",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21199",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Who plays bass in The 1975?",
+      "answers": [
+        "Ross MacDonald",
+        "Adam Hann",
+        "George Daniel",
+        "Matty Healy"
+      ],
+      "correctAnswer": "Ross MacDonald",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21200",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which Jack Kerouac book inspired the name of The 1975?",
+      "answers": [
+        "The Dharma Bums",
+        "Big Sur",
+        "Desolation Angels",
+        "On the Road"
+      ],
+      "correctAnswer": "On the Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/The_1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21201",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which independent record label released The 1975's first four EPs?",
+      "answers": [
+        "Domino",
+        "XL Recordings",
+        "Dirty Hit",
+        "Rough Trade"
+      ],
+      "correctAnswer": "Dirty Hit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21202",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the title of The 1975's first EP, issued in August 2012?",
+      "answers": [
+        "IV",
+        "Facedown",
+        "Sex",
+        "Music for Cars"
+      ],
+      "correctAnswer": "Facedown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21203",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which EP did The 1975 release in November 2012?",
+      "answers": [
+        "Sex",
+        "Facedown",
+        "Music for Cars",
+        "IV"
+      ],
+      "correctAnswer": "Sex",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21204",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which early EP by The 1975 was released third, in March 2013?",
+      "answers": [
+        "Facedown",
+        "Sex",
+        "IV",
+        "Music for Cars"
+      ],
+      "correctAnswer": "Music for Cars",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21205",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which EP by The 1975 has a Roman numeral as its title?",
+      "answers": [
+        "Sex",
+        "Music for Cars",
+        "IV",
+        "Facedown"
+      ],
+      "correctAnswer": "IV",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21206",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which early song by The 1975 appears on the Facedown EP alongside Woman?",
+      "answers": [
+        "You",
+        "Antichrist",
+        "Milk",
+        "fallingforyou"
+      ],
+      "correctAnswer": "Antichrist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "EPs",
+        "Source: https://musicbrainz.org/release/0fffcdf3-309b-429a-b34b-f0cbcd71b174"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21207",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which BBC Radio 1 DJ played The City during The 1975's early career?",
+      "answers": [
+        "Huw Stephens",
+        "Jo Whiley",
+        "Scott Mills",
+        "Annie Mac"
+      ],
+      "correctAnswer": "Huw Stephens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Radio",
+        "Source: https://www.allmusic.com/artist/the-1975-mn0002986022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21208",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which year did The 1975 release their self-titled debut studio album?",
+      "answers": [
+        "2010",
+        "2015",
+        "2018",
+        "2013"
+      ],
+      "correctAnswer": "2013",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21209",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What position did The 1975's debut album reach on the UK Albums Chart?",
+      "answers": [
+        "5",
+        "10",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21210",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What position did The 1975's debut album reach on the US Billboard 200?",
+      "answers": [
+        "61",
+        "28",
+        "12",
+        "45"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21211",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song by The 1975 reached number 19 in the UK in 2013?",
+      "answers": [
+        "Chocolate",
+        "Somebody Else",
+        "People",
+        "Love It If We Made It"
+      ],
+      "correctAnswer": "Chocolate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21212",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What UK Singles Chart peak did Somebody Else achieve in 2016?",
+      "answers": [
+        "15",
+        "25",
+        "35",
+        "55"
+      ],
+      "correctAnswer": "55",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21213",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which boy band did Matty Healy say The 1975 nearly gave The Sound to?",
+      "answers": [
+        "Union J",
+        "JLS",
+        "One Direction",
+        "The Wanted"
+      ],
+      "correctAnswer": "One Direction",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording",
+        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21214",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Complete the title of The 1975's second album: I Like It When You Sleep, for You Are So Beautiful yet So ___ of It.",
+      "answers": [
+        "Certain",
+        "Unaware",
+        "Afraid",
+        "Tired"
+      ],
+      "correctAnswer": "Unaware",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21215",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which year was I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It released?",
+      "answers": [
+        "2016",
+        "2014",
+        "2018",
+        "2020"
+      ],
+      "correctAnswer": "2016",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21216",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which album gave The 1975 their first US Billboard 200 number one?",
+      "answers": [
+        "The 1975",
+        "A Brief Inquiry into Online Relationships",
+        "Notes on a Conditional Form",
+        "I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It"
+      ],
+      "correctAnswer": "I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21217",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which category did The 1975 win at the 2017 BRIT Awards?",
+      "answers": [
+        "British Single",
+        "British Album of the Year",
+        "British Group",
+        "British Breakthrough Act"
+      ],
+      "correctAnswer": "British Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2016/the-winners-2017/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21218",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song did The 1975 perform at the 2017 BRIT Awards?",
+      "answers": [
+        "Robbers",
+        "The Sound",
+        "Chocolate",
+        "Somebody Else"
+      ],
+      "correctAnswer": "The Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2016/the-winners-2017/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21219",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which album by The 1975 won British Album of the Year at the 2019 BRIT Awards?",
+      "answers": [
+        "A Brief Inquiry into Online Relationships",
+        "The 1975",
+        "Notes on a Conditional Form",
+        "Being Funny in a Foreign Language"
+      ],
+      "correctAnswer": "A Brief Inquiry into Online Relationships",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2019/brits-2019-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21220",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What second BRIT Award did The 1975 win in 2019 besides British Album of the Year?",
+      "answers": [
+        "British Single",
+        "British Breakthrough Act",
+        "British Artist Video of the Year",
+        "British Group"
+      ],
+      "correctAnswer": "British Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2019/brits-2019-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21221",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song won The 1975 the 2019 Ivor Novello Award for Best Contemporary Song?",
+      "answers": [
+        "Sincerity Is Scary",
+        "It's Not Living (If It's Not with You)",
+        "Love It If We Made It",
+        "Give Yourself a Try"
+      ],
+      "correctAnswer": "Love It If We Made It",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://ivorsacademy.com/news/winners-announced-for-the-ivors-2019/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21222",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which category did The 1975 win at the 2023 BRIT Awards?",
+      "answers": [
+        "Hip Hop/Grime/Rap Act",
+        "Alternative/Rock Act",
+        "Pop/R&B Act",
+        "Dance Act"
+      ],
+      "correctAnswer": "Alternative/Rock Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2023/brits-2023-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21223",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which two members of The 1975 are the principal songwriters singled out by the Ivors Academy in its 2023 nomination?",
+      "answers": [
+        "George Daniel and Matty Healy",
+        "Adam Hann and Ross MacDonald",
+        "Ross MacDonald and George Daniel",
+        "Matty Healy and Adam Hann"
+      ],
+      "correctAnswer": "George Daniel and Matty Healy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Songwriting",
+        "Source: https://ivorsacademy.com/nominee/george-daniel-and-matty-healy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21224",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which year saw the release of The 1975's third studio album, A Brief Inquiry into Online Relationships?",
+      "answers": [
+        "2015",
+        "2017",
+        "2021",
+        "2018"
+      ],
+      "correctAnswer": "2018",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21225",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What is the closing track on A Brief Inquiry into Online Relationships by The 1975?",
+      "answers": [
+        "Surrounded by Heads and Bodies",
+        "Give Yourself a Try",
+        "I Always Wanna Die (Sometimes)",
+        "Be My Mistake"
+      ],
+      "correctAnswer": "I Always Wanna Die (Sometimes)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/A_Brief_Inquiry_into_Online_Relationships"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21226",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which 2018 album by The 1975 contains the track The Man Who Married a Robot / Love Theme?",
+      "answers": [
+        "Being Funny in a Foreign Language",
+        "A Brief Inquiry into Online Relationships",
+        "The 1975",
+        "Notes on a Conditional Form"
+      ],
+      "correctAnswer": "A Brief Inquiry into Online Relationships",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/A_Brief_Inquiry_into_Online_Relationships"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21227",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which year saw the release of The 1975's fourth studio album, Notes on a Conditional Form?",
+      "answers": [
+        "2020",
+        "2017",
+        "2019",
+        "2022"
+      ],
+      "correctAnswer": "2020",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21228",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which album by The 1975 contains The Birthday Party?",
+      "answers": [
+        "A Brief Inquiry into Online Relationships",
+        "Being Funny in a Foreign Language",
+        "The 1975",
+        "Notes on a Conditional Form"
+      ],
+      "correctAnswer": "Notes on a Conditional Form",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://music.apple.com/us/album/notes-on-a-conditional-form/1513201189"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21229",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song closes The 1975's Notes on a Conditional Form?",
+      "answers": [
+        "Frail State of Mind",
+        "Me & You Together Song",
+        "Guys",
+        "People"
+      ],
+      "correctAnswer": "Guys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Album tracks",
+        "Source: https://music.apple.com/us/album/notes-on-a-conditional-form/1513201189"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21230",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which artist featured The 1975 alongside Big Sean on Don't Play?",
+      "answers": [
+        "Post Malone",
+        "Travis Scott",
+        "Drake",
+        "Kendrick Lamar"
+      ],
+      "correctAnswer": "Travis Scott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21231",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which artist released Narcissist featuring The 1975 in 2018?",
+      "answers": [
+        "No Rome",
+        "Mura Masa",
+        "Sam Fender",
+        "James Blake"
+      ],
+      "correctAnswer": "No Rome",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21232",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which year saw the release of The 1975's fifth studio album, Being Funny in a Foreign Language?",
+      "answers": [
+        "2018",
+        "2020",
+        "2024",
+        "2022"
+      ],
+      "correctAnswer": "2022",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21233",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which month was Being Funny in a Foreign Language released in 2022?",
+      "answers": [
+        "June",
+        "December",
+        "October",
+        "February"
+      ],
+      "correctAnswer": "October",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Albums",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21234",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which Wiltshire recording studio was used for The 1975's Being Funny in a Foreign Language?",
+      "answers": [
+        "AIR Studios",
+        "Real World Studios",
+        "Abbey Road Studios",
+        "Rockfield Studios"
+      ],
+      "correctAnswer": "Real World Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21235",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which New York studio was used for The 1975's Being Funny in a Foreign Language?",
+      "answers": [
+        "Electric Lady Studios",
+        "Power Station",
+        "The Hit Factory",
+        "Sunset Sound"
+      ],
+      "correctAnswer": "Electric Lady Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Recording",
+        "Source: https://the1975.bandcamp.com/album/being-funny-in-a-foreign-language"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21236",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "How many of The 1975's first five studio albums reached number one in the UK?",
+      "answers": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://ivorsacademy.com/nominee/george-daniel-and-matty-healy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21237",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which live venue was named in The 1975's album issued on vinyl for Record Store Day 2024?",
+      "answers": [
+        "Roundhouse",
+        "Alexandra Palace",
+        "Gorilla",
+        "Brixton Academy"
+      ],
+      "correctAnswer": "Gorilla",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://www.recordstoreday.co.uk/release/1975-the-1975-live-at-gorilla"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21238",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which album did The 1975 perform in full at Gorilla on 1 February 2023?",
+      "answers": [
+        "Being Funny in a Foreign Language",
+        "The 1975",
+        "A Brief Inquiry into Online Relationships",
+        "Notes on a Conditional Form"
+      ],
+      "correctAnswer": "The 1975",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live releases",
+        "Source: https://www.recordstoreday.co.uk/release/1975-the-1975-live-at-gorilla"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21239",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "In which year did The 1975 first headline Glastonbury?",
+      "answers": [
+        "2025",
+        "2016",
+        "2019",
+        "2023"
+      ],
+      "correctAnswer": "2025",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live",
+        "Source: https://www.nme.com/news/music/glastonbury-2025-heres-everything-the-1975-played-at-their-headlining-pyramid-stage-set-3873277"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21240",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which stage did The 1975 headline at Glastonbury on 27 June 2025?",
+      "answers": [
+        "Other Stage",
+        "West Holts Stage",
+        "Park Stage",
+        "Pyramid Stage"
+      ],
+      "correctAnswer": "Pyramid Stage",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live",
+        "Source: https://www.nme.com/news/music/glastonbury-2025-heres-everything-the-1975-played-at-their-headlining-pyramid-stage-set-3873277"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21241",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which day of the week did The 1975 headline Glastonbury in June 2025?",
+      "answers": [
+        "Sunday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "correctAnswer": "Friday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Live",
+        "Source: https://www.nme.com/news/music/glastonbury-2025-heres-everything-the-1975-played-at-their-headlining-pyramid-stage-set-3873277"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "remaining": [
+    "Complete all album track listings, singles, chart peaks, collaborations, credits, music videos, tours, awards, later releases and missing titles; source review and semantic duplicates; licensed pictures; verify IDs across branches."
+  ],
+  "validation": {
+    "internalUniqueIds": true,
+    "internalUniqueStems": true,
+    "fourDistinctAnswers": true,
+    "archiveOriginalArtistQuestionsReviewed": 24,
+    "archiveBankLoaded": 94498,
+    "fullCrossBankComparison": false
+  }
+}
