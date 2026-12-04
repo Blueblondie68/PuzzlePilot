@@ -232,6 +232,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | 2019 | 1040 | 29 | Ross aftermath, the Astonis, Raffy, Bella and Irene, Robbo and Jasmine, Grace, Leah, the hospital siege, cast and awards | Committed |
 | 2020 | 1042 | 24 | Siege aftermath, the Paratas, the Astonis, Evan and Owen, Colby’s trial, the finale and production shutdown | Committed |
 | 2021 | 1044 | 26 | Colby and Kieran, the Paratas, Susie, Justin and Leah, Tori’s wedding, Cash, the challenges and the finale | Committed |
+| 2022 | 1046 | 26 | Ryder and Theo, the Paratas, Salt, Tex, Lyrik, Ziggy, Marilyn and Heather, Bree, the finale and Logies | Committed |
 
 
 ### 2018
@@ -258,4 +259,10 @@ Australian episodes 7476–7715 span 1 February to 25 November. The monthly disp
 
 Pack 1044 uses IDs tv_61477–tv_61502. Four distinct options per question, IDs and normalised wording were checked against 1,032 available pack-file versions.
 
-Next year is 2022, candidate Pack 1046. The next candidate ID is tv_61503.
+### 2022
+
+Australian episodes 7716–7945 span 31 January to 28 November. The individual finale block records supplement the monthly listings, and contemporary features verify cast and the Death Adders storyline. Some secondary arcs lack extended scene coverage in this pass.
+
+Pack 1046 uses IDs tv_61503–tv_61528. Four distinct options per question, IDs and normalised wording were checked against 1,033 available pack-file versions.
+
+Next year is 2023, candidate Pack 1048. The next candidate ID is tv_61529.
