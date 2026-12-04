@@ -727,5 +727,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/granger-mark.htm"
         ]
+    },
+    {
+        "id": "tv_62734",
+        "question": "Who walks into the police station and clears Nick of involvement in the robbery in episode 854?",
+        "answers": [
+            "Todd Landers",
+            "Henry Ramsay",
+            "Mike Young",
+            "Joe Mangel"
+        ],
+        "correctAnswer": "Todd Landers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1988/0854.htm"
+        ]
+    },
+    {
+        "id": "tv_62735",
+        "question": "Who is Noelene planning to marry when she asks Joe to look after Toby in episode 854?",
+        "answers": [
+            "Ray",
+            "Ted",
+            "Gordon",
+            "Nick"
+        ],
+        "correctAnswer": "Ted",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1988",
+            "Neighbours (1988)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1988/0854.htm"
+        ]
     }
 ];
