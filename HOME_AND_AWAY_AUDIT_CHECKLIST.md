@@ -81,6 +81,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | --- | --- | ---: | --- | --- |
 | 1998 | 998 | 69 | Pippa’s departure and foster handover, the Nash and Smith arrivals, Kylie’s trial, Chloe and Lachlan, the diner and Bonza Burgers, the school band and play, Duncan, Daria, the hold-up, Robert, cast, opening titles and awards | Committed |
 | 1999 | 1000 | 65 | Nash house fire, Joey’s illness and exit, Chloe and James, Ken and the Smiths, Peta, Justine’s case, Byron, the film adaptation, Jesse, cast, production and Logies | Committed |
+| 2000 | 1002 | 57 | The Smiths and Ken’s death, Leah, the Nashes, Sally’s wedding, the Sutherlands, drop-in centre, Shauna’s parentage, the mudslide, Ailsa, cast, credits and Logies | Committed |
 
 ### 1998
 
@@ -94,4 +95,10 @@ Australian episodes 2526–2755 ran from 11 January to 26 November. The monthly 
 
 Pack 1000 uses IDs tv_60522–tv_60586. New IDs and normalised wording were checked against 1,010 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2000, candidate Pack 1002. The next candidate ID is tv_60587.
+### 2000
+
+Australian episodes 2756–2960 ran from 31 January to 24 November. The monthly Australian date listings anchor the season, and individual wedding, parentage, mudslide and finale entries provide extended recaps and credits. The wedding guests, Stewart and Smith deaths and cast changes were corroborated with reference and opening-title records. The episode guide lists 2918 and 2919 on the same day and displays them out of numerical order. No question depends on their order. Some shorter entries give only a synopsis and credits.
+
+Pack 1002 uses IDs tv_60587–tv_60643. New IDs and normalised wording were checked against 1,011 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2001, candidate Pack 1004. The next candidate ID is tv_60644.
