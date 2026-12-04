@@ -86,6 +86,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2002 | 1006 | 49 | Vinnie and Will’s departures, the school bus rescue and closure campaign, the Mirigini, Kirsty and Kane, Charlotte, the Russells, Jesse and Grigg, surrogacy, cast, production and Logies | Committed |
 | 2003 | 1008 | 47 | Alf’s diagnosis, Angie and Dylan, the nursing home, Flynn and Sally’s wedding, the Hunters, Dani and Kane, Tasha, surrogacy, mineshaft, cast, production and awards | Committed |
 | 2004 | 1010 | 48 | The two weddings, the twins and kidney donor, baby Pippa, Felix and Sarah, Noah’s death, the Hunters, Kane, Josie, finale, guest cast, production and Logies | Committed |
+| 2005 | 1012 | 46 | Robbie, the Palace fire, the Stalker, Leah and Dan, Alf’s birthday and Chloe’s death, the Holdens, Flynn, Hayley’s baby, the Believers, the storm, cast and awards | Committed |
 
 ### 1998
 
@@ -129,4 +130,10 @@ Australian episodes 3651–3870 ran from 12 January to 26 November. Monthly list
 
 Pack 1010 uses IDs tv_60792–tv_60839. New IDs and normalised wording were checked against 1,015 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2005, candidate Pack 1012. The next candidate ID is tv_60840.
+### 2005
+
+Australian episodes 3871–4100 ran from 10 January to 25 November. The monthly guide supplies chronology beyond the early episodes covered by the year retrospective. Individual entries supply the Stalker reveal, 4,000th broadcast, paternity and finale details and credits. Public synopses vary in length and do not establish every scene. The storm begins in the 2005 finale, with the cyclone aftermath assigned to 2006.
+
+Pack 1012 uses IDs tv_60840–tv_60885. New IDs and normalised wording were checked against 1,016 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2006, candidate Pack 1014. The next candidate ID is tv_60886.
