@@ -309,5 +309,93 @@ module.exports = [
             "Storyline",
             "Source: https://www.neighboursepisodes.com/index.php?special=highlights"
         ]
+    },
+    {
+        "id": "tv_62712",
+        "question": "Who plays hospital nurse Aidan Foster in the episode featuring the show’s first kiss between men?",
+        "answers": [
+            "Bob Morley",
+            "Sachin Joab",
+            "James Mason",
+            "Lliam Amor"
+        ],
+        "correctAnswer": "Bob Morley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6376&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62713",
+        "question": "Who plays Ajay Kapoor in 2012?",
+        "answers": [
+            "Gabriel Partington",
+            "Sachin Joab",
+            "Bob Morley",
+            "James Mason"
+        ],
+        "correctAnswer": "Sachin Joab",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6376&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62714",
+        "question": "Who plays Rani Kapoor in 2012?",
+        "answers": [
+            "Rachel Jessica Tan",
+            "Alin Sumarwata",
+            "Coco-Jacinta Cherian",
+            "Kate Kendall"
+        ],
+        "correctAnswer": "Coco-Jacinta Cherian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6376&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62715",
+        "question": "Whom does Summer catch Andrew kissing at Natasha’s party?",
+        "answers": [
+            "Rani",
+            "Sophie",
+            "Vanessa",
+            "Belinda"
+        ],
+        "correctAnswer": "Belinda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Relationship",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6376&year=2012"
+        ]
     }
 ];
