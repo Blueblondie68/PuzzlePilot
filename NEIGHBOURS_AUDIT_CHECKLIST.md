@@ -24,12 +24,12 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 2000 | 1086 | 25 | tv_62019–tv_62037; tv_62124, tv_62241–tv_62245 | Episodes 3446–3680, Tess, the teen departures, Grease Monkeys, Libby and Drew, the Scullys, Tad’s family, guests and music credits Added Brendan’s death episode, the debutante ball, Human Nature and the disputed exhibition from the last broadcast. | The nominal finale and the final Australian broadcast have separate recaps. Further guest arcs and production records remain research work. |
 | 2001 | 1088 | 24 | tv_62038–tv_62053; tv_62125–tv_62126, tv_62246–tv_62251 | Episodes 3681–3920, Madge, the Hancocks, Libby and Drew, Steph and Woody, school and guest arcs, the title revision and finale Added Drew and Libby’s wedding, Woody’s warning, Madge’s final episode, Lou’s pub and Ben’s birth episode. | Additional guest biographies, birth-record context and supporting plots remain open for review. |
 | 2002 | 1090 | 24 | tv_62054–tv_62070; tv_62127, tv_62252–tv_62257 | Episodes 3921–4155, Ben, the Hoylands, the Scullys, Karl and Susan, guest arcs, the theme change and wedding finale The 4,000th episode is now covered from its own recap. Added Marc and Steph’s wedding, Drew’s death and the Ruby subplot. | Further guest and workplace story research remains open. |
-| 2003 | 1092 | 22 | tv_62071–tv_62091; tv_62128 | Episodes 4156–4395, the Scullys and Hoylands, Darcy, Dee and Toadie, the Bishops, guest arcs, the titles and Logie wins and nominations | The finale credit is individually sourced. Supporting cast and scene coverage remain selective. |
+| 2003 | 1092 | 28 | tv_62071–tv_62091; tv_62128, tv_62258–tv_62263 | Episodes 4156–4395, the Scullys and Hoylands, Darcy, Dee and Toadie, the Bishops, guest arcs, the titles and Logie wins and nominations Added the buck’s night, crash rescue, Oscar’s birth episode and Sky and Boyd’s Christmas scene. | The original 2003 episodes present Dee as missing after the crash. The later confirmation of her fate belongs in the revival of that plot. Further recurring cast and episode research remains open. |
 | 2004 | 1094 | 23 | tv_62092–tv_62112; tv_62129–tv_62130 | Episodes 4396–4630, Connor and Carmella, the Kennedys, the Bishops, Stingray, the weddings, work and school arcs, the fire, Paul and Logies | The primary structure is complete through the 10 December finale. Minor scenes, full supporting credits and ceremony backfill remain open. |
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **571 questions** and use the contiguous ID range **tv_61687–tv_62257**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **577 questions** and use the contiguous ID range **tv_61687–tv_62263**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -78,3 +78,4 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 2000 | 5 | tv_62241–tv_62245 |
 | 2001 | 6 | tv_62246–tv_62251 |
 | 2002 | 6 | tv_62252–tv_62257 |
+| 2003 | 6 | tv_62258–tv_62263 |

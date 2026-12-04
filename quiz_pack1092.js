@@ -485,5 +485,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62258",
+        "question": "Which nightclub does Stuart have passes for on Toadie’s buck’s night?",
+        "answers": [
+            "Radiation",
+            "The Waterhole",
+            "Grease Monkeys",
+            "The Coffee Shop"
+        ],
+        "correctAnswer": "Radiation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/2003/4292.htm"
+        ]
+    },
+    {
+        "id": "tv_62259",
+        "question": "Who spot the damaged roadside railing while catching up with Toadie and Dee after the wedding?",
+        "answers": [
+            "Karl and Joe",
+            "Stuart and Stonie",
+            "Connor and Lou",
+            "Harold and Big Kev"
+        ],
+        "correctAnswer": "Stuart and Stonie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/2003/4293.htm"
+        ]
+    },
+    {
+        "id": "tv_62260",
+        "question": "Who wrote the wedding-crash episode that earned a 2004 AWGIE Award?",
+        "answers": [
+            "Martin McKenna",
+            "Katrina Foster",
+            "John Hanlon",
+            "Helen MacWhirter"
+        ],
+        "correctAnswer": "John Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2003/4293.htm"
+        ]
+    },
+    {
+        "id": "tv_62261",
+        "question": "Which doctor does Joe call after Lyn starts struggling for breath before Oscar’s birth?",
+        "answers": [
+            "Darcy",
+            "Beverly",
+            "Peter",
+            "Karl"
+        ],
+        "correctAnswer": "Karl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Birth",
+            "Source: https://perfectblend.net/magic/2003/4308.htm"
+        ]
+    },
+    {
+        "id": "tv_62262",
+        "question": "Who wrote Oscar Scully’s birth episode?",
+        "answers": [
+            "John Hanlon",
+            "Helen MacWhirter",
+            "Martin McKenna",
+            "Katrina Foster"
+        ],
+        "correctAnswer": "Helen MacWhirter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2003/4308.htm"
+        ]
+    },
+    {
+        "id": "tv_62263",
+        "question": "What identical Christmas presents do Sky and Boyd give each other in the 2003 finale?",
+        "answers": [
+            "Matching watches",
+            "Silver lockets",
+            "Engraved dog tags",
+            "Concert tickets"
+        ],
+        "correctAnswer": "Engraved dog tags",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/2003/4395.htm"
+        ]
     }
 ];
