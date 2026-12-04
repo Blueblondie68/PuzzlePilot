@@ -1,0 +1,9 @@
+# Neighbours audit checklist
+
+Scope is the Australian original broadcasts from 1985–2004. Awards are assigned to their Australian ceremony year. The episode-year boundary follows [The Perfect Blend Australian transmission index](https://perfectblend.net/review/episodes/all.htm). The dedicated branch was created from master. The twenty proposed even pack numbers 1056–1094 were checked against the available branch file trees and pack records. Existing question files are retained.
+
+Questions use UK English, four distinct options and a source tag. ID and normalised wording checks load available pack versions across local and remote branches, including the separate Home and Away audit. Related storyline and cast facts are reviewed for repetition.
+
+| Australian year | Pack | Questions | IDs | Coverage | Outstanding coverage |
+| --- | --- | ---: | --- | --- | --- |
+| 1985 | 1056 | 40 | tv_61687–tv_61726 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production | Coverage uses selected individual episode scenes and the annual summary. Full guest and crew billings remain open. The first identified programme Logies were in the 1986 ceremony. |
