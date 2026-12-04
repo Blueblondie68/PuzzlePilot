@@ -661,5 +661,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/cousens-chris.htm"
         ]
+    },
+    {
+        "id": "tv_62752",
+        "question": "What does Harold give Ruby a thousand dollars in cash to buy in episode 4175?",
+        "answers": [
+            "A stereo",
+            "A television",
+            "A washing machine",
+            "A video recorder"
+        ],
+        "correctAnswer": "A stereo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2003/4175.htm"
+        ]
+    },
+    {
+        "id": "tv_62753",
+        "question": "What hobby do Boyd and Daniel pretend to have when Harold catches them at the fence in episode 4175?",
+        "answers": [
+            "Stamp collecting",
+            "Birdwatching",
+            "Fishing",
+            "Gardening"
+        ],
+        "correctAnswer": "Birdwatching",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2003",
+            "Neighbours (2003)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2003/4175.htm"
+        ]
     }
 ];
