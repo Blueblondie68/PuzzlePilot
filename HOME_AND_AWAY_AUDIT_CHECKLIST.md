@@ -87,6 +87,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2003 | 1008 | 47 | Alf’s diagnosis, Angie and Dylan, the nursing home, Flynn and Sally’s wedding, the Hunters, Dani and Kane, Tasha, surrogacy, mineshaft, cast, production and awards | Committed |
 | 2004 | 1010 | 48 | The two weddings, the twins and kidney donor, baby Pippa, Felix and Sarah, Noah’s death, the Hunters, Kane, Josie, finale, guest cast, production and Logies | Committed |
 | 2005 | 1012 | 46 | Robbie, the Palace fire, the Stalker, Leah and Dan, Alf’s birthday and Chloe’s death, the Holdens, Flynn, Hayley’s baby, the Believers, the storm, cast and awards | Committed |
+| 2006 | 1014 | 46 | Cyclone, Flynn’s farewell, the Believers, Project 56, Josh and Barry, the Stalker and wedding explosion, the helicopter crash, Belle and Drew, Rocco, cast, credits and awards | Committed |
 
 ### 1998
 
@@ -136,4 +137,10 @@ Australian episodes 3871–4100 ran from 10 January to 25 November. The monthly 
 
 Pack 1012 uses IDs tv_60840–tv_60885. New IDs and normalised wording were checked against 1,016 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2006, candidate Pack 1014. The next candidate ID is tv_60886.
+### 2006
+
+Australian episodes 4101–4330 ran from 16 January to 1 December. The monthly guides, season review and individual farewell, wedding and finale recaps support chronology and production details. The series first presents Peter as having died, then reveals witness protection. Both events are assigned to this season, with questions using the later explanation. Public records vary in scene detail.
+
+Pack 1014 uses IDs tv_60886–tv_60931. New IDs and normalised wording were checked against 1,017 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2007, candidate Pack 1016. The next candidate ID is tv_60932.
