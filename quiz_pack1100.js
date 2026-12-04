@@ -375,5 +375,93 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2007/5365.htm"
         ]
+    },
+    {
+        "id": "tv_62699",
+        "question": "At whose surprise birthday party does Stingray die?",
+        "answers": [
+            "Janelle’s",
+            "Sky’s",
+            "Bree’s",
+            "Janae’s"
+        ],
+        "correctAnswer": "Janelle’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2007",
+            "Neighbours (2007)",
+            "Death storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5175&year=2007"
+        ]
+    },
+    {
+        "id": "tv_62700",
+        "question": "For whom does Stingray record a video diary about the successful transplant?",
+        "answers": [
+            "Janelle",
+            "Kerry",
+            "Bree",
+            "Dylan"
+        ],
+        "correctAnswer": "Kerry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2007",
+            "Neighbours (2007)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5175&year=2007"
+        ]
+    },
+    {
+        "id": "tv_62701",
+        "question": "Who plays Louise ‘Lolly’ Allen in the 2007 episodes?",
+        "answers": [
+            "Cleopatra Coleman",
+            "Eliza Taylor-Cotter",
+            "Adelaide Kane",
+            "Pippa Black"
+        ],
+        "correctAnswer": "Adelaide Kane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2007",
+            "Neighbours (2007)",
+            "Cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5175&year=2007"
+        ]
+    },
+    {
+        "id": "tv_62702",
+        "question": "Who plays Glenn Forrest during the storyline involving Boyd and Janae?",
+        "answers": [
+            "Adelaide Kane",
+            "Natalie Blair",
+            "Nicky Whelan",
+            "Cleopatra Coleman"
+        ],
+        "correctAnswer": "Cleopatra Coleman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2007",
+            "Neighbours (2007)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5175&year=2007"
+        ]
     }
 ];
