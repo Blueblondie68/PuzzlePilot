@@ -199,5 +199,159 @@ module.exports = [
             "Guest cast",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8006&year=2018"
         ]
+    },
+    {
+        "id": "tv_62655",
+        "question": "Who is revealed in a 2018 flashback to have killed Hamish Roche?",
+        "answers": [
+            "Cassius Grady",
+            "Tyler Brennan",
+            "Rory Zemiro",
+            "Finn Kelly"
+        ],
+        "correctAnswer": "Cassius Grady",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Storyline",
+            "Source: https://www.digitalspy.com/soaps/neighbours/a864550/neighbours-spoilers-joe-davidson-cassius-grady/"
+        ]
+    },
+    {
+        "id": "tv_62656",
+        "question": "What does Cassius return to Erinsborough to recover after dropping it on the night Hamish died?",
+        "answers": [
+            "A key",
+            "A medallion",
+            "A watch",
+            "A cufflink"
+        ],
+        "correctAnswer": "A medallion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Episode event",
+            "Source: https://www.digitalspy.com/soaps/neighbours/a864550/neighbours-spoilers-joe-davidson-cassius-grady/"
+        ]
+    },
+    {
+        "id": "tv_62657",
+        "question": "What job does Cassius advertise on leaflets round Ramsay Street?",
+        "answers": [
+            "Plumbing",
+            "Window cleaning",
+            "Gardening",
+            "Car washing"
+        ],
+        "correctAnswer": "Gardening",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Occupation",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62658",
+        "question": "Who arranges an exclusive contract with Cassius when Dipi tries to hire him?",
+        "answers": [
+            "Susan Kennedy",
+            "Terese Willis",
+            "Sonya Rebecchi",
+            "Sheila Canning"
+        ],
+        "correctAnswer": "Sheila Canning",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Business",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62659",
+        "question": "Who played Alice Wells, the Rebecchis’ live-in nanny?",
+        "answers": [
+            "Debra Lawrance",
+            "Kerry Armstrong",
+            "Maria Theodorakis",
+            "Zoe Bertram"
+        ],
+        "correctAnswer": "Kerry Armstrong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7961&year=2018"
+        ]
+    },
+    {
+        "id": "tv_62660",
+        "question": "Whose photograph with Alice is shown in the nanny’s purse?",
+        "answers": [
+            "Dee’s",
+            "Sonya’s",
+            "Andrea’s",
+            "Willow’s"
+        ],
+        "correctAnswer": "Andrea’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Episode event",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7961&year=2018"
+        ]
+    },
+    {
+        "id": "tv_62661",
+        "question": "Who directed episode 7961, in which Alice moves into number 30?",
+        "answers": [
+            "Tony Osicka",
+            "Chris Langman",
+            "Scott Major",
+            "Chris Adshead"
+        ],
+        "correctAnswer": "Chris Adshead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2018",
+            "Neighbours (2018)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7961&year=2018"
+        ]
     }
 ];
