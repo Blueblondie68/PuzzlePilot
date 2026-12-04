@@ -419,5 +419,137 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/review/1992.htm"
         ]
+    },
+    {
+        "id": "tv_62195",
+        "question": "Who waits at the clinic while Phoebe considers whether to go ahead with the abortion?",
+        "answers": [
+            "Dorothy",
+            "Helen",
+            "Madge",
+            "Gaby"
+        ],
+        "correctAnswer": "Dorothy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/1992/1721.htm"
+        ]
+    },
+    {
+        "id": "tv_62196",
+        "question": "Who wrote episode 1721, the first part of Todd Landers’s death storyline?",
+        "answers": [
+            "Ray Kolle",
+            "Margot Knight",
+            "Wayne Doyle",
+            "Lois Booton"
+        ],
+        "correctAnswer": "Margot Knight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1992/1721.htm"
+        ]
+    },
+    {
+        "id": "tv_62197",
+        "question": "Which couple use the weekend break that Madge had planned with Lou?",
+        "answers": [
+            "Beth and Brad",
+            "Phoebe and Stephen",
+            "Gaby and Simon",
+            "Paul and Christina"
+        ],
+        "correctAnswer": "Gaby and Simon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1992/1722.htm"
+        ]
+    },
+    {
+        "id": "tv_62198",
+        "question": "Who tells Gaby he got the bar manager’s job over her in the 1992 finale?",
+        "answers": [
+            "Lou",
+            "Cameron",
+            "Benito",
+            "Brad"
+        ],
+        "correctAnswer": "Brad",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Business",
+            "Source: https://perfectblend.net/magic/1992/1825.htm"
+        ]
+    },
+    {
+        "id": "tv_62199",
+        "question": "What is the name of Hannah’s favourite toy that she refuses to give to the orphanage?",
+        "answers": [
+            "Bouncer",
+            "Muffy",
+            "Squawker",
+            "Basil"
+        ],
+        "correctAnswer": "Muffy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1992/1825.htm"
+        ]
+    },
+    {
+        "id": "tv_62200",
+        "question": "Who wrote the Australian 1992 finale in which Beth and Hannah are trapped by fire?",
+        "answers": [
+            "Margot Knight",
+            "Ray Kolle",
+            "Wayne Doyle",
+            "Ian Watson"
+        ],
+        "correctAnswer": "Wayne Doyle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1992",
+            "Neighbours (1992)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1992/1825.htm"
+        ]
     }
 ];
