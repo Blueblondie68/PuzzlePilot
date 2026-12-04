@@ -111,3 +111,4 @@ Australian original transmission dates determine pack placement. Awards use cere
 | Australian year | Pack | Questions | IDs | Coverage | Outstanding research |
 | --- | --- | ---: | --- | --- | --- |
 | 2005 | 1096 | 30 | tv_62291–tv_62320 | Episodes 4631–4875. Lassiter’s rebuild and anniversary, the Timminses, Sindi, Susan and Alex, the Kinskis, the plane crash, hospital and supporting stories, the finale and Logies. | Additional individual recaps and character arcs remain open, especially the anniversary episodes after 4771 and the prison storyline. |
+| 2006 | 1098 | 21 | tv_62321–tv_62341 | Episodes 4876–5120. The Robinson twins, the Kinskis, Steph and Charlie, the Timmins family, the cafés, the arrivals at number 30, minor characters and the 5,000th episode. | Additional recaps and guest credits remain open, particularly Sky’s pregnancy and baby-switch storyline and the final month of the season. |
