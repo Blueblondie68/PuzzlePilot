@@ -221,5 +221,71 @@ module.exports = [
             "Business",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8266&year=2019"
         ]
+    },
+    {
+        "id": "tv_62582",
+        "question": "Which actress returns as one of Paul’s former wives, Gail, for his wedding to Terese?",
+        "answers": [
+            "Fiona Corke",
+            "Jane Hall",
+            "Pippa Black",
+            "Gillian Blakeney"
+        ],
+        "correctAnswer": "Fiona Corke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8187&year=2019"
+        ]
+    },
+    {
+        "id": "tv_62583",
+        "question": "Which Alessi twins return for Paul and Terese’s wedding?",
+        "answers": [
+            "Cathy and Christina",
+            "Christina and Caroline",
+            "Caroline and Cathy",
+            "Christina and Isabella"
+        ],
+        "correctAnswer": "Christina and Caroline",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Guest return",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8187&year=2019"
+        ]
+    },
+    {
+        "id": "tv_62584",
+        "question": "What bar does Leo close shortly before Paul and Terese’s wedding?",
+        "answers": [
+            "The Scarlet Bar",
+            "The Waterhole",
+            "The Back Lane Bar",
+            "Chez Chez"
+        ],
+        "correctAnswer": "The Back Lane Bar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2019",
+            "Neighbours (2019)",
+            "Business",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8186&year=2019"
+        ]
     }
 ];
