@@ -96,6 +96,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2012 | 1026 | 40 | Charlie’s funeral, the Walkers, Irene’s singing, Danny and Casey, Dexter’s crash, Rocco, Roo and Harvey, Jamie and Adam, cast, titles and Logies | Committed |
 | 2013 | 1028 | 39 | Heath’s rescue aftermath, Casey and Zac, Gina and Jett, Romeo, April and Dexter, Sally and Pippa, the Sanctuary Lodge, school merger, finale, credits and awards | Committed |
 | 2014 | 1030 | 43 | Bomb aftermath, the Braxtons and London, Casey and Jake, the 6,000th episode, John and Marilyn, Maddy, Phoebe’s launch, the minibus crash, cast and Logies | Committed |
+| 2015 | 1032 | 39 | Minibus rescue and recovery, Brax and baby Casey, Jett, Charlotte and Denny, Leah and Zac, guest cast, the finale, An Eye for an Eye and Logies | Committed |
 
 ### 1998
 
@@ -199,4 +200,10 @@ Australian episodes 5886–6120 ran from 27 January to 10 December. The monthly 
 
 Pack 1030 uses IDs tv_61231–tv_61273. New IDs and normalised wording were checked against 1,025 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2015, candidate Pack 1032. The next candidate ID is tv_61274.
+### 2015
+
+Regular Australian episodes 6121–6350 ran from 2 February to 9 December. Individual recaps corroborate the monthly listings, Denny’s death, the wedding and the final cliffhanger. The Australian Presto release An Eye for an Eye also took place on 9 December and is labelled as a streaming special. Short public records restrict scene-level coverage for some regular episodes.
+
+Pack 1032 uses IDs tv_61274–tv_61312. New IDs and normalised wording were checked against 1,026 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2016, candidate Pack 1034. The next candidate ID is tv_61313.
