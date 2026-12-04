@@ -485,5 +485,159 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Talent"
         ]
+    },
+    {
+        "id": "tv_62172",
+        "question": "Whose engagement party is taking place in the 1,000th episode of Neighbours?",
+        "answers": [
+            "Jane and Des’s",
+            "Joe and Kerry’s",
+            "Henry and Bronwyn’s",
+            "Paul and Gail’s"
+        ],
+        "correctAnswer": "Jane and Des’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Milestone episode",
+            "Source: https://perfectblend.net/magic/1989/1000.htm"
+        ]
+    },
+    {
+        "id": "tv_62173",
+        "question": "What relationship does Matt want Hilary to acknowledge publicly in the 1,000th episode?",
+        "answers": [
+            "She is his aunt",
+            "She is his mother",
+            "She is his stepmother",
+            "She is his grandmother"
+        ],
+        "correctAnswer": "She is his mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1989/1000.htm"
+        ]
+    },
+    {
+        "id": "tv_62174",
+        "question": "Who wrote the 1,000th episode of Neighbours?",
+        "answers": [
+            "Chris McCourt",
+            "Jason Daniel",
+            "Lois Booton",
+            "Ray Kolle"
+        ],
+        "correctAnswer": "Lois Booton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1989/1000.htm"
+        ]
+    },
+    {
+        "id": "tv_62175",
+        "question": "What household item does Joe load onto his ute to fetch water on his wedding day?",
+        "answers": [
+            "A kitchen sink",
+            "A washing machine drum",
+            "A wheelbarrow",
+            "A bathtub"
+        ],
+        "correctAnswer": "A bathtub",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1989/1058.htm"
+        ]
+    },
+    {
+        "id": "tv_62176",
+        "question": "Who tries to persuade Bronwyn to postpone her wedding to Henry?",
+        "answers": [
+            "Her aunt Edie",
+            "Her father Gordon",
+            "Her sister Sharon",
+            "Her friend Jane"
+        ],
+        "correctAnswer": "Her father Gordon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1989/1058.htm"
+        ]
+    },
+    {
+        "id": "tv_62177",
+        "question": "Where does Lee get a job just before Christmas in the 1989 finale?",
+        "answers": [
+            "The Waterhole",
+            "The garage",
+            "The Coffee Shop",
+            "The Pacific Bank"
+        ],
+        "correctAnswer": "The Coffee Shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Workplace",
+            "Source: https://perfectblend.net/magic/1989/1113.htm"
+        ]
+    },
+    {
+        "id": "tv_62178",
+        "question": "Whose parents Adam and Deborah ask Beverly for money after their baby recovers?",
+        "answers": [
+            "Jamie’s",
+            "Toby’s",
+            "Sky’s",
+            "Rhys’s"
+        ],
+        "correctAnswer": "Rhys’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1989/1113.htm"
+        ]
     }
 ];
