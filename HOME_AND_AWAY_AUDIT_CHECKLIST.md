@@ -93,6 +93,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2009 | 1020 | 46 | Jack and the formal aftermath, Bridget, Roman and Gardy, Irene and Lou, Belle and Aden, Ruby, the bus, the Austins and Port Heron, cast, production and Logies | Committed |
 | 2010 | 1022 | 42 | Hugo and the smuggling aftermath, the 5,000th episode, the diner fire, Leah and Elijah, Rabbit, the Walkers and Scotts, Penn, Marilyn, the double wedding, cast and Logies | Committed |
 | 2011 | 1024 | 42 | Penn’s case, the Braxtons, Elijah’s family, Nicole and George, Hawaii, Irene, Sasha, the school storm, Charlie’s shooting, cast, titles and awards | Committed |
+| 2012 | 1026 | 40 | Charlie’s funeral, the Walkers, Irene’s singing, Danny and Casey, Dexter’s crash, Rocco, Roo and Harvey, Jamie and Adam, cast, titles and Logies | Committed |
 
 ### 1998
 
@@ -178,4 +179,10 @@ Australian episodes 5216–5435 ran from 24 January to 25 November. The monthly 
 
 Pack 1024 uses IDs tv_61110–tv_61151. New IDs and normalised wording were checked against 1,022 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2012, candidate Pack 1026. The next candidate ID is tv_61152.
+### 2012
+
+Australian episodes 5436–5660 ran from 23 January to 28 November. The monthly guide, individual credits, character profiles and opening-title archive were used. The finale was broadcast as a three-episode block on 28 November. Charlie’s funeral and the consequences of the shooting belong to this year. Some public entries contain only brief synopses and no extended scene record.
+
+Pack 1026 uses IDs tv_61152–tv_61191. New IDs and normalised wording were checked against 1,023 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2013, candidate Pack 1028. The next candidate ID is tv_61192.
