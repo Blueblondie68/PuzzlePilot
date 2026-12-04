@@ -3551,7 +3551,47 @@
       "https://www.gdrmusic.com/atnatalie/library/post/941020.htm",
       "https://www.hearsaymagazine.co.uk/10000_maniacs/",
       "https://www.allmusic.com/album/mw0000325399"
-    ]
+    ],
+    "dec4ContinuationReview": {
+      "date": "2026-12-04",
+      "verified": [
+        {
+          "ids": [
+            "music_21325"
+          ],
+          "sources": [
+            "https://www.allmusic.com/artist/mn0000501081/biography"
+          ],
+          "notes": "AllMusic confirms Jim Foti replaced Tim Edborg by the recording of the debut EP."
+        },
+        {
+          "ids": [
+            "music_21359",
+            "music_21441"
+          ],
+          "sources": [
+            "https://10000maniacs1.bandcamp.com/album/playing-favorites",
+            "https://www.allmusic.com/artist/10000-maniacs-mn0000501081",
+            "https://omnivorerecordings.com/shop/playing-favorites/"
+          ],
+          "notes": "Artist Bandcamp explicitly identifies Playing Favorites as first live album with Mary Ramsey as lead vocalist and confirms Lombardo's lead vocals on My Mother the War; AllMusic places Ramsey in a supporting role on her return in 2006, consistent with Oskar Saville fronting the group then."
+        },
+        {
+          "ids": [
+            "music_21415",
+            "music_21417"
+          ],
+          "sources": [
+            "https://www.allmusic.com/album/our-time-in-eden-mw0000085508",
+            "https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141",
+            "https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+          ],
+          "notes": "Album and track credits support Charles Fleischer's harmonica and Paulinho Da Costa's percussion."
+        }
+      ],
+      "pictureNotes": "Commons page confirms original JPEG dimensions 444 x 350, SHA-1 b666386e8f029c0189d5ae6584646945894ce2a6, both listed author names and 2011 Flickr licence review; no binary obtained in this pass.",
+      "scope": "Targeted corroboration only; no changes to question wording, IDs, answer sets, holds, loader or master. Full item-level factual and semantic review remains open."
+    }
   },
   "reviewHoldIds": [
     "music_21433"
