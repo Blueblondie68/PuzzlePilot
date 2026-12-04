@@ -1,7 +1,7 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "161 written provisional questions. Targeted verification against published album track credits, Official Charts, UPI, Apple Music, Rated R&B and Live Nation; four questionable facts replaced. Targeted archive search and master Pack 871 exact wording and ID comparisons passed. Full cross-staging ID and comprehensive semantic validation and remaining individual source checks outstanding. Not connected.",
+  "status": "161 written questions retained; archive and newer-master exact-match checks passed; structured artist-staging check passed. Selected additional factual sources checked. Individual unresolved source checks and exhaustive semantic/older staging checks remain; loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
@@ -741,7 +741,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.grammy.com/songs/peaches-cream/"
+        "Source: https://www.grammy.com/artists/112/14644/"
       ],
       "dailyEligible": true
     },
@@ -2167,7 +2167,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.deseret.com/1997/9/5/19332249/winners-at-1997-mtv-video-music-awards/"
+        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_for_Best_R%26B"
       ],
       "dailyEligible": true
     },
@@ -2213,7 +2213,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+        "Source: https://youknowigotsoul.com/youknowigotsoul-interview-with-daron-jones-from-112"
       ],
       "dailyEligible": true
     },
@@ -2305,7 +2305,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://theurbandaily.com/1932131/daron-jones-112-reunion-rb-groups-solo-music/"
       ],
       "dailyEligible": true
     },
@@ -2788,7 +2788,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
+        "Source: https://www.upi.com/Archives/1997/01/30/Soul-Train-Award-nominees/5820854600400/"
       ],
       "dailyEligible": true
     },
@@ -3478,7 +3478,7 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://youknowigotsoul.com/youknowigotsoul-interview-with-daron-jones-from-112"
       ],
       "dailyEligible": true
     },
@@ -3714,9 +3714,9 @@
     }
   ],
   "remaining": [
-    "Exact comparison across complete archive and all newer master packs, and cross-staging ID and semantic comparison",
-    "Complete individual verification of remaining solo interview and other provisional facts",
-    "Licensed pictures and album covers"
+    "Complete individual fact/source checks, especially 2025/2026 solo releases/remixes, ambiguous solo and soundtrack material",
+    "Check heterogeneous staging files and semantic candidates before approval",
+    "Licensed pictures and album covers (no confirmed reusable image yet)"
   ],
   "validation": [
     {
@@ -3784,6 +3784,13 @@
       "archive": "94,498 archived records searched for group, members, related hits and remix/album titles using normalised text; no conflicting artist-related facts among returned candidates. Exact full-stem comparison across all archived entries not yet executed.",
       "master871": "No ID or normalised stem conflicts against 190 questions.",
       "internal": "161 unique IDs and stems; all four-option answers valid."
+    },
+    {
+      "archive": "94,498 entries from 901 packs checked for IDs and normalized-stem hashes; no matches.",
+      "newerMaster": "54 files (869, 871, 952–1054 even numbers) checked against 3,640 parsed questions; no ID or normalized stem conflicts.",
+      "artistStaging": "44 other staging/verification/handover JSON files on music-audit-index enumerated and fetched; recursive structured question objects checked for IDs and normalized stems; no matches. Older heterogeneous records lacking id/question pairs were not comprehensively compared. Not an exhaustive semantic or all-branch check.",
+      "sourceReview": "Confirmed selected debut, Room 112, Part III, Hot & Wet, Pleasure & Pain and 2017 track credits, Grammy awards, 1997 Soul Train nominee, tour endpoints and Daron Jones interview facts. Updated 13 source tags without changing questions.",
+      "internal": "161 questions; unchanged stems and IDs."
     }
   ],
   "relatedPacks": [
