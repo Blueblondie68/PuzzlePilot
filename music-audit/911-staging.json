@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "138 provisional written questions. 20 of 24 flagged questions substantiated using published release listings, artist agent biography, theatre announcement, interviews and Malaysian/Vietnamese press. Four remain held. No stems or IDs changed. Loader unchanged.",
+  "status": "138 written questions retained; 20 of 24 flagged facts cleared, four held. Exact ID and normalized wording checks passed against 52 newer film/TV master packs and 45 artist staging/verification/handover files (structured question records; raw numeric music ID mentions also checked). Earlier archive and music pack checks recorded. Further factual and semantic review and picture licensing/download remain open. Loader unchanged.",
   "originalPacks": [
     83
   ],
@@ -3218,9 +3218,9 @@
     }
   ],
   "remaining": [
-    "Four flagged facts remain held; verify other provisional questions individually",
-    "Compare newer film and TV packs, other staging files and semantic candidates",
-    "Picture candidates recorded; JPEG and album cover permissions outstanding"
+    "Resolve four held facts and remaining individual factual verification",
+    "Review semantic candidates and heterogeneous staging wording",
+    "Picture candidates recorded; JPEG download and album-cover permissions unresolved"
   ],
   "validation": [
     {
@@ -3363,6 +3363,20 @@
         "music_21133"
       ],
       "method": "Directly retrieved sources for the 20 cleared items; source tags strengthened. The producer-discovery item is supported by a secondary biography rather than a primary source."
+    },
+    {
+      "newerFilmTV": {
+        "packs": 52,
+        "questions": 3254,
+        "range": "952–1054 even",
+        "conflicts": 0
+      },
+      "artistStaging": {
+        "files": 45,
+        "structuredQuestions": 3396,
+        "conflicts": 0,
+        "method": "Recursive id/question pairs plus raw music numeric ID mentions; heterogeneous nonstandard wording and semantic comparisons not exhaustive."
+      }
     }
   ],
   "pictureCandidate": {
