@@ -8,7 +8,7 @@ Australian original broadcast dates determine year assignment. The five even pac
 | 1989 | 980 | 55 | Bobby’s parentage and wedding, Macklin pressure, Dodge and Viv, Duncan, Emma, Image, Morag’s harassment and the shark | Committed |
 | 1990 | 982 | 55 | Tom’s death and Pippa’s recast, Carly and Ben, the Newton sisters, school and business subplots, the Deans, Chris and Bobby, and the Ross arrivals | Committed |
 | 1991 | 984 | 54 | Pippa’s wedding, Carly and Ben’s farm and exit, the Webbs, Sam and Greg, the Crofts, Revhead, school and foster stories, Logies | Committed |
-| 1992 | 986 | | | Pending |
+| 1992 | 986 | 54 | Meg and Blake, Bobby and Greg’s wedding, Tamara, the Roberts family, Shane and Tug, Marilyn’s exit, Lucinda and Roxy, the finale and Logies | Committed |
 
 ## 1988
 
@@ -28,3 +28,11 @@ Australian episodes 449–678. Individual records and month guides cover the tem
 ## 1991
 
 Australian episodes 679–910. The wedding episode fixes the original date at 30 April. Julie’s debut, David’s arrival, the Angus Stewart tree, raffle theft, the school’s leadership crisis and the Roberts arrivals were checked against episode and character records. The 1991 appearance of Jacqy Phillips as Irene precedes Lynne McGranger’s 1993 debut. Some later episodes have only a brief synopsis and cast list. IDs tv_60093–tv_60146 passed checks against 96,371 records.
+
+## 1992
+
+Australian episodes 911–1145. Episode files and the marriage register establish the June wedding and reception chronology. Episode 975 confirms that Meg and Blake watch the sunrise. The 1,000th-episode retrospective, cast profiles and credits archive establish the Irene, Shane and Damian chronology. The finale’s surviving public guide entry gives the two cliffhangers and cast but lacks a scene-by-scene summary. The 1993 resolutions and Irene recast fall outside this assignment. IDs tv_60147–tv_60200 passed checks against 96,425 records.
+
+## Archival limits
+
+The public episode guide varies from full synopses with guest credits to one-line listings; accessible contemporary programme listings were used to corroborate the pilot. The questions use facts supported by the available records. This audit cannot establish scene-level coverage of every instalment from the public synopses. The 1988 Alex Papps Logie is indexed under Home and Away by Screen Australia, but the contemporary TV Week result credits The Henderson Kids II. It is excluded as a Home and Away award.
