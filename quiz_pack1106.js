@@ -287,5 +287,71 @@ module.exports = [
             "Awards",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62706",
+        "question": "Who plays Diana Marshall in the aftermath of Paul’s fall at Lassiter’s?",
+        "answers": [
+            "Jane Badler",
+            "Jackie Woodburne",
+            "Jane Hall",
+            "Janet Andrewartha"
+        ],
+        "correctAnswer": "Jane Badler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2010",
+            "Neighbours (2010)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6001&year=2010"
+        ]
+    },
+    {
+        "id": "tv_62707",
+        "question": "Who plays the detective Mark Brennan in episode 6001?",
+        "answers": [
+            "Scott Major",
+            "Scott McGregor",
+            "Alan Fletcher",
+            "Ryan Moloney"
+        ],
+        "correctAnswer": "Scott McGregor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2010",
+            "Neighbours (2010)",
+            "Cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6001&year=2010"
+        ]
+    },
+    {
+        "id": "tv_62708",
+        "question": "Who wrote episode 6001, which follows Paul’s fall from the Lassiter’s mezzanine?",
+        "answers": [
+            "Pete McTighe",
+            "Elizabeth Packett",
+            "Stuart Page",
+            "Jane Allen"
+        ],
+        "correctAnswer": "Stuart Page",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2010",
+            "Neighbours (2010)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6001&year=2010"
+        ]
     }
 ];
