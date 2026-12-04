@@ -639,5 +639,115 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Logie_Awards_of_2019"
         ]
+    },
+    {
+        "id": "tv_61652",
+        "question": "Whom does Marilyn plan to cheer on at the Summer Bay fun run in episode 7049?",
+        "answers": [
+            "Maggie and Leah",
+            "Ziggy and Coco",
+            "Jasmine and Tori",
+            "Willow and Roo"
+        ],
+        "correctAnswer": "Maggie and Leah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2019",
+            "Home and Away (2019)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2019/episode-7049/"
+        ]
+    },
+    {
+        "id": "tv_61653",
+        "question": "What kind of work is Simone hoping to pick up after giving up her job at Summer Bay High?",
+        "answers": [
+            "Relief nursing",
+            "Casual teaching",
+            "Bookkeeping",
+            "Surf instruction"
+        ],
+        "correctAnswer": "Casual teaching",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2019",
+            "Home and Away (2019)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2019/episode-7103/"
+        ]
+    },
+    {
+        "id": "tv_61654",
+        "question": "Who plays Tommy O’Reilly, whom Bella encounters online in 2019?",
+        "answers": [
+            "Adam Nayel",
+            "Trent Baines",
+            "Adam Sollis",
+            "Ben Wood"
+        ],
+        "correctAnswer": "Adam Sollis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2019",
+            "Home and Away (2019)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2019/episode-7155/"
+        ]
+    },
+    {
+        "id": "tv_61655",
+        "question": "Who plays AFP officer Joe in episode 7176?",
+        "answers": [
+            "Adam Sollis",
+            "Trent Baines",
+            "Jake Ryan",
+            "Adam Nayel"
+        ],
+        "correctAnswer": "Adam Nayel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2019",
+            "Home and Away (2019)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2019/episode-7176/"
+        ]
+    },
+    {
+        "id": "tv_61656",
+        "question": "Who plays federal officer Scott Larkin in 2019?",
+        "answers": [
+            "Adam Nayel",
+            "Trent Baines",
+            "Kip Gamblin",
+            "Jeremy Lindsay Taylor"
+        ],
+        "correctAnswer": "Trent Baines",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2019",
+            "Home and Away (2019)",
+            "Supporting cast",
+            "Source: https://www.backtothebay.net/episodes/2019/episode-7182/"
+        ]
     }
 ];
