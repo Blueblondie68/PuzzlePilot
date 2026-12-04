@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "127 provisional written questions; 12 additional facts; targeted chart and release-credit review, two stems revised; More Than This Hot 100 peak resolved using two chart archives. Archive loaded 901 packs / 94,498 questions with no artist/member literal matches; candidate-wide ID and normalised wording comparison pending. No master or loader changes.",
+  "status": "127 provisional written questions. Archive-wide ID and normalised stem fingerprint checks and five recent master music packs passed. UK and US chart figures corroborated; band and label pages confirm Playing Favorites details; triple platinum MTV Unplugged corroborated. Further master and staging comparisons, pictures and factual/semantic checks pending. No master change.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -444,7 +444,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/album/12860/in-my-tribe-10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -2560,7 +2560,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -2675,7 +2675,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/song/4204/more-than-this-10-000-maniacs"
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -2813,7 +2813,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2859,7 +2859,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Live releases",
-        "Source: https://www.allmusic.com/album/mw0002937731"
+        "Source: https://omnivorerecordings.com/shop/playing-favorites/"
       ],
       "dailyEligible": true
     },
@@ -2941,10 +2941,6 @@
     {
       "fact": "Date of Natalie Merchant departure relative to MTV Unplugged release",
       "reason": "Band biography and AllMusic conflict; check contemporary reporting."
-    },
-    {
-      "id": "music_21429",
-      "reason": "Verify certification independently and exclude other correct options before approval."
     }
   ],
   "remaining": [
@@ -2976,6 +2972,41 @@
     "archiveQuestionCount": 94498,
     "archiveMaxMusicId": 20705,
     "artistAliasLiteralMatches": 0,
-    "latestTargetedSourceUpdates": 29
+    "latestTargetedSourceUpdates": 29,
+    "archiveComparison": {
+      "packCount": 901,
+      "questionCount": 94498,
+      "candidateCount": 127,
+      "idMatches": 0,
+      "normalisedStemFingerprintMatches": 0,
+      "method": "FNV-1a 32-bit fingerprints of lowercased alphanumeric stems; ID comparison"
+    },
+    "recentMasterChecks": [
+      {
+        "p": 834,
+        "count": 116,
+        "hits": []
+      },
+      {
+        "p": 869,
+        "count": 196,
+        "hits": []
+      },
+      {
+        "p": 871,
+        "count": 190,
+        "hits": []
+      },
+      {
+        "p": 873,
+        "count": 143,
+        "hits": []
+      },
+      {
+        "p": 911,
+        "count": 136,
+        "hits": []
+      }
+    ]
   }
 }
