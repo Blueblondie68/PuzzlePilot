@@ -103,3 +103,11 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 2002 | 1 | tv_62286–tv_62286 |
 | 2003 | 2 | tv_62287–tv_62288 |
 | 2004 | 2 | tv_62289–tv_62290 |
+
+## Continuation from 2005
+
+Australian original transmission dates determine pack placement. Awards use ceremony years. The final Australian broadcast was Network Ten episode 9363 on 11 December 2025, shown with episode 9362 in a double-length slot. The continuation uses the next available even packs and shared television IDs.
+
+| Australian year | Pack | Questions | IDs | Coverage | Outstanding research |
+| --- | --- | ---: | --- | --- | --- |
+| 2005 | 1096 | 30 | tv_62291–tv_62320 | Episodes 4631–4875. Lassiter’s rebuild and anniversary, the Timminses, Sindi, Susan and Alex, the Kinskis, the plane crash, hospital and supporting stories, the finale and Logies. | Additional individual recaps and character arcs remain open, especially the anniversary episodes after 4771 and the prison storyline. |
