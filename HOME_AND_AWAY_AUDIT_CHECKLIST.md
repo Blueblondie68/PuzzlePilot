@@ -235,6 +235,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | 2022 | 1046 | 26 | Ryder and Theo, the Paratas, Salt, Tex, Lyrik, Ziggy, Marilyn and Heather, Bree, the finale and Logies | Committed |
 | 2023 | 1048 | 28 | Wedding crash, Mali and Rose, Lyrik, Vita Nova, the sisters, Levi, the camping cliffhanger and Logies | Committed |
 | 2024 | 1050 | 29 | The camping aftermath, Stevie and Valerie, Bronte, Perri, Felicity’s organ donation, the Fowlers, the resort finale, cast and Logies | Committed |
+| 2025 | 1052 | 29 | Tim and Cash, Eliza and Cohen, the new arrivals, Irene’s farewell, Archie, IVF, the wedding, the train finale and Logies | Committed |
 
 
 ### 2018
@@ -279,4 +280,10 @@ Australian episodes 8176–8405 span 8 January to 20 November. Individual recaps
 
 Pack 1050 uses IDs tv_61557–tv_61585. Four distinct options per question, IDs and normalised wording were checked against 1,035 available pack-file versions.
 
-Next year is 2025, candidate Pack 1052. The next candidate ID is tv_61586.
+### 2025
+
+Australian episodes 8406–8635 span 13 January to 19 November. Individual recaps, production reporting and contemporary awards results supplement the monthly lists. The train cliffhanger is separated chronologically from the 2026 rescue. Some supporting scenes and guests remain undocumented in this pass.
+
+Pack 1052 uses IDs tv_61586–tv_61614. Four distinct options per question, IDs and normalised wording were checked against 1,036 available pack-file versions.
+
+Next year is 2026, candidate Pack 1054. The next candidate ID is tv_61615.
