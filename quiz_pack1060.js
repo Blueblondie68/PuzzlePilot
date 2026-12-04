@@ -749,5 +749,49 @@ module.exports = [
             "Business",
             "Source: https://perfectblend.net/neighbourhood/bio/morris-derek.htm"
         ]
+    },
+    {
+        "id": "tv_62716",
+        "question": "Whose return is Henry preparing for by cleaning his shoes in episode 628?",
+        "answers": [
+            "Sally’s",
+            "Charlene’s",
+            "Jane’s",
+            "Melanie’s"
+        ],
+        "correctAnswer": "Sally’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1987/0628.htm"
+        ]
+    },
+    {
+        "id": "tv_62717",
+        "question": "Who directed Tony Romeo’s arrival episode?",
+        "answers": [
+            "Andrew Friedman",
+            "Chris Sheil",
+            "Philip East",
+            "Gary Conway"
+        ],
+        "correctAnswer": "Chris Sheil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1987/0628.htm"
+        ]
     }
 ];
