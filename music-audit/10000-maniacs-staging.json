@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "127 drafts retained; 93 answer facts matched to retrieved public sources in latest review; 6 specifically held; remaining answer facts and distractors need review; no live change.",
+  "status": "127 written drafts; 6 held; current public source recheck recorded. No master or loader change.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -927,7 +927,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Albums",
-        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+        "Source: https://10000maniacs1.bandcamp.com/album/twice-told-tales"
       ],
       "dailyEligible": true
     },
@@ -1364,7 +1364,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Collaborations",
-        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -1433,7 +1433,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Compilations",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+        "Source: https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd"
       ],
       "dailyEligible": true
     },
@@ -1640,7 +1640,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Album tracks",
-        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+        "Source: https://10000maniacs1.bandcamp.com/album/twice-told-tales"
       ],
       "dailyEligible": true
     },
@@ -1663,7 +1663,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Missing titles",
-        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+        "Source: https://10000maniacs1.bandcamp.com/album/twice-told-tales"
       ],
       "dailyEligible": true
     },
@@ -1686,7 +1686,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Album tracks",
-        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+        "Source: https://10000maniacs1.bandcamp.com/album/twice-told-tales"
       ],
       "dailyEligible": true
     },
@@ -1870,7 +1870,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Album tracks",
-        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
       ],
       "dailyEligible": true
     },
@@ -1893,7 +1893,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Missing titles",
-        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
       ],
       "dailyEligible": true
     },
@@ -1962,7 +1962,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Album tracks",
-        "Source: https://www.musicchartsarchive.com/albums/10000-maniacs/blind-mans-zoo"
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
       ],
       "dailyEligible": true
     },
@@ -1985,7 +1985,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Missing titles",
-        "Source: https://www.musicchartsarchive.com/albums/10000-maniacs/blind-mans-zoo"
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
       ],
       "dailyEligible": true
     },
@@ -2008,7 +2008,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Album tracks",
-        "Source: https://www.musicchartsarchive.com/albums/10000-maniacs/blind-mans-zoo"
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
       ],
       "dailyEligible": true
     },
@@ -2859,7 +2859,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Live releases",
-        "Source: https://recordstoreday.com/SpecialRelease/17512"
+        "Source: https://en.wikipedia.org/wiki/Playing_Favorites_(10%2C000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -3330,6 +3330,59 @@
         "music_21381": "Campfire Songs listing does not establish the sequence of Tension recordings; independently verify against early release credits.",
         "music_21433": "Same formation-year fact as music_21320; hold to avoid semantic repetition."
       }
+    },
+    "dec4SourceRecheck": {
+      "reviewedIds": [
+        "music_21361",
+        "music_21362",
+        "music_21363",
+        "music_21364",
+        "music_21435",
+        "music_21436",
+        "music_21437",
+        "music_21371",
+        "music_21372",
+        "music_21373",
+        "music_21374",
+        "music_21375",
+        "music_21376",
+        "music_21377",
+        "music_21378",
+        "music_21379",
+        "music_21381",
+        "music_21380",
+        "music_21382",
+        "music_21383",
+        "music_21384",
+        "music_21385",
+        "music_21386",
+        "music_21358",
+        "music_21389",
+        "music_21390",
+        "music_21391",
+        "music_21399",
+        "music_21400",
+        "music_21403",
+        "music_21404",
+        "music_21405",
+        "music_21430",
+        "music_21431",
+        "music_21432",
+        "music_21359",
+        "music_21441",
+        "music_21442"
+      ],
+      "sources": [
+        "https://www.officialcharts.com/artist/25468/10000-maniacs/",
+        "https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)",
+        "https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd",
+        "https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture",
+        "https://10000maniacs1.bandcamp.com/album/twice-told-tales",
+        "https://recordstoreday.com/SpecialRelease/20288",
+        "https://10000maniacs1.bandcamp.com/album/playing-favorites",
+        "https://en.wikipedia.org/wiki/Playing_Favorites_(10%2C000_Maniacs_album)"
+      ],
+      "notes": "UK peak positions, compilation notes, band track lists, RSD track listings and box packaging checked against pages retrieved in this pass. Tension cleared; Twice Told Tales month held because band listing differs. Earlier checks not rerun."
     }
   },
   "reviewHoldIds": [
@@ -3337,15 +3390,15 @@
     "music_21421",
     "music_21439",
     "music_21407",
-    "music_21381",
-    "music_21433"
+    "music_21433",
+    "music_21387"
   ],
   "reviewHoldReasons": {
     "music_21392": "The inspected album source establishes songs were written for the prior album, but does not establish these two B-sides were re-recorded. Verify single and album credits.",
     "music_21421": "Poem-title inspiration not established by inspected source.",
     "music_21439": "Working-title wording and answer need direct review of contemporary interview.",
     "music_21407": "Induction acceptance detail requires reliable contemporary source.",
-    "music_21381": "Campfire Songs listing does not establish the sequence of Tension recordings; independently verify against early release credits.",
-    "music_21433": "Same formation-year fact as music_21320; hold to avoid semantic repetition."
+    "music_21433": "Same formation-year fact as music_21320; hold to avoid semantic repetition.",
+    "music_21387": "Band's digital listing gives June 2015, draft specifies April; verify label release or remove month."
   }
 }
