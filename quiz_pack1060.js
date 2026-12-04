@@ -529,5 +529,203 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62157",
+        "question": "Whom does Henry back to beat Scott in the Ramsay Street Olympics race?",
+        "answers": [
+            "Mike",
+            "Shane",
+            "Des",
+            "Jim"
+        ],
+        "correctAnswer": "Mike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1987/0449.htm"
+        ]
+    },
+    {
+        "id": "tv_62158",
+        "question": "Which journalist does Mrs Mangel admit speaking to about Susan Cole?",
+        "answers": [
+            "Jeremy Lord",
+            "Derek Morris",
+            "Greg Cooper",
+            "Tony Romeo"
+        ],
+        "correctAnswer": "Derek Morris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1987/0449.htm"
+        ]
+    },
+    {
+        "id": "tv_62159",
+        "question": "Which theft are police investigating when they question Henry on the day Lucy returns?",
+        "answers": [
+            "A robbery at the bank",
+            "A stolen bicycle",
+            "An ice cream robbery",
+            "A theft from the garage"
+        ],
+        "correctAnswer": "An ice cream robbery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1987/0489.htm"
+        ]
+    },
+    {
+        "id": "tv_62160",
+        "question": "What does Mike say the bone Lucy hoped came from a dinosaur actually is?",
+        "answers": [
+            "A dog bone",
+            "A sheep bone",
+            "A carved ornament",
+            "A human bone"
+        ],
+        "correctAnswer": "A human bone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1987/0513.htm"
+        ]
+    },
+    {
+        "id": "tv_62161",
+        "question": "What is the surname of the minister who officiates at Scott and Charlene’s wedding?",
+        "answers": [
+            "Morris",
+            "Sampson",
+            "Cooper",
+            "Lord"
+        ],
+        "correctAnswer": "Sampson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/1987/0523.htm"
+        ]
+    },
+    {
+        "id": "tv_62162",
+        "question": "What animals are Victoria and Albert, the pets Lucy is trying to find during the wedding preparations?",
+        "answers": [
+            "Guinea pigs",
+            "Budgerigars",
+            "Mice",
+            "Rabbits"
+        ],
+        "correctAnswer": "Mice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1987/0523.htm"
+        ]
+    },
+    {
+        "id": "tv_62163",
+        "question": "Where does Daphne go into labour with Jamie?",
+        "answers": [
+            "At the Coffee Shop during a shift",
+            "At home during dinner",
+            "In the passenger seat of Des’s car",
+            "Beside a lake after a picnic"
+        ],
+        "correctAnswer": "Beside a lake after a picnic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Birth",
+            "Source: https://perfectblend.net/magic/1987/0544.htm"
+        ]
+    },
+    {
+        "id": "tv_62164",
+        "question": "Which doctor returns from fishing with Jim and rushes to help Daphne when Jamie comes early?",
+        "answers": [
+            "Beverly Marshall",
+            "Pam Willis",
+            "Darcy Tyler",
+            "Karl Kennedy"
+        ],
+        "correctAnswer": "Beverly Marshall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Birth",
+            "Source: https://perfectblend.net/magic/1987/0544.htm"
+        ]
+    },
+    {
+        "id": "tv_62165",
+        "question": "Where are Helen, Madge, Jim and Harold decorating for the Christmas party in the 1987 finale?",
+        "answers": [
+            "The Coffee Shop",
+            "The garage",
+            "The Waterhole",
+            "The bank"
+        ],
+        "correctAnswer": "The Waterhole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Business",
+            "Source: https://perfectblend.net/magic/1987/0637.htm"
+        ]
     }
 ];
