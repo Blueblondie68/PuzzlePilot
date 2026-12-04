@@ -441,5 +441,247 @@ module.exports = [
             "Supporting character",
             "Source: https://www.backtothebay.net/news/2025/12/11/neighbours-airs-its-final-ever-episode-with-a-big-cliffhanger/"
         ]
+    },
+    {
+        "id": "tv_62629",
+        "question": "Who joined the full-time cast in 2025 as Taye?",
+        "answers": [
+            "Lakota Johnson",
+            "Riley Bryant",
+            "Marley Williams",
+            "Ben Jackson"
+        ],
+        "correctAnswer": "Lakota Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Cast",
+            "Source: https://www.backtothebay.net/news/2025/01/09/who-are-neighbours-six-new-arrivals-and-returns-in-2025/"
+        ]
+    },
+    {
+        "id": "tv_62630",
+        "question": "Who played Max Ramsay’s mother Yvette when she arrived in Erinsborough?",
+        "answers": [
+            "Briony Behets",
+            "Libby Tanner",
+            "Natassia Halabi",
+            "Kate Connick"
+        ],
+        "correctAnswer": "Libby Tanner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/news/2025/05/26/neighbours-sees-2-new-arrivals-and-a-shock-goodbye-in-june/"
+        ]
+    },
+    {
+        "id": "tv_62631",
+        "question": "Who played Max’s sister Saskia when she joined him on Ramsay Street?",
+        "answers": [
+            "Amelia Bishop",
+            "Emerald Chan",
+            "Mia Foran",
+            "Kate Connick"
+        ],
+        "correctAnswer": "Mia Foran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/news/2025/05/26/neighbours-sees-2-new-arrivals-and-a-shock-goodbye-in-june/"
+        ]
+    },
+    {
+        "id": "tv_62632",
+        "question": "Which former client of Byron’s becomes Taye’s first client when he starts escort work?",
+        "answers": [
+            "Fallon",
+            "Sandra",
+            "Gretchen",
+            "Lydia"
+        ],
+        "correctAnswer": "Lydia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Supporting character",
+            "Source: https://www.backtothebay.net/news/2025/05/26/neighbours-sees-2-new-arrivals-and-a-shock-goodbye-in-june/"
+        ]
+    },
+    {
+        "id": "tv_62633",
+        "question": "What does Cara spill on the expensive new jacket Taye claims he bought at an op shop?",
+        "answers": [
+            "Tomato sauce",
+            "Coffee",
+            "Orange juice",
+            "Red wine"
+        ],
+        "correctAnswer": "Coffee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/news/2025/05/26/neighbours-sees-2-new-arrivals-and-a-shock-goodbye-in-june/"
+        ]
+    },
+    {
+        "id": "tv_62634",
+        "question": "Which teenager catfishes Sandra and captures Andrew before Holly comes to his rescue?",
+        "answers": [
+            "JJ",
+            "Dex",
+            "Phil",
+            "Max"
+        ],
+        "correctAnswer": "Phil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Guest character",
+            "Source: https://www.backtothebay.net/news/2025/05/26/neighbours-sees-2-new-arrivals-and-a-shock-goodbye-in-june/"
+        ]
+    },
+    {
+        "id": "tv_62635",
+        "question": "Which actress reprised the role of Jane’s mother Amanda Harris in 2025 after last playing her in 1987?",
+        "answers": [
+            "Libby Tanner",
+            "Anne Charleston",
+            "Tina Bursill",
+            "Briony Behets"
+        ],
+        "correctAnswer": "Briony Behets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Return",
+            "Source: https://www.backtothebay.net/news/2025/05/20/neighbours-confirms-death-of-80s-character-in-next-weeks-episodes/"
+        ]
+    },
+    {
+        "id": "tv_62636",
+        "question": "Which job does Darcy persuade Terese to let him share with Karl?",
+        "answers": [
+            "Retirement village doctor",
+            "Hospital department head",
+            "School counsellor",
+            "Clinical research director"
+        ],
+        "correctAnswer": "Retirement village doctor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Occupation",
+            "Source: https://www.backtothebay.net/news/2025/05/12/neighbours-spoilers-heartbreaking-funeral-and-shock-attack/"
+        ]
+    },
+    {
+        "id": "tv_62637",
+        "question": "Where does Holly take Andrew to find out the truth about his birth father Stephen?",
+        "answers": [
+            "Bendigo",
+            "Colac",
+            "Sandy Point",
+            "Werribee"
+        ],
+        "correctAnswer": "Sandy Point",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Location",
+            "Source: https://www.backtothebay.net/news/2025/11/12/neighbours-spoilers-wendy-gives-holly-and-andrew-her-blessing/"
+        ]
+    },
+    {
+        "id": "tv_62638",
+        "question": "Who is Andrew Rodwell’s sister, played by Amelia Bishop?",
+        "answers": [
+            "Yvette",
+            "Lydia",
+            "Saskia",
+            "Gretchen"
+        ],
+        "correctAnswer": "Gretchen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Family",
+            "Source: https://www.backtothebay.net/news/2025/11/12/neighbours-spoilers-wendy-gives-holly-and-andrew-her-blessing/"
+        ]
+    },
+    {
+        "id": "tv_62639",
+        "question": "Which pair discover Holly and Andrew’s affair and initially agree to keep it secret?",
+        "answers": [
+            "Rhett and Aaron",
+            "Felix and JJ",
+            "Max and Taye",
+            "Karl and Susan"
+        ],
+        "correctAnswer": "Rhett and Aaron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2025",
+            "Neighbours (2025)",
+            "Relationship",
+            "Source: https://www.backtothebay.net/news/2025/09/29/neighbours-spoilers-holly-is-pregnant-and-a-new-character-arrives/"
+        ]
     }
 ];
