@@ -243,5 +243,159 @@ module.exports = [
             "Finale",
             "Source: https://perfectblend.net/magic/2014/7030.htm"
         ]
+    },
+    {
+        "id": "tv_62674",
+        "question": "Who tells Imogen about the baby Brad and Lauren had together?",
+        "answers": [
+            "Bailey",
+            "Mason",
+            "Josh",
+            "Callum"
+        ],
+        "correctAnswer": "Bailey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2014/6847.htm"
+        ]
+    },
+    {
+        "id": "tv_62675",
+        "question": "What does Sonya recommend on her parenting blog to soothe a teething baby?",
+        "answers": [
+            "A chilled spoon",
+            "Frozen fruit",
+            "A damp flannel",
+            "A wooden teething ring"
+        ],
+        "correctAnswer": "Frozen fruit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2014/6872.htm"
+        ]
+    },
+    {
+        "id": "tv_62676",
+        "question": "Who directed Daniel Robinson’s arrival episode?",
+        "answers": [
+            "Tony Osicka",
+            "Chris Adshead",
+            "Scott Major",
+            "Declan Eames"
+        ],
+        "correctAnswer": "Scott Major",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2014/6872.htm"
+        ]
+    },
+    {
+        "id": "tv_62677",
+        "question": "Which pair return to Ramsay Street in Callum’s departure episode?",
+        "answers": [
+            "Izzy and Holly",
+            "Lauren and Mason",
+            "Terese and Josh",
+            "Libby and Ben"
+        ],
+        "correctAnswer": "Libby and Ben",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2014/6904.htm"
+        ]
+    },
+    {
+        "id": "tv_62678",
+        "question": "How is Nate Kinski related to Susan’s late husband Alex?",
+        "answers": [
+            "He is his son",
+            "He is his nephew",
+            "He is his cousin",
+            "He is his brother"
+        ],
+        "correctAnswer": "He is his nephew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2014/6951.htm"
+        ]
+    },
+    {
+        "id": "tv_62679",
+        "question": "Where does Sheila send Naomi on holiday to help her get over Toadie?",
+        "answers": [
+            "Fiji",
+            "Bali",
+            "Hawaii",
+            "Tahiti"
+        ],
+        "correctAnswer": "Hawaii",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Location",
+            "Source: https://perfectblend.net/magic/2014/7020.htm"
+        ]
+    },
+    {
+        "id": "tv_62680",
+        "question": "Which former boss of Terese does Paul bring back into her life in episode 7020?",
+        "answers": [
+            "Nate",
+            "Montague",
+            "Mason",
+            "Ezra"
+        ],
+        "correctAnswer": "Ezra",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2014",
+            "Neighbours (2014)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/2014/7020.htm"
+        ]
     }
 ];
