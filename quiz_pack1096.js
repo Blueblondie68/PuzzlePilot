@@ -661,5 +661,93 @@ module.exports = [
             "Awards",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62681",
+        "question": "Who played Go-Go Riley during the 20th-anniversary week?",
+        "answers": [
+            "Kate Cole",
+            "Joy Chambers",
+            "Carla Bonner",
+            "Pippa Black"
+        ],
+        "correctAnswer": "Kate Cole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2005",
+            "Neighbours (2005)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=4775&year=2005"
+        ]
+    },
+    {
+        "id": "tv_62682",
+        "question": "Which woman does Joe tell Sky and Harold he has split up with in the anniversary episode?",
+        "answers": [
+            "Lyn",
+            "Celia",
+            "Kerry",
+            "Melanie"
+        ],
+        "correctAnswer": "Celia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2005",
+            "Neighbours (2005)",
+            "Relationship",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=4775&year=2005"
+        ]
+    },
+    {
+        "id": "tv_62683",
+        "question": "Who returns as Lance Wilkinson in the last instalment of the 20th-anniversary week?",
+        "answers": [
+            "Ian Rawlings",
+            "Terence Donovan",
+            "Andrew Bibby",
+            "Mark Little"
+        ],
+        "correctAnswer": "Andrew Bibby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2005",
+            "Neighbours (2005)",
+            "Return",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=4775&year=2005"
+        ]
+    },
+    {
+        "id": "tv_62684",
+        "question": "Who wrote the last episode of the 20th-anniversary week, episode 4775?",
+        "answers": [
+            "Peter Mattessi",
+            "John Hanlon",
+            "Katrina Foster",
+            "Jeff Truman"
+        ],
+        "correctAnswer": "Jeff Truman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2005",
+            "Neighbours (2005)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=4775&year=2005"
+        ]
     }
 ];
