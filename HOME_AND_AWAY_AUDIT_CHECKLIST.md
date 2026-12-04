@@ -234,6 +234,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | 2021 | 1044 | 26 | Colby and Kieran, the Paratas, Susie, Justin and Leah, Tori’s wedding, Cash, the challenges and the finale | Committed |
 | 2022 | 1046 | 26 | Ryder and Theo, the Paratas, Salt, Tex, Lyrik, Ziggy, Marilyn and Heather, Bree, the finale and Logies | Committed |
 | 2023 | 1048 | 28 | Wedding crash, Mali and Rose, Lyrik, Vita Nova, the sisters, Levi, the camping cliffhanger and Logies | Committed |
+| 2024 | 1050 | 29 | The camping aftermath, Stevie and Valerie, Bronte, Perri, Felicity’s organ donation, the Fowlers, the resort finale, cast and Logies | Committed |
 
 
 ### 2018
@@ -272,4 +273,10 @@ Australian episodes 7946–8175 span 9 January to 29 November. The individual fi
 
 Pack 1048 uses IDs tv_61529–tv_61556. Four distinct options per question, IDs and normalised wording were checked against 1,034 available pack-file versions.
 
-Next year is 2024, candidate Pack 1050. The next candidate ID is tv_61557.
+### 2024
+
+Australian episodes 8176–8405 span 8 January to 20 November. Individual recaps and casting reports provide details beyond the monthly previews, including the finale’s single-episode and telemovie credits. Scene coverage remains uneven across the run.
+
+Pack 1050 uses IDs tv_61557–tv_61585. Four distinct options per question, IDs and normalised wording were checked against 1,035 available pack-file versions.
+
+Next year is 2025, candidate Pack 1052. The next candidate ID is tv_61586.
