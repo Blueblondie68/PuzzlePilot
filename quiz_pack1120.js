@@ -1,0 +1,203 @@
+// PuzzlePilot — Pack 1120: Neighbours television audit
+'use strict';
+
+module.exports = [
+    {
+        "id": "tv_62463",
+        "question": "What business lease does Shane buy before moving his family to Erinsborough?",
+        "answers": [
+            "Harold’s",
+            "The Waterhole",
+            "The garage",
+            "Lassiter’s reception"
+        ],
+        "correctAnswer": "Harold’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Business",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7586&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62464",
+        "question": "Which two daughters arrive with Dipi Rebecchi in 2017?",
+        "answers": [
+            "Rani and Kirsha",
+            "Yashvi and Kirsha",
+            "Yashvi and Xanthe",
+            "Kirsha and Nell"
+        ],
+        "correctAnswer": "Yashvi and Kirsha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7586&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62465",
+        "question": "Which actress is credited as Mishti Sharma when Shane’s family arrives?",
+        "answers": [
+            "Sharon Johal",
+            "Olivia Junkeer",
+            "Scarlet Vas",
+            "Vani Dhir"
+        ],
+        "correctAnswer": "Scarlet Vas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7586&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62466",
+        "question": "Who plays Myra Blumberg in the episode that introduces Dipi and her daughters?",
+        "answers": [
+            "Scarlet Vas",
+            "Vani Dhir",
+            "Sharon Johal",
+            "Anita Torrance"
+        ],
+        "correctAnswer": "Anita Torrance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7586&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62467",
+        "question": "Who wrote episode 7586, the arrival of Dipi, Yashvi and Kirsha?",
+        "answers": [
+            "Sandy Webster",
+            "Sarah Mayberry",
+            "Paul Gartside",
+            "Emma J. Steele"
+        ],
+        "correctAnswer": "Sarah Mayberry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7586&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62468",
+        "question": "Which Brennan sibling is in Paris in episode 7723?",
+        "answers": [
+            "Mark",
+            "Tyler",
+            "Aaron",
+            "Chloe"
+        ],
+        "correctAnswer": "Aaron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Episode event",
+            "Source: https://www.neighboursepisodes.com/index.php?year=2017"
+        ]
+    },
+    {
+        "id": "tv_62469",
+        "question": "Whose vow renewal does Angie offer to support after Dipi challenges her?",
+        "answers": [
+            "Karl and Susan’s",
+            "Paige and Jack’s",
+            "Brad and Lauren’s",
+            "Sonya and Toadie’s"
+        ],
+        "correctAnswer": "Sonya and Toadie’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Relationship",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7750&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62470",
+        "question": "Who played Detective Bill Graves in the 2017 finale?",
+        "answers": [
+            "Robert Grubb",
+            "Paul Ireland",
+            "Nicholas Coghlan",
+            "Donnie Baxter"
+        ],
+        "correctAnswer": "Robert Grubb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7750&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62471",
+        "question": "Who wrote the 2017 Australian finale?",
+        "answers": [
+            "Sarah Mayberry",
+            "Paul Gartside",
+            "Sandy Webster",
+            "Sam Meikle"
+        ],
+        "correctAnswer": "Sandy Webster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7750&year=2017"
+        ]
+    }
+];
