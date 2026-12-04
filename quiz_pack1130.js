@@ -221,5 +221,49 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8903&year=2022"
         ]
+    },
+    {
+        "id": "tv_62564",
+        "question": "Whose Ramsay Street home is the only one off the market at the start of the 2022 finale?",
+        "answers": [
+            "The Kennedys’",
+            "The Robinsons’",
+            "The Brennans’",
+            "The Rebecchis’"
+        ],
+        "correctAnswer": "The Kennedys’",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Property",
+            "Source: https://www.nine.com.au/entertainment/celebrity/neighbours-finale-highlights-final-episode-20220728-p5phw8.html"
+        ]
+    },
+    {
+        "id": "tv_62565",
+        "question": "Which three of Toadie’s children come down the aisle before him in his wedding to Melanie?",
+        "answers": [
+            "Nell, Hugo and Ben",
+            "Callum, Nell and Hugo",
+            "Callum, Nell and Jimmy",
+            "Callum, Bailey and Hugo"
+        ],
+        "correctAnswer": "Callum, Nell and Hugo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Wedding",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8903&year=2022"
+        ]
     }
 ];
