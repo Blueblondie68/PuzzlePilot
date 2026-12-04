@@ -595,5 +595,709 @@ module.exports = [
             "Community",
             "Source: https://www.backtothebay.net/news/2024/12/12/neighbours-spoilers-full-details-on-neighbours-2024-season-finale/"
         ]
+    },
+    {
+        "id": "tv_63750",
+        "question": "Who writes a character reference for Melanie when she faces an extradition interview?",
+        "answers": [
+            "Paul",
+            "Krista",
+            "Toadie",
+            "Leo"
+        ],
+        "correctAnswer": "Toadie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8964&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63751",
+        "question": "Who wrote the first Australian episode broadcast in 2024?",
+        "answers": [
+            "Megan Palinkas",
+            "Paul Gartside",
+            "Stephen Vagg",
+            "Megan Herbert"
+        ],
+        "correctAnswer": "Megan Herbert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8964&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63752",
+        "question": "Where does Krista become trapped after Chelsea tells her there have been complaints?",
+        "answers": [
+            "In the hotel sauna",
+            "In the penthouse lift",
+            "In the laundry",
+            "In the hotel kitchen"
+        ],
+        "correctAnswer": "In the hotel sauna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9014&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63753",
+        "question": "Which staff member does Krista dismiss after getting Paul’s approval?",
+        "answers": [
+            "Billie Alessio",
+            "Penny Shrewster",
+            "Tess Carmichael",
+            "Moira Tohu"
+        ],
+        "correctAnswer": "Penny Shrewster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9014&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63754",
+        "question": "Whose voice is credited as David Tanaka in episode 9015 after the character’s death?",
+        "answers": [
+            "Tim Kano",
+            "Matt Wilson",
+            "Takaya Honda",
+            "Shiv Palekar"
+        ],
+        "correctAnswer": "Takaya Honda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9015&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63755",
+        "question": "Where does Holly find the map Felix left behind for the robbery?",
+        "answers": [
+            "In a toolbox",
+            "In a glove compartment",
+            "In a coat pocket",
+            "In a book"
+        ],
+        "correctAnswer": "In a book",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9019&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63756",
+        "question": "What falls on Andrew when JJ backs the van into it?",
+        "answers": [
+            "Scaffolding",
+            "A ladder",
+            "A timber fence",
+            "A stack of bricks"
+        ],
+        "correctAnswer": "Scaffolding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9019&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63757",
+        "question": "What does Andrew tell the victims was used to invade their privacy during the deepfake storyline?",
+        "answers": [
+            "A stolen hotel key card",
+            "Malware",
+            "A hidden drone",
+            "Cloned bank cards"
+        ],
+        "correctAnswer": "Malware",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9022&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63758",
+        "question": "Who directed the 2024 episode in which Chelsea’s scheming is exposed, with Kate Kendall as mentor director?",
+        "answers": [
+            "Grace Feng Fang Juan",
+            "Eugenie Muggleton",
+            "Lara Köse",
+            "Iain Pirret"
+        ],
+        "correctAnswer": "Lara Köse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9038&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63759",
+        "question": "Who directed episode 9059, in which Andrew tells Leo about another poisoning?",
+        "answers": [
+            "Kate Kendall",
+            "Tony Osicka",
+            "Lara Köse",
+            "Grace Feng Fang Juan"
+        ],
+        "correctAnswer": "Grace Feng Fang Juan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9059&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63760",
+        "question": "Whom does Holly catch in the act and identify as the mystery poisoner?",
+        "answers": [
+            "Gavin Bowman",
+            "Logan Shembri",
+            "Haz Devkar",
+            "Heath Royce"
+        ],
+        "correctAnswer": "Gavin Bowman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9068&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63761",
+        "question": "Where does Sky want to take Harold when she worries he has not settled at Eirini Rising?",
+        "answers": [
+            "Colac",
+            "Port Douglas",
+            "Byron Bay",
+            "Daylesford"
+        ],
+        "correctAnswer": "Port Douglas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Family",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9071&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63762",
+        "question": "What does Aaron suggest Cara study as she considers a new direction?",
+        "answers": [
+            "Nursing",
+            "Teaching",
+            "IT",
+            "Accounting"
+        ],
+        "correctAnswer": "IT",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9071&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63763",
+        "question": "What theme does Wendy choose for the party at number 26 that Andrew and Sadie walk in on?",
+        "answers": [
+            "An eighties disco",
+            "Hollywood films",
+            "A masked ball",
+            "Traffic lights"
+        ],
+        "correctAnswer": "Traffic lights",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Community",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9079&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63764",
+        "question": "Who played Eirini Rising resident Moira Tohu?",
+        "answers": [
+            "Robyn Arthur",
+            "Joyce Jacobs",
+            "Sally-Anne Upton",
+            "Denise Drysdale"
+        ],
+        "correctAnswer": "Robyn Arthur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9080&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63765",
+        "question": "Which business does Toadie learn will have to close for its site to be rented out?",
+        "answers": [
+            "Harold’s Café",
+            "Sonya’s nursery",
+            "The Waterhole",
+            "The garage"
+        ],
+        "correctAnswer": "Sonya’s nursery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Businesses",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9080&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63766",
+        "question": "Who tells Remi that Dex helped Cara cheat on her coursework?",
+        "answers": [
+            "JJ",
+            "Andrew",
+            "Haz",
+            "Nell"
+        ],
+        "correctAnswer": "Haz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "School",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9091&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63767",
+        "question": "What is the name of the cattle station in the outback storyline involving Heath and Holly?",
+        "answers": [
+            "River Bend Station",
+            "Glenrowan Station",
+            "Emu Creek Station",
+            "Warrawee Station"
+        ],
+        "correctAnswer": "Warrawee Station",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Locations",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9099&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63768",
+        "question": "Who shared the directing credit on episode 9099, set at Warrawee Station, with Kate Kendall?",
+        "answers": [
+            "Scott Major",
+            "Tony Osicka",
+            "Chris Adshead",
+            "Eugenie Muggleton"
+        ],
+        "correctAnswer": "Scott Major",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9099&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63769",
+        "question": "In which city is Mackenzie offered a job shortly before marrying Haz?",
+        "answers": [
+            "London",
+            "Paris",
+            "New York",
+            "Sydney"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9105&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63770",
+        "question": "Who wrote Haz and Mackenzie’s wedding episode?",
+        "answers": [
+            "Jason Herbison",
+            "Stephen Vagg",
+            "Shane Isheev",
+            "Ceinwen Langley"
+        ],
+        "correctAnswer": "Shane Isheev",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9113&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63771",
+        "question": "How does Byron try to keep Vera away from Haz and Mackenzie’s wedding?",
+        "answers": [
+            "He tells her the venue has changed",
+            "He offers her a free hotel stay elsewhere",
+            "He tells her the wedding is cancelled",
+            "He sends her an invitation with a later date"
+        ],
+        "correctAnswer": "He sends her an invitation with a later date",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9114&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63772",
+        "question": "Which skill does Byron practise for the Boylesque fundraiser?",
+        "answers": [
+            "Juggling",
+            "Tap dancing",
+            "Singing",
+            "Ventriloquism"
+        ],
+        "correctAnswer": "Juggling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Community",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9125&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63773",
+        "question": "Which Eirini Rising resident starts a petition to cancel the Boylesque revue?",
+        "answers": [
+            "Hilary Robinson",
+            "Moira Tohu",
+            "Harold Bishop",
+            "Vera Punt"
+        ],
+        "correctAnswer": "Moira Tohu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Community",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9130&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63774",
+        "question": "What does Wendy suggest she and Andrew try after their dispute about Quinn and the siege?",
+        "answers": [
+            "A trial separation",
+            "A holiday in Sydney",
+            "Marriage counselling",
+            "A university class together"
+        ],
+        "correctAnswer": "Marriage counselling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Relationships",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9130&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63775",
+        "question": "Which house does Vera move into when she says she has nowhere to live?",
+        "answers": [
+            "Number 24",
+            "Number 26",
+            "Number 30",
+            "Number 32"
+        ],
+        "correctAnswer": "Number 32",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Households",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9140&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63776",
+        "question": "Who caused the gas leak at Eirini Rising that Paul tries to cover up?",
+        "answers": [
+            "Terese",
+            "Susan",
+            "Vic",
+            "Cara"
+        ],
+        "correctAnswer": "Terese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9140&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63777",
+        "question": "In which region does Vic buy a pub that Melanie is excited about?",
+        "answers": [
+            "The Gold Coast",
+            "Gippsland",
+            "The Hunter Valley",
+            "The Blue Mountains"
+        ],
+        "correctAnswer": "Gippsland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Businesses",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9141&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63778",
+        "question": "What kind of apprenticeship does Max say he was doing before his hospitality trial?",
+        "answers": [
+            "Electrician",
+            "Carpenter",
+            "Mechanic",
+            "Plumber"
+        ],
+        "correctAnswer": "Mechanic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9151&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63779",
+        "question": "What project does Yaz offer Holly work on after Holly quits Lassiter’s?",
+        "answers": [
+            "A food festival",
+            "A fashion show",
+            "A photography exhibition",
+            "A light festival"
+        ],
+        "correctAnswer": "A light festival",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Work",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9158&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63780",
+        "question": "What does Trevor find in an abandoned bumbag by the lake that worries Krista?",
+        "answers": [
+            "Sebastian’s passport",
+            "Sebastian’s driving licence",
+            "Sebastian’s phone",
+            "Sebastian’s wedding ring"
+        ],
+        "correctAnswer": "Sebastian’s passport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Storylines",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=9158&year=2024"
+        ]
+    },
+    {
+        "id": "tv_63781",
+        "question": "Who won Best Daytime Star at the 2024 Inside Soap Awards for playing Toadie Rebecchi?",
+        "answers": [
+            "Alan Fletcher",
+            "Ryan Moloney",
+            "Stefan Dennis",
+            "Tim Kano"
+        ],
+        "correctAnswer": "Ryan Moloney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2024",
+            "Neighbours (2024)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/neighbours/a62427425/neighbours-spoilers-ryan-moloney-inside-soap-awards/"
+        ]
     }
 ];
