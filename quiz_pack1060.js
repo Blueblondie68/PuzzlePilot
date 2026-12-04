@@ -507,5 +507,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1987/0637.htm"
         ]
+    },
+    {
+        "id": "tv_62113",
+        "question": "Which category did Anne Charleston win at the 1987 Penguin Awards for Neighbours?",
+        "answers": [
+            "Best Performance by an Actress in a Series",
+            "Best New Talent",
+            "Best Performance in a Telemovie",
+            "Best Comedy Performance"
+        ],
+        "correctAnswer": "Best Performance by an Actress in a Series",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
