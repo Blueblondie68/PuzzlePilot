@@ -1,13 +1,13 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "115 provisional written questions. Added 28 source-backed draft items covering Hall of Fame, TV/film, recording credits, songwriting, 2026 Record Store Day box, and RIAA certification. Earlier questions require independent item-level review and all cross-bank checks. New additions internally validated for IDs, normalised stems, four distinct options and answer membership. No master or loader change.",
+  "status": "127 provisional written questions; 12 additional facts; targeted chart and release-credit review, two stems revised; More Than This Hot 100 peak resolved using two chart archives. Archive loaded 901 packs / 94,498 questions with no artist/member literal matches; candidate-wide ID and normalised wording comparison pending. No master or loader changes.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
   "proposedIds": {
     "first": "music_21319",
-    "last": "music_21433",
+    "last": "music_21445",
     "status": "provisional"
   },
   "questions": [
@@ -168,7 +168,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Members",
-        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+        "Source: https://en.wikipedia.org/wiki/Human_Conflict_Number_Five"
       ],
       "dailyEligible": true
     },
@@ -444,7 +444,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://www.chartvault.fm/album/12860/in-my-tribe-10-000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -467,7 +467,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -950,7 +950,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Live albums",
-        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+        "Source: https://10000maniacs1.bandcamp.com/album/playing-favorites"
       ],
       "dailyEligible": true
     },
@@ -1226,7 +1226,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "B-sides",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10%2C000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -1387,7 +1387,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Rarities",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+        "Source: https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd"
       ],
       "dailyEligible": true
     },
@@ -1410,7 +1410,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Rarities",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+        "Source: https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd"
       ],
       "dailyEligible": true
     },
@@ -2169,7 +2169,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
       ],
       "dailyEligible": true
     },
@@ -2238,7 +2238,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
       ],
       "dailyEligible": true
     },
@@ -2261,7 +2261,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
       ],
       "dailyEligible": true
     },
@@ -2284,7 +2284,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
       ],
       "dailyEligible": true
     },
@@ -2338,7 +2338,7 @@
       "id": "music_21420",
       "category": "Music",
       "topic": "10,000 Maniacs",
-      "question": "Which 10,000 Maniacs album reached number 28 on the Billboard 200 in 1992?",
+      "question": "Which 1992 album by 10,000 Maniacs reached number 28 on the Billboard 200?",
       "answers": [
         "In My Tribe",
         "Blind Man's Zoo",
@@ -2353,7 +2353,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -2399,7 +2399,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Production",
-        "Source: https://www.qobuz.com/au-en/album/love-among-the-ruins-10000-maniacs/0072064250092"
+        "Source: https://www.allmusic.com/album/love-among-the-ruins-mw0000594380"
       ],
       "dailyEligible": true
     },
@@ -2568,7 +2568,7 @@
       "id": "music_21430",
       "category": "Music",
       "topic": "10,000 Maniacs",
-      "question": "What was the title of the 10,000 Maniacs box set issued for Record Store Day Black Friday in November 2026?",
+      "question": "Complete the title of the 2026 Record Store Day box set: ___: The Complete Elektra Studio Albums.",
       "answers": [
         "Playing Favorites",
         "Candy Everybody Wants",
@@ -2655,13 +2655,285 @@
         "Source: https://maniacs.com/about"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21434",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What position did 10,000 Maniacs' More Than This reach on the Billboard Hot 100?",
+      "answers": [
+        "35",
+        "25",
+        "15",
+        "24"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/song/4204/more-than-this-10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21435",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the UK Singles Chart peak of 10,000 Maniacs' version of Because the Night?",
+      "answers": [
+        "65",
+        "35",
+        "45",
+        "55"
+      ],
+      "correctAnswer": "65",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21436",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 1989 10,000 Maniacs single reached number 93 in the UK?",
+      "answers": [
+        "Trouble Me",
+        "Like the Weather",
+        "You Happy Puppet",
+        "Eat for Two"
+      ],
+      "correctAnswer": "Eat for Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21437",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which live album by 10,000 Maniacs reached number 40 on the UK Albums Chart in 1993?",
+      "answers": [
+        "Live Twenty-Five",
+        "Extended Versions",
+        "MTV Unplugged",
+        "Playing Favorites"
+      ],
+      "correctAnswer": "MTV Unplugged",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21438",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the Billboard Modern Rock Tracks peak of Trouble Me by 10,000 Maniacs?",
+      "answers": [
+        "11",
+        "3",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21439",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the working title of the 10,000 Maniacs album Our Time in Eden?",
+      "answers": [
+        "African Violet Society",
+        "The Painted Desert",
+        "The Wishing Chair",
+        "The Earth Pressed Flat"
+      ],
+      "correctAnswer": "African Violet Society",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21440",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which instrument did Mary Ramsey play on How You've Grown from Our Time in Eden?",
+      "answers": [
+        "Cello",
+        "Flute",
+        "Harp",
+        "Viola"
+      ],
+      "correctAnswer": "Viola",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21441",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song did John Lombardo sing on the 2016 10,000 Maniacs live album Playing Favorites?",
+      "answers": [
+        "Because the Night",
+        "These Are Days",
+        "My Mother the War",
+        "Trouble Me"
+      ],
+      "correctAnswer": "My Mother the War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://10000maniacs1.bandcamp.com/album/playing-favorites"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21442",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "At which Jamestown venue was the live album Playing Favorites recorded?",
+      "answers": [
+        "Radio City Music Hall",
+        "Reg Lenna Center for the Arts",
+        "Madison Square Garden",
+        "Beacon Theatre"
+      ],
+      "correctAnswer": "Reg Lenna Center for the Arts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://www.allmusic.com/album/mw0002937731"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21443",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Cat Stevens cover, removed from later editions of In My Tribe, appears on Campfire Songs?",
+      "answers": [
+        "Peace Train",
+        "Wild World",
+        "Moonshadow",
+        "Morning Has Broken"
+      ],
+      "correctAnswer": "Peace Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://www.allmusic.com/album/mw0000325399"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21444",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which early outtake was included on the rarities disc of Campfire Songs?",
+      "answers": [
+        "The Painted Desert",
+        "Gold Rush Brides",
+        "Jubilee",
+        "Poppy Selling Man"
+      ],
+      "correctAnswer": "Poppy Selling Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://www.allmusic.com/album/mw0000325399"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21445",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which horror film inspired the band name 10,000 Maniacs?",
+      "answers": [
+        "The Gore Gore Girls",
+        "Color Me Blood Red",
+        "Two Thousand Maniacs!",
+        "Blood Feast"
+      ],
+      "correctAnswer": "Two Thousand Maniacs!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/10%2C000_Maniacs"
+      ],
+      "dailyEligible": true
     }
   ],
   "heldForSourceReview": [
-    {
-      "fact": "More Than This US Hot 100 peak",
-      "reason": "Band biography reports Billboard 24 without chart specificity; ChartVault Hot 100 reports 25; verify primary Billboard chart before using."
-    },
     {
       "fact": "Early release label",
       "reason": "Official bio calls it Christian Burial Music; discography lists Mark Records; verify original release credits."
@@ -2669,6 +2941,10 @@
     {
       "fact": "Date of Natalie Merchant departure relative to MTV Unplugged release",
       "reason": "Band biography and AllMusic conflict; check contemporary reporting."
+    },
+    {
+      "id": "music_21429",
+      "reason": "Verify certification independently and exclude other correct options before approval."
     }
   ],
   "remaining": [
@@ -2695,6 +2971,11 @@
       "https://maniacs.com/about",
       "https://www.qobuz.com/au-en/album/love-among-the-ruins-10000-maniacs/0072064250092",
       "https://en.wikipedia.org/wiki/10,000_Maniacs"
-    ]
+    ],
+    "archivePackCount": 901,
+    "archiveQuestionCount": 94498,
+    "archiveMaxMusicId": 20705,
+    "artistAliasLiteralMatches": 0,
+    "latestTargetedSourceUpdates": 29
   }
 }
