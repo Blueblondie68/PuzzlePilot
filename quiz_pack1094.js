@@ -639,5 +639,49 @@ module.exports = [
             "Episode event",
             "Source: https://perfectblend.net/magic/2004/4630.htm"
         ]
+    },
+    {
+        "id": "tv_62289",
+        "question": "Where was Gus working under Max before he turned up in Erinsborough?",
+        "answers": [
+            "On an oil rig in the Timor Gap",
+            "At a mine near Bendigo",
+            "At a hotel in Darwin",
+            "In a shipyard in Brisbane"
+        ],
+        "correctAnswer": "On an oil rig in the Timor Gap",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Occupation",
+            "Source: https://perfectblend.net/neighbourhood/bio/cleary-gus.htm"
+        ]
+    },
+    {
+        "id": "tv_62290",
+        "question": "Who played Brazilian soap star Alessandro Cortes during his 2004 visit?",
+        "answers": [
+            "Marco Pio Venturini",
+            "Ivan Ricart",
+            "Simon Mallory",
+            "Ben Barrack"
+        ],
+        "correctAnswer": "Ivan Ricart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/cortes-alessandro.htm"
+        ]
     }
 ];
