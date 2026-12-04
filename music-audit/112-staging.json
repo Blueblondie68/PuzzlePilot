@@ -1,11 +1,11 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "Expanded sourced research pass. Selected first-pass facts reviewed and corrected; internal question structure and exact wording uniqueness validated. Full cross-bank and staging comparisons remain open. Not connected.",
+  "status": "127 provisional written questions. Verified additional album credits against track listings, 1997 nominations against UPI, EP details against Rated R&B, and tour announcement against promoter. Internal uniqueness and schema checks passed; full cross-bank and other staging comparisons and broader factual review remain open. Loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
-    "last": "music_20997",
+    "last": "music_21022",
     "status": "Provisional, beyond archive's highest music ID (20705) and master Pack 871's final ID (20895). Other staging files not yet checked."
   },
   "questions": [
@@ -1132,7 +1132,7 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
       ],
       "dailyEligible": true
     },
@@ -1155,7 +1155,7 @@
         "Artist: 112",
         "R&B",
         "Members",
-        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
       ],
       "dailyEligible": true
     },
@@ -1178,7 +1178,7 @@
         "Artist: 112",
         "R&B",
         "Singles",
-        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
       ],
       "dailyEligible": true
     },
@@ -1513,9 +1513,9 @@
         "Daron Jones",
         "Tim Kelley",
         "Mario Winans",
-        "Leslie Braithwaite"
+        "Leslie Brathwaite"
       ],
-      "correctAnswer": "Leslie Braithwaite",
+      "correctAnswer": "Leslie Brathwaite",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -1523,7 +1523,7 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Room_112"
+        "Source: https://music.apple.com/us/song/79039095"
       ],
       "dailyEligible": true
     },
@@ -1730,7 +1730,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/2005_Soul_Train_Music_Awards"
       ],
       "dailyEligible": true
     },
@@ -1753,7 +1753,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/2005_Soul_Train_Music_Awards"
       ],
       "dailyEligible": true
     },
@@ -2144,7 +2144,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.grammy.com/awards/categories/best-rap-performance-by-a-duo-or-group/1998/"
+        "Source: https://www.grammy.com/artists/112/14644/"
       ],
       "dailyEligible": true
     },
@@ -2167,7 +2167,7 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/112"
+        "Source: https://www.deseret.com/1997/9/5/19332249/winners-at-1997-mtv-video-music-awards/"
       ],
       "dailyEligible": true
     },
@@ -2328,7 +2328,7 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
       ],
       "dailyEligible": true
     },
@@ -2351,7 +2351,582 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20998",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which member of Boyz II Men co-produced Now That We're Done for 112's debut album?",
+      "answers": [
+        "Wanya Morris",
+        "Shawn Stockman",
+        "Nathan Morris",
+        "Michael McCary"
+      ],
+      "correctAnswer": "Wanya Morris",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20999",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who co-produced Cupid with Daron Jones?",
+      "answers": [
+        "Mario Winans",
+        "Arnold Hennings",
+        "Stevie J",
+        "Younglord"
+      ],
+      "correctAnswer": "Arnold Hennings",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21000",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a track on 112's debut album: Call My ___.",
+      "answers": [
+        "Heart",
+        "Number",
+        "Name",
+        "Love"
+      ],
+      "correctAnswer": "Name",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21001",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which songwriting partner of Hal David is credited on 112's Call My Name?",
+      "answers": [
+        "Carole King",
+        "Neil Sedaka",
+        "Paul Anka",
+        "Burt Bacharach"
+      ],
+      "correctAnswer": "Burt Bacharach",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21002",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a track on 112's debut album: Can I ___ You.",
+      "answers": [
+        "Touch",
+        "Hold",
+        "See",
+        "Trust"
+      ],
+      "correctAnswer": "Touch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21003",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which duo produced Come See Me on 112's debut album?",
+      "answers": [
+        "Dre & Vidal",
+        "Tim & Bob",
+        "The Neptunes",
+        "Jimmy Jam & Terry Lewis"
+      ],
+      "correctAnswer": "Tim & Bob",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21004",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who produced Do What You Gotta Do on 112's Part III?",
+      "answers": [
+        "Mario Winans",
+        "Stevie J",
+        "R. Kelly",
+        "Teddy Riley"
+      ],
+      "correctAnswer": "R. Kelly",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21005",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which member of 112 is the sole credited songwriter on Player from Part III?",
+      "answers": [
+        "Michael Keith",
+        "Q Parker",
+        "Slim",
+        "Daron Jones"
+      ],
+      "correctAnswer": "Daron Jones",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21006",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the 112 song title from Part III: All I Want Is ___.",
+      "answers": [
+        "You",
+        "Love",
+        "More",
+        "Forever"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21007",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of the final track on 112's standard Part III album: Still in ___.",
+      "answers": [
+        "Touch",
+        "Love",
+        "Time",
+        "Dreams"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21008",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper joined Ludacris on the Hot & Wet album remix of the title track?",
+      "answers": [
+        "Nelly",
+        "Ja Rule",
+        "Chingy",
+        "Beanie Sigel"
+      ],
+      "correctAnswer": "Chingy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21009",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a track from 112's Hot & Wet: Knock U ___.",
+      "answers": [
+        "Out",
+        "Back",
+        "Over",
+        "Down"
+      ],
+      "correctAnswer": "Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21010",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a Hot & Wet interlude by 112: I Belong to ___.",
+      "answers": [
+        "You",
+        "Him",
+        "Her",
+        "Us"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21011",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which singer credited as Usher Raymond co-wrote Last to Know for 112's Pleasure & Pain album?",
+      "answers": [
+        "Ne-Yo",
+        "Usher",
+        "Joe",
+        "Mario"
+      ],
+      "correctAnswer": "Usher",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21012",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which production team is credited on My Mistakes from 112's Pleasure & Pain?",
+      "answers": [
+        "The Neptunes",
+        "Tim & Bob",
+        "The Track Boyz",
+        "Dre & Vidal"
+      ],
+      "correctAnswer": "The Track Boyz",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21013",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper guests on If I Hit from 112's Pleasure & Pain?",
+      "answers": [
+        "Mase",
+        "Lil' Zane",
+        "Twista",
+        "T.I."
+      ],
+      "correctAnswer": "T.I.",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21014",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper-producer features on The Way from 112's Pleasure & Pain?",
+      "answers": [
+        "Jermaine Dupri",
+        "Sean Combs",
+        "Timbaland",
+        "Dr. Dre"
+      ],
+      "correctAnswer": "Jermaine Dupri",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21015",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 album was the first to carry a Parental Advisory label?",
+      "answers": [
+        "Room 112",
+        "Pleasure & Pain",
+        "Part III",
+        "Hot & Wet"
+      ],
+      "correctAnswer": "Pleasure & Pain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21016",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 song was nominated for Best R&B/Soul Single by a group, band or duo at the 1997 Soul Train Music Awards?",
+      "answers": [
+        "Cupid",
+        "Love Me",
+        "Only You",
+        "Anywhere"
+      ],
+      "correctAnswer": "Only You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21017",
+      "category": "Music",
+      "topic": "112",
+      "question": "How many nominations did 112 receive for the 1997 Soul Train Music Awards?",
+      "answers": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21018",
+      "category": "Music",
+      "topic": "112",
+      "question": "How many tracks are on 112's 2020 Forever EP, including its intro and interludes?",
+      "answers": [
+        "9",
+        "4",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "EPs",
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21019",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 2017 Faith Evans and Notorious B.I.G. album features 112 on Crazy (Interlude)?",
+      "answers": [
+        "Life After Death",
+        "The King & I",
+        "Faithfully",
+        "Keep the Faith"
+      ],
+      "correctAnswer": "The King & I",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21020",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which New Edition single from Home Again was co-written by members of 112?",
+      "answers": [
+        "I'm Still in Love with You",
+        "Hit Me Off",
+        "You Don't Have to Worry",
+        "One More Day"
+      ],
+      "correctAnswer": "You Don't Have to Worry",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21021",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Mario Winans album features Slim on You Knew?",
+      "answers": [
+        "Story of My Heart",
+        "Part III",
+        "Room 112",
+        "Hurt No More"
+      ],
+      "correctAnswer": "Hurt No More",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21022",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which city was announced as the final stop of the original 2025–26 Room 112 Tour schedule?",
+      "answers": [
+        "Atlanta",
+        "Chicago",
+        "Detroit",
+        "Las Vegas"
+      ],
+      "correctAnswer": "Atlanta",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Tours",
+        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
       ],
       "dailyEligible": true
     }
@@ -2372,6 +2947,12 @@
         "music_20904"
       ],
       "internal": "All IDs unique, all normalised stems unique, four distinct options and valid correct answers."
+    },
+    {
+      "archive": "Independent Node loading of recovered ZIP: all 901 packs, 94,498 questions, zero pack-load errors; maximum archived numeric music ID 20705. Confirmed relevant Pack 160 item music_14033 asks about Puff Daddy, not the Grammy category.",
+      "internal": "127 unique IDs and normalized stems; all questions have four distinct answer options and valid correct answers.",
+      "sourceCorrections": 10,
+      "added": 25
     }
   ],
   "relatedPacks": [
