@@ -309,5 +309,71 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2008/5605.htm"
         ]
+    },
+    {
+        "id": "tv_62688",
+        "question": "Whom does Bridget ask to accompany her to the school formal in 2008?",
+        "answers": [
+            "Chris Knight",
+            "Declan Napier",
+            "Ringo Brown",
+            "Zeke Kinski"
+        ],
+        "correctAnswer": "Chris Knight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2008",
+            "Neighbours (2008)",
+            "Relationship",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2008"
+        ]
+    },
+    {
+        "id": "tv_62689",
+        "question": "What does Chris give Bridget at the school formal?",
+        "answers": [
+            "A watch",
+            "A necklace",
+            "A ring",
+            "A brooch"
+        ],
+        "correctAnswer": "A necklace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2008",
+            "Neighbours (2008)",
+            "Minor storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2008"
+        ]
+    },
+    {
+        "id": "tv_62690",
+        "question": "Who discovers Chris unconscious during a picnic in Lassiter’s park?",
+        "answers": [
+            "Bridget",
+            "Taylah",
+            "Libby",
+            "Nicola"
+        ],
+        "correctAnswer": "Libby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2008",
+            "Neighbours (2008)",
+            "Episode event",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2008"
+        ]
     }
 ];
