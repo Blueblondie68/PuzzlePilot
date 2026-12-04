@@ -485,5 +485,27 @@ module.exports = [
             "Relationship",
             "Source: https://perfectblend.net/magic/1997/2995.htm"
         ]
+    },
+    {
+        "id": "tv_62279",
+        "question": "Who played Jacinta Myers, Amy’s school friend who takes a dislike to Lance?",
+        "answers": [
+            "Caroline Morgan",
+            "Rebecca Ritters",
+            "Jacinta Stapleton",
+            "Brooke Satchwell"
+        ],
+        "correctAnswer": "Caroline Morgan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/myers-jacinta.htm"
+        ]
     }
 ];
