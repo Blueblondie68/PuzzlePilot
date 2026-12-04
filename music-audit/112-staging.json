@@ -1,7 +1,7 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "161 written questions retained; all eight previously flagged facts corroborated with published sources. Additional album track, production and sample credits verified. Prior exact-match comparisons recorded; two revised stems and older heterogeneous staging records still require final comparison, and individual facts not reviewed in this pass remain subject to verification. Loader unchanged.",
+  "status": "143 written questions selected for master staging; 18 retained separately pending independent source confirmation. Prior archive and newer master checks recorded; two revised stems require targeted recheck. No picture clearance. Loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
@@ -3714,9 +3714,9 @@
     }
   ],
   "remaining": [
-    "Repeat exact checks for two previously revised stems, inspect heterogeneous staging records and remaining semantic candidates",
-    "Individual factual checks not independently completed across the entire pack",
-    "Licensed pictures and album covers unresolved"
+    "18 retained questions require independent source confirmation before later inclusion",
+    "Pictures and album-cover licensing",
+    "Older heterogeneous staging records and exhaustive semantic comparison not completed"
   ],
   "validation": [
     {
@@ -3819,6 +3819,31 @@
       ],
       "questionStemsChanged": 0,
       "sourceTagsUpdated": 12
+    },
+    {
+      "date": "2026-12-04",
+      "review": "Reopened album track credits, discography, Official Charts, Live Nation, Rated R&B, UPI and AllMusic. Selected conservative release subset; 18 questions withheld pending further independent confirmation, not deleted.",
+      "held": [
+        "music_20905",
+        "music_20918",
+        "music_20919",
+        "music_20947",
+        "music_20948",
+        "music_20955",
+        "music_20970",
+        "music_20971",
+        "music_20986",
+        "music_20987",
+        "music_20990",
+        "music_20994",
+        "music_21019",
+        "music_21020",
+        "music_21021",
+        "music_21042",
+        "music_21053",
+        "music_21056"
+      ],
+      "selected": 143
     }
   ],
   "relatedPacks": [
@@ -3827,5 +3852,24 @@
   "pictureCandidate": {
     "status": "No photograph with confirmed reusable licence found in targeted Wikimedia Commons/Flickr searches. Getty image results excluded. Further licensed image research remains open."
   },
-  "heldForSourceReview": []
+  "heldForSourceReview": [
+    "music_20905",
+    "music_20918",
+    "music_20919",
+    "music_20947",
+    "music_20948",
+    "music_20955",
+    "music_20970",
+    "music_20971",
+    "music_20986",
+    "music_20987",
+    "music_20990",
+    "music_20994",
+    "music_21019",
+    "music_21020",
+    "music_21021",
+    "music_21042",
+    "music_21053",
+    "music_21056"
+  ]
 }
