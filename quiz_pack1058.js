@@ -947,5 +947,49 @@ module.exports = [
             "Family storyline",
             "Source: https://perfectblend.net/neighbourhood/bio/mckinley-gavin.htm"
         ]
+    },
+    {
+        "id": "tv_62732",
+        "question": "What rolls into the path of Scott’s car just before it overturns in episode 392?",
+        "answers": [
+            "Sam’s pram",
+            "A wheelie bin",
+            "A shopping trolley",
+            "A bicycle"
+        ],
+        "correctAnswer": "Sam’s pram",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1986/0392.htm"
+        ]
+    },
+    {
+        "id": "tv_62733",
+        "question": "Who checks Scott’s breathing after the car overturns in episode 392?",
+        "answers": [
+            "Des Clarke",
+            "Clive Gibbons",
+            "Jim Robinson",
+            "Shane Ramsay"
+        ],
+        "correctAnswer": "Clive Gibbons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1986/0392.htm"
+        ]
     }
 ];
