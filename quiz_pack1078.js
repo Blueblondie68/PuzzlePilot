@@ -595,5 +595,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1996/2711.htm"
         ]
+    },
+    {
+        "id": "tv_62278",
+        "question": "Who played Leith Davidson, the performing arts course leader Stonie hopes to impress?",
+        "answers": [
+            "David Watson",
+            "Bruce Kilpatrick",
+            "Colin Handley",
+            "Robert Essex"
+        ],
+        "correctAnswer": "David Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/davidson-leith.htm"
+        ]
     }
 ];
