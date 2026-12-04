@@ -94,6 +94,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2010 | 1022 | 42 | Hugo and the smuggling aftermath, the 5,000th episode, the diner fire, Leah and Elijah, Rabbit, the Walkers and Scotts, Penn, Marilyn, the double wedding, cast and Logies | Committed |
 | 2011 | 1024 | 42 | Penn’s case, the Braxtons, Elijah’s family, Nicole and George, Hawaii, Irene, Sasha, the school storm, Charlie’s shooting, cast, titles and awards | Committed |
 | 2012 | 1026 | 40 | Charlie’s funeral, the Walkers, Irene’s singing, Danny and Casey, Dexter’s crash, Rocco, Roo and Harvey, Jamie and Adam, cast, titles and Logies | Committed |
+| 2013 | 1028 | 39 | Heath’s rescue aftermath, Casey and Zac, Gina and Jett, Romeo, April and Dexter, Sally and Pippa, the Sanctuary Lodge, school merger, finale, credits and awards | Committed |
 
 ### 1998
 
@@ -185,4 +186,10 @@ Australian episodes 5436–5660 ran from 23 January to 28 November. The monthly 
 
 Pack 1026 uses IDs tv_61152–tv_61191. New IDs and normalised wording were checked against 1,023 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2013, candidate Pack 1028. The next candidate ID is tv_61192.
+### 2013
+
+Australian episodes 5661–5885 ran from 21 January to 27 November. Monthly listings, individual episode summaries, the deaths register and anniversary reporting were used. The finale establishes the explosion cliffhanger, while deaths confirmed after the hiatus are assigned to the 2014 broadcast. Some archive entries are limited to brief synopses.
+
+Pack 1028 uses IDs tv_61192–tv_61230. New IDs and normalised wording were checked against 1,024 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2014, candidate Pack 1030. The next candidate ID is tv_61231.
