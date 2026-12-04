@@ -463,5 +463,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62230",
+        "question": "What illness does Karl diagnose when Madge sees him in episode 3000?",
+        "answers": [
+            "Flu",
+            "Pneumonia",
+            "Bronchitis",
+            "Glandular fever"
+        ],
+        "correctAnswer": "Flu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Milestone episode",
+            "Source: https://perfectblend.net/magic/1998/3000.htm"
+        ]
+    },
+    {
+        "id": "tv_62231",
+        "question": "What has Lou been putting into the jukebox to persuade people to use it?",
+        "answers": [
+            "Foreign coins",
+            "Washers",
+            "Arcade tokens",
+            "Buttons"
+        ],
+        "correctAnswer": "Washers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Business",
+            "Source: https://perfectblend.net/magic/1998/3000.htm"
+        ]
+    },
+    {
+        "id": "tv_62232",
+        "question": "Who directed the 3,000th episode of Neighbours?",
+        "answers": [
+            "David Myles",
+            "Gary Conway",
+            "Chris Adshead",
+            "Philip East"
+        ],
+        "correctAnswer": "Chris Adshead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1998/3000.htm"
+        ]
+    },
+    {
+        "id": "tv_62233",
+        "question": "Which of Philip’s children comes home for his wedding to Ruth while Debbie is away at her new job?",
+        "answers": [
+            "Andrew",
+            "Rick",
+            "Paul",
+            "Michael"
+        ],
+        "correctAnswer": "Michael",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1998/3109.htm"
+        ]
+    },
+    {
+        "id": "tv_62234",
+        "question": "Who wrote Philip and Ruth’s wedding episode?",
+        "answers": [
+            "Jeff Truman",
+            "Don Battye",
+            "Ian Coughlan",
+            "Ray Kolle"
+        ],
+        "correctAnswer": "Don Battye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1998/3109.htm"
+        ]
+    },
+    {
+        "id": "tv_62235",
+        "question": "Whom does Lou plan to visit when he asks Drew to look after the garage in the 1998 finale?",
+        "answers": [
+            "Lolly",
+            "Ling Mai",
+            "Lauren",
+            "Cheryl"
+        ],
+        "correctAnswer": "Lauren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1998/3220.htm"
+        ]
     }
 ];
