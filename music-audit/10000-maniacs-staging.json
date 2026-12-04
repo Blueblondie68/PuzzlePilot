@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "136 written candidates, one semantic duplicate held. Ten new provisional IDs music_21446–music_21455; archive/current-master and other artist staging comparisons completed for additions. Coverage review and licensed photograph outstanding. No master or loader change.",
+  "status": "135 written candidates ready for user review; two semantic duplicates held. 137 drafts retained with original IDs. Further coverage and licensed photograph outstanding; no live connection.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -3186,8 +3186,9 @@
     }
   ],
   "remaining": [
-    "Complete comprehensive coverage review (awards, tours, catalogue and other remaining gaps); recheck current head and all reserved IDs before deployment.",
-    "Licensed photograph JPEG and attribution remain outstanding; no live connection."
+    "User approval and final current-head validation before connecting written selection.",
+    "Further research into detailed tour history, lesser awards and wider solo discographies; no claim of exhaustive catalogue coverage.",
+    "Licensed photograph JPEG and attribution outstanding; separate picture audit."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -4219,13 +4220,42 @@
         "answersValid": true
       },
       "scope": "Targeted semantic search, not exhaustive paraphrase proof or comprehensive coverage sign-off."
+    },
+    "dec4WrittenSelectionReview": {
+      "date": "2026-12-04",
+      "candidateCount": 135,
+      "retainedDraftCount": 137,
+      "heldIds": [
+        "music_21433",
+        "music_21349"
+      ],
+      "masterHeadChecked": "6348e40586a33f1332bd40d40e0c783e58f3f0cb",
+      "masterComparison": "Current comparison still returns same 56 changed quiz packs; pack836 absent. Previous checks retained, not rerun in full.",
+      "additionalArchiveSearch": {
+        "archiveQuestionCount": 94498,
+        "method": "Read recovered local archive_index.json; searched question and correct answer fields for album, member and song aliases. First search returned two relevant text matches; one unrelated Alex Chilton question and one Patti Smith Group Because the Night question (music_0897, pack28). Further search of 39 distinctive album, song and member aliases returned zero matches.",
+        "newHold": "music_21349"
+      },
+      "newDraftSourceCorroboration": [
+        "https://www.rocklists.com/stations/john-peel/1983/",
+        "https://peel.fandom.com/wiki/1983_Festive_Fifty",
+        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
+        "https://www.allmusic.com/artist/john-mary-mn0000214408",
+        "https://www.nighteaglecafe.org/artists/john_mary.php",
+        "https://www.betteronvinyl.co.uk/rock/10000-maniacs-my-mother-the-war-12-single-12re1-30805",
+        "https://www.fishpond.co.nz/Music/City-Of-Angels-10-000-Maniacs/0823564671628"
+      ],
+      "internalValidationPassed": true,
+      "scope": "Written candidate selection ready for user approval, subject to final current-head deployment validation. Existing item-level verification records retained. Not a claim of exhaustive research into all tours, awards or solo discographies. No loader or master change."
     }
   },
   "reviewHoldIds": [
-    "music_21433"
+    "music_21433",
+    "music_21349"
   ],
   "reviewHoldReasons": {
-    "music_21433": "Same formation-year fact as music_21320; hold to avoid semantic repetition."
+    "music_21433": "Same formation-year fact as music_21320; hold to avoid semantic repetition.",
+    "music_21349": "Semantic overlap with existing Pack 28 music_0897 (Which artist recorded Because the Night? — Patti Smith Group). Retain draft and ID in staging but exclude from playable selection."
   },
   "pictureCandidate": {
     "source": "https://commons.wikimedia.org/wiki/File:10,000_Maniacs.jpg",
@@ -4235,6 +4265,6 @@
     "creditAsListed": "Lindsey Best; Howard Thompson (Flickr account northforksound)",
     "licenseReview": "Commons FlickreviewR confirmed on 4 August 2011",
     "dimensions": "444 x 350",
-    "status": "Source located; binary download failed. Not staged; no picture ID reserved. Clarify author credit from original Flickr page before publishing."
+    "status": "Retry 4 December failed: curl could not resolve upload.wikimedia.org. No JPEG or picture ID staged. Keep separate from written selection."
   }
 }
