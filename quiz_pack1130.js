@@ -265,5 +265,357 @@ module.exports = [
             "Wedding",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8903&year=2022"
         ]
+    },
+    {
+        "id": "tv_62589",
+        "question": "Who asks Susan to write the introduction to the Ramsay Street history book?",
+        "answers": [
+            "Harold",
+            "Karl",
+            "Levi",
+            "Paul"
+        ],
+        "correctAnswer": "Harold",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Finale",
+            "Source: https://www.abc.net.au/news/2022-07-28/neighbours-finale-key-moments-kylie-minogue-guy-pearce/101274754"
+        ]
+    },
+    {
+        "id": "tv_62590",
+        "question": "How does Mike Young arrive back in Erinsborough for the 2022 finale?",
+        "answers": [
+            "In a taxi",
+            "On a motorbike",
+            "On a bicycle",
+            "In a campervan"
+        ],
+        "correctAnswer": "On a motorbike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Return",
+            "Source: https://www.abc.net.au/news/2022-07-28/neighbours-finale-key-moments-kylie-minogue-guy-pearce/101274754"
+        ]
+    },
+    {
+        "id": "tv_62591",
+        "question": "Which character is revealed to be Mike Young’s daughter in the 2022 finale?",
+        "answers": [
+            "Amy",
+            "Kiri",
+            "Sam",
+            "Harlow"
+        ],
+        "correctAnswer": "Sam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Family",
+            "Source: https://www.theguardian.com/tv-and-radio/2022/jul/28/neighbours-finale-2022-cast-recap-last-episode-airs-what-time-when-date-channel-10-tv-guide-watch-final-spoilers-australia"
+        ]
+    },
+    {
+        "id": "tv_62592",
+        "question": "Which Ramsay Street house does Mike decide to buy?",
+        "answers": [
+            "Number 22",
+            "Number 28",
+            "Number 32",
+            "Number 24"
+        ],
+        "correctAnswer": "Number 24",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Property",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62593",
+        "question": "What does Clive dress up as to try to win Jane back?",
+        "answers": [
+            "A racing driver",
+            "A gorillagram",
+            "A lifeguard",
+            "A singing waiter"
+        ],
+        "correctAnswer": "A gorillagram",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Finale",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62594",
+        "question": "How does Harold break up the confrontation between Mike and Clive?",
+        "answers": [
+            "He sounds a car horn",
+            "He calls the police",
+            "He sprays them with water",
+            "He turns on the garden lights"
+        ],
+        "correctAnswer": "He sprays them with water",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Finale",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62595",
+        "question": "Which two former residents are together when they watch Karl’s Facebook video?",
+        "answers": [
+            "Donna Freedman and Sky Mangel",
+            "Nina Tucker and Jane Harris",
+            "Lucy Robinson and Amy Greenwood",
+            "Felicity Scully and Beth Brennan"
+        ],
+        "correctAnswer": "Felicity Scully and Beth Brennan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Return",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62596",
+        "question": "Whom does Scott stop from climbing through an open window at number 24?",
+        "answers": [
+            "Charlene",
+            "Jane",
+            "Lucy",
+            "Izzy"
+        ],
+        "correctAnswer": "Charlene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Return",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62597",
+        "question": "Whom does Nicolette reunite with when she decides to stay in Erinsborough?",
+        "answers": [
+            "Chloe",
+            "Elly",
+            "Kiri",
+            "Freya"
+        ],
+        "correctAnswer": "Kiri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Relationship",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62598",
+        "question": "Which city does Clive say he is going to in the 2022 finale?",
+        "answers": [
+            "London",
+            "Sydney",
+            "Perth",
+            "Los Angeles"
+        ],
+        "correctAnswer": "Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Departure",
+            "Source: https://en.wikipedia.org/wiki/Neighbours%3A_The_Finale"
+        ]
+    },
+    {
+        "id": "tv_62599",
+        "question": "What alias does Byron use when working as an escort?",
+        "answers": [
+            "Harvey J",
+            "John B",
+            "Harry S",
+            "James R"
+        ],
+        "correctAnswer": "Harvey J",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Occupation",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8897&year=2022"
+        ]
+    },
+    {
+        "id": "tv_62600",
+        "question": "Who played Byron Stone in 2022 before Xavier Molyneux took over in the revival?",
+        "answers": [
+            "Ben Hall",
+            "Joe Klocek",
+            "Tim Kano",
+            "Matt Wilson"
+        ],
+        "correctAnswer": "Joe Klocek",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8897&year=2022"
+        ]
+    },
+    {
+        "id": "tv_62601",
+        "question": "Who narrates the opening recap of the triple-length Australian 2022 finale?",
+        "answers": [
+            "Jackie Woodburne",
+            "Ian Smith",
+            "Alan Fletcher",
+            "Stefan Dennis"
+        ],
+        "correctAnswer": "Stefan Dennis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8901&year=2022"
+        ]
+    },
+    {
+        "id": "tv_62602",
+        "question": "Which sister of Hendrix attends his wedding and later his funeral?",
+        "answers": [
+            "Alana",
+            "Kiri",
+            "Zara",
+            "Sam"
+        ],
+        "correctAnswer": "Alana",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Family",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2022"
+        ]
+    },
+    {
+        "id": "tv_62603",
+        "question": "What traps Glen at the vineyard in episode 8855?",
+        "answers": [
+            "A tractor",
+            "A barrel",
+            "A fallen tree",
+            "A stack of crates"
+        ],
+        "correctAnswer": "A barrel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Episode event",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8855&year=2022"
+        ]
+    },
+    {
+        "id": "tv_62604",
+        "question": "Who played Terese’s mother Estelle Petrides?",
+        "answers": [
+            "Janeth Mayo",
+            "Farah Mak",
+            "Maria Mercedes",
+            "Zoe Bertram"
+        ],
+        "correctAnswer": "Maria Mercedes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2022",
+            "Neighbours (2022)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=8856&year=2022"
+        ]
     }
 ];
