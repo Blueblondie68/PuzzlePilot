@@ -507,5 +507,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62264",
+        "question": "Who takes unofficial wedding photos at the picnic table when Max and Steph elope?",
+        "answers": [
+            "Summer",
+            "Boyd",
+            "Lyn",
+            "Valda"
+        ],
+        "correctAnswer": "Summer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/2004/4528.htm"
+        ]
+    },
+    {
+        "id": "tv_62265",
+        "question": "Which director is credited on Max and Steph’s wedding episode?",
+        "answers": [
+            "Tony Osicka",
+            "Julie Bates",
+            "Chris Adshead",
+            "Gary Conway"
+        ],
+        "correctAnswer": "Julie Bates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2004/4528.htm"
+        ]
+    },
+    {
+        "id": "tv_62266",
+        "question": "What word has been spray-painted on the Bishops’ front door on Karl and Izzy’s wedding day?",
+        "answers": [
+            "Hope",
+            "Welcome",
+            "Peace",
+            "Love"
+        ],
+        "correctAnswer": "Peace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2004/4629.htm"
+        ]
+    },
+    {
+        "id": "tv_62267",
+        "question": "Who wrote episode 4629, Karl and Izzy’s wedding day?",
+        "answers": [
+            "Ben Marshall",
+            "Helen MacWhirter",
+            "Katrina Foster",
+            "Sarah Mayberry"
+        ],
+        "correctAnswer": "Sarah Mayberry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2004/4629.htm"
+        ]
+    },
+    {
+        "id": "tv_62268",
+        "question": "Which half-brother of Lyn’s is discussed while Charlie awaits a visit in the 2004 finale?",
+        "answers": [
+            "Jack",
+            "Michael",
+            "Joe",
+            "Oscar"
+        ],
+        "correctAnswer": "Michael",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Family",
+            "Source: https://perfectblend.net/magic/2004/4630.htm"
+        ]
+    },
+    {
+        "id": "tv_62269",
+        "question": "Who tells Karl that Izzy has left him on their wedding day?",
+        "answers": [
+            "Lyn",
+            "Steph",
+            "Susan",
+            "Sindi"
+        ],
+        "correctAnswer": "Susan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/2004/4630.htm"
+        ]
     }
 ];
