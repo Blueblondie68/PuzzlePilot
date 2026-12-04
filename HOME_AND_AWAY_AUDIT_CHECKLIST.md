@@ -231,6 +231,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | 2018 | 1038 | 29 | Martha’s return, the Morgans, Maggie, the River Boys, Ebony, foster care, IVF, the wedding, cast and Logies | Committed |
 | 2019 | 1040 | 29 | Ross aftermath, the Astonis, Raffy, Bella and Irene, Robbo and Jasmine, Grace, Leah, the hospital siege, cast and awards | Committed |
 | 2020 | 1042 | 24 | Siege aftermath, the Paratas, the Astonis, Evan and Owen, Colby’s trial, the finale and production shutdown | Committed |
+| 2021 | 1044 | 26 | Colby and Kieran, the Paratas, Susie, Justin and Leah, Tori’s wedding, Cash, the challenges and the finale | Committed |
 
 
 ### 2018
@@ -251,4 +252,10 @@ Australian episodes 7271–7475 span 27 January to 30 November. Indexed monthly 
 
 Pack 1042 uses IDs tv_61453–tv_61476. Four distinct options per question, IDs and normalised wording were checked against 1,031 available pack-file versions.
 
-Next year is 2021, candidate Pack 1044. The next candidate ID is tv_61477.
+### 2021
+
+Australian episodes 7476–7715 span 1 February to 25 November. The monthly display omits some instalments, including the end of the finale block, which the paginated guide and individual coverage identify. Some subplots have only short synopsis coverage.
+
+Pack 1044 uses IDs tv_61477–tv_61502. Four distinct options per question, IDs and normalised wording were checked against 1,032 available pack-file versions.
+
+Next year is 2022, candidate Pack 1046. The next candidate ID is tv_61503.
