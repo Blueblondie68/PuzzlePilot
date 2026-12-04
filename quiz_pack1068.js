@@ -441,5 +441,159 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1991/1585.htm"
         ]
+    },
+    {
+        "id": "tv_62188",
+        "question": "Whose wedding dress does Margaret expect Christina to wear when she marries Paul?",
+        "answers": [
+            "Her great-grandmother’s",
+            "Caroline’s",
+            "Her mother’s",
+            "Helen’s"
+        ],
+        "correctAnswer": "Her great-grandmother’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1991/1371.htm"
+        ]
+    },
+    {
+        "id": "tv_62189",
+        "question": "Who co-directed Paul and Christina’s wedding episode with Gary Conway?",
+        "answers": [
+            "Philip East",
+            "David Morgan",
+            "Tony Osicka",
+            "Ian Watson"
+        ],
+        "correctAnswer": "David Morgan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1991/1371.htm"
+        ]
+    },
+    {
+        "id": "tv_62190",
+        "question": "Who is upset that he was not allowed to visit Harold before Helen and Michael’s wedding?",
+        "answers": [
+            "Brad",
+            "Todd",
+            "Toby",
+            "Josh"
+        ],
+        "correctAnswer": "Toby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1991/1488.htm"
+        ]
+    },
+    {
+        "id": "tv_62191",
+        "question": "Who wrote episode 1488, Helen and Michael’s wedding?",
+        "answers": [
+            "Ray Kolle",
+            "Barbara Angell",
+            "Gavin Strawhan",
+            "Jason Daniel"
+        ],
+        "correctAnswer": "Jason Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1991/1488.htm"
+        ]
+    },
+    {
+        "id": "tv_62192",
+        "question": "What does Madge find in a rock pool after Harold disappears?",
+        "answers": [
+            "His watch",
+            "His glasses",
+            "His hat",
+            "His shoes"
+        ],
+        "correctAnswer": "His glasses",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Episode event",
+            "Source: https://perfectblend.net/magic/1991/1521.htm"
+        ]
+    },
+    {
+        "id": "tv_62193",
+        "question": "Who wrote the second part of Harold’s disappearance storyline in 1991?",
+        "answers": [
+            "Ray Kolle",
+            "Jason Daniel",
+            "Gavin Strawhan",
+            "Barbara Angell"
+        ],
+        "correctAnswer": "Gavin Strawhan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1991/1521.htm"
+        ]
+    },
+    {
+        "id": "tv_62194",
+        "question": "Which estranged father returns hoping to make things up with Todd at Christmas in 1991?",
+        "answers": [
+            "Colin Burke",
+            "Michael Daniels",
+            "Eric Jensen",
+            "Bob Landers"
+        ],
+        "correctAnswer": "Bob Landers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1991/1585.htm"
+        ]
     }
 ];
