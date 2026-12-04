@@ -1,11 +1,11 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "144 provisional questions. Targeted factual review using Official Charts, album liner-note transcriptions and Apple Music. Corrected eight existing questions and expanded remix, sample and production coverage. Full cross-bank validation and remaining factual review pending. Loader unchanged.",
+  "status": "161 provisional written questions. Added documented solo releases, interview material, 2017 album tracks and 2026 remixes. Internal checks passed. Archive ID range checked independently; targeted artist/related-question search found only relevant Pack 160 entry, not a complete semantic comparison. Remaining factual and cross-branch validation pending. Loader unchanged.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
-    "last": "music_21039",
+    "last": "music_21056",
     "status": "Provisional, beyond archive's highest music ID (20705) and master Pack 871's final ID (20895). Other staging files not yet checked."
   },
   "questions": [
@@ -1761,21 +1761,21 @@
       "id": "music_20972",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 album contains a track called Pleasure & Pain, predating the 2005 album of that name?",
+      "question": "Which 112 member is credited alongside Stevie J and Sean Combs as a producer of the song Pleasure & Pain from the 1996 album?",
       "answers": [
-        "112",
-        "Room 112",
-        "Part III",
-        "Hot & Wet"
+        "Daron Jones",
+        "Slim",
+        "Michael Keith",
+        "Q Parker"
       ],
-      "correctAnswer": "112",
+      "correctAnswer": "Daron Jones",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Albums",
+        "Production",
         "Source: https://en.wikipedia.org/wiki/112_(album)"
       ],
       "dailyEligible": true
@@ -2290,22 +2290,22 @@
       "id": "music_20995",
       "category": "Music",
       "topic": "112",
-      "question": "What name did Daron Jones give his own record label, according to a 2006 interview?",
+      "question": "Which family member did Daron Jones identify as an artist signed to his production company in a 2012 interview?",
       "answers": [
-        "Bad Boy South",
-        "DJ Music",
-        "So So Def",
-        "One Twelve Music Group"
+        "His brother Michael Jones",
+        "His cousin Q Parker",
+        "His father Marvin Jones",
+        "His sister Soni Jones"
       ],
-      "correctAnswer": "DJ Music",
-      "difficulty": "Medium",
+      "correctAnswer": "His sister Soni Jones",
+      "difficulty": "Hard",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://creativeloafing.com/content-192195-profile---daron-jones"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
       ],
       "dailyEligible": true
     },
@@ -3320,12 +3320,403 @@
         "Source: https://music.apple.com/us/album/forever/1530292822"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21040",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper appears alongside Yung Joc on Slim's debut solo album version of So Fly?",
+      "answers": [
+        "Shawty Lo",
+        "T.I.",
+        "Lil' Wayne",
+        "Ludacris"
+      ],
+      "correctAnswer": "Shawty Lo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21041",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which label released Slim's second solo album in 2016?",
+      "answers": [
+        "Motown",
+        "Shanachie",
+        "LaFace",
+        "Def Soul"
+      ],
+      "correctAnswer": "Shanachie",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21042",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the lead single from Q Parker's debut solo album The MANual?",
+      "answers": [
+        "Stare",
+        "Put It On",
+        "Show You How",
+        "Lightwork"
+      ],
+      "correctAnswer": "Show You How",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21043",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the title of Q Parker's second solo studio album, released in November 2025?",
+      "answers": [
+        "The MANual II",
+        "Romance Dealer",
+        "Refueled",
+        "Evolution of Romance, Volume One"
+      ],
+      "correctAnswer": "Evolution of Romance, Volume One",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://ratedrnb.com/2025/11/q-parker-evolution-of-romance-volume-one-interview/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21044",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which former 112 member released 24/7: Evolution of Romance, Volume Two in 2026?",
+      "answers": [
+        "Q Parker",
+        "Daron Jones",
+        "Michael Keith",
+        "Slim"
+      ],
+      "correctAnswer": "Q Parker",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21045",
+      "category": "Music",
+      "topic": "112",
+      "question": "What title did Daron Jones announce for his third independent solo album in an August 2012 interview?",
+      "answers": [
+        "Uncensored II",
+        "Re-invention",
+        "Evolution of Romance",
+        "The MANual"
+      ],
+      "correctAnswer": "Re-invention",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21046",
+      "category": "Music",
+      "topic": "112",
+      "question": "What is the name of the production company Daron Jones discussed in an August 2012 interview?",
+      "answers": [
+        "M3 Productions",
+        "Bad Boy South",
+        "DPS Productions",
+        "One Twelve Music Group"
+      ],
+      "correctAnswer": "DPS Productions",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21047",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which city did Daron Jones say 112 had played their first reunion show in 2012?",
+      "answers": [
+        "Atlanta",
+        "Detroit",
+        "Houston",
+        "Atlantic City"
+      ],
+      "correctAnswer": "Atlantic City",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Tours",
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21048",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which singer is featured on the Wanna Be interlude on 112's 2017 studio album?",
+      "answers": [
+        "Faith Evans",
+        "Monica",
+        "Toni Braxton",
+        "Brandy"
+      ],
+      "correctAnswer": "Faith Evans",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21049",
+      "category": "Music",
+      "topic": "112",
+      "question": "How many tracks are on the standard 2017 112 album Q, Mike, Slim, Daron?",
+      "answers": [
+        "9",
+        "15",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Albums",
+        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21050",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a song on 112's 2017 studio album: Simple & ___.",
+      "answers": [
+        "Sweet",
+        "True",
+        "Plain",
+        "Easy"
+      ],
+      "correctAnswer": "Plain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://ratedrnb.com/2017/10/112-reveals-q-mike-slim-daron-album-cover-and-track-list/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21051",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 single received a HoneyLuv remix in 2026?",
+      "answers": [
+        "Cupid",
+        "Only You",
+        "Anywhere",
+        "Dance with Me"
+      ],
+      "correctAnswer": "Dance with Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://music.apple.com/us/artist/112/1272395"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21052",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which song featuring 112 received a New Jack Swing remix in 2026?",
+      "answers": [
+        "4 U",
+        "One More Try",
+        "Strawberry",
+        "For Us"
+      ],
+      "correctAnswer": "4 U",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Remixes",
+        "Source: https://music.apple.com/us/artist/112/1272395"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21053",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which US state did 112 film the videos for Spend It All, For Us and Looking for Love in 2020?",
+      "answers": [
+        "Florida",
+        "Georgia",
+        "Texas",
+        "California"
+      ],
+      "correctAnswer": "Georgia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Videos",
+        "Source: https://thisisrnb.com/2020/09/112-celebrates-one-billion-career-streams/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21054",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the title of a song on 112's Forever EP: Looking for ___.",
+      "answers": [
+        "You",
+        "Hope",
+        "Love",
+        "Answers"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Missing title",
+        "Source: https://thisisrnb.com/2020/09/112-celebrates-one-billion-career-streams/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21055",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which country awarded a Platinum certification to 112's Dance with Me through ARIA?",
+      "answers": [
+        "Canada",
+        "United Kingdom",
+        "France",
+        "Australia"
+      ],
+      "correctAnswer": "Australia",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21056",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which two managers helped 112 develop their career while they were still known as Forte?",
+      "answers": [
+        "Courtney Sills and Kevin Wales",
+        "Louis Walsh and Simon Cowell",
+        "Johnny Wright and Lou Pearlman",
+        "Mathew Knowles and Kenneth Crear"
+      ],
+      "correctAnswer": "Courtney Sills and Kevin Wales",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/112_(album)"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Complete cross-bank wording, semantic and ID checks against archive, newer master packs and other staging files",
-    "Remaining album credits, guest vocals, solo catalogue, international editions, awards and licensed pictures",
-    "Review remaining first-pass facts and sources"
+    "Complete factual review of earlier provisional production, sample, soundtrack and awards claims",
+    "Exact wording and semantic comparison against whole archive and newer master packs, cross-staging ID checks",
+    "Licensed photographs and album covers; no permissions established"
   ],
   "validation": [
     {
@@ -3359,9 +3750,22 @@
       ],
       "added": 17,
       "internal": "Unique IDs and normalised stems; four distinct options and correct answer present."
+    },
+    {
+      "review": "AllMusic Slim biography, Q Parker interviews and 2025/2026 release reports, Daron Jones August 2012 interview, Apple Music 112 artist catalogue, Rated R&B 2017 track list, ThisIsRnB 2020 EP report",
+      "added": 17,
+      "revised": [
+        "music_20972",
+        "music_20995"
+      ],
+      "archive": "94,498 archived entries searched for 112, member names, I'll Be Missing You and Peaches & Cream. Only related music question was music_14033. No archived IDs in numeric range 20896–21099.",
+      "internal": "Unique IDs and normalized stems, valid options."
     }
   ],
   "relatedPacks": [
     160
-  ]
+  ],
+  "pictureCandidate": {
+    "status": "No photograph with confirmed reusable licence found in targeted Wikimedia Commons/Flickr searches. Getty image results excluded. Further licensed image research remains open."
+  }
 }
