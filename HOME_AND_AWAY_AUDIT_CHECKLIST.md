@@ -90,6 +90,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2006 | 1014 | 46 | Cyclone, Flynn’s farewell, the Believers, Project 56, Josh and Barry, the Stalker and wedding explosion, the helicopter crash, Belle and Drew, Rocco, cast, credits and awards | Committed |
 | 2007 | 1016 | 46 | Sally and Rocco, Ric’s trial, Martha, the Hunters, Amanda and Kelli, the Campbells, Sally and Brad, the hospital attacks, Milco, cast and awards | Committed |
 | 2008 | 1018 | 44 | Reverend Hall, Cassie, Milco, Sally’s farewell, Sam and the Bucktons, Aden and Belle, the Olympic cliffhanger, Kirsty and Kane, the formal, cast and awards | Committed |
+| 2009 | 1020 | 46 | Jack and the formal aftermath, Bridget, Roman and Gardy, Irene and Lou, Belle and Aden, Ruby, the bus, the Austins and Port Heron, cast, production and Logies | Committed |
 
 ### 1998
 
@@ -157,4 +158,10 @@ Australian episodes 4561–4770 ran from 28 January to 28 November. Monthly list
 
 Pack 1018 uses IDs tv_60978–tv_61021. New IDs and normalised wording were checked against 1,019 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2009, candidate Pack 1020. The next candidate ID is tv_61022.
+### 2009
+
+Australian episodes 4771–4995 ran from 19 January to 27 November. The monthly guide, early-season retrospective and individual wedding and finale records support episode chronology. Port Heron is recorded through the 2009 cliffhanger, with the full aftermath assigned to 2010. The surviving season retrospective chiefly documents the opening weeks. Short episode entries limit scene-level coverage across the rest of the run.
+
+Pack 1020 uses IDs tv_61022–tv_61067. New IDs and normalised wording were checked against 1,020 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2010, candidate Pack 1022. The next candidate ID is tv_61068.
