@@ -1,0 +1,1238 @@
+{
+  "artist": "10,000 Maniacs",
+  "proposedPack": 836,
+  "status": "Initial research batch only; no master or loader change. Provisional IDs; item-level independent verification, archive and cross-branch duplicate checks, and pictures outstanding.",
+  "originalPacks": [],
+  "originalIndexedCount": 0,
+  "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
+  "proposedIds": {
+    "first": "music_21319",
+    "last": "music_21370",
+    "status": "provisional"
+  },
+  "questions": [
+    {
+      "id": "music_21319",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "In which New York state city were 10,000 Maniacs formed?",
+      "answers": [
+        "Jamestown",
+        "Albany",
+        "Syracuse",
+        "Rochester"
+      ],
+      "correctAnswer": "Jamestown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "History",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21320",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "In which year were 10,000 Maniacs formed?",
+      "answers": [
+        "1975",
+        "1986",
+        "1991",
+        "1981"
+      ],
+      "correctAnswer": "1981",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "History",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21321",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who was the lead singer on 10,000 Maniacs' first five studio albums?",
+      "answers": [
+        "Suzanne Vega",
+        "Margo Timmins",
+        "Natalie Merchant",
+        "Mary Ramsey"
+      ],
+      "correctAnswer": "Natalie Merchant",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21322",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which founding member of 10,000 Maniacs played bass guitar?",
+      "answers": [
+        "Robert Buck",
+        "Steven Gustafson",
+        "Dennis Drew",
+        "John Lombardo"
+      ],
+      "correctAnswer": "Steven Gustafson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21323",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which founding member of 10,000 Maniacs played keyboards?",
+      "answers": [
+        "Dennis Drew",
+        "Robert Buck",
+        "Steven Gustafson",
+        "John Lombardo"
+      ],
+      "correctAnswer": "Dennis Drew",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21324",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which drummer joined 10,000 Maniacs before they recorded Secrets of the I Ching?",
+      "answers": [
+        "Jim Foti",
+        "Tim Edborg",
+        "Max Weinberg",
+        "Jerry Augustyniak"
+      ],
+      "correctAnswer": "Jerry Augustyniak",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21325",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who played drums on 10,000 Maniacs' debut EP?",
+      "answers": [
+        "Tim Edborg",
+        "Max Weinberg",
+        "Jim Foti",
+        "Jerry Augustyniak"
+      ],
+      "correctAnswer": "Jim Foti",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21326",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which founding guitarist of 10,000 Maniacs died in 2000?",
+      "answers": [
+        "Ben Medina",
+        "Robert Buck",
+        "John Lombardo",
+        "Jeff Erickson"
+      ],
+      "correctAnswer": "Robert Buck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "History",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21327",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which musician succeeded Natalie Merchant as the lead singer of 10,000 Maniacs?",
+      "answers": [
+        "Mary Ramsey",
+        "Oskar Saville",
+        "Leigh Nash",
+        "Amanda Kramer"
+      ],
+      "correctAnswer": "Mary Ramsey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21328",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which bowed string instrument does Mary Ramsey play in 10,000 Maniacs?",
+      "answers": [
+        "Cello",
+        "Double bass",
+        "Violin",
+        "Viola"
+      ],
+      "correctAnswer": "Viola",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21329",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which former member of 10,000 Maniacs formed a folk duo with Mary Ramsey in 1989?",
+      "answers": [
+        "Dennis Drew",
+        "Steven Gustafson",
+        "John Lombardo",
+        "Robert Buck"
+      ],
+      "correctAnswer": "John Lombardo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Side projects",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21330",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which former Rubygrass vocalist fronted 10,000 Maniacs during the 2000s?",
+      "answers": [
+        "Margo Timmins",
+        "Oskar Saville",
+        "Leigh Nash",
+        "Natalie Merchant"
+      ],
+      "correctAnswer": "Oskar Saville",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21331",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the title of 10,000 Maniacs' debut EP, released in 1982?",
+      "answers": [
+        "Human Conflict Number Five",
+        "Triangles",
+        "Few & Far Between",
+        "For Crying Out Loud"
+      ],
+      "correctAnswer": "Human Conflict Number Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/Human_Conflict_Number_Five"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21332",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 1983 album was the first full-length studio release by 10,000 Maniacs?",
+      "answers": [
+        "The Wishing Chair",
+        "In My Tribe",
+        "Hope Chest",
+        "Secrets of the I Ching"
+      ],
+      "correctAnswer": "Secrets of the I Ching",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Secrets_of_the_I_Ching"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21333",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which major record label released 10,000 Maniacs' album The Wishing Chair?",
+      "answers": [
+        "Atlantic",
+        "Columbia",
+        "Elektra",
+        "Geffen"
+      ],
+      "correctAnswer": "Elektra",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Labels",
+        "Source: https://en.wikipedia.org/wiki/The_Wishing_Chair_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21334",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who produced 10,000 Maniacs' first major-label album, The Wishing Chair?",
+      "answers": [
+        "John Leckie",
+        "Joe Boyd",
+        "Peter Asher",
+        "Paul Fox"
+      ],
+      "correctAnswer": "Joe Boyd",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Wishing_Chair_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21335",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "In which year was The Wishing Chair released by 10,000 Maniacs?",
+      "answers": [
+        "1985",
+        "1982",
+        "1987",
+        "1989"
+      ],
+      "correctAnswer": "1985",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Wishing_Chair_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21336",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who produced 10,000 Maniacs' albums In My Tribe and Blind Man's Zoo?",
+      "answers": [
+        "Joe Boyd",
+        "Paul Fox",
+        "Mitchell Froom",
+        "Peter Asher"
+      ],
+      "correctAnswer": "Peter Asher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21337",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the US Billboard 200 peak of In My Tribe by 10,000 Maniacs?",
+      "answers": [
+        "28",
+        "47",
+        "37",
+        "13"
+      ],
+      "correctAnswer": "37",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21338",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs album reached number 13 on the Billboard 200 in 1989?",
+      "answers": [
+        "Love Among the Ruins",
+        "Blind Man's Zoo",
+        "In My Tribe",
+        "Our Time in Eden"
+      ],
+      "correctAnswer": "Blind Man's Zoo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21339",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who produced 10,000 Maniacs' Our Time in Eden?",
+      "answers": [
+        "Paul Fox",
+        "Joe Boyd",
+        "Peter Asher",
+        "Daniel Lanois"
+      ],
+      "correctAnswer": "Paul Fox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21340",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 1992 album was Natalie Merchant's last studio album with 10,000 Maniacs?",
+      "answers": [
+        "Blind Man's Zoo",
+        "In My Tribe",
+        "Love Among the Ruins",
+        "Our Time in Eden"
+      ],
+      "correctAnswer": "Our Time in Eden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21341",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which band joined 10,000 Maniacs on the bill in Buffalo on Independence Day 1989?",
+      "answers": [
+        "The B-52's",
+        "Talking Heads",
+        "Grateful Dead",
+        "R.E.M."
+      ],
+      "correctAnswer": "Grateful Dead",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21342",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the title of 10,000 Maniacs' 1990 collection of early recordings from 1982 and 1983?",
+      "answers": [
+        "Playing Favorites",
+        "Hope Chest",
+        "Campfire Songs",
+        "Time Capsule"
+      ],
+      "correctAnswer": "Hope Chest",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Compilations",
+        "Source: https://www.allmusic.com/album/mw0000315244"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21343",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song's original 1982 EP recording was omitted from Hope Chest in favour of its 1983 re-recording?",
+      "answers": [
+        "Tension",
+        "Planned Obsolescence",
+        "The Latin One",
+        "National Education Week"
+      ],
+      "correctAnswer": "Tension",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Human_Conflict_Number_Five"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21344",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the title of the companion video released alongside Hope Chest in 1990?",
+      "answers": [
+        "Playing Favorites",
+        "Live Twenty-Five",
+        "Campfire Songs",
+        "Time Capsule"
+      ],
+      "correctAnswer": "Time Capsule",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Video",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21345",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "At which US president's inaugural MTV ball did 10,000 Maniacs perform?",
+      "answers": [
+        "Ronald Reagan",
+        "George W. Bush",
+        "Bill Clinton",
+        "George H. W. Bush"
+      ],
+      "correctAnswer": "Bill Clinton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21346",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which studio in New York City hosted 10,000 Maniacs' 1993 MTV Unplugged recording?",
+      "answers": [
+        "Power Station",
+        "Sony Music Studios",
+        "Electric Lady Studios",
+        "The Hit Factory"
+      ],
+      "correctAnswer": "Sony Music Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live recording",
+        "Source: https://theseconddisc.com/2024/07/23/10000-maniacs-mtv-unplugged-expanded/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21347",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "In which year did Rhino release an expanded edition of 10,000 Maniacs' MTV Unplugged album?",
+      "answers": [
+        "2024",
+        "2014",
+        "2019",
+        "2022"
+      ],
+      "correctAnswer": "2024",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Reissues",
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21348",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which former Talking Heads frontman appears on the bonus recordings on the expanded 10,000 Maniacs MTV Unplugged album?",
+      "answers": [
+        "Chris Frantz",
+        "Jerry Harrison",
+        "Tina Weymouth",
+        "David Byrne"
+      ],
+      "correctAnswer": "David Byrne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Collaborations",
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21349",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Whose original recording of Because the Night did 10,000 Maniacs cover on MTV Unplugged?",
+      "answers": [
+        "The Pretenders",
+        "Heart",
+        "Patti Smith Group",
+        "Blondie"
+      ],
+      "correctAnswer": "Patti Smith Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21350",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the US Billboard Hot 100 peak of 10,000 Maniacs' version of Because the Night?",
+      "answers": [
+        "31",
+        "11",
+        "1",
+        "21"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21351",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which album introduced Mary Ramsey as lead vocalist on a 10,000 Maniacs studio release?",
+      "answers": [
+        "Love Among the Ruins",
+        "The Earth Pressed Flat",
+        "Our Time in Eden",
+        "Music from the Motion Picture"
+      ],
+      "correctAnswer": "Love Among the Ruins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://www.allmusic.com/artist/10000-maniacs-mn0000501081/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21352",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which British band originally recorded More Than This, later covered by 10,000 Maniacs?",
+      "answers": [
+        "Dire Straits",
+        "The Police",
+        "Fleetwood Mac",
+        "Roxy Music"
+      ],
+      "correctAnswer": "Roxy Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21353",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which record label released 10,000 Maniacs' Love Among the Ruins?",
+      "answers": [
+        "Bar/None",
+        "Rhino",
+        "Geffen",
+        "Elektra"
+      ],
+      "correctAnswer": "Geffen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Labels",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21354",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 1999 album by 10,000 Maniacs was released by Bar/None Records?",
+      "answers": [
+        "Twice Told Tales",
+        "The Earth Pressed Flat",
+        "Love Among the Ruins",
+        "Music from the Motion Picture"
+      ],
+      "correctAnswer": "The Earth Pressed Flat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21355",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Complete the title of the 2004 10,000 Maniacs retrospective: Campfire Songs: The Popular, Obscure and ___ Recordings.",
+      "answers": [
+        "Unknown",
+        "Unheard",
+        "Unfinished",
+        "Unreleased"
+      ],
+      "correctAnswer": "Unknown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21356",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 2011 EP was issued by 10,000 Maniacs through Ruby Wristwatch Records?",
+      "answers": [
+        "Human Conflict Number Five",
+        "You Happy Puppet",
+        "For Crying Out Loud",
+        "Triangles"
+      ],
+      "correctAnswer": "Triangles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "EPs",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21357",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 2013 studio album by 10,000 Maniacs was funded by their fans?",
+      "answers": [
+        "Playing Favorites",
+        "Love Among the Ruins",
+        "Music from the Motion Picture",
+        "The Earth Pressed Flat"
+      ],
+      "correctAnswer": "Music from the Motion Picture",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21358",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which album by 10,000 Maniacs consists of traditional folk songs from the British Isles?",
+      "answers": [
+        "Blind Man's Zoo",
+        "Twice Told Tales",
+        "The Wishing Chair",
+        "In My Tribe"
+      ],
+      "correctAnswer": "Twice Told Tales",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21359",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 2016 live album was the first by 10,000 Maniacs with Mary Ramsey as lead singer?",
+      "answers": [
+        "Playing Favorites",
+        "MTV Unplugged",
+        "Live Twenty-Five",
+        "Extended Versions"
+      ],
+      "correctAnswer": "Playing Favorites",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live albums",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21360",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What is the title of the four-part 2024 public radio documentary about 10,000 Maniacs?",
+      "answers": [
+        "Time Capsule",
+        "Our Time in Eden",
+        "Hope Chest",
+        "Can't Ignore the Train"
+      ],
+      "correctAnswer": "Can't Ignore the Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Radio",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21361",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the UK Singles Chart peak of Candy Everybody Wants by 10,000 Maniacs?",
+      "answers": [
+        "37",
+        "57",
+        "47",
+        "27"
+      ],
+      "correctAnswer": "47",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21362",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song reached number 58 in the UK Singles Chart in 1992?",
+      "answers": [
+        "More Than This",
+        "These Are Days",
+        "Trouble Me",
+        "Eat for Two"
+      ],
+      "correctAnswer": "These Are Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21363",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the UK Albums Chart peak of Blind Man's Zoo by 10,000 Maniacs?",
+      "answers": [
+        "18",
+        "8",
+        "28",
+        "38"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21364",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs album reached number 33 in the UK Albums Chart in 1992?",
+      "answers": [
+        "In My Tribe",
+        "Blind Man's Zoo",
+        "MTV Unplugged",
+        "Our Time in Eden"
+      ],
+      "correctAnswer": "Our Time in Eden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/25468/10000-maniacs/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21365",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs single reached number 44 on the Billboard Hot 100 in 1989?",
+      "answers": [
+        "Like the Weather",
+        "These Are Days",
+        "Trouble Me",
+        "Eat for Two"
+      ],
+      "correctAnswer": "Trouble Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21366",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song topped Billboard's Modern Rock Tracks chart in 1992?",
+      "answers": [
+        "Because the Night",
+        "These Are Days",
+        "Candy Everybody Wants",
+        "Trouble Me"
+      ],
+      "correctAnswer": "These Are Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21367",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the Billboard Hot 100 peak of Like the Weather by 10,000 Maniacs?",
+      "answers": [
+        "68",
+        "18",
+        "38",
+        "48"
+      ],
+      "correctAnswer": "68",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21368",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs single reached number 80 on the Billboard Hot 100 in 1988?",
+      "answers": [
+        "Like the Weather",
+        "Trouble Me",
+        "Eat for Two",
+        "What's the Matter Here?"
+      ],
+      "correctAnswer": "What's the Matter Here?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21369",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the Billboard Modern Rock Tracks peak of Candy Everybody Wants by 10,000 Maniacs?",
+      "answers": [
+        "15",
+        "25",
+        "5",
+        "1"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21370",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song by 10,000 Maniacs spent a single week on the Billboard Hot 100 at number 95 in August 1993?",
+      "answers": [
+        "Because the Night",
+        "Few and Far Between",
+        "Candy Everybody Wants",
+        "These Are Days"
+      ],
+      "correctAnswer": "Few and Far Between",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "heldForSourceReview": [
+    {
+      "fact": "More Than This US Hot 100 peak",
+      "reason": "Band biography reports Billboard 24 without chart specificity; ChartVault Hot 100 reports 25; verify primary Billboard chart before using."
+    },
+    {
+      "fact": "Twice Told Tales release year",
+      "reason": "Official band bio lists 2014 but secondary discography lists 2015. Confirm original label date."
+    },
+    {
+      "fact": "Early release label",
+      "reason": "Official bio calls it Christian Burial Music; discography lists Mark Records; verify original release credits."
+    },
+    {
+      "fact": "Date of Natalie Merchant departure relative to MTV Unplugged release",
+      "reason": "Band biography and AllMusic conflict; check contemporary reporting."
+    }
+  ],
+  "remaining": [
+    "Detailed track lists and credits across all nine studio albums, full EPs, rarities and B-sides, cover recordings, soundtracks, awards and nominations, international charts, live releases and tours, membership changes and solo collaborations; licensed images and final factual/semantic and cross-bank checks."
+  ],
+  "validation": {
+    "internalUniqueIds": true,
+    "internalUniqueStems": true,
+    "fourDistinctAnswers": true,
+    "fullCrossBankComparison": false
+  }
+}
