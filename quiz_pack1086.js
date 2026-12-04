@@ -441,5 +441,115 @@ module.exports = [
             "Awards and production",
             "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Female_Talent"
         ]
+    },
+    {
+        "id": "tv_62241",
+        "question": "What are Bianca and Michelle selling in the episode in which Brendan dies?",
+        "answers": [
+            "Chocolate bars",
+            "Concert tickets",
+            "Their school uniforms",
+            "Homemade biscuits"
+        ],
+        "correctAnswer": "Chocolate bars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/2000/3562.htm"
+        ]
+    },
+    {
+        "id": "tv_62242",
+        "question": "Who wrote episode 3562, Brendan Bell’s death episode?",
+        "answers": [
+            "Lois Booton",
+            "Drew Tingwell",
+            "Linda Stainton",
+            "Christopher Gist"
+        ],
+        "correctAnswer": "Drew Tingwell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Production",
+            "Source: https://perfectblend.net/magic/2000/3562.htm"
+        ]
+    },
+    {
+        "id": "tv_62243",
+        "question": "Which Australian group performs at the debutante ball in episode 3670?",
+        "answers": [
+            "Bachelor Girl",
+            "Taxiride",
+            "Human Nature",
+            "Savage Garden"
+        ],
+        "correctAnswer": "Human Nature",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Guest appearance",
+            "Source: https://perfectblend.net/magic/2000/3670.htm"
+        ]
+    },
+    {
+        "id": "tv_62244",
+        "question": "Who watches jealously when Felicity and Joel dance together at the debutante ball?",
+        "answers": [
+            "Steph",
+            "Tess",
+            "Cheyenne",
+            "Dee"
+        ],
+        "correctAnswer": "Dee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/2000/3670.htm"
+        ]
+    },
+    {
+        "id": "tv_62245",
+        "question": "Which agent supplied the supposed early paintings in Lou’s exhibition in episode 3680?",
+        "answers": [
+            "Damon Gaffney",
+            "Dave Coburn",
+            "Stephen Bailey",
+            "Pete Redman"
+        ],
+        "correctAnswer": "Dave Coburn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2000",
+            "Neighbours (2000)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/2000/3680.htm"
+        ]
     }
 ];
