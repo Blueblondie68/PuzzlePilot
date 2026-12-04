@@ -265,5 +265,115 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=7521&year=2017"
         ]
+    },
+    {
+        "id": "tv_62650",
+        "question": "Who plays Hamish Roche, the man who ingratiates himself with the Brennan family?",
+        "answers": [
+            "Sean Taylor",
+            "Robert Grubb",
+            "Ash Williams",
+            "Donnie Baxter"
+        ],
+        "correctAnswer": "Sean Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Guest cast",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62651",
+        "question": "Which brothers inherit a boat from Russell Brennan?",
+        "answers": [
+            "Mark and Aaron",
+            "Tyler and Aaron",
+            "Tyler and Mark",
+            "Aaron and Rory"
+        ],
+        "correctAnswer": "Tyler and Aaron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Family",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62652",
+        "question": "Why do Hamish and Louise plan to leave the country on the boat?",
+        "answers": [
+            "To evade a custody hearing",
+            "To find Russell’s missing son",
+            "To avoid paying a tax bill",
+            "To sell the boat at auction"
+        ],
+        "correctAnswer": "To avoid paying a tax bill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62653",
+        "question": "What does Hamish sabotage at the garage, leading to Tyler’s dismissal?",
+        "answers": [
+            "A wheel balancer",
+            "An air compressor",
+            "The alarm system",
+            "A mobile hoist"
+        ],
+        "correctAnswer": "A mobile hoist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Workplace",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
+    },
+    {
+        "id": "tv_62654",
+        "question": "Who is injured when the sabotaged equipment falls at the garage?",
+        "answers": [
+            "Sheila Canning",
+            "Amy Williams",
+            "Piper Willis",
+            "Louise McLeod"
+        ],
+        "correctAnswer": "Amy Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Episode event",
+            "Source: https://en.wikipedia.org/wiki/List_of_Neighbours_characters_introduced_in_2017"
+        ]
     }
 ];
