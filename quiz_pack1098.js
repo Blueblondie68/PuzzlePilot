@@ -463,5 +463,71 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2006/5120.htm"
         ]
+    },
+    {
+        "id": "tv_62685",
+        "question": "Who tells Sky that Teresa has neither a baby nor a husband?",
+        "answers": [
+            "Carmella",
+            "Rosie",
+            "Pepper",
+            "Katya"
+        ],
+        "correctAnswer": "Carmella",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2006",
+            "Neighbours (2006)",
+            "Storyline",
+            "Source: https://perfectblend.net/reference/cliffhanger/2006.htm"
+        ]
+    },
+    {
+        "id": "tv_62686",
+        "question": "Who is revealed to have taken baby Kerry after the hospital fire?",
+        "answers": [
+            "Stingray",
+            "Dylan",
+            "Harold",
+            "Boyd"
+        ],
+        "correctAnswer": "Dylan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2006",
+            "Neighbours (2006)",
+            "Storyline",
+            "Source: https://perfectblend.net/reference/cliffhanger/2006.htm"
+        ]
+    },
+    {
+        "id": "tv_62687",
+        "question": "Which member of Pepper’s family tells her about the gaps in Frazer’s background check?",
+        "answers": [
+            "Her sister",
+            "Her grandmother",
+            "Her mother",
+            "Her aunt"
+        ],
+        "correctAnswer": "Her mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2006",
+            "Neighbours (2006)",
+            "Family",
+            "Source: https://perfectblend.net/reference/cliffhanger/2006.htm"
+        ]
     }
 ];
