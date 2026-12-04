@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "117 provisional written questions. Original 24 artist questions independently located in 901-pack archive. Latest batch source-reviewed UK charts, live releases, videos, NME awards, side projects. Existing items require independent source audit; all IDs provisional; full cross-bank comparison pending. No connection.",
+  "status": "124 provisional written questions. Targeted independent corroboration of 19 existing source tags, seven chart/collaboration additions; complete independent factual, archive-wide exact and semantic, post-archive master/staging and picture checks pending.",
   "originalPacks": [
     117,
     126,
@@ -13,7 +13,7 @@
   "originalIndexedCount": 24,
   "proposedIds": {
     "first": "music_21195",
-    "last": "music_21311",
+    "last": "music_21318",
     "status": "provisional"
   },
   "questions": [
@@ -151,7 +151,7 @@
         "Artist: The 1975",
         "UK music",
         "History",
-        "Source: https://en.wikipedia.org/wiki/The_1975"
+        "Source: https://mattschichter.com/interviews/the-1975-matthew-healy"
       ],
       "dailyEligible": true
     },
@@ -565,7 +565,7 @@
         "Artist: The 1975",
         "UK music",
         "Awards",
-        "Source: https://www.brits.co.uk/news/2016/the-winners-2017/"
+        "Source: https://www.nme.com/news/music/the-1975-sound-brits-2017-performance-1986413"
       ],
       "dailyEligible": true
     },
@@ -979,7 +979,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://ivorsacademy.com/nominee/george-daniel-and-matty-healy/"
+        "Source: https://www.officialcharts.com/chart-news/the-chart-legacy-and-influence-of-the-1975s-debut-album/"
       ],
       "dailyEligible": true
     },
@@ -1531,7 +1531,7 @@
         "Artist: The 1975",
         "UK music",
         "Awards",
-        "Source: https://www.radiotimes.com/audio/the-1975-albums-in-order/"
+        "Source: https://ivorsacademy.com/news/winners-announced-for-the-ivors-2019/"
       ],
       "dailyEligible": true
     },
@@ -2014,7 +2014,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-people/"
       ],
       "dailyEligible": true
     },
@@ -2037,7 +2037,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-chocolate/"
       ],
       "dailyEligible": true
     },
@@ -2175,7 +2175,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/the-1975-s-biggest-songs-on-the-official-chart-revealed__23060/"
+        "Source: https://www.officialcharts.com/songs/the-1975-love-it-if-we-made-it/"
       ],
       "dailyEligible": true
     },
@@ -2221,7 +2221,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-medicine/"
       ],
       "dailyEligible": true
     },
@@ -2244,7 +2244,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-part-of-the-band/"
       ],
       "dailyEligible": true
     },
@@ -2267,7 +2267,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-happiness/"
       ],
       "dailyEligible": true
     },
@@ -2290,7 +2290,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://www.officialcharts.com/songs/the-1975-im-in-love-with-you/"
       ],
       "dailyEligible": true
     },
@@ -2313,7 +2313,7 @@
         "Artist: The 1975",
         "UK music",
         "Live releases",
-        "Source: https://music.apple.com/us/album/dh00278-live-from-the-o2-london-12-16-2016/1440903369"
+        "Source: https://music.apple.com/us/album/dh00278-live-from-the-o2-london-16-12-16/1442359518"
       ],
       "dailyEligible": true
     },
@@ -2336,7 +2336,7 @@
         "Artist: The 1975",
         "UK music",
         "Live releases",
-        "Source: https://readdork.com/features/the-1975-live-albums-guide-ee28121405"
+        "Source: https://www.thelineofbestfit.com/news/latest-news/the-1975-release-surprise-live-album-dh00278"
       ],
       "dailyEligible": true
     },
@@ -2405,7 +2405,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://www.officialcharts.com/albums/the-1975-live-with-the-bbc-philharmonic-orchestra/"
       ],
       "dailyEligible": true
     },
@@ -2566,7 +2566,7 @@
         "Artist: The 1975",
         "UK music",
         "Solo work",
-        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+        "Source: https://readdork.com/news/the-1975s-george-daniel-remix-screen-cleaner"
       ],
       "dailyEligible": true
     },
@@ -2589,7 +2589,7 @@
         "Artist: The 1975",
         "UK music",
         "Solo work",
-        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+        "Source: https://readdork.com/news/the-1975s-george-daniel-remix-screen-cleaner"
       ],
       "dailyEligible": true
     },
@@ -2635,7 +2635,7 @@
         "Artist: The 1975",
         "UK music",
         "Collaborations",
-        "Source: https://www.allmusic.com/artist/george-daniel-mn0003107074"
+        "Source: https://www.qobuz.com/gb-en/album/crash-charli-xcx/mtc07vucc7wnc"
       ],
       "dailyEligible": true
     },
@@ -2707,6 +2707,167 @@
         "Source: https://en.wikipedia.org/wiki/The_1975"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21312",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song by The 1975 reached number 80 on the US Billboard Hot 100 in 2014?",
+      "answers": [
+        "Somebody Else",
+        "Chocolate",
+        "Robbers",
+        "The Sound"
+      ],
+      "correctAnswer": "Chocolate",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "US charts",
+        "Source: https://hitstory.app/artist/1975"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21313",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "What was the Irish Singles Chart peak of The 1975's Love It If We Made It?",
+      "answers": [
+        "25",
+        "35",
+        "45",
+        "55"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Irish charts",
+        "Source: https://www.officialcharts.com/songs/the-1975-love-it-if-we-made-it/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21314",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which single by The 1975 reached number 29 in Ireland in 2018?",
+      "answers": [
+        "Sincerity Is Scary",
+        "TOOTIMETOOTIMETOOTIME",
+        "It's Not Living (If It's Not with You)",
+        "Love It If We Made It"
+      ],
+      "correctAnswer": "TOOTIMETOOTIMETOOTIME",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Irish charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21315",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which single by The 1975 reached number five on the US Hot Rock & Alternative Songs chart in 2020?",
+      "answers": [
+        "People",
+        "Me & You Together Song",
+        "Frail State of Mind",
+        "The Birthday Party"
+      ],
+      "correctAnswer": "Me & You Together Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "US charts",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21316",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which mixtape by Travis Scott includes Don't Play featuring The 1975 and Big Sean?",
+      "answers": [
+        "Owl Pharaoh",
+        "Days Before Rodeo",
+        "Astroworld",
+        "Birds in the Trap Sing McKnight"
+      ],
+      "correctAnswer": "Days Before Rodeo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21317",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which No Rome EP includes Narcissist featuring The 1975?",
+      "answers": [
+        "Crying in the Prettiest Places",
+        "RIP Indo Hisashi",
+        "IT'S ALL SMILES",
+        "Blueboy Must Die"
+      ],
+      "correctAnswer": "RIP Indo Hisashi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21318",
+      "category": "Music",
+      "topic": "The 1975",
+      "question": "Which song by The 1975 reached number 53 on the UK Singles Chart in November 2014?",
+      "answers": [
+        "Heart Out",
+        "Medicine",
+        "Robbers",
+        "Settle Down"
+      ],
+      "correctAnswer": "Medicine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "The 1975",
+        "Artist: The 1975",
+        "UK music",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/the-1975-medicine/"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
@@ -2720,6 +2881,27 @@
     "archiveOriginalArtistQuestionsReviewed": 24,
     "archiveBankLoaded": 94498,
     "fullCrossBankComparison": false,
-    "archivePackCount": 901
+    "archivePackCount": 901,
+    "targetedSourceReviewIds": [
+      "music_21200",
+      "music_21213",
+      "music_21218",
+      "music_21221",
+      "music_21236",
+      "music_21260",
+      "music_21281",
+      "music_21282",
+      "music_21288",
+      "music_21290",
+      "music_21291",
+      "music_21292",
+      "music_21293",
+      "music_21294",
+      "music_21295",
+      "music_21298",
+      "music_21305",
+      "music_21306",
+      "music_21308"
+    ]
   }
 }
