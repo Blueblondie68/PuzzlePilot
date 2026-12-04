@@ -573,5 +573,93 @@ module.exports = [
             "Awards",
             "Source: https://au.variety.com/2022/awards/news/logie-awards-nominees-2022-2685/"
         ]
+    },
+    {
+        "id": "tv_61666",
+        "question": "Who plays Neve Spicer in the 2022 story with Logan Bennett?",
+        "answers": [
+            "Sophie Bloom",
+            "Jamaica Vaughan",
+            "Sofia Nolan",
+            "Georgia Adamson"
+        ],
+        "correctAnswer": "Sophie Bloom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2022",
+            "Home and Away (2022)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2022/episode-7736/"
+        ]
+    },
+    {
+        "id": "tv_61667",
+        "question": "Who plays Theo’s father Dimitri Poulos in 2022?",
+        "answers": [
+            "Nicholas Cartwright",
+            "Salvatore Coco",
+            "James Stewart",
+            "Matt Evans"
+        ],
+        "correctAnswer": "Salvatore Coco",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2022",
+            "Home and Away (2022)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2022/episode-7766/"
+        ]
+    },
+    {
+        "id": "tv_61668",
+        "question": "Who judges the impromptu surfing contest between Dean and Mackenzie in episode 7820?",
+        "answers": [
+            "Bella",
+            "Felicity",
+            "Ziggy",
+            "Rose"
+        ],
+        "correctAnswer": "Ziggy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2022",
+            "Home and Away (2022)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2022/episode-7820/"
+        ]
+    },
+    {
+        "id": "tv_61669",
+        "question": "Whose caravan does Marilyn visit to challenge the story Roo has been told about a photograph?",
+        "answers": [
+            "Irene’s",
+            "Felicity’s",
+            "Roo’s",
+            "Heather’s"
+        ],
+        "correctAnswer": "Heather’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2022",
+            "Home and Away (2022)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2022/episode-7874/"
+        ]
     }
 ];
