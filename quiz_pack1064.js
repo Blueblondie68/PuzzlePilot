@@ -639,5 +639,27 @@ module.exports = [
             "Family",
             "Source: https://perfectblend.net/magic/1989/1113.htm"
         ]
+    },
+    {
+        "id": "tv_62275",
+        "question": "Who played Toby Mangel’s mother Noelene during her 1988–1990 appearances?",
+        "answers": [
+            "Linda McConchie",
+            "Anne Charleston",
+            "Christine Keogh",
+            "Vivean Gray"
+        ],
+        "correctAnswer": "Linda McConchie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/vickers-noelene.htm"
+        ]
     }
 ];
