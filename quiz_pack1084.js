@@ -419,5 +419,115 @@ module.exports = [
             "Awards and production",
             "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_New_Male_Talent"
         ]
+    },
+    {
+        "id": "tv_62236",
+        "question": "Who drives Sarah to the church for her wedding to Peter Hannay?",
+        "answers": [
+            "Karl",
+            "Lou",
+            "Harold",
+            "Trent"
+        ],
+        "correctAnswer": "Karl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1999/3347.htm"
+        ]
+    },
+    {
+        "id": "tv_62237",
+        "question": "Who is Peter Hannay’s best man in his 1999 wedding episode?",
+        "answers": [
+            "Joel",
+            "Trent",
+            "Drew",
+            "Billy"
+        ],
+        "correctAnswer": "Trent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/1999/3347.htm"
+        ]
+    },
+    {
+        "id": "tv_62238",
+        "question": "Who offers to take over from Billy on the keyboards at Sarah and Peter’s wedding?",
+        "answers": [
+            "Lou",
+            "Karl",
+            "Harold",
+            "Drew"
+        ],
+        "correctAnswer": "Harold",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1999/3347.htm"
+        ]
+    },
+    {
+        "id": "tv_62239",
+        "question": "Who directed Sarah and Peter’s wedding episode?",
+        "answers": [
+            "Chris Adshead",
+            "Robert Meillon",
+            "Gary Conway",
+            "Jovita O’Shaughnessy"
+        ],
+        "correctAnswer": "Jovita O’Shaughnessy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1999/3347.htm"
+        ]
+    },
+    {
+        "id": "tv_62240",
+        "question": "What does Joe buy for the Millennium party that Lyn considers an unnecessary expense?",
+        "answers": [
+            "Oysters",
+            "Prawns",
+            "Champagne",
+            "A Christmas pudding"
+        ],
+        "correctAnswer": "Prawns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1999",
+            "Neighbours (1999)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1999/3445.htm"
+        ]
     }
 ];

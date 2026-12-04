@@ -20,7 +20,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 1996 | 1078 | 27 | tv_61946–tv_61964; tv_62118–tv_62119, tv_62220–tv_62225 | Episodes 2531–2770, the Starks, the cancer and shooting arcs, Philip, the Wilkinsons, Sarah, Harold’s return, plus the finale Added Cody’s hospital scenes, Marlene, Stonie’s audition, Joanna’s wedding and an episode credit for Cheryl’s death. | Further regular and guest character biographies and incident-level review remain research work. |
 | 1997 | 1080 | 22 | tv_61965–tv_61981; tv_62120, tv_62226–tv_62229 | Episodes 2771–2995, Mal and Catherine, the bus, Café rivalry, Ben and Ruth, Helen’s farewell, school stories, the final races and credits Added Helen’s last episode and the school, surgery and swimming plots in the 1997 finale. | Further minor and recurring guest arcs, production credits and ceremony records remain research work. |
 | 1998 | 1082 | 27 | tv_61982–tv_62000; tv_62121–tv_62122, tv_62230–tv_62235 | Episodes 2996–3220, the Kennedys and Sarah, Joel and Tad, minor threads, the Martins’ wedding, the crash and finale credits Added episode 3000, Philip and Ruth’s wedding and a garage subplot from the finale. | Further scene work and supporting cast biographies remain open. |
-| 1999 | 1084 | 19 | tv_62001–tv_62018; tv_62123 | Episodes 3221–3445, Joel’s rescue, Sarah and the Kennedys, the Martins and Scullys, school and workplace subplots, the theme and Millennium finale | Guest billing and ceremony coverage remain selective. |
+| 1999 | 1084 | 24 | tv_62001–tv_62018; tv_62123, tv_62236–tv_62240 | Episodes 3221–3445, Joel’s rescue, Sarah and the Kennedys, the Martins and Scullys, school and workplace subplots, the theme and Millennium finale Added Sarah’s wedding and departure, a named guest, the wedding director and a Scully party subplot. | Additional hospital, construction, and guest arcs remain open for research. |
 | 2000 | 1086 | 20 | tv_62019–tv_62037; tv_62124 | Episodes 3446–3680, Tess, the teen departures, Grease Monkeys, Libby and Drew, the Scullys, Tad’s family, guests and music credits | The archive distinguishes episode 3670 as the official finale and episode 3680 as the final 2000 Australian broadcast. A full guest and crew pass remains open. |
 | 2001 | 1088 | 18 | tv_62038–tv_62053; tv_62125–tv_62126 | Episodes 3681–3920, Madge, the Hancocks, Libby and Drew, Steph and Woody, school and guest arcs, the title revision and finale | Additional guest cast and awards research remains open. |
 | 2002 | 1090 | 18 | tv_62054–tv_62070; tv_62127 | Episodes 3921–4155, Ben, the Hoylands, the Scullys, Karl and Susan, guest arcs, the theme change and wedding finale | Episode 4000 and several short guest arcs remain open for scene-level expansion. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **549 questions** and use the contiguous ID range **tv_61687–tv_62235**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **554 questions** and use the contiguous ID range **tv_61687–tv_62240**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -74,3 +74,4 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 1996 | 6 | tv_62220–tv_62225 |
 | 1997 | 4 | tv_62226–tv_62229 |
 | 1998 | 6 | tv_62230–tv_62235 |
+| 1999 | 5 | tv_62236–tv_62240 |
