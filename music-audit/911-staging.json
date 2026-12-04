@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "138 provisional written questions. Archive ID and normalized stem hash comparison passed against 94,498 entries; newer master music packs 869, 871, 873 and 112 staging checked. Official Charts UK singles/album/video figures, album credit tables, early career and selected reunion/tour facts reviewed. 24 questions flagged for targeted source review, not deleted. Full newer TV/film/staging comparison and other individual source checks pending.",
+  "status": "138 provisional written questions. 20 of 24 flagged questions substantiated using published release listings, artist agent biography, theatre announcement, interviews and Malaysian/Vietnamese press. Four remain held. No stems or IDs changed. Loader unchanged.",
   "originalPacks": [
     83
   ],
@@ -1648,7 +1648,7 @@
         "Artist: 911",
         "Pop",
         "Videos",
-        "Source: https://tuoitre.vn/em-dong-y-cua-duc-phuc-la-mv-duoc-xem-nhieu-nhat-tren-youtube-tai-viet-nam-20240102201336703.htm"
+        "Source: https://vtv.vn/van-hoa-giai-tri/duc-phuc-nghe-si-so-huu-mv-nhieu-luot-xem-nhat-tren-youtube-viet-nam-2023-20240103093818742.htm"
       ],
       "dailyEligible": true
     },
@@ -1901,7 +1901,7 @@
         "Artist: 911",
         "Pop",
         "B-sides",
-        "Source: https://en.wikipedia.org/wiki/Love_Sensation_(911_song)"
+        "Source: https://portuguesecharts.com/showitem.asp?cat=s&interpret=911&titel=Love+Sensation"
       ],
       "dailyEligible": true
     },
@@ -2591,7 +2591,7 @@
         "Artist: 911",
         "Pop",
         "History",
-        "Source: https://www.kimgloverentertainment.com/lee-brennan/"
+        "Source: https://www.amandabeckmanassociates.co.uk/news/Lee_Brennan_-_Cinderella/"
       ],
       "dailyEligible": true
     },
@@ -2959,7 +2959,7 @@
         "Artist: 911",
         "Pop",
         "Remixes",
-        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+        "Source: https://www.chartsurfer.de/artist/911/more-than-a-woman-song_ufrrh.html"
       ],
       "dailyEligible": true
     },
@@ -2982,7 +2982,7 @@
         "Artist: 911",
         "Pop",
         "B-sides",
-        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+        "Source: https://www.chartsurfer.de/artist/911/a-little-bit-more-song_uffhc.html"
       ],
       "dailyEligible": true
     },
@@ -3005,7 +3005,7 @@
         "Artist: 911",
         "Pop",
         "International editions",
-        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+        "Source: https://eil.com/shop/artistlist.asp?artistname=911&sort=6&view=list"
       ],
       "dailyEligible": true
     },
@@ -3028,7 +3028,7 @@
         "Artist: 911",
         "Pop",
         "International editions",
-        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+        "Source: https://www.joe.gr/en/product/911-4-a-little-bit-more-cd/"
       ],
       "dailyEligible": true
     },
@@ -3051,7 +3051,7 @@
         "Artist: 911",
         "Pop",
         "B-sides",
-        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+        "Source: https://eu.rarevinyl.com/products/911-more-than-a-woman-cd1-uk-cd-single-cd5-vscdt1707-160269"
       ],
       "dailyEligible": true
     },
@@ -3218,9 +3218,9 @@
     }
   ],
   "remaining": [
-    "Resolve 24 flagged facts and remaining individual factual checks",
-    "Compare newer film and television packs, other artist staging files and semantic candidates",
-    "Pictures: three licensed candidates, actual JPEG unavailable; album-cover permissions unresolved"
+    "Four flagged facts remain held; verify other provisional questions individually",
+    "Compare newer film and TV packs, other staging files and semantic candidates",
+    "Picture candidates recorded; JPEG and album cover permissions outstanding"
   ],
   "validation": [
     {
@@ -3331,6 +3331,38 @@
         "music_21143"
       ],
       "limitation": "No exhaustive semantic comparison or complete individual source verification claimed; other newer packs and staging files remain."
+    },
+    {
+      "date": "2026-12-04",
+      "cleared": [
+        "music_21126",
+        "music_21127",
+        "music_21137",
+        "music_21142",
+        "music_21143",
+        "music_21163",
+        "music_21165",
+        "music_21166",
+        "music_21167",
+        "music_21168",
+        "music_21169",
+        "music_21178",
+        "music_21180",
+        "music_21181",
+        "music_21183",
+        "music_21184",
+        "music_21185",
+        "music_21186",
+        "music_21187",
+        "music_21188"
+      ],
+      "held": [
+        "music_21141",
+        "music_21156",
+        "music_21132",
+        "music_21133"
+      ],
+      "method": "Directly retrieved sources for the 20 cleared items; source tags strengthened. The producer-discovery item is supported by a secondary biography rather than a primary source."
     }
   ],
   "pictureCandidate": {
@@ -3362,27 +3394,7 @@
   "heldForSourceReview": [
     "music_21141",
     "music_21156",
-    "music_21163",
-    "music_21165",
-    "music_21166",
-    "music_21167",
-    "music_21168",
-    "music_21169",
-    "music_21178",
-    "music_21180",
-    "music_21181",
-    "music_21183",
-    "music_21184",
-    "music_21185",
-    "music_21186",
-    "music_21187",
-    "music_21188",
-    "music_21127",
-    "music_21126",
     "music_21132",
-    "music_21133",
-    "music_21137",
-    "music_21142",
-    "music_21143"
+    "music_21133"
   ]
 }
