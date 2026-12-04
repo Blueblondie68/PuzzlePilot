@@ -299,14 +299,22 @@ Pack 1054 uses IDs tv_61615–tv_61645. Four distinct options per question, IDs 
 | --- | --- | ---: |
 | 1988–1997 | 978–996 | 527 |
 | 1998–2017 | 998–1036 | 942 |
-| 2018–2026 to 3 December | 1038–1054 | 251 |
-| **Total** | **39 annual packs** | **1,720** |
+| 2018–2026 to 3 December | 1038–1054 | 257 |
+| **Total** | **39 annual packs** | **1,726** |
 
-Counts were reconciled against the exported question arrays. The 39 packs contain one continuous ID range, tv_59926–tv_61645. The continuation preserves all earlier pack files. The totals cover the dedicated annual audit packs and their included specials.
+Counts were reconciled against the exported question arrays. The 39 packs contain one continuous ID range, tv_59926–tv_61651. The continuation preserves all earlier pack files. The totals cover the dedicated annual audit packs and their included specials.
 
 ### Outstanding coverage and update point
 
 - The pilot running-time discrepancy and the conflicting 1988 Alex Papps award attribution remain documented above. These details were excluded from the questions.
 - The 2002 anniversary-number conflict and the 2011 rescheduled episode dating discrepancy remain documented in their respective years.
 - Some public listings provide only short synopses, and the monthly displays can omit instalments present in the year index or individual archive. The annual packs cover selected verified episode facts. Scene-by-scene coverage, full guest billings and minor threads without detailed recaps remain uneven, especially in the early years and later episodes listed only by synopsis.
-- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61646**.
+- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61652**.
+
+## Targeted episode and guest coverage
+
+The second pass sampled individual instalments outside the original episode-question selection, using their long-form recaps and guest credits where present. All Australian broadcast years and the 2026 cut-off are retained. Some archive pages, particularly in 2026, contain only programme synopses and incomplete guest billings. The sampled pages leave scene-level stories and guests elsewhere in each season outstanding.
+
+| Year | Pack | Added | Pack total | New IDs | Individual archive pages read | Pages with extended recaps |
+| --- | --- | ---: | ---: | --- | ---: | ---: |
+| 2018 | 1038 | 6 | 35 | tv_61646–tv_61651 | 35 | 35 |

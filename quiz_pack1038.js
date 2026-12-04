@@ -639,5 +639,137 @@ module.exports = [
             "Awards",
             "Source: https://www.nowtolove.com.au/shopping/fashion/home-and-away-logie-awards-2018-red-carpet-49269/"
         ]
+    },
+    {
+        "id": "tv_61646",
+        "question": "Which assassination is Roo teaching Year 11 about when Ryder shows Coco his cartoon?",
+        "answers": [
+            "John F. Kennedy’s",
+            "Martin Luther King Jr’s",
+            "Abraham Lincoln’s",
+            "Robert F. Kennedy’s"
+        ],
+        "correctAnswer": "John F. Kennedy’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6819/"
+        ]
+    },
+    {
+        "id": "tv_61647",
+        "question": "Which photograph does Robbo study in the motel while trying to recover his memory?",
+        "answers": [
+            "A photograph of himself with Jasmine",
+            "A photograph of himself with Lauren",
+            "A photograph of himself with Kat",
+            "A photograph of himself with Tori"
+        ],
+        "correctAnswer": "A photograph of himself with Lauren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6825/"
+        ]
+    },
+    {
+        "id": "tv_61648",
+        "question": "Who plays Ty Anderson, the teenager fostered by John and Marilyn in 2018?",
+        "answers": [
+            "Lukas Radovich",
+            "Scott Lee",
+            "Darius Williams",
+            "Orpheus Pledger"
+        ],
+        "correctAnswer": "Darius Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6885/"
+        ]
+    },
+    {
+        "id": "tv_61649",
+        "question": "What does Willow hear on the motel radio that draws her back into following the betting?",
+        "answers": [
+            "A cricket broadcast",
+            "A football phone-in",
+            "A boxing commentary",
+            "Racing coverage"
+        ],
+        "correctAnswer": "Racing coverage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6921/"
+        ]
+    },
+    {
+        "id": "tv_61650",
+        "question": "Who plays university lecturer Christina Harrison in 2018?",
+        "answers": [
+            "Ashleigh Brewer",
+            "Jessica Clarke",
+            "Emily Eskell",
+            "Sara West"
+        ],
+        "correctAnswer": "Jessica Clarke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6945/"
+        ]
+    },
+    {
+        "id": "tv_61651",
+        "question": "What paid job does Alf arrange through John to keep Ryder occupied in episode 6969?",
+        "answers": [
+            "Painting a caravan",
+            "Cleaning the Diner",
+            "Mowing the lawn",
+            "Washing surfboards"
+        ],
+        "correctAnswer": "Mowing the lawn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2018",
+            "Home and Away (2018)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2018/episode-6969/"
+        ]
     }
 ];
