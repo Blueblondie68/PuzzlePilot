@@ -47,7 +47,7 @@ Packs 988, 990, 992, 994 and 996 were free across the GitHub branch trees and in
 | --- | --- | ---: | --- | --- |
 | 1993 | 988 | 44 | Irene’s return, Shane’s detention, Sarah and Tug, school musical, Dale, Bobby and Greg, newcomer credits and awards | Committed |
 | 1994 | 990 | 48 | Dylan, Nathan, the Ross finances, school and foster stories, guest cast, Rebecca’s recast, Roxy, titles and Logies | Committed |
-| 1995 | 992 | | | Pending |
+| 1995 | 992 | 48 | Wedding and caravan fire, the seaplane crash, the bushfire and Dodge, late-year relationships and cliffhangers, guest cast and awards | Committed |
 | 1996 | 994 | | | Pending |
 | 1997 | 996 | | | Pending |
 
@@ -58,3 +58,7 @@ Australian episodes 1146–1375. The archive provides detailed scripts or summar
 ### 1994
 
 Episodes 1376–1605. Original dates were taken from the Australian episode index. The 7TWO retrospective was used for storylines, and character records supplied guest cast and smaller plots. Repeat transmission dates differ from the 1994 originals. IDs tv_60251–tv_60298 passed checks against 96,529 bank records.
+
+### 1995
+
+Australian episodes 1606–1835. The extended wedding summary supplied supporting episode events. The episode 1705 entry documents guest and production credits but lacks a full recap. The Australian Film Institute award listing and episode guide differ in how production credits are presented, so the award question identifies the winning episode. The existing 1995 Most Popular Series Logie question remains the bank’s coverage of that result. IDs tv_60299–tv_60346 passed checks against 96,577 records.
