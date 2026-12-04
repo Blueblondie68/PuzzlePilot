@@ -3591,6 +3591,61 @@
       ],
       "pictureNotes": "Commons page confirms original JPEG dimensions 444 x 350, SHA-1 b666386e8f029c0189d5ae6584646945894ce2a6, both listed author names and 2011 Flickr licence review; no binary obtained in this pass.",
       "scope": "Targeted corroboration only; no changes to question wording, IDs, answer sets, holds, loader or master. Full item-level factual and semantic review remains open."
+    },
+    "dec4ChartAndCreditReview": {
+      "date": "2026-12-04",
+      "checks": [
+        {
+          "ids": [
+            "music_21337",
+            "music_21338",
+            "music_21350",
+            "music_21365",
+            "music_21366",
+            "music_21367",
+            "music_21368",
+            "music_21369",
+            "music_21370",
+            "music_21420",
+            "music_21429",
+            "music_21434",
+            "music_21438"
+          ],
+          "source": "https://www.chartvault.fm/artist/754/10-000-maniacs",
+          "notes": "Direct chart tables confirm all listed chart peaks, dates and the single-week Few and Far Between run. Certification alternatives checked: In My Tribe and Our Time in Eden 2x platinum, Blind Man's Zoo platinum, MTV Unplugged 3x platinum. RIAA direct site inaccessible; corroboration https://www.bestsellingalbums.org/album/65."
+        },
+        {
+          "ids": [
+            "music_21343"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Human_Conflict_Number_Five",
+          "notes": "Confirms omission of 1982 Tension version; https://wiki.lexgopc.com/index.php?title=Hope_Chest%3A_The_Fredonia_Recordings_1982%E2%80%931983 specifies the 1983 replacement; secondary sources, not independent primary recording documentation."
+        },
+        {
+          "ids": [
+            "music_21410"
+          ],
+          "source": "https://www.imdb.com/title/tt0163988/soundtrack/",
+          "notes": "Soundtrack listing confirms These Are Days by 10,000 Maniacs, corroborating previous RingoStrack listing."
+        },
+        {
+          "ids": [
+            "music_21412",
+            "music_21418",
+            "music_21440"
+          ],
+          "source": "https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141",
+          "notes": "Track credits corroborated by https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html and https://en.wikipedia.org/wiki/Our_Time_in_Eden."
+        },
+        {
+          "ids": [
+            "music_21423"
+          ],
+          "source": "https://www.allmusic.com/album/love-among-the-ruins-mw0000594380",
+          "notes": "Co-writing credit corroborated by https://musicbrainz.org/release/3eadce5c-a4f5-4fad-9bc4-507141cbffe0/disc/1 and Qobuz release metadata."
+        }
+      ],
+      "scope": "19 candidate IDs reviewed; no wording, answers or IDs changed. No duplicate check repeated. Not a full factual or semantic sign-off; picture outstanding."
     }
   },
   "reviewHoldIds": [
