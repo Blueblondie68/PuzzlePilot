@@ -84,6 +84,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2000 | 1002 | 57 | The Smiths and Ken’s death, Leah, the Nashes, Sally’s wedding, the Sutherlands, drop-in centre, Shauna’s parentage, the mudslide, Ailsa, cast, credits and Logies | Committed |
 | 2001 | 1004 | 52 | Ailsa’s funeral, the siege, Leah and Vinnie’s wedding, Kane’s trial, the Sutherlands, Seb, Flynn, London, the two births, guest cast, production and Logies | Committed |
 | 2002 | 1006 | 49 | Vinnie and Will’s departures, the school bus rescue and closure campaign, the Mirigini, Kirsty and Kane, Charlotte, the Russells, Jesse and Grigg, surrogacy, cast, production and Logies | Committed |
+| 2003 | 1008 | 47 | Alf’s diagnosis, Angie and Dylan, the nursing home, Flynn and Sally’s wedding, the Hunters, Dani and Kane, Tasha, surrogacy, mineshaft, cast, production and awards | Committed |
 
 ### 1998
 
@@ -115,4 +116,10 @@ Australian episodes 3191–3420 ran from 14 January to 29 November. Monthly list
 
 Pack 1006 uses IDs tv_60696–tv_60744. New IDs and normalised wording were checked against 1,013 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2003, candidate Pack 1008. The next candidate ID is tv_60745.
+### 2003
+
+Australian episodes 3421–3650 ran from 13 January to 28 November. Australian monthly guides and individual episode records establish the sequence of Alf’s diagnosis, Angie’s death, the wedding, Dani’s case and the finale. The wedding location archive and Screen Australia supplied production details. The video-only material in Hearts Divided is outside the Australian broadcast episode run and is not used for television chronology. Shorter archive entries limit scene coverage.
+
+Pack 1008 uses IDs tv_60745–tv_60791. New IDs and normalised wording were checked against 1,014 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2004, candidate Pack 1010. The next candidate ID is tv_60792.
