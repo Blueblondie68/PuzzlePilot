@@ -639,5 +639,27 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/magic/1993/2068.htm"
         ]
+    },
+    {
+        "id": "tv_62277",
+        "question": "Who played school inspector Tom Merrick, who becomes involved with Dorothy Burke?",
+        "answers": [
+            "Robert Essex",
+            "Noel Hodda",
+            "Colin Handley",
+            "James Condon"
+        ],
+        "correctAnswer": "Robert Essex",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1993",
+            "Neighbours (1993)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/merrick-tom.htm"
+        ]
     }
 ];
