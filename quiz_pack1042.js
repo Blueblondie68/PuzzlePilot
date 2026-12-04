@@ -529,5 +529,93 @@ module.exports = [
             "Production",
             "Source: https://www.backtothebay.net/news/2020/05/11/home-and-away-to-resume-production/"
         ]
+    },
+    {
+        "id": "tv_61657",
+        "question": "Besides serving as best man, what does Ryder want to do for Alf and Martha’s wedding?",
+        "answers": [
+            "Create a wedding cocktail",
+            "Bake the wedding cake",
+            "Photograph the ceremony",
+            "Play guitar at the reception"
+        ],
+        "correctAnswer": "Create a wedding cocktail",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2020",
+            "Home and Away (2020)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2020/episode-7279/"
+        ]
+    },
+    {
+        "id": "tv_61658",
+        "question": "Whom does Ziggy tell on the beach that she has finished her final TAFE assignment?",
+        "answers": [
+            "Dean and Colby",
+            "Ben and Justin",
+            "Maggie and Leah",
+            "Ryder and John"
+        ],
+        "correctAnswer": "Ben and Justin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2020",
+            "Home and Away (2020)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2020/episode-7333/"
+        ]
+    },
+    {
+        "id": "tv_61659",
+        "question": "What gift that Ava made does Justin bring back from the city for Grace?",
+        "answers": [
+            "A knitted blanket",
+            "A wooden rattle",
+            "A cuddly bunny",
+            "A fabric doll"
+        ],
+        "correctAnswer": "A cuddly bunny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2020",
+            "Home and Away (2020)",
+            "Episode",
+            "Source: https://www.backtothebay.net/episodes/2020/episode-7393/"
+        ]
+    },
+    {
+        "id": "tv_61660",
+        "question": "Which dating app for people aged 45 and over does Ryder help John find?",
+        "answers": [
+            "Smouldr",
+            "Second Chances",
+            "Golden Dates",
+            "Silver Dreams"
+        ],
+        "correctAnswer": "Silver Dreams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2020",
+            "Home and Away (2020)",
+            "Minor storyline",
+            "Source: https://www.backtothebay.net/episodes/2020/episode-7456/"
+        ]
     }
 ];
