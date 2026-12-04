@@ -1,13 +1,13 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "87 provisional written questions. Expanded B-sides, rare demos, later line-up, recording credits and album tracks using band and label release pages, Rhino and liner-note transcriptions. Twice Told Tales date confirmed by original label. Full independent verification and duplicate checks pending; loader unchanged.",
+  "status": "115 provisional written questions. Added 28 source-backed draft items covering Hall of Fame, TV/film, recording credits, songwriting, 2026 Record Store Day box, and RIAA certification. Earlier questions require independent item-level review and all cross-bank checks. New additions internally validated for IDs, normalised stems, four distinct options and answer membership. No master or loader change.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
   "proposedIds": {
     "first": "music_21319",
-    "last": "music_21405",
+    "last": "music_21433",
     "status": "provisional"
   },
   "questions": [
@@ -2011,6 +2011,650 @@
         "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21406",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "In which year were 10,000 Maniacs inducted into the Buffalo Music Hall of Fame?",
+      "answers": [
+        "2004",
+        "1994",
+        "1987",
+        "1999"
+      ],
+      "correctAnswer": "1994",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Awards",
+        "Source: https://mail.bmhof.org/Programs/BMHOF-at-Hard-Rock.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21407",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which member accepted the Buffalo Music Hall of Fame induction on behalf of 10,000 Maniacs in 1994?",
+      "answers": [
+        "Jerry Augustyniak",
+        "Robert Buck",
+        "Dennis Drew",
+        "John Lombardo"
+      ],
+      "correctAnswer": "Jerry Augustyniak",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Awards",
+        "Source: https://www.gdrmusic.com/atnatalie/library/post/941020.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21408",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which television comedy featured 10,000 Maniacs as guest performers in its Halloween episode A River of Candy Corn Runs Through It?",
+      "answers": [
+        "Buffy the Vampire Slayer",
+        "Charmed",
+        "The Nanny",
+        "Sabrina the Teenage Witch"
+      ],
+      "correctAnswer": "Sabrina the Teenage Witch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Television",
+        "Source: https://tv.apple.com/gb/episode/a-river-of-candy-corn-runs-through-it/umc.cmc.51i0nsaobhr4rz554s7e8xlqt?showId=umc.cmc.t4fl507xo98scr8t2tg7avrf"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21409",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song did 10,000 Maniacs perform in the 1997 Halloween episode of Sabrina the Teenage Witch?",
+      "answers": [
+        "These Are Days",
+        "Like the Weather",
+        "Rainy Day",
+        "Trouble Me"
+      ],
+      "correctAnswer": "Rainy Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Television",
+        "Source: https://www.imdb.com/title/tt0693023/soundtrack/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21410",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song is heard in the 1999 film Bringing Out the Dead?",
+      "answers": [
+        "Trouble Me",
+        "These Are Days",
+        "Candy Everybody Wants",
+        "Eat for Two"
+      ],
+      "correctAnswer": "These Are Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Film",
+        "Source: https://www.imdb.com/title/tt0163988/soundtrack/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21411",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which studio in Woodstock, New York, was used to record Our Time in Eden?",
+      "answers": [
+        "Bearsville Studios",
+        "Electric Lady Studios",
+        "The Hit Factory",
+        "Criteria Studios"
+      ],
+      "correctAnswer": "Bearsville Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21412",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which future lead singer of 10,000 Maniacs played violin on Stockton Gala Days?",
+      "answers": [
+        "Oskar Saville",
+        "Natalie Merchant",
+        "Suzanne Vega",
+        "Mary Ramsey"
+      ],
+      "correctAnswer": "Mary Ramsey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21413",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which saxophonist contributed to Few and Far Between and Candy Everybody Wants?",
+      "answers": [
+        "Bobby Keys",
+        "Branford Marsalis",
+        "Maceo Parker",
+        "Clarence Clemons"
+      ],
+      "correctAnswer": "Maceo Parker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21414",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which instrument did Fred Wesley play on Candy Everybody Wants?",
+      "answers": [
+        "French horn",
+        "Trombone",
+        "Trumpet",
+        "Clarinet"
+      ],
+      "correctAnswer": "Trombone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21415",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which musician played harmonica on the 10,000 Maniacs recording Gold Rush Brides?",
+      "answers": [
+        "Charles Fleischer",
+        "John Popper",
+        "Stevie Wonder",
+        "Toots Thielemans"
+      ],
+      "correctAnswer": "Charles Fleischer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21416",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who arranged and conducted the string quartet on the album Our Time in Eden?",
+      "answers": [
+        "George Martin",
+        "Tony Visconti",
+        "David Campbell",
+        "Paul Buckmaster"
+      ],
+      "correctAnswer": "Paul Buckmaster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21417",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which guest percussionist played on These Are Days and Circle Dream?",
+      "answers": [
+        "Sheila E.",
+        "Luis Conte",
+        "Paulinho Da Costa",
+        "Ray Cooper"
+      ],
+      "correctAnswer": "Paulinho Da Costa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21418",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song from Our Time in Eden features a string quartet including cellist Larry Corbett?",
+      "answers": [
+        "If You Intend",
+        "Jezebel",
+        "Tolerance",
+        "Eden"
+      ],
+      "correctAnswer": "Jezebel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Recording credits",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21419",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which member co-wrote Candy Everybody Wants with Natalie Merchant?",
+      "answers": [
+        "Dennis Drew",
+        "Robert Buck",
+        "Steven Gustafson",
+        "Jerry Augustyniak"
+      ],
+      "correctAnswer": "Dennis Drew",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21420",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs album reached number 28 on the Billboard 200 in 1992?",
+      "answers": [
+        "In My Tribe",
+        "Blind Man's Zoo",
+        "The Wishing Chair",
+        "Our Time in Eden"
+      ],
+      "correctAnswer": "Our Time in Eden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "US charts",
+        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21421",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which poet wrote the poem from which 10,000 Maniacs took the title Love Among the Ruins?",
+      "answers": [
+        "John Keats",
+        "Thomas Hardy",
+        "Robert Browning",
+        "William Wordsworth"
+      ],
+      "correctAnswer": "Robert Browning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Literary links",
+        "Source: https://en.wikipedia.org/wiki/Love_Among_the_Ruins_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21422",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which two producers worked on the 1997 album Love Among the Ruins?",
+      "answers": [
+        "Daniel Lanois and Brian Eno",
+        "John Keane and Fred Maher",
+        "Paul Fox and Peter Asher",
+        "Joe Boyd and John Leckie"
+      ],
+      "correctAnswer": "John Keane and Fred Maher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://www.qobuz.com/au-en/album/love-among-the-ruins-10000-maniacs/0072064250092"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21423",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which musician shares songwriting credits with 10,000 Maniacs on Shining Light and You Won't Find Me There?",
+      "answers": [
+        "Jules Shear",
+        "Bryan Ferry",
+        "Michael Stipe",
+        "David Byrne"
+      ],
+      "correctAnswer": "Jules Shear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Love_Among_the_Ruins_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21424",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who wrote More Than This, which 10,000 Maniacs recorded for Love Among the Ruins?",
+      "answers": [
+        "Brian Eno",
+        "Phil Manzanera",
+        "Andy Mackay",
+        "Bryan Ferry"
+      ],
+      "correctAnswer": "Bryan Ferry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Love_Among_the_Ruins_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21425",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song from In My Tribe features guest vocals by Michael Stipe?",
+      "answers": [
+        "Gun Shy",
+        "My Sister Rose",
+        "A Campfire Song",
+        "Cherry Tree"
+      ],
+      "correctAnswer": "A Campfire Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Collaborations",
+        "Source: https://www.allmusic.com/album/in-my-tribe-mw0000192818"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21426",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which social subject does 10,000 Maniacs' song Gun Shy explore?",
+      "answers": [
+        "Environmental pollution",
+        "War",
+        "Illiteracy",
+        "Child abuse"
+      ],
+      "correctAnswer": "War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Song themes",
+        "Source: https://www.allmusic.com/album/in-my-tribe-mw0000192818"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21427",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Dolly Parton song did 10,000 Maniacs perform with David Byrne during their MTV Unplugged recording?",
+      "answers": [
+        "Jolene",
+        "Coat of Many Colors",
+        "9 to 5",
+        "Here You Come Again"
+      ],
+      "correctAnswer": "Jolene",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21428",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Jimmie Dale Gilmore song appears among the bonus tracks on the expanded MTV Unplugged album?",
+      "answers": [
+        "Tonight I Think I'm Gonna Go Downtown",
+        "My Mind's Got a Mind of Its Own",
+        "Blue Bird",
+        "Dallas"
+      ],
+      "correctAnswer": "Dallas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21429",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs album earned a US triple-platinum certification?",
+      "answers": [
+        "Blind Man's Zoo",
+        "Our Time in Eden",
+        "MTV Unplugged",
+        "In My Tribe"
+      ],
+      "correctAnswer": "MTV Unplugged",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/10,000_Maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21430",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the title of the 10,000 Maniacs box set issued for Record Store Day Black Friday in November 2026?",
+      "answers": [
+        "Playing Favorites",
+        "Candy Everybody Wants",
+        "Campfire Songs",
+        "Time Capsule"
+      ],
+      "correctAnswer": "Candy Everybody Wants",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Reissues",
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21431",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "How many vinyl LPs were included in the 2026 Candy Everybody Wants box set?",
+      "answers": [
+        "6",
+        "3",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Reissues",
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21432",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which former member updated the packaging for the 2026 Candy Everybody Wants box set?",
+      "answers": [
+        "John Lombardo",
+        "Mary Ramsey",
+        "Robert Buck",
+        "Natalie Merchant"
+      ],
+      "correctAnswer": "Natalie Merchant",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Artwork",
+        "Source: https://recordstoreday.com/SpecialRelease/20288"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21433",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which year marked the 45th anniversary of 10,000 Maniacs' formation?",
+      "answers": [
+        "2024",
+        "2025",
+        "2026",
+        "2021"
+      ],
+      "correctAnswer": "2026",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "History",
+        "Source: https://maniacs.com/about"
+      ],
+      "dailyEligible": true
     }
   ],
   "heldForSourceReview": [
@@ -2028,12 +2672,29 @@
     }
   ],
   "remaining": [
-    "Detailed track lists and credits across all nine studio albums, full EPs, rarities and B-sides, cover recordings, soundtracks, awards and nominations, international charts, live releases and tours, membership changes and solo collaborations; licensed images and final factual/semantic and cross-bank checks."
+    "Detailed track lists and credits across all nine studio albums, full EPs, rarities and B-sides, cover recordings, soundtracks, awards and nominations, international charts, live releases and tours, membership changes and solo collaborations; licensed images and final factual/semantic and cross-bank checks.",
+    "Check earlier questionable claim that Playing Favorites is the first Mary Ramsey live release; compare Live Twenty-Five personnel; verify all early EP facts, exact chart peaks, and semantic overlap before selection. No unsupported Grammy/MTV award claims added. Check further awards and tour sources."
   ],
   "validation": {
     "internalUniqueIds": true,
     "internalUniqueStems": true,
     "fourDistinctAnswers": true,
-    "fullCrossBankComparison": false
+    "fullCrossBankComparison": false,
+    "latestSources": [
+      "https://recordstoreday.com/SpecialRelease/20288",
+      "https://mail.bmhof.org/Programs/BMHOF-at-Hard-Rock.html",
+      "https://www.gdrmusic.com/atnatalie/library/post/941020.htm",
+      "https://en.wikipedia.org/wiki/Our_Time_in_Eden",
+      "https://en.wikipedia.org/wiki/Love_Among_the_Ruins_(album)",
+      "https://www.allmusic.com/album/in-my-tribe-mw0000192818",
+      "https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition",
+      "https://tv.apple.com/gb/episode/a-river-of-candy-corn-runs-through-it/umc.cmc.51i0nsaobhr4rz554s7e8xlqt?showId=umc.cmc.t4fl507xo98scr8t2tg7avrf",
+      "https://www.imdb.com/title/tt0693023/soundtrack/",
+      "https://www.imdb.com/title/tt0163988/soundtrack/",
+      "https://www.chartvault.fm/artist/754/10-000-maniacs",
+      "https://maniacs.com/about",
+      "https://www.qobuz.com/au-en/album/love-among-the-ruins-10000-maniacs/0072064250092",
+      "https://en.wikipedia.org/wiki/10,000_Maniacs"
+    ]
   }
 }
