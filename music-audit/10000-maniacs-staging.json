@@ -1,13 +1,13 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "Initial research batch only; no master or loader change. Provisional IDs; item-level independent verification, archive and cross-branch duplicate checks, and pictures outstanding.",
+  "status": "87 provisional written questions. Expanded B-sides, rare demos, later line-up, recording credits and album tracks using band and label release pages, Rhino and liner-note transcriptions. Twice Told Tales date confirmed by original label. Full independent verification and duplicate checks pending; loader unchanged.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
   "proposedIds": {
     "first": "music_21319",
-    "last": "music_21370",
+    "last": "music_21405",
     "status": "provisional"
   },
   "questions": [
@@ -1206,16 +1206,817 @@
         "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21371",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which single by 10,000 Maniacs included their cover of David Bowie's Starman?",
+      "answers": [
+        "These Are Days",
+        "Trouble Me",
+        "Eat for Two",
+        "Like the Weather"
+      ],
+      "correctAnswer": "These Are Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21372",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Morrissey song did 10,000 Maniacs cover for the Candy Everybody Wants single?",
+      "answers": [
+        "Suedehead",
+        "November Spawned a Monster",
+        "Interesting Drug",
+        "Everyday Is Like Sunday"
+      ],
+      "correctAnswer": "Everyday Is Like Sunday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21373",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which John Prine song was covered by 10,000 Maniacs on the Eat for Two single?",
+      "answers": [
+        "Sam Stone",
+        "Paradise",
+        "Hello in There",
+        "Angel from Montgomery"
+      ],
+      "correctAnswer": "Hello in There",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21374",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which R.E.M. singer joined 10,000 Maniacs for their performance of To Sir with Love at the MTV inaugural ball?",
+      "answers": [
+        "Bill Berry",
+        "Michael Stipe",
+        "Mike Mills",
+        "Peter Buck"
+      ],
+      "correctAnswer": "Michael Stipe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21375",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Jackson Browne composition did 10,000 Maniacs record for Elektra's 40th anniversary compilation?",
+      "answers": [
+        "These Days",
+        "Doctor My Eyes",
+        "Running on Empty",
+        "The Pretender"
+      ],
+      "correctAnswer": "These Days",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Cover versions",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21376",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Tom Waits song did 10,000 Maniacs contribute to Step Right Up: The Songs of Tom Waits?",
+      "answers": [
+        "Downtown Train",
+        "Tom Traubert's Blues",
+        "Jersey Girl",
+        "I Hope That I Don't Fall in Love with You"
+      ],
+      "correctAnswer": "I Hope That I Don't Fall in Love with You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Tribute albums",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21377",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which Iris DeMent song was performed by 10,000 Maniacs with David Byrne during MTV Unplugged?",
+      "answers": [
+        "When My Morning Comes Around",
+        "Infamous Angel",
+        "Let the Mystery Be",
+        "Our Town"
+      ],
+      "correctAnswer": "Let the Mystery Be",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21378",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song is represented by an alternate-lyrics demo on Campfire Songs, alongside Eden?",
+      "answers": [
+        "Like the Weather",
+        "Circle Dream",
+        "Verdi Cries",
+        "Trouble Me"
+      ],
+      "correctAnswer": "Circle Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21379",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What previously unreleased demo of a song from Our Time in Eden appears on Campfire Songs alongside the alternate-lyrics demos?",
+      "answers": [
+        "Noah's Dove",
+        "Jubilee",
+        "Gun Shy",
+        "My Sister Rose"
+      ],
+      "correctAnswer": "Noah's Dove",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21380",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "How many recordings appear on the greatest-hits disc of the two-disc Campfire Songs compilation?",
+      "answers": [
+        "12",
+        "20",
+        "24",
+        "17"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Compilations",
+        "Source: https://www.rhino.com/aod/campfire-songs-the-popular-obscure-and-unknown-recordings-of-10000-maniacs-10000-maniacs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21381",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Under what title did 10,000 Maniacs re-record their early song Tension for The Wishing Chair?",
+      "answers": [
+        "Tension and Release",
+        "Tension in the City",
+        "Tension Makes a Tangle",
+        "Tension in the Air"
+      ],
+      "correctAnswer": "Tension Makes a Tangle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21382",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which guitarist made his studio-album debut with 10,000 Maniacs on Music from the Motion Picture?",
+      "answers": [
+        "Robert Buck",
+        "Jeff Erickson",
+        "Ben Medina",
+        "John Lombardo"
+      ],
+      "correctAnswer": "Jeff Erickson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21383",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs album was their first studio album with Mary Ramsey but without John Lombardo?",
+      "answers": [
+        "Music from the Motion Picture",
+        "Love Among the Ruins",
+        "The Earth Pressed Flat",
+        "Twice Told Tales"
+      ],
+      "correctAnswer": "Music from the Motion Picture",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21384",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What is the opening track on Music from the Motion Picture by 10,000 Maniacs?",
+      "answers": [
+        "Gold",
+        "Fine Line",
+        "Whippoorwill",
+        "I Don't Love You Too"
+      ],
+      "correctAnswer": "I Don't Love You Too",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21385",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Complete the title of the song from Music from the Motion Picture: When We Walked on ___.",
+      "answers": [
+        "Sand",
+        "Ice",
+        "Clouds",
+        "Water"
+      ],
+      "correctAnswer": "Clouds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Missing titles",
+        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21386",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What is the final track on the original Music from the Motion Picture album by 10,000 Maniacs?",
+      "answers": [
+        "Fine Line",
+        "Chautauqua Moon",
+        "Downhill",
+        "Tiny Arrows"
+      ],
+      "correctAnswer": "Chautauqua Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://10000maniacs1.bandcamp.com/album/music-from-the-motion-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21387",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which record label released 10,000 Maniacs' album Twice Told Tales in April 2015?",
+      "answers": [
+        "Cleopatra Records",
+        "Elektra Records",
+        "Geffen Records",
+        "Bar/None Records"
+      ],
+      "correctAnswer": "Cleopatra Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Labels",
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21388",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which founding member returned to contribute guitar to the recording of Twice Told Tales?",
+      "answers": [
+        "Robert Buck",
+        "Dennis Drew",
+        "Steven Gustafson",
+        "John Lombardo"
+      ],
+      "correctAnswer": "John Lombardo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Members",
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21389",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which traditional song appears on Twice Told Tales immediately after The Song of Wandering Aengus?",
+      "answers": [
+        "Bonny May",
+        "Carrickfergus",
+        "She Moved Through the Fair",
+        "Dark Eyed Sailor"
+      ],
+      "correctAnswer": "She Moved Through the Fair",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21390",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Complete the title of a traditional song recorded by 10,000 Maniacs for Twice Told Tales: Wild Mountain ___.",
+      "answers": [
+        "Flower",
+        "Thyme",
+        "Heather",
+        "Rose"
+      ],
+      "correctAnswer": "Thyme",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Missing titles",
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21391",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which of these traditional songs is included on Twice Told Tales by 10,000 Maniacs?",
+      "answers": [
+        "Death of Queen Jane",
+        "Barbara Allen",
+        "The Water Is Wide",
+        "The Raggle Taggle Gypsy"
+      ],
+      "correctAnswer": "Death of Queen Jane",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://cleopatrarecords.bandcamp.com/album/twice-told-tales"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21392",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which two songs from the More Than This single were re-recorded for The Earth Pressed Flat?",
+      "answers": [
+        "Ellen and Glow",
+        "Cabaret and Rainbows",
+        "Smallest Step and Once a City",
+        "Beyond the Blue and Time Turns"
+      ],
+      "correctAnswer": "Beyond the Blue and Time Turns",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21393",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which member wrote the lyrics to Ellen, Glow and Smallest Step on The Earth Pressed Flat?",
+      "answers": [
+        "Robert Buck",
+        "John Lombardo",
+        "Dennis Drew",
+        "Mary Ramsey"
+      ],
+      "correctAnswer": "Dennis Drew",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21394",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which member designed the artwork for The Earth Pressed Flat?",
+      "answers": [
+        "Jerry Augustyniak",
+        "John Lombardo",
+        "Mary Ramsey",
+        "Dennis Drew"
+      ],
+      "correctAnswer": "John Lombardo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Artwork",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21395",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What is the hidden track on the US edition of The Earth Pressed Flat?",
+      "answers": [
+        "Rainbows",
+        "Cabaret",
+        "Glow",
+        "Ellen"
+      ],
+      "correctAnswer": "Rainbows",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Rarities",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21396",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Who produced The Earth Pressed Flat by 10,000 Maniacs?",
+      "answers": [
+        "Peter Asher",
+        "Joe Boyd",
+        "Paul Fox",
+        "Armand John Petri"
+      ],
+      "correctAnswer": "Armand John Petri",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21397",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song on The Earth Pressed Flat has the subtitle Mersey Song?",
+      "answers": [
+        "Time Turns",
+        "Beyond the Blue",
+        "On & On",
+        "Once a City"
+      ],
+      "correctAnswer": "On & On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_Earth_Pressed_Flat"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21398",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which of these songs appears on Secrets of the I Ching by 10,000 Maniacs?",
+      "answers": [
+        "Lilydale",
+        "Pit Viper",
+        "Headstrong",
+        "Dust Bowl"
+      ],
+      "correctAnswer": "Pit Viper",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21399",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song opens The Wishing Chair by 10,000 Maniacs?",
+      "answers": [
+        "Can't Ignore the Train",
+        "Scorpio Rising",
+        "Lilydale",
+        "Maddox Table"
+      ],
+      "correctAnswer": "Can't Ignore the Train",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21400",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Complete the title of the 1985 10,000 Maniacs song: Back o' the ___.",
+      "answers": [
+        "Sun",
+        "House",
+        "Hill",
+        "Moon"
+      ],
+      "correctAnswer": "Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Missing titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21401",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song on In My Tribe addresses illiteracy?",
+      "answers": [
+        "My Sister Rose",
+        "Verdi Cries",
+        "Cherry Tree",
+        "Gun Shy"
+      ],
+      "correctAnswer": "Cherry Tree",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Song themes",
+        "Source: https://www.allmusic.com/album/in-my-tribe-mw0000192818"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21402",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song on In My Tribe tackles the subject of child abuse?",
+      "answers": [
+        "Like the Weather",
+        "What's the Matter Here?",
+        "Hey Jack Kerouac",
+        "The Painted Desert"
+      ],
+      "correctAnswer": "What's the Matter Here?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Song themes",
+        "Source: https://www.allmusic.com/album/in-my-tribe-mw0000192818"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21403",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What is the opening track on Blind Man's Zoo by 10,000 Maniacs?",
+      "answers": [
+        "Eat for Two",
+        "Please Forgive Us",
+        "Trouble Me",
+        "You Happy Puppet"
+      ],
+      "correctAnswer": "Eat for Two",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21404",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Complete the title of a song on Blind Man's Zoo: Poison in the ___.",
+      "answers": [
+        "River",
+        "Air",
+        "Blood",
+        "Well"
+      ],
+      "correctAnswer": "Well",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Missing titles",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21405",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song closes Blind Man's Zoo by 10,000 Maniacs?",
+      "answers": [
+        "The Lion's Share",
+        "Dust Bowl",
+        "Jubilee",
+        "Hateful Hate"
+      ],
+      "correctAnswer": "Jubilee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Album tracks",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
     }
   ],
   "heldForSourceReview": [
     {
       "fact": "More Than This US Hot 100 peak",
       "reason": "Band biography reports Billboard 24 without chart specificity; ChartVault Hot 100 reports 25; verify primary Billboard chart before using."
-    },
-    {
-      "fact": "Twice Told Tales release year",
-      "reason": "Official band bio lists 2014 but secondary discography lists 2015. Confirm original label date."
     },
     {
       "fact": "Early release label",
