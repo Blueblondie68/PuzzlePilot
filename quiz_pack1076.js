@@ -353,5 +353,27 @@ module.exports = [
             "Finale",
             "Source: https://perfectblend.net/review/1995.htm"
         ]
+    },
+    {
+        "id": "tv_62117",
+        "question": "Who directed episode 2530, the Australian 1995 Neighbours finale?",
+        "answers": [
+            "Geoff Hunt",
+            "Robert Meillon",
+            "Chris Adshead",
+            "Tony Osicka"
+        ],
+        "correctAnswer": "Geoff Hunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Awards and production",
+            "Source: https://perfectblend.net/magic/1995/2530.htm"
+        ]
     }
 ];
