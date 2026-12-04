@@ -1,0 +1,1753 @@
+{
+  "artist": "911",
+  "proposedPack": 911,
+  "status": "Initial research pass; provisional pending further factual, duplicate, ID and picture checks. Nothing connected.",
+  "originalPacks": [
+    83
+  ],
+  "relatedPacks": [
+    749
+  ],
+  "originalIndexedCount": 5,
+  "originalQuestions": [
+    {
+      "pack": 83,
+      "id": "music_6373",
+      "fact": "Bodyshakin' performer"
+    },
+    {
+      "pack": 83,
+      "id": "music_6374",
+      "fact": "The Day We Find Love performer"
+    },
+    {
+      "pack": 83,
+      "id": "music_6375",
+      "fact": "Don't Make Me Wait performer"
+    },
+    {
+      "pack": 83,
+      "id": "music_6376",
+      "fact": "More Than a Woman performer"
+    },
+    {
+      "pack": 83,
+      "id": "music_6377",
+      "fact": "A Little Bit More performer"
+    }
+  ],
+  "proposedIds": {
+    "first": "music_21057",
+    "last": "music_21130",
+    "status": "Provisional; no collision with 112 staging IDs. Full bank and staging comparisons outstanding."
+  },
+  "questions": [
+    {
+      "id": "music_21057",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which year was the British boy band 911 formed?",
+      "answers": [
+        "1995",
+        "1992",
+        "1997",
+        "2000"
+      ],
+      "correctAnswer": "1995",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://www.allmusic.com/artist/911-mn0000328322"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21058",
+      "category": "Music",
+      "topic": "911",
+      "question": "On which television programme did Jimmy Constable and Spike Dawbarn meet as dancers?",
+      "answers": [
+        "Top of the Pops",
+        "The Hitman and Her",
+        "The Tube",
+        "Dance Energy"
+      ],
+      "correctAnswer": "The Hitman and Her",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://www.nts.live/artists/63349-911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21059",
+      "category": "Music",
+      "topic": "911",
+      "question": "What is the real first name of 911's Spike Dawbarn?",
+      "answers": [
+        "Stephen",
+        "Scott",
+        "Simon",
+        "Samuel"
+      ],
+      "correctAnswer": "Simon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21060",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who joined Jimmy Constable and Spike Dawbarn to complete 911's line-up?",
+      "answers": [
+        "Lee Ryan",
+        "Lee Latchford-Evans",
+        "Lee Otter",
+        "Lee Brennan"
+      ],
+      "correctAnswer": "Lee Brennan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://www.allmusic.com/artist/911-mn0000328322"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21061",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who managed 911 when the group was formed?",
+      "answers": [
+        "Steve Gilmour",
+        "Louis Walsh",
+        "Nigel Martin-Smith",
+        "Simon Fuller"
+      ],
+      "correctAnswer": "Steve Gilmour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://www.nts.live/artists/63349-911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21062",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Shalamar song was covered by 911 for their debut single?",
+      "answers": [
+        "I Can Make You Feel Good",
+        "Night to Remember",
+        "A Second Time Around",
+        "Friends"
+      ],
+      "correctAnswer": "Night to Remember",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21063",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Night to Remember?",
+      "answers": [
+        "21",
+        "10",
+        "38",
+        "13"
+      ],
+      "correctAnswer": "38",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21064",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Love Sensation?",
+      "answers": [
+        "38",
+        "13",
+        "5",
+        "21"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21065",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 single gave them their first UK top ten hit?",
+      "answers": [
+        "Don't Make Me Wait",
+        "Love Sensation",
+        "Night to Remember",
+        "The Journey"
+      ],
+      "correctAnswer": "Don't Make Me Wait",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21066",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's The Day We Find Love?",
+      "answers": [
+        "3",
+        "4",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21067",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Bodyshakin'?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21068",
+      "category": "Music",
+      "topic": "911",
+      "question": "How many weeks did 911's single The Journey spend on the UK Singles Chart?",
+      "answers": [
+        "4",
+        "7",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21069",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Party People...Friday Night?",
+      "answers": [
+        "5",
+        "2",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21070",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's All I Want Is You?",
+      "answers": [
+        "1",
+        "4",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21071",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's How Do You Want Me to Love You?",
+      "answers": [
+        "2",
+        "4",
+        "10",
+        "21"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21072",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's More Than a Woman?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21073",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 single reached number one on the UK Singles Chart in January 1999?",
+      "answers": [
+        "A Little Bit More",
+        "More Than a Woman",
+        "Private Number",
+        "Wonderland"
+      ],
+      "correctAnswer": "A Little Bit More",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21074",
+      "category": "Music",
+      "topic": "911",
+      "question": "How many weeks did 911's A Little Bit More spend at number one in the UK?",
+      "answers": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21075",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Private Number?",
+      "answers": [
+        "2",
+        "7",
+        "3",
+        "13"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21076",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of 911's Wonderland?",
+      "answers": [
+        "3",
+        "10",
+        "21",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21077",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 1997 Casper film featured 911's Love Sensation?",
+      "answers": [
+        "Casper: A Spirited Beginning",
+        "Casper Meets Wendy",
+        "Casper",
+        "Casper's Haunted Christmas"
+      ],
+      "correctAnswer": "Casper: A Spirited Beginning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Soundtracks",
+        "Source: https://www.empireleisure.co.uk/portfolio/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21078",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which major record label signed 911 after their first two independent singles?",
+      "answers": [
+        "Polydor",
+        "Virgin",
+        "Island",
+        "Motown"
+      ],
+      "correctAnswer": "Virgin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://www.empireleisure.co.uk/portfolio/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21079",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the title of 911's debut studio album?",
+      "answers": [
+        "Moving On",
+        "There It Is",
+        "The Journey",
+        "Illuminate"
+      ],
+      "correctAnswer": "The Journey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21080",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which year was 911's debut album released?",
+      "answers": [
+        "1995",
+        "1998",
+        "1999",
+        "1997"
+      ],
+      "correctAnswer": "1997",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21081",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Albums Chart peak of 911's The Journey?",
+      "answers": [
+        "13",
+        "8",
+        "10",
+        "40"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21082",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 album topped the Scottish Albums Chart in March 1997?",
+      "answers": [
+        "Moving On",
+        "The Journey",
+        "There It Is",
+        "Illuminate"
+      ],
+      "correctAnswer": "The Journey",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21083",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 studio album earned a UK Gold certification?",
+      "answers": [
+        "Moving On",
+        "There It Is",
+        "The Journey",
+        "Illuminate"
+      ],
+      "correctAnswer": "The Journey",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21084",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which member of 911 co-wrote the title track of their debut album with John McLaughlin?",
+      "answers": [
+        "Jimmy Constable",
+        "Spike Dawbarn",
+        "All three members",
+        "Lee Brennan"
+      ],
+      "correctAnswer": "Lee Brennan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21085",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who co-wrote The Day We Find Love with Helen Boulding?",
+      "answers": [
+        "Eliot Kennedy",
+        "Diane Warren",
+        "Pete Waterman",
+        "Gary Barlow"
+      ],
+      "correctAnswer": "Eliot Kennedy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21086",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which American songwriter wrote Rhythm of the Night, covered on 911's debut album?",
+      "answers": [
+        "Carole King",
+        "Diane Warren",
+        "Linda Perry",
+        "Kara DioGuardi"
+      ],
+      "correctAnswer": "Diane Warren",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21087",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which former Associates musician is credited as a co-writer of 911's Don't Make Me Wait?",
+      "answers": [
+        "Billy MacKenzie",
+        "Midge Ure",
+        "Alan Rankine",
+        "Martin Fry"
+      ],
+      "correctAnswer": "Alan Rankine",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21088",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a song from 911's The Journey: Our Last ___.",
+      "answers": [
+        "Dance",
+        "Chance",
+        "Night",
+        "Goodbye"
+      ],
+      "correctAnswer": "Goodbye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21089",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a track from 911's The Journey: Take Good ___.",
+      "answers": [
+        "Care",
+        "Time",
+        "Aim",
+        "Hold"
+      ],
+      "correctAnswer": "Care",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21090",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was 911's second studio album called?",
+      "answers": [
+        "There It Is",
+        "Moving On",
+        "The Journey",
+        "Illuminate"
+      ],
+      "correctAnswer": "Moving On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21091",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Albums Chart peak of 911's Moving On?",
+      "answers": [
+        "8",
+        "13",
+        "10",
+        "40"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21092",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which single preceded the release of 911's second studio album and was released in October 1997?",
+      "answers": [
+        "All I Want Is You",
+        "How Do You Want Me to Love You?",
+        "Wonderland",
+        "Party People...Friday Night"
+      ],
+      "correctAnswer": "Party People...Friday Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21093",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced the opening track All I Want Is You on 911's Moving On?",
+      "answers": [
+        "Jon Douglas",
+        "Steve Levine",
+        "Nigel Lowis",
+        "Eliot Kennedy"
+      ],
+      "correctAnswer": "Jon Douglas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21094",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced the title track of 911's Moving On?",
+      "answers": [
+        "Chris Porter",
+        "Ian Green",
+        "Jon Douglas",
+        "Dave James"
+      ],
+      "correctAnswer": "Ian Green",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21095",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which songwriting partnership wrote 911's How Do You Want Me to Love You?",
+      "answers": [
+        "Stock and Waterman",
+        "Barry and Robin Gibb",
+        "Carl Sturken and Evan Rogers",
+        "Tim Lever and Mike Percy"
+      ],
+      "correctAnswer": "Carl Sturken and Evan Rogers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21096",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a 911 track from Moving On: New Groove ___.",
+      "answers": [
+        "Nation",
+        "Sensation",
+        "Celebration",
+        "Generation"
+      ],
+      "correctAnswer": "Generation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21097",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a 911 track from Moving On: Nothing Stops the ___.",
+      "answers": [
+        "Rain",
+        "Music",
+        "Beat",
+        "Night"
+      ],
+      "correctAnswer": "Rain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21098",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced Should've Been the One for 911's Moving On?",
+      "answers": [
+        "Ian Green",
+        "Chris Porter",
+        "Steve Levine",
+        "Nigel Lowis"
+      ],
+      "correctAnswer": "Chris Porter",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21099",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 album consists of cover versions of other artists' songs?",
+      "answers": [
+        "Moving On",
+        "The Journey",
+        "There It Is",
+        "Illuminate"
+      ],
+      "correctAnswer": "There It Is",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21100",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Albums Chart peak of 911's There It Is?",
+      "answers": [
+        "10",
+        "13",
+        "40",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21101",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who wrote A Little Bit More, later a number one hit for 911?",
+      "answers": [
+        "Bobby Gosh",
+        "Rod Temperton",
+        "Norman Whitfield",
+        "Paul Weller"
+      ],
+      "correctAnswer": "Bobby Gosh",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21102",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which group had a hit with A Little Bit More before 911 covered it?",
+      "answers": [
+        "Bread",
+        "Dr Hook",
+        "Chicago",
+        "America"
+      ],
+      "correctAnswer": "Dr Hook",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Covers",
+        "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21103",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which female singer is credited on the standard UK album version of 911's Private Number?",
+      "answers": [
+        "Fann Wong",
+        "Kele Le Roc",
+        "Natalie Jordan",
+        "Louise"
+      ],
+      "correctAnswer": "Natalie Jordan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21104",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Singaporean singer recorded a version of Private Number with 911 for Asian markets?",
+      "answers": [
+        "Stefanie Sun",
+        "Tanya Chua",
+        "Kit Chan",
+        "Fann Wong"
+      ],
+      "correctAnswer": "Fann Wong",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21105",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Rick Astley hit did 911 cover on There It Is?",
+      "answers": [
+        "Never Gonna Give You Up",
+        "Together Forever",
+        "Whenever You Need Somebody",
+        "She Wants to Dance with Me"
+      ],
+      "correctAnswer": "Never Gonna Give You Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Covers",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21106",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who wrote You're the Best Thing, covered by 911 on There It Is?",
+      "answers": [
+        "Rod Temperton",
+        "Paul Weller",
+        "Andy Kim",
+        "Norman Whitfield"
+      ],
+      "correctAnswer": "Paul Weller",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21107",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which songwriter wrote Boogie Nights, covered by 911?",
+      "answers": [
+        "Barry Gibb",
+        "Bobby Gosh",
+        "Rod Temperton",
+        "Pete Waterman"
+      ],
+      "correctAnswer": "Rod Temperton",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21108",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which songwriter wrote Rock Me Gently, covered by 911?",
+      "answers": [
+        "Paul Weller",
+        "Ken Gold",
+        "Rod Temperton",
+        "Andy Kim"
+      ],
+      "correctAnswer": "Andy Kim",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21109",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced 911's version of I Wanna Get Next to You?",
+      "answers": [
+        "Steve Levine",
+        "Nigel Lowis",
+        "Jon Douglas",
+        "Eliot Kennedy"
+      ],
+      "correctAnswer": "Steve Levine",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21110",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who co-wrote Private Number with William Bell?",
+      "answers": [
+        "Otis Redding",
+        "Booker T. Jones",
+        "Isaac Hayes",
+        "Steve Cropper"
+      ],
+      "correctAnswer": "Booker T. Jones",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21111",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the title of 911's 1999 greatest hits compilation?",
+      "answers": [
+        "The Journey So Far",
+        "The Very Best of 911",
+        "The Greatest Hits and a Little Bit More",
+        "Illuminate"
+      ],
+      "correctAnswer": "The Greatest Hits and a Little Bit More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Compilations",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21112",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Official Music Video Chart peak of 911's The Journey So Far?",
+      "answers": [
+        "13",
+        "28",
+        "40",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Videos",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21113",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which year did 911 originally split up?",
+      "answers": [
+        "2000",
+        "1998",
+        "2002",
+        "2005"
+      ],
+      "correctAnswer": "2000",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21114",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which ITV talent show brought 911 back together for an appearance in 2005?",
+      "answers": [
+        "The X Factor",
+        "Hit Me, Baby, One More Time",
+        "Pop Idol",
+        "Stars in Their Eyes"
+      ],
+      "correctAnswer": "Hit Me, Baby, One More Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Television",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21115",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which S Club 7 hit did 911 perform on Hit Me, Baby, One More Time in 2005?",
+      "answers": [
+        "Reach",
+        "Bring It All Back",
+        "Don't Stop Movin'",
+        "S Club Party"
+      ],
+      "correctAnswer": "Don't Stop Movin'",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Television",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21116",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which ITV2 documentary series featured 911's reunion in 2013?",
+      "answers": [
+        "Popstars: The Rivals",
+        "The Voice UK",
+        "The Big Breakfast",
+        "The Big Reunion"
+      ],
+      "correctAnswer": "The Big Reunion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Television",
+        "Source: https://www.tdpromo.com/artist/911-boyband/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21117",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the title of 911's 2013 album combining new songs with re-recorded hits?",
+      "answers": [
+        "Illuminate... (The Hits and More)",
+        "There It Is",
+        "The Journey So Far",
+        "Moving On"
+      ],
+      "correctAnswer": "Illuminate... (The Hits and More)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21118",
+      "category": "Music",
+      "topic": "911",
+      "question": "How many newly written tracks appeared alongside the seven re-recorded hits on 911's Illuminate album?",
+      "answers": [
+        "5",
+        "7",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21119",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which record label released 911's Illuminate in 2013?",
+      "answers": [
+        "Virgin Records",
+        "Jive Records",
+        "WeeJ Records",
+        "Polydor Records"
+      ],
+      "correctAnswer": "WeeJ Records",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Labels",
+        "Source: https://www.qobuz.com/dk-en/album/illuminate-the-hits-and-more-911/e55fr5icuykrb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21120",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the lead single from 911's 2013 album Illuminate?",
+      "answers": [
+        "I Do",
+        "Diamonds",
+        "Alive",
+        "2 Hearts 1 Love"
+      ],
+      "correctAnswer": "2 Hearts 1 Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21121",
+      "category": "Music",
+      "topic": "911",
+      "question": "Who produced the 2013 version of Bodyshakin' for 911's Illuminate album?",
+      "answers": [
+        "David Thomas",
+        "Steve Levine",
+        "Jon Douglas",
+        "Nigel Lowis"
+      ],
+      "correctAnswer": "David Thomas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21122",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a 911 song from Illuminate: In Another ___.",
+      "answers": [
+        "World",
+        "Life",
+        "Place",
+        "Time"
+      ],
+      "correctAnswer": "Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21123",
+      "category": "Music",
+      "topic": "911",
+      "question": "Complete the title of a 911 track on Illuminate: Light Me ___.",
+      "answers": [
+        "Down",
+        "Now",
+        "Up",
+        "Home"
+      ],
+      "correctAnswer": "Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Illuminate..._(The_Hits_and_More)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21124",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which city did 911 perform their 2019 Southeast Asian reunion concert?",
+      "answers": [
+        "Bangkok",
+        "Manila",
+        "Jakarta",
+        "Kuala Lumpur"
+      ],
+      "correctAnswer": "Kuala Lumpur",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://hype.my/hypes-exclusive-911-talks-about-malaysia-comebacks-bts/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21125",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Vietnamese singer collaborated with 911 on a bilingual recording of I Do in 2023?",
+      "answers": [
+        "Đức Phúc",
+        "Sơn Tùng M-TP",
+        "Erik",
+        "Noo Phước Thịnh"
+      ],
+      "correctAnswer": "Đức Phúc",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Collaborations",
+        "Source: https://vov.gov.vn/911-va-duc-phuc-lan-toa-thong-diep-tinh-yeu-trong-ngay-le-valentine-dtnew-467253?keyDevice=true"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21126",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which country was 911 and Đức Phúc's Em đồng ý (I Do) reported to be the most-viewed music video on YouTube in 2023?",
+      "answers": [
+        "Malaysia",
+        "Vietnam",
+        "Thailand",
+        "Singapore"
+      ],
+      "correctAnswer": "Vietnam",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Videos",
+        "Source: https://tuoitre.vn/em-dong-y-cua-duc-phuc-la-mv-duoc-xem-nhieu-nhat-tren-youtube-tai-viet-nam-20240102201336703.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21127",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which country did 911 perform two 30th anniversary concerts in October 2024?",
+      "answers": [
+        "Japan",
+        "Australia",
+        "Malaysia",
+        "Ireland"
+      ],
+      "correctAnswer": "Malaysia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://www.cccc.my/911-celebrates-30-years-in-malaysia/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21128",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which British boy band announced 911 as special guests on their UK tour in April and May 2026?",
+      "answers": [
+        "Westlife",
+        "Take That",
+        "Five",
+        "Blue"
+      ],
+      "correctAnswer": "Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://www.industryliveagency.com/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21129",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the name of 911's 2026 UK anniversary tour?",
+      "answers": [
+        "Up Close and Personal",
+        "The Boys Are Back",
+        "The Big Reunion",
+        "Moving On Again"
+      ],
+      "correctAnswer": "Up Close and Personal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21130",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which Lancashire town was announced as the opening stop of 911's 2026 anniversary tour?",
+      "answers": [
+        "Blackpool",
+        "Morecambe",
+        "Preston",
+        "Lancaster"
+      ],
+      "correctAnswer": "Morecambe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "remaining": [
+    "Detailed single B-sides, mixes and rarities, individual members, award nominations and latest international releases",
+    "Licensed artist photographs and album covers",
+    "Complete cross-bank and staging checks; independent verification of sources and semantic review"
+  ]
+}
