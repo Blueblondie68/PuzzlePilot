@@ -1211,5 +1211,27 @@ module.exports = [
             "Minor storyline",
             "Source: https://perfectblend.net/review/episodes/85/0160.htm"
         ]
+    },
+    {
+        "id": "tv_62270",
+        "question": "What is Cleo Jones’s job at the senior centre where she meets Harry Henderson?",
+        "answers": [
+            "Telephonist",
+            "Dance instructor",
+            "Cook",
+            "Activities coordinator"
+        ],
+        "correctAnswer": "Telephonist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1985",
+            "Neighbours (1985)",
+            "Guest character",
+            "Source: https://perfectblend.net/neighbourhood/bio/jones-cleo.htm"
+        ]
     }
 ];

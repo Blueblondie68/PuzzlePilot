@@ -6,7 +6,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 | Australian year | Pack | Questions | IDs | Coverage | Outstanding coverage |
 | --- | --- | ---: | --- | --- | --- |
-| 1985 | 1056 | 55 | tv_61687–tv_61726, tv_62131–tv_62145 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production Added episode-level material on Anna, Lucy, Maria’s flashback, Josie, Wendy, the Pacific Bank and guest credits. | Comparison of the rest of the episode-level archive and crew credits remains research work. The episode 60 archive identifies a credit misspelling for Nick Carrafa and gives no name for the speaking nurse. |
+| 1985 | 1056 | 56 | tv_61687–tv_61726, tv_62131–tv_62145, tv_62270–tv_62270 | Episodes 1–170, Seven premiere and finale, Robinsons and Ramsays, Lorraine, Kim, Shane, Carol, the Suttons, Terry and Paul, Joan, the Coffee Shop, Helen, guest cast and production Added episode-level material on Anna, Lucy, Maria’s flashback, Josie, Wendy, the Pacific Bank and guest credits. Checked selected supporting characters against their individual biographies. | Comparison of the rest of the episode-level archive and crew credits remains research work. The episode 60 archive identifies a credit misspelling for Nick Carrafa and gives no name for the speaking nurse. |
 | 1986 | 1058 | 41 | tv_61727–tv_61756, tv_62146–tv_62156 | Episodes 171–400, Network Ten relaunch, the Scott recast, the Ramsays, Des and Daphne, Clive, the Coffee Shop and Lassiter’s, guests, finale, credits and Logies Expanded the Network Ten premiere, Charlene and Mike’s early stories, Bradley’s custody dispute, Mrs Mangel’s arrival and the Clarke wedding. | Unreviewed parts of the episode archive and further guest biographies remain research work. |
 | 1987 | 1060 | 33 | tv_61757–tv_61779; tv_62113, tv_62157–tv_62165 | Episodes 401–637, Harold and Henry, Scott and Charlene, the two Robinson weddings, Lassiter’s, Jamie, the garage, guests, finale credits and Logies Added the Olympics, Lucy’s return, the Robinson weddings, Jamie’s birth and the Waterhole Christmas party from individual recaps. | The episode 489 recap credits a producer but gives no writer or director. Additional credits and biography work remain open. |
 | 1988 | 1062 | 32 | tv_61780–tv_61804; tv_62114, tv_62166–tv_62171 | Episodes 638–876, Daphne, Charlene and Scott, Harold and Madge, the Landers children, the Davies sisters, Joe and Toby, minor stories, the finale and Logies Added Charlene’s departure, the gun discovery, the Simpsons, Beverly’s trip and Christmas scenes. | Further guest filmographies, the two wedding recaps and Daphne’s last episodes remain open for review. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **583 questions** and use the contiguous ID range **tv_61687–tv_62269**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **584 questions** and use the contiguous ID range **tv_61687–tv_62270**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -80,3 +80,11 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 2002 | 6 | tv_62252–tv_62257 |
 | 2003 | 6 | tv_62258–tv_62263 |
 | 2004 | 6 | tv_62264–tv_62269 |
+
+## Guest biography follow-up
+
+Coverage is recorded by year. Unreviewed material remains research work. Archival limitations are identified where a consulted source omits or conflicts on a detail.
+
+| Year | Added | IDs |
+| --- | ---: | --- |
+| 1985 | 1 | tv_62270–tv_62270 |
