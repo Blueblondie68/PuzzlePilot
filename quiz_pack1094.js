@@ -683,5 +683,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/cortes-alessandro.htm"
         ]
+    },
+    {
+        "id": "tv_62754",
+        "question": "What is the name of the film producer staying at Lassiter’s whom Taj hopes to impress?",
+        "answers": [
+            "Sam Tinselman",
+            "Standford Mundy",
+            "Nick Sullivan",
+            "Jack Scully"
+        ],
+        "correctAnswer": "Sam Tinselman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Guest character",
+            "Source: https://perfectblend.net/magic/2004/4400.htm"
+        ]
+    },
+    {
+        "id": "tv_62755",
+        "question": "What game are Toadie and Stuart playing in the lounge when Taj comes home after being sacked in episode 4400?",
+        "answers": [
+            "Table tennis",
+            "Badminton",
+            "Darts",
+            "Pool"
+        ],
+        "correctAnswer": "Badminton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2004",
+            "Neighbours (2004)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2004/4400.htm"
+        ]
     }
 ];
