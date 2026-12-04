@@ -639,5 +639,71 @@ module.exports = [
             "Awards",
             "Source: https://www.abc.net.au/news/2025-08-04/logies-2025-winners-list-gold-logie/105594186"
         ]
+    },
+    {
+        "id": "tv_61679",
+        "question": "In which city does Dana tell Harper that Xander has decided to stay after they break up?",
+        "answers": [
+            "Melbourne",
+            "Perth",
+            "Brisbane",
+            "Adelaide"
+        ],
+        "correctAnswer": "Melbourne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2025",
+            "Home and Away (2025)",
+            "Relationship",
+            "Source: https://www.backtothebay.net/episodes/2025/episode-8432/"
+        ]
+    },
+    {
+        "id": "tv_61680",
+        "question": "Who plays musician Avalon Bracken in the 2025 episodes?",
+        "answers": [
+            "Martha Kate Morgan",
+            "Gemma Dart",
+            "Sara Wiseman",
+            "Mercy Cornwall"
+        ],
+        "correctAnswer": "Gemma Dart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2025",
+            "Home and Away (2025)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2025/episode-8493/"
+        ]
+    },
+    {
+        "id": "tv_61681",
+        "question": "Who plays Constable Tom Bowman in episode 8582?",
+        "answers": [
+            "Josh Creek",
+            "Stephen Madsen",
+            "Nick Drummond",
+            "Peter Phelps"
+        ],
+        "correctAnswer": "Nick Drummond",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home and Away",
+        "category": "TV",
+        "tags": [
+            "Programme: Home and Away",
+            "Australian broadcast: 2025",
+            "Home and Away (2025)",
+            "Guest cast",
+            "Source: https://www.backtothebay.net/episodes/2025/episode-8582/"
+        ]
     }
 ];
