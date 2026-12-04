@@ -1,7 +1,7 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "127 provisional written questions. Archive-wide ID and normalised stem fingerprint checks and five recent master music packs passed. UK and US chart figures corroborated; band and label pages confirm Playing Favorites details; triple platinum MTV Unplugged corroborated. Further master and staging comparisons, pictures and factual/semantic checks pending. No master change.",
+  "status": "127 drafts retained; 45 other artist staging files checked with zero matching normalised stems or IDs. Official Charts UK, Billboard chart archive, band release pages, Rhino and Record Store Day independently inspected. Remaining master versions and individual facts still require checking; no master or loader changes.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
@@ -743,7 +743,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -1088,7 +1088,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -1134,7 +1134,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -1157,7 +1157,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -1203,7 +1203,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -1226,7 +1226,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "B-sides",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10%2C000_Maniacs_album)"
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -1364,7 +1364,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
+        "Source: https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition"
       ],
       "dailyEligible": true
     },
@@ -1387,7 +1387,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Rarities",
-        "Source: https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd"
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -1410,7 +1410,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Rarities",
-        "Source: https://www.musicglue.com/nataliemerchant/products/10000-maniacs-campfire-songs-cd"
+        "Source: https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)"
       ],
       "dailyEligible": true
     },
@@ -2169,7 +2169,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2192,7 +2192,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2215,7 +2215,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2238,7 +2238,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2261,7 +2261,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2284,7 +2284,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://musicbrainz.org/release/eadb55db-5f05-4b8d-90c2-cd864caba141"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2307,7 +2307,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Recording credits",
-        "Source: https://en.wikipedia.org/wiki/Our_Time_in_Eden"
+        "Source: https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html"
       ],
       "dailyEligible": true
     },
@@ -2675,7 +2675,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "US charts",
-        "Source: https://www.chartvault.fm/artist/754/10-000-maniacs"
+        "Source: https://www.musicchartsarchive.com/artists/10000-maniacs"
       ],
       "dailyEligible": true
     },
@@ -2859,7 +2859,7 @@
         "Artist: 10,000 Maniacs",
         "Alternative Rock",
         "Live releases",
-        "Source: https://omnivorerecordings.com/shop/playing-favorites/"
+        "Source: https://www.allmusic.com/album/playing-favorites-mw0002937731"
       ],
       "dailyEligible": true
     },
@@ -2945,7 +2945,8 @@
   ],
   "remaining": [
     "Detailed track lists and credits across all nine studio albums, full EPs, rarities and B-sides, cover recordings, soundtracks, awards and nominations, international charts, live releases and tours, membership changes and solo collaborations; licensed images and final factual/semantic and cross-bank checks.",
-    "Check earlier questionable claim that Playing Favorites is the first Mary Ramsey live release; compare Live Twenty-Five personnel; verify all early EP facts, exact chart peaks, and semantic overlap before selection. No unsupported Grammy/MTV award claims added. Check further awards and tour sources."
+    "Check earlier questionable claim that Playing Favorites is the first Mary Ramsey live release; compare Live Twenty-Five personnel; verify all early EP facts, exact chart peaks, and semantic overlap before selection. No unsupported Grammy/MTV award claims added. Check further awards and tour sources.",
+    "Check specific remaining facts independently, including early drummer, track-level songwriter credits, certification alternatives, film placement and working title; verify modern-rock chart peaks; no full factual sign-off yet."
   ],
   "validation": {
     "internalUniqueIds": true,
@@ -3007,6 +3008,69 @@
         "count": 136,
         "hits": []
       }
+    ],
+    "stagingComparison": {
+      "files": 45,
+      "artists": [
+        "10cc",
+        "112",
+        "2-unlimited",
+        "2pac",
+        "3-doors-down",
+        "4-non-blondes",
+        "5-seconds-of-summer",
+        "50-cent",
+        "911",
+        "a-ha",
+        "a7s",
+        "ace",
+        "alison-moyet",
+        "all-saints",
+        "all-time-low",
+        "allan-clarke",
+        "almost-alone",
+        "aloe-blacc",
+        "alt-j",
+        "altered-images",
+        "althea-donna",
+        "alto-reed",
+        "alvin-lee",
+        "alvvays",
+        "aly-and-aj",
+        "alyona-alyona",
+        "annie-lennox",
+        "bananarama",
+        "bangles",
+        "bluebells",
+        "brotherhood-of-man",
+        "bucks-fizz",
+        "carpenters",
+        "cilla-black-picture",
+        "cilla-black-written",
+        "dave-stewart",
+        "eurythmics",
+        "liberty-x",
+        "marcella-detroit",
+        "queen",
+        "shakespears-sister",
+        "siobhan-fahey",
+        "tourists",
+        "weather-girls",
+        "the-1975"
+      ],
+      "candidates": 127,
+      "idMatches": 0,
+      "normalisedStemMatches": 0,
+      "scope": "45 named staging JSON files, all nested question objects and music ID references."
+    },
+    "latestVerifiedSources": [
+      "https://www.officialcharts.com/artist/25468/10000-maniacs/",
+      "https://www.musicchartsarchive.com/artists/10000-maniacs",
+      "https://www.chartsurfer.de/artist/10-000-maniacs/our-time-in-eden-album_fhevcu.html",
+      "https://www.rhino.com/article/10000-maniacs-reveal-mtv-unplugged-expanded-edition",
+      "https://en.wikipedia.org/wiki/Campfire_Songs_(10,000_Maniacs_album)",
+      "https://10000maniacs1.bandcamp.com/album/playing-favorites",
+      "https://recordstoreday.com/SpecialRelease/20288"
     ]
   }
 }
