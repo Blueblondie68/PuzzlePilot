@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "133 written questions staged. Previous 122 retain recorded checks; 11 new chart questions source-checked and internally checked, pending cross-bank ID/wording review. No loader connection.",
+  "status": "141 written questions; 19 added since prior 122-question batch. All 11 chart additions independently checked against Official Charts and 8 award/event additions checked against listed sources; new IDs and full-bank wording/semantic checks pending. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -28,8 +28,8 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20838",
-    "status": "music_20706–music_20827 previously checked; music_20828–music_20838 provisional pending cross-bank and branch checks."
+    "last": "music_20846",
+    "status": "music_20706–music_20827 previously checked; music_20828–music_20846 provisional pending cross-bank and branch checks."
   },
   "questions": [
     {
@@ -3090,6 +3090,190 @@
         "Source: https://www.officialcharts.com/artist/12550/50-cent/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20839",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which BRIT Award did 50 Cent win in 2004?",
+      "answers": [
+        "International Breakthrough Artist",
+        "Best International Male",
+        "Best International Album",
+        "Best International Group"
+      ],
+      "correctAnswer": "International Breakthrough Artist",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-2004/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20840",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent album was named Album of the Year at the 2005 Billboard Music Awards?",
+      "answers": [
+        "Curtis",
+        "Animal Ambition",
+        "Before I Self Destruct",
+        "The Massacre"
+      ],
+      "correctAnswer": "The Massacre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20841",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent single won Ringtone of the Year at the 2005 Billboard Music Awards?",
+      "answers": [
+        "Window Shopper",
+        "Disco Inferno",
+        "Candy Shop",
+        "Just a Lil Bit"
+      ],
+      "correctAnswer": "Candy Shop",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20842",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "How many awards did 50 Cent win at the 2005 Billboard Music Awards?",
+      "answers": [
+        "8",
+        "6",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20843",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent release earned him the 2003 American Music Award for rap/hip-hop album?",
+      "answers": [
+        "Get Rich or Die Tryin'",
+        "Beg for Mercy",
+        "Guess Who's Back?",
+        "The Massacre"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.cbsnews.com/news/vandross-50-cent-big-ama-winners/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20844",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which two MTV Video Music Awards did In Da Club win in 2003?",
+      "answers": [
+        "Best Rap Video and Video of the Year",
+        "Best Hip-Hop Video and Best Direction",
+        "Best Male Video and Best Dance Video",
+        "Best Rap Video and Best New Artist in a Video"
+      ],
+      "correctAnswer": "Best Rap Video and Best New Artist in a Video",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://www.theguardian.com/culture/2003/aug/29/awardsandprizes"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20845",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "How many trophies did 50 Cent receive at the 2003 Billboard R&B/Hip-Hop Awards in Miami Beach?",
+      "answers": [
+        "6",
+        "8",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://completemusicupdate.com/50-cent-takes-four-awards-at-billboard-randb-hip-hop-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20846",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which rapper joined 50 Cent to perform P.I.M.P. at the 2003 MTV Video Music Awards?",
+      "answers": [
+        "Ludacris",
+        "Snoop Dogg",
+        "Busta Rhymes",
+        "Jay-Z"
+      ],
+      "correctAnswer": "Snoop Dogg",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/2003_MTV_Video_Music_Awards"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3269,6 +3453,19 @@
       "added": 11,
       "source": "https://www.officialcharts.com/artist/12550/50-cent/",
       "scope": "UK singles, independent albums, soundtrack albums and Scottish albums. New questions compared with existing 122 stems; full-bank validation pending."
+    },
+    "awardsExpansion20261204": {
+      "added": 8,
+      "sources": [
+        "https://www.brits.co.uk/history/the-brits-2004/",
+        "https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005",
+        "https://www.cbsnews.com/news/vandross-50-cent-big-ama-winners/",
+        "https://www.theguardian.com/culture/2003/aug/29/awardsandprizes",
+        "https://completemusicupdate.com/50-cent-takes-four-awards-at-billboard-randb-hip-hop-awards/",
+        "https://en.wikipedia.org/wiki/2003_MTV_Video_Music_Awards"
+      ],
+      "chartRecheck": "All 11 preceding chart questions confirmed against Official Charts: singles, independent albums, soundtrack and Scottish album records.",
+      "scope": "BRITs, Billboard, American Music Awards, MTV VMA, Billboard R&B/Hip-Hop awards; internal stem check passed; cross-bank validation pending."
     }
   },
   "pictureCandidate": {
