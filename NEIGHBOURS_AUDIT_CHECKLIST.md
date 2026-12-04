@@ -16,7 +16,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 1992 | 1070 | 25 | tv_61869–tv_61887, tv_62195–tv_62200 | Episodes 1586–1825, the Alessis and Martins, Glen, Jim, Todd and Phoebe, the London trip, the finale and the new theme Added Todd’s last episodes, the clinic, Gaby’s weekend away, the bar and Hannah’s toy from individual recaps. | Supporting cast comparisons and additional episode review remain research work. |
 | 1993 | 1072 | 29 | tv_61888–tv_61908; tv_62115, tv_62201–tv_62207 | Episodes 1826–2070, the fire aftermath, Hope and the Gottliebs, Jim’s death and estate, Brad and Beth, the Waterhole, episode 2000, the Starks and Cody’s recast The 2,000th episode is now covered from its own recap. Added Jim’s death, the stockbroker and a wedding-day subplot. | Additional guest biographies, other episode recaps and awards beyond the identified AFI nomination remain research work. |
 | 1994 | 1074 | 28 | tv_61909–tv_61929; tv_62116, tv_62208–tv_62213 | Episodes 2071–2290, plane rescue, Starks and Willises, Kennedys, Len, Danni, Ren and Sam, Mark and Annalise, minor characters and finale Added Julie’s death, Karl’s arrival, the aborted wedding and Sam’s subplot from individual recaps. | Further cast and episode review is open, including the births in episode 2201. Their episode index entry gives a milestone label without a linked recap. |
-| 1995 | 1076 | 17 | tv_61930–tv_61945; tv_62117 | Episodes 2291–2530, aftermath of Mark’s wedding, Ling Mai, the Rebecchis, fashion and school stories, Helen and Reuben, Africa scenes and the finale | The transmission of the Africa Dreaming edit is unconfirmed. Additional individual scenes, credits and award records need review. |
+| 1995 | 1076 | 23 | tv_61930–tv_61945; tv_62117, tv_62214–tv_62219 | Episodes 2291–2530, aftermath of Mark’s wedding, Ling Mai, the Rebecchis, fashion and school stories, Helen and Reuben, Africa scenes and the finale Added scenes from Reuben’s death and the finale, including Jen’s exhibition, Karl and Kate, and the script credits. | An Australian transmission record for the Africa Dreaming edit remains unconfirmed. Further supporting cast and individual episode research is open. |
 | 1996 | 1078 | 21 | tv_61946–tv_61964; tv_62118–tv_62119 | Episodes 2531–2770, the Starks, the cancer and shooting arcs, Philip, the Wilkinsons, Sarah, Harold’s return, plus the finale | Season overview supports the plot pass. Additional guest billings, production records and awards remain open. |
 | 1997 | 1080 | 18 | tv_61965–tv_61981; tv_62120 | Episodes 2771–2995, Mal and Catherine, the bus, Café rivalry, Ben and Ruth, Helen’s farewell, school stories, the final races and credits | Guest cast and crew credits outside selected episodes remain open. |
 | 1998 | 1082 | 21 | tv_61982–tv_62000; tv_62121–tv_62122 | Episodes 2996–3220, the Kennedys and Sarah, Joel and Tad, minor threads, the Martins’ wedding, the crash and finale credits | The review covers selected individual events. Additional guest and production credits require episode-level research. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **527 questions** and use the contiguous ID range **tv_61687–tv_62213**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **533 questions** and use the contiguous ID range **tv_61687–tv_62219**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -70,3 +70,4 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 1992 | 6 | tv_62195–tv_62200 |
 | 1993 | 7 | tv_62201–tv_62207 |
 | 1994 | 6 | tv_62208–tv_62213 |
+| 1995 | 6 | tv_62214–tv_62219 |

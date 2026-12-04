@@ -375,5 +375,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/magic/1995/2530.htm"
         ]
+    },
+    {
+        "id": "tv_62214",
+        "question": "What is Helen doing with Reuben when he suggests they go away again on the day he dies?",
+        "answers": [
+            "Drawing his portrait",
+            "Sorting holiday photographs",
+            "Packing their suitcases",
+            "Selling his paintings"
+        ],
+        "correctAnswer": "Drawing his portrait",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1995/2403.htm"
+        ]
+    },
+    {
+        "id": "tv_62215",
+        "question": "Whose appearance at her exhibition does Jen ask Cody to prevent?",
+        "answers": [
+            "Mal’s",
+            "Stonie’s",
+            "Sam’s",
+            "Luke’s"
+        ],
+        "correctAnswer": "Stonie’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1995/2403.htm"
+        ]
+    },
+    {
+        "id": "tv_62216",
+        "question": "Who wrote the episode in which Reuben dies?",
+        "answers": [
+            "Karyn Noble",
+            "Ian Coughlan",
+            "Adam Bowen",
+            "Jenny Lewis"
+        ],
+        "correctAnswer": "Adam Bowen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1995/2403.htm"
+        ]
+    },
+    {
+        "id": "tv_62217",
+        "question": "Whom does Karl kiss before Susan returns in the 1995 finale?",
+        "answers": [
+            "Ruth",
+            "Cheryl",
+            "Linda",
+            "Kate"
+        ],
+        "correctAnswer": "Kate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1995/2530.htm"
+        ]
+    },
+    {
+        "id": "tv_62218",
+        "question": "Why does Angie give Mal his order on the house in the 1995 finale?",
+        "answers": [
+            "He is about to leave town",
+            "He did well in his exams",
+            "He has a new job at the pub",
+            "He helped repair her oven"
+        ],
+        "correctAnswer": "He did well in his exams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1995/2530.htm"
+        ]
+    },
+    {
+        "id": "tv_62219",
+        "question": "Who wrote episode 2530, the 1995 finale?",
+        "answers": [
+            "Adam Bowen",
+            "Sally Webb",
+            "Karyn Noble",
+            "Ian Coughlan"
+        ],
+        "correctAnswer": "Karyn Noble",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1995",
+            "Neighbours (1995)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1995/2530.htm"
+        ]
     }
 ];
