@@ -236,6 +236,7 @@ The proposed even packs 1038–1054 were available in the GitHub branch trees be
 | 2023 | 1048 | 28 | Wedding crash, Mali and Rose, Lyrik, Vita Nova, the sisters, Levi, the camping cliffhanger and Logies | Committed |
 | 2024 | 1050 | 29 | The camping aftermath, Stevie and Valerie, Bronte, Perri, Felicity’s organ donation, the Fowlers, the resort finale, cast and Logies | Committed |
 | 2025 | 1052 | 29 | Tim and Cash, Eliza and Cohen, the new arrivals, Irene’s farewell, Archie, IVF, the wedding, the train finale and Logies | Committed |
+| 2026 | 1054 | 31 | Train rescue, Brax, new arrivals, family and relationship stories, Eden’s illness, Roo, cast and production, through episode 8861 | Committed |
 
 
 ### 2018
@@ -286,4 +287,26 @@ Australian episodes 8406–8635 span 13 January to 19 November. Individual recap
 
 Pack 1052 uses IDs tv_61586–tv_61614. Four distinct options per question, IDs and normalised wording were checked against 1,036 available pack-file versions.
 
-Next year is 2026, candidate Pack 1054. The next candidate ID is tv_61615.
+### 2026
+
+Australian coverage runs from episode 8636 on 19 January through episode 8861 on Thursday 3 December 2026, the latest Sydney broadcast available on the audit date. Source for the cutoff: https://www.backtothebay.net/episodes/2026/episode-8861/. The next announced broadcast is 8862 on 7 December. Some late-year episodes, including 8861, have synopsis and catalogue details but no scene recap or writer and director credit in the source. The 2026 published Logie results consulted do not list the programme.
+
+Pack 1054 uses IDs tv_61615–tv_61645. Four distinct options per question, IDs and normalised wording were checked against 1,037 available pack-file versions.
+
+## 1988–2026 reconciliation
+
+| Australian broadcast years | Even-numbered packs | Audit questions |
+| --- | --- | ---: |
+| 1988–1997 | 978–996 | 527 |
+| 1998–2017 | 998–1036 | 942 |
+| 2018–2026 to 3 December | 1038–1054 | 251 |
+| **Total** | **39 annual packs** | **1,720** |
+
+Counts were reconciled against the exported question arrays. The 39 packs contain one continuous ID range, tv_59926–tv_61645. The continuation preserves all earlier pack files. The totals cover the dedicated annual audit packs and their included specials.
+
+### Outstanding coverage and update point
+
+- The pilot running-time discrepancy and the conflicting 1988 Alex Papps award attribution remain documented above. These details were excluded from the questions.
+- The 2002 anniversary-number conflict and the 2011 rescheduled episode dating discrepancy remain documented in their respective years.
+- Some public listings provide only short synopses, and the monthly displays can omit instalments present in the year index or individual archive. The annual packs cover selected verified episode facts. Scene-by-scene coverage, full guest billings and minor threads without detailed recaps remain uneven, especially in the early years and later episodes listed only by synopsis.
+- The 2026 cut-off is Australian episode **8861**, **Thursday 3 December 2026**. Resume at episode **8862**, scheduled for **Monday 7 December 2026**, once broadcast. The next candidate question ID is **tv_61646**.
