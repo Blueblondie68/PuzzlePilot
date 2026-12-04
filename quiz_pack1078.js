@@ -463,5 +463,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/magic/1996/2770.htm"
         ]
+    },
+    {
+        "id": "tv_62220",
+        "question": "Why is Marlene arrested while Cody is in hospital?",
+        "answers": [
+            "Unpaid parking tickets",
+            "Unpaid shop rent",
+            "An overlooked court summons",
+            "An unpaid newspaper bill"
+        ],
+        "correctAnswer": "Unpaid parking tickets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1996/2579.htm"
+        ]
+    },
+    {
+        "id": "tv_62221",
+        "question": "What job does Cody tell Karl she will be unable to return to after being shot?",
+        "answers": [
+            "His practice nurse",
+            "His receptionist",
+            "His accountant",
+            "His lab assistant"
+        ],
+        "correctAnswer": "His receptionist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Workplace",
+            "Source: https://perfectblend.net/magic/1996/2579.htm"
+        ]
+    },
+    {
+        "id": "tv_62222",
+        "question": "Which course does Stonie prepare an audition piece for in episode 2580?",
+        "answers": [
+            "Photography",
+            "Journalism",
+            "Performing arts",
+            "Art history"
+        ],
+        "correctAnswer": "Performing arts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Education",
+            "Source: https://perfectblend.net/magic/1996/2580.htm"
+        ]
+    },
+    {
+        "id": "tv_62223",
+        "question": "Who makes the wedding dress Joanna initially refuses to wear?",
+        "answers": [
+            "Libby",
+            "Annalise",
+            "Marlene",
+            "Danni"
+        ],
+        "correctAnswer": "Danni",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1996/2640.htm"
+        ]
+    },
+    {
+        "id": "tv_62224",
+        "question": "What does Darren install at number 26 for Helen’s homecoming?",
+        "answers": [
+            "A telephone extension",
+            "Handrails",
+            "A new front door",
+            "A wider kitchen worktop"
+        ],
+        "correctAnswer": "Handrails",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1996/2711.htm"
+        ]
+    },
+    {
+        "id": "tv_62225",
+        "question": "Who directed the episode in which Cheryl Stark dies?",
+        "answers": [
+            "Robert Meillon",
+            "Tony Osicka",
+            "Nicholas Bufalo",
+            "T. Grant Fenn"
+        ],
+        "correctAnswer": "Nicholas Bufalo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1996/2711.htm"
+        ]
     }
 ];
