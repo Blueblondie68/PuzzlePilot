@@ -1,7 +1,7 @@
 {
   "artist": "The 1975",
   "proposedPack": 834,
-  "status": "124 drafted questions, three flagged for hold or replacement. Targeted source review updated 28 citations; no master or loader changes. Full independent verification remains incomplete.",
+  "status": "124 drafts; three previous holds resolved by source confirmation or replacement. Four other questions held for precise chart, radio or credit confirmation; no master connection. Current verification limited to targeted sources.",
   "originalPacks": [
     117,
     126,
@@ -665,10 +665,10 @@
       "id": "music_21223",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which two members of The 1975 are the principal songwriters singled out by the Ivors Academy in its 2023 nomination?",
+      "question": "Which two members of The 1975 were nominated for Songwriter of the Year at the 2023 Ivor Novello Awards?",
       "answers": [
-        "George Daniel and Matty Healy",
         "Adam Hann and Ross MacDonald",
+        "George Daniel and Matty Healy",
         "Ross MacDonald and George Daniel",
         "Matty Healy and Adam Hann"
       ],
@@ -680,7 +680,7 @@
         "Artist: The 1975",
         "UK music",
         "Songwriting",
-        "Source: https://ivorsacademy.com/nominee/george-daniel-and-matty-healy/"
+        "Source: https://www.bmi.com/news/bmi-congratulates-its-2023-nominees-for-the-ivors-with-amazon-music"
       ],
       "dailyEligible": true
     },
@@ -1516,14 +1516,14 @@
       "id": "music_21260",
       "category": "Music",
       "topic": "The 1975",
-      "question": "What was The 1975's second Ivor Novello Award in 2019, alongside Best Contemporary Song?",
+      "question": "Which songwriting award did The 1975 receive at the 2019 Ivors alongside Best Contemporary Song?",
       "answers": [
         "Best Album",
+        "Songwriters of the Year",
         "Best Original Film Score",
-        "Best Television Soundtrack",
-        "Songwriter of the Year"
+        "Best Television Soundtrack"
       ],
-      "correctAnswer": "Songwriter of the Year",
+      "correctAnswer": "Songwriters of the Year",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2045,14 +2045,14 @@
       "id": "music_21283",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which album did The 1975 release in 2022?",
+      "question": "Who took over as drummer in The 1975 after Matty Healy became the lead singer?",
       "answers": [
-        "Being Funny in a Foreign Language",
-        "Notes on a Conditional Form",
-        "A Brief Inquiry into Online Relationships",
-        "I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It"
+        "Adam Hann",
+        "George Daniel",
+        "Ross MacDonald",
+        "Jamie Squire"
       ],
-      "correctAnswer": "Being Funny in a Foreign Language",
+      "correctAnswer": "George Daniel",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2060,7 +2060,7 @@
         "Artist: The 1975",
         "UK music",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/27401/1975/"
+        "Source: https://en.wikipedia.org/wiki/The_1975"
       ],
       "dailyEligible": true
     },
@@ -2643,12 +2643,12 @@
       "id": "music_21309",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which college did Matty Healy visit in December 2025 when he discussed two albums in development?",
+      "question": "At which college did Matty Healy discuss two albums the band had made in December 2025?",
       "answers": [
-        "Manchester College",
-        "Leeds City College",
+        "Newcastle College",
         "Gateshead College",
-        "Newcastle College"
+        "Manchester College",
+        "Leeds City College"
       ],
       "correctAnswer": "Gateshead College",
       "difficulty": "Medium",
@@ -2781,14 +2781,14 @@
       "id": "music_21315",
       "category": "Music",
       "topic": "The 1975",
-      "question": "Which single by The 1975 reached number five on the US Hot Rock & Alternative Songs chart in 2020?",
+      "question": "What position did The 1975's Me & You Together Song reach on the UK Singles Chart?",
       "answers": [
-        "People",
-        "Me & You Together Song",
-        "Frail State of Mind",
-        "The Birthday Party"
+        "15",
+        "35",
+        "25",
+        "45"
       ],
-      "correctAnswer": "Me & You Together Song",
+      "correctAnswer": "35",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2796,7 +2796,7 @@
         "Artist: The 1975",
         "UK music",
         "US charts",
-        "Source: https://en.wikipedia.org/wiki/The_1975_discography"
+        "Source: https://www.officialcharts.com/songs/the-1975-me-you-together-song/"
       ],
       "dailyEligible": true
     },
@@ -3018,6 +3018,32 @@
         "music_21309"
       ],
       "notes": "Radio interview names both Huw Stephens and Zane Lowe; question specifies Lowe. Chart date distinguishes the 2022 independent-chart item. Album item potentially duplicates existing year question, held pending replacement. No full-bank recheck claimed for changed stems."
+    },
+    "latestReview": {
+      "resolved": [
+        "music_21223",
+        "music_21283",
+        "music_21309"
+      ],
+      "revised": [
+        "music_21223",
+        "music_21283",
+        "music_21309",
+        "music_21315",
+        "music_21260"
+      ],
+      "held": [
+        "music_21207",
+        "music_21210",
+        "music_21293",
+        "music_21308"
+      ]
     }
-  }
+  },
+  "heldForSourceReview": [
+    "music_21207",
+    "music_21210",
+    "music_21293",
+    "music_21308"
+  ]
 }
