@@ -199,5 +199,71 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=7750&year=2017"
         ]
+    },
+    {
+        "id": "tv_62579",
+        "question": "Which actor returns in January 2017 as the woman claiming to be Toadie’s late wife Dee?",
+        "answers": [
+            "Madeleine West",
+            "Lucinda Cowden",
+            "Eve Morey",
+            "Natalie Blair"
+        ],
+        "correctAnswer": "Madeleine West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7521&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62580",
+        "question": "Who tells Susan that seeing the woman who looks like Dee was like seeing a ghost?",
+        "answers": [
+            "Toadie",
+            "Karl",
+            "Stonie",
+            "Mark"
+        ],
+        "correctAnswer": "Karl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Episode event",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7521&year=2017"
+        ]
+    },
+    {
+        "id": "tv_62581",
+        "question": "Who directed the episode in which the woman claiming to be Dee explains her apparent return to Toadie?",
+        "answers": [
+            "Scott Major",
+            "Tony Osicka",
+            "Chris Langman",
+            "Kate Kendall"
+        ],
+        "correctAnswer": "Chris Langman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2017",
+            "Neighbours (2017)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=7521&year=2017"
+        ]
     }
 ];
