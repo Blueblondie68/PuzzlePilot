@@ -221,5 +221,93 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2012/6550.htm"
         ]
+    },
+    {
+        "id": "tv_62575",
+        "question": "Who plays Kyle’s grandmother Sheila during the 2012 visit in which she disapproves of Jade?",
+        "answers": [
+            "Colette Mann",
+            "Paula Duncan",
+            "Anne Charleston",
+            "Carmelina Di Guglielmo"
+        ],
+        "correctAnswer": "Colette Mann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6395&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62576",
+        "question": "Who plays George Pappas, Chris’s father, in episode 6395?",
+        "answers": [
+            "Bob Morley",
+            "Lliam Amor",
+            "Rhys Uhlich",
+            "Lachlan Woods"
+        ],
+        "correctAnswer": "Lliam Amor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6395&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62577",
+        "question": "What kind of class does Lou attend at the Community Centre when Vanessa jokes that he should marry someone rich?",
+        "answers": [
+            "A cooking class",
+            "A photography class",
+            "A dance class",
+            "An art class"
+        ],
+        "correctAnswer": "A dance class",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Minor storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6395&year=2012"
+        ]
+    },
+    {
+        "id": "tv_62578",
+        "question": "What condition is Andrew diagnosed with after the 2012 car crash storyline?",
+        "answers": [
+            "Diabetes",
+            "Asthma",
+            "Meningitis",
+            "Epilepsy"
+        ],
+        "correctAnswer": "Epilepsy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2012",
+            "Neighbours (2012)",
+            "Storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?special=highlights"
+        ]
     }
 ];
