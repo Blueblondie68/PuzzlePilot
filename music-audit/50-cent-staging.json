@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "190 written questions ready for written-batch review, recorded live-bank and artist-staging exact ID/normalised wording checks including revised stem complete. Targeted source review completed; comprehensive semantic and factual coverage, parallel-branch content checks and pictures remain outstanding. No loader connection.",
+  "status": "190 written questions prepared for staged deployment review. Picture licensing/download and deeper coverage remain open; no claim of complete audit. Loader unchanged.",
   "originalPacks": [
     859
   ],
@@ -3097,12 +3097,12 @@
       "topic": "50 Cent",
       "question": "Which BRIT Award did 50 Cent win in 2004?",
       "answers": [
-        "Best International Breakthrough Act",
+        "International Breakthrough Artist",
         "Best International Male",
         "Best International Album",
         "Best International Group"
       ],
-      "correctAnswer": "Best International Breakthrough Act",
+      "correctAnswer": "International Breakthrough Artist",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -3351,11 +3351,11 @@
       "question": "Who produced Do You Think About Me on Before I Self Destruct?",
       "answers": [
         "Scott Storch",
-        "Rocwilder",
+        "Rockwilder",
         "Timbaland",
         "Swizz Beatz"
       ],
-      "correctAnswer": "Rocwilder",
+      "correctAnswer": "Rockwilder",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -3363,7 +3363,8 @@
         "Artist: 50 Cent",
         "Hip-hop",
         "Recording",
-        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+        "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
+        "Source: https://musicbrainz.org/release/94617919-d91f-4c3e-ae77-662d537d5d91"
       ],
       "dailyEligible": true
     },
@@ -4702,6 +4703,27 @@
         "https://musicbrainz.org/release-group/1f85dcd7-5134-3d4a-8f6f-c70f0db19090"
       ],
       "scope": "Targeted corroboration; no claim of exhaustive factual/semantic sign-off or full parallel-branch question comparison. Licensed photograph still unavailable; album cover clearance outstanding."
+    },
+    "finalDec4Recheck": {
+      "answerCorrections": [
+        "music_20839: International Breakthrough Artist, as listed beside 50 Cent on the official BRITs 2004 results.",
+        "music_20850: Rockwilder, standard credit spelling corroborated in MusicBrainz release credits."
+      ],
+      "sources": [
+        "https://www.brits.co.uk/history/the-brits-2004/",
+        "https://musicbrainz.org/release/94617919-d91f-4c3e-ae77-662d537d5d91",
+        "https://www.officialcharts.com/artist/12550/50-cent/",
+        "https://www.officialcharts.com/songs/tony-yayo-ft-50-cent-so-seductive/",
+        "https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005",
+        "https://completemusicupdate.com/50-cent-and-green-day-dominate-at-billboard-awards/",
+        "https://www.nme.com/news/music/50-cent-170-1383681",
+        "https://mobo.com/history/2003",
+        "https://music.apple.com/us/album/no-one-told-us-feat-leon-thomas-single/1883794005",
+        "https://music.apple.com/us/album/phantom-feat-50-cent-single/1864764604",
+        "https://hiphop-n-more.com/2026/04/50-cent-no-one-told-us-remix-feat-fetty-wap-leon-thomas-new-song/",
+        "https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
+      ],
+      "scope": "Confirmed selected chart, award, production, first UK headline date, and 2026 release facts. No stem or ID changes. Internal validation passed. Prior recorded exact-match bank and staging comparisons retained; not exhaustive independent factual/semantic verification. Pictures and deeper catalogue remain open."
     }
   },
   "pictureCandidate": {
