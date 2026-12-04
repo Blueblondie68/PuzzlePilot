@@ -80,6 +80,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | Australian year | Pack | New questions | Coverage | Status |
 | --- | --- | ---: | --- | --- |
 | 1998 | 998 | 69 | Pippa’s departure and foster handover, the Nash and Smith arrivals, Kylie’s trial, Chloe and Lachlan, the diner and Bonza Burgers, the school band and play, Duncan, Daria, the hold-up, Robert, cast, opening titles and awards | Committed |
+| 1999 | 1000 | 65 | Nash house fire, Joey’s illness and exit, Chloe and James, Ken and the Smiths, Peta, Justine’s case, Byron, the film adaptation, Jesse, cast, production and Logies | Committed |
 
 ### 1998
 
@@ -87,4 +88,10 @@ Australian episodes 2296–2525 ran from 12 January to 27 November. Checked the 
 
 Pack 998 uses IDs tv_60453–tv_60521. New IDs and normalised wording were checked against 1,009 distinct pack-file versions across the audit branch and available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 1999, candidate Pack 1000. The next candidate ID is tv_60522.
+### 1999
+
+Australian episodes 2526–2755 ran from 11 January to 26 November. The monthly guide, individual episode recaps, cast and opening-title records, character profiles and Logie results supplied the sources. The finale had an extended recap and credits. Other episode entries, including 2581 and 2680, provided cast and short summaries without comparable scene-level detail.
+
+Pack 1000 uses IDs tv_60522–tv_60586. New IDs and normalised wording were checked against 1,010 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2000, candidate Pack 1002. The next candidate ID is tv_60587.
