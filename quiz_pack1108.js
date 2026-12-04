@@ -287,5 +287,71 @@ module.exports = [
             "Production",
             "Source: https://neighbours-soap-opera.fandom.com/wiki/Episode_6310_-_9_December_2011"
         ]
+    },
+    {
+        "id": "tv_62709",
+        "question": "Which games console does Harold accidentally start playing while staying at number 30?",
+        "answers": [
+            "A Wii",
+            "An Xbox 360",
+            "A PlayStation 3",
+            "A Nintendo DS"
+        ],
+        "correctAnswer": "A Wii",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Minor storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6172&year=2011"
+        ]
+    },
+    {
+        "id": "tv_62710",
+        "question": "Who tells Harold he has given Sonya his blessing to move on with Troy?",
+        "answers": [
+            "Mark",
+            "Toadie",
+            "Kyle",
+            "Karl"
+        ],
+        "correctAnswer": "Toadie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Relationship",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6172&year=2011"
+        ]
+    },
+    {
+        "id": "tv_62711",
+        "question": "Who directed episode 6172, featuring Harold’s wedding plans?",
+        "answers": [
+            "Gary Conway",
+            "Lucas Testro",
+            "Chris Langman",
+            "Tony Osicka"
+        ],
+        "correctAnswer": "Chris Langman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2011",
+            "Neighbours (2011)",
+            "Production",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=6172&year=2011"
+        ]
     }
 ];
