@@ -375,5 +375,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/1997/2995.htm"
         ]
+    },
+    {
+        "id": "tv_62120",
+        "question": "Which Neighbours episode won an Australian Film Institute award for Peter Dodds in 1997?",
+        "answers": [
+            "2842",
+            "2911",
+            "2771",
+            "2995"
+        ],
+        "correctAnswer": "2842",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1997",
+            "Neighbours (1997)",
+            "Awards and production",
+            "Source: https://www.imdb.com/title/tt0088580/awards/"
+        ]
     }
 ];
