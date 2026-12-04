@@ -727,5 +727,27 @@ module.exports = [
             "Business",
             "Source: https://perfectblend.net/magic/1987/0637.htm"
         ]
+    },
+    {
+        "id": "tv_62273",
+        "question": "For which magazine is Derek Morris investigating Paul’s business affairs when he approaches Mrs Mangel?",
+        "answers": [
+            "Disclosure",
+            "Erinsborough News",
+            "Broadcast Weekly",
+            "Business Review"
+        ],
+        "correctAnswer": "Disclosure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1987",
+            "Neighbours (1987)",
+            "Business",
+            "Source: https://perfectblend.net/neighbourhood/bio/morris-derek.htm"
+        ]
     }
 ];
