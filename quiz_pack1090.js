@@ -551,5 +551,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/lambert-chloe.htm"
         ]
+    },
+    {
+        "id": "tv_62750",
+        "question": "Who does Susan tell Libby is on an accelerated learning programme in episode 4018?",
+        "answers": [
+            "Boyd Hoyland",
+            "Leo Hancock",
+            "Tad Reeves",
+            "Connor O’Neill"
+        ],
+        "correctAnswer": "Boyd Hoyland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "School",
+            "Source: https://perfectblend.net/magic/2002/4018.htm"
+        ]
+    },
+    {
+        "id": "tv_62751",
+        "question": "What course are Dee and Toadie getting ready to attend in episode 4018?",
+        "answers": [
+            "Photography",
+            "First aid",
+            "Cookery",
+            "Car maintenance"
+        ],
+        "correctAnswer": "First aid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/2002/4018.htm"
+        ]
     }
 ];
