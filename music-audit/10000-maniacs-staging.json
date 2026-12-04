@@ -1,14 +1,14 @@
 {
   "artist": "10,000 Maniacs",
   "proposedPack": 836,
-  "status": "126 existing written candidates retained (one reworded, duplicate recheck pending); one semantic duplicate held. 10 additional sourced drafts pending ID allocation and bank checks. Picture and comprehensive sign-off outstanding. No master or loader change.",
+  "status": "136 written candidates, one semantic duplicate held. Ten new provisional IDs music_21446–music_21455; archive/current-master and other artist staging comparisons completed for additions. Coverage review and licensed photograph outstanding. No master or loader change.",
   "originalPacks": [],
   "originalIndexedCount": 0,
   "originalSearchNote": "No literal 10,000 Maniacs / 10000 Maniacs or Natalie Merchant matches in 901 archived pack files; broader song and member aliases pending.",
   "proposedIds": {
     "first": "music_21319",
-    "last": "music_21445",
-    "status": "provisional"
+    "last": "music_21455",
+    "status": "provisional: archive/master and other artist staging checked; recheck other branches and head at deployment"
   },
   "questions": [
     {
@@ -2931,6 +2931,248 @@
         "Source: https://en.wikipedia.org/wiki/10%2C000_Maniacs"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21446",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 2006 live album commemorated the 25th anniversary of 10,000 Maniacs?",
+      "answers": [
+        "Live Twenty-Five",
+        "Playing Favorites",
+        "Time Capsule",
+        "Hope Chest"
+      ],
+      "correctAnswer": "Live Twenty-Five",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
+        "Source: https://wiki.seekkey.tech/wiki/Live_Twenty-Five",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21447",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which U2 song closes 10,000 Maniacs' live album Live Twenty-Five?",
+      "answers": [
+        "One",
+        "Angel of Harlem",
+        "Desire",
+        "All I Want Is You"
+      ],
+      "correctAnswer": "Angel of Harlem",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21448",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which song opens 10,000 Maniacs' 2006 album Live Twenty-Five?",
+      "answers": [
+        "Trouble Me",
+        "Candy Everybody Wants",
+        "What's the Matter Here?",
+        "Eden"
+      ],
+      "correctAnswer": "What's the Matter Here?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
+        "Source: https://www.classicrockhistory.com/complete-list-of-10000-maniacs-albums-and-discography/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21449",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "What was the title of John & Mary's 1991 debut album, featuring former 10,000 Maniacs guitarist John Lombardo?",
+      "answers": [
+        "The Weedkiller's Daughter",
+        "Love Among the Ruins",
+        "The Earth Pressed Flat",
+        "Victory Gardens"
+      ],
+      "correctAnswer": "Victory Gardens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Side projects",
+        "Source: https://www.allmusic.com/artist/john-mary-mn0000214408",
+        "Source: https://www.allmusic.com/album/victory-gardens-mw0000314187"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21450",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which musician helped produce John & Mary's debut album Victory Gardens?",
+      "answers": [
+        "Mitch Easter",
+        "Peter Asher",
+        "Paul Fox",
+        "Joe Boyd"
+      ],
+      "correctAnswer": "Mitch Easter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Side projects",
+        "Source: https://www.allmusic.com/artist/john-mary-mn0000214408",
+        "Source: https://www.allmusic.com/album/victory-gardens-mw0000314187"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21451",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which former Big Star musician contributed to John & Mary's second album, The Weedkiller's Daughter?",
+      "answers": [
+        "Chris Bell",
+        "Alex Chilton",
+        "Jody Stephens",
+        "Andy Hummel"
+      ],
+      "correctAnswer": "Alex Chilton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Side projects",
+        "Source: https://www.allmusic.com/artist/john-mary-mn0000214408",
+        "Source: https://www.allmusic.com/album/the-weedkillers-daughter-mw0000618528"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21452",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which label issued the 1984 UK 12-inch single of My Mother the War by 10,000 Maniacs?",
+      "answers": [
+        "Elektra",
+        "Geffen",
+        "Reflex",
+        "Rough Trade"
+      ],
+      "correctAnswer": "Reflex",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Singles",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=86768",
+        "Source: https://www.betteronvinyl.co.uk/rock/10000-maniacs-my-mother-the-war-12-single-12re1-30805"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21453",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 10,000 Maniacs song appeared on the 1983 John Peel Festive Fifty at number 26?",
+      "answers": [
+        "Tension",
+        "Pit Viper",
+        "Planned Obsolescence",
+        "My Mother the War"
+      ],
+      "correctAnswer": "My Mother the War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Radio",
+        "Source: https://www.rocklists.com/artists/10-000-maniacs/my-mother-the-war/",
+        "Source: https://www.rocklists.com/stations/john-peel/1983/",
+        "Source: https://peel.fandom.com/wiki/1983_Festive_Fifty"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21454",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "At which Los Angeles venue was the June 1993 10,000 Maniacs performance later issued as In the City of Angels recorded?",
+      "answers": [
+        "Greek Theatre",
+        "Hollywood Bowl",
+        "The Forum",
+        "The Roxy Theatre"
+      ],
+      "correctAnswer": "Greek Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Live releases",
+        "Source: https://jocorecords.com/products/10-000-maniacs-in-the-city-of-angels-1993-broadcast",
+        "Source: https://www.fishpond.co.nz/Music/City-Of-Angels-10-000-Maniacs/0823564671628"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21455",
+      "category": "Music",
+      "topic": "10,000 Maniacs",
+      "question": "Which 1993 album by John & Mary followed Victory Gardens?",
+      "answers": [
+        "Twice Told Tales",
+        "The Weedkiller's Daughter",
+        "Hope Chest",
+        "Music from the Motion Picture"
+      ],
+      "correctAnswer": "The Weedkiller's Daughter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "10,000 Maniacs",
+        "Artist: 10,000 Maniacs",
+        "Alternative Rock",
+        "Side projects",
+        "Source: https://www.allmusic.com/album/the-weedkillers-daughter-mw0000618528",
+        "Source: https://www.allmusic.com/artist/john-mary-mn0000214408"
+      ],
+      "dailyEligible": true
     }
   ],
   "heldForSourceReview": [
@@ -2944,8 +3186,7 @@
     }
   ],
   "remaining": [
-    "Recheck revised Triangles stem and ten new drafts against current archive and master, allocate globally unique IDs only after verification.",
-    "Continue comprehensive coverage review, particularly awards, tours and remaining catalogue.",
+    "Complete comprehensive coverage review (awards, tours, catalogue and other remaining gaps); recheck current head and all reserved IDs before deployment.",
     "Licensed photograph JPEG and attribution remain outstanding; no live connection."
   ],
   "validation": {
@@ -3942,6 +4183,42 @@
         "reason": "Avoid uncertain imprint; AllMusic explicitly confirms month and anniversary concerts. Existing ID retained. Repeat duplicate check on changed stem required."
       },
       "notes": "Ten additional sourced drafts, not in questions array, no IDs allocated because archive index unavailable in this room. John & Mary facts are limited to directly related side project. Live album details and early UK single also covered. Festive Fifty entry needs corroboration from original chart archive."
+    },
+    "dec4RecoveredArchiveExpansion": {
+      "date": "2026-12-04",
+      "archive": {
+        "filename": "PuzzlePilot-master (2).zip",
+        "base": "54ca0d78bd88c4c4ff1ebb500424b741cddfb038",
+        "packCount": 901,
+        "questions": 94498,
+        "errors": 0,
+        "method": "Evaluate pack modules in isolated Node VM, collect question arrays; exact normalised stems checked for ten drafts and revised Triangles; targeted question/correct-answer alias search. Three unrelated matches: Box Tops vocalist Alex Chilton, Luther characters John and Mary Day, Elton John and Mary J. Blige. No duplicate tested facts identified. Maximum archive music ID 20705."
+      },
+      "master": {
+        "changedPacks": 56,
+        "questions": 3839,
+        "method": "Fetched all 56 changed master packs; searched question and answer text for band and related aliases, revised ID and (first 8 packs) exact new stems. All new stems contain a searched alias, so zero alias matches also excludes exact stem matches. Maximum changed music ID 21318; Pack 836 not in changed file list."
+      },
+      "otherStaging": {
+        "count": 47,
+        "method": "Scanned 47 other artist JSON staging files for music ID numbers and related alias text. Bangles contains Alex Chilton and Mitch Easter names; not same artist/release question. Highest ID found 21318. Source-index JSONs and unrelated branches not newly scanned; provisional IDs must be rechecked before deployment."
+      },
+      "newIds": [
+        "music_21446",
+        "music_21455"
+      ],
+      "newCount": 10,
+      "revisedId": "music_21356",
+      "sourceReview": "Corroborated Live Twenty-Five track order and anniversary, John & Mary recordings, Reflex pressing, Festive Fifty ranking, and 1993 concert venue using sources attached to new questions. AllMusic confirms June 2011 Triangles release. Clarified artist name in Los Angeles venue question; added band-name wording already covered by alias checks.",
+      "internal": {
+        "drafts": 137,
+        "held": 1,
+        "candidates": 136,
+        "uniqueIds": true,
+        "uniqueNormalisedStems": true,
+        "answersValid": true
+      },
+      "scope": "Targeted semantic search, not exhaustive paraphrase proof or comprehensive coverage sign-off."
     }
   },
   "reviewHoldIds": [
@@ -3959,148 +4236,5 @@
     "licenseReview": "Commons FlickreviewR confirmed on 4 August 2011",
     "dimensions": "444 x 350",
     "status": "Source located; binary download failed. Not staged; no picture ID reserved. Clarify author credit from original Flickr page before publishing."
-  },
-  "coverageExpansionPending": [
-    {
-      "question": "Which 2006 live album commemorated the 25th anniversary of 10,000 Maniacs?",
-      "correctAnswer": "Live Twenty-Five",
-      "answers": [
-        "Live Twenty-Five",
-        "Playing Favorites",
-        "Time Capsule",
-        "Hope Chest"
-      ],
-      "sources": [
-        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5",
-        "https://wiki.seekkey.tech/wiki/Live_Twenty-Five"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which U2 song closes 10,000 Maniacs' live album Live Twenty-Five?",
-      "correctAnswer": "Angel of Harlem",
-      "answers": [
-        "One",
-        "Angel of Harlem",
-        "Desire",
-        "All I Want Is You"
-      ],
-      "sources": [
-        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which song opens 10,000 Maniacs' 2006 album Live Twenty-Five?",
-      "correctAnswer": "What's the Matter Here?",
-      "answers": [
-        "Trouble Me",
-        "Candy Everybody Wants",
-        "What's the Matter Here?",
-        "Eden"
-      ],
-      "sources": [
-        "https://critiquebrainz.org/release-group/cd986c33-0a57-41a9-88bc-b4372cb389e5"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "What was the title of John & Mary's 1991 debut album, featuring former 10,000 Maniacs guitarist John Lombardo?",
-      "correctAnswer": "Victory Gardens",
-      "answers": [
-        "The Weedkiller's Daughter",
-        "Love Among the Ruins",
-        "The Earth Pressed Flat",
-        "Victory Gardens"
-      ],
-      "sources": [
-        "https://www.allmusic.com/artist/john-mary-mn0000214408"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which musician helped produce John & Mary's debut album Victory Gardens?",
-      "correctAnswer": "Mitch Easter",
-      "answers": [
-        "Mitch Easter",
-        "Peter Asher",
-        "Paul Fox",
-        "Joe Boyd"
-      ],
-      "sources": [
-        "https://www.allmusic.com/artist/john-mary-mn0000214408"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which former Big Star musician contributed to John & Mary's second album, The Weedkiller's Daughter?",
-      "correctAnswer": "Alex Chilton",
-      "answers": [
-        "Chris Bell",
-        "Alex Chilton",
-        "Jody Stephens",
-        "Andy Hummel"
-      ],
-      "sources": [
-        "https://www.allmusic.com/artist/john-mary-mn0000214408"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which label issued the 1984 UK 12-inch single of My Mother the War by 10,000 Maniacs?",
-      "correctAnswer": "Reflex",
-      "answers": [
-        "Elektra",
-        "Geffen",
-        "Reflex",
-        "Rough Trade"
-      ],
-      "sources": [
-        "https://eil.com/shop/moreinfo.asp?catalogid=86768"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which 10,000 Maniacs song appeared on the 1983 John Peel Festive Fifty at number 26?",
-      "correctAnswer": "My Mother the War",
-      "answers": [
-        "Tension",
-        "Pit Viper",
-        "Planned Obsolescence",
-        "My Mother the War"
-      ],
-      "sources": [
-        "https://www.rocklists.com/artists/10-000-maniacs/my-mother-the-war/"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "At which Los Angeles venue was the June 1993 performance later issued as In the City of Angels recorded?",
-      "correctAnswer": "Greek Theatre",
-      "answers": [
-        "Greek Theatre",
-        "Hollywood Bowl",
-        "The Forum",
-        "The Roxy Theatre"
-      ],
-      "sources": [
-        "https://jocorecords.com/products/10-000-maniacs-in-the-city-of-angels-1993-broadcast"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    },
-    {
-      "question": "Which 1993 album by John & Mary followed Victory Gardens?",
-      "correctAnswer": "The Weedkiller's Daughter",
-      "answers": [
-        "Twice Told Tales",
-        "The Weedkiller's Daughter",
-        "Hope Chest",
-        "Music from the Motion Picture"
-      ],
-      "sources": [
-        "https://www.allmusic.com/album/the-weedkillers-daughter-mw0000618528"
-      ],
-      "status": "Draft; pending global ID allocation, full-bank semantic and normalised wording checks, distractor review. Not eligible for deployment."
-    }
-  ]
+  }
 }
