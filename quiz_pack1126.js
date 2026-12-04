@@ -331,5 +331,49 @@ module.exports = [
             "Production",
             "Source: https://www.neighboursepisodes.com/index.php?episode=8326&year=2020"
         ]
+    },
+    {
+        "id": "tv_62697",
+        "question": "Which character takes hostages at Erinsborough High in episode 8445?",
+        "answers": [
+            "Dax",
+            "Finn",
+            "Scarlett",
+            "Robert"
+        ],
+        "correctAnswer": "Dax",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Episode event",
+            "Source: https://www.imdb.com/title/tt5054882/plotsummary/"
+        ]
+    },
+    {
+        "id": "tv_62698",
+        "question": "Who finds Levi collapsed while the school siege develops?",
+        "answers": [
+            "Gary",
+            "Kyle",
+            "Hendrix",
+            "Shane"
+        ],
+        "correctAnswer": "Kyle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2020",
+            "Neighbours (2020)",
+            "Episode event",
+            "Source: https://www.imdb.com/title/tt5054882/plotsummary/"
+        ]
     }
 ];
