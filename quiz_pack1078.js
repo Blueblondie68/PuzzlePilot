@@ -419,5 +419,49 @@ module.exports = [
             "Finale",
             "Source: https://perfectblend.net/review/1996.htm"
         ]
+    },
+    {
+        "id": "tv_62118",
+        "question": "Which Neighbours actress was a 1996 Most Popular New Talent Logie nominee?",
+        "answers": [
+            "Emma Harrison",
+            "Brooke Satchwell",
+            "Rebecca Ritters",
+            "Nicola Charles"
+        ],
+        "correctAnswer": "Emma Harrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
+    },
+    {
+        "id": "tv_62119",
+        "question": "Who wrote episode 2770, the Australian 1996 Neighbours finale?",
+        "answers": [
+            "Karyn Noble",
+            "Jenny Lewis",
+            "Jeff Truman",
+            "Ian Coughlan"
+        ],
+        "correctAnswer": "Jenny Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Awards and production",
+            "Source: https://perfectblend.net/magic/1996/2770.htm"
+        ]
     }
 ];
