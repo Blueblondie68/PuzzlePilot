@@ -529,5 +529,49 @@ module.exports = [
             "Birth",
             "Source: https://perfectblend.net/magic/2001/3920.htm"
         ]
+    },
+    {
+        "id": "tv_62284",
+        "question": "Who played relief teacher Dean Hearn, who targets Leo Hancock?",
+        "answers": [
+            "Jason Buckley",
+            "Richard Morgan",
+            "Stephen Hunt",
+            "Dan Paris"
+        ],
+        "correctAnswer": "Jason Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/hearn-dean.htm"
+        ]
+    },
+    {
+        "id": "tv_62285",
+        "question": "Who played Jess Fielding, the new student who gets involved with Tad?",
+        "answers": [
+            "Kate Keltie",
+            "Elisha Gazdowicz",
+            "Alyce Platt",
+            "Caroline Morgan"
+        ],
+        "correctAnswer": "Elisha Gazdowicz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2001",
+            "Neighbours (2001)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/fielding-jess.htm"
+        ]
     }
 ];
