@@ -617,5 +617,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/madigan-lily.htm"
         ]
+    },
+    {
+        "id": "tv_62742",
+        "question": "What is the name of the guinea pig Paul and Hannah bring into Harold’s house in episode 3053?",
+        "answers": [
+            "Axel",
+            "Bouncer",
+            "Harvey",
+            "Casserole"
+        ],
+        "correctAnswer": "Axel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1998/3053.htm"
+        ]
+    },
+    {
+        "id": "tv_62743",
+        "question": "Who introduces Drew to Lance and Amy as the new mechanic in episode 3053?",
+        "answers": [
+            "Darren Stark",
+            "Ben Atkins",
+            "Philip Martin",
+            "Lou Carpenter"
+        ],
+        "correctAnswer": "Ben Atkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1998",
+            "Neighbours (1998)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1998/3053.htm"
+        ]
     }
 ];
