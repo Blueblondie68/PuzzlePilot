@@ -463,5 +463,27 @@ module.exports = [
             "Finale",
             "Source: https://perfectblend.net/review/1994.htm"
         ]
+    },
+    {
+        "id": "tv_62116",
+        "question": "Which Neighbours performer was nominated for Most Popular New Talent at the 1994 Logies?",
+        "answers": [
+            "Kimberley Davies",
+            "Kym Valentine",
+            "Natalie Imbruglia",
+            "Peta Brady"
+        ],
+        "correctAnswer": "Kimberley Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];
