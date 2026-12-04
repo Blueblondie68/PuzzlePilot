@@ -595,5 +595,49 @@ module.exports = [
             "Family",
             "Source: https://perfectblend.net/magic/1991/1585.htm"
         ]
+    },
+    {
+        "id": "tv_62720",
+        "question": "Which author does Todd say Rebecca likes when he tells Josh about their online conversation?",
+        "answers": [
+            "Stephen King",
+            "Agatha Christie",
+            "Terry Pratchett",
+            "Roald Dahl"
+        ],
+        "correctAnswer": "Stephen King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1991/1563.htm"
+        ]
+    },
+    {
+        "id": "tv_62721",
+        "question": "Who wrote Andrew Robinson’s birth episode, episode 1563?",
+        "answers": [
+            "Ray Kolle",
+            "Jason Daniel",
+            "Barbara Angell",
+            "Gavin Strawhan"
+        ],
+        "correctAnswer": "Jason Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1991",
+            "Neighbours (1991)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1991/1563.htm"
+        ]
     }
 ];
