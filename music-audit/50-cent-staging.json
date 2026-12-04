@@ -1,7 +1,7 @@
 {
   "artist": "50 Cent",
   "proposedPack": 871,
-  "status": "122 written questions passed recorded archive, master delta and 43 other staging file ID/normalised wording comparisons. Ready for user review of the written batch. No exhaustive factual/semantic or catalogue sign-off. Picture download and wider award/catalogue coverage held. No loader connection.",
+  "status": "133 written questions staged. Previous 122 retain recorded checks; 11 new chart questions source-checked and internally checked, pending cross-bank ID/wording review. No loader connection.",
   "originalPacks": [
     859
   ],
@@ -28,8 +28,8 @@
   ],
   "proposedIds": {
     "first": "music_20706",
-    "last": "music_20827",
-    "status": "122 IDs music_20706–music_20827 passed tested archive, master delta and music staging comparisons."
+    "last": "music_20838",
+    "status": "music_20706–music_20827 previously checked; music_20828–music_20838 provisional pending cross-bank and branch checks."
   },
   "questions": [
     {
@@ -2837,6 +2837,259 @@
         "Source: https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20828",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of the 2004 double A-side If I Can't/Them Thangs?",
+      "answers": [
+        "4",
+        "16",
+        "24",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20829",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2004 UK chart entry credited P. Diddy, the Notorious B.I.G. and 50 Cent?",
+      "answers": [
+        "Patiently Waiting",
+        "Realest Killaz",
+        "Victory 2004",
+        "How We Do"
+      ],
+      "correctAnswer": "Victory 2004",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20830",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of Tony Yayo's So Seductive featuring 50 Cent?",
+      "answers": [
+        "36",
+        "28",
+        "12",
+        "19"
+      ],
+      "correctAnswer": "28",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20831",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Singles Chart peak of The Woo by Pop Smoke featuring 50 Cent and Roddy Ricch?",
+      "answers": [
+        "9",
+        "3",
+        "15",
+        "21"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20832",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which Animal Ambition track reached number 95 on the UK Singles Chart in 2014?",
+      "answers": [
+        "Hustler",
+        "Smoke",
+        "Hold On",
+        "Pilot"
+      ],
+      "correctAnswer": "Pilot",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20833",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the UK Independent Albums Chart peak of Guess Who's Back?",
+      "answers": [
+        "12",
+        "20",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20834",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 2005 G-Unit release featuring 50 Cent reached number 16 on the UK Independent Albums Chart?",
+      "answers": [
+        "T.O.S.",
+        "Tha Gangsta Mix",
+        "Beg for Mercy",
+        "The Beauty of Independence"
+      ],
+      "correctAnswer": "Tha Gangsta Mix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20835",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "Which 50 Cent film soundtrack topped the UK Soundtrack Albums Chart in November 2005?",
+      "answers": [
+        "Get Rich or Die Tryin'",
+        "Southpaw",
+        "Righteous Kill",
+        "Escape Plan"
+      ],
+      "correctAnswer": "Get Rich or Die Tryin'",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20836",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the Scottish Albums Chart peak of Curtis in 2007?",
+      "answers": [
+        "1",
+        "8",
+        "14",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20837",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the Scottish Albums Chart peak of Before I Self Destruct in 2009?",
+      "answers": [
+        "31",
+        "41",
+        "21",
+        "11"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20838",
+      "category": "Music",
+      "topic": "50 Cent",
+      "question": "What was the Scottish Albums Chart peak of Animal Ambition in 2014?",
+      "answers": [
+        "35",
+        "25",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "50 Cent",
+        "Artist: 50 Cent",
+        "Hip-hop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/12550/50-cent/"
+      ],
+      "dailyEligible": true
     }
   ],
   "validation": {
@@ -3011,6 +3264,11 @@
         "Full discography and wider awards are not certified complete; individual facts outside targeted checks still require independent review.",
         "Concert JPEG unavailable; no picture question included. Album cover rights and lyric clearance outstanding."
       ]
+    },
+    "chartExpansion20261204": {
+      "added": 11,
+      "source": "https://www.officialcharts.com/artist/12550/50-cent/",
+      "scope": "UK singles, independent albums, soundtrack albums and Scottish albums. New questions compared with existing 122 stems; full-bank validation pending."
     }
   },
   "pictureCandidate": {
