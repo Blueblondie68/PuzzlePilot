@@ -287,5 +287,71 @@ module.exports = [
             "Awards",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62703",
+        "question": "For whom does Toadie finalise a record company contract while Zeke is missing?",
+        "answers": [
+            "Rachel",
+            "Sunny",
+            "Donna",
+            "Libby"
+        ],
+        "correctAnswer": "Rachel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2009",
+            "Neighbours (2009)",
+            "Workplace",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5611&year=2009"
+        ]
+    },
+    {
+        "id": "tv_62704",
+        "question": "What evidence makes police wonder if missing Zeke is still alive?",
+        "answers": [
+            "His bicycle has been moved",
+            "Someone has used his bank account",
+            "A letter has arrived from him",
+            "His library card has been used"
+        ],
+        "correctAnswer": "Someone has used his bank account",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2009",
+            "Neighbours (2009)",
+            "Storyline",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5611&year=2009"
+        ]
+    },
+    {
+        "id": "tv_62705",
+        "question": "Who plays Tegan Freedman in episode 5611?",
+        "answers": [
+            "Margot Robbie",
+            "Caitlin Stasey",
+            "Chelsea Jones",
+            "Ashleigh Brewer"
+        ],
+        "correctAnswer": "Chelsea Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2009",
+            "Neighbours (2009)",
+            "Guest cast",
+            "Source: https://www.neighboursepisodes.com/index.php?episode=5611&year=2009"
+        ]
     }
 ];
