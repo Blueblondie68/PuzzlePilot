@@ -1,7 +1,7 @@
 {
   "artist": "911",
   "proposedPack": 911,
-  "status": "108 provisional questions; 34 additional source-checked facts from album track lists, release listings, chart history and band biographies. Internal validation passed. Earlier batch not exhaustively verified; cross-bank and staging checks outstanding. Loader unchanged.",
+  "status": "138 provisional written questions. Added sourced individual career, theatre, group side-project, international editions and B-side facts. Internal checks passed. Factual review of earlier track credits and complete duplicate validation still outstanding.",
   "originalPacks": [
     83
   ],
@@ -38,7 +38,7 @@
   ],
   "proposedIds": {
     "first": "music_21057",
-    "last": "music_21164",
+    "last": "music_21194",
     "status": "Provisional; no collision with 112 staging IDs. Full bank and staging comparisons outstanding."
   },
   "questions": [
@@ -2525,12 +2525,702 @@
         "Source: https://en.wikipedia.org/wiki/Lee_Brennan"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21165",
+      "category": "Music",
+      "topic": "911",
+      "question": "Before joining 911, Lee Brennan worked as a sign maker for vehicles belonging to which haulage company?",
+      "answers": [
+        "Eddie Stobart",
+        "DHL",
+        "Royal Mail",
+        "Pickfords"
+      ],
+      "correctAnswer": "Eddie Stobart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://www.kimgloverentertainment.com/lee-brennan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21166",
+      "category": "Music",
+      "topic": "911",
+      "question": "At which bowling chain did Lee Brennan work before joining 911?",
+      "answers": [
+        "Tenpin",
+        "Hollywood Bowl",
+        "All Star Lanes",
+        "Lane7"
+      ],
+      "correctAnswer": "Hollywood Bowl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://www.kimgloverentertainment.com/lee-brennan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21167",
+      "category": "Music",
+      "topic": "911",
+      "question": "On whose Radio 1 programme was 911's original split announced in 2000?",
+      "answers": [
+        "Scott Mills",
+        "Mark Goodier",
+        "Chris Moyles",
+        "Steve Wright"
+      ],
+      "correctAnswer": "Chris Moyles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://www.kimgloverentertainment.com/lee-brennan/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21168",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which role did Lee Brennan play in Cinderella at Folkestone's Leas Cliff Hall in December 2021?",
+      "answers": [
+        "Buttons",
+        "Baron Hardup",
+        "Dandini",
+        "Prince Charming"
+      ],
+      "correctAnswer": "Prince Charming",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Theatre",
+        "Source: https://www.amandabeckmanassociates.co.uk/news/Lee_Brennan_-_Cinderella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21169",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which pantomime did 911's Lee Brennan headline at Derby's Assembly Rooms?",
+      "answers": [
+        "Peter Pan",
+        "Aladdin",
+        "Jack and the Beanstalk",
+        "Snow White"
+      ],
+      "correctAnswer": "Peter Pan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Theatre",
+        "Source: https://www.amandabeckmanassociates.co.uk/news/Lee_Brennan_-_Cinderella/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21170",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which supergroup did Jimmy Constable join in 2006?",
+      "answers": [
+        "McBusted",
+        "Upper Street",
+        "Boyz on Block",
+        "The Honeyz"
+      ],
+      "correctAnswer": "Upper Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21171",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which MTV reality series formed Jimmy Constable's group Upper Street?",
+      "answers": [
+        "The Big Reunion",
+        "Popstars",
+        "Totally Boyband",
+        "Making the Band"
+      ],
+      "correctAnswer": "Totally Boyband",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Television",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21172",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the title of Upper Street's only single, released in 2006?",
+      "answers": [
+        "One Love",
+        "One More Time",
+        "The Last One",
+        "The One"
+      ],
+      "correctAnswer": "The One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21173",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Singles Chart peak of Upper Street's The One featuring Jimmy Constable?",
+      "answers": [
+        "35",
+        "10",
+        "21",
+        "3"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21174",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which former Another Level member joined Jimmy Constable in Upper Street?",
+      "answers": [
+        "Wayne Williams",
+        "Dane Bowers",
+        "Mark Baron",
+        "Bobak Kianoush"
+      ],
+      "correctAnswer": "Dane Bowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21175",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which former New Kids on the Block singer joined Jimmy Constable in Upper Street?",
+      "answers": [
+        "Jordan Knight",
+        "Donnie Wahlberg",
+        "Danny Wood",
+        "Joey McIntyre"
+      ],
+      "correctAnswer": "Danny Wood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21176",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which former S Club 7 member joined Jimmy Constable in Upper Street?",
+      "answers": [
+        "Jon Lee",
+        "Paul Cattermole",
+        "Hannah Spearritt",
+        "Bradley McIntosh"
+      ],
+      "correctAnswer": "Bradley McIntosh",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Solo",
+        "Source: https://en.wikipedia.org/wiki/Upper_Street_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21177",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 member originally wrote I Do for his own wedding?",
+      "answers": [
+        "Jimmy Constable",
+        "Lee Brennan",
+        "Spike Dawbarn",
+        "None of them"
+      ],
+      "correctAnswer": "Jimmy Constable",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Songwriting",
+        "Source: https://www.ukmusicreviews.co.uk/interviews/interview-jimmy-constable/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21178",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which music producer spotted Spike Dawbarn before his appearance on The Hit Man and Her?",
+      "answers": [
+        "Trevor Horn",
+        "Pete Waterman",
+        "Mike Stock",
+        "Simon Cowell"
+      ],
+      "correctAnswer": "Pete Waterman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Spike_Dawbarn"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21179",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which future Take That member danced alongside Jimmy Constable and Spike Dawbarn on The Hit Man and Her?",
+      "answers": [
+        "Gary Barlow",
+        "Mark Owen",
+        "Jason Orange",
+        "Robbie Williams"
+      ],
+      "correctAnswer": "Jason Orange",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Spike_Dawbarn"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21180",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which New Kids on the Block song did Jimmy Constable cite in an August 2026 interview as inspiring him to join a boy band?",
+      "answers": [
+        "Hangin' Tough",
+        "Step by Step",
+        "You Got It (The Right Stuff)",
+        "Tonight"
+      ],
+      "correctAnswer": "Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Influences",
+        "Source: https://www.theothersidereviews.com/a-chat-with-jimmy-constable-21-08-26/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21181",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the venue of 911's June 2019 reunion concert in Kuala Lumpur?",
+      "answers": [
+        "Quill Convention Centre",
+        "Axiata Arena",
+        "Stadium Merdeka",
+        "Bukit Jalil National Stadium"
+      ],
+      "correctAnswer": "Quill Convention Centre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://hype.my/hypes-exclusive-911-talks-about-malaysia-comebacks-bts/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21182",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which tour featuring Five, A1, Damage and 911 took place in 2020?",
+      "answers": [
+        "The Big Reunion",
+        "The Boys Are Back",
+        "Here and Now",
+        "The Ultimate Pop Party"
+      ],
+      "correctAnswer": "The Boys Are Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Tours",
+        "Source: https://hype.my/hypes-exclusive-911-talks-about-malaysia-comebacks-bts/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21183",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 cover was released on a promotional 12-inch single featuring Dave Lee's 54 Mix?",
+      "answers": [
+        "Private Number",
+        "A Little Bit More",
+        "More Than a Woman",
+        "Boogie Nights"
+      ],
+      "correctAnswer": "More Than a Woman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21184",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which song appears alongside the French version of Nothing Stops the Rain on CD1 of 911's A Little Bit More?",
+      "answers": [
+        "Our Last Goodbye",
+        "The Swing",
+        "Take Good Care",
+        "Don't Walk Away"
+      ],
+      "correctAnswer": "Don't Walk Away",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21185",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which language was All I Want Is You recorded for the second UK CD single of 911's A Little Bit More?",
+      "answers": [
+        "Spanish",
+        "French",
+        "Italian",
+        "German"
+      ],
+      "correctAnswer": "Spanish",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "International editions",
+        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21186",
+      "category": "Music",
+      "topic": "911",
+      "question": "In which language was Nothing Stops the Rain recorded for the first UK CD single of 911's A Little Bit More?",
+      "answers": [
+        "Spanish",
+        "French",
+        "Italian",
+        "German"
+      ],
+      "correctAnswer": "French",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "International editions",
+        "Source: https://en.wikipedia.org/wiki/A_Little_Bit_More"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21187",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which song was included with Nothing Stops the Rain on the 1998 UK two-CD single set of 911's More Than a Woman?",
+      "answers": [
+        "The Swing",
+        "Can't Stop",
+        "Forever in My Heart",
+        "Our Last Goodbye"
+      ],
+      "correctAnswer": "Forever in My Heart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "B-sides",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21188",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which edit of The Journey appeared on the UK CD single of 911's Party People...Friday Night?",
+      "answers": [
+        "One World Mix",
+        "Dust Devil Mix",
+        "Ankorhead Mix",
+        "Steelworks Edit"
+      ],
+      "correctAnswer": "Steelworks Edit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Remixes",
+        "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=911"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21189",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Albums Chart peak of 911's 1999 greatest hits compilation?",
+      "answers": [
+        "40",
+        "8",
+        "10",
+        "13"
+      ],
+      "correctAnswer": "40",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21190",
+      "category": "Music",
+      "topic": "911",
+      "question": "What was the UK Official Music Video Chart peak of 911's Night to Remember - The Video?",
+      "answers": [
+        "2",
+        "13",
+        "28",
+        "40"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Videos",
+        "Source: https://www.officialcharts.com/artist/32786/911/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21191",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which 911 single reached number seven in Ireland in 1999?",
+      "answers": [
+        "Private Number",
+        "Wonderland",
+        "A Little Bit More",
+        "More Than a Woman"
+      ],
+      "correctAnswer": "A Little Bit More",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21192",
+      "category": "Music",
+      "topic": "911",
+      "question": "What UK certification did 911's Moving On album earn?",
+      "answers": [
+        "Gold",
+        "Platinum",
+        "Diamond",
+        "Silver"
+      ],
+      "correctAnswer": "Silver",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/911_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21193",
+      "category": "Music",
+      "topic": "911",
+      "question": "How many albums were included in 911's original Virgin Records deal?",
+      "answers": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/911_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21194",
+      "category": "Music",
+      "topic": "911",
+      "question": "Which member of B*Witched married 911's Lee Brennan in 2006?",
+      "answers": [
+        "Edele Lynch",
+        "Lindsay Armaou",
+        "Keavy Lynch",
+        "Sinéad O'Carroll"
+      ],
+      "correctAnswer": "Lindsay Armaou",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "911",
+        "Artist: 911",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/Lee_Brennan"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Detailed single B-sides, mixes and rarities, individual members, award nominations and latest international releases",
-    "Licensed artist photographs and album covers",
-    "Complete cross-bank and staging checks; independent verification of sources and semantic review"
+    "Review first-pass album credits, ambiguous chart details and current tour facts; confirm individual questions against sources",
+    "Complete archive, newer master and staging duplicate comparisons",
+    "Download licensed group JPEG, prepare picture question, check album cover permissions"
   ],
   "validation": [
     {
@@ -2551,6 +3241,34 @@
       ],
       "internal": "Unique IDs, normalised stems, four distinct options and correct answer present.",
       "limitation": "First batch requires further factual verification, including 2019–26 tour details; no cross-bank comparison carried out in this pass."
+    },
+    {
+      "added": 30,
+      "sources": [
+        "https://www.kimgloverentertainment.com/lee-brennan/",
+        "https://www.amandabeckmanassociates.co.uk/news/Lee_Brennan_-_Cinderella/",
+        "https://en.wikipedia.org/wiki/Upper_Street_(group)",
+        "https://www.ukmusicreviews.co.uk/interviews/interview-jimmy-constable/",
+        "https://en.wikipedia.org/wiki/Spike_Dawbarn",
+        "https://www.theothersidereviews.com/a-chat-with-jimmy-constable-21-08-26/",
+        "https://hype.my/hypes-exclusive-911-talks-about-malaysia-comebacks-bts/",
+        "https://eil.com/shop/ExtSearch.asp?DiscArtist=911",
+        "https://en.wikipedia.org/wiki/A_Little_Bit_More",
+        "https://www.officialcharts.com/artist/32786/911/",
+        "https://en.wikipedia.org/wiki/911_discography",
+        "https://en.wikipedia.org/wiki/911_(group)",
+        "https://en.wikipedia.org/wiki/Lee_Brennan"
+      ],
+      "internal": "All 138 IDs and normalized stems unique; all four-option answers valid.",
+      "limitation": "Earlier factual questions and complete bank checks remain open."
     }
-  ]
+  ],
+  "pictureCandidate": {
+    "source": "https://commons.wikimedia.org/wiki/File:911_band_(1).jpg",
+    "author": "Ian G Shingler",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "description": "911 performing at Durham Pride, May 2025",
+    "status": "Licence confirmed on Commons; JPEG and question not yet saved. Preserve attribution and share-alike terms."
+  }
 }
