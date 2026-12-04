@@ -617,5 +617,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/davidson-leith.htm"
         ]
+    },
+    {
+        "id": "tv_62726",
+        "question": "Who leave Ramsay Street in the car with Annalise when she says goodbye to Philip?",
+        "answers": [
+            "Helen and Jo",
+            "Marlene and Sam",
+            "Danni and Debbie",
+            "Libby and Susan"
+        ],
+        "correctAnswer": "Helen and Jo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Departure",
+            "Source: https://perfectblend.net/magic/1996/2538.htm"
+        ]
+    },
+    {
+        "id": "tv_62727",
+        "question": "Who wrote Annalise Hartman’s 1996 departure episode?",
+        "answers": [
+            "Jeff Truman",
+            "Clare Mendes",
+            "Jenny Lewis",
+            "David Allen"
+        ],
+        "correctAnswer": "Clare Mendes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1996",
+            "Neighbours (1996)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1996/2538.htm"
+        ]
     }
 ];
