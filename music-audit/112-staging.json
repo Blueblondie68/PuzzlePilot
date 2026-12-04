@@ -1,12 +1,12 @@
 {
   "artist": "112",
   "proposedPack": 873,
-  "status": "Initial sourced research pass; further audit and comprehensive cross-bank/staging validation outstanding. Not connected.",
+  "status": "Expanded sourced research pass. Selected first-pass facts reviewed and corrected; internal question structure and exact wording uniqueness validated. Full cross-bank and staging comparisons remain open. Not connected.",
   "originalPacks": [],
   "proposedIds": {
     "first": "music_20896",
-    "last": "music_20957",
-    "status": "Provisional; checked against Pack 871 and allocated beyond archive's highest music ID, other staging files not yet checked."
+    "last": "music_20997",
+    "status": "Provisional, beyond archive's highest music ID (20705) and master Pack 871's final ID (20895). Other staging files not yet checked."
   },
   "questions": [
     {
@@ -197,14 +197,14 @@
       "id": "music_20904",
       "category": "Music",
       "topic": "112",
-      "question": "In which year did 112 sign with Bad Boy Records?",
+      "question": "Which label issued 112's debut studio album?",
       "answers": [
-        "1995",
-        "1992",
-        "1998",
-        "2001"
+        "Bad Boy",
+        "LaFace",
+        "Motown",
+        "Jive"
       ],
-      "correctAnswer": "1995",
+      "correctAnswer": "Bad Boy",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -212,7 +212,7 @@
         "Artist: 112",
         "R&B",
         "History",
-        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
+        "Source: https://www.allmusic.com/artist/112-mn0001055285"
       ],
       "dailyEligible": true
     },
@@ -680,14 +680,14 @@
       "id": "music_20925",
       "category": "Music",
       "topic": "112",
-      "question": "What was the UK Singles Chart peak of 112's It's Over Now?",
+      "question": "What was the US Billboard Hot 100 peak of 112's It's Over Now?",
       "answers": [
         "13",
+        "6",
         "22",
-        "32",
-        "39"
+        "32"
       ],
-      "correctAnswer": "22",
+      "correctAnswer": "6",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -749,7 +749,7 @@
       "id": "music_20928",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 single reached number two in Australia in April 2002?",
+      "question": "Which 112 single reached number two on Australia's ARIA singles chart in 2002?",
       "answers": [
         "Dance with Me",
         "Peaches & Cream",
@@ -764,7 +764,7 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/112_discography"
       ],
       "dailyEligible": true
     },
@@ -1048,22 +1048,22 @@
       "id": "music_20941",
       "category": "Music",
       "topic": "112",
-      "question": "Which 112 member produced Dangerous Games on the 2017 album?",
+      "question": "How many years separated the release of 112's fifth and sixth studio albums?",
       "answers": [
-        "Slim",
-        "Daron Jones",
-        "Q",
-        "Mike"
+        "6",
+        "12",
+        "8",
+        "15"
       ],
-      "correctAnswer": "Daron Jones",
-      "difficulty": "Hard",
+      "correctAnswer": "12",
+      "difficulty": "Medium",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Production",
-        "Source: https://en.wikipedia.org/wiki/Q,_Mike,_Slim,_Daron"
+        "History",
+        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
       ],
       "dailyEligible": true
     },
@@ -1301,22 +1301,22 @@
       "id": "music_20952",
       "category": "Music",
       "topic": "112",
-      "question": "On which sitcom did 112 perform Only You?",
+      "question": "Which veteran R&B group did 112 tour with in 1997?",
       "answers": [
-        "Moesha",
-        "Sister, Sister",
-        "The Parkers",
-        "Living Single"
+        "The Isley Brothers",
+        "The Temptations",
+        "The O'Jays",
+        "The Whispers"
       ],
-      "correctAnswer": "Moesha",
+      "correctAnswer": "The Isley Brothers",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "112",
         "Artist: 112",
         "R&B",
-        "Television",
-        "Source: https://music.apple.com/ge/artist/112/1272395"
+        "Tours",
+        "Source: https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/112"
       ],
       "dailyEligible": true
     },
@@ -1434,10 +1434,947 @@
         "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_20958",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper features on The Only One from Room 112?",
+      "answers": [
+        "Lil' Kim",
+        "Foxy Brown",
+        "Da Brat",
+        "Missy Elliott"
+      ],
+      "correctAnswer": "Lil' Kim",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20959",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who produced the So Much Love interlude on Room 112?",
+      "answers": [
+        "Mario Winans",
+        "Stevie J",
+        "Teddy Riley",
+        "Babyface"
+      ],
+      "correctAnswer": "Stevie J",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20960",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which producer worked with Sean Combs on Be with You from Room 112?",
+      "answers": [
+        "Timbaland",
+        "Scott Storch",
+        "Younglord",
+        "Just Blaze"
+      ],
+      "correctAnswer": "Younglord",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20961",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who produced 112's single Love Me?",
+      "answers": [
+        "Daron Jones",
+        "Tim Kelley",
+        "Mario Winans",
+        "Leslie Braithwaite"
+      ],
+      "correctAnswer": "Leslie Braithwaite",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Room_112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20962",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which production duo is credited on Smile from Part III?",
+      "answers": [
+        "Tim & Bob",
+        "The Neptunes",
+        "Dre & Vidal",
+        "Jimmy Jam & Terry Lewis"
+      ],
+      "correctAnswer": "Tim & Bob",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20963",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Chicago rapper guests on Don't Hate Me from Part III?",
+      "answers": [
+        "Common",
+        "Twista",
+        "Kanye West",
+        "Lupe Fiasco"
+      ],
+      "correctAnswer": "Twista",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20964",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who co-produced Peaches & Cream with Sean Combs?",
+      "answers": [
+        "Teddy Riley",
+        "Jermaine Dupri",
+        "Mario Winans",
+        "Timbaland"
+      ],
+      "correctAnswer": "Mario Winans",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20965",
+      "category": "Music",
+      "topic": "112",
+      "question": "What name, later used for 112's sixth album, appeared as an interlude on Part III?",
+      "answers": [
+        "Room 112",
+        "Pleasure & Pain",
+        "Hot & Wet",
+        "Q, Mike, Slim, Daron"
+      ],
+      "correctAnswer": "Q, Mike, Slim, Daron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20966",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which producer is credited on the interlude I Surrender?",
+      "answers": [
+        "Mario Winans",
+        "Anthony Dent",
+        "Stevie J",
+        "Younglord"
+      ],
+      "correctAnswer": "Mario Winans",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20967",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which rapper guests on It's Goin' Down 2Nite from Hot & Wet?",
+      "answers": [
+        "Nelly",
+        "T.I.",
+        "Chingy",
+        "Ja Rule"
+      ],
+      "correctAnswer": "T.I.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20968",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who produced the opening Medley on Hot & Wet?",
+      "answers": [
+        "Babyface",
+        "Teddy Riley",
+        "Stevie J",
+        "Mario Winans"
+      ],
+      "correctAnswer": "Stevie J",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20969",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who produced Everyday on Hot & Wet?",
+      "answers": [
+        "Leslie Braithwaite",
+        "Jermaine Dupri",
+        "Timbaland",
+        "Saint Denson"
+      ],
+      "correctAnswer": "Saint Denson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20970",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 album was nominated for Best R&B/Soul Album – Group, Band or Duo at the 2005 Soul Train Music Awards?",
+      "answers": [
+        "Hot & Wet",
+        "Part III",
+        "Room 112",
+        "112"
+      ],
+      "correctAnswer": "Hot & Wet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20971",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which group's Destiny Fulfilled beat Hot & Wet at the 2005 Soul Train Music Awards?",
+      "answers": [
+        "TLC",
+        "Destiny's Child",
+        "SWV",
+        "En Vogue"
+      ],
+      "correctAnswer": "Destiny's Child",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20972",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which earlier 112 album included the song that gave Pleasure & Pain its title?",
+      "answers": [
+        "Room 112",
+        "Part III",
+        "112",
+        "Hot & Wet"
+      ],
+      "correctAnswer": "112",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20973",
+      "category": "Music",
+      "topic": "112",
+      "question": "Who wrote and produced 112's single What If?",
+      "answers": [
+        "Sean Garrett",
+        "Bryan-Michael Cox",
+        "Mario Winans",
+        "Darrell Allamby"
+      ],
+      "correctAnswer": "Darrell Allamby",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20974",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which producer known as Focus... worked on U Already Know?",
+      "answers": [
+        "Bernard Edwards Jr.",
+        "Steven Jordan",
+        "Richard Frierson",
+        "Mario Winans"
+      ],
+      "correctAnswer": "Bernard Edwards Jr.",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20975",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which producer collaborated with Bryan-Michael Cox on Nowhere from Pleasure & Pain?",
+      "answers": [
+        "Teddy Riley",
+        "Jermaine Dupri",
+        "Babyface",
+        "Timbaland"
+      ],
+      "correctAnswer": "Jermaine Dupri",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20976",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard 200 peak of 112's debut album?",
+      "answers": [
+        "20",
+        "4",
+        "37",
+        "2"
+      ],
+      "correctAnswer": "37",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20977",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard 200 peak of 112's Hot & Wet?",
+      "answers": [
+        "37",
+        "4",
+        "2",
+        "22"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20978",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 album reached number one on the US Top R&B/Hip-Hop Albums chart?",
+      "answers": [
+        "Part III",
+        "Room 112",
+        "Hot & Wet",
+        "Pleasure & Pain"
+      ],
+      "correctAnswer": "Part III",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20979",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 album released in 2005 was certified Gold in the US?",
+      "answers": [
+        "Part III",
+        "Pleasure & Pain",
+        "Room 112",
+        "Hot & Wet"
+      ],
+      "correctAnswer": "Pleasure & Pain",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20980",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard Hot 100 peak of 112's Love Me?",
+      "answers": [
+        "13",
+        "15",
+        "17",
+        "33"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20981",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard Hot 100 peak of 112's Anywhere?",
+      "answers": [
+        "17",
+        "13",
+        "39",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20982",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard Hot 100 peak of 112's Come See Me?",
+      "answers": [
+        "33",
+        "13",
+        "15",
+        "39"
+      ],
+      "correctAnswer": "33",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20983",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the Billboard Hot 100 peak of 112's Peaches & Cream?",
+      "answers": [
+        "6",
+        "4",
+        "13",
+        "15"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20984",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 single reached number one in Belgium in 2002?",
+      "answers": [
+        "Cupid",
+        "Only You",
+        "Dance with Me",
+        "Love Me"
+      ],
+      "correctAnswer": "Dance with Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/112_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20985",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the UK Official Singles Chart peak of The Notorious B.I.G.'s Sky's the Limit featuring 112?",
+      "answers": [
+        "18",
+        "8",
+        "26",
+        "35"
+      ],
+      "correctAnswer": "35",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/1650/112/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20986",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 album reached number 28 on the UK Official Hip Hop and R&B Albums Chart in 1996?",
+      "answers": [
+        "112",
+        "Room 112",
+        "Part III",
+        "Pleasure & Pain"
+      ],
+      "correctAnswer": "112",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/1650/112/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20987",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the UK Official Hip Hop and R&B Singles Chart peak of Love Me by 112?",
+      "answers": [
+        "7",
+        "38",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "38",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/1650/112/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20988",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which Grammy category did 112 share a win in 1998 for I'll Be Missing You?",
+      "answers": [
+        "Best New Artist",
+        "Best Rap Album",
+        "Best Rap Performance by a Duo or Group",
+        "Best R&B Album"
+      ],
+      "correctAnswer": "Best Rap Performance by a Duo or Group",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-rap-performance-by-a-duo-or-group/1998/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20989",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which category did I'll Be Missing You win at the 1997 MTV Video Music Awards?",
+      "answers": [
+        "Best Dance Video",
+        "Best Rock Video",
+        "Best Alternative Video",
+        "Best R&B Video"
+      ],
+      "correctAnswer": "Best R&B Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Awards",
+        "Source: https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/112"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20990",
+      "category": "Music",
+      "topic": "112",
+      "question": "What was the title of Q Parker's 2012 solo album?",
+      "answers": [
+        "The MANual",
+        "Uncensored",
+        "Re-Fueled",
+        "Love's Crazy"
+      ],
+      "correctAnswer": "The MANual",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20991",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 member released the solo album Uncensored?",
+      "answers": [
+        "Slim",
+        "Daron Jones",
+        "Q Parker",
+        "Michael Keith"
+      ],
+      "correctAnswer": "Daron Jones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20992",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which 112 member released the solo album Re-Fueled?",
+      "answers": [
+        "Daron Jones",
+        "Q Parker",
+        "Slim",
+        "Michael Keith"
+      ],
+      "correctAnswer": "Slim",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20993",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which year did Michael Keith release his self-titled solo album?",
+      "answers": [
+        "2005",
+        "2012",
+        "2017",
+        "2008"
+      ],
+      "correctAnswer": "2008",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://www.hotnewhiphop.com/750117-112-group-members"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20994",
+      "category": "Music",
+      "topic": "112",
+      "question": "Which Keyshia Cole single did Daron Jones work on as a songwriter and producer?",
+      "answers": [
+        "I Should Have Cheated",
+        "Love",
+        "Heaven Sent",
+        "Let It Go"
+      ],
+      "correctAnswer": "I Should Have Cheated",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://creativeloafing.com/content-192195-profile---daron-jones"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20995",
+      "category": "Music",
+      "topic": "112",
+      "question": "What name did Daron Jones give his own record label, according to a 2006 interview?",
+      "answers": [
+        "Bad Boy South",
+        "DJ Music",
+        "So So Def",
+        "One Twelve Music Group"
+      ],
+      "correctAnswer": "DJ Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Solo",
+        "Source: https://creativeloafing.com/content-192195-profile---daron-jones"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20996",
+      "category": "Music",
+      "topic": "112",
+      "question": "In which Ohio city was the Room 112 Tour announced to begin in November 2025?",
+      "answers": [
+        "Cleveland",
+        "Toledo",
+        "Akron",
+        "Columbus"
+      ],
+      "correctAnswer": "Akron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "Tours",
+        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_20997",
+      "category": "Music",
+      "topic": "112",
+      "question": "Complete the 112 single title from the Forever EP: For ___.",
+      "answers": [
+        "You",
+        "Love",
+        "Ever",
+        "Us"
+      ],
+      "correctAnswer": "Us",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "112",
+        "Artist: 112",
+        "R&B",
+        "EPs",
+        "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Cross-bank semantic and exact wording validation against recovered ZIP and newer master packs; other staging ID checks",
-    "Detailed track credits, international editions, additional awards and nominations, solo careers, rare releases, missing-title questions and licensed image checks"
+    "Complete cross-bank wording, semantic and ID checks against archive, newer master packs and other staging files",
+    "Remaining album credits, guest vocals, solo catalogue, international editions, awards and licensed pictures",
+    "Review remaining first-pass facts and sources"
+  ],
+  "validation": [
+    {
+      "archive": "901 packs loaded; 94,498 questions; highest music ID 20705. One existing related question in Pack 160 (music_14033), asking who joined Faith Evans on I'll Be Missing You. New Grammy category question tests a distinct fact.",
+      "reviewedAndReplaced": [
+        "music_20925",
+        "music_20928",
+        "music_20941",
+        "music_20952",
+        "music_20904"
+      ],
+      "internal": "All IDs unique, all normalised stems unique, four distinct options and valid correct answers."
+    }
+  ],
+  "relatedPacks": [
+    160
   ]
 }
