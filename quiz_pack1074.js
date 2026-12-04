@@ -485,5 +485,137 @@ module.exports = [
             "Awards and production",
             "Source: https://perfectblend.net/reference/awards.htm"
         ]
+    },
+    {
+        "id": "tv_62208",
+        "question": "Who found Julie before she was taken into intensive care in 1994?",
+        "answers": [
+            "Cheryl",
+            "Danni",
+            "Debbie",
+            "Helen"
+        ],
+        "correctAnswer": "Cheryl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Death storyline",
+            "Source: https://perfectblend.net/magic/1994/2242.htm"
+        ]
+    },
+    {
+        "id": "tv_62209",
+        "question": "Who comes home with Danni after being told Julie is in hospital?",
+        "answers": [
+            "Brett",
+            "Michael",
+            "Rick",
+            "Sam"
+        ],
+        "correctAnswer": "Michael",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1994/2242.htm"
+        ]
+    },
+    {
+        "id": "tv_62210",
+        "question": "Who wrote the episode in which Julie dies and Karl arrives?",
+        "answers": [
+            "Ian Coughlan",
+            "Ray Kolle",
+            "Michael O’Rourke",
+            "Wayne Doyle"
+        ],
+        "correctAnswer": "Michael O’Rourke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1994/2242.htm"
+        ]
+    },
+    {
+        "id": "tv_62211",
+        "question": "Who is trying to photograph the bridesmaids before Annalise’s wedding in the 1994 finale?",
+        "answers": [
+            "Cheryl",
+            "Helen",
+            "Cody",
+            "Marlene"
+        ],
+        "correctAnswer": "Marlene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Wedding",
+            "Source: https://perfectblend.net/magic/1994/2290.htm"
+        ]
+    },
+    {
+        "id": "tv_62212",
+        "question": "Which woman tells Sam she is pregnant and claims he is the father in the 1994 finale?",
+        "answers": [
+            "Ren",
+            "Squirrel",
+            "Danni",
+            "Bianca"
+        ],
+        "correctAnswer": "Squirrel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1994/2290.htm"
+        ]
+    },
+    {
+        "id": "tv_62213",
+        "question": "Who directed the Australian 1994 finale featuring Mark and Annalise’s wedding?",
+        "answers": [
+            "Chris Adshead",
+            "Peter Barrett",
+            "Philip East",
+            "Ian Watson"
+        ],
+        "correctAnswer": "Philip East",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1994",
+            "Neighbours (1994)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1994/2290.htm"
+        ]
     }
 ];
