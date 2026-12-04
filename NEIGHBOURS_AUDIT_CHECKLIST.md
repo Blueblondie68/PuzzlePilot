@@ -11,7 +11,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 1987 | 1060 | 33 | tv_61757–tv_61779; tv_62113, tv_62157–tv_62165 | Episodes 401–637, Harold and Henry, Scott and Charlene, the two Robinson weddings, Lassiter’s, Jamie, the garage, guests, finale credits and Logies Added the Olympics, Lucy’s return, the Robinson weddings, Jamie’s birth and the Waterhole Christmas party from individual recaps. | The episode 489 recap credits a producer but gives no writer or director. Additional credits and biography work remain open. |
 | 1988 | 1062 | 32 | tv_61780–tv_61804; tv_62114, tv_62166–tv_62171 | Episodes 638–876, Daphne, Charlene and Scott, Harold and Madge, the Landers children, the Davies sisters, Joe and Toby, minor stories, the finale and Logies Added Charlene’s departure, the gun discovery, the Simpsons, Beverly’s trip and Christmas scenes. | Further guest filmographies, the two wedding recaps and Daphne’s last episodes remain open for review. |
 | 1989 | 1064 | 29 | tv_61805–tv_61826, tv_62172–tv_62178 | Episodes 877–1113, Joe and Toby, Kerry and Sky, the Robinsons, original cast departures, Henry, guests, episode 1113, credits and Logies The 1,000th episode is now covered from its own recap, alongside Joe and Kerry’s wedding and Rhys’s Christmas storyline. | Further regular and guest biographies and lesser awards remain research work. |
-| 1990 | 1066 | 22 | tv_61827–tv_61848 | Episodes 1114–1350, lottery aftermath, Willis and Alessi arrivals, romantic and guest stories, Kerry and Sky, the finale and Logies | The archive’s finale recap does not identify the writer or director. Regular-cast and guest coverage remains selective. |
+| 1990 | 1066 | 31 | tv_61827–tv_61848, tv_62179–tv_62187 | Episodes 1114–1350, lottery aftermath, Willis and Alessi arrivals, romantic and guest stories, Kerry and Sky, the finale and Logies Added the Alessi and Dorothy arrivals, the Waterhole, Isabella, Kerry’s two-part death storyline and the Donnelly funeral bill. | The 1990 finale archive leaves its writer and director blank. Further guest biographies and a search for original production credits remain research work. |
 | 1991 | 1068 | 20 | tv_61849–tv_61868 | Episodes 1351–1585, Joe and Sky, Paul and Christina, the Willises, Dorothy, Harold’s disappearance, Joe and Melanie, guest arcs and finale production | Episode coverage is selective. A complete awards and guest billing trail for this year is still open. |
 | 1992 | 1070 | 19 | tv_61869–tv_61887 | Episodes 1586–1825, the Alessis and Martins, Glen, Jim, Todd and Phoebe, the London trip, the finale and the new theme | Selected plot and production coverage. Additional guest billings, individual recaps and awards follow-up remain open. |
 | 1993 | 1072 | 22 | tv_61888–tv_61908; tv_62115 | Episodes 1826–2070, the fire aftermath, Hope and the Gottliebs, Jim’s death and estate, Brad and Beth, the Waterhole, episode 2000, the Starks and Cody’s recast | The milestone is sourced from the annual overview. Full episode and guest credit comparison remains open. |
@@ -29,7 +29,7 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **492 questions** and use the contiguous ID range **tv_61687–tv_62178**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **501 questions** and use the contiguous ID range **tv_61687–tv_62187**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -65,3 +65,4 @@ Coverage is recorded by year. Unreviewed material remains research work. Archiva
 | 1987 | 9 | tv_62157–tv_62165 |
 | 1988 | 6 | tv_62166–tv_62171 |
 | 1989 | 7 | tv_62172–tv_62178 |
+| 1990 | 9 | tv_62179–tv_62187 |

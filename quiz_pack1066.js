@@ -485,5 +485,203 @@ module.exports = [
             "Awards",
             "Source: https://en.wikipedia.org/wiki/Logie_Award_for_Most_Popular_Actor"
         ]
+    },
+    {
+        "id": "tv_62179",
+        "question": "What activity is Des doing with his boss Geoff when his foot gets stuck?",
+        "answers": [
+            "Abseiling",
+            "Rock fishing",
+            "Sailing",
+            "Caving"
+        ],
+        "correctAnswer": "Abseiling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Minor storyline",
+            "Source: https://perfectblend.net/magic/1990/1119.htm"
+        ]
+    },
+    {
+        "id": "tv_62180",
+        "question": "What hiring decision upsets Madge at the Waterhole after an incident with a drunk customer?",
+        "answers": [
+            "Paul plans to replace the bar staff with trainees",
+            "Paul plans to appoint a male bar manager",
+            "Paul plans to hire Gloria as head chef",
+            "Paul plans to appoint Harold to run the pub"
+        ],
+        "correctAnswer": "Paul plans to appoint a male bar manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Workplace",
+            "Source: https://perfectblend.net/magic/1990/1119.htm"
+        ]
+    },
+    {
+        "id": "tv_62181",
+        "question": "Who is Ryan planning to take to the school dance in Dorothy’s arrival episode?",
+        "answers": [
+            "Sharon",
+            "Cody",
+            "Kirsten",
+            "Lee"
+        ],
+        "correctAnswer": "Kirsten",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Supporting character",
+            "Source: https://perfectblend.net/magic/1990/1153.htm"
+        ]
+    },
+    {
+        "id": "tv_62182",
+        "question": "What does Beverly forbid Todd from getting before he starts avoiding her?",
+        "answers": [
+            "A surfboard",
+            "A dog",
+            "A pair of roller skates",
+            "A trail bike"
+        ],
+        "correctAnswer": "A trail bike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1990/1153.htm"
+        ]
+    },
+    {
+        "id": "tv_62183",
+        "question": "In which city does Paul first meet Isabella Lopez at a cocktail bar?",
+        "answers": [
+            "Madrid",
+            "Buenos Aires",
+            "Mexico City",
+            "Barcelona"
+        ],
+        "correctAnswer": "Buenos Aires",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Relationship",
+            "Source: https://perfectblend.net/magic/1990/1285.htm"
+        ]
+    },
+    {
+        "id": "tv_62184",
+        "question": "Who wrote the first part of the 1990 storyline in which Kerry is shot?",
+        "answers": [
+            "Lois Booton",
+            "Jason Daniel",
+            "Ray Kolle",
+            "Chris McCourt"
+        ],
+        "correctAnswer": "Ray Kolle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1990/1285.htm"
+        ]
+    },
+    {
+        "id": "tv_62185",
+        "question": "Who breaks the news to Harold at the Coffee Shop that Kerry has been shot?",
+        "answers": [
+            "Joe",
+            "Madge",
+            "Toby",
+            "Amber"
+        ],
+        "correctAnswer": "Amber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Death storyline",
+            "Source: https://perfectblend.net/magic/1990/1286.htm"
+        ]
+    },
+    {
+        "id": "tv_62186",
+        "question": "Who directed the second part of Kerry’s death storyline in episode 1286?",
+        "answers": [
+            "Tony Osicka",
+            "Chris Adshead",
+            "Andrew Friedman",
+            "Kendal Flanagan"
+        ],
+        "correctAnswer": "Tony Osicka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Production",
+            "Source: https://perfectblend.net/magic/1990/1286.htm"
+        ]
+    },
+    {
+        "id": "tv_62187",
+        "question": "Whose funeral bill does Jim receive in the 1990 finale?",
+        "answers": [
+            "Kerry Bishop’s",
+            "Felicity Brent’s",
+            "Maureen Donnelly’s",
+            "Hilary Robinson’s"
+        ],
+        "correctAnswer": "Maureen Donnelly’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1990",
+            "Neighbours (1990)",
+            "Family",
+            "Source: https://perfectblend.net/magic/1990/1350.htm"
+        ]
     }
 ];
