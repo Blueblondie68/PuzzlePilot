@@ -903,5 +903,49 @@ module.exports = [
             "Family",
             "Source: https://perfectblend.net/magic/1986/0392.htm"
         ]
+    },
+    {
+        "id": "tv_62271",
+        "question": "Who played Bradley Townsend’s biological father Gavin McKinley?",
+        "answers": [
+            "Bruce Kilpatrick",
+            "Peter Mochrie",
+            "Vic Hawkins",
+            "Ross Thompson"
+        ],
+        "correctAnswer": "Bruce Kilpatrick",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Guest cast",
+            "Source: https://perfectblend.net/neighbourhood/bio/mckinley-gavin.htm"
+        ]
+    },
+    {
+        "id": "tv_62272",
+        "question": "Why does Gavin McKinley initially take an interest in gaining custody of Bradley?",
+        "answers": [
+            "He has promised Bradley a job at his company",
+            "His inheritance depends on producing a male heir",
+            "A school will only accept Bradley with his approval",
+            "Bradley has inherited money from a grandparent"
+        ],
+        "correctAnswer": "His inheritance depends on producing a male heir",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1986",
+            "Neighbours (1986)",
+            "Family storyline",
+            "Source: https://perfectblend.net/neighbourhood/bio/mckinley-gavin.htm"
+        ]
     }
 ];
