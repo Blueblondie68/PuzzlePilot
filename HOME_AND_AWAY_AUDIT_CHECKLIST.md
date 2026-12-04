@@ -95,6 +95,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2011 | 1024 | 42 | Penn’s case, the Braxtons, Elijah’s family, Nicole and George, Hawaii, Irene, Sasha, the school storm, Charlie’s shooting, cast, titles and awards | Committed |
 | 2012 | 1026 | 40 | Charlie’s funeral, the Walkers, Irene’s singing, Danny and Casey, Dexter’s crash, Rocco, Roo and Harvey, Jamie and Adam, cast, titles and Logies | Committed |
 | 2013 | 1028 | 39 | Heath’s rescue aftermath, Casey and Zac, Gina and Jett, Romeo, April and Dexter, Sally and Pippa, the Sanctuary Lodge, school merger, finale, credits and awards | Committed |
+| 2014 | 1030 | 43 | Bomb aftermath, the Braxtons and London, Casey and Jake, the 6,000th episode, John and Marilyn, Maddy, Phoebe’s launch, the minibus crash, cast and Logies | Committed |
 
 ### 1998
 
@@ -192,4 +193,10 @@ Australian episodes 5661–5885 ran from 21 January to 27 November. Monthly list
 
 Pack 1028 uses IDs tv_61192–tv_61230. New IDs and normalised wording were checked against 1,024 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2014, candidate Pack 1030. The next candidate ID is tv_61231.
+### 2014
+
+Australian episodes 5886–6120 ran from 27 January to 10 December. The monthly guide, character and deaths registers, UK location account and 2014 finale report supplement individual episode records. Episode 6120 has an air date, synopsis and production credits, with no extended recap. The three-part final broadcast is treated as 2014, with the minibus crash aftermath assigned to 2015.
+
+Pack 1030 uses IDs tv_61231–tv_61273. New IDs and normalised wording were checked against 1,025 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2015, candidate Pack 1032. The next candidate ID is tv_61274.
