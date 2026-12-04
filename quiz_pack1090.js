@@ -375,5 +375,27 @@ module.exports = [
             "Production",
             "Source: https://perfectblend.net/magic/2002/4155.htm"
         ]
+    },
+    {
+        "id": "tv_62127",
+        "question": "Which Neighbours performer was nominated for Most Popular New Male Talent at the 2002 Logies?",
+        "answers": [
+            "Blair McDonough",
+            "Patrick Harvey",
+            "Jay Bunyan",
+            "Ryan Moloney"
+        ],
+        "correctAnswer": "Blair McDonough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 2002",
+            "Neighbours (2002)",
+            "Awards and production",
+            "Source: https://perfectblend.net/reference/awards.htm"
+        ]
     }
 ];

@@ -23,13 +23,13 @@ Questions use UK English, four distinct options and a source tag. ID and normali
 | 1999 | 1084 | 19 | tv_62001–tv_62018; tv_62123 | Episodes 3221–3445, Joel’s rescue, Sarah and the Kennedys, the Martins and Scullys, school and workplace subplots, the theme and Millennium finale | Guest billing and ceremony coverage remain selective. |
 | 2000 | 1086 | 20 | tv_62019–tv_62037; tv_62124 | Episodes 3446–3680, Tess, the teen departures, Grease Monkeys, Libby and Drew, the Scullys, Tad’s family, guests and music credits | The archive distinguishes episode 3670 as the official finale and episode 3680 as the final 2000 Australian broadcast. A full guest and crew pass remains open. |
 | 2001 | 1088 | 18 | tv_62038–tv_62053; tv_62125–tv_62126 | Episodes 3681–3920, Madge, the Hancocks, Libby and Drew, Steph and Woody, school and guest arcs, the title revision and finale | Additional guest cast and awards research remains open. |
-| 2002 | 1090 | 17 | tv_62054–tv_62070 | Episodes 3921–4155, Ben, the Hoylands, the Scullys, Karl and Susan, guest arcs, the theme change and wedding finale | Episode 4000 and several short guest arcs remain open for scene-level expansion. |
+| 2002 | 1090 | 18 | tv_62054–tv_62070; tv_62127 | Episodes 3921–4155, Ben, the Hoylands, the Scullys, Karl and Susan, guest arcs, the theme change and wedding finale | Episode 4000 and several short guest arcs remain open for scene-level expansion. |
 | 2003 | 1092 | 21 | tv_62071–tv_62091 | Episodes 4156–4395, the Scullys and Hoylands, Darcy, Dee and Toadie, the Bishops, guest arcs, the titles and Logie wins and nominations | The finale credit is individually sourced. Supporting cast and scene coverage remain selective. |
 | 2004 | 1094 | 21 | tv_62092–tv_62112 | Episodes 4396–4630, Connor and Carmella, the Kennedys, the Bishops, Stingray, the weddings, work and school arcs, the fire, Paul and Logies | The primary structure is complete through the 10 December finale. Minor scenes, full supporting credits and ceremony backfill remain open. |
 
 ## 1985–2004 reconciliation
 
-The 20 annual packs contain **440 questions** and use the contiguous ID range **tv_61687–tv_62126**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
+The 20 annual packs contain **441 questions** and use the contiguous ID range **tv_61687–tv_62127**. The exported arrays match the checklist counts. The Australian transmission years cover episodes **1–4630**, from **18 March 1985** to **10 December 2004**. The ID and wording check included the Home and Away expansion through tv_61686.
 
 Individual episode recaps underpin selected incidents and production credits. The open items in the table include archive material that still needs review, especially full guest billing, additional minor scenes, and less prominent award categories and nominations. The 2000 production-season label and last Australian broadcast are recorded separately in the annual row.
 
@@ -50,3 +50,4 @@ The follow-up used the awards archive and ceremony listings to add Australian aw
 | 1999 | Daniel MacPherson |
 | 2000 | Holly Valance |
 | 2001 | Madeleine West / John Hanlon |
+| 2002 | Blair McDonough |
