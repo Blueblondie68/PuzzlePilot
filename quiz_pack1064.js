@@ -661,5 +661,49 @@ module.exports = [
             "Guest cast",
             "Source: https://perfectblend.net/neighbourhood/bio/vickers-noelene.htm"
         ]
+    },
+    {
+        "id": "tv_62736",
+        "question": "What kind of bird swoops at Lochy, Toby and Paul in Mike’s 1989 departure episode?",
+        "answers": [
+            "A magpie",
+            "A lorikeet",
+            "A cockatoo",
+            "A kookaburra"
+        ],
+        "correctAnswer": "A magpie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1989/1108.htm"
+        ]
+    },
+    {
+        "id": "tv_62737",
+        "question": "Where is Mike’s mother taken to hospital after a plane crash in his 1989 departure episode?",
+        "answers": [
+            "Darwin",
+            "Perth",
+            "Adelaide",
+            "Hobart"
+        ],
+        "correctAnswer": "Perth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Neighbours",
+        "category": "TV",
+        "tags": [
+            "Programme: Neighbours",
+            "Australian broadcast: 1989",
+            "Neighbours (1989)",
+            "Episode",
+            "Source: https://perfectblend.net/magic/1989/1108.htm"
+        ]
     }
 ];
