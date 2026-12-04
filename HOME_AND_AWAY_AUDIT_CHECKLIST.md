@@ -92,6 +92,7 @@ The proposed even-numbered packs 998–1036 were free in the available GitHub br
 | 2008 | 1018 | 44 | Reverend Hall, Cassie, Milco, Sally’s farewell, Sam and the Bucktons, Aden and Belle, the Olympic cliffhanger, Kirsty and Kane, the formal, cast and awards | Committed |
 | 2009 | 1020 | 46 | Jack and the formal aftermath, Bridget, Roman and Gardy, Irene and Lou, Belle and Aden, Ruby, the bus, the Austins and Port Heron, cast, production and Logies | Committed |
 | 2010 | 1022 | 42 | Hugo and the smuggling aftermath, the 5,000th episode, the diner fire, Leah and Elijah, Rabbit, the Walkers and Scotts, Penn, Marilyn, the double wedding, cast and Logies | Committed |
+| 2011 | 1024 | 42 | Penn’s case, the Braxtons, Elijah’s family, Nicole and George, Hawaii, Irene, Sasha, the school storm, Charlie’s shooting, cast, titles and awards | Committed |
 
 ### 1998
 
@@ -171,4 +172,10 @@ Australian episodes 4996–5215 ran from 25 January to 26 November. The Australi
 
 Pack 1022 uses IDs tv_61068–tv_61109. New IDs and normalised wording were checked against 1,021 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
 
-Next year is 2011, candidate Pack 1024. The next candidate ID is tv_61110.
+### 2011
+
+Australian episodes 5216–5435 ran from 24 January to 25 November. The monthly guides and individual records were checked against the opening-title archive and later reporting on Charlie’s shooting. The Christchurch earthquake coverage disrupted the February airings. The episode page for 5238 describes a double broadcast, while the year index lists a different date. No question depends on that exact air date. The finale shooting is assigned to 2011 and its aftermath to 2012.
+
+Pack 1024 uses IDs tv_61110–tv_61151. New IDs and normalised wording were checked against 1,022 distinct pack-file versions across available GitHub branch snapshots. Related programme questions were reviewed for repeated facts. Existing questions and IDs were retained.
+
+Next year is 2012, candidate Pack 1026. The next candidate ID is tv_61152.
