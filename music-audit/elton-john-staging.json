@@ -17435,6 +17435,22 @@
       "similarityCandidates": 9,
       "confirmedDuplicates": 0,
       "notes": "Loaded all archive packs in isolated Node VM; rechecked allocated range. Verified held JS question array exactly matches staging JSON. Broader name/title search found 251 archive rows; selected 33 collaboration, soundtrack, producer, venue and award-related records for targeted comparison against all 668 staging prompts (same normalized answer with token overlap, cross-answer wording similarity and reciprocal answer mentions). Nine candidates: different recording projects, albums, chart entries or artist-specific award facts; no duplicate identified. Not exhaustive semantic clearance; 251 keyword hits are not claimed individually cleared. No question changes. Alternative photo licence and quality checks recorded separately on queen-picture-audit, commit fdb0169911bce694d725bb9631bd2afb30cde4c7; actual JPEG download failed and no album cover clearance. Remaining broader semantic and picture staging checks stay open. No live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity pass, first 60 written questions",
+      "comparedStageBlob": "04e3df6bcec435bc32f92e47198c81e54cfa4c14",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21592",
+      "lastId": "music_21651",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "reviewedCandidates": 197,
+      "confirmedDuplicates": 0,
+      "method": "Word unigram/bigram and character 3–4 gram TF-IDF cosine screening over all normalized archive prompts; word score >=0.48 or character score >=0.55, same-answer word >=0.14 or character >=0.24, two best same-answer and best combined overall candidate, plus reciprocal answer/prompt matches of distinctive phrases with word score >=0.08. All flagged pairs reviewed. Input rows checked against staging using matching FNV-1a checksum 9d3d2363.",
+      "notes": "Flagged results are different artists, releases, chart records, roles or recordings; e.g. Dee Murray on Headroom versus 17-11-70 and Paul Buckmaster on Our Time in Eden versus Elton's recordings. Similarity screen plus human-readable candidate review, not proof that every paraphrase is detectable. Next resume at music_21652; 608 questions remain for this broader pass. No question changes, no live-bank connection."
     }
   ]
 }
