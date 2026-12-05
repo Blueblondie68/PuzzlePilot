@@ -218,3 +218,7 @@ Cars, Cars 2, Cars 3, Planes and Planes: Fire & Rescue, plus seven theatrical an
 ### Pack 883 — Charlie's Angels
 
 Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003), Charlie’s Angels (2019 film) (2019). 42 questions, IDs `film_13775`–`film_13816`. Covers the three released features, the fake abduction and Redstar plot, the witness-protection rings, Dylan’s past, the Townsend Agency’s international teams and Calisto, plus featured music, cast and production. An existing McG question was excluded from the new facts. The television series remain outside the film pack.
+
+### Pack 885 — Clash of the Titans
+
+Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), Wrath of the Titans (2012). 41 questions, IDs `film_13817`–`film_13857`. Covers the original, remake and released sequel. Includes the differences between both Perseus origin stories, Calibos and the Kraken, the theatrical ending of the remake, the Tartarus rescue and Kronos, casts, the original’s stop-motion work and the three scores. Franchise title and character checks found no same-fact candidates.
