@@ -13299,7 +13299,7 @@
       "id": "music_22168",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which song appeared on the B-side of Elton John's 1970 Border Song single?",
+      "question": "Which song backed the original UK release of Elton John's Border Song in March 1970?",
       "answers": [
         "Grey Seal",
         "Lady Samantha",
@@ -13828,7 +13828,7 @@
       "id": "music_22191",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which instrumental composition by Elton John, recorded by James Galway, was nominated for a Grammy in 1992?",
+      "question": "Which instrumental composition by Elton John, recorded by James Galway, won the 1992 Grammy for Best Instrumental Composition?",
       "answers": [
         "Reverie",
         "Highlander",
@@ -13843,7 +13843,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards",
-        "Source: https://www.grammy.com/artists/elton-john/12074/"
+        "Source: https://www.grammy.com/artists/elton-john/12074/",
+        "Source: https://www.grammy.com/awards/categories/best-instrumental-composition/1992/"
       ],
       "dailyEligible": true
     },
@@ -14704,7 +14705,7 @@
       "id": "music_22229",
       "category": "Music",
       "topic": "Elton John",
-      "question": "What was Your Song's UK singles chart peak on its original 1971 release?",
+      "question": "What was Your Song's UK singles chart peak during its first chart run in 1971?",
       "answers": [
         "4",
         "1",
@@ -15282,7 +15283,7 @@
       "id": "music_22254",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which Sydney studio was used for Elton John's Breaking Hearts?",
+      "question": "Which Sydney recording studio was used for overdubs on Elton John's Breaking Hearts?",
       "answers": [
         "Albert Studios",
         "Trafalgar Studios",
@@ -15418,7 +15419,7 @@
     }
   ],
   "remaining": [
-    "Remaining picture and source-index files; film/TV branch content and reserved ID checks where applicable; broader semantic and final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master before integration."
+    "Remaining factual and source-link review; recheck revised wording across archive and master; remaining picture and source-index files; film/TV branch content where applicable; broader semantic checks; catalogue gaps; licensed JPEGs and album-cover clearance."
   ],
   "validationNotes": [
     {
@@ -15703,6 +15704,128 @@
         "neonTransferOptimisation": 1,
         "notes": "Changed-file inventory contains no quiz_pack840.js and no music staging JSON on these four branches. Neon changes only quiz_bank_sync.js. Film/TV pack contents not exhaustively compared."
       }
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Targeted factual re-review of selected Jewel Box, 1970 album, Regimental Sgt. Zippo, Grammy, UK chart, Cold Heart and album-credit questions; not a whole-pack review.",
+      "reviewedQuestionIds": [
+        "music_22154",
+        "music_22155",
+        "music_22156",
+        "music_22157",
+        "music_22158",
+        "music_22159",
+        "music_22160",
+        "music_22161",
+        "music_22162",
+        "music_22163",
+        "music_22164",
+        "music_22165",
+        "music_22166",
+        "music_22167",
+        "music_22168",
+        "music_22169",
+        "music_22170",
+        "music_22171",
+        "music_22172",
+        "music_22173",
+        "music_22174",
+        "music_22175",
+        "music_22176",
+        "music_22177",
+        "music_22178",
+        "music_22179",
+        "music_22180",
+        "music_22181",
+        "music_22182",
+        "music_22183",
+        "music_22184",
+        "music_22185",
+        "music_22186",
+        "music_22187",
+        "music_22188",
+        "music_22189",
+        "music_22190",
+        "music_22191",
+        "music_22192",
+        "music_22193",
+        "music_22194",
+        "music_22195",
+        "music_22196",
+        "music_22197",
+        "music_22198",
+        "music_22199",
+        "music_22202",
+        "music_22204",
+        "music_22206",
+        "music_22207",
+        "music_22208",
+        "music_22209",
+        "music_22223",
+        "music_22224",
+        "music_22225",
+        "music_22226",
+        "music_22227",
+        "music_22229",
+        "music_22230",
+        "music_22231",
+        "music_22232",
+        "music_22233",
+        "music_22234",
+        "music_22235",
+        "music_22236",
+        "music_22237",
+        "music_22238",
+        "music_22241",
+        "music_22242",
+        "music_22243",
+        "music_22244",
+        "music_22251",
+        "music_22253",
+        "music_22254",
+        "music_22255"
+      ],
+      "sources": [
+        "https://www.eltonjohn.com/stories/jewel-box-b-sides",
+        "https://www.eltonjohn.com/stories/jewel-box-rarities",
+        "https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail",
+        "https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3",
+        "https://www.grammy.com/artists/elton-john/12074/",
+        "https://www.grammy.com/awards/categories/best-instrumental-composition/1992/",
+        "https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/",
+        "https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts",
+        "https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/",
+        "https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy",
+        "https://www.eltonjohn.com/discography/jump-up",
+        "https://www.eltonjohn.com/discography/breaking-hearts"
+      ],
+      "changes": [
+        {
+          "id": "music_22168",
+          "before": "Which song appeared on the B-side of Elton John's 1970 Border Song single?",
+          "after": "Which song backed the original UK release of Elton John's Border Song in March 1970?",
+          "answer": "Bad Side of the Moon"
+        },
+        {
+          "id": "music_22191",
+          "before": "Which instrumental composition by Elton John, recorded by James Galway, was nominated for a Grammy in 1992?",
+          "after": "Which instrumental composition by Elton John, recorded by James Galway, won the 1992 Grammy for Best Instrumental Composition?",
+          "answer": "Basque"
+        },
+        {
+          "id": "music_22229",
+          "before": "What was Your Song's UK singles chart peak on its original 1971 release?",
+          "after": "What was Your Song's UK singles chart peak during its first chart run in 1971?",
+          "answer": "7"
+        },
+        {
+          "id": "music_22254",
+          "before": "Which Sydney studio was used for Elton John's Breaking Hearts?",
+          "after": "Which Sydney recording studio was used for overdubs on Elton John's Breaking Hearts?",
+          "answer": "301 Studios"
+        }
+      ],
+      "notes": "Basque confirmed as winner, not merely nominee. Clarified original UK single, first chart run, and overdub studio. Official anniversary article has inconsistent Your Song information; use Official Charts for chart peak and original pressing evidence for B-side. All answers and IDs retained; revised wording must be rechecked across bank."
     }
   ]
 }
