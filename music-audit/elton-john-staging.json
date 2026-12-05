@@ -15418,7 +15418,7 @@
     }
   ],
   "remaining": [
-    "Buggles handover, picture and source-index records; other branches and unassigned/reserved ID checks; broader semantic review; final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master before integration."
+    "Remaining picture and source-index files; film/TV branch content and reserved ID checks where applicable; broader semantic and final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master before integration."
   ],
   "validationNotes": [
     {
@@ -15654,6 +15654,55 @@
         ]
       ],
       "excluded": "Buggles handover has a different schema, picture files and non-question source indexes not included. Marcella Detroit contains records without IDs; absence of assigned ID is not proof of reservation clearance."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Buggles held pack and selected picture files; branch change inventory",
+      "comparedStageBlob": "5e7c2cc45b8d8d8e8adb7afe6156d0486763baf1",
+      "buggles": {
+        "pack": 833,
+        "count": 84,
+        "reservedIDs": [
+          "music_15190",
+          "music_15273"
+        ],
+        "idConflicts": 0,
+        "exactWordingConflicts": 0,
+        "relatedKeywordHits": 0
+      },
+      "pictureFiles": {
+        "musicAuditIndex": [
+          "queen/queen-picture-questions.js",
+          "queen/queen-picture-question.js",
+          "buggles/buggles-picture-questions.js",
+          "annie-lennox/annie-lennox-picture-questions.js",
+          "cilla-black/cilla-black-picture-questions.js",
+          "carpenters/carpenters-picture-questions.js",
+          "abba/abba-picture-questions.js"
+        ],
+        "queenPictureAudit": [
+          "axl-rose/picture-questions.js",
+          "aretha-franklin/picture-questions.js",
+          "alice-cooper/picture-questions.js",
+          "alicia-keys/picture-questions.js",
+          "ariana-grande/picture-questions.js",
+          "amy-winehouse/picture-questions.js",
+          "andrea-bocelli/picture-questions.js",
+          "angus-and-julia-stone/picture-questions.js"
+        ],
+        "questionRecords": 26,
+        "idConflicts": 0,
+        "exactWordingConflicts": 0,
+        "relatedKeywordHits": 0,
+        "scopeLimit": "Other picture files not yet compared."
+      },
+      "branchInventory": {
+        "filmFranchiseAudits": 145,
+        "homeAndAwayAudits": 40,
+        "neighboursAudits": 42,
+        "neonTransferOptimisation": 1,
+        "notes": "Changed-file inventory contains no quiz_pack840.js and no music staging JSON on these four branches. Neon changes only quiz_bank_sync.js. Film/TV pack contents not exhaustively compared."
+      }
     }
   ]
 }
