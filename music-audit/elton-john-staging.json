@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1979 studio albums, Thom Bell sessions, singles and selected concert history; staging-local validation passed; cross-bank and final factual review outstanding; not connected.",
+  "status": "Research draft expanded through 1984 studio albums, selected singles, videos and recording history. Staging-local ID, normalised wording and answer format checks passed; full cross-bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21781",
+    "last": "music_21824",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -4407,9 +4407,998 @@
         "Source: https://www.eltonjohn.com/stories/live-in-moscow-1979-out-now"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21782",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1980 Elton John studio album was his first to include recordings made in France since Goodbye Yellow Brick Road?",
+      "answers": [
+        "21 at 33",
+        "The Fox",
+        "Jump Up!",
+        "A Single Man"
+      ],
+      "correctAnswer": "21 at 33",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21783",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer-songwriter, known for Stay with Me Till Dawn, received a songwriting credit on 21 at 33?",
+      "answers": [
+        "Kiki Dee",
+        "Judie Tzuke",
+        "Kate Bush",
+        "Hazel O'Connor"
+      ],
+      "correctAnswer": "Judie Tzuke",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21784",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who supplied the orchestral arrangements on 21 at 33?",
+      "answers": [
+        "Paul Buckmaster",
+        "Del Newman",
+        "David Foster",
+        "George Martin"
+      ],
+      "correctAnswer": "David Foster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21785",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who co-produced 21 at 33 with Elton John?",
+      "answers": [
+        "Chris Thomas",
+        "Gus Dudgeon",
+        "Thom Bell",
+        "Clive Franks"
+      ],
+      "correctAnswer": "Clive Franks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21786",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Beach Boys member contributed vocal arrangements to 21 at 33?",
+      "answers": [
+        "Bruce Johnston",
+        "Mike Love",
+        "Carl Wilson",
+        "Al Jardine"
+      ],
+      "correctAnswer": "Bruce Johnston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21787",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original 21 at 33 album?",
+      "answers": [
+        "Dear God",
+        "Chasing the Crown",
+        "Little Jeannie",
+        "Take Me Back"
+      ],
+      "correctAnswer": "Chasing the Crown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21788",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was Little Jeannie's original peak on the US Billboard Hot 100?",
+      "answers": [
+        "1",
+        "8",
+        "3",
+        "15"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21789",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album includes the track Two Rooms at the End of the World?",
+      "answers": [
+        "The Fox",
+        "Jump Up!",
+        "Breaking Hearts",
+        "21 at 33"
+      ],
+      "correctAnswer": "21 at 33",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21790",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Sartorial ___.",
+      "answers": [
+        "Eloquence",
+        "Elegance",
+        "Excellence",
+        "Evidence"
+      ],
+      "correctAnswer": "Eloquence",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/21-at-33"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21791",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John studio album was his first issued by Geffen Records in the United States?",
+      "answers": [
+        "21 at 33",
+        "The Fox",
+        "Jump Up!",
+        "Too Low for Zero"
+      ],
+      "correctAnswer": "The Fox",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21792",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which future Hollywood film composer provided orchestral arrangements for The Fox?",
+      "answers": [
+        "John Williams",
+        "Alan Silvestri",
+        "James Newton Howard",
+        "John Barry"
+      ],
+      "correctAnswer": "James Newton Howard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21793",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these tracks appears on Elton John's 1981 album The Fox?",
+      "answers": [
+        "Chasing the Crown",
+        "Spiteful Child",
+        "Whipping Boy",
+        "Fascist Faces"
+      ],
+      "correctAnswer": "Fascist Faces",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21794",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Just Like ___.",
+      "answers": [
+        "Belgium",
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "correctAnswer": "Belgium",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21795",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which studio in Nice was used for recording Elton John's album The Fox?",
+      "answers": [
+        "AIR Studios",
+        "Superbear Studios",
+        "Caribou Ranch",
+        "The Mill"
+      ],
+      "correctAnswer": "Superbear Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21796",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original album The Fox?",
+      "answers": [
+        "Heart in the Right Place",
+        "Nobody Wins",
+        "Breaking Down Barriers",
+        "Heels of the Wind"
+      ],
+      "correctAnswer": "Breaking Down Barriers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21797",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which Caribbean island was much of Elton John's Jump Up! recorded?",
+      "answers": [
+        "Barbados",
+        "Jamaica",
+        "Antigua",
+        "Montserrat"
+      ],
+      "correctAnswer": "Montserrat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21798",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which John Lennon tribute appeared on Elton John's Jump Up! album?",
+      "answers": [
+        "Empty Garden (Hey Hey Johnny)",
+        "The Last Song",
+        "One More Arrow",
+        "Dear John"
+      ],
+      "correctAnswer": "Empty Garden (Hey Hey Johnny)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21799",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original Jump Up! album?",
+      "answers": [
+        "Princess",
+        "All Quiet on the Western Front",
+        "Blue Eyes",
+        "Ball and Chain"
+      ],
+      "correctAnswer": "All Quiet on the Western Front",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21800",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John single from Jump Up! reached number one on the US Billboard Adult Contemporary chart?",
+      "answers": [
+        "Princess",
+        "Empty Garden (Hey Hey Johnny)",
+        "Blue Eyes",
+        "Ball and Chain"
+      ],
+      "correctAnswer": "Blue Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21801",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK albums chart peak of Jump Up!?",
+      "answers": [
+        "2",
+        "7",
+        "25",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21802",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: I Am Your ___.",
+      "answers": [
+        "Robot",
+        "Hero",
+        "Shadow",
+        "Pilot"
+      ],
+      "correctAnswer": "Robot",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21803",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1982 Elton John album includes the song Legal Boys, co-written with Tim Rice?",
+      "answers": [
+        "The Fox",
+        "Jump Up!",
+        "Breaking Hearts",
+        "Too Low for Zero"
+      ],
+      "correctAnswer": "Jump Up!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21804",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's 1983 studio album Too Low for Zero?",
+      "answers": [
+        "Gus Dudgeon",
+        "Clive Franks",
+        "Chris Thomas",
+        "David Foster"
+      ],
+      "correctAnswer": "Chris Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21805",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original ten-track edition of Too Low for Zero?",
+      "answers": [
+        "Crystal",
+        "Saint",
+        "Kiss the Bride",
+        "One More Arrow"
+      ],
+      "correctAnswer": "One More Arrow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21806",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of Too Low for Zero?",
+      "answers": [
+        "7",
+        "2",
+        "4",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21807",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these Elton John recordings was included as a bonus track on the expanded Too Low for Zero album?",
+      "answers": [
+        "Chasing the Crown",
+        "Dreamboat",
+        "Dear John",
+        "Restless"
+      ],
+      "correctAnswer": "Dreamboat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21808",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John studio album opens with Cold as Christmas (In the Middle of the Year)?",
+      "answers": [
+        "Ice on Fire",
+        "Breaking Hearts",
+        "Too Low for Zero",
+        "The Fox"
+      ],
+      "correctAnswer": "Too Low for Zero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21809",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Kiss the ___.",
+      "answers": [
+        "Girl",
+        "Rain",
+        "Sky",
+        "Bride"
+      ],
+      "correctAnswer": "Bride",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21810",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard Hot 100 peak of I Guess That's Why They Call It the Blues?",
+      "answers": [
+        "4",
+        "1",
+        "9",
+        "15"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21811",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played harmonica on Elton John's I Guess That's Why They Call It the Blues?",
+      "answers": [
+        "Billy Joel",
+        "Stevie Wonder",
+        "Ray Charles",
+        "Paul McCartney"
+      ],
+      "correctAnswer": "Stevie Wonder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/elton-john-and-stevie-wonder-a-history"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21812",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the intended album title of Breaking Hearts before it was changed just before release?",
+      "answers": [
+        "Passengers",
+        "In Neon",
+        "Restless",
+        "Burning Buildings"
+      ],
+      "correctAnswer": "Restless",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21813",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Australian city were overdubs recorded for Breaking Hearts?",
+      "answers": [
+        "Melbourne",
+        "Brisbane",
+        "Perth",
+        "Sydney"
+      ],
+      "correctAnswer": "Sydney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21814",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many of the ten songs on Breaking Hearts were recorded in a single take according to Elton John's official anniversary article?",
+      "answers": [
+        "6",
+        "2",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21815",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song from Breaking Hearts reached number five in the UK?",
+      "answers": [
+        "In Neon",
+        "Passengers",
+        "Who Wears These Shoes?",
+        "Restless"
+      ],
+      "correctAnswer": "Passengers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21816",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Motown song, recorded live at Wembley in 1977, appeared as a B-side during the Breaking Hearts era?",
+      "answers": [
+        "My Girl",
+        "Reach Out I'll Be There",
+        "I Heard It Through the Grapevine",
+        "Ain't Too Proud to Beg"
+      ],
+      "correctAnswer": "I Heard It Through the Grapevine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21817",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which jeans brand used Elton John's Sad Songs (Say So Much) in its 1984 US advertising campaign?",
+      "answers": [
+        "Levi's",
+        "Wrangler",
+        "Lee",
+        "Sasson"
+      ],
+      "correctAnswer": "Sasson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21818",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed the music video for Elton John's In Neon?",
+      "answers": [
+        "Bernie Taupin",
+        "Russell Mulcahy",
+        "David Mallet",
+        "Julien Temple"
+      ],
+      "correctAnswer": "Bernie Taupin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21819",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country was the source of the recording that inspired Elton John's Passengers?",
+      "answers": [
+        "Kenya",
+        "South Africa",
+        "Nigeria",
+        "Jamaica"
+      ],
+      "correctAnswer": "South Africa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21820",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song from Breaking Hearts was based on Phineas MkHize's recording Isonto Lezayone?",
+      "answers": [
+        "In Neon",
+        "Restless",
+        "Passengers",
+        "Burning Buildings"
+      ],
+      "correctAnswer": "Passengers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21821",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of Breaking Hearts?",
+      "answers": [
+        "1",
+        "7",
+        "12",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21822",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Who Wears These Shoes?",
+      "answers": [
+        "50",
+        "5",
+        "7",
+        "16"
+      ],
+      "correctAnswer": "50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21823",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Slow Down Georgie (She's ___).",
+      "answers": [
+        "Trouble",
+        "Poison",
+        "Danger",
+        "Crazy"
+      ],
+      "correctAnswer": "Poison",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21824",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Burning ___.",
+      "answers": [
+        "Bridges",
+        "Letters",
+        "Buildings",
+        "Candles"
+      ],
+      "correctAnswer": "Buildings",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/breaking-hearts"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–1979 tracks, B-sides, chart history, awards and collaborations; chronological 1980 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
+    "Early singles and pre-fame recordings; detailed 1970–1984 tracks, B-sides, chart history, concerts, awards and collaborations; chronological 1985 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
   ]
 }
