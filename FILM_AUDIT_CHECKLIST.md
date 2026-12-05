@@ -518,3 +518,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 985 — Jack Ryan
 
 24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.
+
+### Pack 987 — Jaws
+
+21 new questions, IDs `film_16186`–`film_16206`. Covers the original and all three official theatrical sequels. Jaws 3’s 2D presentations are treated as editions. Unrelated films marketed under Jaws titles and documentaries remain separate.
