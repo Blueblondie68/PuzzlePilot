@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "ZIP-wide exact wording and ID comparison passed; two overlapping facts replaced, original IDs retained. Targeted semantic review completed; comprehensive semantic and factual review and newer repository checks remain outstanding. Not connected.",
+  "status": "Logged factual review covers all 668 questions. Revised wording, comprehensive cross-bank semantic comparison, source-index and picture clearance remain outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -314,7 +314,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/timelines/1960s"
+        "Source: https://www.eltonjohn.com/timelines/1960s",
+        "Source: https://www.eltonjohn.com/stories/your-song-named-the-uks-favourite-elton-song"
       ],
       "dailyEligible": true
     },
@@ -2949,7 +2950,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio",
+        "Source: https://www.johnlennon.com/music/collaborations/elton-john-lucy-in-the-sky-with-diamonds-one-day-at-a-time/"
       ],
       "dailyEligible": true
     },
@@ -3622,7 +3624,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Singles",
-        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary"
+        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary",
+        "Source: https://ivorsacademy.com/nominee/dont-go-breaking-my-heart/",
+        "Source: https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/77/Record-World-1977-05-28.pdf#page=72"
       ],
       "dailyEligible": true
     },
@@ -12964,7 +12968,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.nme.com/news/music/watch-elton-john-open-apple-music-hall-london-livestream-battersea-power-station-3971308"
+        "Source: https://www.nme.com/news/music/watch-elton-john-open-apple-music-hall-london-livestream-battersea-power-station-3971308",
+        "Source: https://www.apple.com/newsroom/2026/09/apple-opens-apple-music-hall-a-state-of-the-art-live-music-venue-in-london/"
       ],
       "dailyEligible": true
     },
@@ -14186,7 +14191,8 @@
         "Pop/Rock",
         "Music videos",
         "Source: https://www.dailymotion.com/video/x5ih55x",
-        "Source: https://www.imdb.com/title/tt11891008/fullcredits/"
+        "Source: https://www.imdb.com/title/tt11891008/fullcredits/",
+        "Source: https://mubi.com/en/us/films/2pac-ghetto-gospel-mv"
       ],
       "dailyEligible": true
     },
@@ -14348,7 +14354,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charts",
-        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/"
+        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
+        "Source: https://www.officialcharts.com/songs/ladbaby-ft-sheeranelton-john-sausage-rolls-for-everyone/"
       ],
       "dailyEligible": true
     },
@@ -14533,7 +14540,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Musical theatre",
-        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/",
+        "Source: https://www.whatsonstage.com/news/lead-casting-and-details-confirmed-for-tammy-faye-on-broadway_1586631/"
       ],
       "dailyEligible": true
     },
@@ -14556,7 +14564,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Musical theatre",
-        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/",
+        "Source: https://www.whatsonstage.com/news/lead-casting-and-details-confirmed-for-tammy-faye-on-broadway_1586631/"
       ],
       "dailyEligible": true
     },
@@ -14579,7 +14588,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Musical theatre",
-        "Source: https://almeida.co.uk/whats-on/tammy-faye-broadway/"
+        "Source: https://almeida.co.uk/whats-on/tammy-faye-broadway/",
+        "Source: https://broadwaydirect.com/tammy-faye-announces-full-broadway-cast/"
       ],
       "dailyEligible": true
     },
@@ -15180,7 +15190,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/blue-moves"
+        "Source: https://www.eltonjohn.com/discography/blue-moves",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
       ],
       "dailyEligible": true
     },
@@ -16704,6 +16715,129 @@
         "https://thelockdownsessions.eltonjohn.com/"
       ],
       "notes": "Opened official artist retrospectives, Jewel Box and Lockdown Sessions retailer track listings, Official Charts Hold Me Closer chart run, ITV and ABC Glastonbury reports. Official Jewel Box article spells arranger Zach Laurence while Regimental Sgt. Zippo article uses Zack Laurence; retain existing spelling from the specific Jewel Box source. Additional later IDs checked against the same track lists and chart sources. All answers and wording retained. No claim of verification of 2025–2026 items in this batch."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Final factual review: outstanding early career, 2025–2026 releases, awards, Tammy Faye, and remaining catalogue questions",
+      "reviewedQuestionIds": [
+        "music_21594",
+        "music_21603",
+        "music_21619",
+        "music_21632",
+        "music_21701",
+        "music_21702",
+        "music_21703",
+        "music_21704",
+        "music_21705",
+        "music_21706",
+        "music_21711",
+        "music_21712",
+        "music_21713",
+        "music_21714",
+        "music_21715",
+        "music_21717",
+        "music_21720",
+        "music_21721",
+        "music_21722",
+        "music_21723",
+        "music_21724",
+        "music_21731",
+        "music_21732",
+        "music_21733",
+        "music_21746",
+        "music_22137",
+        "music_22138",
+        "music_22139",
+        "music_22140",
+        "music_22141",
+        "music_22142",
+        "music_22143",
+        "music_22144",
+        "music_22145",
+        "music_22146",
+        "music_22147",
+        "music_22148",
+        "music_22149",
+        "music_22150",
+        "music_22151",
+        "music_22152",
+        "music_22153",
+        "music_22200",
+        "music_22201",
+        "music_22203",
+        "music_22205",
+        "music_22210",
+        "music_22212",
+        "music_22213",
+        "music_22214",
+        "music_22215",
+        "music_22216",
+        "music_22217",
+        "music_22218",
+        "music_22219",
+        "music_22220",
+        "music_22221",
+        "music_22222",
+        "music_22245",
+        "music_22246",
+        "music_22247",
+        "music_22248",
+        "music_22250",
+        "music_22252"
+      ],
+      "changes": [],
+      "sourceTagsAdded": 11,
+      "sources": [
+        "https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain",
+        "https://www.eltonjohn.com/timelines/1960s",
+        "https://www.eltonjohn.com/stories/your-song-named-the-uks-favourite-elton-song",
+        "https://www.eltonjohn.com/stories/tumbleweed50",
+        "https://www.eltonography.com/singles/your_song.html",
+        "https://eil.com/shop/moreinfo.asp?catalogid=115996",
+        "https://www.eltonjohn.com/stories/madman-across-the-water-50th-anniversary-reissue-announced",
+        "https://www.eltonjohn.com/stories/rocket-man-the-lifetime-of-a-song",
+        "https://www.eltonjohn.com/stories/the-summer-of-76-dont-go-breaking-my-heart",
+        "https://www.eltonjohn.com/stories/diamond-moments-1974-north-american-tour",
+        "https://www.eltonjohn.com/discography/here-and-there",
+        "https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio",
+        "https://www.johnlennon.com/music/collaborations/elton-john-lucy-in-the-sky-with-diamonds-one-day-at-a-time/",
+        "https://www.eltonjohn.com/stories/elton-and-the-movies",
+        "https://www.eltonjohn.com/stories/caribou-bonus-tracks-and-more",
+        "https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-eltons-stage-wear",
+        "https://www.eltonjohn.com/stories/los-angeles-elton-john-week",
+        "https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts",
+        "https://www.eltonjohn.com/stories/dgbmh-anniversary",
+        "https://ivorsacademy.com/nominee/dont-go-breaking-my-heart/",
+        "https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/77/Record-World-1977-05-28.pdf#page=72",
+        "https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song",
+        "https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year",
+        "https://www.umusicpub.com/us/news/elton-john-rosalia-and-lily-allen-honoured-at-the-71st-ivor-novello-awards",
+        "https://music.apple.com/us/album/apple-music-live/6828442730",
+        "https://www.nme.com/news/music/watch-elton-john-open-apple-music-hall-london-livestream-battersea-power-station-3971308",
+        "https://www.apple.com/newsroom/2026/09/apple-opens-apple-music-hall-a-state-of-the-art-live-music-venue-in-london/",
+        "https://www.the-independent.com/arts-entertainment/music/news/elton-john-christmas-song-cmat-amazon-charts-b3079562.html",
+        "https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP",
+        "https://goldenglobes.com/person/elton-john/",
+        "https://www.dailymotion.com/video/x5ih55x",
+        "https://www.imdb.com/title/tt11891008/fullcredits/",
+        "https://mubi.com/en/us/films/2pac-ghetto-gospel-mv",
+        "https://www.youtube.com/watch?v=hTRXTOmFMtg",
+        "https://www.qobuz.com/fr-fr/album/one-love-blue/0724354394355",
+        "https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
+        "https://www.officialcharts.com/songs/ladbaby-ft-sheeranelton-john-sausage-rolls-for-everyone/",
+        "https://www.officialcharts.com/chart-news/elton-john-diamonds-number-1-album/",
+        "https://www.tonyawards.com/history/year-by-year/2009/",
+        "https://almeida.co.uk/whats-on/tammy-faye/",
+        "https://www.whatsonstage.com/news/lead-casting-and-details-confirmed-for-tammy-faye-on-broadway_1586631/",
+        "https://almeida.co.uk/whats-on/tammy-faye-broadway/",
+        "https://broadwaydirect.com/tammy-faye-announces-full-broadway-cast/",
+        "https://www.ram.ac.uk/profile/elton-john",
+        "https://www.eltonjohn.com/discography/blue-moves",
+        "https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary",
+        "https://www.eltonjohn.com/discography/the-fox",
+        "https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "notes": "Official artist retrospective and discography, Apple release metadata, Universal Music publishing award notice, official store release dates, Independent CMAT report, Almeida and Broadway casting, Golden Globes, Royal Academy of Music, Tony awards and Official Charts reviewed. 1977 Ivor category independently confirmed by contemporary Record World and Cash Box indexed excerpts; Ivors filtered archive did not display results. NME article directly inaccessible but indexed report and Apple announcement corroborate Battersea. Ghetto Gospel director corroborated by MUBI; Blue producer by label-supplied YouTube metadata. No changes to questions, IDs or answers. This completes the logged factual pass, not full semantic or picture clearance."
     }
   ]
 }
