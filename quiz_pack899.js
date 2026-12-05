@@ -1453,5 +1453,1039 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
         ]
+    },
+    {
+        "id": "film_14695",
+        "question": "What is the name of the bank Gru approaches for a loan to build his rocket in Despicable Me?",
+        "answers": [
+            "Global Bank of Crime",
+            "First International Bank",
+            "Bank of Evil",
+            "Villain Credit Union"
+        ],
+        "correctAnswer": "Bank of Evil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14696",
+        "question": "What is Vector’s relationship to Mr Perkins in Despicable Me?",
+        "answers": [
+            "He is Mr Perkins’s brother",
+            "He is Mr Perkins’s nephew",
+            "He is Mr Perkins’s son",
+            "He is Mr Perkins’s father"
+        ],
+        "correctAnswer": "He is Mr Perkins’s son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14697",
+        "question": "What does Gru win for Agnes after destroying the carnival booth’s target in Despicable Me?",
+        "answers": [
+            "A stuffed bear",
+            "A princess doll",
+            "A toy rocket",
+            "A stuffed unicorn"
+        ],
+        "correctAnswer": "A stuffed unicorn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14698",
+        "question": "Who sends the girls back to the orphanage because he thinks they are distracting Gru in Despicable Me?",
+        "answers": [
+            "Dr Nefario",
+            "Vector",
+            "Mr Perkins",
+            "Fred McDade"
+        ],
+        "correctAnswer": "Dr Nefario",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14699",
+        "question": "Who voices Gru’s mother in Despicable Me?",
+        "answers": [
+            "Betty White",
+            "Julie Andrews",
+            "Angela Lansbury",
+            "Meryl Streep"
+        ],
+        "correctAnswer": "Julie Andrews",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14700",
+        "question": "Who voices Miss Hattie, who runs the orphanage in Despicable Me?",
+        "answers": [
+            "Julie Andrews",
+            "Elsie Fisher",
+            "Miranda Cosgrove",
+            "Kristen Wiig"
+        ],
+        "correctAnswer": "Kristen Wiig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14701",
+        "question": "Who voices the banker Mr Perkins in Despicable Me?",
+        "answers": [
+            "Ken Jeong",
+            "Jemaine Clement",
+            "Will Arnett",
+            "Steve Coogan"
+        ],
+        "correctAnswer": "Will Arnett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14702",
+        "question": "Who voices eldest sister Margo in Despicable Me?",
+        "answers": [
+            "Elsie Fisher",
+            "Dana Gaier",
+            "Miranda Cosgrove",
+            "Nev Scharrel"
+        ],
+        "correctAnswer": "Miranda Cosgrove",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14703",
+        "question": "Who co-directed Despicable Me with Pierre Coffin?",
+        "answers": [
+            "Kyle Balda",
+            "Scott Mosier",
+            "Yarrow Cheney",
+            "Chris Renaud"
+        ],
+        "correctAnswer": "Chris Renaud",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me",
+            "2010",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_(film)"
+        ]
+    },
+    {
+        "id": "film_14704",
+        "question": "What is the name of the shopping centre where Gru and Lucy investigate in Despicable Me 2?",
+        "answers": [
+            "Freedonia Centre",
+            "Paradise Mall",
+            "Mayflower Plaza",
+            "Fairview Galleria"
+        ],
+        "correctAnswer": "Paradise Mall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+        ]
+    },
+    {
+        "id": "film_14705",
+        "question": "What does Gru use to return the mutated Minions to normal in Despicable Me 2?",
+        "answers": [
+            "Jelly containing an antidote",
+            "A spray made of banana peel",
+            "A reversed shrink ray",
+            "A modified freeze ray"
+        ],
+        "correctAnswer": "Jelly containing an antidote",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+        ]
+    },
+    {
+        "id": "film_14706",
+        "question": "Who is Antonio, the boy Margo likes in Despicable Me 2?",
+        "answers": [
+            "Floyd’s assistant",
+            "Lucy’s brother",
+            "Eduardo’s son",
+            "Silas’s nephew"
+        ],
+        "correctAnswer": "Eduardo’s son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+        ]
+    },
+    {
+        "id": "film_14707",
+        "question": "Who voices Silas Ramsbottom, the Anti-Villain League director introduced in Despicable Me 2?",
+        "answers": [
+            "Russell Brand",
+            "Ken Jeong",
+            "Steve Coogan",
+            "Benjamin Bratt"
+        ],
+        "correctAnswer": "Steve Coogan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+        ]
+    },
+    {
+        "id": "film_14708",
+        "question": "Who voices wig-shop owner Floyd Eagle-san in Despicable Me 2?",
+        "answers": [
+            "Ken Jeong",
+            "Steve Coogan",
+            "Steve Carell",
+            "Will Arnett"
+        ],
+        "correctAnswer": "Ken Jeong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_2"
+        ]
+    },
+    {
+        "id": "film_14709",
+        "question": "Other than its song nomination, what Oscar nomination did Despicable Me 2 receive?",
+        "answers": [
+            "Animated Feature Film",
+            "Adapted Screenplay",
+            "Original Score",
+            "Sound Editing"
+        ],
+        "correctAnswer": "Animated Feature Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 2",
+            "2013",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1690953/awards/"
+        ]
+    },
+    {
+        "id": "film_14710",
+        "question": "Which Minion leads the walkout when Gru refuses to return to villainy in Despicable Me 3?",
+        "answers": [
+            "Bob",
+            "Jerry",
+            "Mel",
+            "Otto"
+        ],
+        "correctAnswer": "Mel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 3",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
+        ]
+    },
+    {
+        "id": "film_14711",
+        "question": "What valuable object do Gru and Dru try to take back from Bratt’s lair in Despicable Me 3?",
+        "answers": [
+            "A gold crown",
+            "A diamond",
+            "A stolen painting",
+            "The Zodiac Stone"
+        ],
+        "correctAnswer": "A diamond",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 3",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
+        ]
+    },
+    {
+        "id": "film_14712",
+        "question": "How does Gru best Bratt after the giant robot is brought down in Despicable Me 3?",
+        "answers": [
+            "In a dance-off",
+            "In a scooter race",
+            "In a game of tennis",
+            "In a contest to build a robot"
+        ],
+        "correctAnswer": "In a dance-off",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 3",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
+        ]
+    },
+    {
+        "id": "film_14713",
+        "question": "Who voices Bratt’s robot sidekick Clive in Despicable Me 3?",
+        "answers": [
+            "Andy Nyman",
+            "Dana Gaier",
+            "Steve Coogan",
+            "Trey Parker"
+        ],
+        "correctAnswer": "Andy Nyman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 3",
+            "2017",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3"
+        ]
+    },
+    {
+        "id": "film_14714",
+        "question": "Which song did Pharrell Williams perform for the opening of the Despicable Me 3 soundtrack album?",
+        "answers": [
+            "Happy",
+            "Freedom",
+            "Just a Cloud Away",
+            "Yellow Light"
+        ],
+        "correctAnswer": "Yellow Light",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 3",
+            "2017",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_3_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_14715",
+        "question": "What is the name of the villain school where Gru encounters Maxime at a reunion in Despicable Me 4?",
+        "answers": [
+            "Lycée Pas Bon",
+            "Collège des Méchants",
+            "École Sans Pitié",
+            "Académie du Mal"
+        ],
+        "correctAnswer": "Lycée Pas Bon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 4",
+            "2024",
+            "Storyline",
+            "Source: https://themoviespoiler.com/movies/despicable-me-4/"
+        ]
+    },
+    {
+        "id": "film_14716",
+        "question": "What is Gru’s cover occupation under his family’s relocation in Despicable Me 4?",
+        "answers": [
+            "School caretaker",
+            "Hairdresser",
+            "Tennis instructor",
+            "Solar panel salesman"
+        ],
+        "correctAnswer": "Solar panel salesman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 4",
+            "2024",
+            "Storyline",
+            "Source: https://themoviespoiler.com/movies/despicable-me-4/"
+        ]
+    },
+    {
+        "id": "film_14717",
+        "question": "Which teenager blackmails Gru into helping her steal his old school’s mascot in Despicable Me 4?",
+        "answers": [
+            "Lucy Wilde",
+            "Valentina",
+            "Patsy Prescott",
+            "Poppy Prescott"
+        ],
+        "correctAnswer": "Poppy Prescott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 4",
+            "2024",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
+        ]
+    },
+    {
+        "id": "film_14718",
+        "question": "Who voices aspiring villain Poppy Prescott in Despicable Me 4?",
+        "answers": [
+            "Sofía Vergara",
+            "Joey King",
+            "Dana Gaier",
+            "Miranda Cosgrove"
+        ],
+        "correctAnswer": "Joey King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 4",
+            "2024",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
+        ]
+    },
+    {
+        "id": "film_14719",
+        "question": "Which co-director of the original Despicable Me voices Principal Übelschlecht in Despicable Me 4?",
+        "answers": [
+            "Patrick Delage",
+            "Kyle Balda",
+            "Chris Renaud",
+            "Pierre Coffin"
+        ],
+        "correctAnswer": "Chris Renaud",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Despicable Me 4",
+            "2024",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me_4"
+        ]
+    },
+    {
+        "id": "film_14720",
+        "question": "Which criminal family gives the travelling Minions a lift to Villain-Con in Minions (2015)?",
+        "answers": [
+            "The Nelsons",
+            "The Overkills",
+            "The Perkinses",
+            "The Ramsbottoms"
+        ],
+        "correctAnswer": "The Nelsons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14721",
+        "question": "What does Scarlet Overkill instruct the Minions to steal in Minions (2015)?",
+        "answers": [
+            "The state coach",
+            "The Queen’s crown",
+            "The coronation sword",
+            "Big Ben’s bell"
+        ],
+        "correctAnswer": "The Queen’s crown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14722",
+        "question": "Who steals the crown from Scarlet and Herb as they try to escape in Minions (2015)?",
+        "answers": [
+            "A young Gru",
+            "Kevin",
+            "The Queen",
+            "Walter Nelson"
+        ],
+        "correctAnswer": "A young Gru",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14723",
+        "question": "Who voices Queen Elizabeth II in Minions (2015)?",
+        "answers": [
+            "Jennifer Saunders",
+            "Joanna Lumley",
+            "Julie Andrews",
+            "Allison Janney"
+        ],
+        "correctAnswer": "Jennifer Saunders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14724",
+        "question": "Who provides the narration in Minions (2015)?",
+        "answers": [
+            "Jon Hamm",
+            "Michael Keaton",
+            "Geoffrey Rush",
+            "Steve Coogan"
+        ],
+        "correctAnswer": "Geoffrey Rush",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14725",
+        "question": "Who co-directed Minions (2015) with Pierre Coffin?",
+        "answers": [
+            "Kyle Balda",
+            "Scott Mosier",
+            "Chris Renaud",
+            "Benjamin Renner"
+        ],
+        "correctAnswer": "Kyle Balda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions",
+            "2015",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Minions_(film)"
+        ]
+    },
+    {
+        "id": "film_14726",
+        "question": "What kind of shop is the secret entrance to the Vicious 6’s headquarters in Minions: The Rise of Gru?",
+        "answers": [
+            "A record shop",
+            "A doughnut shop",
+            "A barbershop",
+            "A flower shop"
+        ],
+        "correctAnswer": "A record shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions: The Rise of Gru",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
+        ]
+    },
+    {
+        "id": "film_14727",
+        "question": "Who voices Belle Bottom, the leader who takes over the Vicious 6, in Minions: The Rise of Gru?",
+        "answers": [
+            "Julie Andrews",
+            "Michelle Yeoh",
+            "Taraji P. Henson",
+            "Lucy Lawless"
+        ],
+        "correctAnswer": "Taraji P. Henson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions: The Rise of Gru",
+            "2022",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
+        ]
+    },
+    {
+        "id": "film_14728",
+        "question": "Which action star voices Jean Clawed in Minions: The Rise of Gru?",
+        "answers": [
+            "Sylvester Stallone",
+            "Jean-Claude Van Damme",
+            "Danny Trejo",
+            "Dolph Lundgren"
+        ],
+        "correctAnswer": "Jean-Claude Van Damme",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions: The Rise of Gru",
+            "2022",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
+        ]
+    },
+    {
+        "id": "film_14729",
+        "question": "Which singer performs ‘Turn Up the Sunshine’ with Tame Impala for Minions: The Rise of Gru?",
+        "answers": [
+            "Donna Summer",
+            "Diana Ross",
+            "Chaka Khan",
+            "Gloria Gaynor"
+        ],
+        "correctAnswer": "Diana Ross",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions: The Rise of Gru",
+            "2022",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Minions:_The_Rise_of_Gru"
+        ]
+    },
+    {
+        "id": "film_14730",
+        "question": "What kind of work do James and Henry unexpectedly find after crashing a set in Minions & Monsters (2026)?",
+        "answers": [
+            "Stunt work",
+            "Cinema projection",
+            "Orchestral accompaniment",
+            "Script editing"
+        ],
+        "correctAnswer": "Stunt work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions & Monsters",
+            "2026",
+            "Storyline",
+            "Source: https://www.illumination.com/movie/minions-monsters/"
+        ]
+    },
+    {
+        "id": "film_14731",
+        "question": "Who shares screenplay credit with Pierre Coffin on the 2026 feature Minions & Monsters?",
+        "answers": [
+            "Brian Lynch",
+            "Ken Daurio",
+            "Matthew Fogel",
+            "Cinco Paul"
+        ],
+        "correctAnswer": "Brian Lynch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions & Monsters",
+            "2026",
+            "Production",
+            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14732",
+        "question": "Who composed the original music for the 2026 feature Minions & Monsters?",
+        "answers": [
+            "Heitor Pereira",
+            "Danny Elfman",
+            "John Powell",
+            "Michael Giacchino"
+        ],
+        "correctAnswer": "John Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minions & Monsters",
+            "2026",
+            "Music",
+            "Source: https://www.rottentomatoes.com/m/minions_and_monsters/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14733",
+        "question": "Which home-video compilation of the first film’s mini-movies included Orientation Day?",
+        "answers": [
+            "Minion Mayhem",
+            "Minion Mischief",
+            "Minion Madness",
+            "Minion Mania"
+        ],
+        "correctAnswer": "Minion Madness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Orientation Day",
+            "2010",
+            "Release",
+            "Source: https://despicableme.fandom.com/wiki/Orientation_Day"
+        ]
+    },
+    {
+        "id": "film_14734",
+        "question": "What animal does the boss set off to find for lunch while the Minions babysit in Cro Minion?",
+        "answers": [
+            "A boar",
+            "A mammoth",
+            "A bull",
+            "A bear"
+        ],
+        "correctAnswer": "A bull",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Cro Minion",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14735",
+        "question": "Which of the three home-video shorts bundled with Minions (2015) features the Nelson family without the Minions?",
+        "answers": [
+            "Cro Minion",
+            "Competition",
+            "Binky Nelson Unpacified",
+            "Puppy"
+        ],
+        "correctAnswer": "Binky Nelson Unpacified",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Binky Nelson Unpacified",
+            "2015",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14736",
+        "question": "Which animated feature was Mower Minions originally shown with in cinemas?",
+        "answers": [
+            "The Grinch",
+            "Migration",
+            "Despicable Me 3",
+            "The Secret Life of Pets"
+        ],
+        "correctAnswer": "The Secret Life of Pets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Mower Minions",
+            "2016",
+            "Release",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14737",
+        "question": "Who helps two imprisoned Minions escape in Yellow Is the New Black?",
+        "answers": [
+            "A prison cook",
+            "An Anti-Villain League agent",
+            "A visiting journalist",
+            "A fellow inmate"
+        ],
+        "correctAnswer": "A fellow inmate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Yellow Is the New Black",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14738",
+        "question": "What jobs do Kevin, Stuart and Bob try to take on in Santa’s Little Helpers?",
+        "answers": [
+            "Snowplough operators",
+            "Santa’s elves",
+            "Toy-shop customers",
+            "Delivery drivers"
+        ],
+        "correctAnswer": "Santa’s elves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Santa’s Little Helpers",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14739",
+        "question": "Which film’s DVD and Blu-ray included Minion Scouts as a bonus short?",
+        "answers": [
+            "Despicable Me 4",
+            "The Secret Life of Pets 2",
+            "The Grinch",
+            "Minions: The Rise of Gru"
+        ],
+        "correctAnswer": "The Secret Life of Pets 2",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Minion Scouts",
+            "2019",
+            "Release",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14740",
+        "question": "Whose praise makes the Minion an overnight sensation in Post Modern Minion?",
+        "answers": [
+            "A film director’s",
+            "A museum security guard’s",
+            "A television chef’s",
+            "An art critic’s"
+        ],
+        "correctAnswer": "An art critic’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Post Modern Minion",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
+    },
+    {
+        "id": "film_14741",
+        "question": "Which Illumination feature was released in cinemas with the short Mooned?",
+        "answers": [
+            "Migration",
+            "Despicable Me 4",
+            "The Secret Life of Pets 2",
+            "Sing 2"
+        ],
+        "correctAnswer": "Migration",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Despicable Me / Minions",
+        "category": "Film",
+        "tags": [
+            "Despicable Me / Minions franchise",
+            "Film: Mooned",
+            "2023",
+            "Release",
+            "Source: https://en.wikipedia.org/wiki/Despicable_Me#Short_films"
+        ]
     }
 ];
