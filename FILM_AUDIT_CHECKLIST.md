@@ -471,6 +471,8 @@ Expansion added 13 questions, IDs `film_15960`–`film_15972`, for 38 total. Add
 
 27 new questions, IDs `film_15878`–`film_15904`. Covers the two television pilots, three reunion films, both live-action solo features, the two Hulk Vs stories and three other Hulk-led animated films. Avengers and other ensemble appearances retain their existing coverage. Samuel Sterns’s returning actor is already tested in Captain America.
 
+Expansion added 14 questions, IDs `film_15987`–`film_16000`, for 41 total. Added more pilot and reunion casting, both solo features’ supporting cast and filming, and characters from the animated films. The second pilot’s full supporting cast, alternate edits and further award verification remain open.
+
 ### Pack 971 — Ice Age
 
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.

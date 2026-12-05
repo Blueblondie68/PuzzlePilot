@@ -595,5 +595,313 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
         ]
+    },
+    {
+        "id": "film_15987",
+        "question": "Who plays Dr Elaina Marks, David Banner’s colleague, in the 1977 television film The Incredible Hulk?",
+        "answers": [
+            "Susan Sullivan",
+            "Elizabeth Gracen",
+            "Mariette Hartley",
+            "Michele Lee"
+        ],
+        "correctAnswer": "Susan Sullivan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk",
+            "1977",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
+        ]
+    },
+    {
+        "id": "film_15988",
+        "question": "Who plays the reporter Jack McGee in the 1977 television film The Incredible Hulk?",
+        "answers": [
+            "Jack Colvin",
+            "Philip Sterling",
+            "Ted Cassidy",
+            "Bill Bixby"
+        ],
+        "correctAnswer": "Jack Colvin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk",
+            "1977",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1977_film)"
+        ]
+    },
+    {
+        "id": "film_15989",
+        "question": "Who plays Donald Blake in The Incredible Hulk Returns (1988)?",
+        "answers": [
+            "Rex Smith",
+            "Jack Colvin",
+            "Eric Allan Kramer",
+            "Steve Levitt"
+        ],
+        "correctAnswer": "Steve Levitt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk Returns",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk Returns",
+            "1988",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns"
+        ]
+    },
+    {
+        "id": "film_15990",
+        "question": "Which Marvel creator appears in the jury box in The Trial of the Incredible Hulk?",
+        "answers": [
+            "Jack Kirby",
+            "Stan Lee",
+            "Steve Ditko",
+            "Roy Thomas"
+        ],
+        "correctAnswer": "Stan Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Trial of the Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Trial of the Incredible Hulk",
+            "1989",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk"
+        ]
+    },
+    {
+        "id": "film_15991",
+        "question": "Who plays the spy Jasmin in The Death of the Incredible Hulk?",
+        "answers": [
+            "Nancy Everhard",
+            "Mariette Hartley",
+            "Elizabeth Gracen",
+            "Susan Sullivan"
+        ],
+        "correctAnswer": "Elizabeth Gracen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Death of the Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Death of the Incredible Hulk",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk"
+        ]
+    },
+    {
+        "id": "film_15992",
+        "question": "Who plays General Ross in Hulk (2003)?",
+        "answers": [
+            "Harrison Ford",
+            "Nick Nolte",
+            "Sam Elliott",
+            "William Hurt"
+        ],
+        "correctAnswer": "Sam Elliott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_15993",
+        "question": "Who plays the ambitious scientist Glenn Talbot in Hulk (2003)?",
+        "answers": [
+            "Eric Bana",
+            "Tim Roth",
+            "Nick Nolte",
+            "Josh Lucas"
+        ],
+        "correctAnswer": "Josh Lucas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_15994",
+        "question": "Which California city provided the North Beach street locations used in Hulk (2003)?",
+        "answers": [
+            "Los Angeles",
+            "Sacramento",
+            "San Francisco",
+            "San Diego"
+        ],
+        "correctAnswer": "San Francisco",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk",
+            "2003",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0286716/locations/"
+        ]
+    },
+    {
+        "id": "film_15995",
+        "question": "Who plays Emil Blonsky in The Incredible Hulk (2008)?",
+        "answers": [
+            "Tim Blake Nelson",
+            "Tim Roth",
+            "William Hurt",
+            "Ty Burrell"
+        ],
+        "correctAnswer": "Tim Roth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_15996",
+        "question": "Who plays Betty’s boyfriend Leonard Samson in The Incredible Hulk (2008)?",
+        "answers": [
+            "Tim Blake Nelson",
+            "Ty Burrell",
+            "Tim Roth",
+            "Edward Norton"
+        ],
+        "correctAnswer": "Ty Burrell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_15997",
+        "question": "Which Canadian city doubled for Harlem in the climactic scenes of The Incredible Hulk (2008)?",
+        "answers": [
+            "Montréal",
+            "Toronto",
+            "Calgary",
+            "Vancouver"
+        ],
+        "correctAnswer": "Toronto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: The Incredible Hulk",
+            "2008",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_15998",
+        "question": "Who voices Deadpool in Hulk vs. Wolverine?",
+        "answers": [
+            "Steve Blum",
+            "Fred Tatasciore",
+            "Nolan North",
+            "Michael Dobson"
+        ],
+        "correctAnswer": "Nolan North",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hulk vs. Wolverine",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk vs. Wolverine",
+            "2009",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hulk_Versus"
+        ]
+    },
+    {
+        "id": "film_15999",
+        "question": "Which hammer-wielding alien faces Hulk in the animated Planet Hulk instead of the Silver Surfer from the comics?",
+        "answers": [
+            "Thor",
+            "Ronan",
+            "Beta Ray Bill",
+            "Korg"
+        ],
+        "correctAnswer": "Beta Ray Bill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Planet Hulk",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Planet Hulk",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Planet_Hulk_(film)"
+        ]
+    },
+    {
+        "id": "film_16000",
+        "question": "Who voices Doctor Strange in Hulk: Where Monsters Dwell?",
+        "answers": [
+            "Fred Tatasciore",
+            "Liam O’Brien",
+            "Benedict Cumberbatch",
+            "Matthew Mercer"
+        ],
+        "correctAnswer": "Liam O’Brien",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hulk: Where Monsters Dwell",
+        "category": "Film",
+        "tags": [
+            "Hulk franchise",
+            "Film: Hulk: Where Monsters Dwell",
+            "2016",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
+        ]
     }
 ];
