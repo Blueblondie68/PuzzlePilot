@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1995 including To Be Continued, The One, Duets, Made in England, selected film, awards and charity history. New facts source-checked against official archive; staging-local checks passed. Full bank validation and final factual audit outstanding; not connected.",
+  "status": "Research draft expanded through 2000: studio and live releases, Aida, film soundtracks, selected honours. Staging-local ID, normalised wording and answer-format checks passed; cross-bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21925",
+    "last": "music_21968",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -7719,9 +7719,998 @@
         "Source: https://www.eltonjohn.com/timelines/1990s"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21926",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "To which late fashion designer did Elton John dedicate The Big Picture?",
+      "answers": [
+        "Gianni Versace",
+        "Alexander McQueen",
+        "Gianfranco Ferré",
+        "Christian Dior"
+      ],
+      "correctAnswer": "Gianni Versace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21927",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's 1997 album The Big Picture?",
+      "answers": [
+        "Greg Penny",
+        "Chris Thomas",
+        "Gus Dudgeon",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "Chris Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21928",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of The Big Picture?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21929",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard 200 peak of The Big Picture?",
+      "answers": [
+        "2",
+        "5",
+        "18",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21930",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1997 recording by Elton John topped the Billboard Adult Contemporary chart?",
+      "answers": [
+        "Something About the Way You Look Tonight",
+        "Recover Your Soul",
+        "If the River Can Bend",
+        "Live Like Horses"
+      ],
+      "correctAnswer": "Something About the Way You Look Tonight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21931",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which former member of Art of Noise contributed orchestral arrangements to The Big Picture?",
+      "answers": [
+        "Trevor Horn",
+        "Anne Dudley",
+        "J. J. Jeczalik",
+        "Paul Morley"
+      ],
+      "correctAnswer": "Anne Dudley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21932",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original eleven-track edition of The Big Picture?",
+      "answers": [
+        "Live Like Horses",
+        "January",
+        "Long Way from Happiness",
+        "Wicked Dreams"
+      ],
+      "correctAnswer": "Long Way from Happiness",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21933",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Wicked ___.",
+      "answers": [
+        "Ways",
+        "Games",
+        "World",
+        "Dreams"
+      ],
+      "correctAnswer": "Dreams",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21934",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which memorial fund benefited from Elton John's 1997 version of Candle in the Wind?",
+      "answers": [
+        "Diana, Princess of Wales Memorial Fund",
+        "Prince's Trust",
+        "Terrence Higgins Trust",
+        "Royal British Legion"
+      ],
+      "correctAnswer": "Diana, Princess of Wales Memorial Fund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours and charity",
+        "Source: https://www.eltonjohn.com/timelines/1990s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21935",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which royal residence was Elton John knighted in February 1998?",
+      "answers": [
+        "Windsor Castle",
+        "Buckingham Palace",
+        "St James's Palace",
+        "Kensington Palace"
+      ],
+      "correctAnswer": "Buckingham Palace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours and charity",
+        "Source: https://www.eltonjohn.com/timelines/1990s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21936",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London venue hosted Elton John's elaborate fiftieth birthday party in April 1997?",
+      "answers": [
+        "Royal Albert Hall",
+        "Alexandra Palace",
+        "Hammersmith Palais",
+        "The Savoy"
+      ],
+      "correctAnswer": "Hammersmith Palais",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/eltons-birthday-celebrations-through-the-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21937",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer performed Another Pyramid on Elton John and Tim Rice's 1999 Aida concept album?",
+      "answers": [
+        "Phil Collins",
+        "Bryan Adams",
+        "Peter Gabriel",
+        "Sting"
+      ],
+      "correctAnswer": "Sting",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21938",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two singers performed Easy as Life on the 1999 Aida concept album?",
+      "answers": [
+        "Tina Turner and Angélique Kidjo",
+        "Diana Ross and Gladys Knight",
+        "Cher and Celine Dion",
+        "Kiki Dee and Bonnie Raitt"
+      ],
+      "correctAnswer": "Tina Turner and Angélique Kidjo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21939",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which girl group recorded My Strongest Suit for Elton John and Tim Rice's Aida concept album?",
+      "answers": [
+        "All Saints",
+        "Spice Girls",
+        "B*Witched",
+        "Eternal"
+      ],
+      "correctAnswer": "Spice Girls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21940",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who duetted with Elton John on I Know the Truth for the 1999 Aida concept album?",
+      "answers": [
+        "Whitney Houston",
+        "Mariah Carey",
+        "Janet Jackson",
+        "Toni Braxton"
+      ],
+      "correctAnswer": "Janet Jackson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21941",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American vocal group recorded Not Me for the 1999 Aida concept album?",
+      "answers": [
+        "Backstreet Boys",
+        "98 Degrees",
+        "All-4-One",
+        "Boyz II Men"
+      ],
+      "correctAnswer": "Boyz II Men",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21942",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer recorded Amneris' Letter for the 1999 Aida concept album?",
+      "answers": [
+        "Shania Twain",
+        "Faith Hill",
+        "Dolly Parton",
+        "Trisha Yearwood"
+      ],
+      "correctAnswer": "Shania Twain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21943",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer performed Like Father, Like Son on the 1999 Aida concept album?",
+      "answers": [
+        "Seal",
+        "Lenny Kravitz",
+        "Michael Bolton",
+        "Robbie Williams"
+      ],
+      "correctAnswer": "Lenny Kravitz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21944",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the Billboard Adult Contemporary chart peak of Written in the Stars by Elton John and LeAnn Rimes?",
+      "answers": [
+        "1",
+        "5",
+        "2",
+        "15"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21945",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did A Step Too Far reach on the Billboard Adult Contemporary chart in July 1999?",
+      "answers": [
+        "2",
+        "7",
+        "25",
+        "15"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre and collaborations",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21946",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which composer's opera provided the basis for Elton John and Tim Rice's musical Aida?",
+      "answers": [
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Gioachino Rossini",
+        "Richard Wagner"
+      ],
+      "correctAnswer": "Giuseppe Verdi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21947",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Grammy category did the original Broadway cast recording of Aida win in 2001?",
+      "answers": [
+        "Best Pop Vocal Album",
+        "Best Musical Show Album",
+        "Best Compilation Soundtrack Album",
+        "Best Contemporary Folk Album"
+      ],
+      "correctAnswer": "Best Musical Show Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21948",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original Broadway cast recording of Elton John and Tim Rice's Aida?",
+      "answers": [
+        "Another Pyramid",
+        "My Strongest Suit",
+        "Every Story Is a Love Story",
+        "Elaborate Lives"
+      ],
+      "correctAnswer": "Every Story Is a Love Story",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21949",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John and Tim Rice musical won the 2000 Tony Award for Original Musical Score?",
+      "answers": [
+        "The Lion King",
+        "Billy Elliot",
+        "Lestat",
+        "Aida"
+      ],
+      "correctAnswer": "Aida",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.tonyawards.com/winners/year/2000/category/any/show/any/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21950",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which performer won the 2000 Tony Award for leading actress in a musical for Aida?",
+      "answers": [
+        "Heather Headley",
+        "Sherie Rene Scott",
+        "Audra McDonald",
+        "Idina Menzel"
+      ],
+      "correctAnswer": "Heather Headley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.tonyawards.com/winners/year/2000/category/any/show/any/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21951",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed the 1999 film The Muse, for which Elton John composed the soundtrack?",
+      "answers": [
+        "Rob Reiner",
+        "Albert Brooks",
+        "Barry Levinson",
+        "James L. Brooks"
+      ],
+      "correctAnswer": "Albert Brooks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-muse"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21952",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of Elton John's longtime keyboard players arranged the orchestral music for The Muse soundtrack?",
+      "answers": [
+        "James Newton Howard",
+        "Fred Mandel",
+        "Guy Babylon",
+        "Kim Bullard"
+      ],
+      "correctAnswer": "Guy Babylon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-muse"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21953",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which producer remixed the title song on Elton John's soundtrack album The Muse?",
+      "answers": [
+        "Timbaland",
+        "Dr. Dre",
+        "Rodney Jerkins",
+        "Jermaine Dupri"
+      ],
+      "correctAnswer": "Jermaine Dupri",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-muse"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21954",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John soundtrack consists mainly of instrumental cues and includes Driving to Universal and The Cookie Factory?",
+      "answers": [
+        "The Muse",
+        "Friends",
+        "The Road to El Dorado",
+        "The Lion King"
+      ],
+      "correctAnswer": "The Muse",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-muse"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21955",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's soundtrack album The Road to El Dorado?",
+      "answers": [
+        "Chris Thomas",
+        "Patrick Leonard",
+        "Greg Penny",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21956",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who sang with Elton John on It's Tough to Be a God on The Road to El Dorado soundtrack album?",
+      "answers": [
+        "Phil Collins",
+        "Tim Rice",
+        "Randy Newman",
+        "Hans Zimmer"
+      ],
+      "correctAnswer": "Randy Newman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21957",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who arranged the orchestral music on Elton John's The Road to El Dorado soundtrack album?",
+      "answers": [
+        "Guy Babylon",
+        "Del Newman",
+        "Paul Buckmaster",
+        "Jeremy Lubbock"
+      ],
+      "correctAnswer": "Jeremy Lubbock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21958",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song on The Road to El Dorado soundtrack album is subtitled Theme from El Dorado?",
+      "answers": [
+        "Someday Out of the Blue",
+        "The Trail We Blaze",
+        "Friends Never Say Goodbye",
+        "Without Question"
+      ],
+      "correctAnswer": "Someday Out of the Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21959",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title from The Road to El Dorado: The Trail We ___.",
+      "answers": [
+        "Follow",
+        "Blaze",
+        "Leave",
+        "Find"
+      ],
+      "correctAnswer": "Blaze",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21960",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who photographed the covers of Elton John's One Night Only live album?",
+      "answers": [
+        "David Bailey",
+        "Herb Ritts",
+        "David LaChapelle",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "David LaChapelle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21961",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's 2000 live album One Night Only?",
+      "answers": [
+        "Patrick Leonard",
+        "Chris Thomas",
+        "Don Was",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Phil Ramone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21962",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which drummer returned to record with Elton John on the One Night Only live album in 2000?",
+      "answers": [
+        "Nigel Olsson",
+        "Roger Pope",
+        "Charlie Morgan",
+        "Steve Ferrone"
+      ],
+      "correctAnswer": "Nigel Olsson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21963",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who sang Your Song with Elton John on his 2000 One Night Only live album?",
+      "answers": [
+        "Bryan Adams",
+        "Ronan Keating",
+        "George Michael",
+        "Robbie Williams"
+      ],
+      "correctAnswer": "Ronan Keating",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21964",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer joined Elton John for Saturday Night's Alright (For Fighting) on One Night Only?",
+      "answers": [
+        "Pink",
+        "Tina Turner",
+        "Anastacia",
+        "Cher"
+      ],
+      "correctAnswer": "Anastacia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21965",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer joined Elton John for I Guess That's Why They Call It the Blues on One Night Only?",
+      "answers": [
+        "Janet Jackson",
+        "Alicia Keys",
+        "Dionne Warwick",
+        "Mary J. Blige"
+      ],
+      "correctAnswer": "Mary J. Blige",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21966",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Canadian singer joined Elton John for Sad Songs (Say So Much) on One Night Only?",
+      "answers": [
+        "Bryan Adams",
+        "Neil Young",
+        "Michael Bublé",
+        "Corey Hart"
+      ],
+      "correctAnswer": "Bryan Adams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21967",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of One Night Only: The Greatest Hits?",
+      "answers": [
+        "1",
+        "7",
+        "3",
+        "15"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21968",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was Elton John honoured as MusiCares Person of the Year?",
+      "answers": [
+        "1995",
+        "2005",
+        "2000",
+        "2010"
+      ],
+      "correctAnswer": "2000",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–1995 tracks, B-sides, charts, concerts, awards and collaborations; more Lion King soundtrack and credits after film-bank comparison; chronological 1996 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation including collaborators and film packs."
+    "Early singles and pre-fame recordings; detailed 1970–2000 tracks, B-sides, chart history, concerts, awards and collaborations; remaining 1997 tribute single and theatre/film details; chronological 2001 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
   ]
 }
