@@ -11927,7 +11927,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Rarities",
-        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
       ],
       "dailyEligible": true
     },
@@ -12456,7 +12457,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.abc.net.au/news/2023-06-26/glastonbury-2023-elton-john-special-guests-cate-blanchett/102522698"
+        "Source: https://www.abc.net.au/news/2023-06-26/glastonbury-2023-elton-john-special-guests-cate-blanchett/102522698",
+        "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
       ],
       "dailyEligible": true
     },
@@ -14369,7 +14371,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charts",
-        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/"
+        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
+        "Source: https://www.officialcharts.com/songs/elton-john-britney-spears-hold-me-closer/"
       ],
       "dailyEligible": true
     },
@@ -14760,7 +14763,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/21478/elton-john/"
+        "Source: https://www.officialcharts.com/artist/21478/elton-john/",
+        "Source: https://www.eltonjohn.com/stories/10-things-about-diamonds"
       ],
       "dailyEligible": true
     },
@@ -15407,7 +15411,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations",
-        "Source: https://thelockdownsessions.eltonjohn.com/"
+        "Source: https://thelockdownsessions.eltonjohn.com/",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
       ],
       "dailyEligible": true
     },
@@ -15430,7 +15435,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations",
-        "Source: https://thelockdownsessions.eltonjohn.com/"
+        "Source: https://thelockdownsessions.eltonjohn.com/",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
       ],
       "dailyEligible": true
     },
@@ -15453,7 +15459,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations",
-        "Source: https://thelockdownsessions.eltonjohn.com/"
+        "Source: https://thelockdownsessions.eltonjohn.com/",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
       ],
       "dailyEligible": true
     },
@@ -15476,7 +15483,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations",
-        "Source: https://thelockdownsessions.eltonjohn.com/"
+        "Source: https://thelockdownsessions.eltonjohn.com/",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
       ],
       "dailyEligible": true
     }
@@ -16603,6 +16611,99 @@
         "https://www.eltonjohn.com/stories/diamonds-out-now"
       ],
       "notes": "Opened official artist discography, retrospectives and store track listings; cross-checked Official Charts for Pnau and Gary Barlow. Face to Face appeared on a 2013 album before its January 2014 single release; revised wording distinguishes recording and release date. Both tribute track lists independently confirm Mona Lisas and Mad Hatters as their sole shared composition. No answers or IDs changed. Revised wording and broader cross-bank checks remain outstanding."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source factual review of Diamonds reissues, farewell tour, Rocketman, 2020 Oscars, Jewel Box, The Lockdown Sessions, Regimental Sgt. Zippo, Glastonbury, 2023 collaborations and 2024 EGOT/tour memoir; IDs 22083–22136, 22211, 22228 and 22256–22259",
+      "reviewedQuestionIds": [
+        "music_22083",
+        "music_22084",
+        "music_22085",
+        "music_22086",
+        "music_22087",
+        "music_22088",
+        "music_22089",
+        "music_22090",
+        "music_22091",
+        "music_22092",
+        "music_22093",
+        "music_22094",
+        "music_22095",
+        "music_22096",
+        "music_22097",
+        "music_22098",
+        "music_22099",
+        "music_22100",
+        "music_22101",
+        "music_22102",
+        "music_22103",
+        "music_22104",
+        "music_22105",
+        "music_22106",
+        "music_22107",
+        "music_22108",
+        "music_22109",
+        "music_22110",
+        "music_22111",
+        "music_22112",
+        "music_22113",
+        "music_22114",
+        "music_22115",
+        "music_22116",
+        "music_22117",
+        "music_22118",
+        "music_22119",
+        "music_22120",
+        "music_22121",
+        "music_22122",
+        "music_22123",
+        "music_22124",
+        "music_22125",
+        "music_22126",
+        "music_22127",
+        "music_22128",
+        "music_22129",
+        "music_22130",
+        "music_22131",
+        "music_22132",
+        "music_22133",
+        "music_22134",
+        "music_22135",
+        "music_22136",
+        "music_22256",
+        "music_22257",
+        "music_22258",
+        "music_22259",
+        "music_22211",
+        "music_22228"
+      ],
+      "changes": [],
+      "sourceTagsAdded": 8,
+      "sources": [
+        "https://www.eltonjohn.com/stories/10-things-about-diamonds",
+        "https://www.eltonjohn.com/stories/2018-in-review",
+        "https://www.eltonjohn.com/stories/rocketman-soundtrack",
+        "https://www.eltonjohn.com/stories/your-song-hove",
+        "https://www.eltonjohn.com/stories/oscars-2020",
+        "https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review",
+        "https://www.eltonjohn.com/stories/me-out-now",
+        "https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset",
+        "https://www.eltonjohn.com/stories/jewel-box-rarities",
+        "https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail",
+        "https://store.eltonjohn.com/products/the-lockdown-sessions-cd",
+        "https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song",
+        "https://www.eltonjohn.com/stories/rsd-regimental-sgt-zippo",
+        "https://www.officialcharts.com/songs/elton-john-britney-spears-hold-me-closer/",
+        "https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage",
+        "https://www.abc.net.au/news/2023-06-26/glastonbury-2023-elton-john-special-guests-cate-blanchett/102522698",
+        "https://www.eltonjohn.com/stories/2023the-year-in-review",
+        "https://www.eltonjohn.com/stories/elton-reaches-milestone-egot-status-after-monumental-win-at-the-2024-emmy-awards",
+        "https://www.eltonjohn.com/stories/farewell-yellow-brick-road-memories-of-my-life-on-tour-set-for-release",
+        "https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
+        "https://www.officialcharts.com/artist/21478/elton-john/",
+        "https://thelockdownsessions.eltonjohn.com/"
+      ],
+      "notes": "Opened official artist retrospectives, Jewel Box and Lockdown Sessions retailer track listings, Official Charts Hold Me Closer chart run, ITV and ABC Glastonbury reports. Official Jewel Box article spells arranger Zach Laurence while Regimental Sgt. Zippo article uses Zack Laurence; retain existing spelling from the specific Jewel Box source. Additional later IDs checked against the same track lists and chart sources. All answers and wording retained. No claim of verification of 2025–2026 items in this batch."
     }
   ]
 }
