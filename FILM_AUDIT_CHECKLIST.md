@@ -222,3 +222,7 @@ Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003),
 ### Pack 885 — Clash of the Titans
 
 Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), Wrath of the Titans (2012). 41 questions, IDs `film_13817`–`film_13857`. Covers the original, remake and released sequel. Includes the differences between both Perseus origin stories, Calibos and the Kraken, the theatrical ending of the remake, the Tartarus rescue and Kronos, casts, the original’s stop-motion work and the three scores. Franchise title and character checks found no same-fact candidates.
+
+### Pack 887 — Cloudy with a Chance of Meatballs
+
+Cloudy with a Chance of Meatballs (2009), Cloudy with a Chance of Meatballs 2 (2013), Super Manny (2013), Earl Scouts (2013), Steve’s First Bath (2014), Attack of the 50-Foot Gummi Bear (2014). 31 questions, IDs `film_13858`–`film_13888`. Covers both features and all four separately titled mini-movies. Includes Flint’s inventions, Swallow Falls and the food storm, Chester V’s scheme, foodimal ecology, supporting voices, production, music and the first feature’s Golden Globe nomination. The television prequel series remains separate. Franchise title and character review found no matching facts.
