@@ -393,6 +393,8 @@ Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Add
 
 24 new questions, IDs `film_15404`–`film_15427`. Both released theatrical films, including the sequel’s animated framing sequences. The episodic animated prequels, advertisements, unofficial fan films and unreleased sequel are outside this pack.
 
+Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Added the original film’s backlot location, additional Kingston Falls and Clamp Centre characters, second-film music and plot details. Outstanding research includes the home-video variants and secondary craft nominations.
+
 ### Pack 941 — Grown Ups
 
 17 new questions, IDs `film_15428`–`film_15444`. Both released features, including the school-team reunion, the move back home, the family subplots, supporting cast, Massachusetts filming and the scores.

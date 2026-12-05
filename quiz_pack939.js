@@ -529,5 +529,225 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
         ]
+    },
+    {
+        "id": "film_15699",
+        "question": "What must a mogwai never be fed after in Gremlins?",
+        "answers": [
+            "Midnight",
+            "Sunset",
+            "Noon",
+            "Sunrise"
+        ],
+        "correctAnswer": "Midnight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15700",
+        "question": "Where does Kate say her father became trapped while trying to surprise the family at Christmas in Gremlins?",
+        "answers": [
+            "In a garden shed",
+            "In a frozen pond",
+            "In the cellar",
+            "In the chimney"
+        ],
+        "correctAnswer": "In the chimney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15701",
+        "question": "Who plays Billy’s inventor father Randall in Gremlins?",
+        "answers": [
+            "Keye Luke",
+            "Hoyt Axton",
+            "Dick Miller",
+            "Judge Reinhold"
+        ],
+        "correctAnswer": "Hoyt Axton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15702",
+        "question": "Who plays Mrs Deagle in Gremlins?",
+        "answers": [
+            "Frances Lee McCain",
+            "Belinda Balaski",
+            "Polly Holliday",
+            "Phoebe Cates"
+        ],
+        "correctAnswer": "Polly Holliday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15703",
+        "question": "Which studio’s Hollywood backlot supplied the main town square in Gremlins?",
+        "answers": [
+            "Universal Studios",
+            "Paramount Studios",
+            "20th Century Fox Studios",
+            "Warner Bros. Studios"
+        ],
+        "correctAnswer": "Universal Studios",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Filming locations",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15704",
+        "question": "Which action hero inspires Gizmo to fight back in Gremlins 2: The New Batch?",
+        "answers": [
+            "Rocky Balboa",
+            "Indiana Jones",
+            "Rambo",
+            "John McClane"
+        ],
+        "correctAnswer": "Rambo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15705",
+        "question": "Who plays Billy’s supervisor Marla Bloodstone in Gremlins 2: The New Batch?",
+        "answers": [
+            "Phoebe Cates",
+            "Haviland Morris",
+            "Jackie Joseph",
+            "Julia Sweeney"
+        ],
+        "correctAnswer": "Haviland Morris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15706",
+        "question": "Who plays security chief Forster in Gremlins 2: The New Batch?",
+        "answers": [
+            "Robert Prosky",
+            "John Glover",
+            "Christopher Lee",
+            "Robert Picardo"
+        ],
+        "correctAnswer": "Robert Picardo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15707",
+        "question": "Who plays Grandpa Fred in Gremlins 2: The New Batch?",
+        "answers": [
+            "Robert Prosky",
+            "John Glover",
+            "Dick Miller",
+            "Robert Picardo"
+        ],
+        "correctAnswer": "Robert Prosky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15708",
+        "question": "Who returned to compose the score for Gremlins 2: The New Batch?",
+        "answers": [
+            "John Williams",
+            "Danny Elfman",
+            "Alan Silvestri",
+            "Jerry Goldsmith"
+        ],
+        "correctAnswer": "Jerry Goldsmith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
     }
 ];
