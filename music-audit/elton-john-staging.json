@@ -5378,7 +5378,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+        "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts",
+        "Source: https://www.officialcharts.com/songs/elton-john-who-wears-these-shoes/"
       ],
       "dailyEligible": true
     },
@@ -5447,7 +5448,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire",
+        "Source: https://www.eltonjohn.com/discography/blue-moves",
+        "Source: https://sessiondays.com/2022/06/24/1976-elton-john-blue-moves/"
       ],
       "dailyEligible": true
     },
@@ -5470,7 +5473,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire",
+        "Source: https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016"
       ],
       "dailyEligible": true
     },
@@ -5585,7 +5589,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire",
+        "Source: https://www.albumlinernotes.com/EJ_BT_Interview_1990.html"
       ],
       "dailyEligible": true
     },
@@ -5746,7 +5751,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations",
-        "Source: https://www.universalmusic.it/popular-music/album/leather-jackets_36124150794/"
+        "Source: https://www.universalmusic.it/popular-music/album/leather-jackets_36124150794/",
+        "Source: https://www.allmusic.com/album/leather-jackets-mw0000194370"
       ],
       "dailyEligible": true
     },
@@ -5884,7 +5890,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back",
+        "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
       ],
       "dailyEligible": true
     },
@@ -5976,7 +5983,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "History",
-        "Source: https://www.upi.com/Archives/1988/09/06/Rock-star-Elton-John-cleaning-up-his-cluttered-house/3767589521600/"
+        "Source: https://www.upi.com/Archives/1988/09/06/Rock-star-Elton-John-cleaning-up-his-cluttered-house/3767589521600/",
+        "Source: https://www.christies.com/en/lot/lot-4348093",
+        "Source: https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1788-story.html"
       ],
       "dailyEligible": true
     },
@@ -6252,7 +6261,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact",
+        "Source: https://www.eltonjohn.com/timelines/1980s"
       ],
       "dailyEligible": true
     },
@@ -6421,7 +6431,7 @@
       "id": "music_21868",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which song did Elton John perform with George Michael at Live Aid in 1985?",
+      "question": "Which song did George Michael sing during Elton John's Live Aid set in 1985, with Elton accompanying him?",
       "answers": [
         "Rocket Man",
         "Nikita",
@@ -6436,7 +6446,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/"
+        "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/",
+        "Source: https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments%3A-dont-let-the-sun-go-down-on-me"
       ],
       "dailyEligible": true
     },
@@ -16139,6 +16151,96 @@
         "https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
       ],
       "notes": "Super Bear is in Berre-les-Alpes near Nice, not within the city. The Wembley recording was made at the Empire Pool (Wembley Arena), not Wembley Stadium. Official The Fox page erroneously mentions Legal Boys in its introduction; the Jump Up! track listing and Qobuz track credits confirm the correct album and Tim Rice credit. Revised prompts need cross-bank recheck. No questions removed."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source review of remaining Breaking Hearts items, Ice on Fire, Leather Jackets, Reg Strikes Back, Sleeping with the Past, Live Aid, Tour de Force and To Be Continued opening track, IDs 21822–21870",
+      "reviewedQuestionIds": [
+        "music_21822",
+        "music_21823",
+        "music_21824",
+        "music_21825",
+        "music_21826",
+        "music_21827",
+        "music_21828",
+        "music_21829",
+        "music_21830",
+        "music_21831",
+        "music_21832",
+        "music_21833",
+        "music_21834",
+        "music_21835",
+        "music_21836",
+        "music_21837",
+        "music_21838",
+        "music_21839",
+        "music_21840",
+        "music_21841",
+        "music_21842",
+        "music_21843",
+        "music_21844",
+        "music_21845",
+        "music_21846",
+        "music_21847",
+        "music_21848",
+        "music_21849",
+        "music_21850",
+        "music_21851",
+        "music_21852",
+        "music_21853",
+        "music_21854",
+        "music_21855",
+        "music_21856",
+        "music_21857",
+        "music_21858",
+        "music_21859",
+        "music_21860",
+        "music_21861",
+        "music_21862",
+        "music_21863",
+        "music_21864",
+        "music_21865",
+        "music_21866",
+        "music_21867",
+        "music_21868",
+        "music_21869",
+        "music_21870"
+      ],
+      "changes": [
+        {
+          "id": "music_21868",
+          "before": "Which song did Elton John perform with George Michael at Live Aid in 1985?",
+          "after": "Which song did George Michael sing during Elton John's Live Aid set in 1985, with Elton accompanying him?",
+          "answer": "Don't Let the Sun Go Down on Me"
+        }
+      ],
+      "sourceTagsAdded": 12,
+      "sources": [
+        "https://www.eltonjohn.com/stories/breaking-down-breaking-hearts",
+        "https://www.officialcharts.com/songs/elton-john-who-wears-these-shoes/",
+        "https://www.eltonjohn.com/discography/breaking-hearts",
+        "https://www.eltonjohn.com/discography/ice-on-fire",
+        "https://www.eltonjohn.com/discography/blue-moves",
+        "https://sessiondays.com/2022/06/24/1976-elton-john-blue-moves/",
+        "https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016",
+        "https://www.albumlinernotes.com/EJ_BT_Interview_1990.html",
+        "https://www.eltonjohn.com/discography/leather-jackets",
+        "https://www.universalmusic.it/popular-music/album/leather-jackets_36124150794/",
+        "https://www.allmusic.com/album/leather-jackets-mw0000194370",
+        "https://www.allmusic.com/album/leather-jackets-mw0000194370/credits",
+        "https://www.eltonjohn.com/discography/reg-strikes-back",
+        "https://www.eltonjohn.com/discography/honky-chateau-2",
+        "https://www.upi.com/Archives/1988/09/06/Rock-star-Elton-John-cleaning-up-his-cluttered-house/3767589521600/",
+        "https://www.christies.com/en/lot/lot-4348093",
+        "https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1788-story.html",
+        "https://www.eltonjohn.com/stories/sleeping-with-the-past-30",
+        "https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact",
+        "https://www.eltonjohn.com/timelines/1980s",
+        "https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/",
+        "https://www.eltonjohn.com/stories/diamond-moments%3A-dont-let-the-sun-go-down-on-me",
+        "https://www.eltonjohn.com/discography/to-be-continued"
+      ],
+      "notes": "Official discography, track credits, Official Charts, archival reporting and artist retrospectives support the reviewed answers. AllMusic search excerpt confirms Lady Choc Ice and UPI indexed archive excerpt confirms auction; direct opens were unavailable, so the Sotheby's auction was independently corroborated by Christie's and the Los Angeles Times. George Michael sang lead at Live Aid without Elton joining the vocals, clarified to distinguish the 1985 performance from the 1991 duet. Revised wording still requires cross-bank comparison. Earlier unreviewed IDs remain outstanding. No changes to answers or IDs."
     }
   ]
 }
