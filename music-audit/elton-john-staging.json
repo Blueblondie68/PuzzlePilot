@@ -1829,7 +1829,7 @@
       "id": "music_21669",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which track on Goodbye Yellow Brick Road includes simulated concert crowd noise added during mixing?",
+      "question": "Which track on Goodbye Yellow Brick Road was made to sound like a live performance by adding applause and whistles during mixing?",
       "answers": [
         "Grey Seal",
         "Bennie and the Jets",
@@ -15913,6 +15913,73 @@
         "music_21632"
       ],
       "notes": "Empty Sky anniversary confirms harpsichord plus overdubbed organ on Skyline Pigeon; question now specifies plucked strings. Tumbleweed anniversary explains Amoreena naming arrangement and goddaughter connection. Madman anniversary dates the title track Aug 14, 1971 but lists other Johnstone tracks Aug 9; revised wording relies on the documented guitar introduction rather than the inconsistent first-session chronology. Three revised prompts need cross-bank recheck."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Targeted 1973–1975 recording histories and track listings",
+      "reviewedQuestionIds": [
+        "music_21653",
+        "music_21654",
+        "music_21655",
+        "music_21656",
+        "music_21657",
+        "music_21658",
+        "music_21659",
+        "music_21660",
+        "music_21661",
+        "music_21662",
+        "music_21663",
+        "music_21664",
+        "music_21665",
+        "music_21666",
+        "music_21667",
+        "music_21668",
+        "music_21669",
+        "music_21670",
+        "music_21671",
+        "music_21672",
+        "music_21673",
+        "music_21674",
+        "music_21675",
+        "music_21676",
+        "music_21677",
+        "music_21678",
+        "music_21679",
+        "music_21680",
+        "music_21681",
+        "music_21682",
+        "music_21683",
+        "music_21684",
+        "music_21685",
+        "music_21687",
+        "music_21691",
+        "music_21692",
+        "music_21693",
+        "music_21694",
+        "music_21695",
+        "music_21696",
+        "music_21697",
+        "music_21698",
+        "music_21699",
+        "music_21700"
+      ],
+      "changes": [
+        {
+          "id": "music_21669",
+          "before": "Which track on Goodbye Yellow Brick Road includes simulated concert crowd noise added during mixing?",
+          "after": "Which track on Goodbye Yellow Brick Road was made to sound like a live performance by adding applause and whistles during mixing?",
+          "answer": "Bennie and the Jets"
+        }
+      ],
+      "sources": [
+        "https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts",
+        "https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording",
+        "https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip",
+        "https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60",
+        "https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio",
+        "https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "notes": "Official histories corroborate questions listed. Bennie and the Jets clarified: authentic applause and studio whistles were added to simulate a concert; not an actual live recording. All IDs and answers retained. Unreviewed Captain Fantastic items 21686 and 21688–21690 need targeted follow-up; earlier Friends/Honky Château checks remain as previously documented. Revised prompt requires cross-bank recheck."
     }
   ]
 }
