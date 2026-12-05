@@ -17516,6 +17516,22 @@
       "confirmedDuplicates": 0,
       "method": "Ran existing semantic_screen.py on the 60 questions and full archive question index, word and character TF-IDF plus same-answer and reciprocal matches. Input checksum f2fe8d56 verified. Reviewed top three candidates per prompt plus additional artist/title-specific matches. Lower-ranked generic candidates not individually cleared.",
       "notes": "Reviewed candidates are distinct facts; e.g. Written in the Stars collaboration identification versus US Adult Contemporary chart peak; Anne Dudley's arrangement credits on Medusa versus The Big Picture; Gianni Versace costumes for Ballet for Life versus album dedication. No duplicates identified among reviewed matches. Cumulative 360/668 screened; resume music_21952. No changes to questions or live bank."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 361–420",
+      "comparedStageBlob": "2ffaf75dbb89edcf6213358d7d788980765df0b9",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21952",
+      "lastId": "music_22011",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 342,
+      "confirmedDuplicates": 0,
+      "method": "Existing semantic_screen.py word and character TF-IDF plus same-answer and reciprocal candidates; input checksum 40bf0428 matched staging. Reviewed top three candidates per prompt and additional topic-related candidates; lower-ranked generic matches not individually cleared.",
+      "notes": "No duplicates identified among reviewed matches. Examples: Dido's original Stan collaboration versus Elton's Grammy performance, artist identification versus One Night Only guest appearances, Billy Elliot film cast versus stage-musical credits. Cumulative 420/668 screened; resume music_22012. All written questions unchanged; no live-bank connection."
     }
   ]
 }
