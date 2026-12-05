@@ -17451,6 +17451,22 @@
       "confirmedDuplicates": 0,
       "method": "Word unigram/bigram and character 3–4 gram TF-IDF cosine screening over all normalized archive prompts; word score >=0.48 or character score >=0.55, same-answer word >=0.14 or character >=0.24, two best same-answer and best combined overall candidate, plus reciprocal answer/prompt matches of distinctive phrases with word score >=0.08. All flagged pairs reviewed. Input rows checked against staging using matching FNV-1a checksum 9d3d2363.",
       "notes": "Flagged results are different artists, releases, chart records, roles or recordings; e.g. Dee Murray on Headroom versus 17-11-70 and Paul Buckmaster on Our Time in Eden versus Elton's recordings. Similarity screen plus human-readable candidate review, not proof that every paraphrase is detectable. Next resume at music_21652; 608 questions remain for this broader pass. No question changes, no live-bank connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity pass, next 120 written questions",
+      "comparedStageBlob": "de888821890578bfca7ee7232eba4db1007fe68b",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21652",
+      "lastId": "music_21771",
+      "screenedStageQuestions": 120,
+      "archivePairCount": 12230160,
+      "flaggedCandidates": 602,
+      "confirmedDuplicates": 0,
+      "method": "Same full-archive word and character TF-IDF candidate screening as preceding 60-question batch, including same-answer and reciprocal-answer candidates. FNV-1a input checksum 879fd75e matched staging. Reviewed output, with repeated chart templates grouped by distinct titles and chart facts.",
+      "notes": "No confirmed duplicates; same release titles in existing questions generally ask artist identification rather than the new recording details, B-sides or credits. Examples: Kiki Dee duet partner versus Sugar on the Floor songwriter, Ray Cooper percussionist versus Honky Cat solo, and Erasure's Victim of Love versus Elton album credits. Similarity screening is not a proof of exhaustive semantic equivalence. Cumulative 180/668 screened by this method. Next music_21772. No question changes or live-bank connection."
     }
   ]
 }
