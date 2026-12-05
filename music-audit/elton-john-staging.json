@@ -1117,7 +1117,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "B-sides and rarities",
-        "Source: https://www.eltonjohn.com/discography/friends"
+        "Source: https://www.eltonjohn.com/discography/friends",
+        "Source: https://www.eltonjohn.com/discography/rare-masters"
       ],
       "dailyEligible": true
     },
@@ -4866,7 +4867,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/jump-up"
+        "Source: https://www.eltonjohn.com/discography/jump-up",
+        "Source: https://www.officialcharts.com/albums/elton-john-jump-up/"
       ],
       "dailyEligible": true
     },
@@ -12985,7 +12987,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "B-sides",
-        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides",
+        "Source: https://www.45cat.com/record/rokn512"
       ],
       "dailyEligible": true
     },
@@ -14940,7 +14943,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
+        "Source: https://www.eltonjohn.com/discography/honky-chateau-2",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
       ],
       "dailyEligible": true
     },
@@ -14963,7 +14967,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
+        "Source: https://www.eltonjohn.com/discography/honky-chateau-2",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
       ],
       "dailyEligible": true
     },
@@ -15170,7 +15175,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/the-fox"
+        "Source: https://www.eltonjohn.com/discography/the-fox",
+        "Source: https://www.officialcharts.com/albums/elton-john-the-fox/"
       ],
       "dailyEligible": true
     },
@@ -15406,6 +15412,83 @@
     }
   ],
   "remaining": [
-    "Further international charts, album tracks and B-sides, awards, collaborators and licensed pictures; full factual and source-link review and cross-bank ID and semantic validation. Original UK Your Song B-side resolved by DJM DJS233 pressing evidence."
+    "Full factual and source-link review, cross-bank semantic and ID validation, additional international chart and catalogue coverage, licensed JPEG preparation and inventory validation, album-cover clearance. Picture source metadata confirmed but download failed."
+  ],
+  "validationNotes": [
+    {
+      "date": "2026-12-05",
+      "scope": "Targeted source review and staging-only structural check; not final bank validation.",
+      "reviewedQuestionIds": [
+        "music_21636",
+        "music_21637",
+        "music_21639",
+        "music_21640",
+        "music_21638",
+        "music_21641",
+        "music_21642",
+        "music_21643",
+        "music_21644",
+        "music_21645",
+        "music_21646",
+        "music_21647",
+        "music_21648",
+        "music_21649",
+        "music_21650",
+        "music_21651",
+        "music_21652",
+        "music_22239",
+        "music_22240",
+        "music_21725",
+        "music_21726",
+        "music_21727",
+        "music_21728",
+        "music_21729",
+        "music_21730",
+        "music_21782",
+        "music_21783",
+        "music_21784",
+        "music_21785",
+        "music_21786",
+        "music_21787",
+        "music_21882",
+        "music_21884",
+        "music_21889",
+        "music_21891",
+        "music_21892",
+        "music_21893",
+        "music_22249",
+        "music_21801",
+        "music_22154",
+        "music_22155",
+        "music_22156",
+        "music_22157",
+        "music_21654",
+        "music_21655",
+        "music_21656",
+        "music_21657",
+        "music_21658",
+        "music_21660",
+        "music_21686",
+        "music_21716",
+        "music_21718",
+        "music_22241",
+        "music_22242",
+        "music_21691",
+        "music_21692",
+        "music_21693",
+        "music_21694",
+        "music_21698",
+        "music_21699",
+        "music_21700"
+      ],
+      "sourceTagsAdded": 6,
+      "localChecks": {
+        "questions": 668,
+        "duplicateIds": 0,
+        "duplicateWording": 0,
+        "formatIssues": []
+      },
+      "pictureStatus": "CC0 Elton 1971 and CC BY 3.0 Bernie 2011 metadata rechecked. Image download unavailable in current environment; no JPEGs or playable picture questions staged. Existing picture inventory not fully checked. Album covers remain unresolved."
+    }
   ]
 }
