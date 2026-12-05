@@ -463,5 +463,313 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
         ]
+    },
+    {
+        "id": "film_16248",
+        "question": "What is the name of the young woman killed in the opening of Jaws (1975)?",
+        "answers": [
+            "Ellen Brody",
+            "Chrissie Watkins",
+            "Tina Wilcox",
+            "Alex Kintner"
+        ],
+        "correctAnswer": "Chrissie Watkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws",
+            "1975",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
+        ]
+    },
+    {
+        "id": "film_16249",
+        "question": "Who offers a reward after her son is killed in Jaws (1975)?",
+        "answers": [
+            "Deputy Hendricks",
+            "Ellen Brody",
+            "Mrs Taft",
+            "Mrs Kintner"
+        ],
+        "correctAnswer": "Mrs Kintner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws",
+            "1975",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
+        ]
+    },
+    {
+        "id": "film_16250",
+        "question": "Which author adapted his novel Jaws for the screen with Carl Gottlieb?",
+        "answers": [
+            "Richard Matheson",
+            "Peter Benchley",
+            "Robert Shaw",
+            "Michael Crichton"
+        ],
+        "correctAnswer": "Peter Benchley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws",
+            "1975",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Jaws_(film)"
+        ]
+    },
+    {
+        "id": "film_16251",
+        "question": "Who won the Film Editing Oscar for Jaws (1975)?",
+        "answers": [
+            "Anne V. Coates",
+            "Verna Fields",
+            "Marcia Lucas",
+            "Dede Allen"
+        ],
+        "correctAnswer": "Verna Fields",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws",
+            "1975",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1976"
+        ]
+    },
+    {
+        "id": "film_16252",
+        "question": "Who plays property developer Len Peterson in Jaws 2?",
+        "answers": [
+            "Jeffrey Kramer",
+            "Murray Hamilton",
+            "Keith Gordon",
+            "Joseph Mascolo"
+        ],
+        "correctAnswer": "Joseph Mascolo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 2",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 2",
+            "1978",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jaws_2"
+        ]
+    },
+    {
+        "id": "film_16253",
+        "question": "Which Florida beach community was a major filming base for Jaws 2?",
+        "answers": [
+            "Navarre Beach",
+            "Palm Beach",
+            "Cocoa Beach",
+            "Daytona Beach"
+        ],
+        "correctAnswer": "Navarre Beach",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 2",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 2",
+            "1978",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Jaws_2"
+        ]
+    },
+    {
+        "id": "film_16254",
+        "question": "Who returned to compose the score for Jaws 2?",
+        "answers": [
+            "Jerry Goldsmith",
+            "Michael Small",
+            "John Williams",
+            "Alan Parker"
+        ],
+        "correctAnswer": "John Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 2",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 2",
+            "1978",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Jaws_2"
+        ]
+    },
+    {
+        "id": "film_16255",
+        "question": "What is Philip FitzRoyce’s profession in Jaws 3-D?",
+        "answers": [
+            "Underwater photographer",
+            "Marine park manager",
+            "Coastguard officer",
+            "Marine biologist"
+        ],
+        "correctAnswer": "Underwater photographer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 3-D",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 3-D",
+            "1983",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
+        ]
+    },
+    {
+        "id": "film_16256",
+        "question": "Who plays Philip FitzRoyce in Jaws 3-D?",
+        "answers": [
+            "Dennis Quaid",
+            "P. H. Moriarty",
+            "Louis Gossett Jr.",
+            "Simon MacCorkindale"
+        ],
+        "correctAnswer": "Simon MacCorkindale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 3-D",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 3-D",
+            "1983",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
+        ]
+    },
+    {
+        "id": "film_16257",
+        "question": "Who plays park manager Calvin Bouchard in Jaws 3-D?",
+        "answers": [
+            "Dennis Quaid",
+            "Louis Gossett Jr.",
+            "Simon MacCorkindale",
+            "John Putch"
+        ],
+        "correctAnswer": "Louis Gossett Jr.",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 3-D",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 3-D",
+            "1983",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
+        ]
+    },
+    {
+        "id": "film_16258",
+        "question": "Who composed the score for Jaws 3-D?",
+        "answers": [
+            "John Williams",
+            "Alan Silvestri",
+            "Michael Small",
+            "Alan Parker"
+        ],
+        "correctAnswer": "Alan Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws 3-D",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws 3-D",
+            "1983",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Jaws_3-D"
+        ]
+    },
+    {
+        "id": "film_16259",
+        "question": "Who plays marine biologist Jake in Jaws: The Revenge?",
+        "answers": [
+            "Michael Caine",
+            "Mario Van Peebles",
+            "Mitchell Anderson",
+            "Lance Guest"
+        ],
+        "correctAnswer": "Mario Van Peebles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws: The Revenge",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws: The Revenge",
+            "1987",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
+        ]
+    },
+    {
+        "id": "film_16260",
+        "question": "Who plays Michael Brody in Jaws: The Revenge?",
+        "answers": [
+            "Mitchell Anderson",
+            "Dennis Quaid",
+            "John Putch",
+            "Lance Guest"
+        ],
+        "correctAnswer": "Lance Guest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws: The Revenge",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws: The Revenge",
+            "1987",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
+        ]
+    },
+    {
+        "id": "film_16261",
+        "question": "What is the name of Michael and Carla’s daughter in Jaws: The Revenge?",
+        "answers": [
+            "Ellen",
+            "Thea",
+            "Sean",
+            "Kelly"
+        ],
+        "correctAnswer": "Thea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jaws: The Revenge",
+        "category": "Film",
+        "tags": [
+            "Jaws franchise",
+            "Film: Jaws: The Revenge",
+            "1987",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
+        ]
     }
 ];

@@ -523,6 +523,8 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 
 21 new questions, IDs `film_16186`–`film_16206`. Covers the original and all three official theatrical sequels. Jaws 3’s 2D presentations are treated as editions. Unrelated films marketed under Jaws titles and documentaries remain separate.
 
+Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Added supporting characters, production and the original film’s editing Oscar, plus the later sequels’ locations, scores and character arcs. Outstanding research includes a complete comparison of alternate sequel endings and specialist award nominations.
+
 ### Pack 989 — Johnny English
 
 17 new questions, IDs `film_16207`–`film_16223`. All three theatrical films. Includes the stolen Crown Jewels, Vortex, the cyberattack sequel, the returning cast and the principal directors and scores.
