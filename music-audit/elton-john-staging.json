@@ -10266,7 +10266,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Remixes",
-        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-reinvented-by-pnau-and-heading-for-number-1-__2262/"
       ],
       "dailyEligible": true
     },
@@ -10289,7 +10290,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Remixes",
-        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night",
+        "Source: https://www.officialcharts.com/albums/elton-john-vs-pnau-good-morning-to-the-night/"
       ],
       "dailyEligible": true
     },
@@ -10780,7 +10782,7 @@
       "id": "music_22056",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which 2014 duet did Elton John record with Gary Barlow?",
+      "question": "Which duet by Gary Barlow and Elton John was released as a UK single in January 2014?",
       "answers": [
         "Let Me Go",
         "Since I Saw You Last",
@@ -10795,7 +10797,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Collaborations and history",
-        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review",
+        "Source: https://www.officialcharts.com/chart-news/gary-barlows-biggest-solo-hits-on-the-official-chart__31684/"
       ],
       "dailyEligible": true
     },
@@ -11232,7 +11235,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Covers",
-        "Source: https://www.eltonjohn.com/stories/eltonlive"
+        "Source: https://www.eltonjohn.com/stories/eltonlive",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now",
+        "Source: https://us-store.eltonjohn.com/products/restoration-vinyl"
       ],
       "dailyEligible": true
     },
@@ -16512,6 +16517,92 @@
         "https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
       ],
       "notes": "Checked official discography and liner credits, artist retrospectives, official retailer, contemporary Mix report, Official London Theatre, IBDB, Tony Awards, Royal Academy of Music and birthplace/Hall of Fame references. Playbill articles were not directly accessible; their answers are independently supported by Official London Theatre and IBDB/Tony Awards. No questions, answers or IDs changed. Existing revised wording, broader semantic and picture checks remain outstanding."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source review of remaining Gnomeo material, Australia soundtrack, Pnau collaboration, The Diving Board, Million Dollar Piano, 2010s collaborations and honours, Wonderful Crazy Night, Revamp, Restoration and Diamonds, IDs 22031–22082",
+      "reviewedQuestionIds": [
+        "music_22031",
+        "music_22032",
+        "music_22033",
+        "music_22034",
+        "music_22035",
+        "music_22036",
+        "music_22037",
+        "music_22038",
+        "music_22039",
+        "music_22040",
+        "music_22041",
+        "music_22042",
+        "music_22043",
+        "music_22044",
+        "music_22045",
+        "music_22046",
+        "music_22047",
+        "music_22048",
+        "music_22049",
+        "music_22050",
+        "music_22051",
+        "music_22052",
+        "music_22053",
+        "music_22054",
+        "music_22055",
+        "music_22056",
+        "music_22057",
+        "music_22058",
+        "music_22059",
+        "music_22060",
+        "music_22061",
+        "music_22062",
+        "music_22063",
+        "music_22064",
+        "music_22065",
+        "music_22066",
+        "music_22067",
+        "music_22068",
+        "music_22069",
+        "music_22070",
+        "music_22071",
+        "music_22072",
+        "music_22073",
+        "music_22074",
+        "music_22075",
+        "music_22076",
+        "music_22077",
+        "music_22078",
+        "music_22079",
+        "music_22080",
+        "music_22081",
+        "music_22082"
+      ],
+      "changes": [
+        {
+          "id": "music_22056",
+          "before": "Which 2014 duet did Elton John record with Gary Barlow?",
+          "after": "Which duet by Gary Barlow and Elton John was released as a UK single in January 2014?",
+          "answer": "Face to Face"
+        }
+      ],
+      "sourceTagsAdded": 5,
+      "sources": [
+        "https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10",
+        "https://www.eltonjohn.com/discography/good-morning-to-the-night",
+        "https://www.officialcharts.com/chart-news/elton-john-reinvented-by-pnau-and-heading-for-number-1-__2262/",
+        "https://www.officialcharts.com/albums/elton-john-vs-pnau-good-morning-to-the-night/",
+        "https://www.eltonjohn.com/stories/record-store-day-2018-clear-vinyl-release-of-elton-john-vs.-pnaus-good-morning-to-the-night-lp",
+        "https://www.eltonjohn.com/discography/the-diving-board",
+        "https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano",
+        "https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review",
+        "https://www.officialcharts.com/chart-news/gary-barlows-biggest-solo-hits-on-the-official-chart__31684/",
+        "https://www.eltonjohn.com/discography/wonderful-crazy-night",
+        "https://www.eltonjohn.com/stories/elton-visits-with-fans-at-hmv-and-kings-cross-st-pancras",
+        "https://www.eltonjohn.com/stories/revamp-out-now",
+        "https://www.eltonjohn.com/stories/eltonlive",
+        "https://us-store.eltonjohn.com/products/restoration-vinyl",
+        "https://www.eltonjohn.com/stories/wishing-bernie-taupin-a-very-happy-birthday",
+        "https://www.eltonjohn.com/stories/diamonds-out-now"
+      ],
+      "notes": "Opened official artist discography, retrospectives and store track listings; cross-checked Official Charts for Pnau and Gary Barlow. Face to Face appeared on a 2013 album before its January 2014 single release; revised wording distinguishes recording and release date. Both tribute track lists independently confirm Mona Lisas and Mad Hatters as their sole shared composition. No answers or IDs changed. Revised wording and broader cross-bank checks remain outstanding."
     }
   ]
 }
