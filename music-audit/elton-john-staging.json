@@ -17483,6 +17483,23 @@
       "confirmedDuplicates": 0,
       "method": "Same full-archive word and character TF-IDF candidate screening as preceding batches, with same-answer and reciprocal-answer candidates. FNV-1a checksum b0fcb9fb matches staging. Reviewed top four candidates per prompt and additional artist-related candidates; remaining lower-ranked generic template candidates not individually adjudicated.",
       "notes": "No duplicate identified among reviewed candidates. Examples: Rainbow Theatre concerts for Queen and Alvin Lee versus Elton and Ray Cooper; Judie Tzuke's Stay with Me Till Dawn recording versus songwriting credit on 21 at 33; Stevie Wonder harmonica credits on different songs; unrelated group Passengers versus Elton's song. Full screening coverage now 240/668, not exhaustive semantic clearance. Next music_21832. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 241–300",
+      "comparedStageBlob": "293eea32f503e67a4c82b4cc1b24b1dc04185960",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21832",
+      "lastId": "music_21891",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 259,
+      "reviewedCandidates": 259,
+      "confirmedDuplicates": 0,
+      "method": "Existing full-archive word unigram/bigram and character 3–4 gram TF-IDF screen, same-answer and reciprocal-answer candidate selection. Input checksum eb5143d7 matched staging. Reviewed all returned candidate lines, including lower-ranked chart-template matches.",
+      "notes": "Distinct albums, songs, events, credits and artists. George Michael's 1991 duet collaboration question differs from the 1985 Live Aid performance prompt; the Faith release question differs from the shared studio history question. No duplicate identified in screened candidates. Similarity screening does not guarantee detection of all paraphrases. Cumulative 300/668 screened; resume music_21892. No question changes or live connection."
     }
   ]
 }
