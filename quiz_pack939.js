@@ -1,0 +1,753 @@
+// PuzzlePilot — Pack 939: Gremlins films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15404",
+        "question": "Which of the Peltzers brings Gizmo home as a Christmas present in Gremlins?",
+        "answers": [
+            "Billy",
+            "Lynn",
+            "Randall",
+            "Grandpa Fred"
+        ],
+        "correctAnswer": "Randall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15405",
+        "question": "What is the name of the small town in Gremlins?",
+        "answers": [
+            "Hill Valley",
+            "Bedford Falls",
+            "Kingston Falls",
+            "Derry"
+        ],
+        "correctAnswer": "Kingston Falls",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15406",
+        "question": "Which boy accidentally spills water on Gizmo in Gremlins?",
+        "answers": [
+            "Billy Peltzer",
+            "Pete Fountaine",
+            "Murray Futterman",
+            "Gerald Hopkins"
+        ],
+        "correctAnswer": "Pete Fountaine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15407",
+        "question": "What does Stripe jump into to produce more gremlins in Gremlins?",
+        "answers": [
+            "A swimming pool",
+            "A fountain",
+            "A water tower",
+            "A frozen pond"
+        ],
+        "correctAnswer": "A swimming pool",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15408",
+        "question": "Which Disney film are the gremlins watching in the cinema in Gremlins?",
+        "answers": [
+            "Pinocchio",
+            "Fantasia",
+            "Snow White and the Seven Dwarfs",
+            "Dumbo"
+        ],
+        "correctAnswer": "Snow White and the Seven Dwarfs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15409",
+        "question": "How does Mrs Deagle leave her house after the gremlins tamper with her stairlift in Gremlins?",
+        "answers": [
+            "She is launched through an upstairs window",
+            "She falls through a trapdoor",
+            "She is pushed through the front door",
+            "She is carried out by her cats"
+        ],
+        "correctAnswer": "She is launched through an upstairs window",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15410",
+        "question": "Who plays Billy Peltzer in Gremlins?",
+        "answers": [
+            "Corey Feldman",
+            "Dick Miller",
+            "Judge Reinhold",
+            "Zach Galligan"
+        ],
+        "correctAnswer": "Zach Galligan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15411",
+        "question": "Who plays Kate Beringer in Gremlins?",
+        "answers": [
+            "Phoebe Cates",
+            "Belinda Balaski",
+            "Polly Holliday",
+            "Frances Lee McCain"
+        ],
+        "correctAnswer": "Phoebe Cates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15412",
+        "question": "Who plays Murray Futterman in Gremlins?",
+        "answers": [
+            "Dick Miller",
+            "Keye Luke",
+            "Jonathan Banks",
+            "Hoyt Axton"
+        ],
+        "correctAnswer": "Dick Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15413",
+        "question": "Who provides the voice of Gizmo in Gremlins?",
+        "answers": [
+            "Frank Welker",
+            "Mel Blanc",
+            "Howie Mandel",
+            "Peter Cullen"
+        ],
+        "correctAnswer": "Howie Mandel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15414",
+        "question": "Who wrote Gremlins (1984)?",
+        "answers": [
+            "Chris Columbus",
+            "Michael Finnell",
+            "Steven Spielberg",
+            "Joe Dante"
+        ],
+        "correctAnswer": "Chris Columbus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15415",
+        "question": "Which effects artist designed the creatures for Gremlins (1984)?",
+        "answers": [
+            "Stan Winston",
+            "Chris Walas",
+            "Rob Bottin",
+            "Rick Baker"
+        ],
+        "correctAnswer": "Chris Walas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15416",
+        "question": "Who composed the original score for Gremlins?",
+        "answers": [
+            "John Williams",
+            "James Horner",
+            "Alan Silvestri",
+            "Jerry Goldsmith"
+        ],
+        "correctAnswer": "Jerry Goldsmith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15417",
+        "question": "Which main genre award did Gremlins win at the 1985 Saturn Awards?",
+        "answers": [
+            "Best International Film",
+            "Best Fantasy Film",
+            "Best Science Fiction Film",
+            "Best Horror Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0087363/awards/"
+        ]
+    },
+    {
+        "id": "film_15418",
+        "question": "Which corporation owns the New York building where the Gremlins multiply in Gremlins 2: The New Batch?",
+        "answers": [
+            "Wing International",
+            "Clamp Enterprises",
+            "Peltzer Industries",
+            "Kintek Corporation"
+        ],
+        "correctAnswer": "Clamp Enterprises",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
+        ]
+    },
+    {
+        "id": "film_15419",
+        "question": "What kind of programme does Grandpa Fred host in Gremlins 2: The New Batch?",
+        "answers": [
+            "A daytime quiz show",
+            "A wildlife documentary",
+            "A television horror show",
+            "A cooking show"
+        ],
+        "correctAnswer": "A television horror show",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
+        ]
+    },
+    {
+        "id": "film_15420",
+        "question": "How does Billy destroy the gathered gremlins after spraying them with water in Gremlins 2: The New Batch?",
+        "answers": [
+            "He freezes them with a laboratory coolant",
+            "He opens the roof to let in sunlight",
+            "He blows up a bank of generators",
+            "He uses the Electric Gremlin to electrocute them"
+        ],
+        "correctAnswer": "He uses the Electric Gremlin to electrocute them",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/58529"
+        ]
+    },
+    {
+        "id": "film_15421",
+        "question": "Who plays businessman Daniel Clamp in Gremlins 2: The New Batch?",
+        "answers": [
+            "Robert Prosky",
+            "Robert Picardo",
+            "John Glover",
+            "Christopher Lee"
+        ],
+        "correctAnswer": "John Glover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15422",
+        "question": "Who plays geneticist Dr Catheter in Gremlins 2: The New Batch?",
+        "answers": [
+            "John Glover",
+            "Dick Miller",
+            "Christopher Lee",
+            "Robert Prosky"
+        ],
+        "correctAnswer": "Christopher Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15423",
+        "question": "Who voices the Brain Gremlin in Gremlins 2: The New Batch?",
+        "answers": [
+            "Jeff Bergman",
+            "Howie Mandel",
+            "Frank Welker",
+            "Tony Randall"
+        ],
+        "correctAnswer": "Tony Randall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15424",
+        "question": "Which critic appears as himself, reviewing the first Gremlins film, in Gremlins 2: The New Batch?",
+        "answers": [
+            "Pauline Kael",
+            "Gene Siskel",
+            "Roger Ebert",
+            "Leonard Maltin"
+        ],
+        "correctAnswer": "Leonard Maltin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15425",
+        "question": "Which wrestler appears when the creatures interrupt the theatrical presentation of Gremlins 2: The New Batch?",
+        "answers": [
+            "André the Giant",
+            "Roddy Piper",
+            "Hulk Hogan",
+            "Randy Savage"
+        ],
+        "correctAnswer": "Hulk Hogan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15426",
+        "question": "Which make-up effects artist supervised the creatures for Gremlins 2: The New Batch?",
+        "answers": [
+            "Greg Cannom",
+            "Rob Bottin",
+            "Rick Baker",
+            "Chris Walas"
+        ],
+        "correctAnswer": "Rick Baker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15427",
+        "question": "What song does the Brain Gremlin lead the others in singing in Gremlins 2: The New Batch?",
+        "answers": [
+            "New York, New York",
+            "On Broadway",
+            "Manhattan",
+            "Broadway Baby"
+        ],
+        "correctAnswer": "New York, New York",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15699",
+        "question": "What must a mogwai never be fed after in Gremlins?",
+        "answers": [
+            "Midnight",
+            "Sunset",
+            "Noon",
+            "Sunrise"
+        ],
+        "correctAnswer": "Midnight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15700",
+        "question": "Where does Kate say her father became trapped while trying to surprise the family at Christmas in Gremlins?",
+        "answers": [
+            "In a garden shed",
+            "In a frozen pond",
+            "In the cellar",
+            "In the chimney"
+        ],
+        "correctAnswer": "In the chimney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins"
+        ]
+    },
+    {
+        "id": "film_15701",
+        "question": "Who plays Billy’s inventor father Randall in Gremlins?",
+        "answers": [
+            "Keye Luke",
+            "Hoyt Axton",
+            "Dick Miller",
+            "Judge Reinhold"
+        ],
+        "correctAnswer": "Hoyt Axton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15702",
+        "question": "Who plays Mrs Deagle in Gremlins?",
+        "answers": [
+            "Frances Lee McCain",
+            "Belinda Balaski",
+            "Polly Holliday",
+            "Phoebe Cates"
+        ],
+        "correctAnswer": "Polly Holliday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15703",
+        "question": "Which studio’s Hollywood backlot supplied the main town square in Gremlins?",
+        "answers": [
+            "Universal Studios",
+            "Paramount Studios",
+            "20th Century Fox Studios",
+            "Warner Bros. Studios"
+        ],
+        "correctAnswer": "Universal Studios",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins",
+            "1984",
+            "Filming locations",
+            "Source: https://catalog.afi.com/Film/68263-GREMLINS"
+        ]
+    },
+    {
+        "id": "film_15704",
+        "question": "Which action hero inspires Gizmo to fight back in Gremlins 2: The New Batch?",
+        "answers": [
+            "Rocky Balboa",
+            "Indiana Jones",
+            "Rambo",
+            "John McClane"
+        ],
+        "correctAnswer": "Rambo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15705",
+        "question": "Who plays Billy’s supervisor Marla Bloodstone in Gremlins 2: The New Batch?",
+        "answers": [
+            "Phoebe Cates",
+            "Haviland Morris",
+            "Jackie Joseph",
+            "Julia Sweeney"
+        ],
+        "correctAnswer": "Haviland Morris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15706",
+        "question": "Who plays security chief Forster in Gremlins 2: The New Batch?",
+        "answers": [
+            "Robert Prosky",
+            "John Glover",
+            "Christopher Lee",
+            "Robert Picardo"
+        ],
+        "correctAnswer": "Robert Picardo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15707",
+        "question": "Who plays Grandpa Fred in Gremlins 2: The New Batch?",
+        "answers": [
+            "Robert Prosky",
+            "John Glover",
+            "Dick Miller",
+            "Robert Picardo"
+        ],
+        "correctAnswer": "Robert Prosky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    },
+    {
+        "id": "film_15708",
+        "question": "Who returned to compose the score for Gremlins 2: The New Batch?",
+        "answers": [
+            "John Williams",
+            "Danny Elfman",
+            "Alan Silvestri",
+            "Jerry Goldsmith"
+        ],
+        "correctAnswer": "Jerry Goldsmith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gremlins 2: The New Batch",
+        "category": "Film",
+        "tags": [
+            "Gremlins franchise",
+            "Film: Gremlins 2: The New Batch",
+            "1990",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
+        ]
+    }
+];
