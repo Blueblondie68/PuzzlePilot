@@ -357,6 +357,8 @@ Expansion added 14 questions, IDs `film_15254`–`film_15267`, for 42 total. Ext
 
 31 new questions, IDs `film_15067`–`film_15097`. All five released features, covering the original Delambre trilogy and the Cronenberg remake and its sequel. Covers each experiment, family relationships, supporting players, music and the remake’s make-up Oscar.
 
+Expansion added 12 questions, IDs `film_15268`–`film_15279`, for 43 total. Added supporting cast and production credits for all five films, plus the original’s source story, the remake’s Toronto location and Saturn recognition.
+
 ### Pack 929 — Friday the 13th
 
 27 new questions, IDs `film_15098`–`film_15124`. Supplement to Pack 918, covering distinct facts across the twelve features, the official Sweet Revenge short and documentary coverage. Pack 918 remains the main franchise pack. Previously audited character identities, plot beats and award facts were excluded from this supplemental set.
