@@ -15418,7 +15418,7 @@
     }
   ],
   "remaining": [
-    "Other staging branch comparisons; broader semantic review; final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master if advanced before integration."
+    "Buggles handover, picture and source-index records; other branches and unassigned/reserved ID checks; broader semantic review; final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master before integration."
   ],
   "validationNotes": [
     {
@@ -15588,6 +15588,72 @@
       "exactNormalizedWordingConflicts": 0,
       "idConflicts": 0,
       "keywordReview": "No Elton-related question matches; Weselton was unrelated. Not exhaustive semantic clearance."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Other artist written-question staging comparison on music-audit-index; 47 files containing question arrays. Exact normalized wording and assigned ID comparisons, plus targeted review of Elton-related keyword hits.",
+      "comparedStageBlob": "5b9ac759f133c242167237df7f50b80300f4c29a",
+      "fileCounts": {
+        "112": 161,
+        "911": 138,
+        "queen": 615,
+        "2pac": 164,
+        "annie-lennox": 242,
+        "dave-stewart": 138,
+        "eurythmics": 248,
+        "alison-moyet": 231,
+        "marcella-detroit": 160,
+        "carpenters": 31,
+        "10000-maniacs": 137,
+        "10cc": 195,
+        "2-unlimited": 138,
+        "3-doors-down": 100,
+        "4-non-blondes": 69,
+        "5-seconds-of-summer": 115,
+        "50-cent": 190,
+        "a-ha": 317,
+        "a1": 131,
+        "a7s": 96,
+        "ace": 68,
+        "all-saints": 206,
+        "all-time-low": 124,
+        "allan-clarke": 74,
+        "almost-alone": 8,
+        "aloe-blacc": 101,
+        "alt-j": 111,
+        "altered-images": 195,
+        "althea-donna": 56,
+        "alto-reed": 45,
+        "alvin-lee": 88,
+        "alvvays": 73,
+        "aly-and-aj": 140,
+        "alyona-alyona": 124,
+        "bananarama": 217,
+        "bangles": 149,
+        "bluebells": 106,
+        "brotherhood-of-man": 21,
+        "bucks-fizz": 21,
+        "liberty-x": 10,
+        "shakespears-sister": 146,
+        "siobhan-fahey": 55,
+        "the-1975": 124,
+        "tourists": 82,
+        "weather-girls": 109,
+        "abba-written-verification": 318,
+        "cilla-black-written": 21
+      },
+      "questionRecords": 6408,
+      "idConflicts": 0,
+      "exactWordingConflicts": 0,
+      "semanticReview": "Flagged Queen, 2Pac, Marcella Detroit, All Saints, Allan Clarke and Aloe Blacc references; 2Pac duplicate previously replaced; remaining flagged facts differ from Elton staging keyword matches. Not exhaustive semantic clearance.",
+      "eltonRelatedStageRows": [
+        [
+          "music_22203",
+          "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
+          "Nzingha Stewart"
+        ]
+      ],
+      "excluded": "Buggles handover has a different schema, picture files and non-question source indexes not included. Marcella Detroit contains records without IDs; absence of assigned ID is not proof of reservation clearance."
     }
   ]
 }
