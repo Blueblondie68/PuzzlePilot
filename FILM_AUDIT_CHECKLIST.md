@@ -254,3 +254,7 @@ Despicable Me (2010), Despicable Me 2 (2013), Despicable Me 3 (2017), Despicable
 ### Pack 901 — Doctor Dolittle
 
 Doctor Dolittle and His Animals (1928), The Journey to Africa (1928), The Monkey Bridge (1928), The Monkey Illness (1928), Doctor Dolittle (1967), Dr. Dolittle (1998 film) (1998), Dr. Dolittle 2 (2001), Dr. Dolittle 3 (2006), Dr. Dolittle: Tail to the Chief (2008), Dr. Dolittle: Million Dollar Mutts (2009), Dolittle (2020). 52 questions, IDs `film_14144`–`film_14195`. Covers Reiniger’s three surviving silhouette shorts as a cycle, the 1967 musical, both Eddie Murphy films, the three Maya-led sequels and the 2020 adaptation. Includes the expedition and circus stories, family, forest, ranch, White House and Hollywood storylines, roles, music and the original song Oscar. Stage, television and the separately adapted Doctor Aybolit character remain outside the titled Dolittle film scope. No same-fact candidate was found.
+
+### Pack 903 — Doctor Strange
+
+Dr. Strange (1978 television film) (1978), Doctor Strange: The Sorcerer Supreme (2007), Doctor Strange (2016 film) (2016), Doctor Strange in the Multiverse of Madness (2022). 39 questions, IDs `film_14196`–`film_14234`. Covers the CBS television film, the direct-to-video animation and both MCU features. Includes Clea Lake, two different Dormammu confrontations, the Sanctums, Wanda’s dreamwalking, the Illuminati, cast, scores and documented awards. The existing Infinity War facts remain in the Avengers audit.
