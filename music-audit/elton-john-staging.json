@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Chronological first pass through November 2026; new batch source-checked, local ID, wording and answer format checks passed. Comprehensive coverage and full factual, semantic and ID validation outstanding. Not connected.",
+  "status": "Chronological draft through November 2026, expanded with early recording histories and B-sides. New batch source-checked; staging-local ID, wording and answer-format checks passed. Full bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22153",
+    "last": "music_22184",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -12963,9 +12963,722 @@
         "Source: https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22154",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which duet with Kiki Dee appeared on the B-side of the original Don't Go Breaking My Heart single?",
+      "answers": [
+        "Snow Queen",
+        "True Love",
+        "Act of War",
+        "Wrap Her Up"
+      ],
+      "correctAnswer": "Snow Queen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22155",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer inspired the lyrics of Elton John and Kiki Dee's Snow Queen?",
+      "answers": [
+        "Diana Ross",
+        "Cher",
+        "Tina Turner",
+        "Dusty Springfield"
+      ],
+      "correctAnswer": "Cher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22156",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which French singer recorded Les Aveux and Donner Pour Donner with Elton John?",
+      "answers": [
+        "Françoise Hardy",
+        "Sylvie Vartan",
+        "France Gall",
+        "Dalida"
+      ],
+      "correctAnswer": "France Gall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22157",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which English-language Elton John single was adapted from the French song J'veux d'la tendresse?",
+      "answers": [
+        "Little Jeannie",
+        "Blue Eyes",
+        "Part-Time Love",
+        "Nobody Wins"
+      ],
+      "correctAnswer": "Nobody Wins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22158",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from the A Single Man sessions was released as the B-side of Little Jeannie?",
+      "answers": [
+        "Conquer the Sun",
+        "Steal Away Child",
+        "White Man Danger",
+        "Tactics"
+      ],
+      "correctAnswer": "Conquer the Sun",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22159",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song backed Elton John's Empty Garden (Hey Hey Johnny) single and featured in the film Summer Lovers?",
+      "answers": [
+        "The Retreat",
+        "Take Me Down to the Ocean",
+        "Fools in Fashion",
+        "Love So Cold"
+      ],
+      "correctAnswer": "Take Me Down to the Ocean",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22160",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Toto guitarist contributed to Elton John's B-side The Retreat?",
+      "answers": [
+        "David Paich",
+        "Steve Porcaro",
+        "Steve Lukather",
+        "Jeff Porcaro"
+      ],
+      "correctAnswer": "Steve Lukather",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22161",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Toto keyboard player contributed organ to The Retreat?",
+      "answers": [
+        "Steve Porcaro",
+        "Steve Lukather",
+        "Bobby Kimball",
+        "David Paich"
+      ],
+      "correctAnswer": "David Paich",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22162",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1990 Elton John B-side was co-produced by James Newton Howard?",
+      "answers": [
+        "Medicine Man",
+        "Love Is a Cannibal",
+        "Dancing in the End Zone",
+        "Rope Around a Fool"
+      ],
+      "correctAnswer": "Medicine Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22163",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these Elton John B-sides is an instrumental?",
+      "answers": [
+        "Lonely Boy",
+        "Highlander",
+        "Billy and the Kids",
+        "Lord of the Flies"
+      ],
+      "correctAnswer": "Highlander",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22164",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which keyboard player devised the theremin part for Elton John's I Know Why I'm in Love?",
+      "answers": [
+        "Fred Mandel",
+        "Kim Bullard",
+        "Guy Babylon",
+        "James Newton Howard"
+      ],
+      "correctAnswer": "Guy Babylon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22165",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which pianist declined the opportunity to record Elton John's Big Man in a Little Suit?",
+      "answers": [
+        "Bruce Hornsby",
+        "Ben Folds",
+        "Rick Wakeman",
+        "Billy Joel"
+      ],
+      "correctAnswer": "Billy Joel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22166",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who photographed the cover of Elton John's self-titled 1970 album?",
+      "answers": [
+        "Roger Stowell",
+        "David Larkham",
+        "Mick Rock",
+        "David Bailey"
+      ],
+      "correctAnswer": "Roger Stowell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22167",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Crosby, Stills, Nash & Young album inspired the textured sleeve of Elton John's self-titled 1970 album?",
+      "answers": [
+        "4 Way Street",
+        "Déjà Vu",
+        "CSN",
+        "American Dream"
+      ],
+      "correctAnswer": "Déjà Vu",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22168",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song appeared on the B-side of Elton John's 1970 Border Song single?",
+      "answers": [
+        "Grey Seal",
+        "Lady Samantha",
+        "Bad Side of the Moon",
+        "Rock and Roll Madonna"
+      ],
+      "correctAnswer": "Bad Side of the Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22169",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which country did Elton John's Border Song first enter a national singles chart in August 1970?",
+      "answers": [
+        "United States",
+        "United Kingdom",
+        "Australia",
+        "Canada"
+      ],
+      "correctAnswer": "Canada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22170",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard Hot 100 peak of Border Song during its original 1970 run?",
+      "answers": [
+        "92",
+        "8",
+        "25",
+        "48"
+      ],
+      "correctAnswer": "92",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22171",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which label released Elton John's self-titled 1970 album in the United States?",
+      "answers": [
+        "Rocket",
+        "UNI",
+        "Geffen",
+        "Island"
+      ],
+      "correctAnswer": "UNI",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22172",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song replaced I Need You to Turn To on the original German edition of Elton John's self-titled album?",
+      "answers": [
+        "Bad Side of the Moon",
+        "Grey Seal",
+        "Rock and Roll Madonna",
+        "Lady Samantha"
+      ],
+      "correctAnswer": "Rock and Roll Madonna",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22173",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which guitarist's Royal Albert Hall concert supplied the crowd sounds for Elton John's Rock and Roll Madonna?",
+      "answers": [
+        "Eric Clapton",
+        "Jeff Beck",
+        "Jimmy Page",
+        "Jimi Hendrix"
+      ],
+      "correctAnswer": "Jimi Hendrix",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22174",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which bass player contributed to the original 1970 recording of Grey Seal?",
+      "answers": [
+        "Herbie Flowers",
+        "Dee Murray",
+        "Kenny Passarelli",
+        "Bob Birch"
+      ],
+      "correctAnswer": "Herbie Flowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22175",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who engineered the 1967–1968 recording sessions for Regimental Sgt. Zippo?",
+      "answers": [
+        "Ken Scott",
+        "Frank Owen",
+        "David Hentschel",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Frank Owen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22176",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Tom Jones hit featured backing vocals by Elton John in December 1967?",
+      "answers": [
+        "It's Not Unusual",
+        "Green, Green Grass of Home",
+        "Delilah",
+        "Help Yourself"
+      ],
+      "correctAnswer": "Delilah",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22177",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1968 song was officially released for the first time on Regimental Sgt. Zippo in 2021, having been omitted from Jewel Box?",
+      "answers": [
+        "Nina",
+        "Angel Tree",
+        "Turn to Me",
+        "You'll Be Sorry to See Me Go"
+      ],
+      "correctAnswer": "You'll Be Sorry to See Me Go",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22178",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which musician composed the music for Sitting Doing Nothing, for which Elton John wrote the lyrics?",
+      "answers": [
+        "Caleb Quaye",
+        "Bernie Taupin",
+        "Gary Osborne",
+        "Steve Brown"
+      ],
+      "correctAnswer": "Caleb Quaye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22179",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band featuring Nigel Olsson recorded Elton John and Bernie Taupin's Turn to Me in 1969?",
+      "answers": [
+        "Hookfoot",
+        "Plastic Penny",
+        "Bluesology",
+        "Spencer Davis Group"
+      ],
+      "correctAnswer": "Plastic Penny",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22180",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which county contains the village that inspired the title When I Was Tealby Abbey?",
+      "answers": [
+        "Kent",
+        "Norfolk",
+        "Lincolnshire",
+        "Somerset"
+      ],
+      "correctAnswer": "Lincolnshire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22181",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which drummer played on the original sessions for Regimental Sgt. Zippo?",
+      "answers": [
+        "Nigel Olsson",
+        "Roger Pope",
+        "Ray Cooper",
+        "Dave Hynes"
+      ],
+      "correctAnswer": "Dave Hynes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22182",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Beatles album influenced the title of Elton John's Regimental Sgt. Zippo?",
+      "answers": [
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "Revolver",
+        "Rubber Soul",
+        "Abbey Road"
+      ],
+      "correctAnswer": "Sgt. Pepper's Lonely Hearts Club Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early recordings",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22183",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which music paper carried the Liberty Records talent advertisement that led to Elton John meeting Bernie Taupin?",
+      "answers": [
+        "Melody Maker",
+        "New Musical Express",
+        "Record Mirror",
+        "Sounds"
+      ],
+      "correctAnswer": "New Musical Express",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early history",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22184",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Hertfordshire town did Bluesology record their early single Come Back Baby?",
+      "answers": [
+        "Watford",
+        "St Albans",
+        "Rickmansworth",
+        "Hertford"
+      ],
+      "correctAnswer": "Rickmansworth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Early history",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Complete early catalogue, detailed track and B-side coverage, chart history, awards, tours, collaborators, theatre including Tammy Faye, film and documentary credits; check 2024–2026 award archives and reissues; review all prior source tags and facts; licensed pictures and missing titles; full cross-bank ID and semantic checks. Future releases excluded."
+    "Further album tracks and B-sides, international charts, awards, concerts, collaborations, theatre and film; review source links and earlier facts including conflicting official Your Song single B-side information; licensed pictures and missing titles; full cross-bank ID and semantic validation."
   ]
 }
