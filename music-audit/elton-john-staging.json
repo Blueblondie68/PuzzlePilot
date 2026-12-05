@@ -17606,6 +17606,20 @@
       "confirmedDuplicates": 0,
       "method": "Reopened all nine existing local screen reports. Extracted pairs with equal normalized nonnumeric answers and reviewed their question wording across all 668 stage IDs; this includes previously reviewed pairs and is not a count of exclusively new reviews. Also searched equal digit-only answers for selected Elton-related names and song titles in archive prompts, with zero hits for those selected terms.",
       "notes": "Shared answers concerned distinct works, recordings, credits, performances, venues or unrelated uses of the same word. In particular Dido's original Stan collaboration and the question about Elton singing her part at the 2001 Grammys are related but ask distinct facts. Remaining numeric and differing-answer lower-ranked candidates and other staging/picture comparisons not signed off. No questions changed; no live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Consolidated same-numeric-answer archive candidate triage",
+      "comparedStageBlob": "59026cc0f37d65291941133e36814b26a1867fdf",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "flaggedEqualDigitOnlyAnswerPairs": 1039,
+      "affectedStageQuestions": 89,
+      "pairsWithSharedNonTemplateTokens": 65,
+      "confirmedDuplicatesInReviewedSubset": 0,
+      "method": "Read all nine local screen reports; extracted equal digit-only answer pairs. Removed English stop words and common chart/release/award/performance question-template words before checking shared alphabetic tokens. Individually reviewed all 65 pairs with surviving shared tokens; 974 others had no shared tokens under that filter and were triaged algorithmically, not individually adjudicated.",
+      "notes": "Reviewed overlaps include Breaking Hearts versus Future Hearts, unrelated love-song chart peaks, different Hall of Fame inductees, and coincidental common words. No duplicates identified in the reviewed subset. This is targeted triage, not exhaustive semantic clearance: paraphrases without shared tokens may evade it. Differing-answer candidates, remaining staging comparisons and picture checks remain open. All questions and IDs unchanged; no live connection."
     }
   ]
 }
