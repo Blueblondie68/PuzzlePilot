@@ -1,0 +1,489 @@
+// PuzzlePilot — Pack 935: Get Shorty / Be Cool films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15352",
+        "question": "What is Chili Palmer’s line of work when Get Shorty begins?",
+        "answers": [
+            "Collecting debts for loan sharks",
+            "Working as a casino dealer",
+            "Directing horror films",
+            "Managing musicians"
+        ],
+        "correctAnswer": "Collecting debts for loan sharks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15353",
+        "question": "Who fakes his death after missing a flight that crashes in Get Shorty?",
+        "answers": [
+            "Leo Devoe",
+            "Ray Barboni",
+            "Harry Zimm",
+            "Bo Catlett"
+        ],
+        "correctAnswer": "Leo Devoe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15354",
+        "question": "What type of films has Harry Zimm been making before Chili approaches him in Get Shorty?",
+        "answers": [
+            "Low-budget horror films",
+            "Romantic comedies",
+            "Documentaries",
+            "Westerns"
+        ],
+        "correctAnswer": "Low-budget horror films",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15355",
+        "question": "Where has Bo Catlett stashed the money that the DEA has under surveillance in Get Shorty?",
+        "answers": [
+            "A bank’s night deposit box",
+            "A studio dressing room",
+            "A hotel room safe",
+            "An airport locker"
+        ],
+        "correctAnswer": "An airport locker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15356",
+        "question": "Who plays horror producer Harry Zimm in Get Shorty?",
+        "answers": [
+            "Dennis Farina",
+            "Gene Hackman",
+            "Delroy Lindo",
+            "Danny DeVito"
+        ],
+        "correctAnswer": "Gene Hackman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15357",
+        "question": "Who plays the film star Martin Weir in Get Shorty?",
+        "answers": [
+            "Gene Hackman",
+            "Danny DeVito",
+            "James Gandolfini",
+            "John Travolta"
+        ],
+        "correctAnswer": "Danny DeVito",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15358",
+        "question": "Who plays actor Karen Flores in Get Shorty?",
+        "answers": [
+            "Rene Russo",
+            "Christina Milian",
+            "Uma Thurman",
+            "Bette Midler"
+        ],
+        "correctAnswer": "Rene Russo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15359",
+        "question": "Who plays Bo Catlett’s enforcer Bear in Get Shorty?",
+        "answers": [
+            "James Gandolfini",
+            "Delroy Lindo",
+            "Dennis Farina",
+            "Jon Gries"
+        ],
+        "correctAnswer": "James Gandolfini",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15360",
+        "question": "Who directed Get Shorty?",
+        "answers": [
+            "Barry Sonnenfeld",
+            "Barry Levinson",
+            "Steven Soderbergh",
+            "F. Gary Gray"
+        ],
+        "correctAnswer": "Barry Sonnenfeld",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15361",
+        "question": "Who adapted Elmore Leonard’s novel for Get Shorty?",
+        "answers": [
+            "Peter Steinfeld",
+            "Scott Frank",
+            "David Mamet",
+            "Robert Towne"
+        ],
+        "correctAnswer": "Scott Frank",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15362",
+        "question": "Who composed the score for Get Shorty?",
+        "answers": [
+            "Thomas Newman",
+            "John Powell",
+            "John Lurie",
+            "Danny Elfman"
+        ],
+        "correctAnswer": "John Lurie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15363",
+        "question": "For which film did John Travolta win a Golden Globe for playing Chili Palmer?",
+        "answers": [
+            "Get Shorty",
+            "Primary Colors",
+            "Be Cool",
+            "Pulp Fiction"
+        ],
+        "correctAnswer": "Get Shorty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Awards",
+            "Source: https://goldenglobes.com/film/get-shorty/"
+        ]
+    },
+    {
+        "id": "film_15364",
+        "question": "Whose record company does Chili help run after Tommy Athens is murdered in Be Cool?",
+        "answers": [
+            "Edie Athens’s",
+            "Nick Carr’s",
+            "Raji’s",
+            "Linda Moon’s"
+        ],
+        "correctAnswer": "Edie Athens’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15365",
+        "question": "Which producer is owed money by Tommy Athens’s record company in Be Cool?",
+        "answers": [
+            "Sin LaSalle",
+            "Nick Carr",
+            "Raji",
+            "Steven Tyler"
+        ],
+        "correctAnswer": "Sin LaSalle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15366",
+        "question": "What does Raji’s bodyguard Elliot want to become in Be Cool?",
+        "answers": [
+            "An actor",
+            "A professional wrestler",
+            "A record producer",
+            "A nightclub manager"
+        ],
+        "correctAnswer": "An actor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15367",
+        "question": "Who plays the singer Linda Moon in Be Cool?",
+        "answers": [
+            "Christina Milian",
+            "Beyoncé Knowles",
+            "Alicia Keys",
+            "Fergie"
+        ],
+        "correctAnswer": "Christina Milian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15368",
+        "question": "Who plays Tommy’s widow Edie Athens in Be Cool?",
+        "answers": [
+            "Uma Thurman",
+            "Arielle Kebbel",
+            "Rene Russo",
+            "Debi Mazar"
+        ],
+        "correctAnswer": "Uma Thurman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15369",
+        "question": "Who plays Linda’s manager Raji in Be Cool?",
+        "answers": [
+            "Vince Vaughn",
+            "Cedric the Entertainer",
+            "Harvey Keitel",
+            "Gregory Alan Williams"
+        ],
+        "correctAnswer": "Vince Vaughn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15370",
+        "question": "Who plays Elliot in Be Cool?",
+        "answers": [
+            "André Benjamin",
+            "Vince Vaughn",
+            "Dwayne Johnson",
+            "Steven Tyler"
+        ],
+        "correctAnswer": "Dwayne Johnson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15371",
+        "question": "Who directed Be Cool?",
+        "answers": [
+            "John Singleton",
+            "Barry Sonnenfeld",
+            "Brett Ratner",
+            "F. Gary Gray"
+        ],
+        "correctAnswer": "F. Gary Gray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15372",
+        "question": "With which band does Linda Moon perform ‘Cryin’’ in Be Cool?",
+        "answers": [
+            "Def Leppard",
+            "Bon Jovi",
+            "Aerosmith",
+            "Guns N’ Roses"
+        ],
+        "correctAnswer": "Aerosmith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15373",
+        "question": "Who composed the original score for Be Cool?",
+        "answers": [
+            "John Powell",
+            "Rolfe Kent",
+            "John Lurie",
+            "Mark Mancina"
+        ],
+        "correctAnswer": "John Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    }
+];

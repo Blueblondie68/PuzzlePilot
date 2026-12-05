@@ -374,3 +374,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 933 — Garfield
 
 34 new questions, IDs `film_15318`–`film_15351`. Covers the six released features and the twelve stand-alone animated television specials from 1982 to 1991. The recurring television series and multi-property clip programmes remain separate.
+
+### Pack 935 — Get Shorty / Be Cool
+
+22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.
