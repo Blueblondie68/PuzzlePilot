@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1975 with additional concerts, early history, film, collaborations and Rocket Records; source recheck of selected preceding questions completed; full factual and cross-bank validation outstanding; not connected.",
+  "status": "Research draft expanded through 1979 studio albums, Thom Bell sessions, singles and selected concert history; staging-local validation passed; cross-bank and final factual review outstanding; not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21733",
+    "last": "music_21781",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -3303,9 +3303,1113 @@
         "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21734",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John studio album was the first released on his own Rocket Records label?",
+      "answers": [
+        "Blue Moves",
+        "Caribou",
+        "Rock of the Westies",
+        "A Single Man"
+      ],
+      "correctAnswer": "Blue Moves",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21735",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Blue Moves reach on both the UK albums chart and the US Billboard 200?",
+      "answers": [
+        "1",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21736",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the first single taken from Blue Moves?",
+      "answers": [
+        "Crazy Water",
+        "Chameleon",
+        "Sorry Seems to Be the Hardest Word",
+        "Bite Your Lip (Get Up and Dance)"
+      ],
+      "correctAnswer": "Sorry Seems to Be the Hardest Word",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21737",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Blue Moves instrumental appears just before the album's final track?",
+      "answers": [
+        "Your Starter For…",
+        "Out of the Blue",
+        "Reverie",
+        "Theme from a Non-Existent TV Series"
+      ],
+      "correctAnswer": "Theme from a Non-Existent TV Series",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21738",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Cage the ___.",
+      "answers": [
+        "Songbird",
+        "Sparrow",
+        "Blackbird",
+        "Nightingale"
+      ],
+      "correctAnswer": "Songbird",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21739",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Canadian city did Elton John record the basic tracks for Blue Moves?",
+      "answers": [
+        "Vancouver",
+        "Toronto",
+        "Montreal",
+        "Ottawa"
+      ],
+      "correctAnswer": "Toronto",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21740",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which guitarist composed the opening instrumental Your Starter For… on Blue Moves?",
+      "answers": [
+        "Davey Johnstone",
+        "Eric Clapton",
+        "Caleb Quaye",
+        "Mick Ronson"
+      ],
+      "correctAnswer": "Caleb Quaye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21741",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which pair of jazz musicians prepared horn parts for Blue Moves while visiting Elton's Toronto hotel?",
+      "answers": [
+        "The Blues Brothers",
+        "The Everly Brothers",
+        "The Walker Brothers",
+        "The Brecker Brothers"
+      ],
+      "correctAnswer": "The Brecker Brothers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21742",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Blue Moves track developed from an instrumental studio jam by Elton's band?",
+      "answers": [
+        "Out of the Blue",
+        "Tonight",
+        "Crazy Water",
+        "Idol"
+      ],
+      "correctAnswer": "Out of the Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21743",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which bassist played alongside Elton on the original basic recording of Sorry Seems to Be the Hardest Word?",
+      "answers": [
+        "Dee Murray",
+        "Kenny Passarelli",
+        "John Deacon",
+        "Herbie Flowers"
+      ],
+      "correctAnswer": "Kenny Passarelli",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21744",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many weeks did the original Don't Go Breaking My Heart spend at number one in the UK?",
+      "answers": [
+        "2",
+        "4",
+        "6",
+        "9"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21745",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrument did Elton play on the original recording of Don't Go Breaking My Heart while James Newton Howard played acoustic piano?",
+      "answers": [
+        "Organ",
+        "Harpsichord",
+        "Accordion",
+        "Electric piano"
+      ],
+      "correctAnswer": "Electric piano",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21746",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Ivor Novello category did Don't Go Breaking My Heart win in 1977?",
+      "answers": [
+        "Best Pop Song",
+        "Best Film Score",
+        "Best Contemporary Song",
+        "Best Instrumental"
+      ],
+      "correctAnswer": "Best Pop Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21747",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which animated Disney character performed Don't Go Breaking My Heart with Elton in a 1988 television special?",
+      "answers": [
+        "Daisy Duck",
+        "Minnie Mouse",
+        "Snow White",
+        "Cinderella"
+      ],
+      "correctAnswer": "Minnie Mouse",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.eltonjohn.com/stories/dgbmh-anniversary"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21748",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which pen name did Bernie Taupin use for the original Don't Go Breaking My Heart songwriting credit?",
+      "answers": [
+        "Ann Orson",
+        "Johnny Silver",
+        "Carte Blanche",
+        "Winston O’Boogie"
+      ],
+      "correctAnswer": "Carte Blanche",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Songwriting",
+        "Source: https://www.eltonjohn.com/stories/dont-go-breaking-my-heart-turns-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21749",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1978 Elton John studio album marked his first full album without any Bernie Taupin co-written songs?",
+      "answers": [
+        "Blue Moves",
+        "Victim of Love",
+        "21 at 33",
+        "A Single Man"
+      ],
+      "correctAnswer": "A Single Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21750",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who was Elton John's principal new lyricist on A Single Man?",
+      "answers": [
+        "Gary Osborne",
+        "Tim Rice",
+        "Tom Robinson",
+        "Judie Tzuke"
+      ],
+      "correctAnswer": "Gary Osborne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21751",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who co-produced A Single Man with Elton John?",
+      "answers": [
+        "Gus Dudgeon",
+        "Clive Franks",
+        "Pete Bellotte",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "Clive Franks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21752",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Cookham recording studio was A Single Man recorded?",
+      "answers": [
+        "The Manor",
+        "Trident",
+        "The Mill",
+        "The Town House"
+      ],
+      "correctAnswer": "The Mill",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21753",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK albums chart peak of A Single Man?",
+      "answers": [
+        "1",
+        "3",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21754",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which short instrumental immediately precedes Song for Guy on A Single Man?",
+      "answers": [
+        "Reverie",
+        "Madness",
+        "Georgia",
+        "Shooting Star"
+      ],
+      "correctAnswer": "Reverie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21755",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song closes the original A Single Man album?",
+      "answers": [
+        "Part-Time Love",
+        "Song for Guy",
+        "Shine on Through",
+        "Big Dipper"
+      ],
+      "correctAnswer": "Song for Guy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21756",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Part-Time Love in 1978?",
+      "answers": [
+        "4",
+        "8",
+        "15",
+        "25"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/elton-john-part-time-love/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21757",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Song for Guy reach on the UK singles chart in 1979?",
+      "answers": [
+        "1",
+        "8",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/elton-john-song-for-guy/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21758",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which US city did Elton John record his 1977 sessions with producer Thom Bell?",
+      "answers": [
+        "Seattle",
+        "Philadelphia",
+        "Detroit",
+        "Memphis"
+      ],
+      "correctAnswer": "Seattle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21759",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which entertainer owned Kaye-Smith Studios at the time Elton John recorded there with Thom Bell?",
+      "answers": [
+        "Bob Hope",
+        "Danny Kaye",
+        "Dean Martin",
+        "Frank Sinatra"
+      ],
+      "correctAnswer": "Danny Kaye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21760",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which rock band later bought the recording facility used for Elton John's 1977 Thom Bell sessions?",
+      "answers": [
+        "Fleetwood Mac",
+        "Journey",
+        "Heart",
+        "Boston"
+      ],
+      "correctAnswer": "Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21761",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John single from the Thom Bell Sessions reached number nine on the Billboard Hot 100 in 1979?",
+      "answers": [
+        "Are You Ready for Love",
+        "Three Way Love Affair",
+        "Shine on Through",
+        "Mama Can't Buy You Love"
+      ],
+      "correctAnswer": "Mama Can't Buy You Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21762",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year were all six of Elton John's 1977 Thom Bell recordings first issued together?",
+      "answers": [
+        "1989",
+        "1977",
+        "1979",
+        "2003"
+      ],
+      "correctAnswer": "1989",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21763",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the first collaboration between Elton John and Gary Osborne?",
+      "answers": [
+        "Part-Time Love",
+        "Shine on Through",
+        "Little Jeannie",
+        "Blue Eyes"
+      ],
+      "correctAnswer": "Shine on Through",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21764",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which soul group provided John Edwards and Bobby Smith as vocal contributors to the original Thom Bell mix of Are You Ready for Love?",
+      "answers": [
+        "The Stylistics",
+        "The Delfonics",
+        "The Spinners",
+        "The O'Jays"
+      ],
+      "correctAnswer": "The Spinners",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21765",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which record label issued the 2003 UK number one re-release of Are You Ready for Love?",
+      "answers": [
+        "Rocket Records",
+        "Chrysalis",
+        "Motown",
+        "Southern Fried Records"
+      ],
+      "correctAnswer": "Southern Fried Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21766",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's disco album Victim of Love?",
+      "answers": [
+        "Pete Bellotte",
+        "Giorgio Moroder",
+        "Gus Dudgeon",
+        "Thom Bell"
+      ],
+      "correctAnswer": "Pete Bellotte",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21767",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Chuck Berry song did Elton John cover as the opening track on Victim of Love?",
+      "answers": [
+        "Roll Over Beethoven",
+        "Johnny B. Goode",
+        "Maybellene",
+        "Sweet Little Sixteen"
+      ],
+      "correctAnswer": "Johnny B. Goode",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21768",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which musician arranged Elton John's 1979 album Victim of Love?",
+      "answers": [
+        "Paul Buckmaster",
+        "Del Newman",
+        "Thor Baldursson",
+        "James Newton Howard"
+      ],
+      "correctAnswer": "Thor Baldursson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21769",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which German city were sessions for Victim of Love held at Musicland Studios?",
+      "answers": [
+        "Berlin",
+        "Hamburg",
+        "Frankfurt",
+        "Munich"
+      ],
+      "correctAnswer": "Munich",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21770",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title from Victim of Love: Warm Love in a Cold ___.",
+      "answers": [
+        "World",
+        "Night",
+        "City",
+        "Room"
+      ],
+      "correctAnswer": "World",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21771",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which 1979 studio album did Elton John neither write songs nor play instruments?",
+      "answers": [
+        "A Single Man",
+        "Victim of Love",
+        "Blue Moves",
+        "21 at 33"
+      ],
+      "correctAnswer": "Victim of Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://storede.eltonjohn.com/en/products/elton-john-victim-of-love"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21772",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which north London theatre hosted Elton John and Ray Cooper's first two-man concert residency in 1977?",
+      "answers": [
+        "London Palladium",
+        "Dominion Theatre",
+        "Rainbow Theatre",
+        "Royal Albert Hall"
+      ],
+      "correctAnswer": "Rainbow Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21773",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many consecutive shows did Elton John and Ray Cooper perform at the Rainbow Theatre in May 1977?",
+      "answers": [
+        "3",
+        "10",
+        "14",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21774",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was Live from the Rainbow Theatre with Ray Cooper issued for Record Store Day?",
+      "answers": [
+        "2025",
+        "2017",
+        "2020",
+        "2023"
+      ],
+      "correctAnswer": "2025",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21775",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two Soviet cities hosted Elton John and Ray Cooper's 1979 concert tour?",
+      "answers": [
+        "Kiev and Moscow",
+        "Leningrad and Moscow",
+        "Minsk and Odessa",
+        "Leningrad and Riga"
+      ],
+      "correctAnswer": "Leningrad and Moscow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21776",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many concerts did Elton John and Ray Cooper perform in the Soviet Union in 1979?",
+      "answers": [
+        "2",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21777",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Beatles song did Soviet authorities reportedly forbid Elton John to perform during his 1979 tour?",
+      "answers": [
+        "Get Back",
+        "Help!",
+        "Yesterday",
+        "Back in the U.S.S.R."
+      ],
+      "correctAnswer": "Back in the U.S.S.R.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21778",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of the documentary about Elton John's 1979 Soviet tour?",
+      "answers": [
+        "To Russia with Elton",
+        "Elton in the East",
+        "Across the Iron Curtain",
+        "A Single Man Abroad"
+      ],
+      "correctAnswer": "To Russia with Elton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21779",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Moscow venue supplied the recording later released as Live from Moscow 1979?",
+      "answers": [
+        "Bolshoi Theatre",
+        "Rossiya Hall",
+        "Kremlin Palace",
+        "Tchaikovsky Concert Hall"
+      ],
+      "correctAnswer": "Rossiya Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21780",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which BBC Radio 1 presenter introduced Elton John's live Moscow broadcast in May 1979?",
+      "answers": [
+        "John Peel",
+        "Tony Blackburn",
+        "Andy Peebles",
+        "Simon Bates"
+      ],
+      "correctAnswer": "Andy Peebles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21781",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Soviet state record label issued Elton John's A Single Man album following his 1979 tour?",
+      "answers": [
+        "Supraphon",
+        "Amiga",
+        "Hungaroton",
+        "Melodiya"
+      ],
+      "correctAnswer": "Melodiya",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Record labels",
+        "Source: https://www.eltonjohn.com/stories/live-in-moscow-1979-out-now"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; remaining 1970–1975 tracks, B-sides, awards, chart history and collaborations; chronological 1976 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
+    "Early singles and pre-fame recordings; detailed 1970–1979 tracks, B-sides, chart history, awards and collaborations; chronological 1980 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
   ]
 }
