@@ -595,5 +595,445 @@ module.exports = [
             "Documentary",
             "Source: https://en.wikipedia.org/wiki/His_Name_Was_Jason:_30_Years_of_Friday_the_13th"
         ]
+    },
+    {
+        "id": "film_15280",
+        "question": "Who plays the camp counsellor Brenda in Friday the 13th (1980)?",
+        "answers": [
+            "Jeannine Taylor",
+            "Laurie Bartram",
+            "Adrienne King",
+            "Robbi Morgan"
+        ],
+        "correctAnswer": "Laurie Bartram",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th",
+            "1980",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0080761/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15281",
+        "question": "Who plays Marcie, Jack’s girlfriend, in Friday the 13th (1980)?",
+        "answers": [
+            "Betsy Palmer",
+            "Laurie Bartram",
+            "Robbi Morgan",
+            "Jeannine Taylor"
+        ],
+        "correctAnswer": "Jeannine Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th",
+            "1980",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0080761/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15282",
+        "question": "Who plays the counsellor Terry in Friday the 13th Part 2?",
+        "answers": [
+            "Lauren-Marie Taylor",
+            "Kirsten Baker",
+            "Amy Steel",
+            "Marta Kober"
+        ],
+        "correctAnswer": "Kirsten Baker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part 2",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part 2",
+            "1981",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
+        ]
+    },
+    {
+        "id": "film_15283",
+        "question": "Who plays Chris’s boyfriend Rick in Friday the 13th Part III?",
+        "answers": [
+            "Larry Zerner",
+            "Jeffrey Rogers",
+            "Paul Kratka",
+            "David Katims"
+        ],
+        "correctAnswer": "Paul Kratka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part III",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part III",
+            "1982",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
+        ]
+    },
+    {
+        "id": "film_15284",
+        "question": "Who plays Sara in Friday the 13th: The Final Chapter?",
+        "answers": [
+            "Barbara Howard",
+            "Kimberly Beck",
+            "Joan Freeman",
+            "Judie Aronson"
+        ],
+        "correctAnswer": "Barbara Howard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: The Final Chapter",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: The Final Chapter",
+            "1984",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+        ]
+    },
+    {
+        "id": "film_15285",
+        "question": "Who plays Ethel, Pinehurst’s hostile neighbour, in Friday the 13th: A New Beginning?",
+        "answers": [
+            "Deborah Voorhees",
+            "Tiffany Helm",
+            "Carol Locatell",
+            "Melanie Kinnaman"
+        ],
+        "correctAnswer": "Carol Locatell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th: A New Beginning",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th: A New Beginning",
+            "1985",
+            "Cast",
+            "Source: https://fridaythe13thfilms.com/saga/cast_crew5/"
+        ]
+    },
+    {
+        "id": "film_15286",
+        "question": "Who plays the cemetery caretaker Martin in Friday the 13th Part VI: Jason Lives?",
+        "answers": [
+            "David Kagen",
+            "Bob Larkin",
+            "Alan Blumenfeld",
+            "Ron Palillo"
+        ],
+        "correctAnswer": "Bob Larkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VI: Jason Lives",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VI: Jason Lives",
+            "1986",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+        ]
+    },
+    {
+        "id": "film_15287",
+        "question": "Who plays Melissa, who competes with Tina for Nick’s attention in Friday the 13th Part VII: The New Blood?",
+        "answers": [
+            "Heidi Kozak",
+            "Susan Jennifer Sullivan",
+            "Lar Park-Lincoln",
+            "Susan Blu"
+        ],
+        "correctAnswer": "Susan Jennifer Sullivan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VII: The New Blood",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VII: The New Blood",
+            "1988",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
+        ]
+    },
+    {
+        "id": "film_15288",
+        "question": "Who plays student Eva Watanabe in Friday the 13th Part VIII: Jason Takes Manhattan?",
+        "answers": [
+            "Jensen Daggett",
+            "Sharlene Martin",
+            "Kelly Hu",
+            "Barbara Bingham"
+        ],
+        "correctAnswer": "Kelly Hu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VIII: Jason Takes Manhattan",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VIII: Jason Takes Manhattan",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
+        ]
+    },
+    {
+        "id": "film_15289",
+        "question": "Who plays diner employee Shelby in Jason Goes to Hell: The Final Friday?",
+        "answers": [
+            "Rusty Schwimmer",
+            "Leslie Jordan",
+            "Steven Culp",
+            "Richard Gant"
+        ],
+        "correctAnswer": "Leslie Jordan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0107254/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15290",
+        "question": "Who plays Janessa in Jason X?",
+        "answers": [
+            "Melyssa Ade",
+            "Lisa Ryder",
+            "Dov Tiefenbach",
+            "Lexa Doig"
+        ],
+        "correctAnswer": "Melyssa Ade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Cast",
+            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/"
+        ]
+    },
+    {
+        "id": "film_15291",
+        "question": "Who plays Tsunaron in Jason X?",
+        "answers": [
+            "Dov Tiefenbach",
+            "Chuck Campbell",
+            "Peter Mensah",
+            "Jonathan Potts"
+        ],
+        "correctAnswer": "Chuck Campbell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Cast",
+            "Source: https://fridaythe13thfilms.com/saga/cast_crewX/"
+        ]
+    },
+    {
+        "id": "film_15292",
+        "question": "Who plays Freeburg in Freddy vs. Jason?",
+        "answers": [
+            "Jason Ritter",
+            "Chris Marquette",
+            "Brendan Fletcher",
+            "Kyle Labine"
+        ],
+        "correctAnswer": "Kyle Labine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Freddy vs. Jason",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Freddy vs. Jason",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Freddy_vs._Jason"
+        ]
+    },
+    {
+        "id": "film_15293",
+        "question": "Who plays Bree, one of the visitors to Trent’s holiday house, in Friday the 13th (2009)?",
+        "answers": [
+            "Julianna Guill",
+            "Willa Ford",
+            "Danielle Panabaker",
+            "Amanda Righetti"
+        ],
+        "correctAnswer": "Julianna Guill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_15294",
+        "question": "Who plays Kyle in Jason Universe: Sweet Revenge?",
+        "answers": [
+            "Schuyler White",
+            "Tim James White",
+            "Toussaint Morrison",
+            "Chris Carlson"
+        ],
+        "correctAnswer": "Toussaint Morrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Universe: Sweet Revenge",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Universe: Sweet Revenge",
+            "2025",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt37467910/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15295",
+        "question": "Who plays Dana in Jason Universe: Sweet Revenge?",
+        "answers": [
+            "Natassia Wakey",
+            "Adrienne King",
+            "Kari Keegan",
+            "Ally Ioannides"
+        ],
+        "correctAnswer": "Natassia Wakey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Universe: Sweet Revenge",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Universe: Sweet Revenge",
+            "2025",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt37467910/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15296",
+        "question": "What crop has drawn Wade’s party to the woods in the prologue of Friday the 13th (2009)?",
+        "answers": [
+            "Wild mushrooms",
+            "Cannabis plants",
+            "Pumpkins",
+            "Blueberries"
+        ],
+        "correctAnswer": "Cannabis plants",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+        ]
+    },
+    {
+        "id": "film_15297",
+        "question": "What substance does Jason use to freeze Adrienne’s face in Jason X?",
+        "answers": [
+            "Refrigerated saline",
+            "Liquid helium",
+            "Liquid nitrogen",
+            "Dry ice"
+        ],
+        "correctAnswer": "Liquid nitrogen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason X",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason X",
+            "2001",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jason_X"
+        ]
+    },
+    {
+        "id": "film_15298",
+        "question": "Which Evil Dead artefact can be seen in the Voorhees house in Jason Goes to Hell: The Final Friday?",
+        "answers": [
+            "The Necronomicon",
+            "The Kandarian Dagger",
+            "Professor Knowby’s tape recorder",
+            "Ash’s chainsaw"
+        ],
+        "correctAnswer": "The Necronomicon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jason Goes to Hell: The Final Friday",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Jason Goes to Hell: The Final Friday",
+            "1993",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+        ]
+    },
+    {
+        "id": "film_15299",
+        "question": "Which Alice Cooper track besides ‘He’s Back’ appears on the soundtrack of Friday the 13th Part VI: Jason Lives?",
+        "answers": [
+            "School’s Out",
+            "Feed My Frankenstein",
+            "Poison",
+            "Teenage Frankenstein"
+        ],
+        "correctAnswer": "Teenage Frankenstein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Friday the 13th Part VI: Jason Lives",
+        "category": "Film",
+        "tags": [
+            "Friday the 13th franchise",
+            "Film: Friday the 13th Part VI: Jason Lives",
+            "1986",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+        ]
     }
 ];

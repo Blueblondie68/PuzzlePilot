@@ -363,6 +363,8 @@ Expansion added 12 questions, IDs `film_15268`–`film_15279`, for 43 total. Add
 
 27 new questions, IDs `film_15098`–`film_15124`. Supplement to Pack 918, covering distinct facts across the twelve features, the official Sweet Revenge short and documentary coverage. Pack 918 remains the main franchise pack. Previously audited character identities, plot beats and award facts were excluded from this supplemental set.
 
+Expansion added 20 questions, IDs `film_15280`–`film_15299`, for 47 total. Expanded the supplement through all twelve features and Sweet Revenge. Reviewed the added cast, storyline and music facts against both Packs 918 and 929, with the existing documentary coverage retained.
+
 ### Pack 931 — Frozen
 
 32 new questions, IDs `film_15125`–`film_15156`. Both released Disney animated features, the four narrative shorts, and the separately released LEGO Operation Puffins special. Northern Lights and Olaf Presents are episodic projects. The unrelated 2010 thriller and unreleased Disney sequels are outside this pack.
