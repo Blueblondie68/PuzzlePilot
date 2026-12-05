@@ -551,5 +551,269 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
         ]
+    },
+    {
+        "id": "film_14800",
+        "question": "Where does Sawyer meet prosthetics specialist Cameron McCarthy in Dolphin Tale?",
+        "answers": [
+            "The aquarium’s reception",
+            "A veterans’ hospital",
+            "A sports equipment manufacturer",
+            "A school science fair"
+        ],
+        "correctAnswer": "A veterans’ hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14801",
+        "question": "Who agrees to keep the marine facility open after the fundraiser in Dolphin Tale?",
+        "answers": [
+            "The real estate developer",
+            "Sawyer’s mother and cousin",
+            "The company that designed Winter’s tail",
+            "The state government"
+        ],
+        "correctAnswer": "The real estate developer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14802",
+        "question": "What does McCarthy call the soft material developed to protect Winter’s skin under the prosthesis in Dolphin Tale?",
+        "answers": [
+            "DolphinSkin",
+            "Marine Flex",
+            "Clearwater Foam",
+            "Winter’s Gel"
+        ],
+        "correctAnswer": "Winter’s Gel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14803",
+        "question": "Who plays Sawyer Nelson, the boy who finds Winter in Dolphin Tale?",
+        "answers": [
+            "Harry Connick Jr.",
+            "Nathan Gamble",
+            "Cozi Zuehlsdorff",
+            "Austin Stowell"
+        ],
+        "correctAnswer": "Nathan Gamble",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14804",
+        "question": "Who plays Reed Haskett, Clay’s father and Hazel’s grandfather, in Dolphin Tale?",
+        "answers": [
+            "Morgan Freeman",
+            "Frances Sternhagen",
+            "Michael Beach",
+            "Kris Kristofferson"
+        ],
+        "correctAnswer": "Kris Kristofferson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14805",
+        "question": "Who plays Sawyer’s swimmer cousin Kyle in Dolphin Tale?",
+        "answers": [
+            "Jim Fitzpatrick",
+            "Austin Stowell",
+            "Nathan Gamble",
+            "Austin Highsmith"
+        ],
+        "correctAnswer": "Austin Stowell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale"
+        ]
+    },
+    {
+        "id": "film_14806",
+        "question": "Who directed the first Dolphin Tale film?",
+        "answers": [
+            "Gary Ross",
+            "Frank Marshall",
+            "Simon Wincer",
+            "Charles Martin Smith"
+        ],
+        "correctAnswer": "Charles Martin Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale",
+            "2011",
+            "Production",
+            "Source: https://watch.afi.com/movie/dolphin-tale"
+        ]
+    },
+    {
+        "id": "film_14807",
+        "question": "Which filmmaker plays the aquarium inspector George Hatton in Dolphin Tale 2?",
+        "answers": [
+            "Nathan Gamble",
+            "Charles Martin Smith",
+            "Austin Stowell",
+            "Morgan Freeman"
+        ],
+        "correctAnswer": "Charles Martin Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale 2",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dolphin_Tale_2"
+        ]
+    },
+    {
+        "id": "film_14808",
+        "question": "Which working aquarium supplied the filming location for the aquarium scenes in Dolphin Tale 2?",
+        "answers": [
+            "Monterey Bay Aquarium",
+            "Clearwater Marine Aquarium",
+            "Georgia Aquarium",
+            "National Aquarium in Baltimore"
+        ],
+        "correctAnswer": "Clearwater Marine Aquarium",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale 2",
+            "2014",
+            "Filming locations",
+            "Source: https://www.americanhumane.org/production/dolphin-tale-2/"
+        ]
+    },
+    {
+        "id": "film_14809",
+        "question": "Which rescued dolphin appears as herself alongside Winter in Dolphin Tale 2?",
+        "answers": [
+            "Mavis",
+            "Hope",
+            "Panama",
+            "Mandy"
+        ],
+        "correctAnswer": "Hope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale 2",
+            "2014",
+            "Production",
+            "Source: https://www.americanhumane.org/production/dolphin-tale-2/"
+        ]
+    },
+    {
+        "id": "film_14810",
+        "question": "Who performs ‘You Got Me’ on the Dolphin Tale 2 soundtrack?",
+        "answers": [
+            "John Mayer",
+            "Gavin DeGraw",
+            "Mat Kearney",
+            "Jason Mraz"
+        ],
+        "correctAnswer": "Gavin DeGraw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale 2",
+            "2014",
+            "Music",
+            "Source: https://www.imdb.com/title/tt2978462/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14811",
+        "question": "Which cast member co-wrote ‘Brave Souls’ for Dolphin Tale 2 with Eric Berdon?",
+        "answers": [
+            "Ashley Judd",
+            "Cozi Zuehlsdorff",
+            "Bethany Hamilton",
+            "Austin Highsmith"
+        ],
+        "correctAnswer": "Cozi Zuehlsdorff",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dolphin Tale",
+        "category": "Film",
+        "tags": [
+            "Dolphin Tale franchise",
+            "Film: Dolphin Tale 2",
+            "2014",
+            "Music",
+            "Source: https://www.imdb.com/title/tt2978462/soundtrack/"
+        ]
     }
 ];

@@ -293,6 +293,8 @@ Deeper expansion added 20 questions, IDs `film_14780`–`film_14799`, for 59 tot
 
 Dolphin Tale (2011), Dolphin Tale 2 (2014). 25 questions, IDs `film_14235`–`film_14259`. Covers both theatrical films, the prosthetic-tail and fundraiser stories, Sawyer and Kyle, Winter’s pool mate, Mandy and Mavis, the SEA Semester subplot, the returning cast, both scores and the original film’s Genesis nomination. No same-fact candidates surfaced in the title and character comparison.
 
+Deeper expansion added 12 questions, IDs `film_14800`–`film_14811`, for 37 total. Expanded both films with the prosthetic fitting, supporting family and staff roles, the operating aquarium as a filming location, Hope’s participation and two songs. American Humane’s production account verifies the aquarium and dolphin credits.
+
 ### Pack 907 — Downton Abbey
 
 Downton Abbey (2019 film) (2019), Downton Abbey: A New Era (2022), Downton Abbey: The Grand Finale (2025). 40 questions, IDs `film_14260`–`film_14299`. Covers all three theatrical films, with the royal visit, staff takeover, Barrow and Ellis, the villa and sound-film subplots, Violet’s death, Mary’s divorce, the Levinson losses and the transfer of the estate. The existing television-related performer question tests a separate fact, and television episodes and specials remain outside film scope.
