@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 2000: studio and live releases, Aida, film soundtracks, selected honours. Staging-local ID, normalised wording and answer-format checks passed; cross-bank and final factual review outstanding. Not connected.",
+  "status": "Research draft expanded through 2006 with source-checked studio albums, music videos, theatre, residency and honours. Local ID, wording and answer-format checks passed. Cross-bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21968",
+    "last": "music_22012",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -8708,9 +8708,1021 @@
         "Source: https://www.eltonjohn.com/elton-john"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21969",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's 2001 album Songs from the West Coast?",
+      "answers": [
+        "Patrick Leonard",
+        "Greg Penny",
+        "Chris Thomas",
+        "Matt Still"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21970",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which arranger from Elton John's early career returned to work on Songs from the West Coast?",
+      "answers": [
+        "Del Newman",
+        "Paul Buckmaster",
+        "George Martin",
+        "Jeremy Lubbock"
+      ],
+      "correctAnswer": "Paul Buckmaster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21971",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of Songs from the West Coast?",
+      "answers": [
+        "1",
+        "5",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21972",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which single from Songs from the West Coast received a Grammy nomination for Best Male Pop Vocal Performance in 2002?",
+      "answers": [
+        "Original Sin",
+        "This Train Don't Stop There Anymore",
+        "Dark Diamond",
+        "I Want Love"
+      ],
+      "correctAnswer": "I Want Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21973",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens Songs from the West Coast?",
+      "answers": [
+        "The Emperor's New Clothes",
+        "Dark Diamond",
+        "American Triangle",
+        "Birds"
+      ],
+      "correctAnswer": "The Emperor's New Clothes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21974",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Ballad of the Boy in the Red ___.",
+      "answers": [
+        "Coat",
+        "Shoes",
+        "Hat",
+        "Car"
+      ],
+      "correctAnswer": "Shoes",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21975",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed Elton John's I Want Love music video?",
+      "answers": [
+        "David LaChapelle",
+        "Sophie Muller",
+        "Sam Taylor-Wood",
+        "Michel Gondry"
+      ],
+      "correctAnswer": "Sam Taylor-Wood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos and concerts",
+        "Source: https://www.eltonjohn.com/timelines/2000s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21976",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At the 2001 Grammy Awards, whose chorus vocals did Elton John perform during Eminem's Stan?",
+      "answers": [
+        "Faith Evans",
+        "Mary J. Blige",
+        "Christina Aguilera",
+        "Dido"
+      ],
+      "correctAnswer": "Dido",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos and concerts",
+        "Source: https://www.eltonjohn.com/timelines/2000s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21977",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which photographer and director collaborated with Elton on the concept for his Red Piano residency?",
+      "answers": [
+        "David LaChapelle",
+        "Herb Ritts",
+        "Anton Corbijn",
+        "David Bailey"
+      ],
+      "correctAnswer": "David LaChapelle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos and concerts",
+        "Source: https://www.eltonjohn.com/timelines/2000s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21978",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which London theatre did Billy Elliot the Musical officially open in May 2005?",
+      "answers": [
+        "Palace Theatre",
+        "Victoria Palace Theatre",
+        "London Palladium",
+        "Theatre Royal Drury Lane"
+      ],
+      "correctAnswer": "Victoria Palace Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos and concerts",
+        "Source: https://www.eltonjohn.com/timelines/2000s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21979",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which actress and singer plays the young concertgoer in Elton John's Original Sin video?",
+      "answers": [
+        "Hilary Duff",
+        "Britney Spears",
+        "Mandy Moore",
+        "Jessica Simpson"
+      ],
+      "correctAnswer": "Mandy Moore",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21980",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which classic Hollywood actress appeared alongside Elton and Mandy Moore in the Original Sin video?",
+      "answers": [
+        "Sophia Loren",
+        "Jane Fonda",
+        "Julie Andrews",
+        "Elizabeth Taylor"
+      ],
+      "correctAnswer": "Elizabeth Taylor",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21981",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2004 album did Elton John produce entirely himself?",
+      "answers": [
+        "Peachtree Road",
+        "The Captain & the Kid",
+        "Songs from the West Coast",
+        "The Union"
+      ],
+      "correctAnswer": "Peachtree Road",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21982",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American city inspired the name of Elton John's Peachtree Road album?",
+      "answers": [
+        "Memphis",
+        "Atlanta",
+        "Nashville",
+        "New Orleans"
+      ],
+      "correctAnswer": "Atlanta",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21983",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who arranged the vocals on Peachtree Road?",
+      "answers": [
+        "Bruce Johnston",
+        "Paul Buckmaster",
+        "Andraé Crouch",
+        "Graham Nash"
+      ],
+      "correctAnswer": "Andraé Crouch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21984",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which musician supplied the orchestral arrangements on Peachtree Road?",
+      "answers": [
+        "James Newton Howard",
+        "Del Newman",
+        "David Foster",
+        "Guy Babylon"
+      ],
+      "correctAnswer": "Guy Babylon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21985",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original US Billboard 200 peak of Peachtree Road?",
+      "answers": [
+        "17",
+        "3",
+        "8",
+        "25"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21986",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Peachtree Road track mentions the Mississippi city where Elvis Presley was born in its title?",
+      "answers": [
+        "Answer in the Sky",
+        "Porch Swing in Tupelo",
+        "Freaks in Love",
+        "Weight of the World"
+      ],
+      "correctAnswer": "Porch Swing in Tupelo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21987",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: All That I'm Allowed (I'm ___).",
+      "answers": [
+        "Grateful",
+        "Hopeful",
+        "Thankful",
+        "Sorry"
+      ],
+      "correctAnswer": "Thankful",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/peachtree-road"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21988",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1975 album is continued by Elton John's 2006 album The Captain & the Kid?",
+      "answers": [
+        "Rock of the Westies",
+        "Caribou",
+        "Blue Moves",
+        "Captain Fantastic and the Brown Dirt Cowboy"
+      ],
+      "correctAnswer": "Captain Fantastic and the Brown Dirt Cowboy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21989",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who co-produced The Captain & the Kid with Elton John?",
+      "answers": [
+        "Matt Still",
+        "Patrick Leonard",
+        "T Bone Burnett",
+        "Greg Penny"
+      ],
+      "correctAnswer": "Matt Still",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21990",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album was the first to feature both him and Bernie Taupin on its front cover?",
+      "answers": [
+        "Captain Fantastic and the Brown Dirt Cowboy",
+        "The Captain & the Kid",
+        "The Union",
+        "Peachtree Road"
+      ],
+      "correctAnswer": "The Captain & the Kid",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21991",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from The Captain & the Kid was issued as a radio single and reached number 19 on the US adult contemporary chart?",
+      "answers": [
+        "Tinderbox",
+        "Old '67",
+        "The Bridge",
+        "Blues Never Fade Away"
+      ],
+      "correctAnswer": "The Bridge",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21992",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of The Captain & the Kid?",
+      "answers": [
+        "1",
+        "3",
+        "12",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21993",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which US president is named in the opening track of The Captain & the Kid?",
+      "answers": [
+        "Richard Nixon",
+        "Jimmy Carter",
+        "Gerald Ford",
+        "Ronald Reagan"
+      ],
+      "correctAnswer": "Richard Nixon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21994",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Just Like Noah's ___.",
+      "answers": [
+        "Boat",
+        "Ark",
+        "Dove",
+        "Dream"
+      ],
+      "correctAnswer": "Ark",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21995",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote the lyrics for Elton John's Billy Elliot the Musical?",
+      "answers": [
+        "Tim Rice",
+        "Bernie Taupin",
+        "Lee Hall",
+        "Stephen Daldry"
+      ],
+      "correctAnswer": "Lee Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/billy-elliot-the-musical"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21996",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Elton John's own recording of Electricity in 2005?",
+      "answers": [
+        "1",
+        "8",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/billy-elliot-the-musical"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21997",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who supplied the orchestrations for the original London cast recording of Billy Elliot the Musical?",
+      "answers": [
+        "Martin Koch",
+        "Guy Babylon",
+        "Steve Margoshes",
+        "Paul Buckmaster"
+      ],
+      "correctAnswer": "Martin Koch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/billy-elliot-the-musical"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21998",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London recording facility was used for the original cast album of Billy Elliot the Musical?",
+      "answers": [
+        "Trident Studios",
+        "Angel Recording Studios",
+        "Abbey Road Studios",
+        "Olympic Studios"
+      ],
+      "correctAnswer": "Angel Recording Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/billy-elliot-the-musical"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21999",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original London cast recording of Billy Elliot the Musical?",
+      "answers": [
+        "Electricity",
+        "Shine",
+        "The Stars Look Down",
+        "Solidarity"
+      ],
+      "correctAnswer": "The Stars Look Down",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.eltonjohn.com/discography/billy-elliot-the-musical"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22000",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John musical won Best New Musical at the 2006 Laurence Olivier Awards?",
+      "answers": [
+        "Aida",
+        "Lestat",
+        "The Lion King",
+        "Billy Elliot the Musical"
+      ],
+      "correctAnswer": "Billy Elliot the Musical",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://officiallondontheatre.com/news/billy-gets-the-big-one-71571/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22001",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which three young actors jointly won the 2006 Olivier Award for their leading performances in Billy Elliot the Musical?",
+      "answers": [
+        "James Lomas, George Maguire and Liam Mower",
+        "Tom Holland, Layton Williams and Dean McCarthy",
+        "Jamie Bell, Stuart Wells and Adam Cooper",
+        "Hugh Panaro, Jim Stanek and Drew Sarich"
+      ],
+      "correctAnswer": "James Lomas, George Maguire and Liam Mower",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://playbill.com/article/billy-elliot-and-hedda-gabler-top-2006-olivier-awards-com-131075"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22002",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which author created the vampire characters on which Elton John and Bernie Taupin's musical Lestat is based?",
+      "answers": [
+        "Stephen King",
+        "Anne Rice",
+        "Bram Stoker",
+        "Mary Shelley"
+      ],
+      "correctAnswer": "Anne Rice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.ibdb.com/broadway-production/lestat-402876"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22003",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote the book for the musical Lestat?",
+      "answers": [
+        "Lee Hall",
+        "Tim Rice",
+        "Linda Woolverton",
+        "Julie Taymor"
+      ],
+      "correctAnswer": "Linda Woolverton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.ibdb.com/broadway-production/lestat-402876"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22004",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which theatre hosted the original 2006 Broadway production of Lestat?",
+      "answers": [
+        "Gershwin Theatre",
+        "New Amsterdam Theatre",
+        "Majestic Theatre",
+        "Palace Theatre"
+      ],
+      "correctAnswer": "Palace Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.ibdb.com/broadway-production/lestat-402876"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22005",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played the title character in Elton John and Bernie Taupin's original musical production of Lestat?",
+      "answers": [
+        "Hugh Panaro",
+        "Michael Crawford",
+        "Colm Wilkinson",
+        "John Barrowman"
+      ],
+      "correctAnswer": "Hugh Panaro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://playbill.com/article/hugh-panaro-is-lestat-in-broadway-bound-elton-john-bernie-taupin-musical-full-cast-unveiled-com-127643"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22006",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which costume designer received a Tony nomination for the 2006 musical Lestat?",
+      "answers": [
+        "Bob Mackie",
+        "Susan Hilferty",
+        "William Ivey Long",
+        "Catherine Zuber"
+      ],
+      "correctAnswer": "Susan Hilferty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://playbill.com/article/elton-john-and-bernie-taupins-lestat-to-close-on-broadway-may-28-com-132762"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22007",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which actress received a Tony nomination for her performance in Lestat?",
+      "answers": [
+        "Heather Headley",
+        "Idina Menzel",
+        "Carolee Carmello",
+        "Sutton Foster"
+      ],
+      "correctAnswer": "Carolee Carmello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://playbill.com/article/elton-john-and-bernie-taupins-lestat-to-close-on-broadway-may-28-com-132762"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22008",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Las Vegas casino did Elton John begin his Red Piano residency in 2004?",
+      "answers": [
+        "MGM Grand",
+        "The Venetian",
+        "Bellagio",
+        "Caesars Palace"
+      ],
+      "correctAnswer": "Caesars Palace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22009",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opened the regular Red Piano concert set list?",
+      "answers": [
+        "Bennie and the Jets",
+        "Rocket Man",
+        "Your Song",
+        "Philadelphia Freedom"
+      ],
+      "correctAnswer": "Bennie and the Jets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22010",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played bass in Elton John's Red Piano residency band?",
+      "answers": [
+        "Dee Murray",
+        "Bob Birch",
+        "Matt Bissonette",
+        "Kenny Passarelli"
+      ],
+      "correctAnswer": "Bob Birch",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22011",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton John receive the Kennedy Center Honor?",
+      "answers": [
+        "1998",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "correctAnswer": "2004",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22012",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which award did Billboard present to Elton John in 2006 for his live performance career?",
+      "answers": [
+        "Icon Award",
+        "Century Award",
+        "Artist of the Decade Award",
+        "Legend of Live Award"
+      ],
+      "correctAnswer": "Legend of Live Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–2000 tracks, B-sides, chart history, concerts, awards and collaborations; remaining 1997 tribute single and theatre/film details; chronological 2001 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
+    "Early singles and pre-fame recordings; detailed 1970–2006 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage; Red Piano show count omitted due to inconsistent official totals; chronological 2007 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
   ]
 }
