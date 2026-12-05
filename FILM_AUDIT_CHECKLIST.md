@@ -494,3 +494,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 973 — I Know What You Did Last Summer
 
 19 new questions, IDs `film_16043`–`film_16061`. Covers the four released features, with the streaming series separate. Packs 973–991 (odd) and IDs from film_16043 were checked across all seven branch heads before drafting, including both soap audit branches. Selected sequence after this pack: The Incredibles, Insidious, Ip Man, Jackass, Jack Reacher, Jack Ryan, Jaws, Johnny English and Jumanji.
+
+### Pack 975 — The Incredibles
+
+22 new questions, IDs `film_16062`–`film_16083`. Both released Pixar features and the three home-video shorts Jack-Jack Attack, Mr. Incredible and Pals and Auntie Edna. A future sequel and unrelated accompanying Pixar shorts remain separate.
