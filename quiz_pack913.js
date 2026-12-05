@@ -517,7 +517,7 @@ module.exports = [
             "Daniel Wu",
             "Huang Xiaoming"
         ],
-        "correctAnswer": "Max Zhang",
+        "correctAnswer": "Harry Shum Jr.",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Escape Plan: The Extractors",
@@ -616,6 +616,402 @@ module.exports = [
             "2019",
             "Music",
             "Source: https://filmmusicreporter.com/2019/05/28/victor-reyes-scoring-john-herzfelds-escape-plan-the-extractors/"
+        ]
+    },
+    {
+        "id": "film_15157",
+        "question": "What is Jessica Miller’s relationship to Victor Mannheim in Escape Plan (2013)?",
+        "answers": [
+            "She is his former wife",
+            "She is his sister",
+            "She is his niece",
+            "She is his daughter"
+        ],
+        "correctAnswer": "She is his daughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15158",
+        "question": "What vehicle takes Breslin and Rottmayer off the prison ship in Escape Plan (2013)?",
+        "answers": [
+            "A helicopter",
+            "A lifeboat",
+            "A submarine",
+            "A seaplane"
+        ],
+        "correctAnswer": "A helicopter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15159",
+        "question": "Who plays Dr Kyrie in Escape Plan (2013)?",
+        "answers": [
+            "Vincent D’Onofrio",
+            "Jim Caviezel",
+            "Sam Neill",
+            "Vinnie Jones"
+        ],
+        "correctAnswer": "Sam Neill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15160",
+        "question": "Who plays Warden Hobbes’s chief guard Drake in Escape Plan (2013)?",
+        "answers": [
+            "Vinnie Jones",
+            "Scott Adkins",
+            "Ray Stevenson",
+            "Jason Statham"
+        ],
+        "correctAnswer": "Vinnie Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15161",
+        "question": "Who plays the CIA operative Jessica Miller in Escape Plan (2013)?",
+        "answers": [
+            "Amy Ryan",
+            "Jaime King",
+            "Caitríona Balfe",
+            "Lydia Hull"
+        ],
+        "correctAnswer": "Caitríona Balfe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15162",
+        "question": "Who plays Abigail Ross in the original Escape Plan?",
+        "answers": [
+            "Lydia Hull",
+            "Amy Ryan",
+            "Jaime King",
+            "Caitríona Balfe"
+        ],
+        "correctAnswer": "Amy Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_(film)"
+        ]
+    },
+    {
+        "id": "film_15163",
+        "question": "What does the Zookeeper want from Yusheng in Escape Plan 2: Hades?",
+        "answers": [
+            "Access to Breslin’s office",
+            "The names of his former cellmates",
+            "His communications patents",
+            "His family’s bank account"
+        ],
+        "correctAnswer": "His communications patents",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan 2: Hades",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan 2: Hades",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
+        ]
+    },
+    {
+        "id": "film_15164",
+        "question": "Who plays Gregor Faust, the Zookeeper, in Escape Plan 2: Hades?",
+        "answers": [
+            "Titus Welliver",
+            "Wes Chatham",
+            "Chen Tang",
+            "Jesse Metcalfe"
+        ],
+        "correctAnswer": "Titus Welliver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan 2: Hades",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan 2: Hades",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
+        ]
+    },
+    {
+        "id": "film_15165",
+        "question": "Which Fall Out Boy member appears as Bug in Escape Plan 2: Hades?",
+        "answers": [
+            "Joe Trohman",
+            "Pete Wentz",
+            "Andy Hurley",
+            "Patrick Stump"
+        ],
+        "correctAnswer": "Pete Wentz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan 2: Hades",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan 2: Hades",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
+        ]
+    },
+    {
+        "id": "film_15166",
+        "question": "Which mixed martial artist plays the prisoner Akala in Escape Plan 2: Hades?",
+        "answers": [
+            "Tyron Woodley",
+            "Randy Couture",
+            "Georges St-Pierre",
+            "Quinton Jackson"
+        ],
+        "correctAnswer": "Tyron Woodley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan 2: Hades",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan 2: Hades",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
+        ]
+    },
+    {
+        "id": "film_15167",
+        "question": "Which US city served as a filming base for Escape Plan 2: Hades?",
+        "answers": [
+            "Memphis",
+            "Atlanta",
+            "Miami",
+            "Dallas"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan 2: Hades",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan 2: Hades",
+            "2018",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan_2:_Hades"
+        ]
+    },
+    {
+        "id": "film_15168",
+        "question": "In which Baltic country is Devil’s Station located in Escape Plan: The Extractors?",
+        "answers": [
+            "Latvia",
+            "Finland",
+            "Estonia",
+            "Lithuania"
+        ],
+        "correctAnswer": "Latvia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15169",
+        "question": "What hidden purpose did Lester’s USB drive serve in Escape Plan: The Extractors?",
+        "answers": [
+            "Unlocking all the cells",
+            "Jamming the rescue helicopter’s radio",
+            "Tracking the team to Abigail",
+            "Exposing Wu’s bank account"
+        ],
+        "correctAnswer": "Tracking the team to Abigail",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15170",
+        "question": "Which member of Zhang’s security team is shown alive in the sewers during the credits of Escape Plan: The Extractors?",
+        "answers": [
+            "Wong",
+            "Shen Lo",
+            "Bao Yung",
+            "Silva"
+        ],
+        "correctAnswer": "Bao Yung",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15171",
+        "question": "Who plays Daya Zhang in Escape Plan: The Extractors?",
+        "answers": [
+            "Lana Condor",
+            "Jamie Chung",
+            "Jessica Henwick",
+            "Malese Jow"
+        ],
+        "correctAnswer": "Malese Jow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15172",
+        "question": "Who plays Shen Lo in Escape Plan: The Extractors?",
+        "answers": [
+            "Daniel Bernhardt",
+            "Russell Wong",
+            "Max Zhang",
+            "Harry Shum Jr."
+        ],
+        "correctAnswer": "Max Zhang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15173",
+        "question": "Who plays Wu Zhang in Escape Plan: The Extractors?",
+        "answers": [
+            "Russell Wong",
+            "Boyang Yang",
+            "Max Zhang",
+            "Harry Shum Jr."
+        ],
+        "correctAnswer": "Russell Wong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan: The Extractors",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan: The Extractors",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Escape_Plan:_The_Extractors"
+        ]
+    },
+    {
+        "id": "film_15174",
+        "question": "Which category nominated Sylvester Stallone at the 2014 Razzies for Escape Plan, Bullet to the Head and Grudge Match?",
+        "answers": [
+            "Worst Actor",
+            "Worst Director",
+            "Worst Supporting Actor",
+            "Worst Screen Combo"
+        ],
+        "correctAnswer": "Worst Actor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Escape Plan",
+        "category": "Film",
+        "tags": [
+            "Escape Plan franchise",
+            "Film: Escape Plan",
+            "2013",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1211956/awards/"
         ]
     }
 ];

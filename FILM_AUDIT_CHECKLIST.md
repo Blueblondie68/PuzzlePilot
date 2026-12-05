@@ -315,6 +315,8 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 
 28 new questions, IDs `film_14844`–`film_14871`. All three features. Covers the Tomb, HADES and Devil’s Station, including the successive teams, betrayals, locations, directors and scores.
 
+Expansion added 18 questions, IDs `film_15157`–`film_15174`, for 46 total. Added the first film’s supporting cast and escape aftermath, HADES’s patent subplot and supporting cast, and the final film’s Latvian setting, deception and survivors. Added first-film award coverage and corrected the existing Bao Yung casting answer while retaining its ID.
+
 ### Pack 915 — Evil Dead
 
 40 new questions, IDs `film_14872`–`film_14911`. Covers the original proof-of-concept short and six released features through Evil Dead Burn. The television series and unreleased Evil Dead Wrath are outside this film pass.
