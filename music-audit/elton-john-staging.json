@@ -17583,6 +17583,29 @@
       "confirmedDuplicates": 0,
       "method": "Ran local semantic_screen.py against existing ZIP-derived bank.json. FNV-1a input checksum 4a3a6845 matched staging. Reviewed first two candidates per prompt (where present) and all candidates containing specified Elton-related artist/title keywords; union of 182 comparisons. Remaining lower-ranked comparisons not adjudicated.",
       "notes": "No duplicate identified among reviewed comparisons. Distinct artists and recordings, release facts versus chart or production credits, and different award nominations. Cumulative 668/668 screened; lower-ranked candidates from this and earlier batches remain open. Do not mark exhaustive semantic clearance or connect live. No written question changes."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Consolidated review of all flagged same-answer nonnumeric archive comparisons",
+      "comparedStageBlob": "45ee38be95ca0076fcbd00ce2a9ab182df681f87",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "candidateCountsByStageRange": {
+        "21592–21651": 33,
+        "21652–21771": 52,
+        "21772–21831": 26,
+        "21832–21891": 40,
+        "21892–21951": 45,
+        "21952–22011": 21,
+        "22012–22071": 27,
+        "22072–22131": 28,
+        "22132–22259": 42
+      },
+      "reviewedSameAnswerNonnumericCandidates": 314,
+      "confirmedDuplicates": 0,
+      "method": "Reopened all nine existing local screen reports. Extracted pairs with equal normalized nonnumeric answers and reviewed their question wording across all 668 stage IDs; this includes previously reviewed pairs and is not a count of exclusively new reviews. Also searched equal digit-only answers for selected Elton-related names and song titles in archive prompts, with zero hits for those selected terms.",
+      "notes": "Shared answers concerned distinct works, recordings, credits, performances, venues or unrelated uses of the same word. In particular Dido's original Stan collaboration and the question about Elton singing her part at the 2001 Grammys are related but ask distinct facts. Remaining numeric and differing-answer lower-ranked candidates and other staging/picture comparisons not signed off. No questions changed; no live connection."
     }
   ]
 }
