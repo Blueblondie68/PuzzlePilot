@@ -201,3 +201,7 @@ The proposed odd pack numbers 875–909 were checked against the seven GitHub br
 ### Pack 875 — Brother Bear
 
 Brother Bear (2003) and Brother Bear 2 (2006). 44 questions, IDs `film_13529`–`film_13572`. Covers the coming-of-age ceremony and revenge arc, the salmon run and reconciliation, Nita’s interrupted wedding, the amulet journey, both endings, supporting voices, animation production, music, and the original film’s Oscar and Annie recognition. No verified sequel award was identified. ID and normalised wording checks passed, and franchise title and character searches found no same-fact candidates.
+
+### Pack 877 — Bruce Almighty / Evan Almighty
+
+Bruce Almighty (2003), Evan Almighty (2007), and the three related 2008 Indian adaptations God Tussi Great Ho, Krishnarjuna and Arai En 305-il Kadavul. 55 questions, IDs `film_13573`–`film_13627`. Covers Bruce’s newsroom and prayer stories, Evan’s congressional and family arcs, the ark’s effects, music and awards, and the separate stories, cast and production of the Indian adaptations. The adaptations are documented as unofficial or loosely inspired. ID and wording checks passed, with no same-fact matches in the franchise title and character search.
