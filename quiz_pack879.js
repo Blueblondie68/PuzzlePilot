@@ -2003,5 +2003,1237 @@ module.exports = [
             "Awards",
             "Source: https://www.imdb.com/title/tt14513804/awards/"
         ]
+    },
+    {
+        "id": "film_14410",
+        "question": "Which device sought by the Scarab uses vibrations to destroy buildings in the 1944 Captain America serial?",
+        "answers": [
+            "The Atomic Projector",
+            "The Dynamic Vibrator",
+            "The Magnetic Ray",
+            "The Electronic Firebolt"
+        ],
+        "correctAnswer": "The Dynamic Vibrator",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
+        ]
+    },
+    {
+        "id": "film_14411",
+        "question": "Which second invention does the Scarab try to obtain after turning his attention away from the Dynamic Vibrator in the 1944 Captain America serial?",
+        "answers": [
+            "The Radio-Atomic Beam",
+            "The Magnetic Projector",
+            "The Ultrasonic Shield",
+            "The Electronic Firebolt"
+        ],
+        "correctAnswer": "The Electronic Firebolt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
+        ]
+    },
+    {
+        "id": "film_14412",
+        "question": "Which actor appears as Professor Lyman in the opening chapter of the 1944 Captain America serial?",
+        "answers": [
+            "Robert Frazer",
+            "Russell Hicks",
+            "Frank Reicher",
+            "George J. Lewis"
+        ],
+        "correctAnswer": "Frank Reicher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Captain_America_(1944_film_serial)"
+        ]
+    },
+    {
+        "id": "film_14413",
+        "question": "Which studio made the 1944 Captain America cliffhanger serial?",
+        "answers": [
+            "RKO Radio Pictures",
+            "Republic Pictures",
+            "Columbia Pictures",
+            "Universal Pictures"
+        ],
+        "correctAnswer": "Republic Pictures",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
+        ]
+    },
+    {
+        "id": "film_14414",
+        "question": "How many chapters make up the original 1944 Captain America serial?",
+        "answers": [
+            "12",
+            "18",
+            "10",
+            "15"
+        ],
+        "correctAnswer": "15",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
+        ]
+    },
+    {
+        "id": "film_14415",
+        "question": "What is the title of the final chapter of the 1944 Captain America serial?",
+        "answers": [
+            "The Purple Death",
+            "The Phantom of the Hills",
+            "The Fatal Transformation",
+            "The Toll of Doom"
+        ],
+        "correctAnswer": "The Toll of Doom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1944 serial)",
+            "1944",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(serial)"
+        ]
+    },
+    {
+        "id": "film_14416",
+        "question": "What weapon is Lou Brackett preparing to use in the first 1979 Captain America television film?",
+        "answers": [
+            "A rapid-ageing chemical",
+            "A neutron bomb",
+            "A microwave cannon",
+            "A satellite laser"
+        ],
+        "correctAnswer": "A neutron bomb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1979 television film)",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14417",
+        "question": "How does Steve overpower Brackett on the lorry carrying the bomb in the first 1979 Captain America film?",
+        "answers": [
+            "He shoots out the tyres with a pistol",
+            "He redirects the exhaust into the back of the lorry",
+            "He cuts the power to the lorry from his motorcycle",
+            "He jams the lorry’s brakes with his shield"
+        ],
+        "correctAnswer": "He redirects the exhaust into the back of the lorry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1979 television film)",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14418",
+        "question": "What kind of powered motorcycle does Dr Mills provide in the first 1979 Captain America film?",
+        "answers": [
+            "A steam-powered motorcycle",
+            "A jet-powered motorcycle",
+            "A solar-powered motorcycle",
+            "A pedal-powered motorcycle"
+        ],
+        "correctAnswer": "A jet-powered motorcycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1979 television film)",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14419",
+        "question": "Who plays the oilman Lou Brackett in the first 1979 Captain America television film?",
+        "answers": [
+            "Steve Forrest",
+            "Lance LeGault",
+            "Christopher Lee",
+            "Len Birman"
+        ],
+        "correctAnswer": "Steve Forrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1979 television film)",
+            "1979",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
+        ]
+    },
+    {
+        "id": "film_14420",
+        "question": "Which US television network first aired Reb Brown’s Captain America films in 1979?",
+        "answers": [
+            "CBS",
+            "ABC",
+            "PBS",
+            "NBC"
+        ],
+        "correctAnswer": "CBS",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1979 television film)",
+            "1979",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
+        ]
+    },
+    {
+        "id": "film_14421",
+        "question": "What is the name of Steve Rogers’s cat in Captain America II: Death Too Soon?",
+        "answers": [
+            "Garfield",
+            "Heathcliff",
+            "Sylvester",
+            "Felix"
+        ],
+        "correctAnswer": "Heathcliff",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America II: Death Too Soon",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14422",
+        "question": "How does Steve get out of his cell after the local police arrest him in Captain America II: Death Too Soon?",
+        "answers": [
+            "He picks the lock with a shoelace",
+            "He bends the bars",
+            "He has Pete steal the keys",
+            "He smuggles in his shield"
+        ],
+        "correctAnswer": "He bends the bars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America II: Death Too Soon",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14423",
+        "question": "Which animal does Steve give Pete to replace his lamb at the end of Captain America II: Death Too Soon?",
+        "answers": [
+            "A kitten",
+            "A pony",
+            "A puppy",
+            "A goat"
+        ],
+        "correctAnswer": "A puppy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America II: Death Too Soon",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14424",
+        "question": "What attachment lets Steve pursue Miguel from the air after jumping his motorcycle off the prison wall in Captain America II: Death Too Soon?",
+        "answers": [
+            "A rocket pack",
+            "A parachute",
+            "A rotor blade",
+            "A hang glider"
+        ],
+        "correctAnswer": "A hang glider",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America II: Death Too Soon",
+            "1979",
+            "Storyline",
+            "Source: https://psychodrivein.com/jamming-it-down-their-throats-captain-america-captain-america-2-1979/"
+        ]
+    },
+    {
+        "id": "film_14425",
+        "question": "Who plays Pete’s mother, Helen Moore, in Captain America II: Death Too Soon?",
+        "answers": [
+            "Katherine Justice",
+            "Heather Menzies",
+            "Connie Sellecca",
+            "Susan French"
+        ],
+        "correctAnswer": "Katherine Justice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America II: Death Too Soon",
+            "1979",
+            "Cast",
+            "Source: https://www.tvguide.com/movies/captain-america-ii-death-too-soon/cast/2030125373/"
+        ]
+    },
+    {
+        "id": "film_14426",
+        "question": "In which state does the missile crash after Steve diverts it from Washington in Captain America (1990)?",
+        "answers": [
+            "Alaska",
+            "Washington",
+            "Maine",
+            "Montana"
+        ],
+        "correctAnswer": "Alaska",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14427",
+        "question": "Which cause is President Kimball pursuing when the Red Skull moves against him in Captain America (1990)?",
+        "answers": [
+            "A ban on foreign travel",
+            "Universal military service",
+            "Environmental protection",
+            "A space exploration treaty"
+        ],
+        "correctAnswer": "Environmental protection",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14428",
+        "question": "What document helps Steve and Sharon discover the Red Skull’s birth name in Captain America (1990)?",
+        "answers": [
+            "Dr Vaselli’s diary",
+            "General Fleming’s field orders",
+            "A newspaper article by Sam Kolawetz",
+            "President Kimball’s school register"
+        ],
+        "correctAnswer": "Dr Vaselli’s diary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14429",
+        "question": "Who plays the adult Tom Kimball, the US president, in Captain America (1990)?",
+        "answers": [
+            "Ned Beatty",
+            "Michael Nouri",
+            "Darren McGavin",
+            "Ronny Cox"
+        ],
+        "correctAnswer": "Ronny Cox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14430",
+        "question": "Who plays the journalist Sam Kolawetz in Captain America (1990)?",
+        "answers": [
+            "Ronny Cox",
+            "Wayde Preston",
+            "Ned Beatty",
+            "Bill Mumy"
+        ],
+        "correctAnswer": "Ned Beatty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14431",
+        "question": "Who plays Valentina, the Red Skull’s daughter, in Captain America (1990)?",
+        "answers": [
+            "Kim Gillingham",
+            "Francesca Neri",
+            "Carla Cassola",
+            "Melinda Dillon"
+        ],
+        "correctAnswer": "Francesca Neri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14432",
+        "question": "Which then-existing country stood in for Italy during production of Captain America (1990)?",
+        "answers": [
+            "East Germany",
+            "Yugoslavia",
+            "Czechoslovakia",
+            "The Soviet Union"
+        ],
+        "correctAnswer": "Yugoslavia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America (1990)",
+            "1990",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+        ]
+    },
+    {
+        "id": "film_14433",
+        "question": "What fair do Steve and Bucky visit on the eve of Bucky’s deployment in Captain America: The First Avenger?",
+        "answers": [
+            "The Stark Technology and Motor Show",
+            "The New York International Toy Fair",
+            "The Chicago World’s Fair",
+            "The World Exposition of Tomorrow"
+        ],
+        "correctAnswer": "The World Exposition of Tomorrow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14434",
+        "question": "Which regiment’s capture prompts Steve to defy his orders and infiltrate a Hydra facility in Captain America: The First Avenger?",
+        "answers": [
+            "The 1st Cavalry Division",
+            "The 107th Infantry Regiment",
+            "The 442nd Infantry Regiment",
+            "The 101st Airborne Division"
+        ],
+        "correctAnswer": "The 107th Infantry Regiment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14435",
+        "question": "What is the name of the Hydra aircraft Steve brings down in the Arctic in Captain America: The First Avenger?",
+        "answers": [
+            "The Valkyrie",
+            "The Lemurian Star",
+            "The Blackbird",
+            "The Leviathan"
+        ],
+        "correctAnswer": "The Valkyrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14436",
+        "question": "Which metal does Howard Stark identify as the material of the plain round shield Steve chooses in Captain America: The First Avenger?",
+        "answers": [
+            "Adamantium",
+            "Tungsten",
+            "Vibranium",
+            "Titanium"
+        ],
+        "correctAnswer": "Vibranium",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14437",
+        "question": "Who plays the Hydra assassin Heinz Kruger in Captain America: The First Avenger?",
+        "answers": [
+            "JJ Feild",
+            "Toby Jones",
+            "Dominic Cooper",
+            "Richard Armitage"
+        ],
+        "correctAnswer": "Richard Armitage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14438",
+        "question": "Which actor plays the bowler-hatted Howling Commando Dum Dum Dugan in Captain America: The First Avenger?",
+        "answers": [
+            "Kenneth Choi",
+            "Derek Luke",
+            "Neal McDonough",
+            "Bruno Ricci"
+        ],
+        "correctAnswer": "Neal McDonough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14439",
+        "question": "Who plays the Howling Commando Gabe Jones in Captain America: The First Avenger?",
+        "answers": [
+            "Anthony Mackie",
+            "Kenneth Choi",
+            "Derek Luke",
+            "Neal McDonough"
+        ],
+        "correctAnswer": "Derek Luke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+        ]
+    },
+    {
+        "id": "film_14440",
+        "question": "Which northern English city doubled for parts of 1940s New York during the making of Captain America: The First Avenger?",
+        "answers": [
+            "Manchester",
+            "Sheffield",
+            "Leeds",
+            "Newcastle upon Tyne"
+        ],
+        "correctAnswer": "Manchester",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Filming locations",
+            "Source: https://www.visitmanchester.com/things-to-see-and-do/tours-sightseeing/walking-tours/manchester-film-tv-map/"
+        ]
+    },
+    {
+        "id": "film_14441",
+        "question": "Who wrote the lyrics to Alan Menken’s ‘Star Spangled Man’ for Captain America: The First Avenger?",
+        "answers": [
+            "Glenn Slater",
+            "David Zippel",
+            "Stephen Schwartz",
+            "Tim Rice"
+        ],
+        "correctAnswer": "David Zippel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The First Avenger",
+            "2011",
+            "Music",
+            "Source: https://www.movienco.co.uk/films/captain-america-the-first-avenger/soundtracks/"
+        ]
+    },
+    {
+        "id": "film_14442",
+        "question": "What is the name of the S.H.I.E.L.D. ship captured by Batroc’s mercenaries at the start of Captain America: The Winter Soldier?",
+        "answers": [
+            "The Excelsior",
+            "The Chitauri Chariot",
+            "The Lemurian Star",
+            "The Valkyrie"
+        ],
+        "correctAnswer": "The Lemurian Star",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14443",
+        "question": "What alias does Sharon Carter use when posing as Steve’s neighbour in Captain America: The Winter Soldier?",
+        "answers": [
+            "Christine",
+            "Natalie",
+            "Kate",
+            "Laura"
+        ],
+        "correctAnswer": "Kate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14444",
+        "question": "Where does Bucky go in the post-credits scene of Captain America: The Winter Soldier to learn about his past?",
+        "answers": [
+            "The Smithsonian",
+            "Camp Lehigh",
+            "The Triskelion",
+            "Arlington National Cemetery"
+        ],
+        "correctAnswer": "The Smithsonian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14445",
+        "question": "What does Natasha release publicly to expose Hydra in Captain America: The Winter Soldier?",
+        "answers": [
+            "The registration list for Project Rebirth",
+            "S.H.I.E.L.D.’s classified files",
+            "Ross’s medical records",
+            "A private message from Bucky"
+        ],
+        "correctAnswer": "S.H.I.E.L.D.’s classified files",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14446",
+        "question": "Who plays S.H.I.E.L.D. agent and Hydra mole Jasper Sitwell in Captain America: The Winter Soldier?",
+        "answers": [
+            "Maximiliano Hernández",
+            "Frank Grillo",
+            "Alan Dale",
+            "Callan Mulvey"
+        ],
+        "correctAnswer": "Maximiliano Hernández",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14447",
+        "question": "Which Ohio city doubled for much of Washington, DC, during the filming of Captain America: The Winter Soldier?",
+        "answers": [
+            "Cincinnati",
+            "Cleveland",
+            "Toledo",
+            "Dayton"
+        ],
+        "correctAnswer": "Cleveland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Filming locations",
+            "Source: https://www.clevelandfilm.com/film-news/news/2023/05/17/today-in-history-the-winter-soldier-comes-to-cleveland-axios-cleveland"
+        ]
+    },
+    {
+        "id": "film_14448",
+        "question": "Which Marvin Gaye album does Sam recommend to Steve in Captain America: The Winter Soldier?",
+        "answers": [
+            "What’s Going On",
+            "Here, My Dear",
+            "Trouble Man",
+            "Let’s Get It On"
+        ],
+        "correctAnswer": "Trouble Man",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: The Winter Soldier",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier"
+        ]
+    },
+    {
+        "id": "film_14449",
+        "question": "In which city is Bucky hiding when Steve tracks him down after the UN bombing in Captain America: Civil War?",
+        "answers": [
+            "Warsaw",
+            "Prague",
+            "Budapest",
+            "Bucharest"
+        ],
+        "correctAnswer": "Bucharest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14450",
+        "question": "Whom does Tony encounter after his MIT presentation in Captain America: Civil War, prompting him to reflect on casualties in Sokovia?",
+        "answers": [
+            "A doctor who treated Rhodey",
+            "An aid worker who helped him in Sokovia",
+            "A former technician from Ultron’s laboratory",
+            "The mother of a young man killed there"
+        ],
+        "correctAnswer": "The mother of a young man killed there",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14451",
+        "question": "Which member of Steve’s team grows to giant size at the airport in Captain America: Civil War?",
+        "answers": [
+            "Clint Barton",
+            "Scott Lang",
+            "Sam Wilson",
+            "Bucky Barnes"
+        ],
+        "correctAnswer": "Scott Lang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14452",
+        "question": "What does Steve leave behind after Tony tells him that Howard Stark made it in Captain America: Civil War?",
+        "answers": [
+            "His flight harness",
+            "His field radio",
+            "His shield",
+            "His helmet"
+        ],
+        "correctAnswer": "His shield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14453",
+        "question": "What emblem does Peter discover his web-shooter can project in the post-credits scene of Captain America: Civil War?",
+        "answers": [
+            "A silhouette of Iron Man",
+            "A Spider-Man signal",
+            "The Stark Industries logo",
+            "The Avengers logo"
+        ],
+        "correctAnswer": "A Spider-Man signal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14454",
+        "question": "Who plays US Secretary of State Thaddeus Ross in Captain America: Civil War?",
+        "answers": [
+            "Robert Redford",
+            "Harrison Ford",
+            "Tim Blake Nelson",
+            "William Hurt"
+        ],
+        "correctAnswer": "William Hurt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Civil_War"
+        ]
+    },
+    {
+        "id": "film_14455",
+        "question": "Which German airport provided second-unit footage for the airport confrontation in Captain America: Civil War?",
+        "answers": [
+            "Frankfurt Airport",
+            "Hamburg Airport",
+            "Leipzig/Halle Airport",
+            "Munich Airport"
+        ],
+        "correctAnswer": "Leipzig/Halle Airport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt3498820/locations"
+        ]
+    },
+    {
+        "id": "film_14456",
+        "question": "In which Saturn Awards category was Captain America: Civil War nominated in 2017 alongside other adaptations from comics?",
+        "answers": [
+            "Best Comic-to-Film Motion Picture",
+            "Best Animated Release",
+            "Best Fantasy Television Series",
+            "Best International Film"
+        ],
+        "correctAnswer": "Best Comic-to-Film Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Civil War",
+            "2016",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt3498820/awards/"
+        ]
+    },
+    {
+        "id": "film_14457",
+        "question": "What does the Red Skull call the army he plans to unleash in Iron Man & Captain America: Heroes United?",
+        "answers": [
+            "Chitauri Guards",
+            "Ultron Sentries",
+            "Winter Soldiers",
+            "Hydra Brutes"
+        ],
+        "correctAnswer": "Hydra Brutes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Iron Man & Captain America: Heroes United",
+            "2014",
+            "Storyline",
+            "Source: https://www.disneyplus.com/en-gb/browse/entity-591a6d39-3ab5-4e56-92b9-2a8ea9ed2344"
+        ]
+    },
+    {
+        "id": "film_14458",
+        "question": "Who voices Iron Man in Iron Man & Captain America: Heroes United?",
+        "answers": [
+            "Fred Tatasciore",
+            "Roger Craig Smith",
+            "Liam O’Brien",
+            "Adrian Pasdar"
+        ],
+        "correctAnswer": "Adrian Pasdar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Iron Man & Captain America: Heroes United",
+            "2014",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt3911200/"
+        ]
+    },
+    {
+        "id": "film_14459",
+        "question": "Who voices the Red Skull in Iron Man & Captain America: Heroes United?",
+        "answers": [
+            "David Kaye",
+            "Clancy Brown",
+            "Liam O’Brien",
+            "Adrian Pasdar"
+        ],
+        "correctAnswer": "Liam O’Brien",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Iron Man & Captain America: Heroes United",
+            "2014",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt3911200/"
+        ]
+    },
+    {
+        "id": "film_14460",
+        "question": "Which international dispute does the manipulation of US pilots provoke in Captain America: Brave New World?",
+        "answers": [
+            "A confrontation over ownership of the Raft",
+            "A confrontation over the Celestial Island",
+            "A confrontation over control of New Asgard",
+            "A confrontation over the Wakandan border"
+        ],
+        "correctAnswer": "A confrontation over the Celestial Island",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+        ]
+    },
+    {
+        "id": "film_14461",
+        "question": "Who visits Ross at the Raft after Sam speaks to him in Captain America: Brave New World?",
+        "answers": [
+            "Betty Ross",
+            "Ruth Bat-Seraph",
+            "Leila Taylor",
+            "Isaiah Bradley"
+        ],
+        "correctAnswer": "Betty Ross",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+        ]
+    },
+    {
+        "id": "film_14462",
+        "question": "Who plays Leila Taylor in Captain America: Brave New World?",
+        "answers": [
+            "Liv Tyler",
+            "Shira Haas",
+            "Xosha Roquemore",
+            "Rosa Salazar"
+        ],
+        "correctAnswer": "Xosha Roquemore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
+        ]
+    },
+    {
+        "id": "film_14463",
+        "question": "Who plays Sidewinder in Captain America: Brave New World?",
+        "answers": [
+            "Tim Blake Nelson",
+            "Takehiro Hira",
+            "Danny Ramirez",
+            "Giancarlo Esposito"
+        ],
+        "correctAnswer": "Giancarlo Esposito",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
+        ]
+    },
+    {
+        "id": "film_14464",
+        "question": "Who returns as Samuel Sterns in Captain America: Brave New World after playing him in The Incredible Hulk?",
+        "answers": [
+            "Ty Burrell",
+            "William Hurt",
+            "Tim Blake Nelson",
+            "Lou Ferrigno"
+        ],
+        "correctAnswer": "Tim Blake Nelson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Cast",
+            "Source: https://marvel.fandom.com/wiki/Captain_America:_Brave_New_World"
+        ]
+    },
+    {
+        "id": "film_14465",
+        "question": "Which Georgia city was a filming base for Captain America: Brave New World?",
+        "answers": [
+            "Atlanta",
+            "Savannah",
+            "Augusta",
+            "Macon"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Captain America",
+        "category": "Film",
+        "tags": [
+            "Captain America franchise",
+            "Film: Captain America: Brave New World",
+            "2025",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt14513804/locations/"
+        ]
     }
 ];

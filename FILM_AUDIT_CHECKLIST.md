@@ -214,6 +214,8 @@ Deeper expansion added 38 questions, IDs `film_14372`–`film_14409`, for 93 tot
 
 The 1944 Republic serial, both 1979 television films, the 1990 feature, all four released MCU Captain America features and Iron Man & Captain America: Heroes United (2014). 91 questions, IDs `film_13628`–`film_13718`. Covers nine titled releases, including the screen origins, villains, secondary characters, climaxes, cast, crew, music and verified feature award nominations. The 1953 serial reissue is covered with the original. Ensemble Avengers films and the Ultimate Avengers films remain in the Avengers audit. Related bank matches were checked for repeated facts, including Steve’s shield handover and the Ultimate Avengers voice casting.
 
+Deeper expansion added 56 questions, IDs `film_14410`–`film_14465`, for 147 total. Expanded all eight productions with the Scarab’s inventions and Republic chapter structure, both CBS films’ supporting stories, Pyun’s cast and Yugoslav production, the Howling Commandos, the MCU film locations and supporting roles, the soundtrack lyric credit, Saturn recognition, and the Heroes United voice cast. Related ensemble films remain in their existing packs. The separate unauthorised Turkish productions are not included in this filmography.
+
 
 ### Pack 881 — Cars
 
