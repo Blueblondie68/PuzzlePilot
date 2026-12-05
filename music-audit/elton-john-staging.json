@@ -17467,6 +17467,22 @@
       "confirmedDuplicates": 0,
       "method": "Same full-archive word and character TF-IDF candidate screening as preceding 60-question batch, including same-answer and reciprocal-answer candidates. FNV-1a input checksum 879fd75e matched staging. Reviewed output, with repeated chart templates grouped by distinct titles and chart facts.",
       "notes": "No confirmed duplicates; same release titles in existing questions generally ask artist identification rather than the new recording details, B-sides or credits. Examples: Kiki Dee duet partner versus Sugar on the Floor songwriter, Ray Cooper percussionist versus Honky Cat solo, and Erasure's Victim of Love versus Elton album credits. Similarity screening is not a proof of exhaustive semantic equivalence. Cumulative 180/668 screened by this method. Next music_21772. No question changes or live-bank connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 181–240",
+      "comparedStageBlob": "b77e7d1f3667054493dd8b7325cd7fe121d1351c",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21772",
+      "lastId": "music_21831",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 584,
+      "confirmedDuplicates": 0,
+      "method": "Same full-archive word and character TF-IDF candidate screening as preceding batches, with same-answer and reciprocal-answer candidates. FNV-1a checksum b0fcb9fb matches staging. Reviewed top four candidates per prompt and additional artist-related candidates; remaining lower-ranked generic template candidates not individually adjudicated.",
+      "notes": "No duplicate identified among reviewed candidates. Examples: Rainbow Theatre concerts for Queen and Alvin Lee versus Elton and Ray Cooper; Judie Tzuke's Stay with Me Till Dawn recording versus songwriting credit on 21 at 33; Stevie Wonder harmonica credits on different songs; unrelated group Passengers versus Elton's song. Full screening coverage now 240/668, not exhaustive semantic clearance. Next music_21832. No question changes or live connection."
     }
   ]
 }
