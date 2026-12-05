@@ -617,5 +617,357 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
         ]
+    },
+    {
+        "id": "film_15664",
+        "question": "What bureau employs Hellboy and Abe Sapien in Hellboy (2004)?",
+        "answers": [
+            "The Bureau of International Security",
+            "The Federal Bureau of Control",
+            "The Strategic Scientific Reserve",
+            "The Bureau for Paranormal Research and Defense"
+        ],
+        "correctAnswer": "The Bureau for Paranormal Research and Defense",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
+        ]
+    },
+    {
+        "id": "film_15665",
+        "question": "Who plays the resurrected Grigori Rasputin in Hellboy (2004)?",
+        "answers": [
+            "John Hurt",
+            "Karel Roden",
+            "Jeffrey Tambor",
+            "Ladislav Beran"
+        ],
+        "correctAnswer": "Karel Roden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2004",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
+        ]
+    },
+    {
+        "id": "film_15666",
+        "question": "Who plays the clockwork assassin Kroenen in Hellboy (2004)?",
+        "answers": [
+            "Rupert Evans",
+            "Doug Jones",
+            "Ladislav Beran",
+            "Karel Roden"
+        ],
+        "correctAnswer": "Ladislav Beran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2004",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
+        ]
+    },
+    {
+        "id": "film_15667",
+        "question": "Which Czech city served as a base for filming Guillermo del Toro’s Hellboy (2004)?",
+        "answers": [
+            "Prague",
+            "Plzeň",
+            "Olomouc",
+            "Brno"
+        ],
+        "correctAnswer": "Prague",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2004",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2004_film)"
+        ]
+    },
+    {
+        "id": "film_15668",
+        "question": "Who composed the original score for Hellboy Animated: Sword of Storms?",
+        "answers": [
+            "Danny Elfman",
+            "Christopher Drake",
+            "John Debney",
+            "Marco Beltrami"
+        ],
+        "correctAnswer": "Christopher Drake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy Animated: Sword of Storms",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy Animated: Sword of Storms",
+            "2006",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Sword_of_Storms"
+        ]
+    },
+    {
+        "id": "film_15669",
+        "question": "Who voices the vampire Erzsebet Ondrushko in Hellboy Animated: Blood and Iron?",
+        "answers": [
+            "Kath Soucie",
+            "Selma Blair",
+            "Cree Summer",
+            "Peri Gilpin"
+        ],
+        "correctAnswer": "Kath Soucie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy Animated: Blood and Iron",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy Animated: Blood and Iron",
+            "2007",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_Blood_and_Iron"
+        ]
+    },
+    {
+        "id": "film_15670",
+        "question": "Who directed the animated Hellboy short Iron Shoes?",
+        "answers": [
+            "Victor Cook",
+            "Tad Stones",
+            "Brian Taylor",
+            "Guillermo del Toro"
+        ],
+        "correctAnswer": "Victor Cook",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Iron Shoes",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Iron Shoes",
+            "2007",
+            "Production",
+            "Source: https://evolutionmusicpartners.com/wp-content/uploads/2021/09/Christopher-Drake-Credits.pdf#page=4"
+        ]
+    },
+    {
+        "id": "film_15671",
+        "question": "What family news does Liz reveal to Hellboy at the end of Hellboy II: The Golden Army?",
+        "answers": [
+            "She has found her sister",
+            "Abe has adopted a child",
+            "They are expecting twins",
+            "Professor Broom is alive"
+        ],
+        "correctAnswer": "They are expecting twins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy II: The Golden Army",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy II: The Golden Army",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+        ]
+    },
+    {
+        "id": "film_15672",
+        "question": "Who plays Princess Nuala in Hellboy II: The Golden Army?",
+        "answers": [
+            "Sasha Lane",
+            "Selma Blair",
+            "Milla Jovovich",
+            "Anna Walton"
+        ],
+        "correctAnswer": "Anna Walton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy II: The Golden Army",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy II: The Golden Army",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+        ]
+    },
+    {
+        "id": "film_15673",
+        "question": "Which Hungarian city hosted filming for Hellboy II: The Golden Army?",
+        "answers": [
+            "Szeged",
+            "Budapest",
+            "Pécs",
+            "Debrecen"
+        ],
+        "correctAnswer": "Budapest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy II: The Golden Army",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy II: The Golden Army",
+            "2008",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+        ]
+    },
+    {
+        "id": "film_15674",
+        "question": "Who composed the original score for Hellboy II: The Golden Army?",
+        "answers": [
+            "Christopher Drake",
+            "Marco Beltrami",
+            "Benjamin Wallfisch",
+            "Danny Elfman"
+        ],
+        "correctAnswer": "Danny Elfman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy II: The Golden Army",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy II: The Golden Army",
+            "2008",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_II:_The_Golden_Army"
+        ]
+    },
+    {
+        "id": "film_15675",
+        "question": "What kind of animal does Ben Daimio transform into in Hellboy (2019)?",
+        "answers": [
+            "A jaguar",
+            "A wolf",
+            "A bear",
+            "A lion"
+        ],
+        "correctAnswer": "A jaguar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_15676",
+        "question": "Who plays Alice Monaghan in Hellboy (2019)?",
+        "answers": [
+            "Penelope Mitchell",
+            "Milla Jovovich",
+            "Sasha Lane",
+            "Selma Blair"
+        ],
+        "correctAnswer": "Sasha Lane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_15677",
+        "question": "Who plays B.P.R.D. agent Ben Daimio in Hellboy (2019)?",
+        "answers": [
+            "David Harbour",
+            "Daniel Dae Kim",
+            "Stephen Graham",
+            "Brian Gleeson"
+        ],
+        "correctAnswer": "Daniel Dae Kim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_15678",
+        "question": "Who plays Bobbie Jo Song in Hellboy: The Crooked Man?",
+        "answers": [
+            "Sasha Lane",
+            "Hannah Margetson",
+            "Adeline Rudolph",
+            "Leah McNamara"
+        ],
+        "correctAnswer": "Adeline Rudolph",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy: The Crooked Man",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy: The Crooked Man",
+            "2024",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
+        ]
+    },
+    {
+        "id": "film_15679",
+        "question": "Who plays Reverend Watts in Hellboy: The Crooked Man?",
+        "answers": [
+            "Jefferson White",
+            "Martin Bassindale",
+            "Joseph Marcell",
+            "Jack Kesy"
+        ],
+        "correctAnswer": "Joseph Marcell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hellboy: The Crooked Man",
+        "category": "Film",
+        "tags": [
+            "Hellboy franchise",
+            "Film: Hellboy: The Crooked Man",
+            "2024",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
+        ]
     }
 ];
