@@ -815,5 +815,401 @@ module.exports = [
             "Voice cast",
             "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
         ]
+    },
+    {
+        "id": "film_15646",
+        "question": "What group abducts Peter Quill immediately after his mother’s death in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Yondu’s Ravagers",
+            "The Nova Corps",
+            "The Sovereign",
+            "The Kree Starforce"
+        ],
+        "correctAnswer": "Yondu’s Ravagers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15647",
+        "question": "What kind of structure is Knowhere built inside in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "The shell of a giant sea creature",
+            "An abandoned Nova Corps ship",
+            "A hollow moon",
+            "The severed head of a Celestial"
+        ],
+        "correctAnswer": "The severed head of a Celestial",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15648",
+        "question": "Who plays Collector Taneleer Tivan in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Josh Brolin",
+            "Djimon Hounsou",
+            "Benicio del Toro",
+            "Lee Pace"
+        ],
+        "correctAnswer": "Benicio del Toro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15649",
+        "question": "Who plays Nova Corps officer Rhomann Dey in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Sean Gunn",
+            "John C. Reilly",
+            "Peter Serafinowicz",
+            "Michael Rooker"
+        ],
+        "correctAnswer": "John C. Reilly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15650",
+        "question": "Who composed the orchestral score for Guardians of the Galaxy (2014)?",
+        "answers": [
+            "John Murphy",
+            "Tyler Bates",
+            "Alan Silvestri",
+            "Henry Jackman"
+        ],
+        "correctAnswer": "Tyler Bates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15651",
+        "question": "Who leads the mutiny against Yondu in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Rocket",
+            "Stakar",
+            "Kraglin",
+            "Taserface"
+        ],
+        "correctAnswer": "Taserface",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15652",
+        "question": "What does Gamora learn Nebula wanted from their childhood rivalry in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "The power to rule the Kree",
+            "A seat on the Sovereign council",
+            "A sister",
+            "Her own warship"
+        ],
+        "correctAnswer": "A sister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15653",
+        "question": "Who plays Ego in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Kurt Russell",
+            "Sylvester Stallone",
+            "David Hasselhoff",
+            "Michael Rooker"
+        ],
+        "correctAnswer": "Kurt Russell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15654",
+        "question": "Who plays the mutinous Ravager Taserface in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Chris Sullivan",
+            "Tommy Flanagan",
+            "Sylvester Stallone",
+            "Sean Gunn"
+        ],
+        "correctAnswer": "Chris Sullivan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15655",
+        "question": "What is the name of the High Evolutionary’s recreation of Earth in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Halfworld",
+            "New Xandar",
+            "Counter-Earth",
+            "Ego"
+        ],
+        "correctAnswer": "Counter-Earth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15656",
+        "question": "What kind of animal is Teefs in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "A badger",
+            "An otter",
+            "A walrus",
+            "A rabbit"
+        ],
+        "correctAnswer": "A walrus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15657",
+        "question": "Who takes over as captain of the Guardians at the end of Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Drax",
+            "Kraglin",
+            "Adam Warlock",
+            "Rocket"
+        ],
+        "correctAnswer": "Rocket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15658",
+        "question": "Who voices Lylla in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Linda Cardellini",
+            "Tara Strong",
+            "Maria Bakalova",
+            "Mikaela Hoover"
+        ],
+        "correctAnswer": "Linda Cardellini",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15659",
+        "question": "In addition to Makeup and Hairstyling, which Oscar category nominated Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Original Score",
+            "Costume Design",
+            "Visual Effects",
+            "Sound"
+        ],
+        "correctAnswer": "Visual Effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2024"
+        ]
+    },
+    {
+        "id": "film_15660",
+        "question": "Which former Ravager is shown in animated flashbacks spoiling Peter’s early attempt at Christmas in The Guardians of the Galaxy Holiday Special?",
+        "answers": [
+            "Kraglin",
+            "Stakar",
+            "Yondu",
+            "Taserface"
+        ],
+        "correctAnswer": "Yondu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Guardians of the Galaxy Holiday Special",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Guardians of the Galaxy Holiday Special",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+        ]
+    },
+    {
+        "id": "film_15661",
+        "question": "Who wrote and directed The Guardians of the Galaxy Holiday Special?",
+        "answers": [
+            "James Gunn",
+            "Taika Waititi",
+            "Peyton Reed",
+            "Joe Russo"
+        ],
+        "correctAnswer": "James Gunn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Guardians of the Galaxy Holiday Special",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Guardians of the Galaxy Holiday Special",
+            "2022",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+        ]
+    },
+    {
+        "id": "film_15662",
+        "question": "Who voices Baby Groot in the animated short Groot’s First Steps?",
+        "answers": [
+            "Vin Diesel",
+            "Jeffrey Wright",
+            "Bradley Cooper",
+            "Sean Gunn"
+        ],
+        "correctAnswer": "Vin Diesel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot’s First Steps",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot’s First Steps",
+            "2022",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15663",
+        "question": "Who directed the short Magnum Opus and the rest of the first I Am Groot batch?",
+        "answers": [
+            "Jennifer Yuh Nelson",
+            "Kirsten Lepore",
+            "Angus MacLane",
+            "James Gunn"
+        ],
+        "correctAnswer": "Kirsten Lepore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Magnum Opus",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Magnum Opus",
+            "2022",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
     }
 ];

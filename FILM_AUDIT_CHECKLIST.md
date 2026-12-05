@@ -397,6 +397,8 @@ Expansion added 16 questions, IDs `film_15613`–`film_15628`, for 50 total. Exp
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.
 
+Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Expanded the three features, Holiday Special and Groot shorts with supporting roles, story arcs, music and Oscar recognition. Outstanding research includes the remaining individual short credits, LEGO voice casting and specialist effects awards.
+
 ### Pack 945 — Happy Feet
 
 21 new questions, IDs `film_15482`–`film_15502`. Both animated features and the first film’s home-video short centred on Mumble and a blue whale. The unrelated Looney Tunes theatrical accompaniment remains separate.
