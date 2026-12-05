@@ -507,5 +507,203 @@ module.exports = [
             "Production",
             "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
         ]
+    },
+    {
+        "id": "film_16001",
+        "question": "What nickname do the children give the ant they befriend in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Antie",
+            "Scamper",
+            "Sparky",
+            "Speck"
+        ],
+        "correctAnswer": "Antie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_16002",
+        "question": "Who plays Amy Szalinski in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Keri Russell",
+            "Allison Mack",
+            "Amy O’Neill",
+            "Eve Gordon"
+        ],
+        "correctAnswer": "Amy O’Neill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_16003",
+        "question": "Who plays Nick Szalinski in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Jared Rushton",
+            "Robert Oliveri",
+            "Thomas Wilson Brown",
+            "Bug Hall"
+        ],
+        "correctAnswer": "Robert Oliveri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_16004",
+        "question": "Who plays Ron Thompson, the younger neighbour, in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Thomas Wilson Brown",
+            "Robert Oliveri",
+            "Bug Hall",
+            "Jared Rushton"
+        ],
+        "correctAnswer": "Jared Rushton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_16005",
+        "question": "In which country did the main studio production of Honey, I Shrunk the Kids take place?",
+        "answers": [
+            "Canada",
+            "Mexico",
+            "United Kingdom",
+            "Australia"
+        ],
+        "correctAnswer": "Mexico",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Filming locations",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-kids-film/"
+        ]
+    },
+    {
+        "id": "film_16006",
+        "question": "Who plays Dr Charles Hendrickson in Honey, I Blew Up the Kid?",
+        "answers": [
+            "Matt Frewer",
+            "John Shea",
+            "Lloyd Bridges",
+            "Rick Moranis"
+        ],
+        "correctAnswer": "John Shea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_16007",
+        "question": "Who plays scientist Clifford Sterling in Honey, I Blew Up the Kid?",
+        "answers": [
+            "John Shea",
+            "Robert Oliveri",
+            "Lloyd Bridges",
+            "Matt Frewer"
+        ],
+        "correctAnswer": "Lloyd Bridges",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_16008",
+        "question": "Who plays Wayne’s brother Gordon in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "John Shea",
+            "Lloyd Bridges",
+            "Stuart Pankin",
+            "Matt Frewer"
+        ],
+        "correctAnswer": "Stuart Pankin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+        ]
+    },
+    {
+        "id": "film_16009",
+        "question": "What is Wayne Szalinski due to receive before things go wrong in Honey, I Shrunk the Audience?",
+        "answers": [
+            "A patent for a flying car",
+            "A lifetime film prize",
+            "A university diploma",
+            "An inventor-of-the-year award"
+        ],
+        "correctAnswer": "An inventor-of-the-year award",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Audience",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Audience",
+            "1994",
+            "Storyline",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+        ]
     }
 ];
