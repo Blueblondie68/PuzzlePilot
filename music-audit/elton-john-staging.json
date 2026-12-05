@@ -17727,6 +17727,19 @@
       "similarityCandidates": 0,
       "method": "Fetched and parsed all 30 new master pack JS arrays, compared every question with all 668 staging questions. Normalized IDs and exact wording; case-insensitive Elton John, Bernie Taupin or Reginald Dwight search in question and answer; token Jaccard >=0.65 or equal normalized answer with >=2 shared non-stopword tokens and Jaccard >=0.25. No candidates at these thresholds. Fetched current quiz_bank.js; no quiz_pack840 reference.",
       "notes": "The 30 newly connected film packs (933–991 odd) contain 1027 questions. This is incremental comparison after the ZIP-based archive review, not exhaustive semantic proof. Previously outstanding lower-risk archive comparisons and picture/staging reconciliation are not marked cleared. Held JS still equals staging question array as checked earlier in this turn. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Complete grouped review of remaining single-stem/cross-answer overlap shortlist",
+      "comparedStageBlob": "1219aa6bfcbcf3e1a4cc0cd60ec6264dfeb6662d",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "shortlistedPairs": 392,
+      "distinctStagingQuestions": 157,
+      "confirmedDuplicatesInReviewedShortlist": 0,
+      "method": "Reopened actual remaining_single_overlap.txt output and grouped the 392 comparisons by staging question for inspection. Checked chart-title distinctions and non-chart overlaps separately. The 1871 zero-overlap differing-answer candidates and 974 zero-overlap numeric-answer candidates from earlier triage remain algorithmically filtered, not individually adjudicated.",
+      "notes": "Shortlist concerns different artists, tracks, releases and awards; e.g. original 1970 Border Song versus unrelated Billboard chart peaks, Elton's Original Sin video versus the INXS recording, The One cover photographer versus different album covers, and Gnomeo & Juliet soundtrack versus unrelated songs. No duplicate identified in this shortlist. No written question or ID changes. Remaining staged picture comparisons, image acquisition/licences, and any additional low-risk manual adjudication remain open. No live-bank connection."
     }
   ]
 }
