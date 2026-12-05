@@ -1,7 +1,7 @@
 {
   "artist": "A1",
   "proposedPack": 838,
-  "status": "Expanded research draft. Not approved or connected; cross-bank semantic and staging ID validation pending.",
+  "status": "120 written research candidates; not approved or connected. Archive loaded, cross-bank candidate comparison and complete factual sign-off still required.",
   "originalPacks": [
     749,
     819,
@@ -11,7 +11,7 @@
   "originalSearchNote": "Related facts: Celebrity Juice guest Ben Adams; Red Alert second-series launch; The Boys Are Back tour. No dedicated A1 question found by literal member/group search.",
   "proposedIds": {
     "first": "music_21456",
-    "last": "music_21551",
+    "last": "music_21575",
     "status": "Provisional; current live ZIP maximum music_21455. Other staging and branch IDs still to check."
   },
   "questions": [
@@ -1046,7 +1046,7 @@
         "Artist: A1",
         "Pop",
         "Singles",
-        "Source: https://www.youtube.com/channel/UCNNINQJaXMKiOe-lJUeESow"
+        "Source: https://music.apple.com/us/album/in-love-in-the-philippines-single/6811904101"
       ],
       "dailyEligible": true
     },
@@ -2222,6 +2222,558 @@
         "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21552",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which position did A1's Everytime reach on the Norwegian singles chart?",
+      "answers": [
+        "1",
+        "8",
+        "3",
+        "14"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21553",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Like a Rose peak in Norway?",
+      "answers": [
+        "1",
+        "6",
+        "19",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.vglista.no/artister/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21554",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which two A1 singles topped Norway's singles chart in 2000?",
+      "answers": [
+        "Take On Me and Same Old Brand New You",
+        "No More and Like a Rose",
+        "Everytime and Caught in the Middle",
+        "Make It Good and Take You Home"
+      ],
+      "correctAnswer": "Take On Me and Same Old Brand New You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21555",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the Norwegian singles chart peak of A1's Take You Home?",
+      "answers": [
+        "1",
+        "9",
+        "4",
+        "13"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21556",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Don't Wanna Lose You Again peak in Norway in 2010?",
+      "answers": [
+        "1",
+        "9",
+        "4",
+        "17"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.vglista.no/artister/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21557",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the Norwegian singles chart peak of A1's In Love and I Hate It?",
+      "answers": [
+        "4",
+        "6",
+        "20",
+        "13"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.vglista.no/artister/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21558",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What peak position did each of A1's first three studio albums reach in Norway?",
+      "answers": [
+        "4",
+        "1",
+        "8",
+        "15"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21559",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Waiting for Daylight peak on the Norwegian albums chart?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "17"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21560",
+      "category": "Music",
+      "topic": "A1",
+      "question": "How many weeks did A1's Take On Me spend at number one in the UK?",
+      "answers": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21561",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What UK certification did A1's debut album Here We Come receive?",
+      "answers": [
+        "Silver",
+        "Platinum",
+        "Double platinum",
+        "Gold"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21562",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What UK certification did A1's second album The A List receive?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Platinum",
+        "Double platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21563",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What certification did A1's Make It Good receive in Norway?",
+      "answers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Double platinum"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21564",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced A1's Same Old Brand New You?",
+      "answers": [
+        "Steve Mac",
+        "Mike Hedges",
+        "Eric Foster White",
+        "David Eriksen"
+      ],
+      "correctAnswer": "Eric Foster White",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21565",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 song on Make It Good was co-written by Paul Marazzi, Terry Adams and Chesney Hawkes?",
+      "answers": [
+        "Crazy for Leaving You",
+        "One Last Song",
+        "Learn to Fly",
+        "Isn't It Cheap"
+      ],
+      "correctAnswer": "Isn't It Cheap",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21566",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced the opening track Trust Me on A1's Rediscovered?",
+      "answers": [
+        "Thomas Kongshavn",
+        "Mark Taylor",
+        "Mike Hedges",
+        "Steve Mac"
+      ],
+      "correctAnswer": "Thomas Kongshavn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21567",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song marked Christian Ingebrigtsen's solo debut in May 2003?",
+      "answers": [
+        "Adorable",
+        "Things Are Gonna Change",
+        "Wonder of the World",
+        "Can't Give Up"
+      ],
+      "correctAnswer": "Things Are Gonna Change",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo career",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21568",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which character did Christian Ingebrigtsen voice in the Norwegian version of Disney's Tangled?",
+      "answers": [
+        "Rapunzel's father",
+        "The Stabbington brothers",
+        "Flynn Rider",
+        "The Captain of the Guard"
+      ],
+      "correctAnswer": "Flynn Rider",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21569",
+      "category": "Music",
+      "topic": "A1",
+      "question": "For which 2003 Disney sequel did Christian Ingebrigtsen perform music in Norwegian?",
+      "answers": [
+        "Peter Pan: Return to Never Land",
+        "The Little Mermaid II",
+        "Lady and the Tramp II",
+        "The Jungle Book 2"
+      ],
+      "correctAnswer": "The Jungle Book 2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21570",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which stage musical did Ben Adams co-write with Chris Wilkins?",
+      "answers": [
+        "Eugenius!",
+        "Everybody's Talking About Jamie",
+        "The Band",
+        "Our House"
+      ],
+      "correctAnswer": "Eugenius!",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/former-a1-star-launches-musical-365377/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21571",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which London theatre hosted the one-off launch performance of Ben Adams's Eugenius! in 2016?",
+      "answers": [
+        "Dominion Theatre",
+        "London Palladium",
+        "Victoria Palace Theatre",
+        "Savoy Theatre"
+      ],
+      "correctAnswer": "London Palladium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Musicals",
+        "Source: https://officiallondontheatre.com/news/former-a1-star-launches-musical-365377/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21572",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which position did Ben Adams finish on Celebrity Big Brother in 2009?",
+      "answers": [
+        "First",
+        "Third",
+        "Fifth",
+        "Seventh"
+      ],
+      "correctAnswer": "Fifth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Television",
+        "Source: https://mn2s.com/booking-agency/talent-roster/ben-adams/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21573",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What title did Ben Adams give his 2019 Christmas solo album?",
+      "answers": [
+        "Paint Christmas White",
+        "Christmas Memories",
+        "Another Year Gone",
+        "All Wrapped Up"
+      ],
+      "correctAnswer": "All Wrapped Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Ben_Adams"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21574",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Philippine city hosted the opening concert of A1's October 2026 tour?",
+      "answers": [
+        "Cebu",
+        "Manila",
+        "Davao",
+        "Iloilo"
+      ],
+      "correctAnswer": "Cebu",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Tours",
+        "Source: https://www.philippineconcerts.com/news/a1-declare-their-love-for-the-philippines-with-new-exclusive-single-in-love-in-the-philippines-out-september-25/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21575",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which month of 2026 was A1's In Love in the Philippines released?",
+      "answers": [
+        "January",
+        "September",
+        "June",
+        "November"
+      ],
+      "correctAnswer": "September",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://music.apple.com/us/album/in-love-in-the-philippines-single/6811904101"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureResearch": [
@@ -2238,6 +2790,13 @@
   ],
   "researchNotes": [
     "Catalogue and credits expanded using album track listings; UK chart history reviewed against Official Charts; international release and solo catalogue sources recorded. Retain provisional questions until full factual verification.",
-    "Norwegian primary charts identified at https://www.vglista.no/artister/a1/; detailed Norwegian peak checks pending. Rediscovered's Trust Me chart claim differs across secondary sources and is not used."
+    "Norwegian primary charts identified at https://www.vglista.no/artister/a1/; detailed Norwegian peak checks pending. Rediscovered's Trust Me chart claim differs across secondary sources and is not used.",
+    "UK singles and album peaks confirmed against Official Charts. Norwegian chart data checked against VG-lista and norwegiancharts.com; Trust Me peak remains excluded. 2026 release independently confirmed by Apple Music and tour promoter. Album credit details checked against track listings. Photo licence confirmed on Commons; image not downloaded."
+  ],
+  "heldForReview": [
+    "music_21530 — confirm international edition track count using the exact retailer listing",
+    "music_21549 — verify the subscription service with a contemporary source",
+    "music_21493 — verify national-final placing",
+    "music_21498 — verify release and unmasking chronology"
   ]
 }
