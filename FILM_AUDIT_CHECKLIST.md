@@ -193,3 +193,11 @@ Pack 972 covers Blade Runner’s theatrical releases, Director’s Cut and Final
 Pack 974 covers the first film’s publishing and television storylines, the Thailand case and proposal, the pregnancy and wedding, and the fourth film’s family, grief and dating storylines through New Year’s Eve. It also covers cast, production, music and verified award nominations through 2026. IDs `film_13361`–`film_13433` passed structural, ID and wording checks against 96,036 records from the five branches. Three related bank questions were reviewed and their facts were not reused.
 
 Pack 976 covers the original theatrical film, all five direct-to-video sequels through Worldwide #Cheersmack (Worldwide Showdown in the UK), and Cheer or Die, which premiered on Syfy after its home-video release. The stage musical is outside the film audit. IDs `film_13434`–`film_13528` passed structural, ID and normalised wording checks against 96,109 records from five branches. The related wording search returned one unrelated music question.
+
+## Unused-pack film franchise audits
+
+The proposed odd pack numbers 875–909 were checked against the seven GitHub branch heads before drafting. Film ID checks began at film_13529. The packs are staged on this audit branch.
+
+### Pack 875 — Brother Bear
+
+Brother Bear (2003) and Brother Bear 2 (2006). 44 questions, IDs `film_13529`–`film_13572`. Covers the coming-of-age ceremony and revenge arc, the salmon run and reconciliation, Nita’s interrupted wedding, the amulet journey, both endings, supporting voices, animation production, music, and the original film’s Oscar and Annie recognition. No verified sequel award was identified. ID and normalised wording checks passed, and franchise title and character searches found no same-fact candidates.
