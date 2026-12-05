@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 2020 with Wonderful Crazy Night, tribute albums, Diamonds, Rocketman, farewell tour, memoir, and Jewel Box early rarities. New questions checked against official sources. Staging-local ID, wording and answer-format checks passed. Full cross-bank and final factual review outstanding. Not connected.",
+  "status": "Chronological first pass through November 2026; new batch source-checked, local ID, wording and answer format checks passed. Comprehensive coverage and full factual, semantic and ID validation outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22105",
+    "last": "music_22153",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -11859,9 +11859,1113 @@
         "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22106",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two rappers joined Elton John on Always Love You on The Lockdown Sessions?",
+      "answers": [
+        "Young Thug and Nicki Minaj",
+        "Drake and Cardi B",
+        "Travis Scott and Doja Cat",
+        "Kendrick Lamar and Missy Elliott"
+      ],
+      "correctAnswer": "Young Thug and Nicki Minaj",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22107",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American duo collaborated with Elton John on Learn to Fly?",
+      "answers": [
+        "Twenty One Pilots",
+        "Surfaces",
+        "The Chainsmokers",
+        "MGMT"
+      ],
+      "correctAnswer": "Surfaces",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22108",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer collaborated with Elton John on After All?",
+      "answers": [
+        "Shawn Mendes",
+        "Sam Smith",
+        "Charlie Puth",
+        "George Ezra"
+      ],
+      "correctAnswer": "Charlie Puth",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22109",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Gorillaz song featuring Elton John and 6LACK appeared on The Lockdown Sessions?",
+      "answers": [
+        "Aries",
+        "Désolé",
+        "Momentary Bliss",
+        "The Pink Phantom"
+      ],
+      "correctAnswer": "The Pink Phantom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22110",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Pet Shop Boys song did Elton John record with Years & Years for The Lockdown Sessions?",
+      "answers": [
+        "It's a Sin",
+        "West End Girls",
+        "Being Boring",
+        "Always on My Mind"
+      ],
+      "correctAnswer": "It's a Sin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22111",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Metallica song appears on The Lockdown Sessions in a recording led by Miley Cyrus?",
+      "answers": [
+        "Enter Sandman",
+        "Nothing Else Matters",
+        "One",
+        "The Unforgiven"
+      ],
+      "correctAnswer": "Nothing Else Matters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22112",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which British electronic musician collaborated with Elton John on Orbit?",
+      "answers": [
+        "Calvin Harris",
+        "James Blake",
+        "SG Lewis",
+        "Fatboy Slim"
+      ],
+      "correctAnswer": "SG Lewis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22113",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer recorded Beauty in the Bones with Elton John?",
+      "answers": [
+        "Luke Bryan",
+        "Keith Urban",
+        "Blake Shelton",
+        "Jimmie Allen"
+      ],
+      "correctAnswer": "Jimmie Allen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22114",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Pearl Jam vocalist joined Elton John for E-Ticket?",
+      "answers": [
+        "Eddie Vedder",
+        "Chris Cornell",
+        "Scott Weiland",
+        "Dave Grohl"
+      ],
+      "correctAnswer": "Eddie Vedder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22115",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Fleetwood Mac singer recorded Stolen Car with Elton John?",
+      "answers": [
+        "Christine McVie",
+        "Stevie Nicks",
+        "Lindsey Buckingham",
+        "Peter Green"
+      ],
+      "correctAnswer": "Stevie Nicks",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22116",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer's recording of I'm Not Gonna Miss You closes The Lockdown Sessions in a duet version with Elton?",
+      "answers": [
+        "Kenny Rogers",
+        "Johnny Cash",
+        "Glen Campbell",
+        "George Jones"
+      ],
+      "correctAnswer": "Glen Campbell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22117",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK release year of The Lockdown Sessions?",
+      "answers": [
+        "2019",
+        "2020",
+        "2022",
+        "2021"
+      ],
+      "correctAnswer": "2021",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22118",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which video-conferencing platform was used for Elton John's remote recording session with Surfaces in March 2020?",
+      "answers": [
+        "Zoom",
+        "Skype",
+        "FaceTime",
+        "Google Meet"
+      ],
+      "correctAnswer": "Zoom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22119",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Paris landmark did Elton John and Charlie Puth perform After All for Global Citizen Live in 2021?",
+      "answers": [
+        "Arc de Triomphe",
+        "Eiffel Tower",
+        "Louvre",
+        "Notre-Dame"
+      ],
+      "correctAnswer": "Eiffel Tower",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22120",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which electronic keyboard did Elton John use when composing After All at Charlie Puth's home?",
+      "answers": [
+        "Mellotron",
+        "Hammond organ",
+        "Fender Rhodes",
+        "Clavinet"
+      ],
+      "correctAnswer": "Fender Rhodes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22121",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which previously shelved early Elton John album received its first official release for Record Store Day in 2021?",
+      "answers": [
+        "Empty Sky",
+        "Friends",
+        "Rare Masters",
+        "Regimental Sgt. Zippo"
+      ],
+      "correctAnswer": "Regimental Sgt. Zippo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/rsd-regimental-sgt-zippo"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22122",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early Elton John guitarist produced sessions for the shelved Regimental Sgt. Zippo album?",
+      "answers": [
+        "Caleb Quaye",
+        "Davey Johnstone",
+        "Mick Ronson",
+        "Eric Clapton"
+      ],
+      "correctAnswer": "Caleb Quaye",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22123",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early Elton John song was recorded in January 1968 with backing vocals added during the session for the orchestration of I've Been Loving You?",
+      "answers": [
+        "Lady Samantha",
+        "Angel Tree",
+        "Skyline Pigeon",
+        "Come Back Baby"
+      ],
+      "correctAnswer": "Angel Tree",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22124",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer joined Elton John on his 2022 single Hold Me Closer?",
+      "answers": [
+        "Dua Lipa",
+        "Lady Gaga",
+        "Britney Spears",
+        "Kylie Minogue"
+      ],
+      "correctAnswer": "Britney Spears",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.officialcharts.com/songs/elton-john-britney-spears-hold-me-closer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22125",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Gabriels vocalist joined Elton John for Are You Ready for Love at Glastonbury in 2023?",
+      "answers": [
+        "Brandon Flowers",
+        "Stephen Sanchez",
+        "Leon Bridges",
+        "Jacob Lusk"
+      ],
+      "correctAnswer": "Jacob Lusk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22126",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer performed his own song Until I Found You during Elton John's Glastonbury set in 2023?",
+      "answers": [
+        "Stephen Sanchez",
+        "Sam Fender",
+        "Tom Grennan",
+        "George Ezra"
+      ],
+      "correctAnswer": "Stephen Sanchez",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22127",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who joined Elton John for Don't Go Breaking My Heart at Glastonbury in 2023?",
+      "answers": [
+        "Kiki Dee",
+        "Rina Sawayama",
+        "Dua Lipa",
+        "Brandi Carlile"
+      ],
+      "correctAnswer": "Rina Sawayama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22128",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Killers frontman sang Tiny Dancer with Elton John at Glastonbury in 2023?",
+      "answers": [
+        "Dave Keuning",
+        "Mark Stoermer",
+        "Brandon Flowers",
+        "Ronnie Vannucci Jr."
+      ],
+      "correctAnswer": "Brandon Flowers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.abc.net.au/news/2023-06-26/glastonbury-2023-elton-john-special-guests-cate-blanchett/102522698"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22129",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Stockholm arena hosted the final concert of Elton John's Farewell Yellow Brick Road tour?",
+      "answers": [
+        "Avicii Arena",
+        "Friends Arena",
+        "Cirkus",
+        "Tele2 Arena"
+      ],
+      "correctAnswer": "Tele2 Arena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts and collaborations",
+        "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22130",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Rolling Stones album released in 2023 features Elton John on piano on Get Close and Live by the Sword?",
+      "answers": [
+        "Hackney Diamonds",
+        "Blue & Lonesome",
+        "A Bigger Bang",
+        "Bridges to Babylon"
+      ],
+      "correctAnswer": "Hackney Diamonds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts and collaborations",
+        "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22131",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John perform at Bernie Taupin's Rock and Roll Hall of Fame induction in 2023?",
+      "answers": [
+        "Your Song",
+        "Tiny Dancer",
+        "Daniel",
+        "Rocket Man"
+      ],
+      "correctAnswer": "Tiny Dancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts and collaborations",
+        "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22132",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Irish singer's Guiding Light was re-recorded with Elton John, Ed Sheeran and Keith Urban in 2023?",
+      "answers": [
+        "Damien Rice",
+        "Hozier",
+        "Foy Vance",
+        "Glen Hansard"
+      ],
+      "correctAnswer": "Foy Vance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts and collaborations",
+        "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22133",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2023 Dolly Parton album features her duet with Elton John on Don't Let the Sun Go Down on Me?",
+      "answers": [
+        "Pure & Simple",
+        "Blue Smoke",
+        "Better Day",
+        "Rockstar"
+      ],
+      "correctAnswer": "Rockstar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts and collaborations",
+        "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22134",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which concert special earned Elton John the Emmy that completed his EGOT in 2024?",
+      "answers": [
+        "Elton John Live: Farewell from Dodger Stadium",
+        "Elton 60",
+        "The Red Piano",
+        "One Night Only"
+      ],
+      "correctAnswer": "Elton John Live: Farewell from Dodger Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/stories/elton-reaches-milestone-egot-status-after-monumental-win-at-the-2024-emmy-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22135",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which fashion house designed Elton John's wardrobe for the Farewell Yellow Brick Road tour?",
+      "answers": [
+        "Versace",
+        "Gucci",
+        "Prada",
+        "Dior"
+      ],
+      "correctAnswer": "Gucci",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Books",
+        "Source: https://www.eltonjohn.com/stories/farewell-yellow-brick-road-memories-of-my-life-on-tour-set-for-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22136",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote the foreword to Elton John's Farewell Yellow Brick Road: Memories of My Life on Tour?",
+      "answers": [
+        "Bernie Taupin",
+        "Ray Cooper",
+        "David Furnish",
+        "Davey Johnstone"
+      ],
+      "correctAnswer": "David Furnish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Books",
+        "Source: https://www.eltonjohn.com/stories/farewell-yellow-brick-road-memories-of-my-life-on-tour-set-for-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22137",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John and Brandi Carlile's Who Believes in Angels?",
+      "answers": [
+        "T Bone Burnett",
+        "Greg Penny",
+        "Giles Martin",
+        "Andrew Watt"
+      ],
+      "correctAnswer": "Andrew Watt",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22138",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Los Angeles studio was Who Believes in Angels? recorded in 2023?",
+      "answers": [
+        "Sunset Sound",
+        "Capitol Studios",
+        "Sound City",
+        "The Village"
+      ],
+      "correctAnswer": "Sunset Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22139",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American singer-songwriter is named in the opening song of Who Believes in Angels?",
+      "answers": [
+        "Carole King",
+        "Laura Nyro",
+        "Joni Mitchell",
+        "Carly Simon"
+      ],
+      "correctAnswer": "Laura Nyro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22140",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song on Who Believes in Angels? grew from a guitar riff Andrew Watt had written at the age of 16?",
+      "answers": [
+        "Swing for the Fences",
+        "Never Too Late",
+        "The River Man",
+        "A Little Light"
+      ],
+      "correctAnswer": "The River Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22141",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which numbered UK chart-topping album for Elton John was Who Believes in Angels?",
+      "answers": [
+        "7th",
+        "8th",
+        "12th",
+        "10th"
+      ],
+      "correctAnswer": "10th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22142",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which West End musical featuring songs by Elton John issued its original London cast recording in September 2025?",
+      "answers": [
+        "The Devil Wears Prada",
+        "Tammy Faye",
+        "Billy Elliot",
+        "Aida"
+      ],
+      "correctAnswer": "The Devil Wears Prada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22143",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two lyricists worked on Elton John's The Devil Wears Prada musical?",
+      "answers": [
+        "Tim Rice and Lee Hall",
+        "Shaina Taub and Mark Sonnenblick",
+        "Bernie Taupin and Gary Osborne",
+        "Alan Menken and Stephen Schwartz"
+      ],
+      "correctAnswer": "Shaina Taub and Mark Sonnenblick",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22144",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London theatre supplied the recordings for Who Believes in Angels? Live, issued in November 2025?",
+      "answers": [
+        "Royal Albert Hall",
+        "Theatre Royal Drury Lane",
+        "London Palladium",
+        "Victoria Palace Theatre"
+      ],
+      "correctAnswer": "London Palladium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22145",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2025 Spinal Tap album features Elton John on two songs?",
+      "answers": [
+        "Break Like the Wind",
+        "Back from the Dead",
+        "Smell the Glove",
+        "The End Continues"
+      ],
+      "correctAnswer": "The End Continues",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22146",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Sam Fender song released on the deluxe People Watching album features Elton John on piano?",
+      "answers": [
+        "Talk to You",
+        "People Watching",
+        "Seventeen Going Under",
+        "Hypersonic Missiles"
+      ],
+      "correctAnswer": "Talk to You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and theatre",
+        "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22147",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which songwriting organisation named Elton John its first-ever President in 2026?",
+      "answers": [
+        "Songwriters Hall of Fame",
+        "The Ivors Academy",
+        "The Recording Academy",
+        "British Phonographic Industry"
+      ],
+      "correctAnswer": "The Ivors Academy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.umusicpub.com/us/news/elton-john-rosalia-and-lily-allen-honoured-at-the-71st-ivor-novello-awards"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22148",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London venue did Elton John inaugurate with a concert on 28 September 2026?",
+      "answers": [
+        "ABBA Arena",
+        "The O2",
+        "Apple Music Hall",
+        "Roundhouse"
+      ],
+      "correctAnswer": "Apple Music Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://music.apple.com/us/album/apple-music-live/6828442730"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22149",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which month of 2026 was Elton John's Apple Music Live album released?",
+      "answers": [
+        "June",
+        "August",
+        "December",
+        "October"
+      ],
+      "correctAnswer": "October",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://music.apple.com/us/album/apple-music-live/6828442730"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22150",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which former London power station did Elton John perform at the launch of Apple Music Hall in 2026?",
+      "answers": [
+        "Battersea",
+        "Bankside",
+        "Lots Road",
+        "Greenwich"
+      ],
+      "correctAnswer": "Battersea",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.nme.com/news/music/watch-elton-john-open-apple-music-hall-london-livestream-battersea-power-station-3971308"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22151",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Irish singer collaborated with Elton John on a new version of Step Into Christmas in November 2026?",
+      "answers": [
+        "Enya",
+        "CMAT",
+        "Sinéad O'Connor",
+        "Imelda May"
+      ],
+      "correctAnswer": "CMAT",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles",
+        "Source: https://www.the-independent.com/arts-entertainment/music/news/elton-john-christmas-song-cmat-amazon-charts-b3079562.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22152",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John studio album received an expanded anniversary edition on 20 November 2026?",
+      "answers": [
+        "Blue Moves",
+        "Caribou",
+        "Rock of the Westies",
+        "Honky Château"
+      ],
+      "correctAnswer": "Rock of the Westies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Reissues",
+        "Source: https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22153",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What type of previously unreleased recordings formed the bonus CD of the 2026 Rock of the Westies anniversary edition?",
+      "answers": [
+        "Live orchestral recordings",
+        "Instrumental remixes",
+        "Radio interviews",
+        "Piano and vocal versions"
+      ],
+      "correctAnswer": "Piano and vocal versions",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Reissues",
+        "Source: https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings including Regimental Sgt. Zippo; detailed 1970–2020 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage including 2009 Tony awards; Red Piano show count unresolved; chronological 2021 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
+    "Complete early catalogue, detailed track and B-side coverage, chart history, awards, tours, collaborators, theatre including Tammy Faye, film and documentary credits; check 2024–2026 award archives and reissues; review all prior source tags and facts; licensed pictures and missing titles; full cross-bank ID and semantic checks. Future releases excluded."
   ]
 }
