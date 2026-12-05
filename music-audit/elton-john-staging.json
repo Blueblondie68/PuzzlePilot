@@ -1,0 +1,1057 @@
+{
+  "artist": "Elton John",
+  "proposedPack": 840,
+  "status": "Initial early-career research draft, not connected. Full catalogue and cross-bank validation outstanding.",
+  "originalPacks": [
+    9,
+    22,
+    23,
+    57,
+    83,
+    85,
+    105,
+    119,
+    133,
+    143,
+    144,
+    152,
+    158,
+    160,
+    373,
+    433,
+    708,
+    762,
+    804,
+    814,
+    818,
+    819,
+    822,
+    855,
+    859,
+    880
+  ],
+  "originalIndexedCount": 49,
+  "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
+  "proposedIds": {
+    "first": "music_21592",
+    "last": "music_21635",
+    "status": "Provisional after A1; recheck all staging and current master."
+  },
+  "questions": [
+    {
+      "id": "music_21592",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which record company employed Ray Williams when he paired Elton John with Bernie Taupin?",
+      "answers": [
+        "Liberty Records",
+        "Decca",
+        "Pye",
+        "Island"
+      ],
+      "correctAnswer": "Liberty Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21593",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which group featured Elton John before he began his solo recording career?",
+      "answers": [
+        "The Herd",
+        "Bluesology",
+        "The Nice",
+        "The Move"
+      ],
+      "correctAnswer": "Bluesology",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21594",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which British blues singer did Bluesology sometimes accompany?",
+      "answers": [
+        "John Mayall",
+        "Chris Farlowe",
+        "Long John Baldry",
+        "Alexis Korner"
+      ],
+      "correctAnswer": "Long John Baldry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21595",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of Elton John's first studio album?",
+      "answers": [
+        "Elton John",
+        "Tumbleweed Connection",
+        "Madman Across the Water",
+        "Empty Sky"
+      ],
+      "correctAnswer": "Empty Sky",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21596",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's debut album Empty Sky?",
+      "answers": [
+        "Steve Brown",
+        "Gus Dudgeon",
+        "Paul Buckmaster",
+        "Chris Thomas"
+      ],
+      "correctAnswer": "Steve Brown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Production",
+        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21597",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which London studios was Empty Sky recorded?",
+      "answers": [
+        "Trident Studios",
+        "Dick James Studios",
+        "Olympic Studios",
+        "Abbey Road Studios"
+      ],
+      "correctAnswer": "Dick James Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21598",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was Elton John's 1969 debut album Empty Sky officially released in the United States?",
+      "answers": [
+        "1970",
+        "1972",
+        "1975",
+        "1978"
+      ],
+      "correctAnswer": "1975",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Release history",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21599",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which label originally released Empty Sky in Britain?",
+      "answers": [
+        "Island",
+        "Rocket",
+        "MCA",
+        "DJM"
+      ],
+      "correctAnswer": "DJM",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Record labels",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21600",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which keyboard instrument does Elton John play on the original Empty Sky recording of Skyline Pigeon?",
+      "answers": [
+        "Harpsichord",
+        "Mellotron",
+        "Clavinet",
+        "Accordion"
+      ],
+      "correctAnswer": "Harpsichord",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Instruments",
+        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21601",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early Elton John composition was re-recorded for release as a non-album B-side in 1973 after appearing on Empty Sky?",
+      "answers": [
+        "Sails",
+        "Skyline Pigeon",
+        "Gulliver",
+        "Val-Hala"
+      ],
+      "correctAnswer": "Skyline Pigeon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21602",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which British singer recorded the Elton John and Bernie Taupin composition I Can't Go On Living Without You for consideration for the 1969 Eurovision Song Contest?",
+      "answers": [
+        "Sandie Shaw",
+        "Cilla Black",
+        "Lulu",
+        "Dusty Springfield"
+      ],
+      "correctAnswer": "Lulu",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Songwriting",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21603",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which 1970 studio album did Elton John originally release Your Song?",
+      "answers": [
+        "Empty Sky",
+        "Tumbleweed Connection",
+        "Honky Château",
+        "Elton John"
+      ],
+      "correctAnswer": "Elton John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/timelines/1960s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21604",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which orchestral arranger worked on Elton John's self-titled 1970 album after arranging David Bowie's Space Oddity?",
+      "answers": [
+        "Paul Buckmaster",
+        "George Martin",
+        "Tony Visconti",
+        "John Barry"
+      ],
+      "correctAnswer": "Paul Buckmaster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Production",
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21605",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which producer did arranger Paul Buckmaster recommend for Elton John's second album?",
+      "answers": [
+        "Steve Lillywhite",
+        "Gus Dudgeon",
+        "Tony Visconti",
+        "Mickie Most"
+      ],
+      "correctAnswer": "Gus Dudgeon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Production",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21606",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which arranger worked on Elton John's early non-album recordings Grey Seal and Bad Side of the Moon?",
+      "answers": [
+        "Richard Hewson",
+        "Anne Dudley",
+        "Paul Buckmaster",
+        "Mike Leander"
+      ],
+      "correctAnswer": "Paul Buckmaster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21607",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Where did Tumbleweed Connection peak on the UK albums chart during its original run?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21608",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was Tumbleweed Connection's peak position on the US Billboard 200 during its original run?",
+      "answers": [
+        "5",
+        "1",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21609",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which London recording studio was Tumbleweed Connection made?",
+      "answers": [
+        "Abbey Road",
+        "Trident",
+        "Morgan",
+        "Olympic"
+      ],
+      "correctAnswer": "Trident",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21610",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band backed Elton John on much of Tumbleweed Connection?",
+      "answers": [
+        "Bluesology",
+        "The Band",
+        "Hookfoot",
+        "Fairport Convention"
+      ],
+      "correctAnswer": "Hookfoot",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musicians",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21611",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote Love Song, the only track on Tumbleweed Connection not written by Elton John and Bernie Taupin?",
+      "answers": [
+        "Carole King",
+        "Joni Mitchell",
+        "Judee Sill",
+        "Lesley Duncan"
+      ],
+      "correctAnswer": "Lesley Duncan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Songwriting",
+        "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21612",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Rod Stewart album included his cover of Elton John's Country Comfort before Tumbleweed Connection was released?",
+      "answers": [
+        "Gasoline Alley",
+        "Every Picture Tells a Story",
+        "Never a Dull Moment",
+        "Atlantic Crossing"
+      ],
+      "correctAnswer": "Gasoline Alley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21613",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John recording is heard at the beginning of Dog Day Afternoon?",
+      "answers": [
+        "Burn Down the Mission",
+        "Amoreena",
+        "Country Comfort",
+        "Talking Old Soldiers"
+      ],
+      "correctAnswer": "Amoreena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21614",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from Tumbleweed Connection marked the first studio recording by Elton John with both Dee Murray and Nigel Olsson in his rhythm section?",
+      "answers": [
+        "Love Song",
+        "Country Comfort",
+        "Amoreena",
+        "My Father's Gun"
+      ],
+      "correctAnswer": "Amoreena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musicians",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21615",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song was named after the daughter of his early manager Ray Williams?",
+      "answers": [
+        "Skyline Pigeon",
+        "Tiny Dancer",
+        "Holiday Inn",
+        "Amoreena"
+      ],
+      "correctAnswer": "Amoreena",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Song inspiration",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21616",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which historical conflict provides the setting for the lyrics of My Father's Gun?",
+      "answers": [
+        "American Civil War",
+        "Crimean War",
+        "First World War",
+        "American War of Independence"
+      ],
+      "correctAnswer": "American Civil War",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Song inspiration",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21617",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Tumbleweed Connection track was recorded with Elton John singing and playing piano without other musicians?",
+      "answers": [
+        "Country Comfort",
+        "Talking Old Soldiers",
+        "Amoreena",
+        "Son of Your Father"
+      ],
+      "correctAnswer": "Talking Old Soldiers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21618",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1970 recording was released in a jazz version as a ten-inch single in 2020?",
+      "answers": [
+        "Love Song",
+        "My Father's Gun",
+        "Come Down in Time",
+        "Burn Down the Mission"
+      ],
+      "correctAnswer": "Come Down in Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21619",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song appeared on the B-side of the original UK single Your Song?",
+      "answers": [
+        "Take Me to the Pilot",
+        "Grey Seal",
+        "Lady Samantha",
+        "Into the Old Man's Shoes"
+      ],
+      "correctAnswer": "Into the Old Man's Shoes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21620",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Los Angeles club did Elton John make his American live debut in August 1970?",
+      "answers": [
+        "The Troubadour",
+        "The Roxy",
+        "The Whisky a Go Go",
+        "The Viper Room"
+      ],
+      "correctAnswer": "The Troubadour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/troubadour-50"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21621",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of Elton John's first live album?",
+      "answers": [
+        "Here and There",
+        "17-11-70",
+        "Live in Australia",
+        "Elton 60"
+      ],
+      "correctAnswer": "17-11-70",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21622",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which city was the concert recording used for 17-11-70 made?",
+      "answers": [
+        "Los Angeles",
+        "Chicago",
+        "New York",
+        "London"
+      ],
+      "correctAnswer": "New York",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21623",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played bass on Elton John's original 17-11-70 live recording?",
+      "answers": [
+        "David Glover",
+        "Herbie Flowers",
+        "Caleb Quaye",
+        "Dee Murray"
+      ],
+      "correctAnswer": "Dee Murray",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21624",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played drums on Elton John's original 17-11-70 live recording?",
+      "answers": [
+        "Nigel Olsson",
+        "Roger Pope",
+        "Terry Cox",
+        "Barry Morgan"
+      ],
+      "correctAnswer": "Nigel Olsson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21625",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which recording engineer handled the radio broadcast that became Elton John's 17-11-70?",
+      "answers": [
+        "Alan Parsons",
+        "Phil Ramone",
+        "Eddie Kramer",
+        "Geoff Emerick"
+      ],
+      "correctAnswer": "Phil Ramone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Production",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21626",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who took the photographs used on the original sleeve of 17-11-70?",
+      "answers": [
+        "Gerhard Richter",
+        "Mick Rock",
+        "David Larkham",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "David Larkham",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Artwork",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21627",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "For which annual vinyl celebration was the expanded live album 17-11-70+ issued in 2017?",
+      "answers": [
+        "National Album Day",
+        "Independent Venue Week",
+        "BBC Music Day",
+        "Record Store Day"
+      ],
+      "correctAnswer": "Record Store Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/elton-celebrates-10th-record-store-day-with-17-11-70"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21628",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John recording from Madman Across the Water features in the film Almost Famous?",
+      "answers": [
+        "Tiny Dancer",
+        "Levon",
+        "Holiday Inn",
+        "Indian Sunset"
+      ],
+      "correctAnswer": "Tiny Dancer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/discography/madman-across-the-water-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21629",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which song did Davey Johnstone make his first recording session for an Elton John album?",
+      "answers": [
+        "Rocket Man",
+        "Madman Across the Water",
+        "Daniel",
+        "Crocodile Rock"
+      ],
+      "correctAnswer": "Madman Across the Water",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musicians",
+        "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21630",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Yes keyboard player contributed organ to the title track of Madman Across the Water?",
+      "answers": [
+        "Tony Kaye",
+        "Geoff Downes",
+        "Rick Wakeman",
+        "Patrick Moraz"
+      ],
+      "correctAnswer": "Rick Wakeman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musicians",
+        "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21631",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which David Bowie collaborator played guitar on the earlier 1970 version of Madman Across the Water?",
+      "answers": [
+        "Carlos Alomar",
+        "Adrian Belew",
+        "Earl Slick",
+        "Mick Ronson"
+      ],
+      "correctAnswer": "Mick Ronson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musicians",
+        "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21632",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was the 50th-anniversary reissue of Madman Across the Water announced?",
+      "answers": [
+        "2022",
+        "2017",
+        "2020",
+        "2024"
+      ],
+      "correctAnswer": "2022",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Reissues",
+        "Source: https://www.eltonjohn.com/stories/madman-across-the-water-50th-anniversary-reissue-announced"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21633",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Ballad of a Well-Known ___.",
+      "answers": [
+        "Man",
+        "Gun",
+        "Town",
+        "Star"
+      ],
+      "correctAnswer": "Gun",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21634",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Where to Now St. ___?",
+      "answers": [
+        "Paul",
+        "John",
+        "Peter",
+        "George"
+      ],
+      "correctAnswer": "Peter",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21635",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Madman Across the ___.",
+      "answers": [
+        "Ocean",
+        "River",
+        "Sea",
+        "Water"
+      ],
+      "correctAnswer": "Water",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/madman-across-the-water-2"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "remaining": [
+    "Early singles, pre-fame recordings and 1971 Friends soundtrack; detailed second-album tracks; chronological 1972 onward; international charts; B-sides; collaborations; stage and film; awards; licensed pictures; full duplicate validation."
+  ]
+}
