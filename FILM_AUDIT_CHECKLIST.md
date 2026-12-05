@@ -519,6 +519,8 @@ Expansion added 16 questions, IDs `film_16262`–`film_16277`, for 42 total. Ver
 
 14 new questions, IDs `film_16132`–`film_16145`. Covers the five main features through Best and Last, the three .5 companion films and both Bad Grandpa releases. Episodic television and solo cast projects remain outside this film pack.
 
+Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Added cast and production credits from the main cycle and Bad Grandpa, including its Oscar nominees. Paramount’s Best and Last streaming release was confirmed. Individual .5 segments and other specialist awards remain follow-up research.
+
 ### Pack 983 — Jack Reacher
 
 16 new questions, IDs `film_16146`–`film_16161`. Covers both Tom Cruise features and their separate cases. The later streaming adaptation is a separate continuity.
