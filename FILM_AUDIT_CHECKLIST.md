@@ -462,3 +462,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 967 — How to Train Your Dragon
 
 25 new questions, IDs `film_15853`–`film_15877`. The animated trilogy and 2025 live-action remake, with four narrative shorts and the Homecoming special. The ambient Snoggletog Log and Rescue Riders spin-off specials remain follow-up research. Episodic series remain separate.
+
+### Pack 969 — Hulk
+
+27 new questions, IDs `film_15878`–`film_15904`. Covers the two television pilots, three reunion films, both live-action solo features, the two Hulk Vs stories and three other Hulk-led animated films. Avengers and other ensemble appearances retain their existing coverage. Samuel Sterns’s returning actor is already tested in Captain America.
