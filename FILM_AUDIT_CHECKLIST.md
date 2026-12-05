@@ -342,3 +342,7 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 ### Pack 927 — The Fly
 
 31 new questions, IDs `film_15067`–`film_15097`. All five released features, covering the original Delambre trilogy and the Cronenberg remake and its sequel. Covers each experiment, family relationships, supporting players, music and the remake’s make-up Oscar.
+
+### Pack 929 — Friday the 13th
+
+27 new questions, IDs `film_15098`–`film_15124`. Supplement to Pack 918, covering distinct facts across the twelve features, the official Sweet Revenge short and documentary coverage. Pack 918 remains the main franchise pack. Previously audited character identities, plot beats and award facts were excluded from this supplemental set.
