@@ -205,3 +205,7 @@ Brother Bear (2003) and Brother Bear 2 (2006). 44 questions, IDs `film_13529`–
 ### Pack 877 — Bruce Almighty / Evan Almighty
 
 Bruce Almighty (2003), Evan Almighty (2007), and the three related 2008 Indian adaptations God Tussi Great Ho, Krishnarjuna and Arai En 305-il Kadavul. 55 questions, IDs `film_13573`–`film_13627`. Covers Bruce’s newsroom and prayer stories, Evan’s congressional and family arcs, the ark’s effects, music and awards, and the separate stories, cast and production of the Indian adaptations. The adaptations are documented as unofficial or loosely inspired. ID and wording checks passed, with no same-fact matches in the franchise title and character search.
+
+### Pack 879 — Captain America
+
+The 1944 Republic serial, both 1979 television films, the 1990 feature, all four released MCU Captain America features and Iron Man & Captain America: Heroes United (2014). 91 questions, IDs `film_13628`–`film_13718`. Covers nine titled releases, including the screen origins, villains, secondary characters, climaxes, cast, crew, music and verified feature award nominations. The 1953 serial reissue is covered with the original. Ensemble Avengers films and the Ultimate Avengers films remain in the Avengers audit. Related bank matches were checked for repeated facts, including Steve’s shield handover and the Ultimate Avengers voice casting.
