@@ -378,3 +378,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 935 — Get Shorty / Be Cool
 
 22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.
+
+### Pack 937 — G.I. Joe
+
+30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.
