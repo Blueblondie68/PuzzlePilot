@@ -419,5 +419,159 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
         ]
+    },
+    {
+        "id": "film_16311",
+        "question": "Who plays Helen’s boyfriend Barry Cox in I Know What You Did Last Summer (1997)?",
+        "answers": [
+            "Johnny Galecki",
+            "Ryan Phillippe",
+            "Muse Watson",
+            "Freddie Prinze Jr."
+        ],
+        "correctAnswer": "Ryan Phillippe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Know What You Did Last Summer",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
+        ]
+    },
+    {
+        "id": "film_16312",
+        "question": "Who plays Helen’s older sister Elsa in I Know What You Did Last Summer (1997)?",
+        "answers": [
+            "Anne Heche",
+            "Jennifer Love Hewitt",
+            "Bridgette Wilson",
+            "Sarah Michelle Gellar"
+        ],
+        "correctAnswer": "Bridgette Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Know What You Did Last Summer",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer"
+        ]
+    },
+    {
+        "id": "film_16313",
+        "question": "What false answer does the radio station accept as the capital of Brazil in I Still Know What You Did Last Summer?",
+        "answers": [
+            "Rio de Janeiro",
+            "Salvador",
+            "São Paulo",
+            "Belo Horizonte"
+        ],
+        "correctAnswer": "Rio de Janeiro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Still Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Still Know What You Did Last Summer",
+            "1998",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
+        ]
+    },
+    {
+        "id": "film_16314",
+        "question": "Who composed the score for I Still Know What You Did Last Summer?",
+        "answers": [
+            "Nathan Barr",
+            "John Frizzell",
+            "Marco Beltrami",
+            "John Debney"
+        ],
+        "correctAnswer": "John Frizzell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Still Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Still Know What You Did Last Summer",
+            "1998",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
+        ]
+    },
+    {
+        "id": "film_16315",
+        "question": "Who plays Zoe in I’ll Always Know What You Did Last Summer?",
+        "answers": [
+            "Sally Anne Brooks",
+            "Torrey DeVitto",
+            "Brooke Nevin",
+            "K.C. Clyde"
+        ],
+        "correctAnswer": "Torrey DeVitto",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I’ll Always Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I’ll Always Know What You Did Last Summer",
+            "2006",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+        ]
+    },
+    {
+        "id": "film_16316",
+        "question": "Who plays Milo Griffin in I Know What You Did Last Summer (2025)?",
+        "answers": [
+            "Freddie Prinze Jr.",
+            "Joshua Orpin",
+            "Jonah Hauer-King",
+            "Tyriq Withers"
+        ],
+        "correctAnswer": "Jonah Hauer-King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Know What You Did Last Summer",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
+        ]
+    },
+    {
+        "id": "film_16317",
+        "question": "Who plays Teddy Spencer in I Know What You Did Last Summer (2025)?",
+        "answers": [
+            "Tyriq Withers",
+            "Jonah Hauer-King",
+            "Chase Sui Wonders",
+            "Billy Campbell"
+        ],
+        "correctAnswer": "Tyriq Withers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Know What You Did Last Summer",
+        "category": "Film",
+        "tags": [
+            "I Know What You Did Last Summer franchise",
+            "Film: I Know What You Did Last Summer",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
+        ]
     }
 ];
