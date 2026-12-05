@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1984 studio albums, selected singles, videos and recording history. Staging-local ID, normalised wording and answer format checks passed; full cross-bank and final factual review outstanding. Not connected.",
+  "status": "Research draft expanded through 1989 studio albums, Australian orchestral tour, Live Aid, collaborations and selected singles. Staging-local ID, normalised wording and answer format checks passed; final factual and cross-bank review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21824",
+    "last": "music_21869",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -5396,9 +5396,1044 @@
         "Source: https://www.eltonjohn.com/discography/breaking-hearts"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21825",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which producer returned to work with Elton John on Ice on Fire after last producing one of his studio albums in 1976?",
+      "answers": [
+        "Gus Dudgeon",
+        "Chris Thomas",
+        "David Foster",
+        "Clive Franks"
+      ],
+      "correctAnswer": "Gus Dudgeon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21826",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two songs on Ice on Fire feature vocals by George Michael?",
+      "answers": [
+        "This Town and Satellite",
+        "Nikita and Wrap Her Up",
+        "Cry to Heaven and Too Young",
+        "Soul Glove and Candy by the Pound"
+      ],
+      "correctAnswer": "Nikita and Wrap Her Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21827",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was Nikita's original peak position on the US Billboard Hot 100?",
+      "answers": [
+        "1",
+        "3",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21828",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Ice on Fire reach on the UK albums chart?",
+      "answers": [
+        "1",
+        "7",
+        "14",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21829",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original ten-track edition of Ice on Fire?",
+      "answers": [
+        "Shoot Down the Moon",
+        "Satellite",
+        "Wrap Her Up",
+        "Candy by the Pound"
+      ],
+      "correctAnswer": "Shoot Down the Moon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21830",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: Tell Me What the ___ Say.",
+      "answers": [
+        "People",
+        "Papers",
+        "Critics",
+        "Neighbours"
+      ],
+      "correctAnswer": "Papers",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21831",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrumental was included as a Gus Dudgeon remix on the expanded Ice on Fire album?",
+      "answers": [
+        "Reverie",
+        "Out of the Blue",
+        "The Man Who Never Died",
+        "Your Starter For…"
+      ],
+      "correctAnswer": "The Man Who Never Died",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/ice-on-fire"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21832",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album contains the Cliff Richard duet Slow Rivers?",
+      "answers": [
+        "Ice on Fire",
+        "Reg Strikes Back",
+        "Sleeping with the Past",
+        "Leather Jackets"
+      ],
+      "correctAnswer": "Leather Jackets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21833",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song on Leather Jackets was co-written with Cher?",
+      "answers": [
+        "Don't Trust That Woman",
+        "Gypsy Heart",
+        "Memory of Love",
+        "Hoop of Fire"
+      ],
+      "correctAnswer": "Don't Trust That Woman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21834",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Dutch recording studio did Elton John work on Leather Jackets?",
+      "answers": [
+        "Puk Studios",
+        "Wisseloord Studios",
+        "Hansa Studios",
+        "Musicland Studios"
+      ],
+      "correctAnswer": "Wisseloord Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21835",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which country did Heartache All Over the World reach number seven in 1986?",
+      "answers": [
+        "United States",
+        "United Kingdom",
+        "Australia",
+        "Germany"
+      ],
+      "correctAnswer": "Australia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21836",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original Leather Jackets album?",
+      "answers": [
+        "Paris",
+        "Gypsy Heart",
+        "Go It Alone",
+        "I Fall Apart"
+      ],
+      "correctAnswer": "I Fall Apart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21837",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Hoop of ___.",
+      "answers": [
+        "Fire",
+        "Gold",
+        "Steel",
+        "Light"
+      ],
+      "correctAnswer": "Fire",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/leather-jackets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21838",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which Leather Jackets track did Queen's John Deacon and Roger Taylor play?",
+      "answers": [
+        "Slow Rivers",
+        "Angeline",
+        "Gypsy Heart",
+        "Paris"
+      ],
+      "correctAnswer": "Angeline",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.universalmusic.it/popular-music/album/leather-jackets_36124150794/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21839",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Under what pseudonym was Elton John credited as Cher's co-writer on Don't Trust That Woman?",
+      "answers": [
+        "Ann Orson",
+        "Carte Blanche",
+        "Lady Choc Ice",
+        "Dr. Winston O’Boogie"
+      ],
+      "correctAnswer": "Lady Choc Ice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/leather-jackets-mw0000194370/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21840",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album released in 1988 was described by him as a comeback record?",
+      "answers": [
+        "Leather Jackets",
+        "Ice on Fire",
+        "The One",
+        "Reg Strikes Back"
+      ],
+      "correctAnswer": "Reg Strikes Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21841",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which member of The Who played guitar on Elton John's Town of Plenty?",
+      "answers": [
+        "Pete Townshend",
+        "Roger Daltrey",
+        "John Entwistle",
+        "Keith Moon"
+      ],
+      "correctAnswer": "Pete Townshend",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21842",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard Hot 100 peak of I Don't Wanna Go On With You Like That?",
+      "answers": [
+        "1",
+        "2",
+        "7",
+        "16"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21843",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of Reg Strikes Back?",
+      "answers": [
+        "2",
+        "8",
+        "18",
+        "30"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21844",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song on Reg Strikes Back is a sequel to a song from Honky Château?",
+      "answers": [
+        "Japanese Hands",
+        "Heavy Traffic",
+        "A Word in Spanish",
+        "Mona Lisas and Mad Hatters (Part Two)"
+      ],
+      "correctAnswer": "Mona Lisas and Mad Hatters (Part Two)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21845",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which actor is named in the title of a song on Reg Strikes Back?",
+      "answers": [
+        "Marlon Brando",
+        "James Dean",
+        "Paul Newman",
+        "Steve McQueen"
+      ],
+      "correctAnswer": "Marlon Brando",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21846",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which remixer created a version of I Don't Wanna Go On With You Like That included on the expanded Reg Strikes Back?",
+      "answers": [
+        "Arthur Baker",
+        "Shep Pettibone",
+        "Paul Oakenfold",
+        "David Morales"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21847",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which non-album song appears as a bonus track on the expanded Reg Strikes Back?",
+      "answers": [
+        "Dancing in the End Zone",
+        "Love Is a Cannibal",
+        "Rope Around a Fool",
+        "Dreamboat"
+      ],
+      "correctAnswer": "Rope Around a Fool",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21848",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which auction house sold a large collection of Elton John's costumes and possessions in September 1988?",
+      "answers": [
+        "Christie's",
+        "Bonhams",
+        "Phillips",
+        "Sotheby's"
+      ],
+      "correctAnswer": "Sotheby's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.upi.com/Archives/1988/09/06/Rock-star-Elton-John-cleaning-up-his-cluttered-house/3767589521600/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21849",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which country was Elton John's Sleeping with the Past recorded?",
+      "answers": [
+        "Denmark",
+        "France",
+        "Sweden",
+        "Germany"
+      ],
+      "correctAnswer": "Denmark",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21850",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which other singer had recorded material for Faith at Puk Studios before Elton made Sleeping with the Past there?",
+      "answers": [
+        "Phil Collins",
+        "George Michael",
+        "Sting",
+        "Bryan Adams"
+      ],
+      "correctAnswer": "George Michael",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21851",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "To whom did Elton John dedicate Sleeping with the Past?",
+      "answers": [
+        "Gus Dudgeon",
+        "Ray Cooper",
+        "Bernie Taupin",
+        "Davey Johnstone"
+      ],
+      "correctAnswer": "Bernie Taupin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21852",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Lee Dorsey hit inspired Durban Deep on Sleeping with the Past?",
+      "answers": [
+        "Ride Your Pony",
+        "Get Out of My Life, Woman",
+        "Everything I Do Gonna Be Funky",
+        "Working in the Coal Mine"
+      ],
+      "correctAnswer": "Working in the Coal Mine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21853",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which non-album track backed the original 1989 Healing Hands single?",
+      "answers": [
+        "Dancing in the End Zone",
+        "Love Is a Cannibal",
+        "Rope Around a Fool",
+        "Dreamboat"
+      ],
+      "correctAnswer": "Dancing in the End Zone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21854",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which non-album track was the B-side of the original 1989 Sacrifice single?",
+      "answers": [
+        "Dancing in the End Zone",
+        "Love Is a Cannibal",
+        "Rope Around a Fool",
+        "Cold Highway"
+      ],
+      "correctAnswer": "Love Is a Cannibal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21855",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American vocal group inspired Club at the End of the Street?",
+      "answers": [
+        "The Four Seasons",
+        "The Beach Boys",
+        "The Drifters",
+        "The Everly Brothers"
+      ],
+      "correctAnswer": "The Drifters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21856",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from Sleeping with the Past was inspired by Ray Charles, according to Bernie Taupin?",
+      "answers": [
+        "Blue Avenue",
+        "Whispers",
+        "Sacrifice",
+        "Amazes Me"
+      ],
+      "correctAnswer": "Amazes Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21857",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Sleeping with the Past song did Elton describe as having a musical feel reminiscent of Joni Mitchell?",
+      "answers": [
+        "Blue Avenue",
+        "Durban Deep",
+        "Healing Hands",
+        "Whispers"
+      ],
+      "correctAnswer": "Blue Avenue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21858",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country gave Club at the End of the Street a number one singles chart placing in 1990?",
+      "answers": [
+        "United Kingdom",
+        "Denmark",
+        "United States",
+        "Australia"
+      ],
+      "correctAnswer": "Denmark",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21859",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many weeks did Sleeping with the Past spend at number one in the UK?",
+      "answers": [
+        "2",
+        "8",
+        "5",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21860",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the name of Elton John's 1986 Australian orchestral concert tour?",
+      "answers": [
+        "Jump Up! Tour",
+        "Breaking Hearts Tour",
+        "One Night Only",
+        "Tour de Force"
+      ],
+      "correctAnswer": "Tour de Force",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21861",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who conducted the Melbourne Symphony Orchestra on Elton John's 1986 Australian tour?",
+      "answers": [
+        "James Newton Howard",
+        "Paul Buckmaster",
+        "John Williams",
+        "George Martin"
+      ],
+      "correctAnswer": "James Newton Howard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21862",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which venue was Elton John's 1987 Live in Australia album recorded?",
+      "answers": [
+        "Melbourne Town Hall",
+        "Sydney Entertainment Centre",
+        "Perth Entertainment Centre",
+        "Brisbane Festival Hall"
+      ],
+      "correctAnswer": "Sydney Entertainment Centre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21863",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many concerts made up Elton John's 1986 Australian orchestral tour?",
+      "answers": [
+        "12",
+        "18",
+        "26",
+        "40"
+      ],
+      "correctAnswer": "26",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21864",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the first single released from Elton John's Live in Australia album?",
+      "answers": [
+        "Tiny Dancer",
+        "Your Song",
+        "The King Must Die",
+        "Candle in the Wind"
+      ],
+      "correctAnswer": "Candle in the Wind",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21865",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What did members of the Melbourne Symphony Orchestra hold up during Elton John's performance of Candle in the Wind in Sydney in 1986?",
+      "answers": [
+        "Lit candles",
+        "White roses",
+        "Small flags",
+        "Handkerchiefs"
+      ],
+      "correctAnswer": "Lit candles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21866",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Scottish comedian introduced Elton John on stage at Live Aid in 1985?",
+      "answers": [
+        "Stanley Baxter",
+        "Billy Connolly",
+        "Billy McColl",
+        "Rikki Fulton"
+      ],
+      "correctAnswer": "Billy Connolly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/timelines/1980s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21867",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which classical composer did Elton John dress as during his 1986 Australian orchestral concerts?",
+      "answers": [
+        "Beethoven",
+        "Bach",
+        "Mozart",
+        "Chopin"
+      ],
+      "correctAnswer": "Mozart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/timelines/1980s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21868",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John perform with George Michael at Live Aid in 1985?",
+      "answers": [
+        "Rocket Man",
+        "Nikita",
+        "Wrap Her Up",
+        "Don't Let the Sun Go Down on Me"
+      ],
+      "correctAnswer": "Don't Let the Sun Go Down on Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21869",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opened Elton John's set at the 1985 Live Aid concert?",
+      "answers": [
+        "I'm Still Standing",
+        "Bennie and the Jets",
+        "Rocket Man",
+        "Your Song"
+      ],
+      "correctAnswer": "I'm Still Standing",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–1984 tracks, B-sides, chart history, concerts, awards and collaborations; chronological 1985 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
+    "Early singles and pre-fame recordings; detailed 1970–1989 tracks, B-sides, chart history, concerts, awards and collaborations; chronological 1990 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation, including Queen and other collaborator packs."
   ]
 }
