@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1975 studio albums and Friends soundtrack; further early singles, track coverage, and full cross-bank validation outstanding; not connected.",
+  "status": "Research draft expanded through 1975 with additional concerts, early history, film, collaborations and Rocket Records; source recheck of selected preceding questions completed; full factual and cross-bank validation outstanding; not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21700",
+    "last": "music_21733",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -2544,9 +2544,768 @@
         "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21701",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Soho street did Rocket Records have its first offices?",
+      "answers": [
+        "Wardour Street",
+        "Berwick Street",
+        "Greek Street",
+        "Frith Street"
+      ],
+      "correctAnswer": "Wardour Street",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21702",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London music venue hosted the first performance billed as Elton John with his own band in April 1968?",
+      "answers": [
+        "The 100 Club",
+        "The Marquee Club",
+        "The Roundhouse",
+        "The Savoy"
+      ],
+      "correctAnswer": "The Marquee Club",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21703",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Soho record shop did Elton John and Bernie Taupin frequent for American imports in their early years?",
+      "answers": [
+        "Rough Trade",
+        "Sister Ray",
+        "Musicland Records",
+        "Honest Jon's"
+      ],
+      "correctAnswer": "Musicland Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21704",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London pub was the setting for the conversation with Long John Baldry that inspired Someone Saved My Life Tonight?",
+      "answers": [
+        "The French House",
+        "The Coach and Horses",
+        "The Ship",
+        "Bag O’Nails"
+      ],
+      "correctAnswer": "Bag O’Nails",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "History",
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21705",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was Elton John's Rocket Records label launched?",
+      "answers": [
+        "1973",
+        "1969",
+        "1976",
+        "1980"
+      ],
+      "correctAnswer": "1973",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Record labels",
+        "Source: https://www.eltonjohn.com/stories/rocket-man-the-lifetime-of-a-song"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21706",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1973 Kiki Dee album for Rocket Records did Elton John help produce?",
+      "answers": [
+        "Perfect Timing",
+        "Stay with Me",
+        "Loving and Free",
+        "Angel Eyes"
+      ],
+      "correctAnswer": "Loving and Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Production",
+        "Source: https://www.eltonjohn.com/stories/the-summer-of-76-dont-go-breaking-my-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21707",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which John Lennon solo single inspired a bet that led to his guest appearance at Elton John's 1974 New York concert?",
+      "answers": [
+        "Mind Games",
+        "Instant Karma!",
+        "Jealous Guy",
+        "Whatever Gets You Thru the Night"
+      ],
+      "correctAnswer": "Whatever Gets You Thru the Night",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/eltons-onstage-collaborations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21708",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early Beatles song did John Lennon perform with Elton John at Madison Square Garden in 1974, besides Lucy in the Sky with Diamonds?",
+      "answers": [
+        "I Saw Her Standing There",
+        "Please Please Me",
+        "All My Loving",
+        "Help!"
+      ],
+      "correctAnswer": "I Saw Her Standing There",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/eltons-onstage-collaborations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21709",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which member of the Allman Brothers Band joined Elton John on guitar during a 1973 concert in Athens, Georgia?",
+      "answers": [
+        "Dickey Betts",
+        "Gregg Allman",
+        "Butch Trucks",
+        "Jaimoe"
+      ],
+      "correctAnswer": "Gregg Allman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/eltons-onstage-collaborations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21710",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer joined Elton John to perform her own composition Love Song at the Royal Festival Hall in May 1974?",
+      "answers": [
+        "Kiki Dee",
+        "Dusty Springfield",
+        "Lesley Duncan",
+        "Madeline Bell"
+      ],
+      "correctAnswer": "Lesley Duncan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/eltons-onstage-collaborations"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21711",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which American holiday did John Lennon join Elton John on stage at Madison Square Garden in 1974?",
+      "answers": [
+        "Independence Day",
+        "Memorial Day",
+        "Labor Day",
+        "Thanksgiving"
+      ],
+      "correctAnswer": "Thanksgiving",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-1974-north-american-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21712",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song featured an extended duck call solo by percussionist Ray Cooper on the 1974 North American tour?",
+      "answers": [
+        "Honky Cat",
+        "Daniel",
+        "Grey Seal",
+        "Grimsby"
+      ],
+      "correctAnswer": "Honky Cat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-1974-north-american-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21713",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song was given a samba-style arrangement during his 1974 North American tour?",
+      "answers": [
+        "Your Song",
+        "Daniel",
+        "Bennie and the Jets",
+        "Crocodile Rock"
+      ],
+      "correctAnswer": "Daniel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-1974-north-american-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21714",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London concert venue supplied the British recordings for Elton John's live album Here and There?",
+      "answers": [
+        "Royal Albert Hall",
+        "Hammersmith Odeon",
+        "Royal Festival Hall",
+        "The London Palladium"
+      ],
+      "correctAnswer": "Royal Festival Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/here-and-there"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21715",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John live album was expanded to include the three songs he performed with John Lennon in 1974?",
+      "answers": [
+        "17-11-70",
+        "Live in Australia",
+        "One Night Only",
+        "Here and There"
+      ],
+      "correctAnswer": "Here and There",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Live albums",
+        "Source: https://www.eltonjohn.com/discography/here-and-there"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21716",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Under which pseudonym was John Lennon credited on Elton John's recording of Lucy in the Sky with Diamonds?",
+      "answers": [
+        "Dr. Winston O’Boogie",
+        "Johnny Silver",
+        "George Harrysong",
+        "Percy Thrills Thrillington"
+      ],
+      "correctAnswer": "Dr. Winston O’Boogie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21717",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which John Lennon composition appeared as the B-side of Elton John's cover of Lucy in the Sky with Diamonds?",
+      "answers": [
+        "Aisumasen (I'm Sorry)",
+        "One Day at a Time",
+        "Out the Blue",
+        "Intuition"
+      ],
+      "correctAnswer": "One Day at a Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21718",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the first song for which Elton John composed music for Captain Fantastic and the Brown Dirt Cowboy?",
+      "answers": [
+        "Bitter Fingers",
+        "Tower of Babel",
+        "We All Fall in Love Sometimes",
+        "Writing"
+      ],
+      "correctAnswer": "We All Fall in Love Sometimes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21719",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early Elton John and Bernie Taupin composition is referenced in the lyrics of Curtains?",
+      "answers": [
+        "Lady Samantha",
+        "It's Me That You Need",
+        "Rock and Roll Madonna",
+        "Scarecrow"
+      ],
+      "correctAnswer": "Scarecrow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21720",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John record for the 1970 film The Games?",
+      "answers": [
+        "From Denver to L.A.",
+        "Michelle's Song",
+        "Seasons",
+        "Friends"
+      ],
+      "correctAnswer": "From Denver to L.A.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/stories/elton-and-the-movies"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21721",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What name appeared in Elton John's vocal credit on the original soundtrack of The Games?",
+      "answers": [
+        "Reginald John",
+        "Elton Johns",
+        "Elton Dwight",
+        "John Elton"
+      ],
+      "correctAnswer": "Elton Johns",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/stories/elton-and-the-movies"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21722",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1972 music film featuring T. Rex included an appearance by Elton John?",
+      "answers": [
+        "That'll Be the Day",
+        "Stardust",
+        "Born to Boogie",
+        "Slade in Flame"
+      ],
+      "correctAnswer": "Born to Boogie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/stories/elton-and-the-movies"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21723",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John perform in the film adaptation of Tommy?",
+      "answers": [
+        "I'm Free",
+        "See Me, Feel Me",
+        "Sensation",
+        "Pinball Wizard"
+      ],
+      "correctAnswer": "Pinball Wizard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film",
+        "Source: https://www.eltonjohn.com/stories/elton-and-the-movies"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21724",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "For which former Beatle did Elton John and Bernie Taupin write a song that appeared on Goodnight Vienna in 1974?",
+      "answers": [
+        "Ringo Starr",
+        "George Harrison",
+        "Paul McCartney",
+        "John Lennon"
+      ],
+      "correctAnswer": "Ringo Starr",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/caribou-bonus-tracks-and-more"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21725",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which month of 1975 did Elton John play his two famous Dodger Stadium concerts?",
+      "answers": [
+        "June",
+        "October",
+        "August",
+        "December"
+      ],
+      "correctAnswer": "October",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21726",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer was an opening act at Elton John's 1975 Dodger Stadium shows?",
+      "answers": [
+        "Dolly Parton",
+        "Loretta Lynn",
+        "Emmylou Harris",
+        "Tammy Wynette"
+      ],
+      "correctAnswer": "Emmylou Harris",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21727",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band featuring Joe Walsh also appeared on the bill at Elton John's 1975 Dodger Stadium concerts?",
+      "answers": [
+        "The Eagles",
+        "Poco",
+        "The Doobie Brothers",
+        "James Gang"
+      ],
+      "correctAnswer": "James Gang",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21728",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John perform first at his 1975 Dodger Stadium concerts?",
+      "answers": [
+        "Your Song",
+        "Rocket Man",
+        "Island Girl",
+        "Honky Cat"
+      ],
+      "correctAnswer": "Your Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21729",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which tennis player sang backing vocals on The Bitch Is Back at Elton John's 1975 Dodger Stadium concerts?",
+      "answers": [
+        "Chris Evert",
+        "Billie Jean King",
+        "Virginia Wade",
+        "Evonne Goolagong"
+      ],
+      "correctAnswer": "Billie Jean King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21730",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which gospel choir joined Elton John during his 1975 Dodger Stadium concerts?",
+      "answers": [
+        "Edwin Hawkins Singers",
+        "Staple Singers",
+        "James Cleveland Choir",
+        "London Community Gospel Choir"
+      ],
+      "correctAnswer": "James Cleveland Choir",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/dodger-stadium-1975-game-on%5C"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21731",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which designer created Elton John's glittering version of the Los Angeles Dodgers baseball uniform for his 1975 stadium shows?",
+      "answers": [
+        "Tommy Nutter",
+        "Ossie Clark",
+        "Giorgio Armani",
+        "Bob Mackie"
+      ],
+      "correctAnswer": "Bob Mackie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Costumes",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-eltons-stage-wear"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21732",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton John receive his star on the Hollywood Walk of Fame?",
+      "answers": [
+        "1975",
+        "1970",
+        "1980",
+        "1985"
+      ],
+      "correctAnswer": "1975",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours",
+        "Source: https://www.eltonjohn.com/stories/los-angeles-elton-john-week"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21733",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from Rock of the Westies had previously been recorded by Kiki Dee in a slower version?",
+      "answers": [
+        "Island Girl",
+        "Hard Luck Story",
+        "Street Kids",
+        "Feed Me"
+      ],
+      "correctAnswer": "Hard Luck Story",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; remaining 1970–1975 tracks, B-sides, tours, awards, chart history and collaborations; chronological 1976 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
+    "Early singles and pre-fame recordings; remaining 1970–1975 tracks, B-sides, awards, chart history and collaborations; chronological 1976 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
   ]
 }
