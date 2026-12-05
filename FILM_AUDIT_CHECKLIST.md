@@ -227,6 +227,8 @@ Deeper expansion added 52 questions, IDs `film_14466`–`film_14517`, for 108 to
 
 Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003), Charlie’s Angels (2019 film) (2019). 42 questions, IDs `film_13775`–`film_13816`. Covers the three released features, the fake abduction and Redstar plot, the witness-protection rings, Dylan’s past, the Townsend Agency’s international teams and Calisto, plus featured music, cast and production. An existing McG question was excluded from the new facts. The television series remain outside the film pack.
 
+Deeper expansion added 29 questions, IDs `film_14518`–`film_14546`, for 71 total. Expanded all three features with Redstar’s supporting characters, the lighthouse approach, the Coal Bowl, the theatre showdown, Bosley and Saint cast credits, filming, both later scores, and Satellite, Taurus and music award recognition. The six-episode Animated Adventures web series is recorded as related episodic material outside the feature scope.
+
 ### Pack 885 — Clash of the Titans
 
 Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), Wrath of the Titans (2012). 41 questions, IDs `film_13817`–`film_13857`. Covers the original, remake and released sequel. Includes the differences between both Perseus origin stories, Calibos and the Kraken, the theatrical ending of the remake, the Tartarus rescue and Kronos, casts, the original’s stop-motion work and the three scores. Franchise title and character checks found no same-fact candidates.

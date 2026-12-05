@@ -925,5 +925,643 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Charlie%27s_Angels_(2019_film)"
         ]
+    },
+    {
+        "id": "film_14518",
+        "question": "Who brings the Angels to the lighthouse by boat in Charlie’s Angels (2000)?",
+        "answers": [
+            "Jason",
+            "Chad",
+            "Roger",
+            "Pete"
+        ],
+        "correctAnswer": "Chad",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14519",
+        "question": "Who kills Redstar’s Roger Corwin in Charlie’s Angels (2000)?",
+        "answers": [
+            "Vivian Wood",
+            "The Thin Man",
+            "Eric Knox",
+            "Bosley"
+        ],
+        "correctAnswer": "The Thin Man",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14520",
+        "question": "What does Charlie reveal about Eric Knox’s father after the mission in Charlie’s Angels (2000)?",
+        "answers": [
+            "He had secretly founded Redstar",
+            "He had survived the war under an alias",
+            "He was a member of the Townsend Agency",
+            "He was a double agent"
+        ],
+        "correctAnswer": "He was a double agent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14521",
+        "question": "Who plays Vivian Wood in Charlie’s Angels (2000)?",
+        "answers": [
+            "Jaclyn Smith",
+            "Melissa McCarthy",
+            "Demi Moore",
+            "Kelly Lynch"
+        ],
+        "correctAnswer": "Kelly Lynch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14522",
+        "question": "Who plays Redstar boss Roger Corwin in Charlie’s Angels (2000)?",
+        "answers": [
+            "Sam Rockwell",
+            "Tim Curry",
+            "Bill Murray",
+            "Robert Patrick"
+        ],
+        "correctAnswer": "Tim Curry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14523",
+        "question": "Who plays the fisherman Chad in Charlie’s Angels (2000)?",
+        "answers": [
+            "LL Cool J",
+            "Matt LeBlanc",
+            "Luke Wilson",
+            "Tom Green"
+        ],
+        "correctAnswer": "Tom Green",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14524",
+        "question": "Who plays Mr Jones, one of Dylan’s disguises, in the plane sequence of Charlie’s Angels (2000)?",
+        "answers": [
+            "Busta Rhymes",
+            "LL Cool J",
+            "Will Smith",
+            "Ice Cube"
+        ],
+        "correctAnswer": "LL Cool J",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14525",
+        "question": "Which future Bridesmaids actor plays Doris, a Redstar secretary, in Charlie’s Angels (2000)?",
+        "answers": [
+            "Melissa McCarthy",
+            "Kristen Wiig",
+            "Maya Rudolph",
+            "Wendi McLendon-Covey"
+        ],
+        "correctAnswer": "Melissa McCarthy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2000_film)"
+        ]
+    },
+    {
+        "id": "film_14526",
+        "question": "Which actress was nominated for a Golden Satellite Award for her performance in Charlie’s Angels (2000)?",
+        "answers": [
+            "Kelly Lynch",
+            "Lucy Liu",
+            "Drew Barrymore",
+            "Cameron Diaz"
+        ],
+        "correctAnswer": "Cameron Diaz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0160127/awards/"
+        ]
+    },
+    {
+        "id": "film_14527",
+        "question": "Which awards gave the bell-tower and stair fight in Charlie’s Angels (2000) a Best Specialty Stunt prize?",
+        "answers": [
+            "MTV Movie Awards",
+            "Screen Actors Guild Awards",
+            "Taurus World Stunt Awards",
+            "Golden Trailer Awards"
+        ],
+        "correctAnswer": "Taurus World Stunt Awards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2000 film)",
+            "2000",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0160127/awards/"
+        ]
+    },
+    {
+        "id": "film_14528",
+        "question": "What kind of race is the Coal Bowl, where Randy Emmers goes after Max in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "A speedboat race",
+            "A horse race",
+            "A roller-skating race",
+            "A motorcycle race"
+        ],
+        "correctAnswer": "A motorcycle race",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14529",
+        "question": "What causes the explosion that kills Madison in the abandoned theatre in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "A spotlight falls onto a petrol tank",
+            "The projector ignites a stack of film reels",
+            "She fires her gun in a gas-filled chamber",
+            "She trips a timed device under the stage"
+        ],
+        "correctAnswer": "She fires her gun in a gas-filled chamber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14530",
+        "question": "Who plays corrupt US Marshal Ray Carter in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "Bruce Willis",
+            "Eric Bogosian",
+            "Robert Patrick",
+            "Robert Forster"
+        ],
+        "correctAnswer": "Robert Patrick",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14531",
+        "question": "Who plays Randy Emmers, the surfer and assassin, in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "Crispin Glover",
+            "Rodrigo Santoro",
+            "Justin Theroux",
+            "Tommy Flanagan"
+        ],
+        "correctAnswer": "Rodrigo Santoro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14532",
+        "question": "Who plays Alex’s father in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "John Cleese",
+            "Eric Idle",
+            "Michael Palin",
+            "Tim Curry"
+        ],
+        "correctAnswer": "John Cleese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14533",
+        "question": "Who plays witness Max Petroni in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "Frankie Muniz",
+            "Shia LaBeouf",
+            "Jake Thomas",
+            "Josh Peck"
+        ],
+        "correctAnswer": "Shia LaBeouf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14534",
+        "question": "Who appears as the Mother Superior in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "Jamie Lee Curtis",
+            "Carrie Fisher",
+            "Susan Sarandon",
+            "Sigourney Weaver"
+        ],
+        "correctAnswer": "Carrie Fisher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14535",
+        "question": "What role does Pink play in Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "A film premiere interviewer",
+            "The receptionist at Redstar",
+            "The Coal Bowl announcer",
+            "A witness protection officer"
+        ],
+        "correctAnswer": "The Coal Bowl announcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14536",
+        "question": "The musical motif for Seamus O’Grady in Charlie’s Angels: Full Throttle comes from Bernard Herrmann’s score for which film?",
+        "answers": [
+            "Cape Fear",
+            "North by Northwest",
+            "Vertigo",
+            "Psycho"
+        ],
+        "correctAnswer": "Cape Fear",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels:_Full_Throttle"
+        ]
+    },
+    {
+        "id": "film_14537",
+        "question": "Who composed the original score for Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "Brian Tyler",
+            "Edward Shearmur",
+            "David Arnold",
+            "John Powell"
+        ],
+        "correctAnswer": "Edward Shearmur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Music",
+            "Source: https://filmlovr.com/films/charlies-angels-full-throttle"
+        ]
+    },
+    {
+        "id": "film_14538",
+        "question": "What type of stunt earned Kenny Alexander a 2004 Taurus nomination for Charlie’s Angels: Full Throttle?",
+        "answers": [
+            "A street luge rider hitching onto a moving car",
+            "A motorcycle jumping onto a moving train",
+            "A jump from a rooftop into a swimming pool",
+            "A helicopter flying beneath a bridge"
+        ],
+        "correctAnswer": "A street luge rider hitching onto a moving car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels: Full Throttle",
+            "2003",
+            "Awards",
+            "Source: https://www.imdb.com/event/ev0000709/2004/1/"
+        ]
+    },
+    {
+        "id": "film_14539",
+        "question": "Who plays Edgar Dessange, the Bosley overseeing the Hamburg operation in Charlie’s Angels (2019)?",
+        "answers": [
+            "Luis Gerardo Méndez",
+            "Patrick Stewart",
+            "Djimon Hounsou",
+            "Sam Claflin"
+        ],
+        "correctAnswer": "Djimon Hounsou",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_14540",
+        "question": "Who plays the assassin Hodak in Charlie’s Angels (2019)?",
+        "answers": [
+            "Noah Centineo",
+            "Nat Faxon",
+            "Chris Pang",
+            "Jonathan Tucker"
+        ],
+        "correctAnswer": "Jonathan Tucker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_14541",
+        "question": "Who plays company owner Alexander Brok in Charlie’s Angels (2019)?",
+        "answers": [
+            "Jonathan Tucker",
+            "Luis Gerardo Méndez",
+            "Chris Pang",
+            "Sam Claflin"
+        ],
+        "correctAnswer": "Sam Claflin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_14542",
+        "question": "Which actor plays the agency’s support specialist known as the Saint in Charlie’s Angels (2019)?",
+        "answers": [
+            "Djimon Hounsou",
+            "Noah Centineo",
+            "Luis Gerardo Méndez",
+            "Robert Clotworthy"
+        ],
+        "correctAnswer": "Luis Gerardo Méndez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_14543",
+        "question": "Who supplies Charlie Townsend’s voice in Charlie’s Angels (2019)?",
+        "answers": [
+            "John Forsythe",
+            "Patrick Stewart",
+            "Robert Clotworthy",
+            "Ed Robertson"
+        ],
+        "correctAnswer": "Robert Clotworthy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Voice cast",
+            "Source: https://www.tvguide.com/movies/charlies-angels/2030230637/"
+        ]
+    },
+    {
+        "id": "film_14544",
+        "question": "Which German city is home to Studio Babelsberg, one of the filming locations for Charlie’s Angels (2019)?",
+        "answers": [
+            "Leipzig",
+            "Potsdam",
+            "Dresden",
+            "Cologne"
+        ],
+        "correctAnswer": "Potsdam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt5033998/locations/"
+        ]
+    },
+    {
+        "id": "film_14545",
+        "question": "Who composed the original score for Charlie’s Angels (2019)?",
+        "answers": [
+            "Edward Shearmur",
+            "Brian Tyler",
+            "Daniel Pemberton",
+            "Henry Jackman"
+        ],
+        "correctAnswer": "Brian Tyler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Charlie's_Angels_(2019_film)"
+        ]
+    },
+    {
+        "id": "film_14546",
+        "question": "What did Charlie’s Angels (2019) receive a Hollywood Music in Media Awards nomination for?",
+        "answers": [
+            "Best Original Score in an Animated Film",
+            "Best Original Song in a Documentary",
+            "Best Soundtrack Album",
+            "Best Music Supervision in Television"
+        ],
+        "correctAnswer": "Best Soundtrack Album",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Charlie's Angels",
+        "category": "Film",
+        "tags": [
+            "Charlie's Angels franchise",
+            "Film: Charlie's Angels (2019 film)",
+            "2019",
+            "Awards",
+            "Source: https://www.tvguide.com/movies/charlies-angels/2030230637/"
+        ]
     }
 ];
