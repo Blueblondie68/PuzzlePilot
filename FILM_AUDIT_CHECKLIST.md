@@ -402,3 +402,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 947 — Hellboy
 
 28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.
+
+### Pack 949 — Highlander
+
+32 new questions, IDs `film_15531`–`film_15562`. The original and three theatrical follow-ups, the television film The Source and the animated Search for Vengeance. Includes the two main cuts of The Quickening where their stories differ. Episodic compilations and the unreleased remake remain separate.
