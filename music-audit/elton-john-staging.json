@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Logged factual review complete; revised wording and exact/ID checks recorded against archive, current master and held film/soap pack versions. Broader semantic and picture clearance remain outstanding. Not connected.",
+  "status": "Written-only Pack 840 draft saved and round-trip verified on audit branch; targeted checks documented. Broader semantic and remaining staging comparisons outstanding. No live connection.",
   "originalPacks": [
     9,
     22,
@@ -15501,7 +15501,8 @@
     }
   ],
   "remaining": [
-    "Broader semantic comparison across live and staged banks, remaining picture and source-index files, relevant film/TV branch content, catalogue gaps, licensed JPEGs and album-cover clearance."
+    "Finish broader semantic and remaining staging comparisons before unconditional signoff.",
+    "Licensed JPEGs and album-cover clearance held separately; no picture questions included in written-only draft."
   ],
   "validationNotes": [
     {
@@ -17179,6 +17180,36 @@
         }
       ],
       "pictureStatus": "Source licence and credit confirmed on current Commons file records. Both original JPEG downloads failed in container; direct HTTPS request confirmed DNS resolution failure. No JPEGs, picture IDs or playable picture records created. Album-cover licences unresolved. Other staging picture contents still not fully compared."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Written-only held pack preparation, final format check and ten source-index comparisons",
+      "comparedStageBlob": "f5d952c5fd509688203b9b942b2d51dcfc2b0e92",
+      "sourceIndex": {
+        "files": 10,
+        "rows": 14100,
+        "exactNormalizedWordingConflicts": 0,
+        "idConflicts": 0
+      },
+      "localChecks": {
+        "questions": 668,
+        "distinctIds": 668,
+        "distinctNormalizedWording": 668,
+        "invalidRows": 0,
+        "sourceTags": 206,
+        "correctAnswerPositionCounts": [
+          171,
+          169,
+          166,
+          162
+        ]
+      },
+      "heldDraft": {
+        "path": "music-audit/elton-john-pack840-held.js",
+        "blob": "30188d26c5d5cf7778500dd683f780b834c11fa7",
+        "roundTripVerified": true
+      },
+      "notes": "Pack 840 absent from current master tree. Draft saved within music-audit/, not the live pack root. No questions altered. Targeted semantic checks passed as previously logged; broader semantic and remaining picture-staging comparisons not fully completed."
     }
   ]
 }
