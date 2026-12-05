@@ -17548,6 +17548,23 @@
       "confirmedDuplicates": 0,
       "method": "Existing semantic_screen.py full-bank word and character TF-IDF with same-answer and reciprocal candidates. Local input checksum 83ab9089 matched staging. Reviewed top three candidates per prompt and additional related-topic matches; remaining lower-ranked generic candidates not individually adjudicated.",
       "notes": "No duplicate identified among reviewed matches. Examples: different Pnau projects, Elton's original I Guess That's Why They Call It the Blues versus Alessia Cara's tribute recording, and distinct Hall of Fame inductees. Cumulative 480/668 screened; next music_22072. No question changes or live-bank connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 481–540",
+      "comparedStageBlob": "8be62379e40eabb91d81e9c893a558a5d29bcbc4",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_22072",
+      "lastId": "music_22131",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 223,
+      "reviewedCandidates": 223,
+      "confirmedDuplicates": 0,
+      "method": "Local semantic_screen.py word and character TF-IDF with same-answer and reciprocal matches; local input checksum 5578904 matched staging. Reviewed returned candidates, including generic chart template matches.",
+      "notes": "No duplicates identified among candidates. Distinct Revamp cover versions, 2010 versus 2018 John Lewis advertisements, Kiki Dee's 1976 recording versus Rina Sawayama's 2023 performance, and different soundtrack chart peaks. Cumulative 540/668 screened; next music_22132. Lower-ranked candidates from some earlier batches remain outstanding; this is not exhaustive semantic clearance. No question changes or live connection."
     }
   ]
 }
