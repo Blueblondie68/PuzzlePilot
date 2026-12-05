@@ -17153,6 +17153,32 @@
       "explicitIdConflicts": 0,
       "relatedKeywordHits": 0,
       "notes": "All files yielded equal literal question and explicit ID counts. No Elton John, Bernie Taupin or Reginald Dwight literal keyword matches. Combined with prior ZIP fingerprint reconciliation and three previously checked missing files, all 144 film changed pack files, 39 Home and Away files and 41 Neighbours files are covered for the previously logged exact/ID checks. Not exhaustive semantic clearance; wider staging and pictures remain open."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Fresh ZIP load, artist-specific semantic spot check and actual picture download attempt",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "loadErrors": 0,
+      "method": "Extracted pack files and executed each in isolated Node VM; searched question, correct answer and topic for Elton John, Bernie Taupin, Reginald Dwight, Bluesology and Rocket Man aliases.",
+      "keywordCandidates": 49,
+      "notes": "Targeted comparison of major original artist/title records and collaboration facts against current staging. No new collision identified in reviewed candidates; e.g. Cold Heart collaboration is already in archive, while staged questions ask sample, animation and chart-entry details; Runaway Train film performer differs from songwriter and organ solo; Ghetto Gospel sample differs from music-video director. This does not establish exhaustive semantic clearance.",
+      "pictureSources": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped)_(b).jpg",
+          "credit": "Bert Verhoeff / Anefo / Nationaal Archief",
+          "licence": "CC0 1.0",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Popzanger_Elton_John_in_Nederland_Elton_John_%2C_kop%2C_Bestanddeelnr_924-2765_%28cropped%29_%28b%29.jpg"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Bernie_Taupin_2011_Shankbone.JPG",
+          "credit": "David Shankbone",
+          "licence": "CC BY 3.0",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bernie_Taupin_2011_Shankbone.JPG"
+        }
+      ],
+      "pictureStatus": "Source licence and credit confirmed on current Commons file records. Both original JPEG downloads failed in container; direct HTTPS request confirmed DNS resolution failure. No JPEGs, picture IDs or playable picture records created. Album-cover licences unresolved. Other staging picture contents still not fully compared."
     }
   ]
 }
