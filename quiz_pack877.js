@@ -1211,5 +1211,841 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
         ]
+    },
+    {
+        "id": "film_14372",
+        "question": "What nickname does Bruce earn after landing a string of seemingly miraculous scoops in Bruce Almighty?",
+        "answers": [
+            "Mr Primetime",
+            "Mr Exclusive",
+            "Mr Eyewitness",
+            "Mr Buffalo"
+        ],
+        "correctAnswer": "Mr Exclusive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
+        ]
+    },
+    {
+        "id": "film_14373",
+        "question": "What falls near a cook-off, creating a news story for Bruce in Bruce Almighty?",
+        "answers": [
+            "A satellite dish",
+            "A skydiver",
+            "A meteorite",
+            "A weather balloon"
+        ],
+        "correctAnswer": "A meteorite",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
+        ]
+    },
+    {
+        "id": "film_14374",
+        "question": "How does Bruce sabotage Evan’s work as an anchor on the evening news in Bruce Almighty?",
+        "answers": [
+            "He makes Evan speak gibberish on air",
+            "He makes the autocue run backwards",
+            "He replaces Evan’s script with the weather report",
+            "He sends Evan to the wrong studio"
+        ],
+        "correctAnswer": "He makes Evan speak gibberish on air",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
+        ]
+    },
+    {
+        "id": "film_14375",
+        "question": "What does Bruce do about Evan’s former job when he starts trying to help people in Bruce Almighty?",
+        "answers": [
+            "He makes Evan his camera operator",
+            "He gets Evan a job with a rival station",
+            "He sends Evan on an assignment to Niagara Falls",
+            "He gives Evan back the anchorman job"
+        ],
+        "correctAnswer": "He gives Evan back the anchorman job",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Bruce_Almighty"
+        ]
+    },
+    {
+        "id": "film_14376",
+        "question": "Who plays Susan Ortega, Bruce’s co-anchor, in Bruce Almighty?",
+        "answers": [
+            "Lauren Graham",
+            "Sally Kirkland",
+            "Edie McClurg",
+            "Catherine Bell"
+        ],
+        "correctAnswer": "Catherine Bell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Cast",
+            "Source: https://pro.imdb.com/title/tt0315327/cast"
+        ]
+    },
+    {
+        "id": "film_14377",
+        "question": "Who was the director of photography on Bruce Almighty?",
+        "answers": [
+            "Ian Baker",
+            "John Toll",
+            "Dean Semler",
+            "Dean Cundey"
+        ],
+        "correctAnswer": "Dean Semler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Production",
+            "Source: https://pro.imdb.com/title/tt0315327/cast"
+        ]
+    },
+    {
+        "id": "film_14378",
+        "question": "Which facility on the Universal Studios Hollywood backlot was used for the walking-on-water sequence in Bruce Almighty?",
+        "answers": [
+            "Brownstone Street",
+            "Courthouse Square",
+            "Falls Lake",
+            "New York Street"
+        ],
+        "correctAnswer": "Falls Lake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Filming locations",
+            "Source: https://www.thestudiotour.com/archive/movie/bruce-almighty/"
+        ]
+    },
+    {
+        "id": "film_14379",
+        "question": "Who composed the original score for Bruce Almighty?",
+        "answers": [
+            "Randy Edelman",
+            "David Newman",
+            "George Fenton",
+            "John Debney"
+        ],
+        "correctAnswer": "John Debney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Bruce Almighty",
+            "2003",
+            "Music",
+            "Source: https://pro.imdb.com/title/tt0315327/cast"
+        ]
+    },
+    {
+        "id": "film_14380",
+        "question": "Which animals turn up on the back seat of Evan’s Hummer in Evan Almighty?",
+        "answers": [
+            "Calves",
+            "Sheep",
+            "Llamas",
+            "Goats"
+        ],
+        "correctAnswer": "Sheep",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
+        ]
+    },
+    {
+        "id": "film_14381",
+        "question": "What happens whenever Evan tries to shave away his beard in Evan Almighty?",
+        "answers": [
+            "It changes colour",
+            "It immediately grows back",
+            "It shrinks to a moustache",
+            "It reappears on his sons"
+        ],
+        "correctAnswer": "It immediately grows back",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
+        ]
+    },
+    {
+        "id": "film_14382",
+        "question": "What deadline does God give Evan for the flood in Evan Almighty?",
+        "answers": [
+            "Sunset on 24 December",
+            "Sunrise on 21 June",
+            "Midday on 22 September",
+            "Midnight on 31 October"
+        ],
+        "correctAnswer": "Midday on 22 September",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
+        ]
+    },
+    {
+        "id": "film_14383",
+        "question": "What is the purpose of the wrecking ball brought to the neighbourhood on the day of the flood in Evan Almighty?",
+        "answers": [
+            "To demolish the ark for breaking building rules",
+            "To clear debris from a blocked river",
+            "To break open the congressional office",
+            "To knock down the Baxter family’s old house"
+        ],
+        "correctAnswer": "To demolish the ark for breaking building rules",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
+        ]
+    },
+    {
+        "id": "film_14384",
+        "question": "What happens to the congressional vote after Evan exposes Long’s role in the Prestige Crest disaster in Evan Almighty?",
+        "answers": [
+            "The bill passes unanimously",
+            "The bill is referred to a state referendum",
+            "Evan has to cast the deciding vote",
+            "The vote on his public lands bill is suspended"
+        ],
+        "correctAnswer": "The vote on his public lands bill is suspended",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evan_Almighty"
+        ]
+    },
+    {
+        "id": "film_14385",
+        "question": "Who plays Evan’s assistant Rita Daniels in Evan Almighty?",
+        "answers": [
+            "Octavia Spencer",
+            "Niecy Nash",
+            "Jenifer Lewis",
+            "Wanda Sykes"
+        ],
+        "correctAnswer": "Wanda Sykes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_14386",
+        "question": "Who plays Evan’s staffer Marty in Evan Almighty?",
+        "answers": [
+            "Rob Corddry",
+            "Ed Helms",
+            "John Michael Higgins",
+            "Jon Stewart"
+        ],
+        "correctAnswer": "John Michael Higgins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_14387",
+        "question": "Which actor plays Evan’s youngest son, Ryan, in Evan Almighty?",
+        "answers": [
+            "Johnny Simmons",
+            "Jimmy Bennett",
+            "Graham Phillips",
+            "Josh Hutcherson"
+        ],
+        "correctAnswer": "Jimmy Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0413099/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_14388",
+        "question": "Which Virginia town served as a filming location for the ark neighbourhood in Evan Almighty?",
+        "answers": [
+            "Culpeper",
+            "Crozet",
+            "Abingdon",
+            "Leesburg"
+        ],
+        "correctAnswer": "Crozet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0413099/locations/"
+        ]
+    },
+    {
+        "id": "film_14389",
+        "question": "Which company was responsible for creating the computer-generated daytime flood in Evan Almighty?",
+        "answers": [
+            "Framestore",
+            "Industrial Light & Magic",
+            "Wētā Digital",
+            "Digital Domain"
+        ],
+        "correctAnswer": "Industrial Light & Magic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Visual effects",
+            "Source: https://www.awn.com/vfxworld/evan-almighty-choreographing-cg-water-biblical-proportions"
+        ]
+    },
+    {
+        "id": "film_14390",
+        "question": "Which visual effects studio created the computer-generated animals for Evan Almighty?",
+        "answers": [
+            "Sony Pictures Imageworks",
+            "Framestore",
+            "Moving Picture Company",
+            "Rhythm & Hues"
+        ],
+        "correctAnswer": "Rhythm & Hues",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Visual effects",
+            "Source: https://www.awn.com/vfxworld/vfx-oscar-bakeoff-2008-whats-striking-about-these-contenders"
+        ]
+    },
+    {
+        "id": "film_14391",
+        "question": "What kind of performance earned Jimmy Bennett a Young Artist Award nomination for Evan Almighty?",
+        "answers": [
+            "Leading young actor in a drama",
+            "Young actor in a television film",
+            "Supporting young actor in a comedy or musical",
+            "Voice-over performance in an animated film"
+        ],
+        "correctAnswer": "Supporting young actor in a comedy or musical",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Evan Almighty",
+            "2007",
+            "Awards",
+            "Source: https://www.imdb.com/name/nm1497548/awards"
+        ]
+    },
+    {
+        "id": "film_14392",
+        "question": "How does Arun expose Rocky after God gives him a fresh start in God Tussi Great Ho?",
+        "answers": [
+            "He uses a game show to reveal Rocky stole his idea",
+            "He uncovers a forged contract for Rocky’s new show",
+            "He asks Alia to follow Rocky with a hidden camera",
+            "He reads Rocky’s diary on a news bulletin"
+        ],
+        "correctAnswer": "He uses a game show to reveal Rocky stole his idea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
+        ]
+    },
+    {
+        "id": "film_14393",
+        "question": "Who plays Arun’s rival Rakesh ‘Rocky’ Sharma in God Tussi Great Ho?",
+        "answers": [
+            "Arbaaz Khan",
+            "Sohail Khan",
+            "Fardeen Khan",
+            "Akshaye Khanna"
+        ],
+        "correctAnswer": "Sohail Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Cast",
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
+        ]
+    },
+    {
+        "id": "film_14394",
+        "question": "Who plays Arun’s father in God Tussi Great Ho?",
+        "answers": [
+            "Anupam Kher",
+            "Dalip Tahil",
+            "Satish Kaushik",
+            "Puneet Issar"
+        ],
+        "correctAnswer": "Anupam Kher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Cast",
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
+        ]
+    },
+    {
+        "id": "film_14395",
+        "question": "Which actor plays Arun’s sister Madhu in God Tussi Great Ho?",
+        "answers": [
+            "Amrita Arora",
+            "Rukhsar Rehman",
+            "Beena Kak",
+            "Upasana Singh"
+        ],
+        "correctAnswer": "Rukhsar Rehman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Cast",
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
+        ]
+    },
+    {
+        "id": "film_14396",
+        "question": "Who plays the politician Bholaram Sachha in God Tussi Great Ho?",
+        "answers": [
+            "Rajpal Yadav",
+            "Satish Kaushik",
+            "Sanjay Mishra",
+            "Anupam Kher"
+        ],
+        "correctAnswer": "Satish Kaushik",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Cast",
+            "Source: https://www.boxofficeindia.com/cast_crew.php?movieid=310"
+        ]
+    },
+    {
+        "id": "film_14397",
+        "question": "Who joins Sonu Nigam in singing the title song on the God Tussi Great Ho soundtrack?",
+        "answers": [
+            "Sukhwinder Singh",
+            "Udit Narayan",
+            "Shaan",
+            "Shankar Mahadevan"
+        ],
+        "correctAnswer": "Shankar Mahadevan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Music",
+            "Source: https://www.youtube.com/watch?v=KN2v9cGCWN8"
+        ]
+    },
+    {
+        "id": "film_14398",
+        "question": "Which duo provided the background score for God Tussi Great Ho?",
+        "answers": [
+            "Vishal–Shekhar",
+            "Salim–Sulaiman",
+            "Jatin–Lalit",
+            "Anand–Milind"
+        ],
+        "correctAnswer": "Salim–Sulaiman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: God Tussi Great Ho",
+            "2008",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/God_Tussi_Great_Ho"
+        ]
+    },
+    {
+        "id": "film_14399",
+        "question": "Where is Arjun born in the opening backstory of Krishnarjuna?",
+        "answers": [
+            "On a ferry",
+            "In a temple",
+            "In a railway carriage",
+            "In a cattle shed"
+        ],
+        "correctAnswer": "In a temple",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Krishnarjuna",
+            "2008",
+            "Storyline",
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
+        ]
+    },
+    {
+        "id": "film_14400",
+        "question": "Who plays the grandmother who raises Arjun in Krishnarjuna?",
+        "answers": [
+            "Sarada",
+            "Sujatha",
+            "Manorama",
+            "Lakshmi"
+        ],
+        "correctAnswer": "Manorama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Krishnarjuna",
+            "2008",
+            "Cast",
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
+        ]
+    },
+    {
+        "id": "film_14401",
+        "question": "Who plays Pedababu in Krishnarjuna?",
+        "answers": [
+            "Nassar",
+            "Brahmanandam",
+            "Mohan Babu",
+            "Prakash Raj"
+        ],
+        "correctAnswer": "Nassar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Krishnarjuna",
+            "2008",
+            "Cast",
+            "Source: https://filmibeat.com/telugu/movies/krishnarjuna/cast-crew.html"
+        ]
+    },
+    {
+        "id": "film_14402",
+        "question": "Which actor also produced Krishnarjuna, in which his son plays Arjun?",
+        "answers": [
+            "Chiranjeevi",
+            "Krishna",
+            "Mohan Babu",
+            "Akkineni Nageswara Rao"
+        ],
+        "correctAnswer": "Mohan Babu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Krishnarjuna",
+            "2008",
+            "Production",
+            "Source: https://www.filmibeat.com/telugu/reviews/2008/krishnarjuna-review-040208.html"
+        ]
+    },
+    {
+        "id": "film_14403",
+        "question": "Where does Raasu work at the start of Arai En 305-il Kadavul?",
+        "answers": [
+            "In a coffee shop",
+            "In a police station",
+            "In a cinema",
+            "In a tailoring shop"
+        ],
+        "correctAnswer": "In a coffee shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
+    },
+    {
+        "id": "film_14404",
+        "question": "Which resident discovers Arnold’s identity and later retrieves the galaxy box in Arai En 305-il Kadavul?",
+        "answers": [
+            "Wellesley Prabhu",
+            "Thanjai Rudhran",
+            "Engineer Rafeeq",
+            "Professor Mani"
+        ],
+        "correctAnswer": "Wellesley Prabhu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
+    },
+    {
+        "id": "film_14405",
+        "question": "How does Arnold secure the galaxy box before he helps another group of young men in the epilogue of Arai En 305-il Kadavul?",
+        "answers": [
+            "He keeps it chained in his pocket",
+            "He leaves it at the hostel reception",
+            "He locks it in a bank vault",
+            "He gives it to Professor Mani to guard"
+        ],
+        "correctAnswer": "He keeps it chained in his pocket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
+    },
+    {
+        "id": "film_14406",
+        "question": "Who plays Raasu, one of the two hostel residents at the centre of Arai En 305-il Kadavul?",
+        "answers": [
+            "Vadivelu",
+            "Karunas",
+            "Santhanam",
+            "Vivek"
+        ],
+        "correctAnswer": "Santhanam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Cast",
+            "Source: https://www.rediff.com/movies/review/ssgod/20080418.htm"
+        ]
+    },
+    {
+        "id": "film_14407",
+        "question": "Who plays Mahishasuramardhini, the woman Raasu pursues in Arai En 305-il Kadavul?",
+        "answers": [
+            "Nayanthara",
+            "Sneha",
+            "Madhumitha",
+            "Jyothirmayi"
+        ],
+        "correctAnswer": "Madhumitha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
+    },
+    {
+        "id": "film_14408",
+        "question": "Who plays Professor Mani in Arai En 305-il Kadavul?",
+        "answers": [
+            "Madhan Bob",
+            "M. S. Bhaskar",
+            "Cochin Hanifa",
+            "Delhi Ganesh"
+        ],
+        "correctAnswer": "Madhan Bob",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
+    },
+    {
+        "id": "film_14409",
+        "question": "Which filmmaker produced Arai En 305-il Kadavul through S Pictures?",
+        "answers": [
+            "S. Shankar",
+            "K. Balachander",
+            "Mani Ratnam",
+            "P. Vasu"
+        ],
+        "correctAnswer": "S. Shankar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Bruce Almighty / Evan Almighty",
+        "category": "Film",
+        "tags": [
+            "Bruce Almighty / Evan Almighty franchise",
+            "Film: Arai En 305-il Kadavul",
+            "2008",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Arai_En_305-il_Kadavul"
+        ]
     }
 ];
