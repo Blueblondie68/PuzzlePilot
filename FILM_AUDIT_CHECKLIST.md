@@ -381,6 +381,8 @@ Expansion added 16 questions, IDs `film_15613`–`film_15628`, for 50 total. Exp
 
 22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.
 
+Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expanded both films with supporting performers, cameos and label and plot details. The full needle-drop lists and individual filming sites remain research gaps.
+
 ### Pack 937 — G.I. Joe
 
 30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.

@@ -485,5 +485,181 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Be_Cool"
         ]
+    },
+    {
+        "id": "film_15680",
+        "question": "Who plays Chili’s Miami rival Ray ‘Bones’ Barboni in Get Shorty?",
+        "answers": [
+            "Delroy Lindo",
+            "Dennis Farina",
+            "James Gandolfini",
+            "Harvey Keitel"
+        ],
+        "correctAnswer": "Dennis Farina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15681",
+        "question": "Who plays the dry cleaner Leo Devoe in Get Shorty?",
+        "answers": [
+            "David Paymer",
+            "Danny DeVito",
+            "Gene Hackman",
+            "Jon Gries"
+        ],
+        "correctAnswer": "David Paymer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Get_Shorty_(film)"
+        ]
+    },
+    {
+        "id": "film_15682",
+        "question": "Which actor is seen playing Ray ‘Bones’ Barboni in the film-within-the-film at the end of Get Shorty?",
+        "answers": [
+            "Harvey Keitel",
+            "Robert De Niro",
+            "Dustin Hoffman",
+            "Joe Pesci"
+        ],
+        "correctAnswer": "Harvey Keitel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Get Shorty",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Get Shorty",
+            "1995",
+            "Cameos",
+            "Source: https://www.imdb.com/title/tt0113161/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15683",
+        "question": "Who plays record producer Sin LaSalle in Be Cool?",
+        "answers": [
+            "Cedric the Entertainer",
+            "André Benjamin",
+            "Vince Vaughn",
+            "Harvey Keitel"
+        ],
+        "correctAnswer": "Cedric the Entertainer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15684",
+        "question": "Who plays Dabu, one of Sin LaSalle’s associates, in Be Cool?",
+        "answers": [
+            "RZA",
+            "André Benjamin",
+            "Big Boi",
+            "Ludacris"
+        ],
+        "correctAnswer": "André Benjamin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15685",
+        "question": "Who plays record executive Nick Carr in Be Cool?",
+        "answers": [
+            "Harvey Keitel",
+            "Robert Pastorelli",
+            "Danny DeVito",
+            "James Woods"
+        ],
+        "correctAnswer": "Harvey Keitel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15686",
+        "question": "Who plays Tommy Athens, whose murder draws Chili into the music business in Be Cool?",
+        "answers": [
+            "Paul Adelstein",
+            "Gene Hackman",
+            "Harvey Keitel",
+            "James Woods"
+        ],
+        "correctAnswer": "James Woods",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
+    },
+    {
+        "id": "film_15687",
+        "question": "What is the name of the independent record label run by Tommy and Edie Athens in Be Cool?",
+        "answers": [
+            "Moonlight Music",
+            "Nite Owl Records",
+            "Blackbird Records",
+            "Sin City Records"
+        ],
+        "correctAnswer": "Nite Owl Records",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Be Cool",
+        "category": "Film",
+        "tags": [
+            "Get Shorty / Be Cool franchise",
+            "Film: Be Cool",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Be_Cool"
+        ]
     }
 ];
