@@ -306,3 +306,11 @@ Deeper expansion added 16 questions, IDs `film_14812`–`film_14827`, for 56 tot
 Dumb and Dumber (1994), Dumb and Dumberer: When Harry Met Lloyd (2003), Dumb and Dumber To (2014). 37 questions, IDs `film_14300`–`film_14336`. Covers the original road trip and kidnapping, the high-school prequel and its grant scam, and the sequel’s adoption, convention and kidney storylines. Includes supporting cast, production, songs, scores and the original film’s MTV recognition. The animated television series remains separate. No same-fact candidates surfaced in the franchise search.
 
 Deeper expansion added 16 questions, IDs `film_14828`–`film_14843`, for 53 total. Expanded the original road trip, the school prequel and the reunion film with supporting and cameo cast, Harry’s motivation, roadside incidents, two production locations and a soundtrack performance. The animated television series remains outside the pack.
+
+## Unused odd-numbered film packs 913–931
+
+Checked the ten proposed numbers across all seven branch heads before drafting. New question IDs start at film_14844. Pack 918 already covers Friday the 13th, so Pack 929 is reserved for distinct supplemental facts.
+
+### Pack 913 — Escape Plan
+
+28 new questions, IDs `film_14844`–`film_14871`. All three features. Covers the Tomb, HADES and Devil’s Station, including the successive teams, betrayals, locations, directors and scores.
