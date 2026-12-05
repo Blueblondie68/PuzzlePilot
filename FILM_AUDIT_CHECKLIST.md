@@ -209,3 +209,8 @@ Bruce Almighty (2003), Evan Almighty (2007), and the three related 2008 Indian a
 ### Pack 879 — Captain America
 
 The 1944 Republic serial, both 1979 television films, the 1990 feature, all four released MCU Captain America features and Iron Man & Captain America: Heroes United (2014). 91 questions, IDs `film_13628`–`film_13718`. Covers nine titled releases, including the screen origins, villains, secondary characters, climaxes, cast, crew, music and verified feature award nominations. The 1953 serial reissue is covered with the original. Ensemble Avengers films and the Ultimate Avengers films remain in the Avengers audit. Related bank matches were checked for repeated facts, including Steve’s shield handover and the Ultimate Avengers voice casting.
+
+
+### Pack 881 — Cars
+
+Cars, Cars 2, Cars 3, Planes and Planes: Fire & Rescue, plus seven theatrical and home-video shorts. 56 questions, IDs `film_13719`–`film_13774`. Covers all five features, with Mater and the Ghostlight, Tokyo Mater, Moon Mater, Mater Private Eye, Air Mater, Vitaminamulch: Air Spectacular and Miss Fritter’s Racing Skoool. Includes racing, repairs, espionage, firefighting, cast, production, music and the original film’s Oscar-nominated song. Shorts released principally as television or streaming episodes and the Cars on the Road series remain separate. Franchise title and character searches found no same-fact candidates.
