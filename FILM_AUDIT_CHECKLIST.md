@@ -510,3 +510,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 981 — Jackass
 
 14 new questions, IDs `film_16132`–`film_16145`. Covers the five main features through Best and Last, the three .5 companion films and both Bad Grandpa releases. Episodic television and solo cast projects remain outside this film pack.
+
+### Pack 983 — Jack Reacher
+
+16 new questions, IDs `film_16146`–`film_16161`. Covers both Tom Cruise features and their separate cases. The later streaming adaptation is a separate continuity.
