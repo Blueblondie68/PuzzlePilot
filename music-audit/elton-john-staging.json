@@ -17500,6 +17500,22 @@
       "confirmedDuplicates": 0,
       "method": "Existing full-archive word unigram/bigram and character 3–4 gram TF-IDF screen, same-answer and reciprocal-answer candidate selection. Input checksum eb5143d7 matched staging. Reviewed all returned candidate lines, including lower-ranked chart-template matches.",
       "notes": "Distinct albums, songs, events, credits and artists. George Michael's 1991 duet collaboration question differs from the 1985 Live Aid performance prompt; the Faith release question differs from the shared studio history question. No duplicate identified in screened candidates. Similarity screening does not guarantee detection of all paraphrases. Cumulative 300/668 screened; resume music_21892. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 301–360",
+      "comparedStageBlob": "66284e6b002a85d26b4c531d7b58fdb07f98c98d",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_21892",
+      "lastId": "music_21951",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 624,
+      "confirmedDuplicates": 0,
+      "method": "Ran existing semantic_screen.py on the 60 questions and full archive question index, word and character TF-IDF plus same-answer and reciprocal matches. Input checksum f2fe8d56 verified. Reviewed top three candidates per prompt plus additional artist/title-specific matches. Lower-ranked generic candidates not individually cleared.",
+      "notes": "Reviewed candidates are distinct facts; e.g. Written in the Stars collaboration identification versus US Adult Contemporary chart peak; Anne Dudley's arrangement credits on Medusa versus The Big Picture; Gianni Versace costumes for Ballet for Life versus album dedication. No duplicates identified among reviewed matches. Cumulative 360/668 screened; resume music_21952. No changes to questions or live bank."
     }
   ]
 }
