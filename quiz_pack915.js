@@ -881,5 +881,423 @@ module.exports = [
             "Production",
             "Source: https://www.evildeadburn.co.uk/synopsis/"
         ]
+    },
+    {
+        "id": "film_15175",
+        "question": "Which of Bruce and Ellen’s companions is named Scotty’s girlfriend in Within the Woods?",
+        "answers": [
+            "Annie",
+            "Linda",
+            "Shelly",
+            "Cheryl"
+        ],
+        "correctAnswer": "Shelly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Within the Woods",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Within the Woods",
+            "1978",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0078503/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_15176",
+        "question": "Who plays Ash’s sister Cheryl in The Evil Dead (1981)?",
+        "answers": [
+            "Ellen Sandweiss",
+            "Sarah Berry",
+            "Betsy Baker",
+            "Theresa Tilly"
+        ],
+        "correctAnswer": "Ellen Sandweiss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Evil Dead",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: The Evil Dead",
+            "1981",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
+        ]
+    },
+    {
+        "id": "film_15177",
+        "question": "Who created the original film’s Book of the Dead prop and worked on the special make-up in The Evil Dead (1981)?",
+        "answers": [
+            "Rob Bottin",
+            "Tony Gardner",
+            "Tom Sullivan",
+            "Howard Berger"
+        ],
+        "correctAnswer": "Tom Sullivan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Evil Dead",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: The Evil Dead",
+            "1981",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Evil_Dead"
+        ]
+    },
+    {
+        "id": "film_15178",
+        "question": "Who plays Bobby Joe, one of the locals travelling with Annie in Evil Dead II?",
+        "answers": [
+            "Kassie Wesley DePaiva",
+            "Sarah Berry",
+            "Denise Bixler",
+            "Lou Hancock"
+        ],
+        "correctAnswer": "Kassie Wesley DePaiva",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead II",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead II",
+            "1987",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
+        ]
+    },
+    {
+        "id": "film_15179",
+        "question": "Who plays Ash’s girlfriend Linda in Evil Dead II?",
+        "answers": [
+            "Ellen Sandweiss",
+            "Denise Bixler",
+            "Sarah Berry",
+            "Betsy Baker"
+        ],
+        "correctAnswer": "Denise Bixler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead II",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead II",
+            "1987",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
+        ]
+    },
+    {
+        "id": "film_15180",
+        "question": "Where is Henrietta’s body buried before she emerges in Evil Dead II?",
+        "answers": [
+            "The woodshed",
+            "The cabin’s attic",
+            "The fruit cellar",
+            "The riverbank"
+        ],
+        "correctAnswer": "The fruit cellar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead II",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead II",
+            "1987",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_II"
+        ]
+    },
+    {
+        "id": "film_15181",
+        "question": "Who plays Lord Arthur in Army of Darkness?",
+        "answers": [
+            "Timothy Patrick Quill",
+            "Marcus Gilbert",
+            "Richard Grove",
+            "Ian Abercrombie"
+        ],
+        "correctAnswer": "Marcus Gilbert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Army of Darkness",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Army of Darkness",
+            "1992",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
+        ]
+    },
+    {
+        "id": "film_15182",
+        "question": "Who plays the Wise Man in Army of Darkness?",
+        "answers": [
+            "Marcus Gilbert",
+            "Ian Abercrombie",
+            "Richard Grove",
+            "Ted Raimi"
+        ],
+        "correctAnswer": "Ian Abercrombie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Army of Darkness",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Army of Darkness",
+            "1992",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
+        ]
+    },
+    {
+        "id": "film_15183",
+        "question": "What role does Ash’s modern car play in the battle for the castle in Army of Darkness?",
+        "answers": [
+            "It serves as a decoy filled with books",
+            "It carries Sheila away from the battlefield",
+            "It blocks the drawbridge before Arthur can lower it",
+            "It becomes a fighting vehicle with a whirling blade"
+        ],
+        "correctAnswer": "It becomes a fighting vehicle with a whirling blade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Army of Darkness",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Army of Darkness",
+            "1992",
+            "Storyline",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/67710"
+        ]
+    },
+    {
+        "id": "film_15184",
+        "question": "Who plays Mia’s brother David in Evil Dead (2013)?",
+        "answers": [
+            "Jim McLarty",
+            "Bruce Campbell",
+            "Lou Taylor Pucci",
+            "Shiloh Fernandez"
+        ],
+        "correctAnswer": "Shiloh Fernandez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15185",
+        "question": "Who plays Eric, the friend who reads the book in Evil Dead (2013)?",
+        "answers": [
+            "Shiloh Fernandez",
+            "Lou Taylor Pucci",
+            "Jim McLarty",
+            "Rupert Degas"
+        ],
+        "correctAnswer": "Lou Taylor Pucci",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15186",
+        "question": "What is the name of David’s dog in Evil Dead (2013)?",
+        "answers": [
+            "Grandpa",
+            "Rufus",
+            "Max",
+            "Gordon"
+        ],
+        "correctAnswer": "Grandpa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15187",
+        "question": "Who plays Danny in Evil Dead Rise?",
+        "answers": [
+            "Gabrielle Echols",
+            "Nell Fisher",
+            "Morgan Davies",
+            "Lily Sullivan"
+        ],
+        "correctAnswer": "Morgan Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Rise",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Rise",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
+        ]
+    },
+    {
+        "id": "film_15188",
+        "question": "What is the name of Kassie’s doll on a stick in Evil Dead Rise?",
+        "answers": [
+            "Brahms",
+            "Staffanie",
+            "Annabelle",
+            "Chucky"
+        ],
+        "correctAnswer": "Staffanie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Rise",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Rise",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
+        ]
+    },
+    {
+        "id": "film_15189",
+        "question": "Which piece of industrial equipment does Beth use during the car park climax in Evil Dead Rise?",
+        "answers": [
+            "A hydraulic press",
+            "A concrete mixer",
+            "A wood chipper",
+            "A conveyor belt"
+        ],
+        "correctAnswer": "A wood chipper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Rise",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Rise",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Rise"
+        ]
+    },
+    {
+        "id": "film_15190",
+        "question": "What did Alyssa Sutherland win for Evil Dead Rise at the 2024 Fangoria Chainsaw Awards?",
+        "answers": [
+            "Best Creature Effects",
+            "Best Supporting Performance",
+            "Best Lead Performance",
+            "Best Makeup Effects"
+        ],
+        "correctAnswer": "Best Supporting Performance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Rise",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Rise",
+            "2023",
+            "Awards",
+            "Source: https://www.fangoria.com/2024-fangoria-chainsaw-awards-winners/"
+        ]
+    },
+    {
+        "id": "film_15191",
+        "question": "Who plays Joseph Price in Evil Dead Burn?",
+        "answers": [
+            "Errol Shand",
+            "George Pullar",
+            "Hunter Doohan",
+            "Bruce Campbell"
+        ],
+        "correctAnswer": "Hunter Doohan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Burn",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Burn",
+            "2026",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
+        ]
+    },
+    {
+        "id": "film_15192",
+        "question": "Who plays Thya in Evil Dead Burn?",
+        "answers": [
+            "Tandi Wright",
+            "Maude Davey",
+            "Greta Van Den Brink",
+            "Luciane Buchanan"
+        ],
+        "correctAnswer": "Luciane Buchanan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Burn",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Burn",
+            "2026",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Evil_Dead_Burn"
+        ]
+    },
+    {
+        "id": "film_15193",
+        "question": "Which composing duo scored Evil Dead Burn?",
+        "answers": [
+            "Propellerheads",
+            "Double Danger",
+            "The Newton Brothers",
+            "The Chemical Brothers"
+        ],
+        "correctAnswer": "Double Danger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Evil Dead Burn",
+        "category": "Film",
+        "tags": [
+            "Evil Dead franchise",
+            "Film: Evil Dead Burn",
+            "2026",
+            "Music",
+            "Source: https://filmmusicreporter.com/2026/07/02/evil-dead-burn-soundtrack-album-details/"
+        ]
     }
 ];
