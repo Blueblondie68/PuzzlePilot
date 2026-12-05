@@ -1,0 +1,1273 @@
+{
+  "artist": "A1",
+  "proposedPack": 838,
+  "status": "Initial research draft only; not approved or connected. Further factual, semantic and ID checks required.",
+  "originalPacks": [
+    749,
+    819,
+    911
+  ],
+  "originalIndexedCount": 3,
+  "originalSearchNote": "Related facts: Celebrity Juice guest Ben Adams; Red Alert second-series launch; The Boys Are Back tour. No dedicated A1 question found by literal member/group search.",
+  "proposedIds": {
+    "first": "music_21456",
+    "last": "music_21509",
+    "status": "Provisional; current live ZIP maximum music_21455. Other staging and branch IDs still to check."
+  },
+  "questions": [
+    {
+      "id": "music_21456",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which year was A1 formed?",
+      "answers": [
+        "1998",
+        "1995",
+        "2000",
+        "2002"
+      ],
+      "correctAnswer": "1998",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21457",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which original A1 member is Norwegian?",
+      "answers": [
+        "Ben Adams",
+        "Christian Ingebrigtsen",
+        "Mark Read",
+        "Paul Marazzi"
+      ],
+      "correctAnswer": "Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21458",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who managed A1 when they formed?",
+      "answers": [
+        "Louis Walsh",
+        "Simon Fuller",
+        "Tim Byrne",
+        "Nigel Martin-Smith"
+      ],
+      "correctAnswer": "Tim Byrne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21459",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which other pop group had A1's manager Tim Byrne helped to form?",
+      "answers": [
+        "Westlife",
+        "Blue",
+        "Five",
+        "Steps"
+      ],
+      "correctAnswer": "Steps",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21460",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member had previously auditioned for Steps?",
+      "answers": [
+        "Paul Marazzi",
+        "Ben Adams",
+        "Mark Read",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Paul Marazzi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21461",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which record label signed A1 in February 1999?",
+      "answers": [
+        "Polydor",
+        "Columbia",
+        "Virgin",
+        "Jive"
+      ],
+      "correctAnswer": "Columbia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21462",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which member left A1 in 2002 before the group's original split?",
+      "answers": [
+        "Christian Ingebrigtsen",
+        "Mark Read",
+        "Paul Marazzi",
+        "Ben Adams"
+      ],
+      "correctAnswer": "Paul Marazzi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Members",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21463",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which year did A1 first reunite as a trio?",
+      "answers": [
+        "2005",
+        "2012",
+        "2014",
+        "2009"
+      ],
+      "correctAnswer": "2009",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21464",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which city did A1 perform their reunion concerts in December 2009?",
+      "answers": [
+        "Oslo",
+        "London",
+        "Stockholm",
+        "Copenhagen"
+      ],
+      "correctAnswer": "Oslo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21465",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Oslo venue hosted A1's December 2009 reunion concerts?",
+      "answers": [
+        "Oslo Spektrum",
+        "Christiania Theatre",
+        "Rockefeller Music Hall",
+        "Sentrum Scene"
+      ],
+      "correctAnswer": "Christiania Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21466",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which year did Paul Marazzi return to A1's line-up?",
+      "answers": [
+        "2014",
+        "2010",
+        "2018",
+        "2022"
+      ],
+      "correctAnswer": "2018",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://www.philstar.com/the-freeman/cebu-entertainment/2018/10/28/1863729/a1-officially-back-together-band/amp/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21467",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which ITV2 documentary series featured A1 in 2014?",
+      "answers": [
+        "Popstars",
+        "The X Factor",
+        "Making the Band",
+        "The Big Reunion"
+      ],
+      "correctAnswer": "The Big Reunion",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Television",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21468",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which BRIT Award did A1 win in 2001?",
+      "answers": [
+        "British Breakthrough Act",
+        "British Group",
+        "British Single",
+        "British Album"
+      ],
+      "correctAnswer": "British Breakthrough Act",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Awards",
+        "Source: https://www.brits.co.uk/history/the-brits-2001/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21469",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was A1's debut single?",
+      "answers": [
+        "Like a Rose",
+        "Be the First to Believe",
+        "Everytime",
+        "No More"
+      ],
+      "correctAnswer": "Be the First to Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21470",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What is the title of A1's debut studio album?",
+      "answers": [
+        "The A List",
+        "Make It Good",
+        "Here We Come",
+        "Waiting for Daylight"
+      ],
+      "correctAnswer": "Here We Come",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21471",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 studio album followed Here We Come?",
+      "answers": [
+        "Make It Good",
+        "Rediscovered",
+        "Waiting for Daylight",
+        "The A List"
+      ],
+      "correctAnswer": "The A List",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21472",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 studio album was released in 2002?",
+      "answers": [
+        "Make It Good",
+        "Here We Come",
+        "Waiting for Daylight",
+        "The A List"
+      ],
+      "correctAnswer": "Make It Good",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21473",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was A1's first studio album after their reunion?",
+      "answers": [
+        "Rediscovered",
+        "Waiting for Daylight",
+        "Make It Good",
+        "The A List"
+      ],
+      "correctAnswer": "Waiting for Daylight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21474",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What title did A1 give their 2012 studio album?",
+      "answers": [
+        "Reconnected",
+        "Revolution",
+        "Rediscovered",
+        "Reunited"
+      ],
+      "correctAnswer": "Rediscovered",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21475",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 cover of an a-ha hit was released in 2000?",
+      "answers": [
+        "The Sun Always Shines on T.V.",
+        "Hunting High and Low",
+        "Cry Wolf",
+        "Take On Me"
+      ],
+      "correctAnswer": "Take On Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21476",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the peak UK singles chart position of A1's Be the First to Believe?",
+      "answers": [
+        "6",
+        "2",
+        "12",
+        "18"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21477",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Summertime of Our Lives peak on the UK singles chart?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21478",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the UK singles chart peak of A1's Everytime / Ready or Not double A-side?",
+      "answers": [
+        "7",
+        "12",
+        "3",
+        "20"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21479",
+      "category": "Music",
+      "topic": "A1",
+      "question": "At what position did A1's Like a Rose peak in the UK singles chart?",
+      "answers": [
+        "1",
+        "14",
+        "22",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21480",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which original A1 song became their second UK number-one single?",
+      "answers": [
+        "Same Old Brand New You",
+        "No More",
+        "Caught in the Middle",
+        "Make It Good"
+      ],
+      "correctAnswer": "Same Old Brand New You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21481",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which UK singles chart position did A1 achieve with Caught in the Middle?",
+      "answers": [
+        "5",
+        "2",
+        "9",
+        "15"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21482",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the UK singles chart peak of A1's No More?",
+      "answers": [
+        "1",
+        "11",
+        "6",
+        "16"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21483",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which position did A1's single Make It Good reach on the UK singles chart?",
+      "answers": [
+        "2",
+        "6",
+        "21",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21484",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Here We Come peak on the UK albums chart?",
+      "answers": [
+        "20",
+        "4",
+        "14",
+        "35"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21485",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the UK albums chart peak of A1's The A List?",
+      "answers": [
+        "4",
+        "14",
+        "1",
+        "28"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21486",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Make It Good peak on the UK albums chart?",
+      "answers": [
+        "5",
+        "9",
+        "15",
+        "25"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21487",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the title of A1's 2000 release that reached number nine on the UK Official Music Video Chart?",
+      "answers": [
+        "Living the Dream",
+        "Here We Come",
+        "The A List",
+        "In the Picture"
+      ],
+      "correctAnswer": "In the Picture",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21488",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 studio album was issued by daWorks Records?",
+      "answers": [
+        "Rediscovered",
+        "The A List",
+        "Here We Come",
+        "Make It Good"
+      ],
+      "correctAnswer": "Rediscovered",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21489",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What title was used for A1's North American compilation debut in 2002?",
+      "answers": [
+        "The A List",
+        "A1",
+        "Here We Come",
+        "Rediscovered"
+      ],
+      "correctAnswer": "A1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21490",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 compilation released in 2004 was aimed at the Asian market?",
+      "answers": [
+        "Caught in the Middle: The Collection",
+        "The A List",
+        "The Best of A1",
+        "Waiting for Daylight"
+      ],
+      "correctAnswer": "The Best of A1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21491",
+      "category": "Music",
+      "topic": "A1",
+      "question": "In which year was A1's Caught in the Middle: The Collection released?",
+      "answers": [
+        "2002",
+        "2009",
+        "2020",
+        "2016"
+      ],
+      "correctAnswer": "2016",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Albums",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21492",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song did A1 enter in Norway's Melodi Grand Prix in 2010?",
+      "answers": [
+        "Don't Wanna Lose You Again",
+        "Waiting for Daylight",
+        "No More",
+        "Call Me When You Land"
+      ],
+      "correctAnswer": "Don't Wanna Lose You Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://eurovisionworld.com/national/norway/melodi-grand-prix-2010"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21493",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What position did A1 finish in Norway's 2010 Melodi Grand Prix final?",
+      "answers": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "correctAnswer": "Second",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://eurovisionworld.com/national/norway/melodi-grand-prix-2010"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21494",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member was revealed as one half of Subwoolfer?",
+      "answers": [
+        "Mark Read",
+        "Christian Ingebrigtsen",
+        "Ben Adams",
+        "Paul Marazzi"
+      ],
+      "correctAnswer": "Ben Adams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://kommunikasjon.ntb.no/pressemelding/17955172/subwoolfer-tar-av-maskene-for-forste-gang?publisherId=6987388"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21495",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who partnered Ben Adams in Subwoolfer?",
+      "answers": [
+        "Alexander Rybak",
+        "Didrik Solli-Tangen",
+        "TIX",
+        "Gaute Ormåsen"
+      ],
+      "correctAnswer": "Gaute Ormåsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://kommunikasjon.ntb.no/pressemelding/17955172/subwoolfer-tar-av-maskene-for-forste-gang?publisherId=6987388"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21496",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What song did Ben Adams perform as part of Subwoolfer at Eurovision in 2022?",
+      "answers": [
+        "Give That Wolf a Banana",
+        "Spirit in the Sky",
+        "Fallen Angel",
+        "Fairytale"
+      ],
+      "correctAnswer": "Give That Wolf a Banana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://www.aftenposten.no/kultur/i/15V2dl/maskene-falt-paa-scenen-dette-er-subwoolfer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21497",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did Subwoolfer finish at the 2022 Eurovision grand final?",
+      "answers": [
+        "2nd",
+        "10th",
+        "5th",
+        "19th"
+      ],
+      "correctAnswer": "10th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://www.aftenposten.no/kultur/i/15V2dl/maskene-falt-paa-scenen-dette-er-subwoolfer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21498",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Subwoolfer single accompanied the duo's unmasking at Norway's 2023 national selection?",
+      "answers": [
+        "Howling",
+        "Melocoton",
+        "Worst Kept Secret",
+        "Give That Wolf a Banana"
+      ],
+      "correctAnswer": "Worst Kept Secret",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://retropopmagazine.com/ben-adams-talks-subwoolfers-eurovision-bid-and-the-future-of-a1-exclusive/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21499",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which new A1 song was promoted during their 25th-anniversary tour in 2023?",
+      "answers": [
+        "In Love in the Philippines",
+        "No More",
+        "Another Year Gone",
+        "Call Me When You Land"
+      ],
+      "correctAnswer": "Call Me When You Land",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://www.thenationalnews.com/arts-culture/music-stage/2023/09/21/a1-dubai-boy-band/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21500",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 single released in 2026 takes its title from a Southeast Asian country?",
+      "answers": [
+        "In Love in the Philippines",
+        "In Love in Thailand",
+        "In Love in Singapore",
+        "In Love in Malaysia"
+      ],
+      "correctAnswer": "In Love in the Philippines",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://www.youtube.com/channel/UCNNINQJaXMKiOe-lJUeESow"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21501",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song opens the standard edition of A1's Here We Come album?",
+      "answers": [
+        "If Only",
+        "Forever in Love",
+        "Walking in the Rain",
+        "Still Around"
+      ],
+      "correctAnswer": "Forever in Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21502",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which D:Ream musician co-wrote A1's Be the First to Believe with the group?",
+      "answers": [
+        "Gary Barlow",
+        "Rick Astley",
+        "Peter Cunnah",
+        "Tony Mortimer"
+      ],
+      "correctAnswer": "Peter Cunnah",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21503",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced A1's Like a Rose?",
+      "answers": [
+        "David Eriksen",
+        "Mark Taylor",
+        "Chris Porter",
+        "Steve Mac"
+      ],
+      "correctAnswer": "Steve Mac",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21504",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member is credited as the sole writer of I Still Believe on Here We Come?",
+      "answers": [
+        "Mark Read",
+        "Paul Marazzi",
+        "Ben Adams",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Mark Read",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21505",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Summertime of Our ___.",
+      "answers": [
+        "Dreams",
+        "Lives",
+        "Hearts",
+        "Days"
+      ],
+      "correctAnswer": "Lives",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21506",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Same Old Brand New ___.",
+      "answers": [
+        "Love",
+        "World",
+        "You",
+        "Day"
+      ],
+      "correctAnswer": "You",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21507",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Caught in the ___.",
+      "answers": [
+        "Rain",
+        "Dark",
+        "Moment",
+        "Middle"
+      ],
+      "correctAnswer": "Middle",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://www.officialcharts.com/artist/7990/a1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21508",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Don't Wanna Lose You ___.",
+      "answers": [
+        "Again",
+        "Tonight",
+        "Forever",
+        "Now"
+      ],
+      "correctAnswer": "Again",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://eurovisionworld.com/national/norway/melodi-grand-prix-2010"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21509",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Call Me When You ___.",
+      "answers": [
+        "Leave",
+        "Land",
+        "Arrive",
+        "Return"
+      ],
+      "correctAnswer": "Land",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://www.thenationalnews.com/arts-culture/music-stage/2023/09/21/a1-dubai-boy-band/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "pictureResearch": [
+    {
+      "file": "A1 - MGP 2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A1_-_MGP_2010.jpg",
+      "author": "Ernst Vikne",
+      "license": "CC BY-SA 2.0",
+      "status": "Licence identified; image download and integration outstanding."
+    }
+  ],
+  "remaining": [
+    "Detailed track listings, singles formats, B-sides and rarities; Norway chart primary sources; international charts and certifications; awards; solo careers, tours and television; picture integration; full cross-bank exact and semantic validation."
+  ]
+}
