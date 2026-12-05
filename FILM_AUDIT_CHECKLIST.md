@@ -526,3 +526,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 989 — Johnny English
 
 17 new questions, IDs `film_16207`–`film_16223`. All three theatrical films. Includes the stolen Crown Jewels, Vortex, the cyberattack sequel, the returning cast and the principal directors and scores.
+
+### Pack 991 — Jumanji
+
+24 new questions, IDs `film_16224`–`film_16247`. Covers the three released Jumanji features and the related Zathura adaptation. Open World was still awaiting its announced December 2026 release at verification. The episodic animated series remains outside the film pack.
