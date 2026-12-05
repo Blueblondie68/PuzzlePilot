@@ -447,6 +447,8 @@ Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Adde
 
 17 new questions, IDs `film_15765`–`film_15781`. Both released animated features, covering the investigation structure, the recipe theft and the Hansel and Gretel sequel, principal voice cast, production and music.
 
+Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expanded the mystery’s supporting cast, the production location and the sequel’s voice cast and score. Further animation production and nomination records remain open.
+
 ### Pack 959 — Horrible Bosses
 
 16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.

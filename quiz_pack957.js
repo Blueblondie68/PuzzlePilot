@@ -375,5 +375,137 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
         ]
+    },
+    {
+        "id": "film_16018",
+        "question": "Who voices frog detective Nicky Flippers in Hoodwinked!?",
+        "answers": [
+            "Anthony Anderson",
+            "David Ogden Stiers",
+            "Patrick Warburton",
+            "Jim Belushi"
+        ],
+        "correctAnswer": "David Ogden Stiers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked!",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked!",
+            "2005",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+        ]
+    },
+    {
+        "id": "film_16019",
+        "question": "Which member of the directing team voices the excitable squirrel Twitchy in Hoodwinked!?",
+        "answers": [
+            "Todd Edwards",
+            "Mike Disa",
+            "Tony Leech",
+            "Cory Edwards"
+        ],
+        "correctAnswer": "Cory Edwards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked!",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked!",
+            "2005",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+        ]
+    },
+    {
+        "id": "film_16020",
+        "question": "Who voices the singing mountain goat Japeth in Hoodwinked!?",
+        "answers": [
+            "Cory Edwards",
+            "Benjy Gaither",
+            "Chazz Palminteri",
+            "Andy Dick"
+        ],
+        "correctAnswer": "Benjy Gaither",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked!",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked!",
+            "2005",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+        ]
+    },
+    {
+        "id": "film_16021",
+        "question": "Which country hosted the production’s animation studio in Hoodwinked!?",
+        "answers": [
+            "France",
+            "South Korea",
+            "Japan",
+            "The Philippines"
+        ],
+        "correctAnswer": "The Philippines",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked!",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked!",
+            "2005",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked!"
+        ]
+    },
+    {
+        "id": "film_16022",
+        "question": "Who voices Hansel in Hoodwinked Too! Hood vs. Evil?",
+        "answers": [
+            "Patrick Warburton",
+            "Bill Hader",
+            "Andy Dick",
+            "Martin Short"
+        ],
+        "correctAnswer": "Bill Hader",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked Too! Hood vs. Evil",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked Too! Hood vs. Evil",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
+        ]
+    },
+    {
+        "id": "film_16023",
+        "question": "Who composed the score for Hoodwinked Too! Hood vs. Evil?",
+        "answers": [
+            "John Mark Painter",
+            "John Debney",
+            "Murray Gold",
+            "Michael Giacchino"
+        ],
+        "correctAnswer": "Murray Gold",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hoodwinked Too! Hood vs. Evil",
+        "category": "Film",
+        "tags": [
+            "Hoodwinked franchise",
+            "Film: Hoodwinked Too! Hood vs. Evil",
+            "2011",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
+        ]
     }
 ];
