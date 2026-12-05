@@ -406,3 +406,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 949 — Highlander
 
 32 new questions, IDs `film_15531`–`film_15562`. The original and three theatrical follow-ups, the television film The Source and the animated Search for Vengeance. Includes the two main cuts of The Quickening where their stories differ. Episodic compilations and the unreleased remake remain separate.
+
+### Pack 951 — Home Alone
+
+32 new questions, IDs `film_15563`–`film_15594`. All six released features, including both television films and the Disney+ entry. Covers the separate families, disguises and misadventures, the original film’s Oscar recognition and the New York locations. Advertisements and the independent web-series appearance remain outside the pack.

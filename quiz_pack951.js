@@ -1,0 +1,709 @@
+// PuzzlePilot — Pack 951: Home Alone films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15563",
+        "question": "Where is the McCallister family flying when they leave Kevin behind in Home Alone?",
+        "answers": [
+            "Paris",
+            "London",
+            "Berlin",
+            "Rome"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15564",
+        "question": "Why does Marv call himself and Harry the Wet Bandits in Home Alone?",
+        "answers": [
+            "They hide stolen goods in a swimming pool",
+            "They break into houses during storms",
+            "He leaves taps running in the houses they rob",
+            "They use a van from a plumbing company"
+        ],
+        "correctAnswer": "He leaves taps running in the houses they rob",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15565",
+        "question": "Which neighbour does Kevin speak to in the church in Home Alone?",
+        "answers": [
+            "Gus Polinski",
+            "Uncle Frank",
+            "Mitch Murphy",
+            "Old Man Marley"
+        ],
+        "correctAnswer": "Old Man Marley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15566",
+        "question": "What is the name of the fictional gangster film Kevin uses to scare the pizza delivery driver in Home Alone?",
+        "answers": [
+            "Angels with Even Filthier Souls",
+            "Angels with Dirty Faces",
+            "Angels with Filthy Souls",
+            "Little Caesar"
+        ],
+        "correctAnswer": "Angels with Filthy Souls",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15567",
+        "question": "Who plays Kevin’s mother Kate in Home Alone?",
+        "answers": [
+            "Devin Ratray",
+            "Kristin Minter",
+            "Catherine O’Hara",
+            "Hope Davis"
+        ],
+        "correctAnswer": "Catherine O’Hara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15568",
+        "question": "Who plays Gus Polinski, who offers Kate a ride in Home Alone?",
+        "answers": [
+            "John Candy",
+            "John Heard",
+            "Joe Pesci",
+            "Roberts Blossom"
+        ],
+        "correctAnswer": "John Candy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15569",
+        "question": "Which Illinois village contains the house exterior used for the McCallister home in Home Alone?",
+        "answers": [
+            "Glencoe",
+            "Winnetka",
+            "Highland Park",
+            "Oak Park"
+        ],
+        "correctAnswer": "Winnetka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15570",
+        "question": "Which song from Home Alone was nominated for the Original Song Oscar?",
+        "answers": [
+            "Somewhere in My Memory",
+            "Christmas Time Is Here",
+            "Star of Bethlehem",
+            "Holiday Flight"
+        ],
+        "correctAnswer": "Somewhere in My Memory",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1991"
+        ]
+    },
+    {
+        "id": "film_15571",
+        "question": "Which hotel does Kevin check into in Home Alone 2: Lost in New York?",
+        "answers": [
+            "The Plaza",
+            "The Waldorf Astoria",
+            "The Algonquin",
+            "The St Regis"
+        ],
+        "correctAnswer": "The Plaza",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15572",
+        "question": "What is the name of the toy shop in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Mr Duncan’s Emporium",
+            "Duncan’s Toy Barn",
+            "Duncan’s Toy Chest",
+            "FAO McCallister"
+        ],
+        "correctAnswer": "Duncan’s Toy Chest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15573",
+        "question": "What does Kevin give the Pigeon Lady as a sign of friendship in Home Alone 2: Lost in New York?",
+        "answers": [
+            "One of a pair of turtledove ornaments",
+            "A toy from Duncan’s",
+            "A photograph of his family",
+            "A scarf from the hotel"
+        ],
+        "correctAnswer": "One of a pair of turtledove ornaments",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15574",
+        "question": "Who plays the Plaza’s suspicious concierge in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Dana Ivey",
+            "Rob Schneider",
+            "Tim Curry",
+            "Eddie Bracken"
+        ],
+        "correctAnswer": "Tim Curry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15575",
+        "question": "Who plays the Pigeon Lady in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Brenda Fricker",
+            "Diana Rein",
+            "Catherine O’Hara",
+            "Ally Sheedy"
+        ],
+        "correctAnswer": "Brenda Fricker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15576",
+        "question": "Who sings ‘All Alone on Christmas’ in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Darlene Love",
+            "Brenda Lee",
+            "Cyndi Lauper",
+            "Ronnie Spector"
+        ],
+        "correctAnswer": "Darlene Love",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15577",
+        "question": "What item hides the stolen microchip in Home Alone 3?",
+        "answers": [
+            "A video-game cartridge",
+            "A toy aeroplane",
+            "A clockwork robot",
+            "A remote-controlled toy car"
+        ],
+        "correctAnswer": "A remote-controlled toy car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15578",
+        "question": "What illness keeps Alex at home in Home Alone 3?",
+        "answers": [
+            "Chickenpox",
+            "Mumps",
+            "Measles",
+            "Influenza"
+        ],
+        "correctAnswer": "Chickenpox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15579",
+        "question": "Who plays Alex Pruitt in Home Alone 3?",
+        "answers": [
+            "Alex D. Linz",
+            "Mike Weinberg",
+            "Christian Martyn",
+            "Macaulay Culkin"
+        ],
+        "correctAnswer": "Alex D. Linz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15580",
+        "question": "Who plays Alex’s older sister Molly in Home Alone 3?",
+        "answers": [
+            "Kristin Minter",
+            "Scarlett Johansson",
+            "Rya Kihlstedt",
+            "Haviland Morris"
+        ],
+        "correctAnswer": "Scarlett Johansson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15581",
+        "question": "Who directed Home Alone 3?",
+        "answers": [
+            "Rod Daniel",
+            "Peter Hewitt",
+            "Raja Gosnell",
+            "Chris Columbus"
+        ],
+        "correctAnswer": "Raja Gosnell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15582",
+        "question": "What special event at Natalie’s house is targeted by the burglars in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "An auction of paintings",
+            "A film première",
+            "A visit by a royal family",
+            "A mayoral election party"
+        ],
+        "correctAnswer": "A visit by a royal family",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15583",
+        "question": "What is housekeeper Molly’s relationship to Marv in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "She is his aunt",
+            "She is his sister",
+            "She is his mother",
+            "She is his wife"
+        ],
+        "correctAnswer": "She is his mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15584",
+        "question": "Who plays Kevin McCallister in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Archie Yates",
+            "Alex D. Linz",
+            "Macaulay Culkin",
+            "Mike Weinberg"
+        ],
+        "correctAnswer": "Mike Weinberg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15585",
+        "question": "Who takes over the role of Marv in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Malcolm McDowell",
+            "French Stewart",
+            "Daniel Stern",
+            "Joe Pesci"
+        ],
+        "correctAnswer": "French Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15586",
+        "question": "What are the thieves looking for inside the house in Home Alone: The Holiday Heist?",
+        "answers": [
+            "A painting",
+            "A porcelain doll",
+            "A suitcase of cash",
+            "A microchip"
+        ],
+        "correctAnswer": "A painting",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
+        ]
+    },
+    {
+        "id": "film_15587",
+        "question": "Who plays the thief Sinclair in Home Alone: The Holiday Heist?",
+        "answers": [
+            "Joe Pesci",
+            "Daniel Stern",
+            "French Stewart",
+            "Malcolm McDowell"
+        ],
+        "correctAnswer": "Malcolm McDowell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
+        ]
+    },
+    {
+        "id": "film_15588",
+        "question": "Who plays Finn Baxter in Home Alone: The Holiday Heist?",
+        "answers": [
+            "Alex D. Linz",
+            "Mike Weinberg",
+            "Archie Yates",
+            "Christian Martyn"
+        ],
+        "correctAnswer": "Christian Martyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
+        ]
+    },
+    {
+        "id": "film_15589",
+        "question": "What collectible do Jeff and Pam believe Max has taken in Home Sweet Home Alone?",
+        "answers": [
+            "A diamond ring",
+            "An old painting",
+            "A porcelain doll",
+            "A rare comic book"
+        ],
+        "correctAnswer": "A porcelain doll",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15590",
+        "question": "Why do Jeff and Pam hope to sell the valuable object in Home Sweet Home Alone?",
+        "answers": [
+            "To avoid having to sell their house",
+            "To pay a gambling debt",
+            "To pay for their son’s operation",
+            "To buy a plane ticket"
+        ],
+        "correctAnswer": "To avoid having to sell their house",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15591",
+        "question": "Who plays Max Mercer in Home Sweet Home Alone?",
+        "answers": [
+            "Mike Weinberg",
+            "Christian Martyn",
+            "Alex D. Linz",
+            "Archie Yates"
+        ],
+        "correctAnswer": "Archie Yates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15592",
+        "question": "Who plays Pam McKenzie in Home Sweet Home Alone?",
+        "answers": [
+            "Ellie Kemper",
+            "Catherine O’Hara",
+            "Aisling Bea",
+            "Maya Rudolph"
+        ],
+        "correctAnswer": "Ellie Kemper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15593",
+        "question": "Which character from the first two films returns as a police officer in Home Sweet Home Alone?",
+        "answers": [
+            "Uncle Frank",
+            "Fuller McCallister",
+            "Kevin McCallister",
+            "Buzz McCallister"
+        ],
+        "correctAnswer": "Buzz McCallister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15594",
+        "question": "Who directed Home Sweet Home Alone?",
+        "answers": [
+            "Peter Hewitt",
+            "Rod Daniel",
+            "Raja Gosnell",
+            "Dan Mazer"
+        ],
+        "correctAnswer": "Dan Mazer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    }
+];
