@@ -683,5 +683,335 @@ module.exports = [
             "Storyline",
             "Source: https://www.imdb.com/title/tt13972128/"
         ]
+    },
+    {
+        "id": "film_14659",
+        "question": "What does Guy call the place of safety he hopes to reach by following the sun in The Croods?",
+        "answers": [
+            "New Earth",
+            "Sunrise Valley",
+            "Tomorrow",
+            "The Far Side"
+        ],
+        "correctAnswer": "Tomorrow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14660",
+        "question": "What kind of animal is Douglas, the creature Thunk adopts in The Croods?",
+        "answers": [
+            "A Piranhakeet",
+            "A Macawnivore",
+            "A Crocopup",
+            "A Bear Owl"
+        ],
+        "correctAnswer": "A Crocopup",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14661",
+        "question": "Who voices Ugga, Grug’s wife, in The Croods?",
+        "answers": [
+            "Cloris Leachman",
+            "Emma Stone",
+            "Leslie Mann",
+            "Catherine Keener"
+        ],
+        "correctAnswer": "Catherine Keener",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14662",
+        "question": "Who voices Thunk, Eep’s younger brother, in The Croods?",
+        "answers": [
+            "Clark Duke",
+            "Chris Sanders",
+            "Nicolas Cage",
+            "Ryan Reynolds"
+        ],
+        "correctAnswer": "Clark Duke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14663",
+        "question": "Which co-director also supplies the voice of Guy’s sloth Belt in The Croods?",
+        "answers": [
+            "Kirk DeMicco",
+            "Chris Sanders",
+            "Joel Crawford",
+            "Mark Swift"
+        ],
+        "correctAnswer": "Chris Sanders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14664",
+        "question": "Which singer performs ‘Shine Your Way’ with Owl City for The Croods?",
+        "answers": [
+            "Yuna",
+            "Colbie Caillat",
+            "Sia",
+            "Sara Bareilles"
+        ],
+        "correctAnswer": "Yuna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Croods"
+        ]
+    },
+    {
+        "id": "film_14665",
+        "question": "Which craft was among the Annie Award nominations for The Croods, recognising the look of its prehistoric world?",
+        "answers": [
+            "Practical make-up",
+            "Production design",
+            "Stunt coordination",
+            "Live-action cinematography"
+        ],
+        "correctAnswer": "Production design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods",
+            "2013",
+            "Awards",
+            "Source: https://assets.adg.org/media/perspective/pdf/Perspective_2014_Jan_Feb.pdf#page=54"
+        ]
+    },
+    {
+        "id": "film_14666",
+        "question": "What household feature does Thunk become fascinated by at the Bettermans’ tree house in The Croods: A New Age?",
+        "answers": [
+            "A stove",
+            "A lift",
+            "A shower",
+            "A window"
+        ],
+        "correctAnswer": "A window",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
+        ]
+    },
+    {
+        "id": "film_14667",
+        "question": "Who takes Grug to a place he calls his ‘man cave’ in The Croods: A New Age?",
+        "answers": [
+            "Guy",
+            "Dawn",
+            "Hope",
+            "Phil"
+        ],
+        "correctAnswer": "Phil",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
+        ]
+    },
+    {
+        "id": "film_14668",
+        "question": "What childhood connection do the Bettermans have to Guy in The Croods: A New Age?",
+        "answers": [
+            "They knew his parents",
+            "They educated him in their tree house",
+            "They hired him to irrigate their garden",
+            "They gave him his pet sloth"
+        ],
+        "correctAnswer": "They knew his parents",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
+        ]
+    },
+    {
+        "id": "film_14669",
+        "question": "Who voices Dawn’s pet sloth Sash in The Croods: A New Age?",
+        "answers": [
+            "James Ryan",
+            "Chris Sanders",
+            "Clark Duke",
+            "Joel Crawford"
+        ],
+        "correctAnswer": "James Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Croods:_A_New_Age"
+        ]
+    },
+    {
+        "id": "film_14670",
+        "question": "Which comedy rock duo performs ‘Feel the Thunder’ for The Croods: A New Age?",
+        "answers": [
+            "Flight of the Conchords",
+            "The Lonely Island",
+            "Ninja Sex Party",
+            "Tenacious D"
+        ],
+        "correctAnswer": "Tenacious D",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Music",
+            "Source: https://www.imdb.com/title/tt2850386/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14671",
+        "question": "Which Partridge Family hit is performed by Tenacious D for The Croods: A New Age?",
+        "answers": [
+            "I Think I Love You",
+            "I Woke Up in Love This Morning",
+            "I’ll Meet You Halfway",
+            "Doesn’t Somebody Want to Be Wanted"
+        ],
+        "correctAnswer": "I Think I Love You",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: The Croods: A New Age",
+            "2020",
+            "Music",
+            "Source: https://www.imdb.com/title/tt2850386/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14672",
+        "question": "Which Crood recounts how an accident led to the first pranks in Dear Diary: World’s First Pranks?",
+        "answers": [
+            "Gran",
+            "Eep",
+            "Ugga",
+            "Thunk"
+        ],
+        "correctAnswer": "Eep",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: Dear Diary: World’s First Pranks",
+            "2021",
+            "Storyline",
+            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021"
+        ]
+    },
+    {
+        "id": "film_14673",
+        "question": "What family activity frames the tale in Family Movie Night: Little Red Bronana Bread?",
+        "answers": [
+            "Watching a film together",
+            "Camping outside the wall",
+            "Gathering fruit",
+            "Making a cave painting"
+        ],
+        "correctAnswer": "Watching a film together",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Croods",
+        "category": "Film",
+        "tags": [
+            "The Croods franchise",
+            "Film: Family Movie Night: Little Red Bronana Bread",
+            "2021",
+            "Storyline",
+            "Source: https://www.rogerebert.com/streaming/home-entertainment-guide-march-2021"
+        ]
     }
 ];
