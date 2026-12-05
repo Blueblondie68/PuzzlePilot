@@ -326,3 +326,7 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 ### Pack 919 — Fantastic Four
 
 33 new questions, IDs `film_14946`–`film_14978`. Four released features plus contextual coverage of the completed, officially unreleased 1994 film and its making-of documentary. Ensemble-film cameos are left with their respective titles.
+
+### Pack 921 — Father of the Bride
+
+31 new questions, IDs `film_14979`–`film_15009`. Five released features and the 2020 reunion short, covering the original Banks films, the 1990s remake and sequel, and the 2022 Miami adaptation. The 1960s television series remains separate.

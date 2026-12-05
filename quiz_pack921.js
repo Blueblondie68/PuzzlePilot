@@ -1,0 +1,687 @@
+// PuzzlePilot — Pack 921: Father of the Bride films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_14979",
+        "question": "What is the name of Stanley Banks’s daughter in Father of the Bride (1950)?",
+        "answers": [
+            "Kay",
+            "Annie",
+            "Sofia",
+            "Nina"
+        ],
+        "correctAnswer": "Kay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_14980",
+        "question": "Who is Kay’s fiancé in Father of the Bride (1950)?",
+        "answers": [
+            "Adan Castillo",
+            "Bryan MacKenzie",
+            "Matty Banks",
+            "Buckley Dunstan"
+        ],
+        "correctAnswer": "Buckley Dunstan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_14981",
+        "question": "Who plays the original father of the bride, Stanley Banks, in the 1950 film?",
+        "answers": [
+            "Spencer Tracy",
+            "Cary Grant",
+            "Fred MacMurray",
+            "James Stewart"
+        ],
+        "correctAnswer": "Spencer Tracy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_14982",
+        "question": "Who plays Kay’s mother Ellie in Father of the Bride (1950)?",
+        "answers": [
+            "Elizabeth Taylor",
+            "Joan Bennett",
+            "Billie Burke",
+            "Diane Keaton"
+        ],
+        "correctAnswer": "Joan Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_14983",
+        "question": "Who directed Father of the Bride (1950)?",
+        "answers": [
+            "Vincente Minnelli",
+            "Charles Walters",
+            "George Cukor",
+            "Charles Shyer"
+        ],
+        "correctAnswer": "Vincente Minnelli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Production",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_14984",
+        "question": "Which Oscar acting category nominated Spencer Tracy for Father of the Bride (1950)?",
+        "answers": [
+            "Honorary Award",
+            "Juvenile Award",
+            "Actor in a Leading Role",
+            "Actor in a Supporting Role"
+        ],
+        "correctAnswer": "Actor in a Leading Role",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1951"
+        ]
+    },
+    {
+        "id": "film_14985",
+        "question": "What family news sets the story in motion in Father’s Little Dividend?",
+        "answers": [
+            "Kay is moving abroad",
+            "Kay is getting divorced",
+            "Kay is expecting a baby",
+            "Kay is opening a business"
+        ],
+        "correctAnswer": "Kay is expecting a baby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father’s Little Dividend",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father’s Little Dividend",
+            "1951",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+        ]
+    },
+    {
+        "id": "film_14986",
+        "question": "Where does Stanley lose track of the pram in Father’s Little Dividend?",
+        "answers": [
+            "In a park",
+            "Outside a cinema",
+            "At a department store",
+            "At the railway station"
+        ],
+        "correctAnswer": "In a park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father’s Little Dividend",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father’s Little Dividend",
+            "1951",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+        ]
+    },
+    {
+        "id": "film_14987",
+        "question": "Who returns as Kay in Father’s Little Dividend?",
+        "answers": [
+            "Debbie Reynolds",
+            "Joan Bennett",
+            "Kimberly Williams",
+            "Elizabeth Taylor"
+        ],
+        "correctAnswer": "Elizabeth Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father’s Little Dividend",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father’s Little Dividend",
+            "1951",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+        ]
+    },
+    {
+        "id": "film_14988",
+        "question": "Who plays Buckley, Kay’s husband, in Father’s Little Dividend?",
+        "answers": [
+            "Russ Tamblyn",
+            "Richard Waring",
+            "Don Taylor",
+            "Tom Irish"
+        ],
+        "correctAnswer": "Don Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father’s Little Dividend",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father’s Little Dividend",
+            "1951",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+        ]
+    },
+    {
+        "id": "film_14989",
+        "question": "In which country does Annie meet Bryan before announcing their engagement in Father of the Bride (1991)?",
+        "answers": [
+            "Austria",
+            "France",
+            "Italy",
+            "Spain"
+        ],
+        "correctAnswer": "Italy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14990",
+        "question": "What does George take out of packets in the supermarket before he is arrested in Father of the Bride (1991)?",
+        "answers": [
+            "Extra hot dog buns",
+            "Plastic forks",
+            "Extra napkins",
+            "Broken biscuits"
+        ],
+        "correctAnswer": "Extra hot dog buns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14991",
+        "question": "Who plays eccentric wedding planner Franck Eggelhoffer in Father of the Bride (1991)?",
+        "answers": [
+            "Eugene Levy",
+            "Steve Martin",
+            "B. D. Wong",
+            "Martin Short"
+        ],
+        "correctAnswer": "Martin Short",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14992",
+        "question": "Who plays Franck’s assistant Howard Weinstein in Father of the Bride (1991)?",
+        "answers": [
+            "George Newbern",
+            "B. D. Wong",
+            "Martin Short",
+            "Kieran Culkin"
+        ],
+        "correctAnswer": "B. D. Wong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14993",
+        "question": "Who plays Annie Banks in Father of the Bride (1991)?",
+        "answers": [
+            "Florence Pugh",
+            "Diane Keaton",
+            "Kimberly Williams",
+            "Elizabeth Taylor"
+        ],
+        "correctAnswer": "Kimberly Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14994",
+        "question": "Who composed the score for Father of the Bride (1991)?",
+        "answers": [
+            "Terence Blanchard",
+            "Randy Newman",
+            "Alan Silvestri",
+            "Marc Shaiman"
+        ],
+        "correctAnswer": "Alan Silvestri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(1991_film)"
+        ]
+    },
+    {
+        "id": "film_14995",
+        "question": "Which two members of the Banks family are pregnant at the same time in Father of the Bride Part II?",
+        "answers": [
+            "Annie and Joanna",
+            "Nina and Joanna",
+            "Nina and Annie",
+            "Annie and Megan"
+        ],
+        "correctAnswer": "Nina and Annie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_14996",
+        "question": "What is the name of George and Nina’s newborn daughter in Father of the Bride Part II?",
+        "answers": [
+            "Kay",
+            "Sofia",
+            "Megan",
+            "Rachel"
+        ],
+        "correctAnswer": "Megan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_14997",
+        "question": "What is the name of Annie and Bryan’s newborn son in Father of the Bride Part II?",
+        "answers": [
+            "Henry",
+            "George",
+            "Matty",
+            "Stanley"
+        ],
+        "correctAnswer": "George",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_14998",
+        "question": "Who plays Mr Habib, the buyer of the Banks house, in Father of the Bride Part II?",
+        "answers": [
+            "B. D. Wong",
+            "Martin Short",
+            "Eugene Levy",
+            "George Newbern"
+        ],
+        "correctAnswer": "Eugene Levy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_14999",
+        "question": "Who directed Father of the Bride Part II?",
+        "answers": [
+            "Charles Shyer",
+            "Gary Alazraki",
+            "Vincente Minnelli",
+            "Nancy Meyers"
+        ],
+        "correctAnswer": "Charles Shyer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_15000",
+        "question": "Whose wedding is held over a video call in Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Matty and Rachel’s",
+            "Megan and Georgie’s",
+            "George and Nina’s",
+            "Annie and Bryan’s"
+        ],
+        "correctAnswer": "Matty and Rachel’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15001",
+        "question": "Who plays Rachel’s father in Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Robert De Niro",
+            "Dustin Hoffman",
+            "Harvey Keitel",
+            "Eugene Levy"
+        ],
+        "correctAnswer": "Robert De Niro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15002",
+        "question": "Which charity benefited from Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Comic Relief",
+            "Save the Children",
+            "Feeding America",
+            "World Central Kitchen"
+        ],
+        "correctAnswer": "World Central Kitchen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15003",
+        "question": "What news are Billy and Ingrid about to give their daughters before Sofia announces her engagement in Father of the Bride (2022)?",
+        "answers": [
+            "Their house is for sale",
+            "They are moving to Cuba",
+            "They plan to divorce",
+            "Billy is retiring"
+        ],
+        "correctAnswer": "They plan to divorce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15004",
+        "question": "What forces the family to change wedding plans on the day in Father of the Bride (2022)?",
+        "answers": [
+            "The groom loses his passport",
+            "A storm renders the venue unusable",
+            "The registrar leaves town",
+            "The caterers go on strike"
+        ],
+        "correctAnswer": "A storm renders the venue unusable",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15005",
+        "question": "Who plays Billy Herrera in Father of the Bride (2022)?",
+        "answers": [
+            "Pedro Damián",
+            "Andy García",
+            "Diego Boneta",
+            "Edward James Olmos"
+        ],
+        "correctAnswer": "Andy García",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15006",
+        "question": "Who plays Ingrid Herrera in Father of the Bride (2022)?",
+        "answers": [
+            "Chloe Fineman",
+            "Adria Arjona",
+            "Isabela Merced",
+            "Gloria Estefan"
+        ],
+        "correctAnswer": "Gloria Estefan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15007",
+        "question": "Who plays Sofia’s fiancé Adan in Father of the Bride (2022)?",
+        "answers": [
+            "Andy García",
+            "Enrique Murciano",
+            "Pedro Damián",
+            "Diego Boneta"
+        ],
+        "correctAnswer": "Diego Boneta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15008",
+        "question": "Who directed Father of the Bride (2022)?",
+        "answers": [
+            "Nancy Meyers",
+            "Gary Alazraki",
+            "Charles Shyer",
+            "Patricia Riggen"
+        ],
+        "correctAnswer": "Gary Alazraki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15009",
+        "question": "Who scored Father of the Bride (2022)?",
+        "answers": [
+            "Arturo Sandoval",
+            "Alan Silvestri",
+            "Terence Blanchard",
+            "Gustavo Santaolalla"
+        ],
+        "correctAnswer": "Terence Blanchard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Music",
+            "Source: https://www.terenceblanchard.com/film-tv/father-of-the-bride/"
+        ]
+    }
+];
