@@ -617,5 +617,313 @@ module.exports = [
             "Cast",
             "Source: https://www.youtube.com/watch?v=pt1A5CxMKv8"
         ]
+    },
+    {
+        "id": "film_15254",
+        "question": "Who voices Wilma and Pebbles in The Man Called Flintstone?",
+        "answers": [
+            "Gerry Johnson",
+            "Bea Benaderet",
+            "Janet Waldo",
+            "Jean Vander Pyl"
+        ],
+        "correctAnswer": "Jean Vander Pyl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Man Called Flintstone",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Man Called Flintstone",
+            "1966",
+            "Voice cast",
+            "Source: https://www.bcdb.com/cartoon/3252-the-man-called-flintstone"
+        ]
+    },
+    {
+        "id": "film_15255",
+        "question": "Who voices George Jetson in The Jetsons Meet the Flintstones?",
+        "answers": [
+            "George O’Hanlon",
+            "Don Messick",
+            "Henry Corden",
+            "Mel Blanc"
+        ],
+        "correctAnswer": "George O’Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Jetsons Meet the Flintstones",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Jetsons Meet the Flintstones",
+            "1987",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/The_Jetsons_Meet_the_Flintstones"
+        ]
+    },
+    {
+        "id": "film_15256",
+        "question": "Who voices the adult Bamm-Bamm in I Yabba-Dabba Do!?",
+        "answers": [
+            "Frank Welker",
+            "Jerry Houser",
+            "Joe Alaskey",
+            "Jeff Bergman"
+        ],
+        "correctAnswer": "Jerry Houser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "I Yabba-Dabba Do!",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: I Yabba-Dabba Do!",
+            "1993",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/I_Yabba-Dabba_Do!"
+        ]
+    },
+    {
+        "id": "film_15257",
+        "question": "Who voices Fred in Hollyrock-a-Bye Baby?",
+        "answers": [
+            "Henry Corden",
+            "Jeff Bergman",
+            "John Goodman",
+            "Alan Reed"
+        ],
+        "correctAnswer": "Henry Corden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hollyrock-a-Bye Baby",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: Hollyrock-a-Bye Baby",
+            "1993",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hollyrock-a-Bye_Baby"
+        ]
+    },
+    {
+        "id": "film_15258",
+        "question": "Who directed the 1994 live-action film The Flintstones?",
+        "answers": [
+            "Peter Farrelly",
+            "Brian Levant",
+            "Barry Sonnenfeld",
+            "Joe Dante"
+        ],
+        "correctAnswer": "Brian Levant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones",
+            "1994",
+            "Production",
+            "Source: https://amblin.com/movie/the-flintstones/"
+        ]
+    },
+    {
+        "id": "film_15259",
+        "question": "Who composed the original score for The Flintstones (1994)?",
+        "answers": [
+            "Hoyt Curtin",
+            "John Debney",
+            "Randy Newman",
+            "David Newman"
+        ],
+        "correctAnswer": "David Newman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones",
+            "1994",
+            "Music",
+            "Source: https://amblin.com/movie/the-flintstones/"
+        ]
+    },
+    {
+        "id": "film_15260",
+        "question": "Who plays Barney Rubble in The Flintstones (1994)?",
+        "answers": [
+            "John Goodman",
+            "Kyle MacLachlan",
+            "Stephen Baldwin",
+            "Rick Moranis"
+        ],
+        "correctAnswer": "Rick Moranis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
+        ]
+    },
+    {
+        "id": "film_15261",
+        "question": "Who plays the scheming executive Cliff Vandercave in The Flintstones (1994)?",
+        "answers": [
+            "Harvey Korman",
+            "Thomas Gibson",
+            "Rick Moranis",
+            "Kyle MacLachlan"
+        ],
+        "correctAnswer": "Kyle MacLachlan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_(film)"
+        ]
+    },
+    {
+        "id": "film_15262",
+        "question": "What role does Mr Slate take in the stage production in A Flintstones Christmas Carol?",
+        "answers": [
+            "Bob Cragit",
+            "Ebony Scrooge",
+            "Jacob Marbley",
+            "The Ghost of Christmas Present"
+        ],
+        "correctAnswer": "Jacob Marbley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Flintstones Christmas Carol",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: A Flintstones Christmas Carol",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
+        ]
+    },
+    {
+        "id": "film_15263",
+        "question": "Which character plays Tiny Tim in the Bedrock production in A Flintstones Christmas Carol?",
+        "answers": [
+            "Dino",
+            "Pebbles",
+            "Bamm-Bamm",
+            "Barney"
+        ],
+        "correctAnswer": "Bamm-Bamm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Flintstones Christmas Carol",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: A Flintstones Christmas Carol",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/A_Flintstones_Christmas_Carol"
+        ]
+    },
+    {
+        "id": "film_15264",
+        "question": "Who plays the younger Barney Rubble in The Flintstones in Viva Rock Vegas?",
+        "answers": [
+            "Mark Addy",
+            "Rick Moranis",
+            "Stephen Baldwin",
+            "Alan Cumming"
+        ],
+        "correctAnswer": "Stephen Baldwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones in Viva Rock Vegas",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones in Viva Rock Vegas",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
+        ]
+    },
+    {
+        "id": "film_15265",
+        "question": "Who takes over the role of Pearl Slaghoople in The Flintstones in Viva Rock Vegas?",
+        "answers": [
+            "Jane Krakowski",
+            "Kristen Johnston",
+            "Elizabeth Taylor",
+            "Joan Collins"
+        ],
+        "correctAnswer": "Joan Collins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones in Viva Rock Vegas",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones in Viva Rock Vegas",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_in_Viva_Rock_Vegas"
+        ]
+    },
+    {
+        "id": "film_15266",
+        "question": "Who voices Fred in The Flintstones: On the Rocks?",
+        "answers": [
+            "Jeff Bergman",
+            "Alan Reed",
+            "Henry Corden",
+            "Kevin Michael Richardson"
+        ],
+        "correctAnswer": "Jeff Bergman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones: On the Rocks",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones: On the Rocks",
+            "2001",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones:_On_the_Rocks"
+        ]
+    },
+    {
+        "id": "film_15267",
+        "question": "Which WWE performer voices CM Punkrock in The Flintstones & WWE: Stone Age SmackDown!?",
+        "answers": [
+            "Vince McMahon",
+            "CM Punk",
+            "Daniel Bryan",
+            "John Cena"
+        ],
+        "correctAnswer": "CM Punk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Flintstones & WWE: Stone Age SmackDown!",
+        "category": "Film",
+        "tags": [
+            "The Flintstones franchise",
+            "Film: The Flintstones & WWE: Stone Age SmackDown!",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/The_Flintstones_%26_WWE:_Stone_Age_SmackDown!"
+        ]
     }
 ];

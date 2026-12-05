@@ -351,6 +351,8 @@ Expansion added 16 questions, IDs `film_15238`–`film_15253`, for 45 total. Exp
 
 28 new questions, IDs `film_15039`–`film_15066`. The three theatrical features, the WWE home-video feature and the Jetsons, Pebbles and Bamm-Bamm, Christmas Carol and On the Rocks television films. Shorter television specials and the episodic series remain separate.
 
+Expansion added 14 questions, IDs `film_15254`–`film_15267`, for 42 total. Extended the original animated spy film, both live-action features, and the standalone television and home-video films with additional voice and production credits and individual story beats.
+
 ### Pack 927 — The Fly
 
 31 new questions, IDs `film_15067`–`film_15097`. All five released features, covering the original Delambre trilogy and the Cronenberg remake and its sequel. Covers each experiment, family relationships, supporting players, music and the remake’s make-up Oscar.
