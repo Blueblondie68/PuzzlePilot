@@ -287,6 +287,8 @@ Deeper expansion added 38 questions, IDs `film_14742`–`film_14779`, for 90 tot
 
 Dr. Strange (1978 television film) (1978), Doctor Strange: The Sorcerer Supreme (2007), Doctor Strange (2016 film) (2016), Doctor Strange in the Multiverse of Madness (2022). 39 questions, IDs `film_14196`–`film_14234`. Covers the CBS television film, the direct-to-video animation and both MCU features. Includes Clea Lake, two different Dormammu confrontations, the Sanctums, Wanda’s dreamwalking, the Illuminati, cast, scores and documented awards. The existing Infinity War facts remain in the Avengers audit.
 
+Deeper expansion added 20 questions, IDs `film_14780`–`film_14799`, for 59 total. Expanded the television film, animated film and both MCU features with supporting roles, early production, musical cues, the street attack, the Illuminati, visual effects and Saturn recognition. The established Avengers crossover boundary remains in place.
+
 ### Pack 905 — Dolphin Tale
 
 Dolphin Tale (2011), Dolphin Tale 2 (2014). 25 questions, IDs `film_14235`–`film_14259`. Covers both theatrical films, the prosthetic-tail and fundraiser stories, Sawyer and Kyle, Winter’s pool mate, Mandy and Mavis, the SEA Semester subplot, the returning cast, both scores and the original film’s Genesis nomination. No same-fact candidates surfaced in the title and character comparison.

@@ -859,5 +859,445 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
         ]
+    },
+    {
+        "id": "film_14780",
+        "question": "Who plays the ageing sorcerer Thomas Lindmer in the 1978 Dr. Strange television film?",
+        "answers": [
+            "Alec Guinness",
+            "John Mills",
+            "Laurence Olivier",
+            "John Gielgud"
+        ],
+        "correctAnswer": "John Mills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Dr. Strange (1978 television film)",
+            "1978",
+            "Cast",
+            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/"
+        ]
+    },
+    {
+        "id": "film_14781",
+        "question": "Who plays Lindmer’s associate Wong in the 1978 Dr. Strange television film?",
+        "answers": [
+            "James Hong",
+            "George Takei",
+            "Clyde Kusatsu",
+            "Mako"
+        ],
+        "correctAnswer": "Clyde Kusatsu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Dr. Strange (1978 television film)",
+            "1978",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_14782",
+        "question": "Who plays the entity called the Nameless One in the 1978 Dr. Strange television film?",
+        "answers": [
+            "John Mills",
+            "David Hooks",
+            "Clyde Kusatsu",
+            "Philip Sterling"
+        ],
+        "correctAnswer": "David Hooks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Dr. Strange (1978 television film)",
+            "1978",
+            "Cast",
+            "Source: https://www.tvguide.com/movies/dr-strange/cast/2000124839/"
+        ]
+    },
+    {
+        "id": "film_14783",
+        "question": "Which network first broadcast the 1978 Dr. Strange television film in the US?",
+        "answers": [
+            "PBS",
+            "CBS",
+            "ABC",
+            "NBC"
+        ],
+        "correctAnswer": "CBS",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Dr. Strange (1978 television film)",
+            "1978",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
+        ]
+    },
+    {
+        "id": "film_14784",
+        "question": "Who voices Mordo in the animated Doctor Strange: The Sorcerer Supreme?",
+        "answers": [
+            "Jonathan Adams",
+            "Michael Yama",
+            "Kevin Michael Richardson",
+            "Paul Nakauchi"
+        ],
+        "correctAnswer": "Kevin Michael Richardson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange: The Sorcerer Supreme",
+            "2007",
+            "Voice cast",
+            "Source: https://www.screend.co/media/doctor-strange-0ddc182e"
+        ]
+    },
+    {
+        "id": "film_14785",
+        "question": "Who voices the Ancient One in Doctor Strange: The Sorcerer Supreme?",
+        "answers": [
+            "Kevin Michael Richardson",
+            "Paul Nakauchi",
+            "Bryce Johnson",
+            "Michael Yama"
+        ],
+        "correctAnswer": "Michael Yama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange: The Sorcerer Supreme",
+            "2007",
+            "Voice cast",
+            "Source: https://www.screend.co/media/doctor-strange-0ddc182e"
+        ]
+    },
+    {
+        "id": "film_14786",
+        "question": "Who shares directing credit with Frank Paur on Doctor Strange: The Sorcerer Supreme?",
+        "answers": [
+            "Bob Richardson",
+            "Sam Liu",
+            "Greg Johnson",
+            "Jay Oliva"
+        ],
+        "correctAnswer": "Jay Oliva",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange: The Sorcerer Supreme",
+            "2007",
+            "Production",
+            "Source: https://www.bcdb.com/cartoon/97696-doctor-strange"
+        ]
+    },
+    {
+        "id": "film_14787",
+        "question": "What type of injury ends Stephen’s surgical career in Doctor Strange (2016)?",
+        "answers": [
+            "A detached retina",
+            "A spinal cord injury that paralyses his legs",
+            "A fractured shoulder",
+            "Severe nerve damage in his hands"
+        ],
+        "correctAnswer": "Severe nerve damage in his hands",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_14788",
+        "question": "From which dimension does the Ancient One draw power to extend her life in Doctor Strange (2016)?",
+        "answers": [
+            "The Astral Plane",
+            "The Mirror Dimension",
+            "The Dark Dimension",
+            "The Quantum Realm"
+        ],
+        "correctAnswer": "The Dark Dimension",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_14789",
+        "question": "Who plays surgeon Christine Palmer in Doctor Strange (2016)?",
+        "answers": [
+            "Tilda Swinton",
+            "Rachel McAdams",
+            "Elizabeth Olsen",
+            "Amy Adams"
+        ],
+        "correctAnswer": "Rachel McAdams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_14790",
+        "question": "Who plays Jonathan Pangborn, the patient who points Stephen towards Kamar-Taj in Doctor Strange (2016)?",
+        "answers": [
+            "Benedict Wong",
+            "Chiwetel Ejiofor",
+            "Michael Stuhlbarg",
+            "Benjamin Bratt"
+        ],
+        "correctAnswer": "Benjamin Bratt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)"
+        ]
+    },
+    {
+        "id": "film_14791",
+        "question": "Which band performs ‘Interstellar Overdrive’, heard in Doctor Strange (2016)?",
+        "answers": [
+            "The Alan Parsons Project",
+            "Pink Floyd",
+            "King Crimson",
+            "The Moody Blues"
+        ],
+        "correctAnswer": "Pink Floyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Music",
+            "Source: https://www.imdb.com/title/tt1211837/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14792",
+        "question": "Who performs the jazz instrumental ‘Feels So Good’ heard in Doctor Strange (2016)?",
+        "answers": [
+            "Herbie Hancock",
+            "Miles Davis",
+            "Chuck Mangione",
+            "Maynard Ferguson"
+        ],
+        "correctAnswer": "Chuck Mangione",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Music",
+            "Source: https://www.imdb.com/title/tt1211837/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14793",
+        "question": "Which 2017 Saturn Award did Doctor Strange (2016) win for its adaptation from comic books?",
+        "answers": [
+            "Best Animated Film",
+            "Best Comic-to-Film Motion Picture",
+            "Best Fantasy Film",
+            "Best Science Fiction Film"
+        ],
+        "correctAnswer": "Best Comic-to-Film Motion Picture",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange (2016 film)",
+            "2016",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1211837/awards/"
+        ]
+    },
+    {
+        "id": "film_14794",
+        "question": "What event is Strange attending when a monster attacks America in New York in Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Christine’s wedding",
+            "Wong’s inauguration",
+            "A memorial for the Ancient One",
+            "The opening of a new Sanctum"
+        ],
+        "correctAnswer": "Christine’s wedding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+        ]
+    },
+    {
+        "id": "film_14795",
+        "question": "What is the name of the one-eyed creature that attacks America in New York in Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Chthon",
+            "Gargantos",
+            "Dormammu",
+            "Mephisto"
+        ],
+        "correctAnswer": "Gargantos",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+        ]
+    },
+    {
+        "id": "film_14796",
+        "question": "Which actor plays the street vendor known as Pizza Poppa in Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Bruce Campbell",
+            "Stanley Tucci",
+            "Ted Raimi",
+            "J. K. Simmons"
+        ],
+        "correctAnswer": "Bruce Campbell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+        ]
+    },
+    {
+        "id": "film_14797",
+        "question": "Who plays Maria Rambeau, the Captain Marvel of Earth-838 in Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Brie Larson",
+            "Teyonah Parris",
+            "Akira Akbar",
+            "Lashana Lynch"
+        ],
+        "correctAnswer": "Lashana Lynch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness"
+        ]
+    },
+    {
+        "id": "film_14798",
+        "question": "Which composer’s Fifth Symphony is quoted during the battle using musical notes in Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Franz Schubert",
+            "Gustav Mahler",
+            "Ludwig van Beethoven",
+            "Pyotr Ilyich Tchaikovsky"
+        ],
+        "correctAnswer": "Ludwig van Beethoven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Music",
+            "Source: https://www.imdb.com/title/tt9419884/soundtrack/"
+        ]
+    },
+    {
+        "id": "film_14799",
+        "question": "Which visual effects studio’s team was led by Julian Foddy on Doctor Strange in the Multiverse of Madness?",
+        "answers": [
+            "Framestore",
+            "Industrial Light & Magic",
+            "Digital Domain",
+            "Wētā FX"
+        ],
+        "correctAnswer": "Industrial Light & Magic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Doctor Strange",
+        "category": "Film",
+        "tags": [
+            "Doctor Strange franchise",
+            "Film: Doctor Strange in the Multiverse of Madness",
+            "2022",
+            "Visual effects",
+            "Source: https://www.artofvfx.com/doctor-strange-in-the-multiverse-of-madness-julian-foddy-vfx-supervisor-florian-witzel-associate-vfx-supervisor-ilm/"
+        ]
     }
 ];
