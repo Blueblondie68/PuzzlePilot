@@ -683,5 +683,291 @@ module.exports = [
             "Music",
             "Source: https://www.terenceblanchard.com/film-tv/father-of-the-bride/"
         ]
+    },
+    {
+        "id": "film_15225",
+        "question": "Who plays the groom Buckley Dunstan in Father of the Bride (1950)?",
+        "answers": [
+            "Tom Irish",
+            "Russ Tamblyn",
+            "Don Taylor",
+            "Paul Harvey"
+        ],
+        "correctAnswer": "Don Taylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_15226",
+        "question": "Who plays the wedding caterer Mr Massoula in Father of the Bride (1950)?",
+        "answers": [
+            "Billie Burke",
+            "Paul Harvey",
+            "Melville Cooper",
+            "Leo G. Carroll"
+        ],
+        "correctAnswer": "Leo G. Carroll",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_15227",
+        "question": "Whose novel provided the basis for Father of the Bride (1950)?",
+        "answers": [
+            "William Rose",
+            "Robert Riskin",
+            "Edward Streeter",
+            "Garson Kanin"
+        ],
+        "correctAnswer": "Edward Streeter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1950",
+            "Production",
+            "Source: https://catalog.afi.com/Film/26312-FATHER-OF-THE-BRIDE"
+        ]
+    },
+    {
+        "id": "film_15228",
+        "question": "Which actress returns as Stanley’s wife Ellie in Father’s Little Dividend?",
+        "answers": [
+            "Joan Bennett",
+            "Billie Burke",
+            "Marietta Canty",
+            "Elizabeth Taylor"
+        ],
+        "correctAnswer": "Joan Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father’s Little Dividend",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father’s Little Dividend",
+            "1951",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/50090-FATHER%27S-LITTLE-DIVIDEND"
+        ]
+    },
+    {
+        "id": "film_15229",
+        "question": "Who plays Annie’s fiancé Bryan MacKenzie in Father of the Bride (1991)?",
+        "answers": [
+            "Kieran Culkin",
+            "B. D. Wong",
+            "Martin Short",
+            "George Newbern"
+        ],
+        "correctAnswer": "George Newbern",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Cast",
+            "Source: https://d23.com/a-to-z/father-of-the-bride-film/"
+        ]
+    },
+    {
+        "id": "film_15230",
+        "question": "Who plays Annie’s younger brother Matty in Father of the Bride (1991)?",
+        "answers": [
+            "Rory Culkin",
+            "Daniel Stern",
+            "Kieran Culkin",
+            "Macaulay Culkin"
+        ],
+        "correctAnswer": "Kieran Culkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "1991",
+            "Cast",
+            "Source: https://d23.com/a-to-z/father-of-the-bride-film/"
+        ]
+    },
+    {
+        "id": "film_15231",
+        "question": "Who received a Golden Globe acting nomination for his role in Father of the Bride Part II?",
+        "answers": [
+            "Steve Martin",
+            "Eugene Levy",
+            "George Newbern",
+            "Martin Short"
+        ],
+        "correctAnswer": "Steve Martin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part II",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part II",
+            "1995",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_II"
+        ]
+    },
+    {
+        "id": "film_15232",
+        "question": "Who plays the now-adult Megan Banks in Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Florence Pugh",
+            "Kimberly Williams-Paisley",
+            "Alexandra Shipp",
+            "Isabela Merced"
+        ],
+        "correctAnswer": "Florence Pugh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15233",
+        "question": "Who plays the adult Georgie MacKenzie in Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Ben Platt",
+            "Kieran Culkin",
+            "Adam DeVine",
+            "George Newbern"
+        ],
+        "correctAnswer": "Ben Platt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15234",
+        "question": "Who wrote and directed the short Father of the Bride Part 3(ish)?",
+        "answers": [
+            "Vincente Minnelli",
+            "Charles Shyer",
+            "Nancy Meyers",
+            "Gary Alazraki"
+        ],
+        "correctAnswer": "Nancy Meyers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride Part 3(ish)",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride Part 3(ish)",
+            "2020",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)"
+        ]
+    },
+    {
+        "id": "film_15235",
+        "question": "Who plays eccentric wedding planner Natalie Vance in Father of the Bride (2022)?",
+        "answers": [
+            "Chloe Fineman",
+            "Isabela Merced",
+            "Adria Arjona",
+            "Gloria Estefan"
+        ],
+        "correctAnswer": "Chloe Fineman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15236",
+        "question": "Who plays Sofia’s younger sister Cora in Father of the Bride (2022)?",
+        "answers": [
+            "Isabela Merced",
+            "Chloe Fineman",
+            "Adria Arjona",
+            "Laura Harring"
+        ],
+        "correctAnswer": "Isabela Merced",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
+    },
+    {
+        "id": "film_15237",
+        "question": "What is Billy Herrera’s profession in Father of the Bride (2022)?",
+        "answers": [
+            "Lawyer",
+            "Music producer",
+            "Wedding caterer",
+            "Architect"
+        ],
+        "correctAnswer": "Architect",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Father of the Bride",
+        "category": "Film",
+        "tags": [
+            "Father of the Bride franchise",
+            "Film: Father of the Bride",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Father_of_the_Bride_(2022_film)"
+        ]
     }
 ];

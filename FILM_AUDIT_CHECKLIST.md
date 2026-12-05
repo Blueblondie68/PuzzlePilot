@@ -339,6 +339,8 @@ Expansion added 15 questions, IDs `film_15210`–`film_15224`, for 48 total. Exp
 
 31 new questions, IDs `film_14979`–`film_15009`. Five released features and the 2020 reunion short, covering the original Banks films, the 1990s remake and sequel, and the 2022 Miami adaptation. The 1960s television series remains separate.
 
+Expansion added 13 questions, IDs `film_15225`–`film_15237`, for 44 total. Extended both original Banks films, the remake and sequel, the Zoom reunion, and the Miami retelling with family members, wedding planning and Golden Globe recognition.
+
 ### Pack 923 — Finding Nemo / Finding Dory
 
 29 new questions, IDs `film_15010`–`film_15038`. Both features, the companion shorts Exploring the Reef and Marine Life Interviews, and the separately released ambient Dory’s Reef Cam. Pixar’s Piper is a separate story that accompanied Finding Dory theatrically.
