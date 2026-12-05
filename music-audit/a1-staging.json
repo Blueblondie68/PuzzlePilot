@@ -1,7 +1,7 @@
 {
   "artist": "A1",
   "proposedPack": 838,
-  "status": "120 written research candidates; not approved or connected. Archive loaded, cross-bank candidate comparison and complete factual sign-off still required.",
+  "status": "136 written candidates; not connected. Targeted factual verification and archive alias review completed; outstanding items held pending final sign-off.",
   "originalPacks": [
     749,
     819,
@@ -11,7 +11,7 @@
   "originalSearchNote": "Related facts: Celebrity Juice guest Ben Adams; Red Alert second-series launch; The Boys Are Back tour. No dedicated A1 question found by literal member/group search.",
   "proposedIds": {
     "first": "music_21456",
-    "last": "music_21575",
+    "last": "music_21591",
     "status": "Provisional; current live ZIP maximum music_21455. Other staging and branch IDs still to check."
   },
   "questions": [
@@ -885,7 +885,7 @@
         "Artist: A1",
         "Pop",
         "Eurovision",
-        "Source: https://eurovisionworld.com/national/norway/melodi-grand-prix-2010"
+        "Source: https://eurovisionworld.com/national/norway/melodi-grand-prix-2010/a1-dont-wanna-lose-you-again"
       ],
       "dailyEligible": true
     },
@@ -1000,7 +1000,7 @@
         "Artist: A1",
         "Pop",
         "Eurovision",
-        "Source: https://retropopmagazine.com/ben-adams-talks-subwoolfers-eurovision-bid-and-the-future-of-a1-exclusive/"
+        "Source: https://kommunikasjon.ntb.no/pressemelding/17955172/subwoolfer-tar-av-maskene-for-forste-gang?publisherId=6987388"
       ],
       "dailyEligible": true
     },
@@ -1046,7 +1046,7 @@
         "Artist: A1",
         "Pop",
         "Singles",
-        "Source: https://music.apple.com/us/album/in-love-in-the-philippines-single/6811904101"
+        "Source: https://www.bandwagon.asia/articles/a1-celebrate-their-filipino-connection-with-in-love-in-the-philippines-listen"
       ],
       "dailyEligible": true
     },
@@ -1943,7 +1943,7 @@
         "Artist: A1",
         "Pop",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/A1_discography"
+        "Source: https://music.apple.com/us/album/do-i-need-a-reason-single/1448592889"
       ],
       "dailyEligible": true
     },
@@ -1974,7 +1974,7 @@
       "id": "music_21541",
       "category": "Music",
       "topic": "A1",
-      "question": "Which Christmas-themed solo album did Christian Ingebrigtsen release in 2005?",
+      "question": "What is the title of Christian Ingebrigtsen's Christmas-themed solo album?",
       "answers": [
         "Paint Christmas White",
         "December",
@@ -1989,7 +1989,7 @@
         "Artist: A1",
         "Pop",
         "Solo albums",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        "Source: https://christianingebrigtsen.com/"
       ],
       "dailyEligible": true
     },
@@ -2058,7 +2058,7 @@
         "Artist: A1",
         "Pop",
         "Solo albums",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        "Source: https://christianingebrigtsen.com/"
       ],
       "dailyEligible": true
     },
@@ -2518,7 +2518,7 @@
         "Artist: A1",
         "Pop",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+        "Source: https://www.qobuz.com/nl-nl/album/same-old-brand-new-you-a1/5099767056011"
       ],
       "dailyEligible": true
     },
@@ -2748,7 +2748,7 @@
         "Artist: A1",
         "Pop",
         "Tours",
-        "Source: https://www.philippineconcerts.com/news/a1-declare-their-love-for-the-philippines-with-new-exclusive-single-in-love-in-the-philippines-out-september-25/"
+        "Source: https://www.concertrepublic.com/a1-love-in-the-philippines---cebu-manila-2026.html"
       ],
       "dailyEligible": true
     },
@@ -2771,7 +2771,375 @@
         "Artist: A1",
         "Pop",
         "Singles",
-        "Source: https://music.apple.com/us/album/in-love-in-the-philippines-single/6811904101"
+        "Source: https://www.bandwagon.asia/articles/a1-celebrate-their-filipino-connection-with-in-love-in-the-philippines-listen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21576",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What is the title of Christian Ingebrigtsen's 2021 Norwegian-language album?",
+      "answers": [
+        "Vinger",
+        "Spor",
+        "Loved",
+        "Got to Be"
+      ],
+      "correctAnswer": "Vinger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21577",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What is the first name of Christian Ingebrigtsen's father, a successful Norwegian singer?",
+      "answers": [
+        "Lars",
+        "Stein",
+        "Erik",
+        "Johan"
+      ],
+      "correctAnswer": "Stein",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Family",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21578",
+      "category": "Music",
+      "topic": "A1",
+      "question": "At which performing arts institute did Christian Ingebrigtsen study before joining A1?",
+      "answers": [
+        "Royal Academy of Music",
+        "Guildhall School of Music and Drama",
+        "Liverpool Institute for Performing Arts",
+        "Birmingham Conservatoire"
+      ],
+      "correctAnswer": "Liverpool Institute for Performing Arts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21579",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which character did Christian Ingebrigtsen play in Les Misérables at Oslo Nye Teater in 2009?",
+      "answers": [
+        "Enjolras",
+        "Jean Valjean",
+        "Javert",
+        "Marius"
+      ],
+      "correctAnswer": "Marius",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Musicals",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21580",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song co-written by Christian Ingebrigtsen won Norway's 2020 Melodi Grand Prix?",
+      "answers": [
+        "Attention",
+        "Spirit in the Sky",
+        "Fallen Angel",
+        "Fairytale"
+      ],
+      "correctAnswer": "Attention",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Eurovision",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21581",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which 2022 solo single by Christian Ingebrigtsen was entered in Norway's Melodi Grand Prix?",
+      "answers": [
+        "Still",
+        "Wonder of the World",
+        "Shooting Stars",
+        "Adorable"
+      ],
+      "correctAnswer": "Wonder of the World",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo singles",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21582",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which 2024 Christian Ingebrigtsen single has an astronomical title?",
+      "answers": [
+        "Moon River",
+        "Northern Lights",
+        "Shooting Stars",
+        "Starlights"
+      ],
+      "correctAnswer": "Shooting Stars",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo singles",
+        "Source: https://christianingebrigtsen.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21583",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced A1's Don't Wanna Lose You Again?",
+      "answers": [
+        "Mike Hedges",
+        "Steve Mac",
+        "Jez Ashurst",
+        "David Eriksen"
+      ],
+      "correctAnswer": "David Eriksen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21584",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced A1's 2009 comeback single Take You Home?",
+      "answers": [
+        "Hans Petter Aaserud",
+        "David Eriksen",
+        "Steve Mac",
+        "Mike Hedges"
+      ],
+      "correctAnswer": "Hans Petter Aaserud",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21585",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song opens A1's Waiting for Daylight album?",
+      "answers": [
+        "Take You Home",
+        "It Happens Everyday",
+        "Nothing in Common",
+        "Six Feet Under"
+      ],
+      "correctAnswer": "It Happens Everyday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21586",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 song on Rediscovered was produced by Mark Taylor and Chris Winter?",
+      "answers": [
+        "Riot",
+        "Blackout",
+        "Fallen from Grace",
+        "Stones"
+      ],
+      "correctAnswer": "Fallen from Grace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21587",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which certification did The A List receive in Norway?",
+      "answers": [
+        "Gold",
+        "Silver",
+        "Double platinum",
+        "Platinum"
+      ],
+      "correctAnswer": "Platinum",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Certifications",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21588",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Caught in the Middle peak on the Norwegian singles chart?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21589",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Where did A1's Make It Good peak on the Norwegian singles chart?",
+      "answers": [
+        "1",
+        "6",
+        "11",
+        "15"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://norwegiancharts.com/artist/a1-41"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21590",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which character did Ben Adams play in the touring production of Flashdance the Musical?",
+      "answers": [
+        "Alex Owens",
+        "Jimmy Kaminsky",
+        "Nick Hurley",
+        "Joe"
+      ],
+      "correctAnswer": "Nick Hurley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo career",
+        "Source: https://mn2s.com/booking-agency/talent-roster/ben-adams/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21591",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Filipino singer recorded This Is Christmas with Ben Adams in 2019?",
+      "answers": [
+        "Lea Salonga",
+        "Sarah Geronimo",
+        "Regine Velasquez",
+        "Morissette"
+      ],
+      "correctAnswer": "Morissette",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Collaborations",
+        "Source: https://mn2s.com/booking-agency/talent-roster/ben-adams/"
       ],
       "dailyEligible": true
     }
@@ -2791,12 +3159,13 @@
   "researchNotes": [
     "Catalogue and credits expanded using album track listings; UK chart history reviewed against Official Charts; international release and solo catalogue sources recorded. Retain provisional questions until full factual verification.",
     "Norwegian primary charts identified at https://www.vglista.no/artister/a1/; detailed Norwegian peak checks pending. Rediscovered's Trust Me chart claim differs across secondary sources and is not used.",
-    "UK singles and album peaks confirmed against Official Charts. Norwegian chart data checked against VG-lista and norwegiancharts.com; Trust Me peak remains excluded. 2026 release independently confirmed by Apple Music and tour promoter. Album credit details checked against track listings. Photo licence confirmed on Commons; image not downloaded."
+    "UK singles and album peaks confirmed against Official Charts. Norwegian chart data checked against VG-lista and norwegiancharts.com; Trust Me peak remains excluded. 2026 release independently confirmed by Apple Music and tour promoter. Album credit details checked against track listings. Photo licence confirmed on Commons; image not downloaded.",
+    "Actual Dec 5 ZIP loaded via Node: 1,017 approved packs, 101,918 questions, 101,918 unique IDs, highest music ID 21455. Archive alias search found existing Celebrity Juice guest, Red Alert billing and Boys Are Back tour; no repeated fact among reviewed candidates. This is a targeted alias review, not an exhaustive semantic check. Artist's official discography includes Vinger (2021) and lists Paint Christmas White as 2006, conflicting with secondary 2005 date: question rephrased to omit year. Exact Apple Music edition confirms 15 tracks; Eurovisionworld confirms 2010 runner-up; Universal Music release confirms Worst Kept Secret reveal. All verified Norwegian peaks supported by norwegiancharts.com. More detailed solo and album credits added. Commons image page confirms CC BY-SA 2.0, Flickr review 12 Feb 2011; JPEG integration pending."
   ],
   "heldForReview": [
-    "music_21530 — confirm international edition track count using the exact retailer listing",
-    "music_21549 — verify the subscription service with a contemporary source",
-    "music_21493 — verify national-final placing",
-    "music_21498 — verify release and unmasking chronology"
+    "music_21549 — find contemporary independent confirmation of Sony subscription service",
+    "music_21466 — distinguish unofficial 2017 return from full reunion in 2018",
+    "music_21567 — establish whether first solo single was Things Are Gonna Change or In Love with an Angel",
+    "music_21456–21591 — full cross-bank exact wording and staging ID comparisons pending"
   ]
 }
