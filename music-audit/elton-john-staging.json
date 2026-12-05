@@ -17210,6 +17210,40 @@
         "roundTripVerified": true
       },
       "notes": "Pack 840 absent from current master tree. Draft saved within music-audit/, not the live pack root. No questions altered. Targeted semantic checks passed as previously logged; broader semantic and remaining picture-staging comparisons not fully completed."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Lower-threshold internal nonnumeric answer similarity screen and ten related artist staging files recheck",
+      "comparedStageBlob": "d8fcaff3b74bb748ae770321f9d4503eaf586018",
+      "internal": {
+        "sameAnswerNonNumericJaccardThreshold": 0.2,
+        "candidates": 8,
+        "confirmedDuplicates": 0
+      },
+      "relatedArtistStaging": {
+        "counts": {
+          "queen": 615,
+          "2pac": 164,
+          "annie-lennox": 242,
+          "dave-stewart": 138,
+          "eurythmics": 248,
+          "alison-moyet": 231,
+          "marcella-detroit": 160,
+          "all-saints": 206,
+          "allan-clarke": 74,
+          "aloe-blacc": 101
+        },
+        "questions": 2179,
+        "exactWordingConflicts": 0,
+        "idConflicts": 0,
+        "semanticCandidates": 2,
+        "confirmedDuplicates": 0,
+        "review": [
+          "Anne Dudley arrangements on Medusa versus The Big Picture",
+          "Dee Murray bass on Headroom versus Elton's 17-11-70 recording"
+        ]
+      },
+      "notes": "Internal candidates covered distinct albums, credits and recordings. Cross-file screen used shared normalized nonnumeric answer and >=2 shared non-stopword tokens, Jaccard >=0.25. Targeted similarity screen, not exhaustive semantic guarantee. Held draft unchanged. No live connection."
     }
   ]
 }
