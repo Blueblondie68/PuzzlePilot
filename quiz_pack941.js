@@ -1,0 +1,379 @@
+// PuzzlePilot — Pack 941: Grown Ups films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15428",
+        "question": "What sport did Lenny and his childhood friends win a championship in at the beginning of Grown Ups?",
+        "answers": [
+            "American football",
+            "Baseball",
+            "Basketball",
+            "Ice hockey"
+        ],
+        "correctAnswer": "Basketball",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15429",
+        "question": "What brings the friends back together thirty years after their championship in Grown Ups?",
+        "answers": [
+            "A charity match",
+            "A school reunion",
+            "Their coach’s funeral",
+            "Eric’s wedding"
+        ],
+        "correctAnswer": "Their coach’s funeral",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15430",
+        "question": "Which of the five friends has become a Hollywood talent agent in Grown Ups?",
+        "answers": [
+            "Lenny",
+            "Kurt",
+            "Eric",
+            "Marcus"
+        ],
+        "correctAnswer": "Lenny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15431",
+        "question": "What is Roxanne Feder’s profession in Grown Ups?",
+        "answers": [
+            "Wedding planner",
+            "Fashion designer",
+            "Talent agent",
+            "Television producer"
+        ],
+        "correctAnswer": "Fashion designer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15432",
+        "question": "Who plays Kurt McKenzie in Grown Ups?",
+        "answers": [
+            "Kevin James",
+            "Chris Rock",
+            "David Spade",
+            "Rob Schneider"
+        ],
+        "correctAnswer": "Chris Rock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15433",
+        "question": "Who plays Rob Hilliard in Grown Ups?",
+        "answers": [
+            "David Spade",
+            "Chris Rock",
+            "Kevin James",
+            "Rob Schneider"
+        ],
+        "correctAnswer": "Rob Schneider",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15434",
+        "question": "Who plays Roxanne Feder in Grown Ups?",
+        "answers": [
+            "Maya Rudolph",
+            "Maria Bello",
+            "Joyce Van Patten",
+            "Salma Hayek"
+        ],
+        "correctAnswer": "Salma Hayek",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15435",
+        "question": "Who plays rival basketball player Dickie Bailey in Grown Ups?",
+        "answers": [
+            "Colin Quinn",
+            "Steve Buscemi",
+            "Norm Macdonald",
+            "Tim Meadows"
+        ],
+        "correctAnswer": "Colin Quinn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15436",
+        "question": "Who directed the original Grown Ups and returned for the sequel?",
+        "answers": [
+            "Steven Brill",
+            "Frank Coraci",
+            "Peter Segal",
+            "Dennis Dugan"
+        ],
+        "correctAnswer": "Dennis Dugan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15437",
+        "question": "Which Massachusetts lake was used for the lakeside setting in Grown Ups?",
+        "answers": [
+            "Lake Cochituate",
+            "Walden Pond",
+            "Lake Quinsigamond",
+            "Chebacco Lake"
+        ],
+        "correctAnswer": "Chebacco Lake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15438",
+        "question": "Who composed the score for Grown Ups (2010)?",
+        "answers": [
+            "Teddy Castellucci",
+            "Harry Gregson-Williams",
+            "Rupert Gregson-Williams",
+            "Adam Berry"
+        ],
+        "correctAnswer": "Rupert Gregson-Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15439",
+        "question": "What animal appears in Lenny and Roxanne’s bedroom at the start of Grown Ups 2?",
+        "answers": [
+            "A raccoon",
+            "A bear",
+            "A deer",
+            "A moose"
+        ],
+        "correctAnswer": "A deer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    },
+    {
+        "id": "film_15440",
+        "question": "Which decade provides the theme for the party at the Feders’ house in Grown Ups 2?",
+        "answers": [
+            "The 1980s",
+            "The 1950s",
+            "The 1960s",
+            "The 1990s"
+        ],
+        "correctAnswer": "The 1980s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    },
+    {
+        "id": "film_15441",
+        "question": "What is the name of the teenager Marcus learns is his son in Grown Ups 2?",
+        "answers": [
+            "Braden",
+            "Keithie",
+            "Andre",
+            "Greg"
+        ],
+        "correctAnswer": "Braden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    },
+    {
+        "id": "film_15442",
+        "question": "Who plays Lenny’s former school bully Tommy Cavanaugh in Grown Ups 2?",
+        "answers": [
+            "Taylor Lautner",
+            "Steve Austin",
+            "Shaquille O’Neal",
+            "Andy Samberg"
+        ],
+        "correctAnswer": "Steve Austin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    },
+    {
+        "id": "film_15443",
+        "question": "Which retired basketball star plays Officer Fluzoo in Grown Ups 2?",
+        "answers": [
+            "Patrick Ewing",
+            "Shaquille O’Neal",
+            "Charles Barkley",
+            "Reggie Miller"
+        ],
+        "correctAnswer": "Shaquille O’Neal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    },
+    {
+        "id": "film_15444",
+        "question": "Which Twilight actor plays the leader of the fraternity in Grown Ups 2?",
+        "answers": [
+            "Jackson Rathbone",
+            "Kellan Lutz",
+            "Taylor Lautner",
+            "Robert Pattinson"
+        ],
+        "correctAnswer": "Taylor Lautner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+        ]
+    }
+];

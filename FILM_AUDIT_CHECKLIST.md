@@ -386,3 +386,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 939 — Gremlins
 
 24 new questions, IDs `film_15404`–`film_15427`. Both released theatrical films, including the sequel’s animated framing sequences. The episodic animated prequels, advertisements, unofficial fan films and unreleased sequel are outside this pack.
+
+### Pack 941 — Grown Ups
+
+17 new questions, IDs `film_15428`–`film_15444`. Both released features, including the school-team reunion, the move back home, the family subplots, supporting cast, Massachusetts filming and the scores.
