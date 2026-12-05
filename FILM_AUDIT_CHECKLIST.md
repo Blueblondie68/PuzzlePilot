@@ -251,6 +251,8 @@ Deeper expansion added 23 questions, IDs `film_14590`–`film_14612`, for 63 tot
 
 The Conjuring (2013), The Conjuring 2 (2016), The Nun (2018), The Conjuring: The Devil Made Me Do It (2021), The Nun II (2023), The Conjuring: Last Rites (2025). 47 questions, IDs `film_13929`–`film_13975`. Covers Warner’s theatrical universe outside the already audited three Annabelle films in Pack 940. Includes the Warrens’ four title films, both Nun spin-offs, the individual hauntings, secondary characters, artefacts, cast and crew and music. The Curse of La Llorona shares Father Perez but is outside Warner’s official nine-film slate. Contest shorts were promotional entries rather than chapters of that slate. Related existing bank matches were reviewed for repeated facts.
 
+Deeper expansion added 27 questions, IDs `film_14613`–`film_14639`, for 74 total. Expanded all six covered films with subsidiary haunting scenes, family roles, the exorcism and case details, performances, French and American locations, a song placement and Saturn recognition. Annabelle’s standalone films remain in Pack 940.
+
 ### Pack 893 — Crocodile Dundee
 
 Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Angeles (2001), The Very Excellent Mr. Dundee (2020), Love of an Icon: The Legend of Crocodile Dundee (2025). 33 questions, IDs `film_13976`–`film_14008`. Covers the three Dundee features, the related Paul Hogan comedy and the 2025 making-of documentary. The 1986 rerelease cut remains an edition of the original. The existing Paul Hogan as Mick identification was excluded, and short tourism advertisements are outside the narrative and documentary film scope.

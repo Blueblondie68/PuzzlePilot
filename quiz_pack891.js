@@ -1035,5 +1035,599 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
         ]
+    },
+    {
+        "id": "film_14613",
+        "question": "What game does Carolyn play blindfolded before she hears unexplained claps in The Conjuring?",
+        "answers": [
+            "Sardines",
+            "Ghost in the Graveyard",
+            "Hide and Clap",
+            "Blind Man’s Bluff"
+        ],
+        "correctAnswer": "Hide and Clap",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
+        ]
+    },
+    {
+        "id": "film_14614",
+        "question": "Which memory does Lorraine use to reach Carolyn during the exorcism in The Conjuring?",
+        "answers": [
+            "Her wedding ceremony",
+            "A Christmas spent at her mother’s house",
+            "The day they bought the farmhouse",
+            "A day at the beach with her family"
+        ],
+        "correctAnswer": "A day at the beach with her family",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
+        ]
+    },
+    {
+        "id": "film_14615",
+        "question": "Who plays the Perrons’ eldest daughter Andrea in The Conjuring?",
+        "answers": [
+            "Joey King",
+            "Hayley McFarland",
+            "Shanley Caswell",
+            "Mackenzie Foy"
+        ],
+        "correctAnswer": "Shanley Caswell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14616",
+        "question": "Which actor plays Christine Perron, the daughter who says something grabs her feet at night in The Conjuring?",
+        "answers": [
+            "Joey King",
+            "Shanley Caswell",
+            "Mackenzie Foy",
+            "Kyla Deaver"
+        ],
+        "correctAnswer": "Joey King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/the_conjuring/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14617",
+        "question": "Which North Carolina city served as a production base for The Conjuring?",
+        "answers": [
+            "Wilmington",
+            "Asheville",
+            "Raleigh",
+            "Charlotte"
+        ],
+        "correctAnswer": "Wilmington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
+        ]
+    },
+    {
+        "id": "film_14618",
+        "question": "Which prize did The Conjuring win at the 2014 Saturn Awards?",
+        "answers": [
+            "Best Horror Film",
+            "Best Thriller Film",
+            "Best Action or Adventure Film",
+            "Best Fantasy Film"
+        ],
+        "correctAnswer": "Best Horror Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring",
+            "2013",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring"
+        ]
+    },
+    {
+        "id": "film_14619",
+        "question": "What does Lorraine see impale Ed in her vision of his death in The Conjuring 2?",
+        "answers": [
+            "A broken tree trunk",
+            "A spear",
+            "A wrought-iron gate",
+            "A church spire"
+        ],
+        "correctAnswer": "A broken tree trunk",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring 2",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
+        ]
+    },
+    {
+        "id": "film_14620",
+        "question": "Whose murder case are the Warrens investigating in the opening of The Conjuring 2?",
+        "answers": [
+            "The Smurl haunting",
+            "The Enfield haunting",
+            "The Amityville murders",
+            "The Villisca murders"
+        ],
+        "correctAnswer": "The Amityville murders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring 2",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
+        ]
+    },
+    {
+        "id": "film_14621",
+        "question": "Who plays Peggy Hodgson, Janet’s mother, in The Conjuring 2?",
+        "answers": [
+            "Franka Potente",
+            "Lauren Esposito",
+            "Vera Farmiga",
+            "Frances O’Connor"
+        ],
+        "correctAnswer": "Frances O’Connor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring 2",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
+        ]
+    },
+    {
+        "id": "film_14622",
+        "question": "Who performs as the Crooked Man in The Conjuring 2?",
+        "answers": [
+            "Doug Jones",
+            "Javier Botet",
+            "Joseph Bishara",
+            "Bonnie Aarons"
+        ],
+        "correctAnswer": "Javier Botet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring 2",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
+        ]
+    },
+    {
+        "id": "film_14623",
+        "question": "Which song does Ed Warren sing while playing guitar for the Hodgson family in The Conjuring 2?",
+        "answers": [
+            "Love Me Tender",
+            "Always on My Mind",
+            "Are You Lonesome Tonight?",
+            "Can’t Help Falling in Love"
+        ],
+        "correctAnswer": "Can’t Help Falling in Love",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring 2",
+            "2016",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring_2"
+        ]
+    },
+    {
+        "id": "film_14624",
+        "question": "Which boy from Father Burke’s past does Valak use to torment him in The Nun?",
+        "answers": [
+            "Antoine",
+            "Jacques",
+            "Daniel",
+            "Maurice"
+        ],
+        "correctAnswer": "Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_14625",
+        "question": "Where is Father Burke trapped alive before Irene digs him out in The Nun?",
+        "answers": [
+            "Under a stone altar",
+            "Inside a crypt wall",
+            "Inside a well",
+            "Inside a coffin"
+        ],
+        "correctAnswer": "Inside a coffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_14626",
+        "question": "Who returns as Valak’s nun form in The Nun after appearing in The Conjuring 2?",
+        "answers": [
+            "Taissa Farmiga",
+            "Bonnie Aarons",
+            "Ingrid Bisu",
+            "Charlotte Hope"
+        ],
+        "correctAnswer": "Bonnie Aarons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_14627",
+        "question": "Which Romanian castle was used during filming of The Nun?",
+        "answers": [
+            "Râșnov Fortress",
+            "Peleș Castle",
+            "Bran Castle",
+            "Corvin Castle"
+        ],
+        "correctAnswer": "Corvin Castle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun",
+            "2018",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+        ]
+    },
+    {
+        "id": "film_14628",
+        "question": "What object does David jump onto just before the demon first attacks him at the family home in The Conjuring: The Devil Made Me Do It?",
+        "answers": [
+            "A rocking chair",
+            "A trampoline",
+            "A sofa",
+            "A waterbed"
+        ],
+        "correctAnswer": "A waterbed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: The Devil Made Me Do It",
+            "2021",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
+        ]
+    },
+    {
+        "id": "film_14629",
+        "question": "Which kennel owner does Arne kill in The Conjuring: The Devil Made Me Do It?",
+        "answers": [
+            "Kastner",
+            "Drew Thomas",
+            "Father Gordon",
+            "Bruno Sauls"
+        ],
+        "correctAnswer": "Bruno Sauls",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: The Devil Made Me Do It",
+            "2021",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
+        ]
+    },
+    {
+        "id": "film_14630",
+        "question": "Who plays Debbie Glatzel in The Conjuring: The Devil Made Me Do It?",
+        "answers": [
+            "Eugenie Bondurant",
+            "Sarah Catherine Hook",
+            "Vera Farmiga",
+            "Megan Ashley Brown"
+        ],
+        "correctAnswer": "Sarah Catherine Hook",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: The Devil Made Me Do It",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
+        ]
+    },
+    {
+        "id": "film_14631",
+        "question": "Who plays the occultist Isla in The Conjuring: The Devil Made Me Do It?",
+        "answers": [
+            "Sarah Catherine Hook",
+            "Eugenie Bondurant",
+            "Ingrid Bisu",
+            "Bonnie Aarons"
+        ],
+        "correctAnswer": "Eugenie Bondurant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: The Devil Made Me Do It",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_The_Devil_Made_Me_Do_It"
+        ]
+    },
+    {
+        "id": "film_14632",
+        "question": "In which state was the house used for the Glatzels’ home in The Conjuring: The Devil Made Me Do It?",
+        "answers": [
+            "Rhode Island",
+            "Connecticut",
+            "Georgia",
+            "North Carolina"
+        ],
+        "correctAnswer": "Georgia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: The Devil Made Me Do It",
+            "2021",
+            "Filming locations",
+            "Source: https://horror-explorer.com/2022/05/09/the-conjuring-the-devil-made-me-do-it-2021/"
+        ]
+    },
+    {
+        "id": "film_14633",
+        "question": "What connection to Saint Lucy does Irene recognise in The Nun II?",
+        "answers": [
+            "Her father carved Lucy’s shrine",
+            "Her abbey was built on Lucy’s birthplace",
+            "She was born in the town where Lucy died",
+            "She is a descendant of the saint"
+        ],
+        "correctAnswer": "She is a descendant of the saint",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun II",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
+        ]
+    },
+    {
+        "id": "film_14634",
+        "question": "Who plays Sophie, the pupil Maurice befriends in The Nun II?",
+        "answers": [
+            "Taissa Farmiga",
+            "Anna Popplewell",
+            "Storm Reid",
+            "Katelyn Rose Downey"
+        ],
+        "correctAnswer": "Katelyn Rose Downey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun II",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
+        ]
+    },
+    {
+        "id": "film_14635",
+        "question": "Who plays Sophie’s mother Kate in The Nun II?",
+        "answers": [
+            "Frances O’Connor",
+            "Anna Popplewell",
+            "Rebecca Calder",
+            "Katelyn Rose Downey"
+        ],
+        "correctAnswer": "Anna Popplewell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun II",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Nun_II"
+        ]
+    },
+    {
+        "id": "film_14636",
+        "question": "Which city supplied the former convent used for the boarding-school interiors in The Nun II?",
+        "answers": [
+            "Toulouse",
+            "Avignon",
+            "Lyon",
+            "Aix-en-Provence"
+        ],
+        "correctAnswer": "Aix-en-Provence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Nun II",
+            "2023",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt10160976/locations/"
+        ]
+    },
+    {
+        "id": "film_14637",
+        "question": "What is the occasion that reunites many of the Warrens’ acquaintances at the end of The Conjuring: Last Rites?",
+        "answers": [
+            "Judy and Tony’s wedding",
+            "The reopening of the Warrens’ museum",
+            "Ed and Lorraine’s anniversary",
+            "Father Gordon’s funeral"
+        ],
+        "correctAnswer": "Judy and Tony’s wedding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: Last Rites",
+            "2025",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
+        ]
+    },
+    {
+        "id": "film_14638",
+        "question": "Who plays Janet Smurl in The Conjuring: Last Rites?",
+        "answers": [
+            "Vera Farmiga",
+            "Mia Tomlinson",
+            "Rebecca Calder",
+            "Beau Gadsdon"
+        ],
+        "correctAnswer": "Rebecca Calder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: Last Rites",
+            "2025",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14639",
+        "question": "Who plays Jack Smurl in The Conjuring: Last Rites?",
+        "answers": [
+            "Patrick Wilson",
+            "Steve Coulter",
+            "Elliot Cowan",
+            "Ben Hardy"
+        ],
+        "correctAnswer": "Elliot Cowan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Conjuring",
+        "category": "Film",
+        "tags": [
+            "The Conjuring franchise",
+            "Film: The Conjuring: Last Rites",
+            "2025",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/the_conjuring_last_rites/cast-and-crew"
+        ]
     }
 ];
