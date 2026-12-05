@@ -221,6 +221,8 @@ Deeper expansion added 56 questions, IDs `film_14410`–`film_14465`, for 147 to
 
 Cars, Cars 2, Cars 3, Planes and Planes: Fire & Rescue, plus seven theatrical and home-video shorts. 56 questions, IDs `film_13719`–`film_13774`. Covers all five features, with Mater and the Ghostlight, Tokyo Mater, Moon Mater, Mater Private Eye, Air Mater, Vitaminamulch: Air Spectacular and Miss Fritter’s Racing Skoool. Includes racing, repairs, espionage, firefighting, cast, production, music and the original film’s Oscar-nominated song. Shorts released principally as television or streaming episodes and the Cars on the Road series remain separate. Franchise title and character searches found no same-fact candidates.
 
+Deeper expansion added 52 questions, IDs `film_14466`–`film_14517`, for 108 total. Expanded all five features and all seven shorts in scope. Additions cover the Radiator Springs businesses, the World Grand Prix’s espionage, Thomasville and racing personalities, Planes’ international races and supporting firefighting crew, individual short-film sequences, music and awards. Pixar and Disney character material was checked alongside credits and short-film dialogue.
+
 ### Pack 883 — Charlie's Angels
 
 Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003), Charlie’s Angels (2019 film) (2019). 42 questions, IDs `film_13775`–`film_13816`. Covers the three released features, the fake abduction and Redstar plot, the witness-protection rings, Dylan’s past, the Townsend Agency’s international teams and Calisto, plus featured music, cast and production. An existing McG question was excluded from the new facts. The television series remain outside the film pack.

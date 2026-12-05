@@ -1233,5 +1233,1149 @@ module.exports = [
             "Storyline",
             "Source: https://www.youtube.com/watch?v=I4NA3yqHDNs"
         ]
+    },
+    {
+        "id": "film_14466",
+        "question": "What is Sally Carrera’s profession in Radiator Springs in Cars?",
+        "answers": [
+            "Town attorney",
+            "Race commentator",
+            "Hotel mechanic",
+            "Town sheriff"
+        ],
+        "correctAnswer": "Town attorney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Storyline",
+            "Source: https://www.pixar.com/cars"
+        ]
+    },
+    {
+        "id": "film_14467",
+        "question": "What business do Luigi and Guido run in Radiator Springs in Cars?",
+        "answers": [
+            "A petrol station",
+            "A motel",
+            "A tyre shop",
+            "A paint shop"
+        ],
+        "correctAnswer": "A tyre shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Storyline",
+            "Source: https://www.pixar.com/cars"
+        ]
+    },
+    {
+        "id": "film_14468",
+        "question": "What is the name of the combine harvester that chases Mater and Lightning after their outing in Cars?",
+        "answers": [
+            "Sarge",
+            "Red",
+            "Mack",
+            "Frank"
+        ],
+        "correctAnswer": "Frank",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14469",
+        "question": "What is the name of the motel Sally runs in Cars?",
+        "answers": [
+            "Cozy Cone Motel",
+            "Cadillac Ranch Hotel",
+            "Wheel Well Motel",
+            "Radiator Motor Lodge"
+        ],
+        "correctAnswer": "Cozy Cone Motel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Storyline",
+            "Source: https://www.pixar.com/cars"
+        ]
+    },
+    {
+        "id": "film_14470",
+        "question": "What does Lightning ask Tex Dinoco to give Mater after the final race in Cars?",
+        "answers": [
+            "A new paint job",
+            "A set of racing tyres",
+            "A helicopter ride",
+            "An engine rebuild"
+        ],
+        "correctAnswer": "A helicopter ride",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14471",
+        "question": "Which seven-time NASCAR champion voices Strip ‘The King’ Weathers in Cars?",
+        "answers": [
+            "Jeff Gordon",
+            "Richard Petty",
+            "Dale Earnhardt Jr.",
+            "Darrell Waltrip"
+        ],
+        "correctAnswer": "Richard Petty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14472",
+        "question": "Who voices Mack, Lightning’s transporter, in Cars?",
+        "answers": [
+            "George Carlin",
+            "Tony Shalhoub",
+            "John Ratzenberger",
+            "Cheech Marin"
+        ],
+        "correctAnswer": "John Ratzenberger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14473",
+        "question": "Who voices Ramone, the owner of the custom paint shop, in Cars?",
+        "answers": [
+            "Michael Wallis",
+            "Paul Dooley",
+            "Cheech Marin",
+            "Larry the Cable Guy"
+        ],
+        "correctAnswer": "Cheech Marin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14474",
+        "question": "Which country group recorded the version of ‘Life Is a Highway’ used in Cars?",
+        "answers": [
+            "Rascal Flatts",
+            "Little Big Town",
+            "Lady A",
+            "Lonestar"
+        ],
+        "correctAnswer": "Rascal Flatts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Cars_(film)"
+        ]
+    },
+    {
+        "id": "film_14475",
+        "question": "Which film won the Golden Globe for Best Animated Motion Picture at the 2007 ceremony?",
+        "answers": [
+            "Happy Feet",
+            "Over the Hedge",
+            "Cars",
+            "Monster House"
+        ],
+        "correctAnswer": "Cars",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars",
+            "2006",
+            "Awards",
+            "Source: https://goldenglobes.com/film/cars/"
+        ]
+    },
+    {
+        "id": "film_14476",
+        "question": "Who slips a tracking device onto Mater in the toilets at the Tokyo reception in Cars 2?",
+        "answers": [
+            "Professor Zündapp",
+            "Finn McMissile",
+            "Tomber",
+            "Rod ‘Torque’ Redline"
+        ],
+        "correctAnswer": "Rod ‘Torque’ Redline",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14477",
+        "question": "What is the name of the fictional Italian town that hosts the second round of the World Grand Prix in Cars 2?",
+        "answers": [
+            "San Radiatore",
+            "Monte Cavallo",
+            "Porto Rosso",
+            "Porto Corsa"
+        ],
+        "correctAnswer": "Porto Corsa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14478",
+        "question": "How is the villains’ weapon disguised in Cars 2?",
+        "answers": [
+            "As a trophy",
+            "As a television camera",
+            "As a tyre warmer",
+            "As a fuel pump"
+        ],
+        "correctAnswer": "As a television camera",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14479",
+        "question": "What do the villains want to discredit by making racers’ engines fail in Cars 2?",
+        "answers": [
+            "Alternative fuel",
+            "Speed cameras",
+            "Racing tyres",
+            "Automatic transmissions"
+        ],
+        "correctAnswer": "Alternative fuel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14480",
+        "question": "Who voices the American spy Rod ‘Torque’ Redline in Cars 2?",
+        "answers": [
+            "Joe Mantegna",
+            "Eddie Izzard",
+            "Thomas Kretschmann",
+            "Bruce Campbell"
+        ],
+        "correctAnswer": "Bruce Campbell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14481",
+        "question": "Who voices Francesco Bernoulli in Cars 2?",
+        "answers": [
+            "Franco Nero",
+            "John Turturro",
+            "Tony Shalhoub",
+            "Stanley Tucci"
+        ],
+        "correctAnswer": "John Turturro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14482",
+        "question": "Who voices Sir Miles Axlerod in Cars 2?",
+        "answers": [
+            "Eddie Izzard",
+            "Jason Isaacs",
+            "John Cleese",
+            "Michael Caine"
+        ],
+        "correctAnswer": "Eddie Izzard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_2"
+        ]
+    },
+    {
+        "id": "film_14483",
+        "question": "Which band covers the Cars’ ‘You Might Think’ on the Cars 2 soundtrack?",
+        "answers": [
+            "Barenaked Ladies",
+            "Weezer",
+            "Smash Mouth",
+            "Fountains of Wayne"
+        ],
+        "correctAnswer": "Weezer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_14484",
+        "question": "Which singer duets with Brad Paisley on ‘Collision of Worlds’ for Cars 2?",
+        "answers": [
+            "Robbie Williams",
+            "Keith Urban",
+            "Bryan Adams",
+            "Billy Joel"
+        ],
+        "correctAnswer": "Robbie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 2",
+            "2011",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Cars_2_(soundtrack)"
+        ]
+    },
+    {
+        "id": "film_14485",
+        "question": "What job does statistical analyst Natalie Certain do in Cars 3?",
+        "answers": [
+            "Racing pundit",
+            "Team mechanic",
+            "Track marshal",
+            "Racing school trainer"
+        ],
+        "correctAnswer": "Racing pundit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Storyline",
+            "Source: https://www.pixar.com/cars-3"
+        ]
+    },
+    {
+        "id": "film_14486",
+        "question": "What did Junior ‘Midnight’ Moon do before turning his driving skills to racing in Cars 3?",
+        "answers": [
+            "Delivered newspapers",
+            "Drove a school bus",
+            "Towed stranded racers",
+            "Ran moonshine"
+        ],
+        "correctAnswer": "Ran moonshine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Storyline",
+            "Source: https://www.pixar.com/cars-3"
+        ]
+    },
+    {
+        "id": "film_14487",
+        "question": "What colour does Lightning adopt at the end of Cars 3 in homage to Doc Hudson?",
+        "answers": [
+            "White",
+            "Silver",
+            "Green",
+            "Blue"
+        ],
+        "correctAnswer": "Blue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14488",
+        "question": "Who voices statistics expert Natalie Certain in Cars 3?",
+        "answers": [
+            "Lea DeLaria",
+            "Margo Martindale",
+            "Katherine Helmond",
+            "Kerry Washington"
+        ],
+        "correctAnswer": "Kerry Washington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14489",
+        "question": "Who voices the pioneering racer Louise Nash in Cars 3?",
+        "answers": [
+            "Jenifer Lewis",
+            "Bonnie Hunt",
+            "Margo Martindale",
+            "Kerry Washington"
+        ],
+        "correctAnswer": "Margo Martindale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14490",
+        "question": "Which actor voices Smokey, Doc Hudson’s former crew chief, in Cars 3?",
+        "answers": [
+            "Bruce Campbell",
+            "Nathan Fillion",
+            "Bob Costas",
+            "Chris Cooper"
+        ],
+        "correctAnswer": "Chris Cooper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14491",
+        "question": "Which NASCAR driver voices the racer Chase Racelott in Cars 3?",
+        "answers": [
+            "Ryan Blaney",
+            "Chase Elliott",
+            "Kyle Larson",
+            "Bubba Wallace"
+        ],
+        "correctAnswer": "Chase Elliott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14492",
+        "question": "Who composed the original score for Cars 3?",
+        "answers": [
+            "Thomas Newman",
+            "Mark Mancina",
+            "Michael Giacchino",
+            "Randy Newman"
+        ],
+        "correctAnswer": "Randy Newman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Cars_3"
+        ]
+    },
+    {
+        "id": "film_14493",
+        "question": "Which awards body nominated Cristela Alonzo for Outstanding Character Voice-Over Performance for Cars 3?",
+        "answers": [
+            "Saturn Awards",
+            "NAACP Image Awards",
+            "Grammy Awards",
+            "Screen Actors Guild Awards"
+        ],
+        "correctAnswer": "NAACP Image Awards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Cars 3",
+            "2017",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt3606752/awards/"
+        ]
+    },
+    {
+        "id": "film_14494",
+        "question": "What does Dusty’s friend Chug do for a living in Planes?",
+        "answers": [
+            "Works as a fuel truck",
+            "Manufactures spare propellers",
+            "Services aircraft engines",
+            "Runs an airport hotel"
+        ],
+        "correctAnswer": "Works as a fuel truck",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Storyline",
+            "Source: https://movies.disney.com/planes"
+        ]
+    },
+    {
+        "id": "film_14495",
+        "question": "Which racer recommends a shortcut through a tunnel in the Himalayas to Dusty in Planes?",
+        "answers": [
+            "Rochelle",
+            "Bulldog",
+            "Ishani",
+            "El Chupacabra"
+        ],
+        "correctAnswer": "Ishani",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
+        ]
+    },
+    {
+        "id": "film_14496",
+        "question": "Which racer does El Chupacabra serenade in Planes?",
+        "answers": [
+            "Lil’ Dipper",
+            "Dottie",
+            "Ishani",
+            "Rochelle"
+        ],
+        "correctAnswer": "Rochelle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
+        ]
+    },
+    {
+        "id": "film_14497",
+        "question": "Who voices El Chupacabra in Planes?",
+        "answers": [
+            "Carlos Alazraqui",
+            "Cedric the Entertainer",
+            "Gabriel Iglesias",
+            "Danny Mann"
+        ],
+        "correctAnswer": "Carlos Alazraqui",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Voice cast",
+            "Source: https://movies.disney.com/planes"
+        ]
+    },
+    {
+        "id": "film_14498",
+        "question": "Who voices Dusty’s mechanic Dottie in Planes?",
+        "answers": [
+            "Priyanka Chopra",
+            "Teri Hatcher",
+            "Julie Bowen",
+            "Julia Louis-Dreyfus"
+        ],
+        "correctAnswer": "Teri Hatcher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Voice cast",
+            "Source: https://movies.disney.com/planes"
+        ]
+    },
+    {
+        "id": "film_14499",
+        "question": "Which two Top Gun actors voice the fighter aircraft Bravo and Echo in Planes?",
+        "answers": [
+            "Anthony Edwards and Tim Robbins",
+            "Tom Cruise and Val Kilmer",
+            "Tom Skerritt and Michael Ironside",
+            "Val Kilmer and Anthony Edwards"
+        ],
+        "correctAnswer": "Val Kilmer and Anthony Edwards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
+        ]
+    },
+    {
+        "id": "film_14500",
+        "question": "Who composed the orchestral score for Disney’s Planes?",
+        "answers": [
+            "Randy Newman",
+            "Mark Mancina",
+            "John Powell",
+            "Michael Giacchino"
+        ],
+        "correctAnswer": "Mark Mancina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes",
+            "2013",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Planes_(film)"
+        ]
+    },
+    {
+        "id": "film_14501",
+        "question": "What are the all-terrain vehicles dropped by Cabbie called in Planes: Fire & Rescue?",
+        "answers": [
+            "The Thunderbirds",
+            "The Smokejumpers",
+            "The Hotshots",
+            "The Skydusters"
+        ],
+        "correctAnswer": "The Smokejumpers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Storyline",
+            "Source: https://www.disneyplus.com/browse/entity-209dfd53-333f-4827-bef2-142a00bdd534"
+        ]
+    },
+    {
+        "id": "film_14502",
+        "question": "What kind of television programme made Blade Ranger a star before he turned to firefighting in Planes: Fire & Rescue?",
+        "answers": [
+            "A talent contest",
+            "A nature documentary",
+            "A police series",
+            "A cookery show"
+        ],
+        "correctAnswer": "A police series",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14503",
+        "question": "What kind of vehicles are Harvey and Winnie, the married couple trapped by the fire in Planes: Fire & Rescue?",
+        "answers": [
+            "Off-road motorcycles",
+            "Camper vans",
+            "Forestry trucks",
+            "Passenger trains"
+        ],
+        "correctAnswer": "Camper vans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14504",
+        "question": "Who voices the super scooper Lil’ Dipper in Planes: Fire & Rescue?",
+        "answers": [
+            "Regina King",
+            "Wendie Malick",
+            "Teri Hatcher",
+            "Julie Bowen"
+        ],
+        "correctAnswer": "Julie Bowen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14505",
+        "question": "Who voices Windlifter, the heavy-lift helicopter, in Planes: Fire & Rescue?",
+        "answers": [
+            "Wes Studi",
+            "Ed Harris",
+            "Dale Dye",
+            "Fred Willard"
+        ],
+        "correctAnswer": "Wes Studi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14506",
+        "question": "Who voices the overly protective park superintendent Cad Spinner in Planes: Fire & Rescue?",
+        "answers": [
+            "Danny Mann",
+            "Patrick Warburton",
+            "John Ratzenberger",
+            "John Michael Higgins"
+        ],
+        "correctAnswer": "John Michael Higgins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14507",
+        "question": "Who performs the original song ‘Still I Fly’ on the Planes: Fire & Rescue soundtrack?",
+        "answers": [
+            "Brad Paisley",
+            "Dierks Bentley",
+            "Robbie Williams",
+            "Spencer Lee"
+        ],
+        "correctAnswer": "Spencer Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Planes: Fire & Rescue",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Planes:_Fire_%26_Rescue"
+        ]
+    },
+    {
+        "id": "film_14508",
+        "question": "What colour does Sheriff say the mysterious Ghostlight is in Mater and the Ghostlight?",
+        "answers": [
+            "Blue",
+            "White",
+            "Green",
+            "Red"
+        ],
+        "correctAnswer": "Blue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Mater and the Ghostlight",
+            "2006",
+            "Storyline",
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight"
+        ]
+    },
+    {
+        "id": "film_14509",
+        "question": "Which vehicle does Sheriff warn Mater about at the end of Mater and the Ghostlight?",
+        "answers": [
+            "The Phantom Fire Truck",
+            "The Screamin’ Banshee",
+            "The Highway Howler",
+            "The Midnight Motor"
+        ],
+        "correctAnswer": "The Screamin’ Banshee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Mater and the Ghostlight",
+            "2006",
+            "Storyline",
+            "Source: https://www.springfieldspringfield.co.uk/movie_script.php?movie=mater-and-the-ghostlight"
+        ]
+    },
+    {
+        "id": "film_14510",
+        "question": "What name does Lightning adopt when he comes to Mater’s help in Tokyo Mater?",
+        "answers": [
+            "Lightning Shogun McQueen",
+            "Lightning Samurai McQueen",
+            "Lightning Dragon McQueen",
+            "Tokyo Thunder McQueen"
+        ],
+        "correctAnswer": "Lightning Dragon McQueen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Tokyo Mater",
+            "2008",
+            "Storyline",
+            "Source: https://www.pixar.com/cars-toons"
+        ]
+    },
+    {
+        "id": "film_14511",
+        "question": "What is the name of the shuttle that launches on the rescue mission in Moon Mater?",
+        "answers": [
+            "Roger Shuttle",
+            "Johnny Shuttle",
+            "Apollo Shuttle",
+            "Buzz Shuttle"
+        ],
+        "correctAnswer": "Roger Shuttle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Moon Mater",
+            "2010",
+            "Storyline",
+            "Source: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e05&tv-show=cars-toon-2008"
+        ]
+    },
+    {
+        "id": "film_14512",
+        "question": "What kind of counterfeit goods is Mater investigating in Mater Private Eye?",
+        "answers": [
+            "Licence plates",
+            "Spark plugs",
+            "Tyres",
+            "Race tickets"
+        ],
+        "correctAnswer": "Tyres",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Mater Private Eye",
+            "2010",
+            "Storyline",
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120662"
+        ]
+    },
+    {
+        "id": "film_14513",
+        "question": "What is the name of the aeroplane town Mater visits in Air Mater?",
+        "answers": [
+            "Propwash Junction",
+            "Radiator Flats",
+            "Wingnut Station",
+            "Piston Peak"
+        ],
+        "correctAnswer": "Propwash Junction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Air Mater",
+            "2011",
+            "Storyline",
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663"
+        ]
+    },
+    {
+        "id": "film_14514",
+        "question": "What is the name of the stunt formation Mater joins in Air Mater?",
+        "answers": [
+            "The Blue Angels",
+            "The Screaming Eagles",
+            "The Thunderbirds",
+            "The Falcon Hawks"
+        ],
+        "correctAnswer": "The Falcon Hawks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Air Mater",
+            "2011",
+            "Storyline",
+            "Source: https://transcripts.foreverdreaming.org/viewtopic.php?t=120663"
+        ]
+    },
+    {
+        "id": "film_14515",
+        "question": "Who voices Leadbottom, who is responsible for the air show in Vitaminamulch: Air Spectacular?",
+        "answers": [
+            "Brad Garrett",
+            "Cedric the Entertainer",
+            "Larry the Cable Guy",
+            "John Ratzenberger"
+        ],
+        "correctAnswer": "Cedric the Entertainer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Vitaminamulch: Air Spectacular",
+            "2014",
+            "Voice cast",
+            "Source: https://watch.plex.tv/en-GB/movie/vitaminamulch-air-spectacular"
+        ]
+    },
+    {
+        "id": "film_14516",
+        "question": "Which group of drivers supplies testimonials in Miss Fritter’s Racing Skoool?",
+        "answers": [
+            "The Smokejumpers",
+            "The Delinquent Road Hazards",
+            "The Crazy 8’s",
+            "The Falcon Hawks"
+        ],
+        "correctAnswer": "The Crazy 8’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Miss Fritter’s Racing Skoool",
+            "2017",
+            "Storyline",
+            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool"
+        ]
+    },
+    {
+        "id": "film_14517",
+        "question": "Who voices Miss Fritter in Miss Fritter’s Racing Skoool?",
+        "answers": [
+            "Margo Martindale",
+            "Bonnie Hunt",
+            "Cristela Alonzo",
+            "Lea DeLaria"
+        ],
+        "correctAnswer": "Lea DeLaria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Cars",
+        "category": "Film",
+        "tags": [
+            "Cars franchise",
+            "Film: Miss Fritter’s Racing Skoool",
+            "2017",
+            "Voice cast",
+            "Source: https://watch.plex.tv/en-GB/movie/miss-fritters-racing-skoool"
+        ]
     }
 ];
