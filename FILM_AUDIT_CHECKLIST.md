@@ -405,7 +405,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 
 ### Pack 949 — Highlander
 
-32 new questions, IDs `film_15531`–`film_15562`. The original and three theatrical follow-ups, the television film The Source and the animated Search for Vengeance. Includes the two main cuts of The Quickening where their stories differ. Episodic compilations and the unreleased remake remain separate.
+32 new questions, IDs `film_15531`–`film_15562`. The original and three theatrical follow-ups, the television film The Source and the animated Search for Vengeance. The Quickening’s Zeist question specifies the theatrical cut. The alternate cuts are editions of the same film. The original film’s director credit remains in the Queen pack. Episodic compilations and the unreleased remake remain separate.
 
 ### Pack 951 — Home Alone
 

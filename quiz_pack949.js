@@ -158,14 +158,14 @@ module.exports = [
     },
     {
         "id": "film_15538",
-        "question": "Who directed Highlander (1986)?",
+        "question": "Who plays Rachel Ellenstein, Connor’s confidante, in Highlander (1986)?",
         "answers": [
-            "Andrew Morahan",
-            "Brett Leonard",
-            "Douglas Aarniokoski",
-            "Russell Mulcahy"
+            "Roxanne Hart",
+            "Beatie Edney",
+            "Sheila Gish",
+            "Celia Imrie"
         ],
-        "correctAnswer": "Russell Mulcahy",
+        "correctAnswer": "Sheila Gish",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Highlander",
@@ -174,8 +174,8 @@ module.exports = [
             "Highlander franchise",
             "Film: Highlander",
             "1986",
-            "Production",
-            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
+            "Cast",
+            "Source: https://www.imdb.com/title/tt0091203/fullcredits/"
         ]
     },
     {
