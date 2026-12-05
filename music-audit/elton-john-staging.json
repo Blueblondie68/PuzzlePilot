@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 2015, with The Union, Gnomeo & Juliet, Pnau, The Diving Board, Million Dollar Piano and selected collaborations. New questions checked against official archive; staging-local ID, wording and answer-format checks passed. Full cross-bank and final factual review outstanding. Not connected.",
+  "status": "Research draft expanded through 2020 with Wonderful Crazy Night, tribute albums, Diamonds, Rocketman, farewell tour, memoir, and Jewel Box early rarities. New questions checked against official sources. Staging-local ID, wording and answer-format checks passed. Full cross-bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22059",
+    "last": "music_22105",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -10801,9 +10801,1067 @@
         "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22060",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who arranged the horns on Elton John's Wonderful Crazy Night album?",
+      "answers": [
+        "Gabriel Witcher",
+        "Paul Buckmaster",
+        "Del Newman",
+        "Guy Babylon"
+      ],
+      "correctAnswer": "Gabriel Witcher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22061",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK albums chart peak of Wonderful Crazy Night?",
+      "answers": [
+        "1",
+        "6",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22062",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Wonderful Crazy Night single became Elton John's 72nd entry on the Billboard Adult Contemporary chart?",
+      "answers": [
+        "Looking Up",
+        "Blue Wonderful",
+        "A Good Heart",
+        "Claw Hammer"
+      ],
+      "correctAnswer": "A Good Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22063",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the standard ten-track edition of Wonderful Crazy Night?",
+      "answers": [
+        "Tambourine",
+        "Guilty Pleasure",
+        "Looking Up",
+        "The Open Chord"
+      ],
+      "correctAnswer": "The Open Chord",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22064",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which track was included on the super deluxe edition of Wonderful Crazy Night but not the ordinary deluxe edition?",
+      "answers": [
+        "No Monsters",
+        "Free and Easy",
+        "England and America",
+        "Claw Hammer"
+      ],
+      "correctAnswer": "No Monsters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22065",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title from Wonderful Crazy Night: Claw ___.",
+      "answers": [
+        "Hand",
+        "Hammer",
+        "Machine",
+        "Mark"
+      ],
+      "correctAnswer": "Hammer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/wonderful-crazy-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22066",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which London international railway station did Elton John give a surprise piano performance in February 2016?",
+      "answers": [
+        "Paddington",
+        "Waterloo",
+        "St Pancras International",
+        "Victoria"
+      ],
+      "correctAnswer": "St Pancras International",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-visits-with-fans-at-hmv-and-kings-cross-st-pancras"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22067",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two artists joined Elton John for the 2018 version of Bennie and the Jets on Revamp?",
+      "answers": [
+        "Lady Gaga and Sam Smith",
+        "Ed Sheeran and Stormzy",
+        "Miley Cyrus and Q-Tip",
+        "Pink and Logic"
+      ],
+      "correctAnswer": "Pink and Logic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22068",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band recorded We All Fall in Love Sometimes for the 2018 tribute album Revamp?",
+      "answers": [
+        "Coldplay",
+        "The Killers",
+        "Muse",
+        "Keane"
+      ],
+      "correctAnswer": "Coldplay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22069",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer covered I Guess That's Why They Call It the Blues on Revamp?",
+      "answers": [
+        "Ariana Grande",
+        "Alessia Cara",
+        "Dua Lipa",
+        "Jess Glynne"
+      ],
+      "correctAnswer": "Alessia Cara",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22070",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which group covered Someone Saved My Life Tonight for Revamp?",
+      "answers": [
+        "Coldplay",
+        "The Lumineers",
+        "Mumford & Sons",
+        "The Killers"
+      ],
+      "correctAnswer": "Mumford & Sons",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22071",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer recorded Daniel for the 2018 tribute album Revamp?",
+      "answers": [
+        "Ed Sheeran",
+        "James Bay",
+        "George Ezra",
+        "Sam Smith"
+      ],
+      "correctAnswer": "Sam Smith",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22072",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which rapper and singer recorded Don't Go Breaking My Heart for Revamp?",
+      "answers": [
+        "Q-Tip and Demi Lovato",
+        "Logic and Pink",
+        "Jay-Z and Beyoncé",
+        "Common and Alicia Keys"
+      ],
+      "correctAnswer": "Q-Tip and Demi Lovato",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22073",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band recorded Goodbye Yellow Brick Road for the 2018 tribute album Revamp?",
+      "answers": [
+        "Foo Fighters",
+        "Queens of the Stone Age",
+        "Pearl Jam",
+        "The Black Keys"
+      ],
+      "correctAnswer": "Queens of the Stone Age",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22074",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer covered Sorry Seems to Be the Hardest Word for Revamp?",
+      "answers": [
+        "Jennifer Hudson",
+        "Alicia Keys",
+        "Mary J. Blige",
+        "Toni Braxton"
+      ],
+      "correctAnswer": "Mary J. Blige",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/revamp-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22075",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John composition was the only song covered on both Revamp and Restoration in 2018?",
+      "answers": [
+        "Your Song",
+        "Border Song",
+        "Daniel",
+        "Mona Lisas and Mad Hatters"
+      ],
+      "correctAnswer": "Mona Lisas and Mad Hatters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/eltonlive"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22076",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which member of Elton John's songwriting partnership was executive producer of the country tribute album Restoration?",
+      "answers": [
+        "Bernie Taupin",
+        "Tim Rice",
+        "Gary Osborne",
+        "Lee Hall"
+      ],
+      "correctAnswer": "Bernie Taupin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/wishing-bernie-taupin-a-very-happy-birthday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22077",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer performed the final track, Border Song, on Restoration?",
+      "answers": [
+        "Vince Gill",
+        "Willie Nelson",
+        "Chris Stapleton",
+        "Dierks Bentley"
+      ],
+      "correctAnswer": "Willie Nelson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/wishing-bernie-taupin-a-very-happy-birthday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22078",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two singers recorded This Train Don't Stop There Anymore on Restoration?",
+      "answers": [
+        "Dolly Parton and Rhonda Vincent",
+        "Miranda Lambert and Maren Morris",
+        "Rosanne Cash and Emmylou Harris",
+        "Kacey Musgraves and Lee Ann Womack"
+      ],
+      "correctAnswer": "Rosanne Cash and Emmylou Harris",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/wishing-bernie-taupin-a-very-happy-birthday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22079",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country duo recorded Take Me to the Pilot for Restoration?",
+      "answers": [
+        "Brooks & Dunn",
+        "Dan + Shay",
+        "Florida Georgia Line",
+        "Brothers Osborne"
+      ],
+      "correctAnswer": "Brothers Osborne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://www.eltonjohn.com/stories/wishing-bernie-taupin-a-very-happy-birthday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22080",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Kacey Musgraves record for the 2018 Elton John tribute album Restoration?",
+      "answers": [
+        "Roy Rogers",
+        "Honky Cat",
+        "Border Song",
+        "I Want Love"
+      ],
+      "correctAnswer": "Roy Rogers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://us-store.eltonjohn.com/products/restoration-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22081",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Dolly Parton and Rhonda Vincent record together for Restoration?",
+      "answers": [
+        "Believe",
+        "Please",
+        "Sacrifice",
+        "Blessed"
+      ],
+      "correctAnswer": "Please",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Covers",
+        "Source: https://us-store.eltonjohn.com/products/restoration-vinyl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22082",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2017 Elton John compilation celebrated the fiftieth anniversary of his songwriting partnership with Bernie Taupin?",
+      "answers": [
+        "Jewel Box",
+        "Love Songs",
+        "Diamonds",
+        "Rare Masters"
+      ],
+      "correctAnswer": "Diamonds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/stories/diamonds-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22083",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart debut position of Diamonds in 2017?",
+      "answers": [
+        "1",
+        "2",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/stories/10-things-about-diamonds"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22084",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John compilation was issued on a Dodgers-themed picture disc in 2022?",
+      "answers": [
+        "Diamonds",
+        "Jewel Box",
+        "Rare Masters",
+        "Rocket Man: The Definitive Hits"
+      ],
+      "correctAnswer": "Diamonds",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/stories/10-things-about-diamonds"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22085",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which Pennsylvania city did Elton John's Farewell Yellow Brick Road tour begin in September 2018?",
+      "answers": [
+        "Philadelphia",
+        "Allentown",
+        "Pittsburgh",
+        "Harrisburg"
+      ],
+      "correctAnswer": "Allentown",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/2018-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22086",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of the 2018 John Lewis Christmas advertisement featuring Elton John's Your Song?",
+      "answers": [
+        "The Long Wait",
+        "The Bear and the Hare",
+        "The Boy & the Piano",
+        "The Man on the Moon"
+      ],
+      "correctAnswer": "The Boy & the Piano",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/2018-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22087",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced the reimagined versions of Elton John's hits for the 2019 Rocketman soundtrack?",
+      "answers": [
+        "George Martin",
+        "Greg Penny",
+        "T Bone Burnett",
+        "Giles Martin"
+      ],
+      "correctAnswer": "Giles Martin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/rocketman-soundtrack"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22088",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which actor performed the duet (I'm Gonna) Love Me Again with Elton John for Rocketman?",
+      "answers": [
+        "Taron Egerton",
+        "Jamie Bell",
+        "Richard Madden",
+        "Kit Connor"
+      ],
+      "correctAnswer": "Taron Egerton",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/rocketman-soundtrack"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22089",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Taron Egerton sing with Elton John at his 2019 concert in Hove?",
+      "answers": [
+        "Rocket Man",
+        "Your Song",
+        "Tiny Dancer",
+        "Daniel"
+      ],
+      "correctAnswer": "Your Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/your-song-hove"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22090",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which piano from an earlier Las Vegas residency did Elton use during his performance at the 2020 Academy Awards?",
+      "answers": [
+        "The Million Dollar Piano",
+        "The Rocket Piano",
+        "The Red Piano",
+        "The Crystal Piano"
+      ],
+      "correctAnswer": "The Red Piano",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/stories/oscars-2020"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22091",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer performed Will We Talk? with Elton John at his foundation's 2020 Academy Awards viewing party?",
+      "answers": [
+        "Lewis Capaldi",
+        "George Ezra",
+        "Tom Grennan",
+        "Sam Fender"
+      ],
+      "correctAnswer": "Sam Fender",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/stories/oscars-2020"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22092",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of the 2019 Rocketman soundtrack?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film and charts",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22093",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which new Elton John song was written for the 2019 remake of The Lion King?",
+      "answers": [
+        "The Trail We Blaze",
+        "Never Too Late",
+        "Love Builds a Garden",
+        "Someday Out of the Blue"
+      ],
+      "correctAnswer": "Never Too Late",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film and charts",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22094",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of Elton John's 2019 autobiography?",
+      "answers": [
+        "Elton",
+        "Rocket Man",
+        "Me",
+        "My Life in Music"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Books",
+        "Source: https://www.eltonjohn.com/stories/me-out-now"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22095",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many CDs were included in the original Jewel Box collection released in 2020?",
+      "answers": [
+        "3",
+        "5",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22096",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which music journalist collaborated with Elton John on the track-by-track commentary for the Deep Cuts section of Jewel Box?",
+      "answers": [
+        "Alexis Petridis",
+        "David Hepworth",
+        "Paul Morley",
+        "Nick Kent"
+      ],
+      "correctAnswer": "Alexis Petridis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22097",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which music writer provided the narrative for the Rarities section of Jewel Box?",
+      "answers": [
+        "Mark Ellen",
+        "Daryl Easlea",
+        "Simon Reynolds",
+        "Jon Savage"
+      ],
+      "correctAnswer": "Daryl Easlea",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22098",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which years are covered by the two B-sides discs in Elton John's Jewel Box collection?",
+      "answers": [
+        "1965–1971",
+        "1970–1975",
+        "1976–2005",
+        "1980–2010"
+      ],
+      "correctAnswer": "1976–2005",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22099",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Bluesology A-side made its first appearance on an Elton John album or collection with the release of Jewel Box?",
+      "answers": [
+        "Come Back Baby",
+        "Lady Samantha",
+        "Rock and Roll Madonna",
+        "Mr. Frantic"
+      ],
+      "correctAnswer": "Mr. Frantic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22100",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the B-side of Elton John's first solo single?",
+      "answers": [
+        "Here's to the Next Time",
+        "All Across the Havens",
+        "Grey Seal",
+        "Bad Side of the Moon"
+      ],
+      "correctAnswer": "Here's to the Next Time",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22101",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the B-side of Elton John's second solo single?",
+      "answers": [
+        "Here's to the Next Time",
+        "All Across the Havens",
+        "Into the Old Man's Shoes",
+        "Skyline Pigeon"
+      ],
+      "correctAnswer": "All Across the Havens",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22102",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrumental group featuring Elton John issued a Decca single of the Dick Barton theme in 1969?",
+      "answers": [
+        "Hookfoot",
+        "Bluesology",
+        "Bread and Beer Band",
+        "Mr. Bloe"
+      ],
+      "correctAnswer": "Bread and Beer Band",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22103",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which band recorded 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+      "answers": [
+        "Hookfoot",
+        "The Move",
+        "The Nice",
+        "Mr. Bloe"
+      ],
+      "correctAnswer": "Mr. Bloe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22104",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song intended for Tumbleweed Connection remained unreleased until the 2020 Jewel Box collection?",
+      "answers": [
+        "Rolling Western Union",
+        "Amoreena",
+        "Country Comfort",
+        "Talking Old Soldiers"
+      ],
+      "correctAnswer": "Rolling Western Union",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22105",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early orchestral arranger worked on Elton John's demos of When the First Tear Shows and Tartan Coloured Lady?",
+      "answers": [
+        "Paul Buckmaster",
+        "Zach Laurence",
+        "Del Newman",
+        "George Martin"
+      ],
+      "correctAnswer": "Zach Laurence",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Rarities",
+        "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–2015 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage including 2009 Tony awards; Red Piano show count unresolved; chronological 2016 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
+    "Early singles and pre-fame recordings including Regimental Sgt. Zippo; detailed 1970–2020 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage including 2009 Tony awards; Red Piano show count unresolved; chronological 2021 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
   ]
 }
