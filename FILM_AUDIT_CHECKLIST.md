@@ -238,3 +238,7 @@ The Conjuring (2013), The Conjuring 2 (2016), The Nun (2018), The Conjuring: The
 ### Pack 893 — Crocodile Dundee
 
 Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Angeles (2001), The Very Excellent Mr. Dundee (2020), Love of an Icon: The Legend of Crocodile Dundee (2025). 33 questions, IDs `film_13976`–`film_14008`. Covers the three Dundee features, the related Paul Hogan comedy and the 2025 making-of documentary. The 1986 rerelease cut remains an edition of the original. The existing Paul Hogan as Mick identification was excluded, and short tourism advertisements are outside the narrative and documentary film scope.
+
+### Pack 895 — The Croods
+
+The Croods (2013), The Croods: A New Age (2020), Dear Diary: World’s First Pranks (2021), Family Movie Night: Little Red Bronana Bread (2021). 31 questions, IDs `film_14009`–`film_14039`. Covers both features and the two franchise shorts released with the second film. Includes the cave and tar-flow storylines, the Betterman feud, the water and banana subplots, cast, music and awards. The home-video extra To: Gerard is a separate DreamWorks short. The two television series remain separate. Franchise title and character checks found no matching facts.
