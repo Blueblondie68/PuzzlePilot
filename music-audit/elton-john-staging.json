@@ -17401,6 +17401,19 @@
       "confirmedDuplicates": 0,
       "method": "Normalized token Jaccard >=0.25 with same answer and at least two shared non-stopword tokens, or >=0.65 regardless of answer and at least three shared tokens.",
       "notes": "All returned pairs concern distinct release/chart facts, or Montserrat recording locations for different albums (Jump Up! versus Luminous Basement). All 47 previously inventoried written artist staging files have now received targeted similarity screens across these notes (the earlier ten used a narrower nonnumeric answer method). Not exhaustive semantic clearance; wider archive semantics and remaining picture staging checks remain open. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Expanded archive related-title and collaborator keyword semantic review",
+      "comparedStageBlob": "ad13463758bb0897706729a4d7d6f18bd21e6697",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "keywordHits": 62,
+      "additionalHits": 13,
+      "reviewedStageMatches": 21,
+      "confirmedDuplicates": 0,
+      "notes": "Expanded previous 49 keyword candidates with song titles, collaborator names and related film terms. Checked 13 additional archive hits against relevant staging prompts: Pinball Wizard Who original recording/album versus Elton film performance and chart peak; Chris Kamara's Your Song versus Elton recording and performance facts; John Reid jockey versus unrelated namesake; Dionne Warwick and Friends performer versus Elton Grammy-winning single; Kiki Dee backing vocals for Eurythmics versus distinct Elton production and songwriting facts; Ghetto Gospel album, producer, chart peak and weeks versus director; unrelated Lion King plot, Cold Cold Heart and Nightcrawlers hits. No new duplicate identified. This remains targeted keyword review rather than full-bank exhaustive semantic clearance. Pictures and wider comparison remain open. Held pack unchanged; no live connection."
     }
   ]
 }
