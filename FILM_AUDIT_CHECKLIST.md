@@ -458,3 +458,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 965 — Hotel Transylvania
 
 22 new questions, IDs `film_15831`–`film_15852`. All four features and the three standalone shorts Goodnight, Mr. Foot, Puppy! and Monster Pets. Episodic television adaptations are separate.
+
+### Pack 967 — How to Train Your Dragon
+
+25 new questions, IDs `film_15853`–`film_15877`. The animated trilogy and 2025 live-action remake, with four narrative shorts and the Homecoming special. The ambient Snoggletog Log and Rescue Riders spin-off specials remain follow-up research. Episodic series remain separate.
