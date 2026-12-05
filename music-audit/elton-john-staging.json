@@ -17532,6 +17532,22 @@
       "confirmedDuplicates": 0,
       "method": "Existing semantic_screen.py word and character TF-IDF plus same-answer and reciprocal candidates; input checksum 40bf0428 matched staging. Reviewed top three candidates per prompt and additional topic-related candidates; lower-ranked generic matches not individually cleared.",
       "notes": "No duplicates identified among reviewed matches. Examples: Dido's original Stan collaboration versus Elton's Grammy performance, artist identification versus One Night Only guest appearances, Billy Elliot film cast versus stage-musical credits. Cumulative 420/668 screened; resume music_22012. All written questions unchanged; no live-bank connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 421–480",
+      "comparedStageBlob": "1f4bd49804107bce1b32b64695cf0ae3d17a24f4",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_22012",
+      "lastId": "music_22071",
+      "screenedStageQuestions": 60,
+      "archivePairCount": 6115080,
+      "flaggedCandidates": 279,
+      "confirmedDuplicates": 0,
+      "method": "Existing semantic_screen.py full-bank word and character TF-IDF with same-answer and reciprocal candidates. Local input checksum 83ab9089 matched staging. Reviewed top three candidates per prompt and additional related-topic matches; remaining lower-ranked generic candidates not individually adjudicated.",
+      "notes": "No duplicate identified among reviewed matches. Examples: different Pnau projects, Elton's original I Guess That's Why They Call It the Blues versus Alessia Cara's tribute recording, and distinct Hall of Fame inductees. Cumulative 480/668 screened; next music_22072. No question changes or live-bank connection."
     }
   ]
 }
