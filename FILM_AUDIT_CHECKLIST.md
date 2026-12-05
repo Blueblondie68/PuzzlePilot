@@ -330,3 +330,7 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 ### Pack 921 — Father of the Bride
 
 31 new questions, IDs `film_14979`–`film_15009`. Five released features and the 2020 reunion short, covering the original Banks films, the 1990s remake and sequel, and the 2022 Miami adaptation. The 1960s television series remains separate.
+
+### Pack 923 — Finding Nemo / Finding Dory
+
+29 new questions, IDs `film_15010`–`film_15038`. Both features, the companion shorts Exploring the Reef and Marine Life Interviews, and the separately released ambient Dory’s Reef Cam. Pixar’s Piper is a separate story that accompanied Finding Dory theatrically.
