@@ -454,3 +454,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 963 — Hot Shots!
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
+
+### Pack 965 — Hotel Transylvania
+
+22 new questions, IDs `film_15831`–`film_15852`. All four features and the three standalone shorts Goodnight, Mr. Foot, Puppy! and Monster Pets. Episodic television adaptations are separate.

@@ -1,0 +1,489 @@
+// PuzzlePilot — Pack 965: Hotel Transylvania films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15831",
+        "question": "Who is the first human to stumble upon Dracula’s hotel in Hotel Transylvania (2012)?",
+        "answers": [
+            "Ericka",
+            "Van Helsing",
+            "Dennis",
+            "Johnny"
+        ],
+        "correctAnswer": "Johnny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15832",
+        "question": "How old is Mavis at the birthday party in Hotel Transylvania (2012)?",
+        "answers": [
+            "118",
+            "100",
+            "115",
+            "125"
+        ],
+        "correctAnswer": "118",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15833",
+        "question": "What is the name the monsters use for falling instantly in love in Hotel Transylvania (2012)?",
+        "answers": [
+            "Spark",
+            "Clash",
+            "Glow",
+            "Zing"
+        ],
+        "correctAnswer": "Zing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15834",
+        "question": "Who voices Count Dracula in the first Hotel Transylvania?",
+        "answers": [
+            "Adam Sandler",
+            "Kevin James",
+            "Brian Hull",
+            "Andy Samberg"
+        ],
+        "correctAnswer": "Adam Sandler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15835",
+        "question": "Who voices Wayne the werewolf in Hotel Transylvania (2012)?",
+        "answers": [
+            "David Spade",
+            "Kevin James",
+            "Steve Buscemi",
+            "CeeLo Green"
+        ],
+        "correctAnswer": "Steve Buscemi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15836",
+        "question": "Who directed the first Hotel Transylvania feature?",
+        "answers": [
+            "Genndy Tartakovsky",
+            "Jennifer Kluska",
+            "Chris Renaud",
+            "Derek Drymon"
+        ],
+        "correctAnswer": "Genndy Tartakovsky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15837",
+        "question": "Who composed the score for the first Hotel Transylvania?",
+        "answers": [
+            "Danny Elfman",
+            "John Debney",
+            "Randy Newman",
+            "Mark Mothersbaugh"
+        ],
+        "correctAnswer": "Mark Mothersbaugh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15838",
+        "question": "What is the name of Mavis and Johnny’s son in Hotel Transylvania 2?",
+        "answers": [
+            "Frank",
+            "Dennis",
+            "Vlad",
+            "Wayne"
+        ],
+        "correctAnswer": "Dennis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15839",
+        "question": "Which member of Dracula’s family arrives at Dennis’s party in Hotel Transylvania 2?",
+        "answers": [
+            "His uncle Griffin",
+            "His brother Frank",
+            "His son Johnny",
+            "His father Vlad"
+        ],
+        "correctAnswer": "His father Vlad",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15840",
+        "question": "Who voices Dracula’s father Vlad in Hotel Transylvania 2?",
+        "answers": [
+            "Steve Buscemi",
+            "Adam Sandler",
+            "Mel Brooks",
+            "Rob Riggle"
+        ],
+        "correctAnswer": "Mel Brooks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15841",
+        "question": "Who voices Dennis in Hotel Transylvania 2?",
+        "answers": [
+            "Asher Blinkoff",
+            "David Spade",
+            "Andy Samberg",
+            "Sadie Sandler"
+        ],
+        "correctAnswer": "Asher Blinkoff",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15842",
+        "question": "What is the name of the captain Dracula meets on the monster cruise in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Ericka",
+            "Wanda",
+            "Mavis",
+            "Eunice"
+        ],
+        "correctAnswer": "Ericka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15843",
+        "question": "Where do the cruise passengers encounter the Kraken in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Transylvania",
+            "Bermuda",
+            "Atlantis",
+            "The North Pole"
+        ],
+        "correctAnswer": "Atlantis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15844",
+        "question": "Which pop novelty song does Johnny play to calm the Kraken in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Macarena",
+            "Cotton Eye Joe",
+            "Who Let the Dogs Out",
+            "Barbie Girl"
+        ],
+        "correctAnswer": "Macarena",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15845",
+        "question": "Who voices Ericka in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Kathryn Hahn",
+            "Selena Gomez",
+            "Molly Shannon",
+            "Fran Drescher"
+        ],
+        "correctAnswer": "Kathryn Hahn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15846",
+        "question": "What does Van Helsing’s ray turn Johnny into in Hotel Transylvania: Transformania?",
+        "answers": [
+            "A vampire bat",
+            "A wolf",
+            "A monster",
+            "A ghost"
+        ],
+        "correctAnswer": "A monster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15847",
+        "question": "What sort of object must the group find in South America to restore the ray in Hotel Transylvania: Transformania?",
+        "answers": [
+            "A golden key",
+            "A spellbook",
+            "A crystal",
+            "A vial of potion"
+        ],
+        "correctAnswer": "A crystal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15848",
+        "question": "Who takes over as Dracula’s voice in Hotel Transylvania: Transformania?",
+        "answers": [
+            "Adam Sandler",
+            "Andy Samberg",
+            "Brian Hull",
+            "Brad Abrell"
+        ],
+        "correctAnswer": "Brian Hull",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15849",
+        "question": "Who directed Hotel Transylvania: Transformania with Jennifer Kluska?",
+        "answers": [
+            "Genndy Tartakovsky",
+            "Chris Renaud",
+            "Kirk DeMicco",
+            "Derek Drymon"
+        ],
+        "correctAnswer": "Derek Drymon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15850",
+        "question": "Which monster’s stay at the hotel leads to a witch maid trying to help him sleep in Goodnight, Mr. Foot?",
+        "answers": [
+            "Frankenstein",
+            "The Invisible Man",
+            "The Mummy",
+            "Bigfoot"
+        ],
+        "correctAnswer": "Bigfoot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goodnight, Mr. Foot",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Goodnight, Mr. Foot",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot"
+        ]
+    },
+    {
+        "id": "film_15851",
+        "question": "What is the name of the giant dog Dennis gets in Puppy!?",
+        "answers": [
+            "Blobby",
+            "Tiny",
+            "Griffin",
+            "Tinkles"
+        ],
+        "correctAnswer": "Tinkles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Puppy!",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Puppy!",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Puppy!"
+        ]
+    },
+    {
+        "id": "film_15852",
+        "question": "What does Dracula try to find for the overenthusiastic Tinkles in Monster Pets?",
+        "answers": [
+            "A new collar",
+            "A trainer for a show",
+            "A playmate",
+            "A home outside the hotel"
+        ],
+        "correctAnswer": "A playmate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Monster Pets",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Monster Pets",
+            "2021",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Monster_Pets"
+        ]
+    }
+];
