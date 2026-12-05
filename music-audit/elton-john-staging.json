@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Logged factual review covers all 668 questions. All 14 revised prompts passed ZIP-wide exact normalized wording comparison; 668 staging questions passed comparison with all eleven post-ZIP master packs. Broader semantic and picture clearance remain outstanding. Not connected.",
+  "status": "Logged factual review complete; revised wording and exact/ID checks recorded against archive, current master and held film/soap pack versions. Broader semantic and picture clearance remain outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -17103,6 +17103,56 @@
         }
       },
       "notes": "Reuse existing archive comparisons for matching content; only absent film branch versions need additional retrieval. This establishes file coverage for existing exact/ID comparisons, not exhaustive semantic clearance. No question changes."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Compare remaining 37 held film pack versions absent from recovered ZIP",
+      "comparedStageBlob": "4c98999249b0f07d9f5af2b55e1cb39f80c90c08",
+      "branch": "film-franchise-audits",
+      "packCounts": {
+        "913": 46,
+        "915": 59,
+        "917": 50,
+        "919": 48,
+        "921": 44,
+        "923": 45,
+        "925": 42,
+        "927": 43,
+        "929": 47,
+        "931": 50,
+        "933": 50,
+        "935": 30,
+        "937": 41,
+        "939": 34,
+        "941": 22,
+        "943": 55,
+        "945": 28,
+        "947": 44,
+        "949": 50,
+        "951": 49,
+        "953": 29,
+        "955": 32,
+        "957": 23,
+        "959": 22,
+        "961": 25,
+        "963": 21,
+        "965": 36,
+        "967": 38,
+        "969": 41,
+        "971": 55,
+        "977": 33,
+        "979": 42,
+        "981": 19,
+        "983": 22,
+        "985": 32,
+        "989": 25,
+        "991": 36
+      },
+      "questions": 1408,
+      "exactNormalizedWordingConflicts": 0,
+      "explicitIdConflicts": 0,
+      "relatedKeywordHits": 0,
+      "notes": "All files yielded equal literal question and explicit ID counts. No Elton John, Bernie Taupin or Reginald Dwight literal keyword matches. Combined with prior ZIP fingerprint reconciliation and three previously checked missing files, all 144 film changed pack files, 39 Home and Away files and 41 Neighbours files are covered for the previously logged exact/ID checks. Not exhaustive semantic clearance; wider staging and pictures remain open."
     }
   ]
 }
