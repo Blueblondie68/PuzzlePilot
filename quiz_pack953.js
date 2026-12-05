@@ -1,0 +1,467 @@
+// PuzzlePilot — Pack 953: Homeward Bound / The Incredible Journey films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15721",
+        "question": "Whose novel was adapted for Disney’s 1963 film The Incredible Journey?",
+        "answers": [
+            "Anna Sewell’s",
+            "Sheila Burnford’s",
+            "Jack London’s",
+            "James Herriot’s"
+        ],
+        "correctAnswer": "Sheila Burnford’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Production",
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
+        ]
+    },
+    {
+        "id": "film_15722",
+        "question": "Who narrates Disney’s 1963 film The Incredible Journey?",
+        "answers": [
+            "Sterling Holloway",
+            "Rex Allen",
+            "Burl Ives",
+            "Walter Brennan"
+        ],
+        "correctAnswer": "Rex Allen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Cast",
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
+        ]
+    },
+    {
+        "id": "film_15723",
+        "question": "Which of the travelling animals is a Siamese cat in The Incredible Journey (1963)?",
+        "answers": [
+            "Luath",
+            "Sassy",
+            "Bodger",
+            "Tao"
+        ],
+        "correctAnswer": "Tao",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Storyline",
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
+        ]
+    },
+    {
+        "id": "film_15724",
+        "question": "Which animal is the ageing bull terrier in The Incredible Journey (1963)?",
+        "answers": [
+            "Luath",
+            "Tao",
+            "Bodger",
+            "Shadow"
+        ],
+        "correctAnswer": "Bodger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Storyline",
+            "Source: https://d23.com/a-to-z/incredible-journey-the-film/"
+        ]
+    },
+    {
+        "id": "film_15725",
+        "question": "What sort of dog is Luath in The Incredible Journey (1963)?",
+        "answers": [
+            "A bull terrier",
+            "A golden retriever",
+            "A collie",
+            "A Labrador retriever"
+        ],
+        "correctAnswer": "A Labrador retriever",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
+        ]
+    },
+    {
+        "id": "film_15726",
+        "question": "Who directed the 1963 Disney film The Incredible Journey?",
+        "answers": [
+            "Norman Tokar",
+            "Fletcher Markle",
+            "Duwayne Dunham",
+            "David R. Ellis"
+        ],
+        "correctAnswer": "Fletcher Markle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: The Incredible Journey",
+            "1963",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Incredible_Journey_(film)"
+        ]
+    },
+    {
+        "id": "film_15727",
+        "question": "Which animal is the youngest of the two dogs in Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "Lucky",
+            "Shadow",
+            "Riley",
+            "Chance"
+        ],
+        "correctAnswer": "Chance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Storyline",
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
+        ]
+    },
+    {
+        "id": "film_15728",
+        "question": "What happens to Sassy as the animals try to cross the river in Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "She is swept downstream over a waterfall",
+            "She jumps onto a passing fishing boat",
+            "She breaks her leg on a rock",
+            "She is carried off by an eagle"
+        ],
+        "correctAnswer": "She is swept downstream over a waterfall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
+        ]
+    },
+    {
+        "id": "film_15729",
+        "question": "Which animal leaves Chance with quills in his muzzle in Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "A porcupine",
+            "A badger",
+            "A raccoon",
+            "A skunk"
+        ],
+        "correctAnswer": "A porcupine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
+        ]
+    },
+    {
+        "id": "film_15730",
+        "question": "Why does Shadow struggle to follow the others near the end of Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "He loses his collar in the river",
+            "He falls into a muddy pit",
+            "He gets lost in a snowstorm",
+            "He is trapped in the animal shelter"
+        ],
+        "correctAnswer": "He falls into a muddy pit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
+        ]
+    },
+    {
+        "id": "film_15731",
+        "question": "Who voices Shadow in Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "Don Ameche",
+            "Michael J. Fox",
+            "Ralph Waite",
+            "Robert Hays"
+        ],
+        "correctAnswer": "Don Ameche",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Voice cast",
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
+        ]
+    },
+    {
+        "id": "film_15732",
+        "question": "Who voices Sassy in Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "Sally Field",
+            "Carla Gugino",
+            "Kim Greist",
+            "Tress MacNeille"
+        ],
+        "correctAnswer": "Sally Field",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Voice cast",
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
+        ]
+    },
+    {
+        "id": "film_15733",
+        "question": "Who directed Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "David R. Ellis",
+            "Mark Dindal",
+            "Duwayne Dunham",
+            "Fletcher Markle"
+        ],
+        "correctAnswer": "Duwayne Dunham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Production",
+            "Source: https://d23.com/a-to-z/homeward-bound-the-incredible-journey-film/"
+        ]
+    },
+    {
+        "id": "film_15734",
+        "question": "Who composed the score for Homeward Bound: The Incredible Journey (1993)?",
+        "answers": [
+            "James Horner",
+            "Mark Mancina",
+            "Bruce Broughton",
+            "Alan Silvestri"
+        ],
+        "correctAnswer": "Bruce Broughton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound: The Incredible Journey",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound: The Incredible Journey",
+            "1993",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound:_The_Incredible_Journey"
+        ]
+    },
+    {
+        "id": "film_15735",
+        "question": "Where do the pets escape from their carriers early in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "A veterinary surgery",
+            "A ferry terminal",
+            "A railway station",
+            "An airport"
+        ],
+        "correctAnswer": "An airport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15736",
+        "question": "What is the name of the stray dog Chance falls for in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Sassy",
+            "Rita",
+            "Dixie",
+            "Delilah"
+        ],
+        "correctAnswer": "Delilah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15737",
+        "question": "Who leads the friendly pack of strays in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Ashcan",
+            "Pete",
+            "Riley",
+            "Bando"
+        ],
+        "correctAnswer": "Riley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15738",
+        "question": "What colour is the dogcatchers’ van in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Blue",
+            "Red",
+            "White",
+            "Black"
+        ],
+        "correctAnswer": "Red",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15739",
+        "question": "Who takes over as Shadow’s voice in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Ralph Waite",
+            "Sinbad",
+            "Don Ameche",
+            "Robert Hays"
+        ],
+        "correctAnswer": "Ralph Waite",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15740",
+        "question": "Who voices Delilah in Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Sally Field",
+            "Carla Gugino",
+            "Kim Greist",
+            "Tisha Campbell"
+        ],
+        "correctAnswer": "Carla Gugino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    },
+    {
+        "id": "film_15741",
+        "question": "Who directed Homeward Bound II: Lost in San Francisco?",
+        "answers": [
+            "Duwayne Dunham",
+            "David R. Ellis",
+            "Fletcher Markle",
+            "Kenny Ortega"
+        ],
+        "correctAnswer": "David R. Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Homeward Bound II: Lost in San Francisco",
+        "category": "Film",
+        "tags": [
+            "Homeward Bound / The Incredible Journey franchise",
+            "Film: Homeward Bound II: Lost in San Francisco",
+            "1996",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
+        ]
+    }
+];
