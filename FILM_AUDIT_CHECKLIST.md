@@ -375,6 +375,8 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 
 34 new questions, IDs `film_15318`–`film_15351`. Covers the six released features and the twelve stand-alone animated television specials from 1982 to 1991. The recurring television series and multi-property clip programmes remain separate.
 
+Expansion added 16 questions, IDs `film_15613`–`film_15628`, for 50 total. Expanded the theatrical features, home-video trilogy and stand-alone specials with secondary characters, rescues, musical credits and Emmy recognition. Outstanding research includes a full track-by-track comparison of the early television scores and production records for the home-video trilogy.
+
 ### Pack 935 — Get Shorty / Be Cool
 
 22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.

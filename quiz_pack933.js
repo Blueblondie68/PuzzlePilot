@@ -749,5 +749,357 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Garfield_Gets_a_Life"
         ]
+    },
+    {
+        "id": "film_15613",
+        "question": "What kind of transport is carrying Odie out of town when Garfield tracks him down in Garfield: The Movie (2004)?",
+        "answers": [
+            "An aeroplane",
+            "A train",
+            "A coach",
+            "A ship"
+        ],
+        "correctAnswer": "A train",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield: The Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield: The Movie",
+            "2004",
+            "Storyline",
+            "Source: https://www.americanhumane.org/production/garfield-the-movie/"
+        ]
+    },
+    {
+        "id": "film_15614",
+        "question": "Who plays Jon Arbuckle in Garfield: The Movie (2004)?",
+        "answers": [
+            "Nicholas Hoult",
+            "Alan Cumming",
+            "Stephen Tobolowsky",
+            "Breckin Meyer"
+        ],
+        "correctAnswer": "Breckin Meyer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield: The Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield: The Movie",
+            "2004",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
+        ]
+    },
+    {
+        "id": "film_15615",
+        "question": "Who voices the Dobermann Luca in Garfield: The Movie (2004)?",
+        "answers": [
+            "Nick Cannon",
+            "David Eigenberg",
+            "Brad Garrett",
+            "Alan Cumming"
+        ],
+        "correctAnswer": "Brad Garrett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield: The Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield: The Movie",
+            "2004",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Garfield:_The_Movie"
+        ]
+    },
+    {
+        "id": "film_15616",
+        "question": "Who voices Winston, the bulldog who serves Prince XII, in Garfield: A Tail of Two Kitties?",
+        "answers": [
+            "Bob Hoskins",
+            "Roger Rees",
+            "Tim Curry",
+            "Billy Connolly"
+        ],
+        "correctAnswer": "Bob Hoskins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield: A Tail of Two Kitties",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield: A Tail of Two Kitties",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
+        ]
+    },
+    {
+        "id": "film_15617",
+        "question": "Who directed Garfield: A Tail of Two Kitties?",
+        "answers": [
+            "Mark Dindal",
+            "Peter Hewitt",
+            "John Davis",
+            "Tim Hill"
+        ],
+        "correctAnswer": "Tim Hill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield: A Tail of Two Kitties",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield: A Tail of Two Kitties",
+            "2006",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Garfield:_A_Tail_of_Two_Kitties"
+        ]
+    },
+    {
+        "id": "film_15618",
+        "question": "Which other character follows Garfield out of the comic-strip world in Garfield Gets Real?",
+        "answers": [
+            "Odie",
+            "Nermal",
+            "Jon Arbuckle",
+            "Arlene"
+        ],
+        "correctAnswer": "Odie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield Gets Real",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield Gets Real",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Garfield_Gets_Real"
+        ]
+    },
+    {
+        "id": "film_15619",
+        "question": "What colour serum temporarily turns Garfield’s friends into superheroes in Garfield’s Pet Force?",
+        "answers": [
+            "Red",
+            "Blue",
+            "Green",
+            "Purple"
+        ],
+        "correctAnswer": "Green",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield’s Pet Force",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Pet Force",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Pet_Force"
+        ]
+    },
+    {
+        "id": "film_15620",
+        "question": "Who voices the bull Otto in The Garfield Movie (2024)?",
+        "answers": [
+            "Ving Rhames",
+            "Brett Goldstein",
+            "Samuel L. Jackson",
+            "Snoop Dogg"
+        ],
+        "correctAnswer": "Ving Rhames",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Garfield Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: The Garfield Movie",
+            "2024",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+        ]
+    },
+    {
+        "id": "film_15621",
+        "question": "Who voices Jon Arbuckle in The Garfield Movie (2024)?",
+        "answers": [
+            "Bowen Yang",
+            "Nicholas Hoult",
+            "Breckin Meyer",
+            "Chris Pratt"
+        ],
+        "correctAnswer": "Nicholas Hoult",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Garfield Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: The Garfield Movie",
+            "2024",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+        ]
+    },
+    {
+        "id": "film_15622",
+        "question": "Who directed The Garfield Movie (2024)?",
+        "answers": [
+            "Chris Renaud",
+            "Tim Hill",
+            "Mark Dindal",
+            "Peter Hewitt"
+        ],
+        "correctAnswer": "Mark Dindal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Garfield Movie",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: The Garfield Movie",
+            "2024",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Garfield_Movie"
+        ]
+    },
+    {
+        "id": "film_15623",
+        "question": "Who voices Garfield in the first solo television special Here Comes Garfield?",
+        "answers": [
+            "Frank Welker",
+            "Lorenzo Music",
+            "Chris Pratt",
+            "Bill Murray"
+        ],
+        "correctAnswer": "Lorenzo Music",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Here Comes Garfield",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Here Comes Garfield",
+            "1982",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Here_Comes_Garfield"
+        ]
+    },
+    {
+        "id": "film_15624",
+        "question": "What kind of vessel do Garfield and Odie use to cross the river in Garfield’s Halloween Adventure?",
+        "answers": [
+            "A tugboat",
+            "A rowing boat",
+            "A yacht",
+            "A ferry"
+        ],
+        "correctAnswer": "A rowing boat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield’s Halloween Adventure",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Halloween Adventure",
+            "1985",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Halloween_Adventure"
+        ]
+    },
+    {
+        "id": "film_15625",
+        "question": "Which musician voices the tribal chief in Garfield in Paradise?",
+        "answers": [
+            "Lou Rawls",
+            "B. B. King",
+            "Wolfman Jack",
+            "Ray Charles"
+        ],
+        "correctAnswer": "Wolfman Jack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield in Paradise",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield in Paradise",
+            "1986",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Garfield_in_Paradise"
+        ]
+    },
+    {
+        "id": "film_15626",
+        "question": "Who voices Jon’s grandmother in A Garfield Christmas?",
+        "answers": [
+            "Rosalyn Landor",
+            "Julie Payne",
+            "June Foray",
+            "Pat Carroll"
+        ],
+        "correctAnswer": "Pat Carroll",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "A Garfield Christmas",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: A Garfield Christmas",
+            "1987",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/A_Garfield_Christmas"
+        ]
+    },
+    {
+        "id": "film_15627",
+        "question": "Which Garfield detective special won an Emmy for animation?",
+        "answers": [
+            "Garfield’s Feline Fantasies",
+            "Garfield Goes Hollywood",
+            "Garfield’s Babes and Bullets",
+            "Garfield Gets a Life"
+        ],
+        "correctAnswer": "Garfield’s Babes and Bullets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield’s Babes and Bullets",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Babes and Bullets",
+            "1989",
+            "Awards",
+            "Source: https://images.amuniversal.com/ups/features/garfield/garfieldhistory.pdf#page=2"
+        ]
+    },
+    {
+        "id": "film_15628",
+        "question": "Whose help does Jon enlist after struggling to prepare dinner in Garfield’s Thanksgiving?",
+        "answers": [
+            "His brother’s",
+            "His grandmother’s",
+            "His father’s",
+            "His neighbour’s"
+        ],
+        "correctAnswer": "His grandmother’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Garfield’s Thanksgiving",
+        "category": "Film",
+        "tags": [
+            "Garfield franchise",
+            "Film: Garfield’s Thanksgiving",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving"
+        ]
     }
 ];
