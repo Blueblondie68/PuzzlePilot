@@ -322,3 +322,7 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 ### Pack 917 — The Exorcist
 
 34 new questions, IDs `film_14912`–`film_14945`. Six released features, including both distinct versions of Merrin’s prequel and the director’s cut of the third film. Documentary features about the original and the unrelated television continuity are outside this narrative film pack.
+
+### Pack 919 — Fantastic Four
+
+33 new questions, IDs `film_14946`–`film_14978`. Four released features plus contextual coverage of the completed, officially unreleased 1994 film and its making-of documentary. Ensemble-film cameos are left with their respective titles.
