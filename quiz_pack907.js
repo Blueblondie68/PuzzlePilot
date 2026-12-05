@@ -881,5 +881,357 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
         ]
+    },
+    {
+        "id": "film_14812",
+        "question": "Which footman notices the royal seal on the letter delivered to Downton at the start of Downton Abbey (2019)?",
+        "answers": [
+            "William",
+            "Thomas",
+            "Andy",
+            "Alfred"
+        ],
+        "correctAnswer": "Andy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Storyline",
+            "Source: https://www.cinemart.cz/wp-content/uploads/2019/08/DOWNTON-ABBEY-Press-Notes-UPI.pdf"
+        ]
+    },
+    {
+        "id": "film_14813",
+        "question": "What does Violet tell Mary in private at the ball in Downton Abbey (2019)?",
+        "answers": [
+            "She plans to move to London",
+            "She intends to sell the estate",
+            "She is gravely ill",
+            "She is buying a villa in France"
+        ],
+        "correctAnswer": "She is gravely ill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
+        ]
+    },
+    {
+        "id": "film_14814",
+        "question": "Who plays Queen Mary in Downton Abbey (2019)?",
+        "answers": [
+            "Geraldine James",
+            "Imelda Staunton",
+            "Susan Lynch",
+            "Penelope Wilton"
+        ],
+        "correctAnswer": "Geraldine James",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
+        ]
+    },
+    {
+        "id": "film_14815",
+        "question": "Who plays Lucy Smith, Lady Bagshaw’s maid, in Downton Abbey (2019)?",
+        "answers": [
+            "Tuppence Middleton",
+            "Sophie McShera",
+            "Laura Haddock",
+            "Joanne Froggatt"
+        ],
+        "correctAnswer": "Tuppence Middleton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
+        ]
+    },
+    {
+        "id": "film_14816",
+        "question": "Who plays the royal valet Richard Ellis in Downton Abbey (2019)?",
+        "answers": [
+            "Matthew Goode",
+            "Max Brown",
+            "Harry Hadden-Paton",
+            "Stephen Campbell Moore"
+        ],
+        "correctAnswer": "Max Brown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey_(film)"
+        ]
+    },
+    {
+        "id": "film_14817",
+        "question": "In which category did Anna Mary Scott Robbins earn a Critics Choice nomination for Downton Abbey (2019)?",
+        "answers": [
+            "Production Design",
+            "Costume Design",
+            "Cinematography",
+            "Hair and Make-up"
+        ],
+        "correctAnswer": "Costume Design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey (2019 film)",
+            "2019",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt6398184/awards/"
+        ]
+    },
+    {
+        "id": "film_14818",
+        "question": "What does Robert fear the late Marquis de Montmirail might have been to him in Downton Abbey: A New Era?",
+        "answers": [
+            "His half-brother",
+            "His biological father",
+            "His mother’s legal guardian",
+            "His godfather"
+        ],
+        "correctAnswer": "His biological father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: A New Era",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
+        ]
+    },
+    {
+        "id": "film_14819",
+        "question": "In which country is the late marquis’s villa in Downton Abbey: A New Era?",
+        "answers": [
+            "France",
+            "Italy",
+            "Spain",
+            "Switzerland"
+        ],
+        "correctAnswer": "France",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: A New Era",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_A_New_Era"
+        ]
+    },
+    {
+        "id": "film_14820",
+        "question": "Who plays film star Guy Dexter in Downton Abbey: A New Era?",
+        "answers": [
+            "Matthew Goode",
+            "Max Brown",
+            "Dominic West",
+            "Hugh Dancy"
+        ],
+        "correctAnswer": "Dominic West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: A New Era",
+            "2022",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14821",
+        "question": "Who plays the widowed Madame de Montmirail in Downton Abbey: A New Era?",
+        "answers": [
+            "Laura Haddock",
+            "Imelda Staunton",
+            "Michelle Dockery",
+            "Nathalie Baye"
+        ],
+        "correctAnswer": "Nathalie Baye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: A New Era",
+            "2022",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/downton_abbey_a_new_era/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14822",
+        "question": "What is the name of the real French Riviera villa used in Downton Abbey: A New Era?",
+        "answers": [
+            "Villa Noailles",
+            "Villa Kérylos",
+            "Villa Rocabella",
+            "Villa Ephrussi de Rothschild"
+        ],
+        "correctAnswer": "Villa Rocabella",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: A New Era",
+            "2022",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt11703710/locations/"
+        ]
+    },
+    {
+        "id": "film_14823",
+        "question": "Which performer appears on stage with Guy Dexter in the London theatre scene that opens Downton Abbey: The Grand Finale?",
+        "answers": [
+            "Jack Barber",
+            "Ivor Novello",
+            "Noël Coward",
+            "Myrna Dalgleish"
+        ],
+        "correctAnswer": "Noël Coward",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: The Grand Finale",
+            "2025",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
+        ]
+    },
+    {
+        "id": "film_14824",
+        "question": "Who returns as Cora’s brother Harold Levinson in Downton Abbey: The Grand Finale?",
+        "answers": [
+            "Arty Froushan",
+            "Alessandro Nivola",
+            "Dominic West",
+            "Paul Giamatti"
+        ],
+        "correctAnswer": "Paul Giamatti",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: The Grand Finale",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Downton_Abbey:_The_Grand_Finale"
+        ]
+    },
+    {
+        "id": "film_14825",
+        "question": "Who plays Lady Petersfield in Downton Abbey: The Grand Finale?",
+        "answers": [
+            "Elizabeth McGovern",
+            "Joely Richardson",
+            "Penelope Wilton",
+            "Phyllis Logan"
+        ],
+        "correctAnswer": "Joely Richardson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: The Grand Finale",
+            "2025",
+            "Cast",
+            "Source: https://www.focusfeatures.com/downton-abbey-the-grand-finale"
+        ]
+    },
+    {
+        "id": "film_14826",
+        "question": "Which North Yorkshire racecourse stood in for Royal Ascot in Downton Abbey: The Grand Finale?",
+        "answers": [
+            "Thirsk Racecourse",
+            "York Racecourse",
+            "Catterick Racecourse",
+            "Ripon Racecourse"
+        ],
+        "correctAnswer": "Ripon Racecourse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: The Grand Finale",
+            "2025",
+            "Filming locations",
+            "Source: https://www.radiotimes.com/movies/downton-abbey-clip-royal-ascot-exclusive-newsupdate/"
+        ]
+    },
+    {
+        "id": "film_14827",
+        "question": "Who composed the original music for Downton Abbey: The Grand Finale?",
+        "answers": [
+            "Alexandre Desplat",
+            "John Lunn",
+            "Debbie Wiseman",
+            "Rachel Portman"
+        ],
+        "correctAnswer": "John Lunn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Downton Abbey",
+        "category": "Film",
+        "tags": [
+            "Downton Abbey franchise",
+            "Film: Downton Abbey: The Grand Finale",
+            "2025",
+            "Music",
+            "Source: https://filmmusicreporter.com/2025/08/04/downton-abbey-the-grand-finale-soundtrack-album-details/"
+        ]
     }
 ];

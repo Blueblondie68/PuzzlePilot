@@ -299,6 +299,8 @@ Deeper expansion added 12 questions, IDs `film_14800`–`film_14811`, for 37 tot
 
 Downton Abbey (2019 film) (2019), Downton Abbey: A New Era (2022), Downton Abbey: The Grand Finale (2025). 40 questions, IDs `film_14260`–`film_14299`. Covers all three theatrical films, with the royal visit, staff takeover, Barrow and Ellis, the villa and sound-film subplots, Violet’s death, Mary’s divorce, the Levinson losses and the transfer of the estate. The existing television-related performer question tests a separate fact, and television episodes and specials remain outside film scope.
 
+Deeper expansion added 16 questions, IDs `film_14812`–`film_14827`, for 56 total. Expanded the three theatrical films with royal household roles, Violet’s private conversation, the Montmirail family connection, the finale’s theatre and supporting cast, the French villa and Ripon locations, costume recognition and the finale’s score. The scope remains films only.
+
 ### Pack 909 — Dumb and Dumber
 
 Dumb and Dumber (1994), Dumb and Dumberer: When Harry Met Lloyd (2003), Dumb and Dumber To (2014). 37 questions, IDs `film_14300`–`film_14336`. Covers the original road trip and kidnapping, the high-school prequel and its grant scam, and the sequel’s adoption, convention and kidney storylines. Includes supporting cast, production, songs, scores and the original film’s MTV recognition. The animated television series remains separate. No same-fact candidates surfaced in the franchise search.
