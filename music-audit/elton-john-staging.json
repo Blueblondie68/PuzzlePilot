@@ -126,7 +126,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp"
+        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
       ],
       "dailyEligible": true
     },
@@ -149,7 +150,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Production",
-        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week"
+        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
       ],
       "dailyEligible": true
     },
@@ -172,7 +174,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week"
+        "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
       ],
       "dailyEligible": true
     },
@@ -226,7 +229,7 @@
       "id": "music_21600",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which keyboard instrument does Elton John play on the original Empty Sky recording of Skyline Pigeon?",
+      "question": "Which plucked-string keyboard instrument does Elton John play on the original Empty Sky recording of Skyline Pigeon?",
       "answers": [
         "Harpsichord",
         "Mellotron",
@@ -241,7 +244,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Instruments",
-        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp"
+        "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp",
+        "Source: https://www.eltonjohn.com/stories/empty-sky-50"
       ],
       "dailyEligible": true
     },
@@ -333,7 +337,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Production",
-        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words"
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words",
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
       ],
       "dailyEligible": true
     },
@@ -356,7 +361,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Production",
-        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
+        "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain",
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
       ],
       "dailyEligible": true
     },
@@ -379,7 +385,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "B-sides",
-        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words"
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words",
+        "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
       ],
       "dailyEligible": true
     },
@@ -494,7 +501,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Songwriting",
-        "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
+        "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3",
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
       ],
       "dailyEligible": true
     },
@@ -571,7 +579,7 @@
       "id": "music_21615",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which Elton John song was named after the daughter of his early manager Ray Williams?",
+      "question": "Which song shares its name with Elton John's goddaughter, whose father was his early manager Ray Williams?",
       "answers": [
         "Skyline Pigeon",
         "Tiny Dancer",
@@ -726,7 +734,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
       ],
       "dailyEligible": true
     },
@@ -749,7 +758,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
       ],
       "dailyEligible": true
     },
@@ -772,7 +782,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
       ],
       "dailyEligible": true
     },
@@ -795,7 +806,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/discography/17-11-70-2"
+        "Source: https://www.eltonjohn.com/discography/17-11-70-2",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
       ],
       "dailyEligible": true
     },
@@ -864,7 +876,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Rarities",
-        "Source: https://www.eltonjohn.com/stories/elton-celebrates-10th-record-store-day-with-17-11-70"
+        "Source: https://www.eltonjohn.com/stories/elton-celebrates-10th-record-store-day-with-17-11-70",
+        "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
       ],
       "dailyEligible": true
     },
@@ -895,7 +908,7 @@
       "id": "music_21629",
       "category": "Music",
       "topic": "Elton John",
-      "question": "On which song did Davey Johnstone make his first recording session for an Elton John album?",
+      "question": "For which song did Gus Dudgeon recruit Davey Johnstone to record its distinctive acoustic guitar introduction?",
       "answers": [
         "Rocket Man",
         "Madman Across the Water",
@@ -15826,6 +15839,80 @@
         }
       ],
       "notes": "Basque confirmed as winner, not merely nominee. Clarified original UK single, first chart run, and overdub studio. Official anniversary article has inconsistent Your Song information; use Official Charts for chart peak and original pressing evidence for B-side. All answers and IDs retained; revised wording must be rechecked across bank."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "First 44 staging questions: direct source re-review of 40 supported items; remaining four require separate evidence",
+      "reviewedQuestionIds": [
+        "music_21592",
+        "music_21593",
+        "music_21601",
+        "music_21602",
+        "music_21595",
+        "music_21596",
+        "music_21597",
+        "music_21598",
+        "music_21599",
+        "music_21600",
+        "music_21604",
+        "music_21605",
+        "music_21606",
+        "music_21607",
+        "music_21608",
+        "music_21609",
+        "music_21610",
+        "music_21611",
+        "music_21612",
+        "music_21613",
+        "music_21614",
+        "music_21615",
+        "music_21616",
+        "music_21617",
+        "music_21618",
+        "music_21620",
+        "music_21621",
+        "music_21622",
+        "music_21623",
+        "music_21624",
+        "music_21625",
+        "music_21626",
+        "music_21627",
+        "music_21628",
+        "music_21635",
+        "music_21629",
+        "music_21630",
+        "music_21631",
+        "music_21633",
+        "music_21634"
+      ],
+      "sourceTagsAdded": 13,
+      "changes": [
+        {
+          "id": "music_21600",
+          "before": "Which keyboard instrument does Elton John play on the original Empty Sky recording of Skyline Pigeon?",
+          "after": "Which plucked-string keyboard instrument does Elton John play on the original Empty Sky recording of Skyline Pigeon?",
+          "answer": "Harpsichord"
+        },
+        {
+          "id": "music_21615",
+          "before": "Which Elton John song was named after the daughter of his early manager Ray Williams?",
+          "after": "Which song shares its name with Elton John's goddaughter, whose father was his early manager Ray Williams?",
+          "answer": "Amoreena"
+        },
+        {
+          "id": "music_21629",
+          "before": "On which song did Davey Johnstone make his first recording session for an Elton John album?",
+          "after": "For which song did Gus Dudgeon recruit Davey Johnstone to record its distinctive acoustic guitar introduction?",
+          "answer": "Madman Across the Water"
+        }
+      ],
+      "notReviewedThisPass": [
+        "music_21594",
+        "music_21603",
+        "music_21619",
+        "music_21632"
+      ],
+      "notes": "Empty Sky anniversary confirms harpsichord plus overdubbed organ on Skyline Pigeon; question now specifies plucked strings. Tumbleweed anniversary explains Amoreena naming arrangement and goddaughter connection. Madman anniversary dates the title track Aug 14, 1971 but lists other Johnstone tracks Aug 9; revised wording relies on the documented guitar introduction rather than the inconsistent first-session chronology. Three revised prompts need cross-bank recheck."
     }
   ]
 }
