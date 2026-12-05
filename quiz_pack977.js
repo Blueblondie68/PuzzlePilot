@@ -485,5 +485,247 @@ module.exports = [
             "Production",
             "Source: https://insidious.movie/synopsis/"
         ]
+    },
+    {
+        "id": "film_16278",
+        "question": "Who plays Josh’s mother Lorraine in Insidious?",
+        "answers": [
+            "Barbara Hershey",
+            "Stefanie Scott",
+            "Lin Shaye",
+            "Rose Byrne"
+        ],
+        "correctAnswer": "Barbara Hershey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16279",
+        "question": "Who plays Elise’s assistant Specs in Insidious?",
+        "answers": [
+            "Patrick Wilson",
+            "Steve Coulter",
+            "Angus Sampson",
+            "Leigh Whannell"
+        ],
+        "correctAnswer": "Leigh Whannell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16280",
+        "question": "Who plays Elise’s assistant Tucker in Insidious?",
+        "answers": [
+            "Andrew Astor",
+            "Leigh Whannell",
+            "Angus Sampson",
+            "Ty Simpkins"
+        ],
+        "correctAnswer": "Angus Sampson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16281",
+        "question": "Whose recording of ‘Tiptoe Through the Tulips’ is associated with the demon in Insidious?",
+        "answers": [
+            "Tiny Tim’s",
+            "Bing Crosby’s",
+            "Al Jolson’s",
+            "Rudy Vallée’s"
+        ],
+        "correctAnswer": "Tiny Tim’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16282",
+        "question": "Who plays Elise Rainier as a young woman in Insidious: Chapter 2?",
+        "answers": [
+            "Danielle Bisutti",
+            "Jocelin Donahue",
+            "Lindsay Seim",
+            "Lin Shaye"
+        ],
+        "correctAnswer": "Lindsay Seim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 2",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 2",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+        ]
+    },
+    {
+        "id": "film_16283",
+        "question": "Who plays Quinn’s father Sean in Insidious: Chapter 3?",
+        "answers": [
+            "Patrick Wilson",
+            "Josh Stewart",
+            "Tate Donovan",
+            "Dermot Mulroney"
+        ],
+        "correctAnswer": "Dermot Mulroney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16284",
+        "question": "What is Quinn’s tormentor called in Insidious: Chapter 3?",
+        "answers": [
+            "The Lipstick-Face Demon",
+            "The Bride in Black",
+            "The Man Who Can’t Breathe",
+            "KeyFace"
+        ],
+        "correctAnswer": "The Man Who Can’t Breathe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16285",
+        "question": "Which two young women does Elise discover are her nieces in Insidious: The Last Key?",
+        "answers": [
+            "Renai and Lorraine",
+            "Allison and Audrey",
+            "Quinn and Chris",
+            "Imogen and Melissa"
+        ],
+        "correctAnswer": "Imogen and Melissa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16286",
+        "question": "Who plays Elise’s abusive father Gerald in Insidious: The Last Key?",
+        "answers": [
+            "Leigh Whannell",
+            "Kirk Acevedo",
+            "Josh Stewart",
+            "Bruce Davison"
+        ],
+        "correctAnswer": "Josh Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16287",
+        "question": "Which Swedish rock band and Patrick Wilson record a version of ‘Stay’ for Insidious: The Red Door?",
+        "answers": [
+            "Opeth",
+            "Ghost",
+            "The Hives",
+            "Europe"
+        ],
+        "correctAnswer": "Ghost",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Red Door",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Red Door",
+            "2023",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
+        ]
+    },
+    {
+        "id": "film_16288",
+        "question": "What can Gemma do with what she encounters in the Further in Insidious: Out of the Further?",
+        "answers": [
+            "Erase it from her memory",
+            "Send it into a painting",
+            "Bring it into the real world",
+            "Return it to the moment it died"
+        ],
+        "correctAnswer": "Bring it into the real world",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Storyline",
+            "Source: https://insidious.movie/synopsis/"
+        ]
     }
 ];

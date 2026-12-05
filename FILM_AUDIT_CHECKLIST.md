@@ -503,6 +503,8 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 
 22 new questions, IDs `film_16084`–`film_16105`. All six released features through Out of the Further, including the chronological prequels. The announced crossover remains outside the released film scope.
 
+Expansion added 11 questions, IDs `film_16278`–`film_16288`, for 33 total. Added supporting cast, Chapter 3 and Last Key character connections, and song and score credits. Out of the Further is released. Later spin-offs remain outside this release-based pass. The most recent film’s complete secondary plot and full awards coverage remain open.
+
 ### Pack 979 — Ip Man
 
 26 new questions, IDs `film_16106`–`film_16131`. Covers the four Donnie Yen films and Master Z, plus the independently produced Legend Is Born, Final Fight, The Grandmaster and Kung Fu Master. Later independent streaming adaptations such as Awakening, Four Kings and Crisis Time need their own documentation pass.
