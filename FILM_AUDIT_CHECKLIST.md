@@ -490,3 +490,7 @@ Expansion added 14 questions, IDs `film_15987`–`film_16000`, for 41 total. Add
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.
 
 Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Added all six Scrat Tales shorts and The End, plus feature, special and short-film Oscar coverage. Boiling Point remains unreleased with Disney listing February 2027. Remaining research includes specialist craft awards and music cues across the television specials.
+
+### Pack 973 — I Know What You Did Last Summer
+
+19 new questions, IDs `film_16043`–`film_16061`. Covers the four released features, with the streaming series separate. Packs 973–991 (odd) and IDs from film_16043 were checked across all seven branch heads before drafting, including both soap audit branches. Selected sequence after this pack: The Incredibles, Insidious, Ip Man, Jackass, Jack Reacher, Jack Ryan, Jaws, Johnny English and Jumanji.
