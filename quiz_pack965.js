@@ -485,5 +485,313 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Monster_Pets"
         ]
+    },
+    {
+        "id": "film_15973",
+        "question": "What job does Quasimodo have at Dracula’s hotel in Hotel Transylvania (2012)?",
+        "answers": [
+            "Porter",
+            "Chef",
+            "Gardener",
+            "Concierge"
+        ],
+        "correctAnswer": "Chef",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15974",
+        "question": "Who voices Mavis in Hotel Transylvania (2012)?",
+        "answers": [
+            "Fran Drescher",
+            "Kathryn Hahn",
+            "Molly Shannon",
+            "Selena Gomez"
+        ],
+        "correctAnswer": "Selena Gomez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15975",
+        "question": "Who voices Quasimodo in Hotel Transylvania (2012)?",
+        "answers": [
+            "Steve Buscemi",
+            "Jon Lovitz",
+            "David Spade",
+            "Kevin James"
+        ],
+        "correctAnswer": "Jon Lovitz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15976",
+        "question": "Who voices the Invisible Man, Griffin, in Hotel Transylvania (2012)?",
+        "answers": [
+            "David Spade",
+            "CeeLo Green",
+            "Jon Lovitz",
+            "Andy Samberg"
+        ],
+        "correctAnswer": "David Spade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_(film)"
+        ]
+    },
+    {
+        "id": "film_15977",
+        "question": "Which Golden Globe category nominated the original Hotel Transylvania?",
+        "answers": [
+            "Best Original Song",
+            "Best Musical or Comedy Film",
+            "Best Original Score",
+            "Best Animated Feature Film"
+        ],
+        "correctAnswer": "Best Animated Feature Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania",
+            "2012",
+            "Awards",
+            "Source: https://goldenglobes.com/film/hotel-transylvania/"
+        ]
+    },
+    {
+        "id": "film_15978",
+        "question": "What relative of Wayne the werewolf befriends Dennis in Hotel Transylvania 2?",
+        "answers": [
+            "His granddaughter Mavis",
+            "His wife Wanda",
+            "His daughter Winnie",
+            "His aunt Eunice"
+        ],
+        "correctAnswer": "His daughter Winnie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15979",
+        "question": "Who voices Vlad’s bat-like servant Bela in Hotel Transylvania 2?",
+        "answers": [
+            "Rob Riggle",
+            "Dana Carvey",
+            "Steve Buscemi",
+            "Mel Brooks"
+        ],
+        "correctAnswer": "Rob Riggle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 2",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 2",
+            "2015",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_2"
+        ]
+    },
+    {
+        "id": "film_15980",
+        "question": "How is cruise captain Ericka related to Van Helsing in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "She is his daughter",
+            "She is his great-granddaughter",
+            "She is his sister",
+            "She is his niece"
+        ],
+        "correctAnswer": "She is his great-granddaughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15981",
+        "question": "Who voices the singing Kraken in Hotel Transylvania 3: Summer Vacation?",
+        "answers": [
+            "Joe Jonas",
+            "Joe Keery",
+            "Andy Samberg",
+            "Kevin James"
+        ],
+        "correctAnswer": "Joe Jonas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania 3: Summer Vacation",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania 3: Summer Vacation",
+            "2018",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania_3:_Summer_Vacation"
+        ]
+    },
+    {
+        "id": "film_15982",
+        "question": "What kind of animal is Van Helsing’s pet Gigi before its transformation in Hotel Transylvania: Transformania?",
+        "answers": [
+            "A rabbit",
+            "A hamster",
+            "A ferret",
+            "A guinea pig"
+        ],
+        "correctAnswer": "A guinea pig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15983",
+        "question": "Who replaces Kevin James as the voice of Frankenstein in Hotel Transylvania: Transformania?",
+        "answers": [
+            "David Spade",
+            "Brian Hull",
+            "Brad Abrell",
+            "Steve Buscemi"
+        ],
+        "correctAnswer": "Brad Abrell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hotel Transylvania: Transformania",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Hotel Transylvania: Transformania",
+            "2022",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Hotel_Transylvania:_Transformania"
+        ]
+    },
+    {
+        "id": "film_15984",
+        "question": "Who directed the theatrical short Goodnight, Mr. Foot?",
+        "answers": [
+            "Jennifer Kluska",
+            "Chris Miller",
+            "Genndy Tartakovsky",
+            "Derek Drymon"
+        ],
+        "correctAnswer": "Genndy Tartakovsky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Goodnight, Mr. Foot",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Goodnight, Mr. Foot",
+            "2012",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Goodnight_Mr._Foot"
+        ]
+    },
+    {
+        "id": "film_15985",
+        "question": "Which Sony animated feature originally screened with Puppy!?",
+        "answers": [
+            "Hotel Transylvania 2",
+            "Smallfoot",
+            "The Angry Birds Movie",
+            "The Emoji Movie"
+        ],
+        "correctAnswer": "The Emoji Movie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Puppy!",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Puppy!",
+            "2017",
+            "Release",
+            "Source: https://en.wikipedia.org/wiki/Puppy!"
+        ]
+    },
+    {
+        "id": "film_15986",
+        "question": "Who directed Monster Pets with Jennifer Kluska?",
+        "answers": [
+            "Kelly Asbury",
+            "Derek Drymon",
+            "Chris Renaud",
+            "Genndy Tartakovsky"
+        ],
+        "correctAnswer": "Derek Drymon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Monster Pets",
+        "category": "Film",
+        "tags": [
+            "Hotel Transylvania franchise",
+            "Film: Monster Pets",
+            "2021",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Monster_Pets"
+        ]
     }
 ];
