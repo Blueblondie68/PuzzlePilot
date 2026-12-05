@@ -485,5 +485,225 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Auntie_Edna"
         ]
+    },
+    {
+        "id": "film_16301",
+        "question": "Which former superhero does Bob meet for covert outings while they pretend to be bowling in The Incredibles?",
+        "answers": [
+            "Frozone",
+            "Dynaguy",
+            "Gazerbeam",
+            "Thunderhead"
+        ],
+        "correctAnswer": "Frozone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredibles",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: The Incredibles",
+            "2004",
+            "Storyline",
+            "Source: https://www.pixar.com/the-incredibles"
+        ]
+    },
+    {
+        "id": "film_16302",
+        "question": "Whose remains does Bob discover in a cave on Syndrome’s island in The Incredibles?",
+        "answers": [
+            "Frozone’s",
+            "Gazerbeam’s",
+            "Dynaguy’s",
+            "Stratogale’s"
+        ],
+        "correctAnswer": "Gazerbeam’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredibles",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: The Incredibles",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+        ]
+    },
+    {
+        "id": "film_16303",
+        "question": "Who initially contacts Bob with secret work testing a prototype robot in The Incredibles?",
+        "answers": [
+            "Edna Mode",
+            "Honey Best",
+            "Evelyn Deavor",
+            "Mirage"
+        ],
+        "correctAnswer": "Mirage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredibles",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: The Incredibles",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+        ]
+    },
+    {
+        "id": "film_16304",
+        "question": "Who voices Mirage in The Incredibles?",
+        "answers": [
+            "Holly Hunter",
+            "Sarah Vowell",
+            "Elizabeth Peña",
+            "Kimberly Adair Clark"
+        ],
+        "correctAnswer": "Elizabeth Peña",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Incredibles",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: The Incredibles",
+            "2004",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/The_Incredibles"
+        ]
+    },
+    {
+        "id": "film_16305",
+        "question": "What does Rick Dicker erase after Violet’s classmate Tony sees her unmasked in Incredibles 2?",
+        "answers": [
+            "Violet’s school records",
+            "The newspaper’s photograph",
+            "Rick’s own memory",
+            "Tony’s memory of Violet"
+        ],
+        "correctAnswer": "Tony’s memory of Violet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Incredibles 2",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Incredibles 2",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+        ]
+    },
+    {
+        "id": "film_16306",
+        "question": "What vehicle is the venue for the signing ceremony near the end of Incredibles 2?",
+        "answers": [
+            "A yacht",
+            "An airship",
+            "A train",
+            "A helicopter"
+        ],
+        "correctAnswer": "A yacht",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Incredibles 2",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Incredibles 2",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+        ]
+    },
+    {
+        "id": "film_16307",
+        "question": "Who takes over as government agent Rick Dicker in Incredibles 2?",
+        "answers": [
+            "Bob Odenkirk",
+            "Bud Luckey",
+            "Brad Bird",
+            "Jonathan Banks"
+        ],
+        "correctAnswer": "Jonathan Banks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Incredibles 2",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Incredibles 2",
+            "2018",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Incredibles_2"
+        ]
+    },
+    {
+        "id": "film_16308",
+        "question": "Which film won the Animated Feature Oscar in the year Incredibles 2 was nominated?",
+        "answers": [
+            "Ralph Breaks the Internet",
+            "Isle of Dogs",
+            "Spider-Man: Into the Spider-Verse",
+            "Mirai"
+        ],
+        "correctAnswer": "Spider-Man: Into the Spider-Verse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Incredibles 2",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Incredibles 2",
+            "2018",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2019"
+        ]
+    },
+    {
+        "id": "film_16309",
+        "question": "Which visitor does Kari hand Jack-Jack over to in Jack-Jack Attack?",
+        "answers": [
+            "The Underminer",
+            "Mr Incredible",
+            "Frozone",
+            "Syndrome"
+        ],
+        "correctAnswer": "Syndrome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack-Jack Attack",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Jack-Jack Attack",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jack-Jack_Attack"
+        ]
+    },
+    {
+        "id": "film_16310",
+        "question": "What kind of animal is the sidekick Mr Skipperdoo in Mr. Incredible and Pals?",
+        "answers": [
+            "A rabbit",
+            "A cat",
+            "A squirrel",
+            "A dog"
+        ],
+        "correctAnswer": "A rabbit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Mr. Incredible and Pals",
+        "category": "Film",
+        "tags": [
+            "The Incredibles franchise",
+            "Film: Mr. Incredible and Pals",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals"
+        ]
     }
 ];
