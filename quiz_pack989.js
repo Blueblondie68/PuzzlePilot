@@ -375,5 +375,181 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
         ]
+    },
+    {
+        "id": "film_16337",
+        "question": "Who performs ‘A Man for All Seasons’, the theme song from Johnny English (2003)?",
+        "answers": [
+            "Ronan Keating",
+            "Robbie Williams",
+            "George Michael",
+            "Tom Jones"
+        ],
+        "correctAnswer": "Robbie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English",
+            "2003",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English"
+        ]
+    },
+    {
+        "id": "film_16338",
+        "question": "Who is accidentally crowned instead of Sauvage in Johnny English (2003)?",
+        "answers": [
+            "Johnny English",
+            "Pegasus",
+            "Bough",
+            "Lorna Campbell"
+        ],
+        "correctAnswer": "Johnny English",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English"
+        ]
+    },
+    {
+        "id": "film_16339",
+        "question": "Who plays MI7 behavioural psychologist Kate Sumner in Johnny English Reborn?",
+        "answers": [
+            "Olga Kurylenko",
+            "Natalie Imbruglia",
+            "Gillian Anderson",
+            "Rosamund Pike"
+        ],
+        "correctAnswer": "Rosamund Pike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+        ]
+    },
+    {
+        "id": "film_16340",
+        "question": "Who plays fellow MI7 agent Simon Ambrose in Johnny English Reborn?",
+        "answers": [
+            "Daniel Kaluuya",
+            "Dominic West",
+            "Tim McInnerny",
+            "Ben Miller"
+        ],
+        "correctAnswer": "Dominic West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+        ]
+    },
+    {
+        "id": "film_16341",
+        "question": "Who composed the original score for Johnny English Reborn?",
+        "answers": [
+            "Edward Shearmur",
+            "Ilan Eshkeri",
+            "David Arnold",
+            "Howard Goodall"
+        ],
+        "correctAnswer": "Ilan Eshkeri",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Reborn",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Reborn",
+            "2011",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+        ]
+    },
+    {
+        "id": "film_16342",
+        "question": "What training equipment does English accidentally wear into the streets of London in Johnny English Strikes Again?",
+        "answers": [
+            "A pilot’s helmet",
+            "A virtual-reality headset",
+            "A robotic exoskeleton",
+            "A scuba mask"
+        ],
+        "correctAnswer": "A virtual-reality headset",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+        ]
+    },
+    {
+        "id": "film_16343",
+        "question": "Who plays technology billionaire Jason Volta in Johnny English Strikes Again?",
+        "answers": [
+            "Dominic West",
+            "John Malkovich",
+            "Ben Miller",
+            "Jake Lacy"
+        ],
+        "correctAnswer": "Jake Lacy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+        ]
+    },
+    {
+        "id": "film_16344",
+        "question": "Who composed the original score for Johnny English Strikes Again?",
+        "answers": [
+            "Ilan Eshkeri",
+            "David Arnold",
+            "Edward Shearmur",
+            "Howard Goodall"
+        ],
+        "correctAnswer": "Howard Goodall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Johnny English Strikes Again",
+        "category": "Film",
+        "tags": [
+            "Johnny English franchise",
+            "Film: Johnny English Strikes Again",
+            "2018",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+        ]
     }
 ];

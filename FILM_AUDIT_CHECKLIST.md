@@ -543,6 +543,8 @@ Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Add
 
 17 new questions, IDs `film_16207`–`film_16223`. All three theatrical films. Includes the stolen Crown Jewels, Vortex, the cyberattack sequel, the returning cast and the principal directors and scores.
 
+Expansion added 8 questions, IDs `film_16337`–`film_16344`, for 25 total. Added supporting agents, the coronation and virtual-reality plots, and music across all three films. Some location and award research remains open. This is the final franchise in this expansion pass, after all five prioritised packs and the other titles.
+
 ### Pack 991 — Jumanji
 
 24 new questions, IDs `film_16224`–`film_16247`. Covers the three released Jumanji features and the related Zathura adaptation. Open World was still awaiting its announced December 2026 release at verification. The episodic animated series remains outside the film pack.
