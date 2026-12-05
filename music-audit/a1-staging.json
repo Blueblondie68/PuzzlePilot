@@ -1,7 +1,7 @@
 {
   "artist": "A1",
   "proposedPack": 838,
-  "status": "Initial research draft only; not approved or connected. Further factual, semantic and ID checks required.",
+  "status": "Expanded research draft. Not approved or connected; cross-bank semantic and staging ID validation pending.",
   "originalPacks": [
     749,
     819,
@@ -11,7 +11,7 @@
   "originalSearchNote": "Related facts: Celebrity Juice guest Ben Adams; Red Alert second-series launch; The Boys Are Back tour. No dedicated A1 question found by literal member/group search.",
   "proposedIds": {
     "first": "music_21456",
-    "last": "music_21509",
+    "last": "music_21551",
     "status": "Provisional; current live ZIP maximum music_21455. Other staging and branch IDs still to check."
   },
   "questions": [
@@ -1256,6 +1256,972 @@
         "Source: https://www.thenationalnews.com/arts-culture/music-stage/2023/09/21/a1-dubai-boy-band/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21510",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who co-wrote A1's Like a Rose with Ben Adams and Steve Mac?",
+      "answers": [
+        "Gary Barlow",
+        "Wayne Hector",
+        "Peter Cunnah",
+        "Tom Nichols"
+      ],
+      "correctAnswer": "Wayne Hector",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21511",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song closes the original 12-track edition of A1's Here We Come?",
+      "answers": [
+        "Everytime",
+        "Still Around",
+        "Heaven by Your Side",
+        "If Only"
+      ],
+      "correctAnswer": "Heaven by Your Side",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21512",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which two A1 members wrote Walking in the Rain?",
+      "answers": [
+        "Mark Read and Paul Marazzi",
+        "Christian Ingebrigtsen and Paul Marazzi",
+        "Ben Adams and Mark Read",
+        "Ben Adams and Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Ben Adams and Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21513",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which producer worked on A1's Everytime and I Still Believe?",
+      "answers": [
+        "Metro",
+        "Mike Hedges",
+        "Graham Stack",
+        "Mark Taylor"
+      ],
+      "correctAnswer": "Metro",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21514",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Irving Berlin Christmas song did A1 record a cappella during the Here We Come era?",
+      "answers": [
+        "Happy Holiday",
+        "White Christmas",
+        "Count Your Blessings",
+        "I've Got My Love to Keep Me Warm"
+      ],
+      "correctAnswer": "White Christmas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21515",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member wrote the non-album song If You Were My Girl?",
+      "answers": [
+        "Paul Marazzi",
+        "Mark Read",
+        "Christian Ingebrigtsen",
+        "Ben Adams"
+      ],
+      "correctAnswer": "Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21516",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who produced A1's non-album track Miracle?",
+      "answers": [
+        "Chris Porter",
+        "Mike Hedges",
+        "Peter Cunnah",
+        "Terry Adams"
+      ],
+      "correctAnswer": "Terry Adams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Here_We_Come_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21517",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 song on The A List was written by Mark Read and Gary Read?",
+      "answers": [
+        "Scared",
+        "Tomorrow",
+        "I Wonder Why",
+        "One More Try"
+      ],
+      "correctAnswer": "Scared",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21518",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 album track was co-written by Peter Cunnah and Tom Nichols?",
+      "answers": [
+        "The Things We Never Did",
+        "Living the Dream",
+        "Too Bad Baby",
+        "I'll Take the Tears"
+      ],
+      "correctAnswer": "Living the Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21519",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member is credited as sole songwriter of Celebrate Our Love?",
+      "answers": [
+        "Ben Adams",
+        "Paul Marazzi",
+        "Mark Read",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Mark Read",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21520",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member is credited as sole songwriter of The Things We Never Did?",
+      "answers": [
+        "Ben Adams",
+        "Paul Marazzi",
+        "Mark Read",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21521",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Lionel Richie composition appeared on an expanded edition of The A List?",
+      "answers": [
+        "Three Times a Lady",
+        "Hello",
+        "Still",
+        "Penny Lover"
+      ],
+      "correctAnswer": "Three Times a Lady",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21522",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which production team remixed No More for an expanded edition of A1's The A List?",
+      "answers": [
+        "Stock Aitken Waterman",
+        "Cutfather & Joe",
+        "The Neptunes",
+        "Basement Jaxx"
+      ],
+      "correctAnswer": "Cutfather & Joe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21523",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which French singer joined A1 for the French bonus track Nos Differences?",
+      "answers": [
+        "Alizée",
+        "Lorie",
+        "Ève Angeli",
+        "Hélène Ségara"
+      ],
+      "correctAnswer": "Ève Angeli",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21524",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member wrote One Last Song?",
+      "answers": [
+        "Mark Read",
+        "Paul Marazzi",
+        "Ben Adams",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21525",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member is credited as the sole writer of Cherish This Love?",
+      "answers": [
+        "Ben Adams",
+        "Mark Read",
+        "Paul Marazzi",
+        "Christian Ingebrigtsen"
+      ],
+      "correctAnswer": "Ben Adams",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21526",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which former chart-topping solo singer co-wrote A1's High and Dry with Paul Marazzi and Terry Adams?",
+      "answers": [
+        "Rick Astley",
+        "Chesney Hawkes",
+        "Nik Kershaw",
+        "Howard Jones"
+      ],
+      "correctAnswer": "Chesney Hawkes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "B-sides",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21527",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which producer worked on A1's Make It Good and One Last Song?",
+      "answers": [
+        "Steve Mac",
+        "Trevor Horn",
+        "Mike Hedges",
+        "David Foster"
+      ],
+      "correctAnswer": "Mike Hedges",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21528",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which 2009 single marked A1's comeback before their Norwegian Eurovision selection appearance?",
+      "answers": [
+        "Critical Love",
+        "Armour",
+        "Spiders",
+        "Take You Home"
+      ],
+      "correctAnswer": "Take You Home",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21529",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which seasonal A1 single was released in November 2011?",
+      "answers": [
+        "Another Year Gone",
+        "White Christmas",
+        "Winter Wonderland",
+        "Christmas Time"
+      ],
+      "correctAnswer": "Another Year Gone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21530",
+      "category": "Music",
+      "topic": "A1",
+      "question": "How many tracks appear on the 2012 international edition of A1's Waiting for Daylight on Apple Music?",
+      "answers": [
+        "12",
+        "15",
+        "10",
+        "18"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://music.apple.com/us/album/waiting-for-daylight-international-version/1442540151"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21531",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which American boy band member toured with A1 and Blue in Asia in 2012?",
+      "answers": [
+        "Nick Carter",
+        "Joey Fatone",
+        "Jeff Timmons",
+        "Jordan Knight"
+      ],
+      "correctAnswer": "Jeff Timmons",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21532",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which London venue hosted A1's comeback concert on 31 October 2011?",
+      "answers": [
+        "Royal Albert Hall",
+        "Roundhouse",
+        "Wembley Arena",
+        "O2 Academy Islington"
+      ],
+      "correctAnswer": "O2 Academy Islington",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Waiting_for_Daylight_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21533",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which singer duetted with A1 on Just Three Words?",
+      "answers": [
+        "Annie Khalid",
+        "Maria Arredondo",
+        "Natasha Bedingfield",
+        "Sophie Ellis-Bextor"
+      ],
+      "correctAnswer": "Annie Khalid",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21534",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which 2012 A1 single was described as drawing inspiration from the sound of the 1960s?",
+      "answers": [
+        "Critical Love",
+        "Trust Me",
+        "Christopher Columbus",
+        "Just Three Words"
+      ],
+      "correctAnswer": "Trust Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21535",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 single released in May 2013 was named after a historical explorer?",
+      "answers": [
+        "Marco Polo",
+        "Ferdinand Magellan",
+        "Christopher Columbus",
+        "Vasco da Gama"
+      ],
+      "correctAnswer": "Christopher Columbus",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Singles",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21536",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which song closes the standard edition of A1's Rediscovered album?",
+      "answers": [
+        "Grateful",
+        "Blackout",
+        "Stones",
+        "Critical Love"
+      ],
+      "correctAnswer": "Critical Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21537",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which A1 member produced Grateful on Rediscovered?",
+      "answers": [
+        "Christian Ingebrigtsen",
+        "Ben Adams",
+        "Mark Read",
+        "Paul Marazzi"
+      ],
+      "correctAnswer": "Christian Ingebrigtsen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21538",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the peak position of Rediscovered on Norway's album chart?",
+      "answers": [
+        "2",
+        "17",
+        "5",
+        "31"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Charts",
+        "Source: https://en.wikipedia.org/wiki/Rediscovered_(A1_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21539",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Norwegian band collaborated with A1 on Do I Need a Reason in 2012?",
+      "answers": [
+        "a-ha",
+        "Röyksopp",
+        "D'Sound",
+        "Madcon"
+      ],
+      "correctAnswer": "D'Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/A1_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21540",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What is the title of Christian Ingebrigtsen's debut solo album?",
+      "answers": [
+        "The Truth About Lies",
+        "Got to Be",
+        "Loved",
+        "Take Back Yesterday"
+      ],
+      "correctAnswer": "Take Back Yesterday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21541",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Christmas-themed solo album did Christian Ingebrigtsen release in 2005?",
+      "answers": [
+        "Paint Christmas White",
+        "December",
+        "Winter Songs",
+        "A Christmas Gift"
+      ],
+      "correctAnswer": "Paint Christmas White",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21542",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which Christian Ingebrigtsen solo album was released in 2007?",
+      "answers": [
+        "Got to Be",
+        "The Truth About Lies",
+        "Loved",
+        "Take Back Yesterday"
+      ],
+      "correctAnswer": "The Truth About Lies",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21543",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the title of Christian Ingebrigtsen's 2017 solo album?",
+      "answers": [
+        "Loved",
+        "Paint Christmas White",
+        "Got to Be",
+        "The Truth About Lies"
+      ],
+      "correctAnswer": "Got to Be",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21544",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What title did Christian Ingebrigtsen give his 2024 solo album?",
+      "answers": [
+        "Got to Be",
+        "Believed",
+        "Rediscovered",
+        "Loved"
+      ],
+      "correctAnswer": "Loved",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21545",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Who joined Christian Ingebrigtsen on his solo single In Love with an Angel?",
+      "answers": [
+        "Maria Arredondo",
+        "Annie Khalid",
+        "Lene Marlin",
+        "Marit Larsen"
+      ],
+      "correctAnswer": "Maria Arredondo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo singles",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21546",
+      "category": "Music",
+      "topic": "A1",
+      "question": "For which Disney animated film did Christian Ingebrigtsen perform Phil Collins' songs in Norwegian?",
+      "answers": [
+        "Tarzan",
+        "Brother Bear",
+        "The Lion King",
+        "Atlantis: The Lost Empire"
+      ],
+      "correctAnswer": "Brother Bear",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Film music",
+        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21547",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What is the title of Mark Read's 2009 debut solo album?",
+      "answers": [
+        "Take Back Yesterday",
+        "Living the Dream",
+        "Peace at Last",
+        "The Truth About Lies"
+      ],
+      "correctAnswer": "Peace at Last",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo albums",
+        "Source: https://www.femalefirst.co.uk/music/interviews/Mark%2BRead%2BTalks%2BPeace%2BAt%2BLast-70620.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21548",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Which 2005 Ben Adams solo single entered the UK charts?",
+      "answers": [
+        "Trust Me",
+        "Adorable",
+        "Armour",
+        "Sorry"
+      ],
+      "correctAnswer": "Sorry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Solo singles",
+        "Source: https://www.officialcharts.com/artist/17106/ben-adams/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21549",
+      "category": "Music",
+      "topic": "A1",
+      "question": "What was the name of the paid A1 subscription service launched by Sony Music in 2001?",
+      "answers": [
+        "Access All Areas",
+        "Backstage Pass",
+        "A1 Unlimited",
+        "Pop Access"
+      ],
+      "correctAnswer": "Access All Areas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "History",
+        "Source: https://en.wikipedia.org/wiki/A1_(group)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21550",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: The Things We Never ___.",
+      "answers": [
+        "Knew",
+        "Did",
+        "Said",
+        "Saw"
+      ],
+      "correctAnswer": "Did",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21551",
+      "category": "Music",
+      "topic": "A1",
+      "question": "Complete the A1 song title: Make It Through the ___.",
+      "answers": [
+        "Rain",
+        "Day",
+        "Night",
+        "Storm"
+      ],
+      "correctAnswer": "Night",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "A1",
+        "Artist: A1",
+        "Pop",
+        "Missing title",
+        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+      ],
+      "dailyEligible": true
     }
   ],
   "pictureResearch": [
@@ -1269,5 +2235,9 @@
   ],
   "remaining": [
     "Detailed track listings, singles formats, B-sides and rarities; Norway chart primary sources; international charts and certifications; awards; solo careers, tours and television; picture integration; full cross-bank exact and semantic validation."
+  ],
+  "researchNotes": [
+    "Catalogue and credits expanded using album track listings; UK chart history reviewed against Official Charts; international release and solo catalogue sources recorded. Retain provisional questions until full factual verification.",
+    "Norwegian primary charts identified at https://www.vglista.no/artister/a1/; detailed Norwegian peak checks pending. Rediscovered's Trust Me chart claim differs across secondary sources and is not used."
   ]
 }
