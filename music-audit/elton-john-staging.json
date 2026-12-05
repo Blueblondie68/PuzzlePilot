@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Chronological draft through November 2026, expanded with early recording histories and B-sides. New batch source-checked; staging-local ID, wording and answer-format checks passed. Full bank and final factual review outstanding. Not connected.",
+  "status": "Expanded chronological draft through November 2026 with additional Grammy, Golden Globe, UK chart and theatre research. Staging-local ID, wording and answer-format checks passed; full factual and cross-bank review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22184",
+    "last": "music_22222",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -13676,9 +13676,883 @@
         "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22185",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album was nominated for Album of the Year at the 1975 Grammy Awards?",
+      "answers": [
+        "Caribou",
+        "Honky Château",
+        "Blue Moves",
+        "Rock of the Westies"
+      ],
+      "correctAnswer": "Caribou",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22186",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which autobiographical Elton John album received an Album of the Year Grammy nomination in 1976?",
+      "answers": [
+        "A Single Man",
+        "Captain Fantastic and the Brown Dirt Cowboy",
+        "Empty Sky",
+        "Peachtree Road"
+      ],
+      "correctAnswer": "Captain Fantastic and the Brown Dirt Cowboy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22187",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John single earned a Grammy nomination for Best R&B Vocal Performance, Male, in 1980?",
+      "answers": [
+        "Part-Time Love",
+        "Little Jeannie",
+        "Mama Can't Buy You Love",
+        "Song for Guy"
+      ],
+      "correctAnswer": "Mama Can't Buy You Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22188",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John video release was nominated for Video of the Year at the 1983 Grammy Awards?",
+      "answers": [
+        "To Russia with Elton",
+        "One Night Only",
+        "Live in Australia",
+        "Visions: Elton John"
+      ],
+      "correctAnswer": "Visions: Elton John",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22189",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Breaking Hearts track earned Elton John a nomination for Best Rock Vocal Performance, Male, at the 1985 Grammy Awards?",
+      "answers": [
+        "Restless",
+        "Passengers",
+        "In Neon",
+        "Burning Buildings"
+      ],
+      "correctAnswer": "Restless",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22190",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which collaborative charity single earned Elton John his first competitive Grammy win in 1987?",
+      "answers": [
+        "Do They Know It's Christmas?",
+        "That's What Friends Are For",
+        "We Are the World",
+        "Don't Give Up"
+      ],
+      "correctAnswer": "That's What Friends Are For",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22191",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrumental composition by Elton John, recorded by James Galway, was nominated for a Grammy in 1992?",
+      "answers": [
+        "Reverie",
+        "Highlander",
+        "Basque",
+        "Out of the Blue"
+      ],
+      "correctAnswer": "Basque",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22192",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from Made in England earned Elton John a 1996 Grammy nomination for Best Male Pop Vocal Performance?",
+      "answers": [
+        "Blessed",
+        "Please",
+        "Latitude",
+        "Believe"
+      ],
+      "correctAnswer": "Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22193",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which vocal group performed Philadelphia Freedom with Elton John at the 2000 Grammy Awards?",
+      "answers": [
+        "Backstreet Boys",
+        "NSYNC",
+        "Boyzone",
+        "Westlife"
+      ],
+      "correctAnswer": "Backstreet Boys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22194",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2001 Elton John studio album was nominated for Best Pop Vocal Album at the 2002 Grammys?",
+      "answers": [
+        "The Big Picture",
+        "Songs from the West Coast",
+        "Peachtree Road",
+        "The Captain & the Kid"
+      ],
+      "correctAnswer": "Songs from the West Coast",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22195",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song earned a 2003 Grammy nomination for Best Male Pop Vocal Performance?",
+      "answers": [
+        "Dark Diamond",
+        "I Want Love",
+        "Original Sin",
+        "American Triangle"
+      ],
+      "correctAnswer": "Original Sin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22196",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer collaborated with Elton John on a version of Sorry Seems to Be the Hardest Word nominated for a Grammy in 2005?",
+      "answers": [
+        "Stevie Wonder",
+        "Tony Bennett",
+        "Billy Joel",
+        "Ray Charles"
+      ],
+      "correctAnswer": "Ray Charles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22197",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Lil Nas X album featuring Elton John was nominated for Album of the Year in 2022?",
+      "answers": [
+        "Montero",
+        "7",
+        "Dreamboy",
+        "Industry Baby"
+      ],
+      "correctAnswer": "Montero",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22198",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which category was Elton John and Brandi Carlile's Who Believes in Angels? nominated at the 2026 Grammy Awards?",
+      "answers": [
+        "Best Country Album",
+        "Best Traditional Pop Vocal Album",
+        "Best Rock Album",
+        "Best Folk Album"
+      ],
+      "correctAnswer": "Best Traditional Pop Vocal Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22199",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from the documentary Elton John: Never Too Late was nominated for Best Song Written for Visual Media at the 2026 Grammys?",
+      "answers": [
+        "Swing for the Fences",
+        "The River Man",
+        "Never Too Late",
+        "A Little Light"
+      ],
+      "correctAnswer": "Never Too Late",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22200",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John and Bernie Taupin song from Mona Lisa Smile was nominated for a Golden Globe in 2004?",
+      "answers": [
+        "Believe",
+        "The Last Song",
+        "The Trail We Blaze",
+        "The Heart of Every Girl"
+      ],
+      "correctAnswer": "The Heart of Every Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://goldenglobes.com/person/elton-john/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22201",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Gnomeo & Juliet song earned a 2012 Golden Globe nomination for Elton John?",
+      "answers": [
+        "Hello Hello",
+        "Love Builds a Garden",
+        "Crocodile Rock",
+        "Rocket Man"
+      ],
+      "correctAnswer": "Hello Hello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://goldenglobes.com/person/elton-john/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22202",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Across how many different decades had Elton John achieved UK Top 10 singles when he set a new Official Charts record in October 2021?",
+      "answers": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22203",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2005 UK number one by 2Pac sampled Elton John's Indian Sunset?",
+      "answers": [
+        "Changes",
+        "California Love",
+        "Ghetto Gospel",
+        "Dear Mama"
+      ],
+      "correctAnswer": "Ghetto Gospel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22204",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two British rappers appeared on the 2009 UK Top 3 version of Tiny Dancer?",
+      "answers": [
+        "Dizzee Rascal and Wiley",
+        "Tinie Tempah and Example",
+        "Tinchy Stryder and Kano",
+        "Ironik and Chipmunk"
+      ],
+      "correctAnswer": "Ironik and Chipmunk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22205",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which boy band recorded a UK number one version of Sorry Seems to Be the Hardest Word with Elton John in 2002?",
+      "answers": [
+        "Blue",
+        "Westlife",
+        "Five",
+        "A1"
+      ],
+      "correctAnswer": "Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22206",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which opera singer duetted with Elton John on the 1996 UK Top 10 single Live Like Horses?",
+      "answers": [
+        "Plácido Domingo",
+        "Luciano Pavarotti",
+        "José Carreras",
+        "Andrea Bocelli"
+      ],
+      "correctAnswer": "Luciano Pavarotti",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22207",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Sad Songs (Say So Much)?",
+      "answers": [
+        "1",
+        "3",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22208",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Blue Eyes?",
+      "answers": [
+        "2",
+        "4",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22209",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Elton John's version of Pinball Wizard?",
+      "answers": [
+        "7",
+        "1",
+        "3",
+        "15"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22210",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which charity single by LadBaby, Ed Sheeran and Elton John topped the UK chart at Christmas 2021?",
+      "answers": [
+        "We Built This City",
+        "Sausage Rolls for Everyone",
+        "I Love Sausage Rolls",
+        "Don't Stop Me Eatin'"
+      ],
+      "correctAnswer": "Sausage Rolls for Everyone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22211",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which position did Hold Me Closer enter the UK singles chart at in September 2022?",
+      "answers": [
+        "1",
+        "5",
+        "3",
+        "9"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22212",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton John's 2017 compilation Diamonds first top the UK albums chart?",
+      "answers": [
+        "2017",
+        "2020",
+        "2023",
+        "2025"
+      ],
+      "correctAnswer": "2025",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-diamonds-number-1-album/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22213",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which three actors shared the 2009 Tony Award for leading actor in a musical for Billy Elliot?",
+      "answers": [
+        "David Alvarez, Trent Kowalik and Kiril Kulish",
+        "James Lomas, George Maguire and Liam Mower",
+        "Hugh Panaro, Jim Stanek and Drew Sarich",
+        "Jamie Bell, Stuart Wells and Adam Cooper"
+      ],
+      "correctAnswer": "David Alvarez, Trent Kowalik and Kiril Kulish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://www.tonyawards.com/history/year-by-year/2009/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22214",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Scissor Sisters member wrote lyrics for Elton John's Tammy Faye musical?",
+      "answers": [
+        "Ana Matronic",
+        "Jake Shears",
+        "Babydaddy",
+        "Del Marquis"
+      ],
+      "correctAnswer": "Jake Shears",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22215",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote the book for Elton John's musical Tammy Faye?",
+      "answers": [
+        "Lee Hall",
+        "Tim Rice",
+        "James Graham",
+        "Linda Woolverton"
+      ],
+      "correctAnswer": "James Graham",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22216",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which theatre staged the world premiere of Tammy Faye in 2022?",
+      "answers": [
+        "Victoria Palace Theatre",
+        "London Palladium",
+        "Palace Theatre",
+        "Almeida Theatre"
+      ],
+      "correctAnswer": "Almeida Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22217",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed the original production of Tammy Faye?",
+      "answers": [
+        "Rupert Goold",
+        "Stephen Daldry",
+        "Julie Taymor",
+        "Trevor Nunn"
+      ],
+      "correctAnswer": "Rupert Goold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22218",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who originated the title role in Elton John's musical Tammy Faye?",
+      "answers": [
+        "Heather Headley",
+        "Katie Brayben",
+        "Carolee Carmello",
+        "Sherie Rene Scott"
+      ],
+      "correctAnswer": "Katie Brayben",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22219",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who originally played Jim Bakker in the 2022 London production of Tammy Faye?",
+      "answers": [
+        "Christian Borle",
+        "Michael Cerveris",
+        "Andrew Rannells",
+        "Hugh Panaro"
+      ],
+      "correctAnswer": "Andrew Rannells",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22220",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which actor played Jim Bakker in the Broadway production of Tammy Faye?",
+      "answers": [
+        "Andrew Rannells",
+        "Michael Cerveris",
+        "David Hyde Pierce",
+        "Christian Borle"
+      ],
+      "correctAnswer": "Christian Borle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Musical theatre",
+        "Source: https://almeida.co.uk/whats-on/tammy-faye-broadway/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22221",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which named Songwriters Hall of Fame award was presented to Elton John and Bernie Taupin in 2013?",
+      "answers": [
+        "Johnny Mercer Award",
+        "Hal David Starlight Award",
+        "Abe Olman Award",
+        "Towering Song Award"
+      ],
+      "correctAnswer": "Johnny Mercer Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours",
+        "Source: https://www.ram.ac.uk/profile/elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22222",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which French cultural honour was Elton John awarded in 1993?",
+      "answers": [
+        "Grand Cross of the Legion of Honour",
+        "Officer of Arts and Letters",
+        "Officer of the National Order of Merit",
+        "Commander of Academic Palms"
+      ],
+      "correctAnswer": "Officer of Arts and Letters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Honours",
+        "Source: https://www.ram.ac.uk/profile/elton-john"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Further album tracks and B-sides, international charts, awards, concerts, collaborations, theatre and film; review source links and earlier facts including conflicting official Your Song single B-side information; licensed pictures and missing titles; full cross-bank ID and semantic validation."
+    "Further international charts, detailed tracks and B-sides, tours, awards, collaborators, missing titles and licensed pictures; review prior factual claims and source links; full cross-bank ID and semantic validation. Aggregate Grammy totals excluded due to differing treatment of honours."
   ]
 }
