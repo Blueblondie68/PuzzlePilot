@@ -2304,7 +2304,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charts",
-        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio",
+        "Source: https://www.officialcharts.com/songs/elton-john-someone-saved-my-life-tonight/"
       ],
       "dailyEligible": true
     },
@@ -2979,7 +2980,7 @@
       "id": "music_21719",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which early Elton John and Bernie Taupin composition is referenced in the lyrics of Curtains?",
+      "question": "Which first songwriting collaboration between Elton John and Bernie Taupin is referenced in Curtains?",
       "answers": [
         "Lady Samantha",
         "It's Me That You Need",
@@ -3458,7 +3459,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
       ],
       "dailyEligible": true
     },
@@ -3481,7 +3483,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
+        "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary",
+        "Source: https://www.qobuz.com/au-en/album/blue-moves-elton-john/0073145324672"
       ],
       "dailyEligible": true
     },
@@ -3872,7 +3875,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/elton-john-song-for-guy/"
+        "Source: https://www.officialcharts.com/songs/elton-john-song-for-guy/",
+        "Source: https://www.eltonjohn.com/discography/a-single-man"
       ],
       "dailyEligible": true
     },
@@ -15980,6 +15984,59 @@
         "https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
       ],
       "notes": "Official histories corroborate questions listed. Bennie and the Jets clarified: authentic applause and studio whistles were added to simulate a concert; not an actual live recording. All IDs and answers retained. Unreviewed Captain Fantastic items 21686 and 21688–21690 need targeted follow-up; earlier Friends/Honky Château checks remain as previously documented. Revised prompt requires cross-bank recheck."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Targeted direct-source review of Captain Fantastic outstanding items, concert guests, Blue Moves, Kiki Dee, A Single Man and Thom Bell",
+      "reviewedQuestionIds": [
+        "music_21686",
+        "music_21688",
+        "music_21689",
+        "music_21690",
+        "music_21716",
+        "music_21718",
+        "music_21719",
+        "music_21707",
+        "music_21708",
+        "music_21709",
+        "music_21710",
+        "music_21734",
+        "music_21735",
+        "music_21736",
+        "music_21737",
+        "music_21738",
+        "music_21739",
+        "music_21740",
+        "music_21741",
+        "music_21742",
+        "music_21743",
+        "music_21744",
+        "music_21745",
+        "music_21747",
+        "music_21748",
+        "music_21749",
+        "music_21750",
+        "music_21751",
+        "music_21752",
+        "music_21753",
+        "music_21754",
+        "music_21755",
+        "music_21757",
+        "music_21756",
+        "music_21758",
+        "music_21759",
+        "music_21760"
+      ],
+      "sourceTagsAdded": 4,
+      "changes": [
+        {
+          "id": "music_21719",
+          "before": "Which early Elton John and Bernie Taupin composition is referenced in the lyrics of Curtains?",
+          "after": "Which first songwriting collaboration between Elton John and Bernie Taupin is referenced in Curtains?",
+          "answer": "Scarecrow"
+        }
+      ],
+      "notes": "Curtains references multiple early songs; specified first songwriting collaboration to ensure unambiguous answer. 1977 Ivor award needs direct archive confirmation before signoff; not counted in this reviewed set. Other 1970s questions not listed remain outstanding. Revised prompt requires cross-bank recheck."
     }
   ]
 }
