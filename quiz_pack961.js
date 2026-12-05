@@ -397,5 +397,159 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Hostel:_Part_III"
         ]
+    },
+    {
+        "id": "film_16030",
+        "question": "Who plays Josh in Hostel?",
+        "answers": [
+            "Jay Hernandez",
+            "Derek Richardson",
+            "Jan Vlasák",
+            "Rick Hoffman"
+        ],
+        "correctAnswer": "Derek Richardson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hostel_(2005_film)"
+        ]
+    },
+    {
+        "id": "film_16031",
+        "question": "Who plays Natalya in Hostel?",
+        "answers": [
+            "Barbara Nedeljáková",
+            "Jennifer Lim",
+            "Jana Kadeřábková",
+            "Vera Jordanova"
+        ],
+        "correctAnswer": "Barbara Nedeljáková",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hostel_(2005_film)"
+        ]
+    },
+    {
+        "id": "film_16032",
+        "question": "Which South Bohemian town doubled for the Slovak hostel setting in Hostel?",
+        "answers": [
+            "Kutná Hora",
+            "Telč",
+            "Český Krumlov",
+            "Třeboň"
+        ],
+        "correctAnswer": "Český Krumlov",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel",
+            "2005",
+            "Filming locations",
+            "Source: https://filmcommission.gov.cz/en/film/hostel/"
+        ]
+    },
+    {
+        "id": "film_16033",
+        "question": "Who plays the model Axelle in Hostel: Part II?",
+        "answers": [
+            "Lauren German",
+            "Vera Jordanova",
+            "Barbara Nedeljáková",
+            "Bijou Phillips"
+        ],
+        "correctAnswer": "Vera Jordanova",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel: Part II",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel: Part II",
+            "2007",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hostel:_Part_II"
+        ]
+    },
+    {
+        "id": "film_16034",
+        "question": "Who plays Sasha, the head of Elite Hunting, in Hostel: Part II?",
+        "answers": [
+            "Jay Hernandez",
+            "Roger Bart",
+            "Richard Burgi",
+            "Milan Kňažko"
+        ],
+        "correctAnswer": "Milan Kňažko",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel: Part II",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel: Part II",
+            "2007",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hostel:_Part_II"
+        ]
+    },
+    {
+        "id": "film_16035",
+        "question": "Who plays Scott in Hostel: Part III?",
+        "answers": [
+            "Kip Pardue",
+            "Thomas Kretschmann",
+            "Brian Hallisay",
+            "John Hensley"
+        ],
+        "correctAnswer": "Brian Hallisay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel: Part III",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel: Part III",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hostel:_Part_III"
+        ]
+    },
+    {
+        "id": "film_16036",
+        "question": "Which Michigan city was a production base for Hostel: Part III?",
+        "answers": [
+            "Detroit",
+            "Ann Arbor",
+            "Lansing",
+            "Grand Rapids"
+        ],
+        "correctAnswer": "Detroit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hostel: Part III",
+        "category": "Film",
+        "tags": [
+            "Hostel franchise",
+            "Film: Hostel: Part III",
+            "2011",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Hostel:_Part_III"
+        ]
     }
 ];

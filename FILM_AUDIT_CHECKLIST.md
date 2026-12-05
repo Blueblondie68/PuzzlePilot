@@ -459,6 +459,8 @@ Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Adde
 
 18 new questions, IDs `film_15798`–`film_15815`. Covers all three features, including the separate Las Vegas story, recurring characters, Czech locations and the original composer. Ending variants are specified where relevant.
 
+Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expanded the trilogy’s cast and the Czech filming base. Individual unrated-cut changes and specialist horror awards remain follow-up research.
+
 ### Pack 963 — Hot Shots!
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
