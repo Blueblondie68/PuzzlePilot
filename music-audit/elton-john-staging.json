@@ -17301,6 +17301,36 @@
       "confirmedDuplicates": 0,
       "method": "Normalized token Jaccard >=0.25 with same answer and at least two shared non-stopword tokens, or >=0.65 regardless of answer and at least three shared tokens. All 105 returned pairs reviewed as distinct release/chart records.",
       "notes": "Eight files in addition to the ten related artist files screened in earlier note. Not exhaustive semantic guarantee; remaining artist staging and pictures still open. All questions unchanged. No live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Extended semantic similarity screen against eight further artist staging files",
+      "comparedStageBlob": "b2f66835c845f85d9015062cd73bc81895b5c29c",
+      "fileCounts": {
+        "50-cent": 190,
+        "a-ha": 317,
+        "a1": 131,
+        "a7s": 96,
+        "ace": 68,
+        "all-time-low": 124,
+        "almost-alone": 8,
+        "alt-j": 111
+      },
+      "questionRecords": 1045,
+      "candidateCounts": {
+        "50-cent": 31,
+        "a-ha": 32,
+        "a1": 12,
+        "a7s": 9,
+        "ace": 3,
+        "all-time-low": 9,
+        "almost-alone": 0,
+        "alt-j": 9
+      },
+      "totalCandidates": 105,
+      "confirmedDuplicates": 0,
+      "method": "Normalized token Jaccard >=0.25 with same answer and at least two shared non-stopword tokens, or >=0.65 regardless of answer and at least three shared tokens.",
+      "notes": "Reviewed returned pairs: different releases and chart records, and distinct Rock and Roll Hall of Fame versus Norwegian Music Hall of Fame induction facts. Together with prior notes, 26 of 47 other written artist staging files have received targeted similarity screens. Not exhaustive semantic clearance; other artist files, broader archive semantics and pictures remain open. No question changes or live connection."
     }
   ]
 }
