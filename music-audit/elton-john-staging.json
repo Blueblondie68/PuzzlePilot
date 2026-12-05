@@ -7621,7 +7621,7 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Charity",
-        "Source: https://www.eltonjohn.com/charities."
+        "Source: https://www.eltonjohnaidsfoundation.org/about-us/our-history/"
       ],
       "dailyEligible": true
     },
@@ -7644,7 +7644,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards",
-        "Source: https://www.eltonjohn.com/elton-john"
+        "Source: https://www.eltonjohn.com/elton-john",
+        "Source: https://www.songhall.org/shof-gala/1992-award-and-induction-ceremony"
       ],
       "dailyEligible": true
     },
@@ -7667,7 +7668,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards",
-        "Source: https://www.eltonjohn.com/elton-john"
+        "Source: https://www.eltonjohn.com/elton-john",
+        "Source: https://www.polarmusicprize.org/laureates/elton-john/"
       ],
       "dailyEligible": true
     },
@@ -7690,7 +7692,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards",
-        "Source: https://www.eltonjohn.com/elton-john"
+        "Source: https://www.eltonjohn.com/elton-john",
+        "Source: https://www.brits.co.uk/history/the-brits-1991/"
       ],
       "dailyEligible": true
     },
@@ -7713,7 +7716,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards and film",
-        "Source: https://www.eltonjohn.com/timelines/1990s"
+        "Source: https://www.eltonjohn.com/timelines/1990s",
+        "Source: https://rockhall.com/inductees/elton-john/?flavour=mobile"
       ],
       "dailyEligible": true
     },
@@ -7736,7 +7740,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards and film",
-        "Source: https://www.eltonjohn.com/timelines/1990s"
+        "Source: https://www.eltonjohn.com/timelines/1990s",
+        "Source: https://www.eltonjohn.com/stories/the-lion-king-reborn"
       ],
       "dailyEligible": true
     },
@@ -7759,7 +7764,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards and film",
-        "Source: https://www.eltonjohn.com/timelines/1990s"
+        "Source: https://www.eltonjohn.com/timelines/1990s",
+        "Source: https://www.oscars.org/oscars/ceremonies/1995"
       ],
       "dailyEligible": true
     },
@@ -16241,6 +16247,81 @@
         "https://www.eltonjohn.com/discography/to-be-continued"
       ],
       "notes": "Official discography, track credits, Official Charts, archival reporting and artist retrospectives support the reviewed answers. AllMusic search excerpt confirms Lady Choc Ice and UPI indexed archive excerpt confirms auction; direct opens were unavailable, so the Sotheby's auction was independently corroborated by Christie's and the Los Angeles Times. George Michael sang lead at Live Aid without Elton joining the vocals, clarified to distinguish the 1985 performance from the 1991 duet. Revised wording still requires cross-bank comparison. Earlier unreviewed IDs remain outstanding. No changes to answers or IDs."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source review of To Be Continued, Sacrifice, The One, Duets, Made in England, charity and awards through the 1995 Oscars, IDs 21871–21925 excluding six previously reviewed IDs",
+      "reviewedQuestionIds": [
+        "music_21871",
+        "music_21872",
+        "music_21873",
+        "music_21874",
+        "music_21875",
+        "music_21876",
+        "music_21877",
+        "music_21878",
+        "music_21879",
+        "music_21880",
+        "music_21881",
+        "music_21883",
+        "music_21885",
+        "music_21886",
+        "music_21887",
+        "music_21888",
+        "music_21890",
+        "music_21894",
+        "music_21895",
+        "music_21896",
+        "music_21897",
+        "music_21898",
+        "music_21899",
+        "music_21900",
+        "music_21901",
+        "music_21902",
+        "music_21903",
+        "music_21904",
+        "music_21905",
+        "music_21906",
+        "music_21907",
+        "music_21908",
+        "music_21909",
+        "music_21910",
+        "music_21911",
+        "music_21912",
+        "music_21913",
+        "music_21914",
+        "music_21915",
+        "music_21916",
+        "music_21917",
+        "music_21918",
+        "music_21919",
+        "music_21920",
+        "music_21921",
+        "music_21922",
+        "music_21923",
+        "music_21924",
+        "music_21925"
+      ],
+      "changes": [],
+      "sourceTagsAdded": 7,
+      "sources": [
+        "https://www.eltonjohn.com/discography/to-be-continued",
+        "https://www.eltonjohn.com/stories/diamond-moments-sacrifice",
+        "https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years",
+        "https://www.eltonjohn.com/discography/duets",
+        "https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years",
+        "https://www.eltonjohn.com/discography/made-in-england",
+        "https://www.eltonjohnaidsfoundation.org/about-us/our-history/",
+        "https://www.eltonjohn.com/elton-john",
+        "https://www.songhall.org/shof-gala/1992-award-and-induction-ceremony",
+        "https://www.polarmusicprize.org/laureates/elton-john/",
+        "https://www.brits.co.uk/history/the-brits-1991/",
+        "https://www.eltonjohn.com/timelines/1990s",
+        "https://rockhall.com/inductees/elton-john/?flavour=mobile",
+        "https://www.eltonjohn.com/stories/the-lion-king-reborn",
+        "https://www.oscars.org/oscars/ceremonies/1995"
+      ],
+      "notes": "Official album and retrospective pages support the answers; the official 1990s timeline contains an apparent tour end-year typo (2003), so the detailed The One anniversary article specifying 20 June 1993 in Istanbul is preferred. The Sacrifice Ivor award is confirmed by the artist retrospective; direct award archive confirmation remains desirable. Replaced malformed charity source with foundation history. Added direct awards and induction records. No question text, answers or IDs changed. Six previously reviewed questions excluded from the new count. Earlier unreviewed questions and cross-bank checks remain outstanding."
     }
   ]
 }
