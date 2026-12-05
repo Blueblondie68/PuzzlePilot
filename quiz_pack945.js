@@ -463,5 +463,159 @@ module.exports = [
             "Home video",
             "Source: https://happyfeet.fandom.com/wiki/Mumble_Meets_a_Blue_Whale"
         ]
+    },
+    {
+        "id": "film_15714",
+        "question": "Who voices Mumble’s father Memphis in Happy Feet?",
+        "answers": [
+            "Hugo Weaving",
+            "Hugh Jackman",
+            "Robin Williams",
+            "Elijah Wood"
+        ],
+        "correctAnswer": "Hugh Jackman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet"
+        ]
+    },
+    {
+        "id": "film_15715",
+        "question": "Who voices Noah, the elder who blames Mumble for the fish shortage in Happy Feet?",
+        "answers": [
+            "Hugh Jackman",
+            "Hugo Weaving",
+            "Anthony LaPaglia",
+            "Robin Williams"
+        ],
+        "correctAnswer": "Hugo Weaving",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet"
+        ]
+    },
+    {
+        "id": "film_15716",
+        "question": "Who voices Mumble’s music teacher Miss Viola in Happy Feet?",
+        "answers": [
+            "Nicole Kidman",
+            "Miriam Margolyes",
+            "Brittany Murphy",
+            "Magda Szubanski"
+        ],
+        "correctAnswer": "Magda Szubanski",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet"
+        ]
+    },
+    {
+        "id": "film_15717",
+        "question": "Which category did Happy Feet win at the 2007 BAFTAs?",
+        "answers": [
+            "Original Music",
+            "Animated Film",
+            "Adapted Screenplay",
+            "Special Visual Effects"
+        ],
+        "correctAnswer": "Animated Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet",
+            "2006",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0366548/awards/"
+        ]
+    },
+    {
+        "id": "film_15718",
+        "question": "Who voices the flying bird Sven in Happy Feet Two?",
+        "answers": [
+            "Robin Williams",
+            "Brad Pitt",
+            "Hank Azaria",
+            "Matt Damon"
+        ],
+        "correctAnswer": "Hank Azaria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet Two",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet Two",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet_Two"
+        ]
+    },
+    {
+        "id": "film_15719",
+        "question": "Who voices Bill the Krill in Happy Feet Two?",
+        "answers": [
+            "Robin Williams",
+            "Hank Azaria",
+            "Matt Damon",
+            "Brad Pitt"
+        ],
+        "correctAnswer": "Matt Damon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet Two",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet Two",
+            "2011",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet_Two"
+        ]
+    },
+    {
+        "id": "film_15720",
+        "question": "Which Queen and David Bowie song is performed during the collective rescue effort in Happy Feet Two?",
+        "answers": [
+            "We Are the Champions",
+            "Radio Ga Ga",
+            "Heroes",
+            "Under Pressure"
+        ],
+        "correctAnswer": "Under Pressure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Happy Feet Two",
+        "category": "Film",
+        "tags": [
+            "Happy Feet franchise",
+            "Film: Happy Feet Two",
+            "2011",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Happy_Feet_Two"
+        ]
     }
 ];

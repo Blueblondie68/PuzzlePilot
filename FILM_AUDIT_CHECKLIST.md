@@ -411,6 +411,8 @@ Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Exp
 
 21 new questions, IDs `film_15482`–`film_15502`. Both animated features and the first film’s home-video short centred on Mumble and a blue whale. The unrelated Looney Tunes theatrical accompaniment remains separate.
 
+Expansion added 7 questions, IDs `film_15714`–`film_15720`, for 28 total. Added voices, the colony leadership, the sequel’s musical performance and BAFTA recognition. Outstanding research includes the original film’s studio workflow and the credits of its unfinished home-video material.
+
 ### Pack 947 — Hellboy
 
 28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.
