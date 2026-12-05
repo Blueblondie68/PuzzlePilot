@@ -394,3 +394,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 943 — Guardians of the Galaxy
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.
+
+### Pack 945 — Happy Feet
+
+21 new questions, IDs `film_15482`–`film_15502`. Both animated features and the first film’s home-video short centred on Mumble and a blue whale. The unrelated Looney Tunes theatrical accompaniment remains separate.
