@@ -438,3 +438,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 955 — Honey, I Shrunk the Kids
 
 23 new questions, IDs `film_15742`–`film_15764`. All three released features and the Disney parks attraction film Honey, I Shrunk the Audience. The episodic television adaptation and unreleased revival remain separate.
+
+### Pack 957 — Hoodwinked
+
+17 new questions, IDs `film_15765`–`film_15781`. Both released animated features, covering the investigation structure, the recipe theft and the Hansel and Gretel sequel, principal voice cast, production and music.
