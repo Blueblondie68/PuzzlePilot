@@ -434,3 +434,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 953 — Homeward Bound / The Incredible Journey
 
 21 new questions, IDs `film_15721`–`film_15741`. Includes Disney’s 1963 original, its 1993 remake and the 1996 sequel. This begins the next alphabetical batch selected from unassigned franchises. Pack numbers 953–971 (odd numbers) were available across the seven branch heads at the start of this pass, as were new film IDs beginning with film_15721. The planned sequence after this pack is Honey, I Shrunk the Kids, Hoodwinked, Horrible Bosses, Hostel, Hot Shots!, Hotel Transylvania, How to Train Your Dragon, Hulk and Ice Age.
+
+### Pack 955 — Honey, I Shrunk the Kids
+
+23 new questions, IDs `film_15742`–`film_15764`. All three released features and the Disney parks attraction film Honey, I Shrunk the Audience. The episodic television adaptation and unreleased revival remain separate.

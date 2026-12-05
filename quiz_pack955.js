@@ -1,0 +1,511 @@
+// PuzzlePilot — Pack 955: Honey, I Shrunk the Kids films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15742",
+        "question": "What ball accidentally activates Wayne’s machine in Honey, I Shrunk the Kids?",
+        "answers": [
+            "A tennis ball",
+            "A baseball",
+            "A cricket ball",
+            "A golf ball"
+        ],
+        "correctAnswer": "A baseball",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15743",
+        "question": "How do the shrunken children end up outside their home in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Wayne throws them out with the rubbish",
+            "They ride a toy car down the driveway",
+            "They are blown through an open window",
+            "The dog carries them into the garden"
+        ],
+        "correctAnswer": "Wayne throws them out with the rubbish",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15744",
+        "question": "What kind of insect do the children befriend in Honey, I Shrunk the Kids?",
+        "answers": [
+            "A bee",
+            "An ant",
+            "A grasshopper",
+            "A butterfly"
+        ],
+        "correctAnswer": "An ant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15745",
+        "question": "What creature kills the children’s insect companion in Honey, I Shrunk the Kids?",
+        "answers": [
+            "A spider",
+            "A scorpion",
+            "A wasp",
+            "A centipede"
+        ],
+        "correctAnswer": "A scorpion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15746",
+        "question": "Where does Wayne finally notice the shrunken Nick in Honey, I Shrunk the Kids?",
+        "answers": [
+            "On the family dog’s collar",
+            "In his breakfast cereal",
+            "On the kitchen windowsill",
+            "Inside a biscuit tin"
+        ],
+        "correctAnswer": "In his breakfast cereal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15747",
+        "question": "Who plays the inventor Wayne Szalinski in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Rick Moranis",
+            "Matt Frewer",
+            "John Candy",
+            "Harold Ramis"
+        ],
+        "correctAnswer": "Rick Moranis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15748",
+        "question": "Who plays Wayne’s neighbour Big Russ Thompson in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Matt Frewer",
+            "Thomas Wilson Brown",
+            "Robert Oliveri",
+            "Rick Moranis"
+        ],
+        "correctAnswer": "Matt Frewer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15749",
+        "question": "Who plays Diane Szalinski in Honey, I Shrunk the Kids?",
+        "answers": [
+            "Eve Gordon",
+            "Marcia Strassman",
+            "Amy O’Neill",
+            "Kristine Sutherland"
+        ],
+        "correctAnswer": "Marcia Strassman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15750",
+        "question": "Who directed Honey, I Shrunk the Kids?",
+        "answers": [
+            "Robert Zemeckis",
+            "Dean Cundey",
+            "Joe Johnston",
+            "Randal Kleiser"
+        ],
+        "correctAnswer": "Joe Johnston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15751",
+        "question": "Who composed the score for Honey, I Shrunk the Kids?",
+        "answers": [
+            "James Horner",
+            "Alan Silvestri",
+            "Jerry Goldsmith",
+            "Bruce Broughton"
+        ],
+        "correctAnswer": "James Horner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Kids",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Kids",
+            "1989",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids"
+        ]
+    },
+    {
+        "id": "film_15752",
+        "question": "What is the name of the toddler enlarged by Wayne’s device in Honey, I Blew Up the Kid?",
+        "answers": [
+            "Adam",
+            "Russ",
+            "Mitch",
+            "Nick"
+        ],
+        "correctAnswer": "Adam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15753",
+        "question": "What exposure causes Adam to continue growing after the original accident in Honey, I Blew Up the Kid?",
+        "answers": [
+            "Sunlight",
+            "Electricity",
+            "Radio signals",
+            "Water"
+        ],
+        "correctAnswer": "Electricity",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15754",
+        "question": "Which city’s Strip does Adam reach in Honey, I Blew Up the Kid?",
+        "answers": [
+            "Reno",
+            "Atlantic City",
+            "Los Angeles",
+            "Las Vegas"
+        ],
+        "correctAnswer": "Las Vegas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15755",
+        "question": "How does Diane reach Adam when he has become too big to calm down in Honey, I Blew Up the Kid?",
+        "answers": [
+            "She follows him in a crane basket",
+            "She has Wayne enlarge her too",
+            "She speaks to him through a television",
+            "She climbs onto his shoulder from a helicopter"
+        ],
+        "correctAnswer": "She has Wayne enlarge her too",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15756",
+        "question": "Who plays Adam’s babysitter Mandy in Honey, I Blew Up the Kid?",
+        "answers": [
+            "Amy O’Neill",
+            "Eve Gordon",
+            "Keri Russell",
+            "Kristine Sutherland"
+        ],
+        "correctAnswer": "Keri Russell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15757",
+        "question": "Who directed Honey, I Blew Up the Kid?",
+        "answers": [
+            "Joe Johnston",
+            "Chris Columbus",
+            "Dean Cundey",
+            "Randal Kleiser"
+        ],
+        "correctAnswer": "Randal Kleiser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15758",
+        "question": "Who composed the score for Honey, I Blew Up the Kid?",
+        "answers": [
+            "Bruce Broughton",
+            "Jerry Goldsmith",
+            "James Horner",
+            "Alan Silvestri"
+        ],
+        "correctAnswer": "Bruce Broughton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Blew Up the Kid",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Blew Up the Kid",
+            "1992",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Honey,_I_Blew_Up_the_Kid"
+        ]
+    },
+    {
+        "id": "film_15759",
+        "question": "Which of the Szalinskis are shrunk in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "The grandparents only",
+            "The children only",
+            "Wayne and Adam only",
+            "The parents and their adult relatives"
+        ],
+        "correctAnswer": "The parents and their adult relatives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+        ]
+    },
+    {
+        "id": "film_15760",
+        "question": "Who takes over the role of Diane in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "Barbara Alyn Woods",
+            "Allison Mack",
+            "Eve Gordon",
+            "Marcia Strassman"
+        ],
+        "correctAnswer": "Eve Gordon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+        ]
+    },
+    {
+        "id": "film_15761",
+        "question": "Who plays Jenny Szalinski in Honey, We Shrunk Ourselves?",
+        "answers": [
+            "Mila Kunis",
+            "Amy O’Neill",
+            "Keri Russell",
+            "Allison Mack"
+        ],
+        "correctAnswer": "Allison Mack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+        ]
+    },
+    {
+        "id": "film_15762",
+        "question": "Which cinematographer directed Honey, We Shrunk Ourselves?",
+        "answers": [
+            "Dean Cundey",
+            "Janusz Kamiński",
+            "Robert Richardson",
+            "John Toll"
+        ],
+        "correctAnswer": "Dean Cundey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, We Shrunk Ourselves",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, We Shrunk Ourselves",
+            "1997",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+        ]
+    },
+    {
+        "id": "film_15763",
+        "question": "At which Walt Disney World park did Honey, I Shrunk the Audience premiere?",
+        "answers": [
+            "Disney’s Hollywood Studios",
+            "Disney’s Animal Kingdom",
+            "Magic Kingdom",
+            "Epcot"
+        ],
+        "correctAnswer": "Epcot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Audience",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Audience",
+            "1994",
+            "Release",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+        ]
+    },
+    {
+        "id": "film_15764",
+        "question": "What exhibition format was used for the attraction film Honey, I Shrunk the Audience?",
+        "answers": [
+            "A 360-degree live broadcast",
+            "3D",
+            "Stop-motion animation",
+            "Silent black and white"
+        ],
+        "correctAnswer": "3D",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Honey, I Shrunk the Audience",
+        "category": "Film",
+        "tags": [
+            "Honey, I Shrunk the Kids franchise",
+            "Film: Honey, I Shrunk the Audience",
+            "1994",
+            "Production",
+            "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+        ]
+    }
+];
