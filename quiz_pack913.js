@@ -512,7 +512,7 @@ module.exports = [
         "id": "film_14867",
         "question": "Who plays Bao Yung, the security chief assigned to protect Daya, in Escape Plan: The Extractors?",
         "answers": [
-            "Max Zhang",
+            "Harry Shum Jr.",
             "Byron Mann",
             "Daniel Wu",
             "Huang Xiaoming"
