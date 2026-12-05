@@ -727,5 +727,335 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
         ]
+    },
+    {
+        "id": "film_15210",
+        "question": "What is the name of the comet Reed and Victor try to harness in the unreleased 1994 Fantastic Four film?",
+        "answers": [
+            "Colossus",
+            "Icarus",
+            "Halley",
+            "Galactus"
+        ],
+        "correctAnswer": "Colossus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four_(unreleased_film)"
+        ]
+    },
+    {
+        "id": "film_15211",
+        "question": "Who plays Doctor Doom in the unreleased 1994 Fantastic Four film?",
+        "answers": [
+            "Joseph Culp",
+            "Toby Kebbell",
+            "Michael Bailey Smith",
+            "Julian McMahon"
+        ],
+        "correctAnswer": "Joseph Culp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four_(unreleased_film)"
+        ]
+    },
+    {
+        "id": "film_15212",
+        "question": "Who directed the unreleased 1994 Fantastic Four film?",
+        "answers": [
+            "Oley Sassone",
+            "Roger Corman",
+            "Tim Story",
+            "Marty Langford"
+        ],
+        "correctAnswer": "Oley Sassone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four",
+            "1994",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four_(unreleased_film)"
+        ]
+    },
+    {
+        "id": "film_15213",
+        "question": "Who plays Ben Grimm’s fiancée Debbie in Fantastic Four (2005)?",
+        "answers": [
+            "Vanessa Kirby",
+            "Kerry Washington",
+            "Jessica Alba",
+            "Laurie Holden"
+        ],
+        "correctAnswer": "Laurie Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
+        ]
+    },
+    {
+        "id": "film_15214",
+        "question": "Who plays Victor von Doom in Fantastic Four (2005)?",
+        "answers": [
+            "Joseph Culp",
+            "Toby Kebbell",
+            "Ioan Gruffudd",
+            "Julian McMahon"
+        ],
+        "correctAnswer": "Julian McMahon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
+        ]
+    },
+    {
+        "id": "film_15215",
+        "question": "Which British Columbia city was a filming base for Fantastic Four (2005)?",
+        "answers": [
+            "Victoria",
+            "Kelowna",
+            "Vancouver",
+            "Kamloops"
+        ],
+        "correctAnswer": "Vancouver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2005",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0120667/locations/"
+        ]
+    },
+    {
+        "id": "film_15216",
+        "question": "In which city do Reed and Sue finally marry in Fantastic Four: Rise of the Silver Surfer?",
+        "answers": [
+            "London",
+            "Tokyo",
+            "New York",
+            "Shanghai"
+        ],
+        "correctAnswer": "Tokyo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four: Rise of the Silver Surfer",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four: Rise of the Silver Surfer",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+        ]
+    },
+    {
+        "id": "film_15217",
+        "question": "What does Johnny absorb from Reed, Sue and Ben to fight Doom in Fantastic Four: Rise of the Silver Surfer?",
+        "answers": [
+            "Their cosmic radiation suits",
+            "Their energy from the board",
+            "Their powers",
+            "Their memories"
+        ],
+        "correctAnswer": "Their powers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four: Rise of the Silver Surfer",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four: Rise of the Silver Surfer",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+        ]
+    },
+    {
+        "id": "film_15218",
+        "question": "Which performer is turned away from Reed and Sue’s first wedding when he appears as himself in Fantastic Four: Rise of the Silver Surfer?",
+        "answers": [
+            "John Ottman",
+            "Jack Kirby",
+            "Stan Lee",
+            "Tim Story"
+        ],
+        "correctAnswer": "Stan Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four: Rise of the Silver Surfer",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four: Rise of the Silver Surfer",
+            "2007",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+        ]
+    },
+    {
+        "id": "film_15219",
+        "question": "Who plays the government official Dr Allen in Fantastic Four (2015)?",
+        "answers": [
+            "Toby Kebbell",
+            "Reg E. Cathey",
+            "Dan Castellaneta",
+            "Tim Blake Nelson"
+        ],
+        "correctAnswer": "Tim Blake Nelson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+        ]
+    },
+    {
+        "id": "film_15220",
+        "question": "Who plays Johnny Storm in Fantastic Four (2015)?",
+        "answers": [
+            "Joseph Quinn",
+            "Chris Evans",
+            "Jay Underwood",
+            "Michael B. Jordan"
+        ],
+        "correctAnswer": "Michael B. Jordan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+        ]
+    },
+    {
+        "id": "film_15221",
+        "question": "Which Louisiana city was the principal filming base for Fantastic Four (2015)?",
+        "answers": [
+            "Lafayette",
+            "Shreveport",
+            "New Orleans",
+            "Baton Rouge"
+        ],
+        "correctAnswer": "Baton Rouge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Fantastic Four",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: Fantastic Four",
+            "2015",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+        ]
+    },
+    {
+        "id": "film_15222",
+        "question": "Who brings Sue back to life after the battle with Galactus in The Fantastic Four: First Steps?",
+        "answers": [
+            "Johnny",
+            "Reed",
+            "Franklin",
+            "Shalla-Bal"
+        ],
+        "correctAnswer": "Franklin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four: First Steps",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four: First Steps",
+            "2025",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+        ]
+    },
+    {
+        "id": "film_15223",
+        "question": "Who plays the Mole Man in The Fantastic Four: First Steps?",
+        "answers": [
+            "Ralph Ineson",
+            "Mark Gatiss",
+            "Paul Walter Hauser",
+            "John Malkovich"
+        ],
+        "correctAnswer": "Paul Walter Hauser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four: First Steps",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four: First Steps",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+        ]
+    },
+    {
+        "id": "film_15224",
+        "question": "Who plays Ben’s friend Rachel Rozman in The Fantastic Four: First Steps?",
+        "answers": [
+            "Vanessa Kirby",
+            "Sarah Niles",
+            "Julia Garner",
+            "Natasha Lyonne"
+        ],
+        "correctAnswer": "Natasha Lyonne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Fantastic Four: First Steps",
+        "category": "Film",
+        "tags": [
+            "Fantastic Four franchise",
+            "Film: The Fantastic Four: First Steps",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+        ]
     }
 ];
