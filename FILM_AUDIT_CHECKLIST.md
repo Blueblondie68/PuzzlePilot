@@ -390,3 +390,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 941 — Grown Ups
 
 17 new questions, IDs `film_15428`–`film_15444`. Both released features, including the school-team reunion, the move back home, the family subplots, supporting cast, Massachusetts filming and the scores.
+
+### Pack 943 — Guardians of the Galaxy
+
+37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.

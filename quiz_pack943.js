@@ -1,0 +1,819 @@
+// PuzzlePilot — Pack 943: Guardians of the Galaxy films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_15445",
+        "question": "On which planet does Quill retrieve the Orb in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Vormir",
+            "Morag",
+            "Xandar",
+            "Sakaar"
+        ],
+        "correctAnswer": "Morag",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15446",
+        "question": "What is the name of the prison the newly formed team escapes from in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "The Raft",
+            "The Kyln",
+            "The Triskelion",
+            "The Vault"
+        ],
+        "correctAnswer": "The Kyln",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15447",
+        "question": "What lies inside the Orb in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "The Soul Stone",
+            "The Reality Stone",
+            "The Power Stone",
+            "The Time Stone"
+        ],
+        "correctAnswer": "The Power Stone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15448",
+        "question": "Which world does Ronan attack with his warship in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Morag",
+            "Knowhere",
+            "Contraxia",
+            "Xandar"
+        ],
+        "correctAnswer": "Xandar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15449",
+        "question": "Who plays Ronan the Accuser in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Michael Rooker",
+            "Lee Pace",
+            "Josh Brolin",
+            "Benicio del Toro"
+        ],
+        "correctAnswer": "Lee Pace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15450",
+        "question": "Who plays Nova Prime in Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Glenn Close",
+            "Laura Haddock",
+            "Zoe Saldaña",
+            "Karen Gillan"
+        ],
+        "correctAnswer": "Glenn Close",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15451",
+        "question": "Which Redbone recording accompanies Quill’s exploration of the ruins at the beginning of Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Hooked on a Feeling",
+            "Spirit in the Sky",
+            "Go All the Way",
+            "Come and Get Your Love"
+        ],
+        "correctAnswer": "Come and Get Your Love",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+        ]
+    },
+    {
+        "id": "film_15452",
+        "question": "Which Oscar category nominated Elizabeth Yianni-Georgiou and David White for Guardians of the Galaxy (2014)?",
+        "answers": [
+            "Makeup and Hairstyling",
+            "Costume Design",
+            "Production Design",
+            "Visual Effects"
+        ],
+        "correctAnswer": "Makeup and Hairstyling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy",
+            "2014",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2015"
+        ]
+    },
+    {
+        "id": "film_15453",
+        "question": "What does Rocket steal from the Sovereign in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Anulax batteries",
+            "The Power Stone",
+            "The Collector’s ledger",
+            "A Celestial’s map"
+        ],
+        "correctAnswer": "Anulax batteries",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15454",
+        "question": "What is Mantis able to sense through touch in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "The location of lost objects",
+            "The composition of alien metals",
+            "Other people’s feelings",
+            "The future"
+        ],
+        "correctAnswer": "Other people’s feelings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15455",
+        "question": "What does Ego admit he placed in Meredith Quill in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "A brain tumour",
+            "An Infinity Stone",
+            "A tracking device",
+            "A Celestial seed"
+        ],
+        "correctAnswer": "A brain tumour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15456",
+        "question": "Who uses a spacesuit to save Peter after escaping Ego in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Kraglin",
+            "Rocket",
+            "Mantis",
+            "Yondu"
+        ],
+        "correctAnswer": "Yondu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15457",
+        "question": "Who plays the Sovereign High Priestess Ayesha in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Karen Gillan",
+            "Elizabeth Debicki",
+            "Michelle Yeoh",
+            "Pom Klementieff"
+        ],
+        "correctAnswer": "Elizabeth Debicki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15458",
+        "question": "Who plays Ravager leader Stakar Ogord in Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Kurt Russell",
+            "Michael Rooker",
+            "David Hasselhoff",
+            "Sylvester Stallone"
+        ],
+        "correctAnswer": "Sylvester Stallone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15459",
+        "question": "Which Electric Light Orchestra song plays as Baby Groot dances in the opening of Guardians of the Galaxy Vol. 2?",
+        "answers": [
+            "Livin’ Thing",
+            "Turn to Stone",
+            "Sweet Talkin’ Woman",
+            "Mr. Blue Sky"
+        ],
+        "correctAnswer": "Mr. Blue Sky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 2",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 2",
+            "2017",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2"
+        ]
+    },
+    {
+        "id": "film_15460",
+        "question": "Which attacker critically injures Rocket in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Taserface",
+            "The High Evolutionary",
+            "Adam Warlock",
+            "The Collector"
+        ],
+        "correctAnswer": "Adam Warlock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15461",
+        "question": "Why can the Guardians initially do so little to treat Rocket in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "They have lost the ship’s oxygen supply",
+            "He is allergic to the ship’s anaesthetic",
+            "His blood has been replaced with a synthetic fluid",
+            "A device in his body prevents outside treatment"
+        ],
+        "correctAnswer": "A device in his body prevents outside treatment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15462",
+        "question": "What kind of animal is Rocket’s friend Lylla in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "An otter",
+            "A raccoon",
+            "A walrus",
+            "A rabbit"
+        ],
+        "correctAnswer": "An otter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15463",
+        "question": "Which member elects to leave with the Ravagers at the end of Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Drax",
+            "Gamora",
+            "Nebula",
+            "Mantis"
+        ],
+        "correctAnswer": "Gamora",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15464",
+        "question": "Who plays the High Evolutionary in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Will Poulter",
+            "Chukwudi Iwuji",
+            "Nathan Fillion",
+            "Lee Pace"
+        ],
+        "correctAnswer": "Chukwudi Iwuji",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15465",
+        "question": "Who voices Cosmo the Spacedog in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Linda Cardellini",
+            "Tara Strong",
+            "Maria Bakalova",
+            "Mikaela Hoover"
+        ],
+        "correctAnswer": "Maria Bakalova",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15466",
+        "question": "Who composed the original score for Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Michael Giacchino",
+            "Henry Jackman",
+            "John Murphy",
+            "Tyler Bates"
+        ],
+        "correctAnswer": "John Murphy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15467",
+        "question": "Which Florence + the Machine song accompanies the final dance on Knowhere in Guardians of the Galaxy Vol. 3?",
+        "answers": [
+            "Shake It Out",
+            "Dog Days Are Over",
+            "Spectrum",
+            "You’ve Got the Love"
+        ],
+        "correctAnswer": "Dog Days Are Over",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Guardians of the Galaxy Vol. 3",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Guardians of the Galaxy Vol. 3",
+            "2023",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
+        ]
+    },
+    {
+        "id": "film_15468",
+        "question": "Which actor do Drax and Mantis bring to Knowhere as a Christmas surprise in The Guardians of the Galaxy Holiday Special?",
+        "answers": [
+            "Kevin Bacon",
+            "David Hasselhoff",
+            "Kurt Russell",
+            "Sylvester Stallone"
+        ],
+        "correctAnswer": "Kevin Bacon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Guardians of the Galaxy Holiday Special",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Guardians of the Galaxy Holiday Special",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+        ]
+    },
+    {
+        "id": "film_15469",
+        "question": "What relationship does Mantis reveal to Peter in The Guardians of the Galaxy Holiday Special?",
+        "answers": [
+            "She is his aunt",
+            "She is his grandmother",
+            "She is his half-sister",
+            "She is his cousin"
+        ],
+        "correctAnswer": "She is his half-sister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Guardians of the Galaxy Holiday Special",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Guardians of the Galaxy Holiday Special",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+        ]
+    },
+    {
+        "id": "film_15470",
+        "question": "Which band appears as alien musicians and performs ‘I Don’t Know What Christmas Is (But Christmastime Is Here)’ in The Guardians of the Galaxy Holiday Special?",
+        "answers": [
+            "The Lumineers",
+            "Old 97’s",
+            "The Decemberists",
+            "Wilco"
+        ],
+        "correctAnswer": "Old 97’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Guardians of the Galaxy Holiday Special",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Guardians of the Galaxy Holiday Special",
+            "2022",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+        ]
+    },
+    {
+        "id": "film_15471",
+        "question": "What object are Thanos and the other factions pursuing in LEGO Marvel Guardians of the Galaxy: The Thanos Threat?",
+        "answers": [
+            "The Orb",
+            "The Tesseract",
+            "The Build Stone",
+            "The Infinity Gauntlet"
+        ],
+        "correctAnswer": "The Build Stone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+            "2017",
+            "Storyline",
+            "Source: https://tv.apple.com/gb/movie/lego-marvel-guardians-of-the-galaxy-the-thanos-threat/umc.cmc.i6b1o31wv0tvp4z9cw044h7d"
+        ]
+    },
+    {
+        "id": "film_15472",
+        "question": "What is Baby Groot growing in at the start of Groot’s First Steps?",
+        "answers": [
+            "A seed tray",
+            "A glass tank",
+            "A plant pot",
+            "A tree trunk"
+        ],
+        "correctAnswer": "A plant pot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot’s First Steps",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot’s First Steps",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15473",
+        "question": "What food do the miniature aliens discover Groot can provide in The Little Guy?",
+        "answers": [
+            "Seeds",
+            "Mushrooms",
+            "Leaves",
+            "Berries"
+        ],
+        "correctAnswer": "Leaves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Little Guy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: The Little Guy",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15474",
+        "question": "What does the shape-shifting being do when it encounters Groot in Groot’s Pursuit?",
+        "answers": [
+            "It puts him to sleep",
+            "It freezes him",
+            "It makes him invisible",
+            "It imitates him"
+        ],
+        "correctAnswer": "It imitates him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot’s Pursuit",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot’s Pursuit",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15475",
+        "question": "What kind of bath causes leaves to sprout all over Groot in Groot Takes a Bath?",
+        "answers": [
+            "An ice bath",
+            "A bubble bath",
+            "A mud bath",
+            "A saltwater bath"
+        ],
+        "correctAnswer": "A mud bath",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot Takes a Bath",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot Takes a Bath",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15476",
+        "question": "Which Guardian discovers Groot working on his picture in Magnum Opus?",
+        "answers": [
+            "Drax",
+            "Gamora",
+            "Rocket",
+            "Mantis"
+        ],
+        "correctAnswer": "Rocket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Magnum Opus",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Magnum Opus",
+            "2022",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15477",
+        "question": "What does Groot find and look after in Are You My Groot?",
+        "answers": [
+            "A baby bird",
+            "A baby raccoon",
+            "A robot dog",
+            "A lizard"
+        ],
+        "correctAnswer": "A baby bird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Are You My Groot?",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Are You My Groot?",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15478",
+        "question": "Which sense does Groot gain when he attaches a prosthetic nose in Groot Noses Around?",
+        "answers": [
+            "Sight",
+            "Taste",
+            "Hearing",
+            "Smell"
+        ],
+        "correctAnswer": "Smell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot Noses Around",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot Noses Around",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15479",
+        "question": "What does Groot build in his own likeness in Groot’s Snow Day?",
+        "answers": [
+            "A sled",
+            "A snowman",
+            "An igloo",
+            "An ice castle"
+        ],
+        "correctAnswer": "A snowman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot’s Snow Day",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot’s Snow Day",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15480",
+        "question": "What treat does Groot try to buy in Groot’s Sweet Treat?",
+        "answers": [
+            "Chocolate cake",
+            "Popcorn",
+            "Ice cream",
+            "Candy floss"
+        ],
+        "correctAnswer": "Ice cream",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot’s Sweet Treat",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot’s Sweet Treat",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    },
+    {
+        "id": "film_15481",
+        "question": "Who voices the Watcher in Groot and the Great Prophecy?",
+        "answers": [
+            "Bradley Cooper",
+            "Jeffrey Wright",
+            "Josh Brolin",
+            "Vin Diesel"
+        ],
+        "correctAnswer": "Jeffrey Wright",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Groot and the Great Prophecy",
+        "category": "Film",
+        "tags": [
+            "Guardians of the Galaxy franchise",
+            "Film: Groot and the Great Prophecy",
+            "2023",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
+        ]
+    }
+];
