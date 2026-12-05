@@ -266,3 +266,7 @@ Dolphin Tale (2011), Dolphin Tale 2 (2014). 25 questions, IDs `film_14235`–`fi
 ### Pack 907 — Downton Abbey
 
 Downton Abbey (2019 film) (2019), Downton Abbey: A New Era (2022), Downton Abbey: The Grand Finale (2025). 40 questions, IDs `film_14260`–`film_14299`. Covers all three theatrical films, with the royal visit, staff takeover, Barrow and Ellis, the villa and sound-film subplots, Violet’s death, Mary’s divorce, the Levinson losses and the transfer of the estate. The existing television-related performer question tests a separate fact, and television episodes and specials remain outside film scope.
+
+### Pack 909 — Dumb and Dumber
+
+Dumb and Dumber (1994), Dumb and Dumberer: When Harry Met Lloyd (2003), Dumb and Dumber To (2014). 37 questions, IDs `film_14300`–`film_14336`. Covers the original road trip and kidnapping, the high-school prequel and its grant scam, and the sequel’s adoption, convention and kidney storylines. Includes supporting cast, production, songs, scores and the original film’s MTV recognition. The animated television series remains separate. No same-fact candidates surfaced in the franchise search.
