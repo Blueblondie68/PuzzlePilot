@@ -446,3 +446,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 959 — Horrible Bosses
 
 16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.
+
+### Pack 961 — Hostel
+
+18 new questions, IDs `film_15798`–`film_15815`. Covers all three features, including the separate Las Vegas story, recurring characters, Czech locations and the original composer. Ending variants are specified where relevant.
