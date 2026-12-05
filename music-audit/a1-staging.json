@@ -1,7 +1,7 @@
 {
   "artist": "A1",
   "proposedPack": 838,
-  "status": "136 written candidates; not connected. Targeted factual verification and archive alias review completed; outstanding items held pending final sign-off.",
+  "status": "131 written questions retained after targeted verification; 5 research candidates held. Not connected; photograph pending. Await final connection approval.",
   "originalPacks": [
     749,
     819,
@@ -249,7 +249,7 @@
       "id": "music_21466",
       "category": "Music",
       "topic": "A1",
-      "question": "In which year did Paul Marazzi return to A1's line-up?",
+      "question": "In which year did A1's original four-member line-up reunite for their 20th-anniversary tour?",
       "answers": [
         "2014",
         "2010",
@@ -264,7 +264,7 @@
         "Artist: A1",
         "Pop",
         "History",
-        "Source: https://www.philstar.com/the-freeman/cebu-entertainment/2018/10/28/1863729/a1-officially-back-together-band/amp/"
+        "Source: https://npsmusic.no/a1-er-gjenforent-med-paul-marazzi-klar-for-asiaturne-og-har-20-ars-jubileum/"
       ],
       "dailyEligible": true
     },
@@ -297,12 +297,12 @@
       "topic": "A1",
       "question": "Which BRIT Award did A1 win in 2001?",
       "answers": [
-        "British Breakthrough Act",
+        "Best British Newcomer",
         "British Group",
         "British Single",
         "British Album"
       ],
-      "correctAnswer": "British Breakthrough Act",
+      "correctAnswer": "Best British Newcomer",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -310,7 +310,7 @@
         "Artist: A1",
         "Pop",
         "Awards",
-        "Source: https://www.brits.co.uk/history/the-brits-2001/"
+        "Source: https://www.capitalfm.com/events/brits/news/british-breakthrough-act-past-winners-videos/"
       ],
       "dailyEligible": true
     },
@@ -839,7 +839,7 @@
         "Artist: A1",
         "Pop",
         "Albums",
-        "Source: https://en.wikipedia.org/wiki/A1_discography"
+        "Source: https://music.apple.com/us/album/caught-in-the-middle-the-collection/1100662756"
       ],
       "dailyEligible": true
     },
@@ -2066,7 +2066,7 @@
       "id": "music_21545",
       "category": "Music",
       "topic": "A1",
-      "question": "Who joined Christian Ingebrigtsen on his solo single In Love with an Angel?",
+      "question": "Who recorded In Love with an Angel as a duet with Christian Ingebrigtsen?",
       "answers": [
         "Maria Arredondo",
         "Annie Khalid",
@@ -2081,30 +2081,7 @@
         "Artist: A1",
         "Pop",
         "Solo singles",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "id": "music_21546",
-      "category": "Music",
-      "topic": "A1",
-      "question": "For which Disney animated film did Christian Ingebrigtsen perform Phil Collins' songs in Norwegian?",
-      "answers": [
-        "Tarzan",
-        "Brother Bear",
-        "The Lion King",
-        "Atlantis: The Lost Empire"
-      ],
-      "correctAnswer": "Brother Bear",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "A1",
-        "Artist: A1",
-        "Pop",
-        "Film music",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        "Source: https://www.bigbox.no/for-pressen/?action=details&id=1"
       ],
       "dailyEligible": true
     },
@@ -2151,29 +2128,6 @@
         "Pop",
         "Solo singles",
         "Source: https://www.officialcharts.com/artist/17106/ben-adams/"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "id": "music_21549",
-      "category": "Music",
-      "topic": "A1",
-      "question": "What was the name of the paid A1 subscription service launched by Sony Music in 2001?",
-      "answers": [
-        "Access All Areas",
-        "Backstage Pass",
-        "A1 Unlimited",
-        "Pop Access"
-      ],
-      "correctAnswer": "Access All Areas",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "A1",
-        "Artist: A1",
-        "Pop",
-        "History",
-        "Source: https://en.wikipedia.org/wiki/A1_(group)"
       ],
       "dailyEligible": true
     },
@@ -2518,30 +2472,7 @@
         "Artist: A1",
         "Pop",
         "Production",
-        "Source: https://www.qobuz.com/nl-nl/album/same-old-brand-new-you-a1/5099767056011"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "id": "music_21565",
-      "category": "Music",
-      "topic": "A1",
-      "question": "Which A1 song on Make It Good was co-written by Paul Marazzi, Terry Adams and Chesney Hawkes?",
-      "answers": [
-        "Crazy for Leaving You",
-        "One Last Song",
-        "Learn to Fly",
-        "Isn't It Cheap"
-      ],
-      "correctAnswer": "Isn't It Cheap",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "A1",
-        "Artist: A1",
-        "Pop",
-        "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+        "Source: https://en.wikipedia.org/wiki/The_A_List_(album)"
       ],
       "dailyEligible": true
     },
@@ -2569,29 +2500,6 @@
       "dailyEligible": true
     },
     {
-      "id": "music_21567",
-      "category": "Music",
-      "topic": "A1",
-      "question": "Which song marked Christian Ingebrigtsen's solo debut in May 2003?",
-      "answers": [
-        "Adorable",
-        "Things Are Gonna Change",
-        "Wonder of the World",
-        "Can't Give Up"
-      ],
-      "correctAnswer": "Things Are Gonna Change",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "A1",
-        "Artist: A1",
-        "Pop",
-        "Solo career",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
-      ],
-      "dailyEligible": true
-    },
-    {
       "id": "music_21568",
       "category": "Music",
       "topic": "A1",
@@ -2610,30 +2518,7 @@
         "Artist: A1",
         "Pop",
         "Film music",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
-      ],
-      "dailyEligible": true
-    },
-    {
-      "id": "music_21569",
-      "category": "Music",
-      "topic": "A1",
-      "question": "For which 2003 Disney sequel did Christian Ingebrigtsen perform music in Norwegian?",
-      "answers": [
-        "Peter Pan: Return to Never Land",
-        "The Little Mermaid II",
-        "Lady and the Tramp II",
-        "The Jungle Book 2"
-      ],
-      "correctAnswer": "The Jungle Book 2",
-      "difficulty": "Medium",
-      "tags": [
-        "Music",
-        "A1",
-        "Artist: A1",
-        "Pop",
-        "Film music",
-        "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        "Source: https://www.escunited.com/christian-ingebrigtsen-i-grew-up-dreaming-of-representing-norway-in-the-eurovision-as-a-songwriter/"
       ],
       "dailyEligible": true
     },
@@ -2725,7 +2610,7 @@
         "Artist: A1",
         "Pop",
         "Solo albums",
-        "Source: https://en.wikipedia.org/wiki/Ben_Adams"
+        "Source: https://music.apple.com/us/artist/ben-adams/1152102814"
       ],
       "dailyEligible": true
     },
@@ -3160,12 +3045,153 @@
     "Catalogue and credits expanded using album track listings; UK chart history reviewed against Official Charts; international release and solo catalogue sources recorded. Retain provisional questions until full factual verification.",
     "Norwegian primary charts identified at https://www.vglista.no/artister/a1/; detailed Norwegian peak checks pending. Rediscovered's Trust Me chart claim differs across secondary sources and is not used.",
     "UK singles and album peaks confirmed against Official Charts. Norwegian chart data checked against VG-lista and norwegiancharts.com; Trust Me peak remains excluded. 2026 release independently confirmed by Apple Music and tour promoter. Album credit details checked against track listings. Photo licence confirmed on Commons; image not downloaded.",
-    "Actual Dec 5 ZIP loaded via Node: 1,017 approved packs, 101,918 questions, 101,918 unique IDs, highest music ID 21455. Archive alias search found existing Celebrity Juice guest, Red Alert billing and Boys Are Back tour; no repeated fact among reviewed candidates. This is a targeted alias review, not an exhaustive semantic check. Artist's official discography includes Vinger (2021) and lists Paint Christmas White as 2006, conflicting with secondary 2005 date: question rephrased to omit year. Exact Apple Music edition confirms 15 tracks; Eurovisionworld confirms 2010 runner-up; Universal Music release confirms Worst Kept Secret reveal. All verified Norwegian peaks supported by norwegiancharts.com. More detailed solo and album credits added. Commons image page confirms CC BY-SA 2.0, Flickr review 12 Feb 2011; JPEG integration pending."
+    "Actual Dec 5 ZIP loaded via Node: 1,017 approved packs, 101,918 questions, 101,918 unique IDs, highest music ID 21455. Archive alias search found existing Celebrity Juice guest, Red Alert billing and Boys Are Back tour; no repeated fact among reviewed candidates. This is a targeted alias review, not an exhaustive semantic check. Artist's official discography includes Vinger (2021) and lists Paint Christmas White as 2006, conflicting with secondary 2005 date: question rephrased to omit year. Exact Apple Music edition confirms 15 tracks; Eurovisionworld confirms 2010 runner-up; Universal Music release confirms Worst Kept Secret reveal. All verified Norwegian peaks supported by norwegiancharts.com. More detailed solo and album credits added. Commons image page confirms CC BY-SA 2.0, Flickr review 12 Feb 2011; JPEG integration pending.",
+    "Official Charts and Norwegian chart archive crosschecked; album credits reviewed against track listings, Christian's official discography, retailer, concert and Eurovision sources. Award terminology amended to historical Best British Newcomer. Licence verified for A1 - MGP 2010.jpg, Ernst Vikne, CC BY-SA 2.0; not integrated."
   ],
   "heldForReview": [
-    "music_21549 — find contemporary independent confirmation of Sony subscription service",
-    "music_21466 — distinguish unofficial 2017 return from full reunion in 2018",
-    "music_21567 — establish whether first solo single was Things Are Gonna Change or In Love with an Angel",
-    "music_21456–21591 — full cross-bank exact wording and staging ID comparisons pending"
-  ]
+    "music_21546: Voice work confirmed; performance of Phil Collins songs requires more precise evidence.",
+    "music_21549: Contemporary corroboration of subscription service needed.",
+    "music_21565: Multiple tracks on the album share this songwriting team; ambiguous.",
+    "music_21567: Conflicting chronology of early solo singles.",
+    "music_21569: Film participation confirmed; precise music credit needs corroboration."
+  ],
+  "heldQuestions": [
+    {
+      "question": {
+        "id": "music_21546",
+        "category": "Music",
+        "topic": "A1",
+        "question": "For which Disney animated film did Christian Ingebrigtsen perform Phil Collins' songs in Norwegian?",
+        "answers": [
+          "Tarzan",
+          "Brother Bear",
+          "The Lion King",
+          "Atlantis: The Lost Empire"
+        ],
+        "correctAnswer": "Brother Bear",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "A1",
+          "Artist: A1",
+          "Pop",
+          "Film music",
+          "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        ],
+        "dailyEligible": true
+      },
+      "reason": "Voice work confirmed; performance of Phil Collins songs requires more precise evidence."
+    },
+    {
+      "question": {
+        "id": "music_21549",
+        "category": "Music",
+        "topic": "A1",
+        "question": "What was the name of the paid A1 subscription service launched by Sony Music in 2001?",
+        "answers": [
+          "Access All Areas",
+          "Backstage Pass",
+          "A1 Unlimited",
+          "Pop Access"
+        ],
+        "correctAnswer": "Access All Areas",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "A1",
+          "Artist: A1",
+          "Pop",
+          "History",
+          "Source: https://en.wikipedia.org/wiki/A1_(group)"
+        ],
+        "dailyEligible": true
+      },
+      "reason": "Contemporary corroboration of subscription service needed."
+    },
+    {
+      "question": {
+        "id": "music_21565",
+        "category": "Music",
+        "topic": "A1",
+        "question": "Which A1 song on Make It Good was co-written by Paul Marazzi, Terry Adams and Chesney Hawkes?",
+        "answers": [
+          "Crazy for Leaving You",
+          "One Last Song",
+          "Learn to Fly",
+          "Isn't It Cheap"
+        ],
+        "correctAnswer": "Isn't It Cheap",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "A1",
+          "Artist: A1",
+          "Pop",
+          "Songwriting",
+          "Source: https://en.wikipedia.org/wiki/Make_It_Good_(album)"
+        ],
+        "dailyEligible": true
+      },
+      "reason": "Multiple tracks on the album share this songwriting team; ambiguous."
+    },
+    {
+      "question": {
+        "id": "music_21567",
+        "category": "Music",
+        "topic": "A1",
+        "question": "Which song marked Christian Ingebrigtsen's solo debut in May 2003?",
+        "answers": [
+          "Adorable",
+          "Things Are Gonna Change",
+          "Wonder of the World",
+          "Can't Give Up"
+        ],
+        "correctAnswer": "Things Are Gonna Change",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "A1",
+          "Artist: A1",
+          "Pop",
+          "Solo career",
+          "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        ],
+        "dailyEligible": true
+      },
+      "reason": "Conflicting chronology of early solo singles."
+    },
+    {
+      "question": {
+        "id": "music_21569",
+        "category": "Music",
+        "topic": "A1",
+        "question": "For which 2003 Disney sequel did Christian Ingebrigtsen perform music in Norwegian?",
+        "answers": [
+          "Peter Pan: Return to Never Land",
+          "The Little Mermaid II",
+          "Lady and the Tramp II",
+          "The Jungle Book 2"
+        ],
+        "correctAnswer": "The Jungle Book 2",
+        "difficulty": "Medium",
+        "tags": [
+          "Music",
+          "A1",
+          "Artist: A1",
+          "Pop",
+          "Film music",
+          "Source: https://en.wikipedia.org/wiki/Christian_Ingebrigtsen"
+        ],
+        "dailyEligible": true
+      },
+      "reason": "Film participation confirmed; precise music credit needs corroboration."
+    }
+  ],
+  "validation": {
+    "archive": "5 December ZIP: 1017 packs; 101918 records and unique IDs; maximum music ID 21455. FNV-1a normalised question fingerprints for all 136 original candidate wordings compared with archive; zero matches. Two revised wordings checked directly; no matches.",
+    "otherStaging": "48 artist staging/verification/handover JSON files, 3795 question records, no candidate ID or normalised wording matches before final wording adjustments.",
+    "semantic": "Targeted alias review across archive, not exhaustive semantic equivalence; three related existing questions retained in packs 749,819,911.",
+    "held": 5,
+    "masterHead": "239dd023b31a7dbc701391ac38ab3b76ada0ad44"
+  }
 }
