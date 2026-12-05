@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Expanded chronological draft through November 2026 with additional Grammy, Golden Globe, UK chart and theatre research. Staging-local ID, wording and answer-format checks passed; full factual and cross-bank review outstanding. Not connected.",
+  "status": "Expanded draft through November 2026 with UK/US chart checks, Cold Heart, album tracks and missing titles. Original UK Your Song B-side corroborated by DJM DJS233 pressing records. Staging-local checks passed; cross-bank and full factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22222",
+    "last": "music_22259",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -678,7 +678,9 @@
         "Artist: Elton John",
         "Pop/Rock",
         "B-sides",
-        "Source: https://www.eltonjohn.com/stories/tumbleweed50"
+        "Source: https://www.eltonjohn.com/stories/tumbleweed50",
+        "Source: https://www.eltonography.com/singles/your_song.html",
+        "Source: https://eil.com/shop/moreinfo.asp?catalogid=115996"
       ],
       "dailyEligible": true
     },
@@ -14550,9 +14552,860 @@
         "Source: https://www.ram.ac.uk/profile/elton-john"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22223",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which lesser-known song from Blue Moves was sampled in Elton John and Dua Lipa's Cold Heart?",
+      "answers": [
+        "Where's the Shoorah?",
+        "Crazy Water",
+        "Boogie Pilgrim",
+        "Shoulder Holster"
+      ],
+      "correctAnswer": "Where's the Shoorah?",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22224",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed and designed the animated music video for Cold Heart?",
+      "answers": [
+        "Giles Martin",
+        "Raman Djafari",
+        "David LaChapelle",
+        "Russell Mulcahy"
+      ],
+      "correctAnswer": "Raman Djafari",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22225",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "For which Cirque du Soleil production did Elton John and Nick Littlemore co-write Whenever?",
+      "answers": [
+        "O",
+        "Mystère",
+        "Zarkana",
+        "Kà"
+      ],
+      "correctAnswer": "Zarkana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22226",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Dua Lipa song did Elton perform with her at his virtual AIDS Foundation Oscars party in 2021?",
+      "answers": [
+        "Levitating",
+        "Physical",
+        "New Rules",
+        "Love Again"
+      ],
+      "correctAnswer": "Love Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22227",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At what position did Cold Heart enter the UK singles chart in August 2021?",
+      "answers": [
+        "33",
+        "1",
+        "9",
+        "15"
+      ],
+      "correctAnswer": "33",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22228",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer collaborated with Elton John on the UK number one Merry Christmas in 2021?",
+      "answers": [
+        "Sam Smith",
+        "Ed Sheeran",
+        "George Ezra",
+        "Harry Styles"
+      ],
+      "correctAnswer": "Ed Sheeran",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/artist/21478/elton-john/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22229",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was Your Song's UK singles chart peak on its original 1971 release?",
+      "answers": [
+        "4",
+        "1",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22230",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Rocket Man reach in the UK singles chart on its original 1972 release?",
+      "answers": [
+        "1",
+        "5",
+        "9",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22231",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Crocodile Rock?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22232",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Daniel in 1973?",
+      "answers": [
+        "1",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22233",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of I'm Still Standing in 1983?",
+      "answers": [
+        "1",
+        "7",
+        "4",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22234",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK singles chart peak of Nikita in 1985?",
+      "answers": [
+        "1",
+        "7",
+        "12",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22235",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of the 1987 live version of Candle in the Wind?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "9"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22236",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Elton John's 1992 single The One?",
+      "answers": [
+        "2",
+        "10",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22237",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of the 1994 version of Don't Go Breaking My Heart with RuPaul?",
+      "answers": [
+        "1",
+        "3",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22238",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of I Want Love in 2001?",
+      "answers": [
+        "1",
+        "4",
+        "16",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22239",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many weeks did Honky Château originally spend at number one on the US Billboard 200?",
+      "answers": [
+        "5",
+        "2",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22240",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original Honky Château album?",
+      "answers": [
+        "Amy",
+        "Hercules",
+        "Mona Lisas and Mad Hatters",
+        "Salvation"
+      ],
+      "correctAnswer": "Hercules",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22241",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John album became the first album by any artist to debut at number one on the Billboard 200?",
+      "answers": [
+        "Honky Château",
+        "Caribou",
+        "Captain Fantastic and the Brown Dirt Cowboy",
+        "Goodbye Yellow Brick Road"
+      ],
+      "correctAnswer": "Captain Fantastic and the Brown Dirt Cowboy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22242",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who arranged the orchestral parts on Captain Fantastic and the Brown Dirt Cowboy?",
+      "answers": [
+        "Paul Buckmaster",
+        "Del Newman",
+        "George Martin",
+        "Gene Page"
+      ],
+      "correctAnswer": "Gene Page",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22243",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Tell Me When the ___ Blows.",
+      "answers": [
+        "Whistle",
+        "Wind",
+        "Storm",
+        "Horn"
+      ],
+      "correctAnswer": "Whistle",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22244",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Tower of ___.",
+      "answers": [
+        "London",
+        "Babel",
+        "Power",
+        "Gold"
+      ],
+      "correctAnswer": "Babel",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22245",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard Hot 100 peak of Elton John's original Sorry Seems to Be the Hardest Word?",
+      "answers": [
+        "1",
+        "3",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22246",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Toronto recording studio was used for the Blue Moves sessions?",
+      "answers": [
+        "Manta Sound",
+        "Metalworks",
+        "Phase One",
+        "Eastern Sound"
+      ],
+      "correctAnswer": "Eastern Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22247",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Between Seventeen and ___.",
+      "answers": [
+        "Twenty",
+        "Thirty",
+        "Nineteen",
+        "Eighteen"
+      ],
+      "correctAnswer": "Twenty",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22248",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Shoulder ___.",
+      "answers": [
+        "Blade",
+        "Holster",
+        "Pad",
+        "Strap"
+      ],
+      "correctAnswer": "Holster",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/blue-moves"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22249",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of The Fox?",
+      "answers": [
+        "2",
+        "6",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-fox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22250",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Heels of the ___.",
+      "answers": [
+        "Night",
+        "Storm",
+        "World",
+        "Wind"
+      ],
+      "correctAnswer": "Wind",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-fox"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22251",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John's Jump Up! album?",
+      "answers": [
+        "Chris Thomas",
+        "Gus Dudgeon",
+        "Clive Franks",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "Chris Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22252",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original US Billboard 200 peak of Jump Up!?",
+      "answers": [
+        "3",
+        "17",
+        "8",
+        "25"
+      ],
+      "correctAnswer": "17",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22253",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: Spiteful ___.",
+      "answers": [
+        "Heart",
+        "Man",
+        "Child",
+        "Woman"
+      ],
+      "correctAnswer": "Child",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/jump-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22254",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Sydney studio was used for Elton John's Breaking Hearts?",
+      "answers": [
+        "Albert Studios",
+        "Trafalgar Studios",
+        "Paradise Studios",
+        "301 Studios"
+      ],
+      "correctAnswer": "301 Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22255",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard 200 peak of Breaking Hearts?",
+      "answers": [
+        "20",
+        "2",
+        "7",
+        "35"
+      ],
+      "correctAnswer": "20",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/breaking-hearts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22256",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer joined Elton John on Chosen Family on The Lockdown Sessions?",
+      "answers": [
+        "Dua Lipa",
+        "Rina Sawayama",
+        "Miley Cyrus",
+        "Stevie Nicks"
+      ],
+      "correctAnswer": "Rina Sawayama",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://thelockdownsessions.eltonjohn.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22257",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Lil Nas X track appeared on Elton John's The Lockdown Sessions?",
+      "answers": [
+        "Industry Baby",
+        "Holiday",
+        "One of Me",
+        "Panini"
+      ],
+      "correctAnswer": "One of Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://thelockdownsessions.eltonjohn.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22258",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer collaborated with Elton John on Finish Line?",
+      "answers": [
+        "Lionel Richie",
+        "Billy Joel",
+        "Smokey Robinson",
+        "Stevie Wonder"
+      ],
+      "correctAnswer": "Stevie Wonder",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://thelockdownsessions.eltonjohn.com/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22259",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton John and Brandi Carlile record for The Lockdown Sessions?",
+      "answers": [
+        "Simple Things",
+        "The River Man",
+        "A Little Light",
+        "Never Too Late"
+      ],
+      "correctAnswer": "Simple Things",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://thelockdownsessions.eltonjohn.com/"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Further international charts, detailed tracks and B-sides, tours, awards, collaborators, missing titles and licensed pictures; review prior factual claims and source links; full cross-bank ID and semantic validation. Aggregate Grammy totals excluded due to differing treatment of honours."
+    "Further international charts, album tracks and B-sides, awards, collaborators and licensed pictures; full factual and source-link review and cross-bank ID and semantic validation. Original UK Your Song B-side resolved by DJM DJS233 pressing evidence."
   ]
 }
