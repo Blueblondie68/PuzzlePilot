@@ -705,5 +705,401 @@ module.exports = [
             "Storyline",
             "Source: https://www.disneyplus.com/en-gb/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285"
         ]
+    },
+    {
+        "id": "film_15300",
+        "question": "What is the name of Kristoff’s reindeer in Frozen (2013)?",
+        "answers": [
+            "Sitron",
+            "Bruni",
+            "Olaf",
+            "Sven"
+        ],
+        "correctAnswer": "Sven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15301",
+        "question": "Who voices Oaken, the shopkeeper, in Frozen (2013)?",
+        "answers": [
+            "Josh Gad",
+            "Santino Fontana",
+            "Alan Tudyk",
+            "Chris Williams"
+        ],
+        "correctAnswer": "Chris Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen",
+            "2013",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15302",
+        "question": "Who voices Grand Pabbie in Frozen (2013)?",
+        "answers": [
+            "Jonathan Groff",
+            "Alan Tudyk",
+            "Maurice LaMarche",
+            "Ciarán Hinds"
+        ],
+        "correctAnswer": "Ciarán Hinds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen",
+            "2013",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15303",
+        "question": "Who sings the pop version of ‘Let It Go’ over the end credits of Frozen (2013)?",
+        "answers": [
+            "Selena Gomez",
+            "Ariana Grande",
+            "Demi Lovato",
+            "Idina Menzel"
+        ],
+        "correctAnswer": "Demi Lovato",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen",
+            "2013",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+        ]
+    },
+    {
+        "id": "film_15304",
+        "question": "Which feature-film Oscar did Frozen (2013) win in addition to Original Song?",
+        "answers": [
+            "Original Score",
+            "Animated Feature Film",
+            "Visual Effects",
+            "Sound Editing"
+        ],
+        "correctAnswer": "Animated Feature Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen",
+            "2013",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2014"
+        ]
+    },
+    {
+        "id": "film_15305",
+        "question": "What form does the water spirit known as the Nokk take in Frozen II?",
+        "answers": [
+            "A horse",
+            "A reindeer",
+            "A bear",
+            "A salamander"
+        ],
+        "correctAnswer": "A horse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen II",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen II",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+        ]
+    },
+    {
+        "id": "film_15306",
+        "question": "Which Northuldra woman leads her people in the Enchanted Forest in Frozen II?",
+        "answers": [
+            "Yelena",
+            "Bulda",
+            "Iduna",
+            "Honeymaren"
+        ],
+        "correctAnswer": "Yelena",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen II",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen II",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+        ]
+    },
+    {
+        "id": "film_15307",
+        "question": "Who voices the Northuldra leader Yelena in Frozen II?",
+        "answers": [
+            "Kristen Bell",
+            "Evan Rachel Wood",
+            "Rachel Matthews",
+            "Martha Plimpton"
+        ],
+        "correctAnswer": "Martha Plimpton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen II",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen II",
+            "2019",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+        ]
+    },
+    {
+        "id": "film_15308",
+        "question": "Which Norwegian singer performs the mysterious vocal call Elsa hears in Frozen II?",
+        "answers": [
+            "Sigrid",
+            "Susanne Sundfør",
+            "Ane Brun",
+            "Aurora"
+        ],
+        "correctAnswer": "Aurora",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen II",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen II",
+            "2019",
+            "Music",
+            "Source: https://www.vanityfair.com/hollywood/2019/12/little-gold-men-frozen-2-songs"
+        ]
+    },
+    {
+        "id": "film_15309",
+        "question": "Who performs ‘All Is Found’ for the end credits of Frozen II?",
+        "answers": [
+            "Demi Lovato",
+            "Brandi Carlile",
+            "Evan Rachel Wood",
+            "Kacey Musgraves"
+        ],
+        "correctAnswer": "Kacey Musgraves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen II",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen II",
+            "2019",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Frozen_2"
+        ]
+    },
+    {
+        "id": "film_15310",
+        "question": "Which original song accompanies Elsa’s plans for Anna’s birthday in Frozen Fever?",
+        "answers": [
+            "When We’re Together",
+            "Ring in the Season",
+            "Making Today a Perfect Day",
+            "Some Things Never Change"
+        ],
+        "correctAnswer": "Making Today a Perfect Day",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Frozen Fever",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Frozen Fever",
+            "2015",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Frozen_Fever"
+        ]
+    },
+    {
+        "id": "film_15311",
+        "question": "What handmade item from Anna and Elsa’s childhood reveals that Olaf was already their holiday tradition in Olaf’s Frozen Adventure?",
+        "answers": [
+            "Gifts and drawings depicting Olaf",
+            "A crown made of fir branches",
+            "A scarf knitted for Sven",
+            "A wooden model of the castle"
+        ],
+        "correctAnswer": "Gifts and drawings depicting Olaf",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Olaf’s Frozen Adventure",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Olaf’s Frozen Adventure",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
+        ]
+    },
+    {
+        "id": "film_15312",
+        "question": "Which song closes the story after Olaf is reunited with Anna and Elsa in Olaf’s Frozen Adventure?",
+        "answers": [
+            "When We’re Together",
+            "Lost in the Woods",
+            "For the First Time in Forever",
+            "That Time of Year"
+        ],
+        "correctAnswer": "When We’re Together",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Olaf’s Frozen Adventure",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Olaf’s Frozen Adventure",
+            "2017",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Olaf%27s_Frozen_Adventure"
+        ]
+    },
+    {
+        "id": "film_15313",
+        "question": "Who provides the narration in Myth: A Frozen Tale?",
+        "answers": [
+            "Josh Gad",
+            "Evan Rachel Wood",
+            "Kristen Bell",
+            "Idina Menzel"
+        ],
+        "correctAnswer": "Evan Rachel Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Myth: A Frozen Tale",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Myth: A Frozen Tale",
+            "2019",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale"
+        ]
+    },
+    {
+        "id": "film_15314",
+        "question": "Who composed the score for the short Myth: A Frozen Tale?",
+        "answers": [
+            "Robert Lopez",
+            "Joseph Trapanese",
+            "Christophe Beck",
+            "Alan Menken"
+        ],
+        "correctAnswer": "Joseph Trapanese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Myth: A Frozen Tale",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Myth: A Frozen Tale",
+            "2019",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Myth:_A_Frozen_Tale"
+        ]
+    },
+    {
+        "id": "film_15315",
+        "question": "What food does Olaf briefly use for his nose in Once Upon a Snowman?",
+        "answers": [
+            "A parsnip",
+            "An apple",
+            "A cucumber",
+            "A sausage"
+        ],
+        "correctAnswer": "A sausage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Once Upon a Snowman",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Once Upon a Snowman",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman"
+        ]
+    },
+    {
+        "id": "film_15316",
+        "question": "Who co-directed Once Upon a Snowman with Trent Correy?",
+        "answers": [
+            "Chris Buck",
+            "Kevin Deters",
+            "Jeff Gipson",
+            "Dan Abraham"
+        ],
+        "correctAnswer": "Dan Abraham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Once Upon a Snowman",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: Once Upon a Snowman",
+            "2020",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Once_Upon_a_Snowman"
+        ]
+    },
+    {
+        "id": "film_15317",
+        "question": "What do Anna and Elsa initially want to make more comfortable in LEGO Frozen: Operation Puffins?",
+        "answers": [
+            "Kristoff’s sled",
+            "Their castle",
+            "The Northuldra camp",
+            "Oaken’s trading post"
+        ],
+        "correctAnswer": "Their castle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "LEGO Frozen: Operation Puffins",
+        "category": "Film",
+        "tags": [
+            "Frozen franchise",
+            "Film: LEGO Frozen: Operation Puffins",
+            "2025",
+            "Storyline",
+            "Source: https://www.disneyplus.com/browse/entity-bd54d1d3-5c5a-4c7d-a755-5b530e460285"
+        ]
     }
 ];

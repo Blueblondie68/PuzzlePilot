@@ -368,3 +368,5 @@ Expansion added 20 questions, IDs `film_15280`–`film_15299`, for 47 total. Exp
 ### Pack 931 — Frozen
 
 32 new questions, IDs `film_15125`–`film_15156`. Both released Disney animated features, the four narrative shorts, and the separately released LEGO Operation Puffins special. Northern Lights and Olaf Presents are episodic projects. The unrelated 2010 thriller and unreleased Disney sequels are outside this pack.
+
+Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Added both features’ supporting characters, voice cast, songs and original-film awards. Expanded each short and the LEGO special with additional plot, music or production details.
