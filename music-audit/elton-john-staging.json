@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 2006 with source-checked studio albums, music videos, theatre, residency and honours. Local ID, wording and answer-format checks passed. Cross-bank and final factual review outstanding. Not connected.",
+  "status": "Research draft expanded through 2015, with The Union, Gnomeo & Juliet, Pnau, The Diving Board, Million Dollar Piano and selected collaborations. New questions checked against official archive; staging-local ID, wording and answer-format checks passed. Full cross-bank and final factual review outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_22012",
+    "last": "music_22059",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -9720,9 +9720,1090 @@
         "Source: https://www.eltonjohn.com/elton-john"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22013",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opened Elton John's sixtieth birthday concert in 2007?",
+      "answers": [
+        "Sixty Years On",
+        "Your Song",
+        "The Greatest Discovery",
+        "Rocket Man"
+      ],
+      "correctAnswer": "Sixty Years On",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-birthday-celebrations-through-the-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22014",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which New York concert venue hosted Elton John's sixtieth birthday performance, which was also his sixtieth appearance there?",
+      "answers": [
+        "Radio City Music Hall",
+        "Madison Square Garden",
+        "Carnegie Hall",
+        "Beacon Theatre"
+      ],
+      "correctAnswer": "Madison Square Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/eltons-birthday-celebrations-through-the-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22015",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who produced Elton John and Leon Russell's 2010 album The Union?",
+      "answers": [
+        "Matt Still",
+        "Greg Penny",
+        "T Bone Burnett",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "T Bone Burnett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22016",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from The Union was nominated for a 2011 Grammy for Best Pop Collaboration with Vocals?",
+      "answers": [
+        "Hey Ahab",
+        "Monkey Suit",
+        "When Love Is Dying",
+        "If It Wasn't for Bad"
+      ],
+      "correctAnswer": "If It Wasn't for Bad",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22017",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Canadian musician contributed vocals to Gone to Shiloh on The Union?",
+      "answers": [
+        "Neil Young",
+        "Bryan Adams",
+        "Leonard Cohen",
+        "Gordon Lightfoot"
+      ],
+      "correctAnswer": "Neil Young",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22018",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Los Angeles recording studio hosted the sessions for The Union?",
+      "answers": [
+        "Sunset Sound",
+        "The Village",
+        "Capitol Studios",
+        "Sound City"
+      ],
+      "correctAnswer": "The Village",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22019",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the US Billboard 200 peak of The Union?",
+      "answers": [
+        "1",
+        "6",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22020",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song on The Union is titled after a pioneering country singer?",
+      "answers": [
+        "Gone to Shiloh",
+        "Hey Ahab",
+        "Monkey Suit",
+        "Jimmie Rodgers' Dream"
+      ],
+      "correctAnswer": "Jimmie Rodgers' Dream",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22021",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these songs was included as a deluxe-edition bonus track on The Union?",
+      "answers": [
+        "Mandalay Again",
+        "Hey Ahab",
+        "Monkey Suit",
+        "A Dream Come True"
+      ],
+      "correctAnswer": "Mandalay Again",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22022",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the title from The Union: Eight Hundred Dollar ___.",
+      "answers": [
+        "Suit",
+        "Shoes",
+        "Car",
+        "Watch"
+      ],
+      "correctAnswer": "Shoes",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-union"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22023",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Neil Young song did Elton John and Leon Russell perform at the 2010 MusiCares tribute to Young?",
+      "answers": [
+        "Heart of Gold",
+        "Harvest Moon",
+        "Helpless",
+        "Old Man"
+      ],
+      "correctAnswer": "Helpless",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/in-honor-of-leon-russell-1942-2016"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22024",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which closing track on The Union did Leon Russell write as a tribute to Elton and manager Johnny Barbis?",
+      "answers": [
+        "Never Too Old (To Hold Somebody)",
+        "When Love Is Dying",
+        "I Should Have Sent Roses",
+        "In the Hands of Angels"
+      ],
+      "correctAnswer": "In the Hands of Angels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/in-honor-of-leon-russell-1942-2016"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22025",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which television programme featured the final performance of Elton John and Leon Russell's joint 2010–2011 concert run?",
+      "answers": [
+        "Saturday Night Live",
+        "The Tonight Show",
+        "Later... with Jools Holland",
+        "The Late Show"
+      ],
+      "correctAnswer": "Saturday Night Live",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/in-honor-of-leon-russell-1942-2016"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22026",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton John induct Leon Russell into the Rock and Roll Hall of Fame?",
+      "answers": [
+        "2007",
+        "2011",
+        "2013",
+        "2015"
+      ],
+      "correctAnswer": "2011",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/stories/in-honor-of-leon-russell-1942-2016"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22027",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who duetted with Elton on Crocodile Rock for the Gnomeo & Juliet soundtrack?",
+      "answers": [
+        "Lady Gaga",
+        "Kylie Minogue",
+        "Nelly Furtado",
+        "Shakira"
+      ],
+      "correctAnswer": "Nelly Furtado",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22028",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer duetted with Elton on Hello Hello in the film Gnomeo & Juliet, although the soundtrack album used his solo version?",
+      "answers": [
+        "Nelly Furtado",
+        "Pink",
+        "Adele",
+        "Lady Gaga"
+      ],
+      "correctAnswer": "Lady Gaga",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22029",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song written by Elton John and Bernie Taupin for Gnomeo & Juliet has a gardening-themed title?",
+      "answers": [
+        "Love Builds a Garden",
+        "Flowers in the Window",
+        "Garden Party",
+        "The Garden of Eden"
+      ],
+      "correctAnswer": "Love Builds a Garden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22030",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer collaborated on the unused Gnomeo & Juliet song The Sky Is Falling?",
+      "answers": [
+        "Kate Nash",
+        "Lily Allen",
+        "Duffy",
+        "Amy Winehouse"
+      ],
+      "correctAnswer": "Lily Allen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22031",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which lyricist wrote the words to several unused Elton John songs for Gnomeo & Juliet, including Adventure?",
+      "answers": [
+        "Gary Osborne",
+        "Lee Hall",
+        "Tim Rice",
+        "Don Black"
+      ],
+      "correctAnswer": "Tim Rice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22032",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2008 film features Elton John's recording The Drover's Ballad?",
+      "answers": [
+        "The Duchess",
+        "The Reader",
+        "The Curious Case of Benjamin Button",
+        "Australia"
+      ],
+      "correctAnswer": "Australia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Film music",
+        "Source: https://www.eltonjohn.com/stories/gnomeo-juliet-turns-10"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22033",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Australian electronic music duo collaborated with Elton on Good Morning to the Night?",
+      "answers": [
+        "Pnau",
+        "The Presets",
+        "Empire of the Sun",
+        "The Avalanches"
+      ],
+      "correctAnswer": "Pnau",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22034",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Good Morning to the Night reach on the UK albums chart in 2012?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22035",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which two members of Pnau share songwriting credits on Good Morning to the Night?",
+      "answers": [
+        "Luke Steele and Chris Taylor",
+        "Julian Hamilton and Kim Moyes",
+        "Nick Littlemore and Peter Mayes",
+        "Robbie Chater and Tony Di Blasi"
+      ],
+      "correctAnswer": "Nick Littlemore and Peter Mayes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22036",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many tracks were on the original Good Morning to the Night album?",
+      "answers": [
+        "6",
+        "10",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22037",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these is a track on Elton John and Pnau's Good Morning to the Night?",
+      "answers": [
+        "Black Icy Stare",
+        "Dark Diamond",
+        "Blue Avenue",
+        "Whitewash County"
+      ],
+      "correctAnswer": "Black Icy Stare",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/discography/good-morning-to-the-night"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22038",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1974 Elton John B-side is sampled at the start of Pnau's Black Icy Stare?",
+      "answers": [
+        "Sick City",
+        "Cold Highway",
+        "House of Cards",
+        "Jack Rabbit"
+      ],
+      "correctAnswer": "Cold Highway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Remixes",
+        "Source: https://www.eltonjohn.com/stories/record-store-day-2018-clear-vinyl-release-of-elton-john-vs.-pnaus-good-morning-to-the-night-lp"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22039",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which soul musician played bass on Elton John's 2013 album The Diving Board?",
+      "answers": [
+        "Marcus Miller",
+        "Nathan East",
+        "Raphael Saadiq",
+        "Bootsy Collins"
+      ],
+      "correctAnswer": "Raphael Saadiq",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22040",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Motown percussionist contributed to The Diving Board?",
+      "answers": [
+        "Benny Benjamin",
+        "James Jamerson",
+        "Eddie Willis",
+        "Jack Ashford"
+      ],
+      "correctAnswer": "Jack Ashford",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22041",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opens the original edition of The Diving Board?",
+      "answers": [
+        "Oceans Away",
+        "Home Again",
+        "Voyeur",
+        "My Quicksand"
+      ],
+      "correctAnswer": "Oceans Away",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22042",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many short instrumental tracks titled Dream appear on the original edition of The Diving Board?",
+      "answers": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22043",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was included as a studio bonus track on the deluxe edition of The Diving Board?",
+      "answers": [
+        "Home Again",
+        "Oceans Away",
+        "Candlelit Bedroom",
+        "Voyeur"
+      ],
+      "correctAnswer": "Candlelit Bedroom",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22044",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Los Angeles studio were the three live bonus tracks on The Diving Board recorded?",
+      "answers": [
+        "Sunset Sound",
+        "The Village",
+        "Sound City",
+        "Capitol Studios"
+      ],
+      "correctAnswer": "Capitol Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22045",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of The Diving Board?",
+      "answers": [
+        "3",
+        "1",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22046",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John title: A Town Called ___.",
+      "answers": [
+        "Hope",
+        "Jubilee",
+        "Mercy",
+        "Freedom"
+      ],
+      "correctAnswer": "Jubilee",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/the-diving-board"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22047",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrument manufacturer built the piano for Elton John's Million Dollar Piano residency?",
+      "answers": [
+        "Steinway & Sons",
+        "Bösendorfer",
+        "Yamaha",
+        "Kawai"
+      ],
+      "correctAnswer": "Yamaha",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22048",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opened the original Million Dollar Piano set list?",
+      "answers": [
+        "Your Song",
+        "Rocket Man",
+        "Bennie and the Jets",
+        "The Bitch Is Back"
+      ],
+      "correctAnswer": "The Bitch Is Back",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22049",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from The Union featured in the original Million Dollar Piano set list?",
+      "answers": [
+        "Hey Ahab",
+        "Monkey Suit",
+        "Gone to Shiloh",
+        "If It Wasn't for Bad"
+      ],
+      "correctAnswer": "Hey Ahab",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22050",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Elton originally perform in tribute to Elizabeth Taylor during the Million Dollar Piano residency?",
+      "answers": [
+        "Tiny Dancer",
+        "Blue Eyes",
+        "Levon",
+        "Your Song"
+      ],
+      "correctAnswer": "Blue Eyes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22051",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song replaced Blue Eyes in the Million Dollar Piano set list in October 2012?",
+      "answers": [
+        "Daniel",
+        "Sacrifice",
+        "Empty Garden (Hey Hey Johnny)",
+        "Candle in the Wind"
+      ],
+      "correctAnswer": "Empty Garden (Hey Hey Johnny)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Concerts",
+        "Source: https://www.eltonjohn.com/stories/elton-says-goodbye-to-the-million-dollar-piano"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22052",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Kanye West track features Elton John on piano and backing vocals?",
+      "answers": [
+        "Power",
+        "Runaway",
+        "Lost in the World",
+        "All of the Lights"
+      ],
+      "correctAnswer": "All of the Lights",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22053",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Queens of the Stone Age track features Elton John playing piano?",
+      "answers": [
+        "Fairweather Friends",
+        "My God Is the Sun",
+        "I Sat by the Ocean",
+        "The Vampyre of Time and Memory"
+      ],
+      "correctAnswer": "Fairweather Friends",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22054",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On the title track of which 2013 Fall Out Boy album did Elton John sing?",
+      "answers": [
+        "American Beauty/American Psycho",
+        "Save Rock and Roll",
+        "Folie à Deux",
+        "Mania"
+      ],
+      "correctAnswer": "Save Rock and Roll",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22055",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which track on Hurts' 2013 album Exile features Elton John on piano?",
+      "answers": [
+        "Miracle",
+        "Blind",
+        "Help",
+        "The Road"
+      ],
+      "correctAnswer": "Help",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22056",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 2014 duet did Elton John record with Gary Barlow?",
+      "answers": [
+        "Let Me Go",
+        "Since I Saw You Last",
+        "Jump",
+        "Face to Face"
+      ],
+      "correctAnswer": "Face to Face",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22057",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which award was presented to Elton John as its inaugural recipient in September 2013?",
+      "answers": [
+        "BRITs Icon Award",
+        "BRITs Rising Star Award",
+        "BRIT Billion Award",
+        "Mercury Prize"
+      ],
+      "correctAnswer": "BRITs Icon Award",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22058",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which American music festival did Elton John perform at in June 2014, his first US music festival appearance?",
+      "answers": [
+        "Coachella",
+        "Bonnaroo",
+        "Lollapalooza",
+        "Austin City Limits"
+      ],
+      "correctAnswer": "Bonnaroo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22059",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the name of Elton John's weekly radio programme launched on Apple Music in 2015?",
+      "answers": [
+        "Rocket Radio",
+        "The Elton Hour",
+        "Rocket Hour",
+        "Rocket Man Live"
+      ],
+      "correctAnswer": "Rocket Hour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations and history",
+        "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–2006 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage; Red Piano show count omitted due to inconsistent official totals; chronological 2007 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
+    "Early singles and pre-fame recordings; detailed 1970–2015 tracks, B-sides, chart history, concerts, awards and collaborations; further theatre and film coverage including 2009 Tony awards; Red Piano show count unresolved; chronological 2016 onward; international charts; licensed pictures; full factual and semantic cross-bank duplicate validation including film and collaborator packs."
   ]
 }
