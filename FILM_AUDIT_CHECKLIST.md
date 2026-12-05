@@ -242,3 +242,7 @@ Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Ang
 ### Pack 895 — The Croods
 
 The Croods (2013), The Croods: A New Age (2020), Dear Diary: World’s First Pranks (2021), Family Movie Night: Little Red Bronana Bread (2021). 31 questions, IDs `film_14009`–`film_14039`. Covers both features and the two franchise shorts released with the second film. Includes the cave and tar-flow storylines, the Betterman feud, the water and banana subplots, cast, music and awards. The home-video extra To: Gerard is a separate DreamWorks short. The two television series remain separate. Franchise title and character checks found no matching facts.
+
+### Pack 897 — Deadpool
+
+Deadpool (2016), Deadpool: No Good Deed (2017), Deadpool 2 (2018), Once Upon a Deadpool (2018), Deadpool & Wolverine (2024). 38 questions, IDs `film_14040`–`film_14077`. Covers all three Deadpool-led features, the theatrically shown No Good Deed and the new material in Once Upon a Deadpool. X-Men Origins: Wolverine remains an X-Men-led title. Deadpool and Korg React is an advertisement for Free Guy. The existing director crossover and Blade-in-the-Void question were left out of the new facts.
