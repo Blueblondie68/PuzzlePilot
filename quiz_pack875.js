@@ -969,5 +969,775 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
         ]
+    },
+    {
+        "id": "film_14337",
+        "question": "What does Tanana call the place Kenai must find to become human again in Brother Bear?",
+        "answers": [
+            "The meadow where the caribou cross the ice",
+            "The glacier where the eagles leave their nests",
+            "The mountain where the lights touch the earth",
+            "The valley where the shadow swallows the river"
+        ],
+        "correctAnswer": "The mountain where the lights touch the earth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Storyline",
+            "Source: https://www.imdb.com/title/tt0328880/plotsummary/"
+        ]
+    },
+    {
+        "id": "film_14338",
+        "question": "Who voices the elder Denahi, who looks back on the events of Brother Bear?",
+        "answers": [
+            "Paul Dooley",
+            "Pat Hingle",
+            "Harold Gould",
+            "David Ogden Stiers"
+        ],
+        "correctAnswer": "Harold Gould",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14339",
+        "question": "Who voices Kenai’s eldest brother, Sitka, in Brother Bear?",
+        "answers": [
+            "Jason Marsden",
+            "Billy Campbell",
+            "Tate Donovan",
+            "D.B. Sweeney"
+        ],
+        "correctAnswer": "D.B. Sweeney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14340",
+        "question": "Which Seinfeld actor voices the old lady bear in Brother Bear?",
+        "answers": [
+            "Liz Sheridan",
+            "Julia Louis-Dreyfus",
+            "Barney Martin",
+            "Estelle Harris"
+        ],
+        "correctAnswer": "Estelle Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14341",
+        "question": "Who voices the female bear in the pair of sweethearts in Brother Bear?",
+        "answers": [
+            "Catherine O’Hara",
+            "Wendie Malick",
+            "Wanda Sykes",
+            "Pauley Perrette"
+        ],
+        "correctAnswer": "Pauley Perrette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14342",
+        "question": "Which Whose Line Is It Anyway? performer voices the male bear in the pair of sweethearts in Brother Bear?",
+        "answers": [
+            "Wayne Brady",
+            "Ryan Stiles",
+            "Greg Proops",
+            "Colin Mochrie"
+        ],
+        "correctAnswer": "Greg Proops",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14343",
+        "question": "Which former SCTV performers voice the moose Rutt and Tuke, respectively, in Brother Bear?",
+        "answers": [
+            "Rick Moranis and Dave Thomas",
+            "Rick Moranis and Eugene Levy",
+            "Eugene Levy and Joe Flaherty",
+            "John Candy and Martin Short"
+        ],
+        "correctAnswer": "Rick Moranis and Dave Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Voice cast",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14344",
+        "question": "Who served as art director on Disney’s Brother Bear?",
+        "answers": [
+            "Paul Felix",
+            "Robh Ruppel",
+            "Richard Vander Wende",
+            "Michael Giaimo"
+        ],
+        "correctAnswer": "Robh Ruppel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Production",
+            "Source: https://www.rottentomatoes.com/m/brother_bear/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14345",
+        "question": "Which state did the Brother Bear animation team visit to gather visual reference for its wilderness settings?",
+        "answers": [
+            "New Mexico",
+            "Vermont",
+            "Maine",
+            "Alaska"
+        ],
+        "correctAnswer": "Alaska",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Production",
+            "Source: https://am.animatedviews.com/BrotherBear.html"
+        ]
+    },
+    {
+        "id": "film_14346",
+        "question": "Which two cities hosted the initial limited US theatrical release of Brother Bear?",
+        "answers": [
+            "Chicago and Boston",
+            "New York and Los Angeles",
+            "San Francisco and Seattle",
+            "Miami and Atlanta"
+        ],
+        "correctAnswer": "New York and Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Production",
+            "Source: https://d23.com/a-to-z/brother-bear-film/"
+        ]
+    },
+    {
+        "id": "film_14347",
+        "question": "Which Phil Collins song cut from Brother Bear was included as a DVD extra?",
+        "answers": [
+            "Fishing Song",
+            "Look Through My Eyes",
+            "On My Way",
+            "No Way Out"
+        ],
+        "correctAnswer": "Fishing Song",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Home video",
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
+        ]
+    },
+    {
+        "id": "film_14348",
+        "question": "Which character was introduced in a deleted scene included on the Brother Bear DVD?",
+        "answers": [
+            "Bering the bear",
+            "Innoko the shaman",
+            "Muri the squirrel",
+            "Anda the moose"
+        ],
+        "correctAnswer": "Muri the squirrel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Home video",
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
+        ]
+    },
+    {
+        "id": "film_14349",
+        "question": "Which characters deliver an in-character commentary on the two-disc Brother Bear DVD?",
+        "answers": [
+            "Sitka and Denahi",
+            "Rutt and Tuke",
+            "Tanana and Tug",
+            "Kenai and Koda"
+        ],
+        "correctAnswer": "Rutt and Tuke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Home video",
+            "Source: https://www.awn.com/news/brother-bear-reborn-dvd"
+        ]
+    },
+    {
+        "id": "film_14350",
+        "question": "Which Phil Collins song from Brother Bear was promoted as a single with its own music video?",
+        "answers": [
+            "On My Way",
+            "Look Through My Eyes",
+            "Transformation",
+            "No Way Out"
+        ],
+        "correctAnswer": "Look Through My Eyes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Music",
+            "Source: https://disney.go.com/disneyrecords/Soundtracks/brotherbear/index.html"
+        ]
+    },
+    {
+        "id": "film_14351",
+        "question": "Which performer earned a voice acting Annie nomination for Brother Bear?",
+        "answers": [
+            "Michael Clarke Duncan",
+            "Jeremy Suarez",
+            "Joaquin Phoenix",
+            "Jason Raize"
+        ],
+        "correctAnswer": "Jeremy Suarez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
+        ]
+    },
+    {
+        "id": "film_14352",
+        "question": "Which Brother Bear song earned a Satellite Award nomination for Best Original Song?",
+        "answers": [
+            "Welcome",
+            "On My Way",
+            "No Way Out",
+            "Great Spirits"
+        ],
+        "correctAnswer": "Great Spirits",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
+        ]
+    },
+    {
+        "id": "film_14353",
+        "question": "In which craft did Rune Bennicke earn an Annie nomination for Brother Bear?",
+        "answers": [
+            "Animated effects",
+            "Film editing",
+            "Character design",
+            "Storyboarding"
+        ],
+        "correctAnswer": "Character design",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
+        ]
+    },
+    {
+        "id": "film_14354",
+        "question": "For which discipline did Brother Bear’s Jason Wolbert receive an Annie nomination?",
+        "answers": [
+            "Production design",
+            "Voice acting",
+            "Animated effects",
+            "Character animation"
+        ],
+        "correctAnswer": "Animated effects",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear#Awards_and_nominations"
+        ]
+    },
+    {
+        "id": "film_14355",
+        "question": "Which performing rights organisation recognised Mark Mancina’s work on Brother Bear with a 2004 film music award?",
+        "answers": [
+            "SOCAN",
+            "BMI",
+            "PRS for Music",
+            "SESAC"
+        ],
+        "correctAnswer": "BMI",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear",
+            "2003",
+            "Awards",
+            "Source: https://www.bmi.com/news/2004_bmi_film_tv_awards"
+        ]
+    },
+    {
+        "id": "film_14356",
+        "question": "What happens to Nita as a child that prompts Kenai to rescue her in a Brother Bear 2 flashback?",
+        "answers": [
+            "She is swept away by an avalanche",
+            "She gets caught in a hunter’s snare",
+            "She falls from a tree",
+            "She falls into icy water"
+        ],
+        "correctAnswer": "She falls into icy water",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14357",
+        "question": "What opens in the ground between Nita and Atka during their first attempt to marry in Brother Bear 2?",
+        "answers": [
+            "A hot spring",
+            "A den full of cubs",
+            "A sinkhole full of water",
+            "A fissure"
+        ],
+        "correctAnswer": "A fissure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14358",
+        "question": "On the eve of what event must Kenai and Nita burn the amulet at Hokani Falls in Brother Bear 2?",
+        "answers": [
+            "The winter solstice",
+            "The summer solstice",
+            "The spring equinox",
+            "The autumn equinox"
+        ],
+        "correctAnswer": "The spring equinox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14359",
+        "question": "What animals give Kenai, Koda and Nita trouble on their quest in Brother Bear 2?",
+        "answers": [
+            "Raccoons",
+            "Beavers",
+            "Otters",
+            "Porcupines"
+        ],
+        "correctAnswer": "Raccoons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14360",
+        "question": "What ability does Nita lose immediately after the amulet burns in Brother Bear 2?",
+        "answers": [
+            "She can no longer see the Northern Lights",
+            "She can no longer understand Kenai and Koda",
+            "She can no longer remember her childhood",
+            "She can no longer recognise Hokani Falls"
+        ],
+        "correctAnswer": "She can no longer understand Kenai and Koda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14361",
+        "question": "Whom does Koda privately ask to help Kenai become human again in Brother Bear 2?",
+        "answers": [
+            "His mother’s spirit",
+            "Chilkoot",
+            "Tanana",
+            "Innoko"
+        ],
+        "correctAnswer": "His mother’s spirit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14362",
+        "question": "Why does Koda go to the human village on his own in Brother Bear 2?",
+        "answers": [
+            "To lead Atka away from the wedding",
+            "To find the amulet maker",
+            "To find a ceremony for Sitka",
+            "To bring Nita back to Kenai"
+        ],
+        "correctAnswer": "To bring Nita back to Kenai",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14363",
+        "question": "Who throws Kenai off a cliff during the confrontation at the village in Brother Bear 2?",
+        "answers": [
+            "Bering",
+            "Chilkoot",
+            "Atka",
+            "Tug"
+        ],
+        "correctAnswer": "Atka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
+    },
+    {
+        "id": "film_14364",
+        "question": "Who voices Nita’s father Chilkoot and the character Bering in Brother Bear 2?",
+        "answers": [
+            "Jim Cummings",
+            "Frank Welker",
+            "Jeff Bennett",
+            "Corey Burton"
+        ],
+        "correctAnswer": "Jim Cummings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14365",
+        "question": "Who voices Atka, the villager who plans to marry Nita in Brother Bear 2?",
+        "answers": [
+            "Jeff Bennett",
+            "Jack Weber",
+            "Jim Cummings",
+            "Patrick Dempsey"
+        ],
+        "correctAnswer": "Jeff Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14366",
+        "question": "Which SCTV performer voices Anda, one of the female moose, in Brother Bear 2?",
+        "answers": [
+            "Robin Duke",
+            "Andrea Martin",
+            "Jayne Eastwood",
+            "Catherine O’Hara"
+        ],
+        "correctAnswer": "Andrea Martin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14367",
+        "question": "Who voices Nita’s Aunt Siqiniq in Brother Bear 2?",
+        "answers": [
+            "Kathy Najimy",
+            "Tress MacNeille",
+            "Wendie Malick",
+            "Andrea Martin"
+        ],
+        "correctAnswer": "Wendie Malick",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14368",
+        "question": "Who voices Nita’s Aunt Taqqiq in Brother Bear 2?",
+        "answers": [
+            "Wanda Sykes",
+            "Wendie Malick",
+            "Tress MacNeille",
+            "Kathy Najimy"
+        ],
+        "correctAnswer": "Kathy Najimy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Voice cast",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14369",
+        "question": "Who has the principal screenplay credit on Brother Bear 2?",
+        "answers": [
+            "Tab Murphy",
+            "Rich Burns",
+            "Don Hall",
+            "Chris Williams"
+        ],
+        "correctAnswer": "Rich Burns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0465925/fullcredits"
+        ]
+    },
+    {
+        "id": "film_14370",
+        "question": "Which composer is credited with the original score to Brother Bear 2?",
+        "answers": [
+            "John Debney",
+            "Joel McNeely",
+            "Dave Metzger",
+            "Mark Mancina"
+        ],
+        "correctAnswer": "Dave Metzger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Music",
+            "Source: https://movies.fandom.com/wiki/Brother_Bear_2/Credits"
+        ]
+    },
+    {
+        "id": "film_14371",
+        "question": "Which song appears both near the start of the Brother Bear 2 soundtrack album and in a reprise at its end?",
+        "answers": [
+            "It Will Be Me",
+            "Welcome to This Day",
+            "I Love You Too",
+            "Feels Like Home"
+        ],
+        "correctAnswer": "Welcome to This Day",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Brother Bear",
+        "category": "Film",
+        "tags": [
+            "Brother Bear franchise",
+            "Film: Brother Bear 2",
+            "2006",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Brother_Bear_2"
+        ]
     }
 ];
