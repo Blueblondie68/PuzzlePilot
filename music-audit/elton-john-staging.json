@@ -17565,6 +17565,24 @@
       "confirmedDuplicates": 0,
       "method": "Local semantic_screen.py word and character TF-IDF with same-answer and reciprocal matches; local input checksum 5578904 matched staging. Reviewed returned candidates, including generic chart template matches.",
       "notes": "No duplicates identified among candidates. Distinct Revamp cover versions, 2010 versus 2018 John Lewis advertisements, Kiki Dee's 1976 recording versus Rina Sawayama's 2023 performance, and different soundtrack chart peaks. Cumulative 540/668 screened; next music_22132. Lower-ranked candidates from some earlier batches remain outstanding; this is not exhaustive semantic clearance. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Broader full-archive similarity screen, questions 541–668",
+      "comparedStageBlob": "c37a29394141c74992e28babe7246a74469cb688",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "firstId": "music_22132",
+      "lastId": "music_22259",
+      "screenedStageQuestions": 128,
+      "archivePairCount": 13045504,
+      "flaggedCandidates": 1114,
+      "reviewedCandidates": 182,
+      "unreviewedCandidates": 932,
+      "confirmedDuplicates": 0,
+      "method": "Ran local semantic_screen.py against existing ZIP-derived bank.json. FNV-1a input checksum 4a3a6845 matched staging. Reviewed first two candidates per prompt (where present) and all candidates containing specified Elton-related artist/title keywords; union of 182 comparisons. Remaining lower-ranked comparisons not adjudicated.",
+      "notes": "No duplicate identified among reviewed comparisons. Distinct artists and recordings, release facts versus chart or production credits, and different award nominations. Cumulative 668/668 screened; lower-ranked candidates from this and earlier batches remain open. Do not mark exhaustive semantic clearance or connect live. No written question changes."
     }
   ]
 }
