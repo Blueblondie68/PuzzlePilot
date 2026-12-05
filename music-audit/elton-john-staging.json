@@ -16942,6 +16942,41 @@
         "status": "No Elton or Bernie Taupin named JPEG or playable question file found in tree. Other file contents not yet exhaustively checked."
       },
       "notes": "Selected twelve film packs, not entire film branch. Exact comparison used extracted literal question and ID fields. Other film and soap packs and wider picture file contents still require comparison. No question changes."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Additional held film pack literal-question and explicit-ID comparisons",
+      "comparedStageBlob": "9b438b4aa95667cdd0c5b088f644d8cd609f22e1",
+      "branch": "film-franchise-audits",
+      "packCounts": {
+        "707": 287,
+        "708": 195,
+        "709": 362,
+        "710": 412,
+        "718": 341,
+        "722": 243,
+        "726": 184,
+        "730": 279,
+        "735": 270,
+        "739": 151,
+        "764": 333,
+        "766": 233,
+        "768": 219,
+        "770": 168,
+        "772": 208,
+        "774": 198
+      },
+      "questions": 4083,
+      "exactNormalizedWordingConflicts": 0,
+      "explicitIdConflicts": 0,
+      "relatedFacts": [
+        {
+          "id": "film_0355",
+          "fact": "Elton John performs Runaway Train with Eric Clapton on Lethal Weapon 3 soundtrack",
+          "result": "Distinct from music_21877 (Olle Romo songwriting credit) and music_21885 (organ solo). film_0489 uses Elton as distractor only."
+        }
+      ],
+      "notes": "All 16 files yielded equal numbers of literal question and ID fields. A larger multi-file request exceeded connector call limit; retried in batches of eight. Together with preceding 12-pack screen, 28 of 144 changed film pack files have been checked. Remaining film files, soap files and picture contents not yet compared. No full semantic signoff."
     }
   ]
 }
