@@ -442,3 +442,7 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 957 — Hoodwinked
 
 17 new questions, IDs `film_15765`–`film_15781`. Both released animated features, covering the investigation structure, the recipe theft and the Hansel and Gretel sequel, principal voice cast, production and music.
+
+### Pack 959 — Horrible Bosses
+
+16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.
