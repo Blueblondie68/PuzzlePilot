@@ -414,3 +414,5 @@ Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Exp
 ### Pack 951 — Home Alone
 
 32 new questions, IDs `film_15563`–`film_15594`. All six released features, including both television films and the Disney+ entry. Covers the separate families, disguises and misadventures, the original film’s Oscar recognition and the New York locations. Advertisements and the independent web-series appearance remain outside the pack.
+
+Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Expanded all six films with supporting cast, transport mix-ups, filming and music. Outstanding research includes the later television films’ score releases and fuller home-video production records.

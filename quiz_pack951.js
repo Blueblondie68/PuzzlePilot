@@ -705,5 +705,379 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
         ]
+    },
+    {
+        "id": "film_15629",
+        "question": "Who is accidentally counted as Kevin before the airport vans leave in Home Alone?",
+        "answers": [
+            "Kevin’s cousin Rod",
+            "Kevin’s brother Buzz",
+            "Cousin Fuller",
+            "Neighbour Mitch Murphy"
+        ],
+        "correctAnswer": "Neighbour Mitch Murphy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15630",
+        "question": "Who plays Kevin’s neighbour Marley in Home Alone?",
+        "answers": [
+            "Bill Erwin",
+            "Roberts Blossom",
+            "John Heard",
+            "Gerry Bamman"
+        ],
+        "correctAnswer": "Roberts Blossom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE"
+        ]
+    },
+    {
+        "id": "film_15631",
+        "question": "Which Culkin brother appears as Kevin’s cousin Fuller in Home Alone?",
+        "answers": [
+            "Kieran Culkin",
+            "Rory Culkin",
+            "Christian Culkin",
+            "Shane Culkin"
+        ],
+        "correctAnswer": "Kieran Culkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15632",
+        "question": "Who wrote and produced Home Alone (1990)?",
+        "answers": [
+            "Chris Columbus",
+            "Raja Gosnell",
+            "John Candy",
+            "John Hughes"
+        ],
+        "correctAnswer": "John Hughes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Production",
+            "Source: https://catalog.afi.com/Film/58544-HOME-ALONE"
+        ]
+    },
+    {
+        "id": "film_15633",
+        "question": "Who earned an Original Score Oscar nomination for Home Alone (1990)?",
+        "answers": [
+            "Bruce Broughton",
+            "Danny Elfman",
+            "John Williams",
+            "Alan Silvestri"
+        ],
+        "correctAnswer": "John Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone",
+            "1990",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/1991"
+        ]
+    },
+    {
+        "id": "film_15634",
+        "question": "Why does Kevin get on the wrong flight in Home Alone 2: Lost in New York?",
+        "answers": [
+            "He boards using a forged ticket",
+            "An airline employee sends him to the wrong gate after he checks in",
+            "He wants to see New York",
+            "He follows a stranger dressed like his father"
+        ],
+        "correctAnswer": "He follows a stranger dressed like his father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15635",
+        "question": "Where does the Pigeon Lady take Kevin to listen to the orchestra in Home Alone 2: Lost in New York?",
+        "answers": [
+            "The Metropolitan Opera House",
+            "Madison Square Garden",
+            "Radio City Music Hall",
+            "Carnegie Hall"
+        ],
+        "correctAnswer": "Carnegie Hall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15636",
+        "question": "Who plays the proprietor of Duncan’s Toy Chest in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Rob Schneider",
+            "Tim Curry",
+            "Eddie Bracken",
+            "John Heard"
+        ],
+        "correctAnswer": "Eddie Bracken",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15637",
+        "question": "Who plays the hotel bellman Cedric in Home Alone 2: Lost in New York?",
+        "answers": [
+            "Tim Curry",
+            "Rob Schneider",
+            "Devin Ratray",
+            "Dana Ivey"
+        ],
+        "correctAnswer": "Rob Schneider",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 2: Lost in New York",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 2: Lost in New York",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+        ]
+    },
+    {
+        "id": "film_15638",
+        "question": "Who plays the burglars’ leader Peter Beaupre in Home Alone 3?",
+        "answers": [
+            "Lenny von Dohlen",
+            "Olek Krupa",
+            "David Thornton",
+            "Daniel Stern"
+        ],
+        "correctAnswer": "Olek Krupa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_3"
+        ]
+    },
+    {
+        "id": "film_15639",
+        "question": "Which Illinois city provided the exterior of Mrs Hess’s home in Home Alone 3?",
+        "answers": [
+            "Springfield",
+            "Evanston",
+            "Peoria",
+            "Rockford"
+        ],
+        "correctAnswer": "Evanston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 3",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 3",
+            "1997",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0119303/locations/?item=lc1285837"
+        ]
+    },
+    {
+        "id": "film_15640",
+        "question": "Who plays Natalie, Peter McCallister’s wealthy girlfriend, in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Barbara Babcock",
+            "Clare Carey",
+            "Missi Pyle",
+            "Joanna Going"
+        ],
+        "correctAnswer": "Joanna Going",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15641",
+        "question": "Who plays Natalie’s butler Prescott in Home Alone 4: Taking Back the House?",
+        "answers": [
+            "Gideon Jacobs",
+            "French Stewart",
+            "Jason Beghe",
+            "Erick Avari"
+        ],
+        "correctAnswer": "Erick Avari",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone 4: Taking Back the House",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone 4: Taking Back the House",
+            "2002",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone_4:_Taking_Back_the_House"
+        ]
+    },
+    {
+        "id": "film_15642",
+        "question": "In which US state is the Baxters’ new house in Home Alone: The Holiday Heist?",
+        "answers": [
+            "New Hampshire",
+            "Vermont",
+            "Maine",
+            "Massachusetts"
+        ],
+        "correctAnswer": "Maine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
+        ]
+    },
+    {
+        "id": "film_15643",
+        "question": "Who plays Finn’s sister Alexis in Home Alone: The Holiday Heist?",
+        "answers": [
+            "Ellie Harvie",
+            "Jodelle Ferland",
+            "Molly Parker",
+            "Debi Mazar"
+        ],
+        "correctAnswer": "Jodelle Ferland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Alone: The Holiday Heist",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Alone: The Holiday Heist",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Alone:_The_Holiday_Heist"
+        ]
+    },
+    {
+        "id": "film_15644",
+        "question": "Who plays Jeff McKenzie in Home Sweet Home Alone?",
+        "answers": [
+            "Kenan Thompson",
+            "Andy Daly",
+            "Pete Holmes",
+            "Rob Delaney"
+        ],
+        "correctAnswer": "Rob Delaney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
+    },
+    {
+        "id": "film_15645",
+        "question": "Who plays Max’s mother Carol in Home Sweet Home Alone?",
+        "answers": [
+            "Ellie Kemper",
+            "Aisling Bea",
+            "Catherine O’Hara",
+            "Ally Maki"
+        ],
+        "correctAnswer": "Aisling Bea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Home Sweet Home Alone",
+        "category": "Film",
+        "tags": [
+            "Home Alone franchise",
+            "Film: Home Sweet Home Alone",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+        ]
     }
 ];
