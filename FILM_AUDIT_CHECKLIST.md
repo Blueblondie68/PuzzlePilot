@@ -506,3 +506,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 979 — Ip Man
 
 26 new questions, IDs `film_16106`–`film_16131`. Covers the four Donnie Yen films and Master Z, plus the independently produced Legend Is Born, Final Fight, The Grandmaster and Kung Fu Master. Later independent streaming adaptations such as Awakening, Four Kings and Crisis Time need their own documentation pass.
+
+### Pack 981 — Jackass
+
+14 new questions, IDs `film_16132`–`film_16145`. Covers the five main features through Best and Last, the three .5 companion films and both Bad Grandpa releases. Episodic television and solo cast projects remain outside this film pack.
