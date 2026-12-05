@@ -815,5 +815,357 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
         ]
+    },
+    {
+        "id": "film_14828",
+        "question": "What do Harry and Lloyd put in Joe Mentalino’s burger at the roadside diner in Dumb and Dumber?",
+        "answers": [
+            "Chilli peppers",
+            "Mustard powder",
+            "Horseradish",
+            "Pickled onions"
+        ],
+        "correctAnswer": "Chilli peppers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+        ]
+    },
+    {
+        "id": "film_14829",
+        "question": "What does Harry find has happened to his parakeet Petey after the criminals enter his flat in Dumb and Dumber?",
+        "answers": [
+            "Someone has cut off its head",
+            "It has escaped through a window",
+            "It has been dyed green",
+            "Someone has switched it for a pigeon"
+        ],
+        "correctAnswer": "Someone has cut off its head",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+        ]
+    },
+    {
+        "id": "film_14830",
+        "question": "Who plays Joe Mentalino, one of the criminals following Harry and Lloyd in Dumb and Dumber?",
+        "answers": [
+            "Harland Williams",
+            "Charles Rocket",
+            "Mike Starr",
+            "Joe Baker"
+        ],
+        "correctAnswer": "Mike Starr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+        ]
+    },
+    {
+        "id": "film_14831",
+        "question": "Who plays the state trooper who stops the dog-shaped van in Dumb and Dumber?",
+        "answers": [
+            "Mike Starr",
+            "Cameron Bancroft",
+            "Harland Williams",
+            "Cam Neely"
+        ],
+        "correctAnswer": "Harland Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+        ]
+    },
+    {
+        "id": "film_14832",
+        "question": "Which Estes Park hotel was used for scenes set at the film’s Aspen hotel in Dumb and Dumber?",
+        "answers": [
+            "The Broadmoor",
+            "The Brown Palace Hotel",
+            "The Hotel Jerome",
+            "The Stanley Hotel"
+        ],
+        "correctAnswer": "The Stanley Hotel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0109686/locations?item=lc0096401"
+        ]
+    },
+    {
+        "id": "film_14833",
+        "question": "Which Canadian band has its song ‘Mmm Mmm Mmm Mmm’ on the Dumb and Dumber soundtrack?",
+        "answers": [
+            "The Tragically Hip",
+            "Barenaked Ladies",
+            "Crash Test Dummies",
+            "Our Lady Peace"
+        ],
+        "correctAnswer": "Crash Test Dummies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber",
+            "1994",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber"
+        ]
+    },
+    {
+        "id": "film_14834",
+        "question": "Who plays the teenage Harry in Dumb and Dumberer: When Harry Met Lloyd?",
+        "answers": [
+            "Derek Richardson",
+            "Eric Christian Olsen",
+            "Josh Braaten",
+            "Elden Henson"
+        ],
+        "correctAnswer": "Derek Richardson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumberer: When Harry Met Lloyd",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+        ]
+    },
+    {
+        "id": "film_14835",
+        "question": "Who plays the student reporter Jessica Matthews in Dumb and Dumberer: When Harry Met Lloyd?",
+        "answers": [
+            "Cheri Oteri",
+            "Mimi Rogers",
+            "Rachel Nichols",
+            "Dana Gould"
+        ],
+        "correctAnswer": "Rachel Nichols",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumberer: When Harry Met Lloyd",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+        ]
+    },
+    {
+        "id": "film_14836",
+        "question": "Who plays school bully Turk in Dumb and Dumberer: When Harry Met Lloyd?",
+        "answers": [
+            "Eric Christian Olsen",
+            "Shia LaBeouf",
+            "Elden Henson",
+            "Derek Richardson"
+        ],
+        "correctAnswer": "Elden Henson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumberer: When Harry Met Lloyd",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+        ]
+    },
+    {
+        "id": "film_14837",
+        "question": "Who plays Lloyd’s adoptive father Ray in Dumb and Dumberer: When Harry Met Lloyd?",
+        "answers": [
+            "Bob Saget",
+            "Luis Guzmán",
+            "Eugene Levy",
+            "Brian Posehn"
+        ],
+        "correctAnswer": "Luis Guzmán",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumberer: When Harry Met Lloyd",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumberer:_When_Harry_Met_Lloyd"
+        ]
+    },
+    {
+        "id": "film_14838",
+        "question": "In which US city was the international school used as a location for Dumb and Dumberer: When Harry Met Lloyd?",
+        "answers": [
+            "Atlanta",
+            "Providence",
+            "Boston",
+            "Pittsburgh"
+        ],
+        "correctAnswer": "Atlanta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumberer: When Harry Met Lloyd",
+            "2003",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0329028/locations"
+        ]
+    },
+    {
+        "id": "film_14839",
+        "question": "Why does Harry believe he needs to find a blood relative in Dumb and Dumber To?",
+        "answers": [
+            "He is looking for a missing will",
+            "He has to repay a family debt",
+            "He needs a kidney transplant",
+            "He needs a bone marrow transplant"
+        ],
+        "correctAnswer": "He needs a kidney transplant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber To",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
+        ]
+    },
+    {
+        "id": "film_14840",
+        "question": "Who plays Penny Pinchelow in Dumb and Dumber To?",
+        "answers": [
+            "Kathleen Turner",
+            "Rachel Melvin",
+            "Laurie Holden",
+            "Rachel Nichols"
+        ],
+        "correctAnswer": "Rachel Melvin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber To",
+            "2014",
+            "Cast",
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14841",
+        "question": "Who plays Adele Pinchelow in Dumb and Dumber To?",
+        "answers": [
+            "Laurie Holden",
+            "Rachel Melvin",
+            "Lauren Holly",
+            "Kathleen Turner"
+        ],
+        "correctAnswer": "Laurie Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber To",
+            "2014",
+            "Cast",
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14842",
+        "question": "Who makes a cameo as Harry’s masked flatmate Ice Pick in Dumb and Dumber To?",
+        "answers": [
+            "Chevy Chase",
+            "Dan Aykroyd",
+            "Steve Martin",
+            "Bill Murray"
+        ],
+        "correctAnswer": "Bill Murray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber To",
+            "2014",
+            "Cameos",
+            "Source: https://www.fandango.com/dumb-and-dumber-to-170279/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14843",
+        "question": "Which US state provided production locations standing in for the road trip’s various destinations in Dumb and Dumber To?",
+        "answers": [
+            "Rhode Island",
+            "Georgia",
+            "Colorado",
+            "Texas"
+        ],
+        "correctAnswer": "Georgia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dumb and Dumber",
+        "category": "Film",
+        "tags": [
+            "Dumb and Dumber franchise",
+            "Film: Dumb and Dumber To",
+            "2014",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Dumb_and_Dumber_To"
+        ]
     }
 ];
