@@ -17244,6 +17244,33 @@
         ]
       },
       "notes": "Internal candidates covered distinct albums, credits and recordings. Cross-file screen used shared normalized nonnumeric answer and >=2 shared non-stopword tokens, Jaccard >=0.25. Targeted similarity screen, not exhaustive semantic guarantee. Held draft unchanged. No live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Additional internal similarity checks for differing answers and numeric answers",
+      "comparedStageBlob": "aa6f492d8af0600820c87ed143490ec234e6e443",
+      "questionCount": 668,
+      "differentAnswers": {
+        "minimumSharedTokens": 3,
+        "jaccardThreshold": 0.65,
+        "candidates": 5,
+        "confirmedDuplicates": 0,
+        "review": [
+          "17-11-70 bass versus drums",
+          "Just Like Belgium versus Just Like Noah's Ark",
+          "Million Dollar Piano opening song versus song from The Union",
+          "first versus second solo single B-side",
+          "1996 versus 2003 Grammy nominations"
+        ]
+      },
+      "numericAnswers": {
+        "minimumSharedTokens": 3,
+        "jaccardThreshold": 0.4,
+        "candidates": 12,
+        "confirmedDuplicates": 0,
+        "review": "All twelve pairs refer to distinct releases or separate chart records."
+      },
+      "notes": "Recovered 5 December archive PuzzlePilot-master (3).zip from library (9,927,388 bytes). Previously logged archive-wide checks retained, not claimed as newly rerun. Original Elton 1971 Wikimedia JPEG download retried and failed; no picture record created. Remaining broader semantic and picture checks not signed off. Questions, IDs, answers and held pack unchanged; no live connection."
     }
   ]
 }
