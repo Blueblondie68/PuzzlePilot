@@ -498,3 +498,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 975 — The Incredibles
 
 22 new questions, IDs `film_16062`–`film_16083`. Both released Pixar features and the three home-video shorts Jack-Jack Attack, Mr. Incredible and Pals and Auntie Edna. A future sequel and unrelated accompanying Pixar shorts remain separate.
+
+### Pack 977 — Insidious
+
+22 new questions, IDs `film_16084`–`film_16105`. All six released features through Out of the Further, including the chronological prequels. The announced crossover remains outside the released film scope.

@@ -1,0 +1,489 @@
+// PuzzlePilot — Pack 977: Insidious films
+'use strict';
+
+module.exports = [
+    {
+        "id": "film_16084",
+        "question": "What name does Elise give to the realm where Dalton’s spirit has become trapped in Insidious?",
+        "answers": [
+            "The Further",
+            "The Void",
+            "The Dark Dimension",
+            "The Other Side"
+        ],
+        "correctAnswer": "The Further",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16085",
+        "question": "What ability did Dalton inherit from his father in Insidious?",
+        "answers": [
+            "Astral projection",
+            "Telekinesis",
+            "Precognition",
+            "Mind-reading"
+        ],
+        "correctAnswer": "Astral projection",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16086",
+        "question": "Who plays Dalton Lambert in Insidious?",
+        "answers": [
+            "Andrew Astor",
+            "Ty Simpkins",
+            "Patrick Wilson",
+            "Leigh Whannell"
+        ],
+        "correctAnswer": "Ty Simpkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16087",
+        "question": "Who plays the medium Elise Rainier in Insidious?",
+        "answers": [
+            "Barbara Hershey",
+            "Rose Byrne",
+            "Angus Sampson",
+            "Lin Shaye"
+        ],
+        "correctAnswer": "Lin Shaye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16088",
+        "question": "Who directed the first Insidious film?",
+        "answers": [
+            "Leigh Whannell",
+            "Adam Robitel",
+            "Patrick Wilson",
+            "James Wan"
+        ],
+        "correctAnswer": "James Wan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16089",
+        "question": "Who composed the score for Insidious?",
+        "answers": [
+            "Abel Korzeniowski",
+            "Christopher Young",
+            "Joseph Bishara",
+            "Marco Beltrami"
+        ],
+        "correctAnswer": "Joseph Bishara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious",
+            "2010",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Insidious_(film)"
+        ]
+    },
+    {
+        "id": "film_16090",
+        "question": "What is the name of the serial killer whose spirit possesses Josh in Insidious: Chapter 2?",
+        "answers": [
+            "Parker Crane",
+            "Ted Garza",
+            "Jack Bryar",
+            "Carl"
+        ],
+        "correctAnswer": "Parker Crane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 2",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+        ]
+    },
+    {
+        "id": "film_16091",
+        "question": "Who appears beside Parker in the Further and is shown controlling him in Insidious: Chapter 2?",
+        "answers": [
+            "His mother",
+            "His sister",
+            "His grandmother",
+            "His daughter"
+        ],
+        "correctAnswer": "His mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 2",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 2",
+            "2013",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+        ]
+    },
+    {
+        "id": "film_16092",
+        "question": "Who plays the older medium Carl in Insidious: Chapter 2?",
+        "answers": [
+            "Leigh Whannell",
+            "Patrick Wilson",
+            "Steve Coulter",
+            "Angus Sampson"
+        ],
+        "correctAnswer": "Steve Coulter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 2",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 2",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_2"
+        ]
+    },
+    {
+        "id": "film_16093",
+        "question": "Whose spirit is Quinn trying to contact in Insidious: Chapter 3?",
+        "answers": [
+            "Her mother’s",
+            "Her father’s",
+            "Her grandmother’s",
+            "Her brother’s"
+        ],
+        "correctAnswer": "Her mother’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16094",
+        "question": "What injury confines Quinn to her apartment in Insidious: Chapter 3?",
+        "answers": [
+            "A broken wrist",
+            "Two broken legs",
+            "A head injury",
+            "A fractured shoulder"
+        ],
+        "correctAnswer": "Two broken legs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16095",
+        "question": "Who plays Quinn Brenner in Insidious: Chapter 3?",
+        "answers": [
+            "Caitlin Gerard",
+            "Stefanie Scott",
+            "Spencer Locke",
+            "Sinclair Daniel"
+        ],
+        "correctAnswer": "Stefanie Scott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16096",
+        "question": "Who made his feature directing debut with Insidious: Chapter 3?",
+        "answers": [
+            "Patrick Wilson",
+            "Leigh Whannell",
+            "Adam Robitel",
+            "James Wan"
+        ],
+        "correctAnswer": "Leigh Whannell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Chapter 3",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Chapter 3",
+            "2015",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_Chapter_3"
+        ]
+    },
+    {
+        "id": "film_16097",
+        "question": "Why does Elise return to the house in Five Keys in Insidious: The Last Key?",
+        "answers": [
+            "She is invited to a school reunion",
+            "The new owner reports a haunting",
+            "Her brother asks her to sell it",
+            "She is taking Dalton to meet his family"
+        ],
+        "correctAnswer": "The new owner reports a haunting",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16098",
+        "question": "Which demon is associated with keys on its fingers in Insidious: The Last Key?",
+        "answers": [
+            "Parker Crane",
+            "The Bride in Black",
+            "KeyFace",
+            "The Man Who Can’t Breathe"
+        ],
+        "correctAnswer": "KeyFace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16099",
+        "question": "Who plays Elise’s brother Christian as an adult in Insidious: The Last Key?",
+        "answers": [
+            "Steve Coulter",
+            "Bruce Davison",
+            "Kirk Acevedo",
+            "Josh Stewart"
+        ],
+        "correctAnswer": "Bruce Davison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16100",
+        "question": "Who directed Insidious: The Last Key?",
+        "answers": [
+            "James Wan",
+            "Adam Robitel",
+            "Leigh Whannell",
+            "Jacob Chase"
+        ],
+        "correctAnswer": "Adam Robitel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Last Key",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Last Key",
+            "2018",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Last_Key"
+        ]
+    },
+    {
+        "id": "film_16101",
+        "question": "What does Dalton paint over to help close the connection to the Further in Insidious: The Red Door?",
+        "answers": [
+            "A college mural of his family",
+            "A portrait of Elise",
+            "His father’s sketchbook",
+            "His painting of the red door"
+        ],
+        "correctAnswer": "His painting of the red door",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Red Door",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Red Door",
+            "2023",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
+        ]
+    },
+    {
+        "id": "film_16102",
+        "question": "Who plays Dalton’s college friend Chris in Insidious: The Red Door?",
+        "answers": [
+            "Caitlin Gerard",
+            "Sinclair Daniel",
+            "Stefanie Scott",
+            "Spencer Locke"
+        ],
+        "correctAnswer": "Sinclair Daniel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Red Door",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Red Door",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Insidious:_The_Red_Door"
+        ]
+    },
+    {
+        "id": "film_16103",
+        "question": "Which returning star directed Insidious: The Red Door?",
+        "answers": [
+            "Lin Shaye",
+            "Rose Byrne",
+            "Ty Simpkins",
+            "Patrick Wilson"
+        ],
+        "correctAnswer": "Patrick Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: The Red Door",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: The Red Door",
+            "2023",
+            "Production",
+            "Source: https://www.sonypictures.co.uk/movies/insidious-red-door"
+        ]
+    },
+    {
+        "id": "film_16104",
+        "question": "Who plays Gemma in Insidious: Out of the Further?",
+        "answers": [
+            "Rose Byrne",
+            "Amelia Eve",
+            "Lin Shaye",
+            "Sinclair Daniel"
+        ],
+        "correctAnswer": "Amelia Eve",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Cast",
+            "Source: https://insidious.movie/synopsis/"
+        ]
+    },
+    {
+        "id": "film_16105",
+        "question": "Who directed Insidious: Out of the Further?",
+        "answers": [
+            "Jacob Chase",
+            "James Wan",
+            "Patrick Wilson",
+            "Adam Robitel"
+        ],
+        "correctAnswer": "Jacob Chase",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Insidious: Out of the Further",
+        "category": "Film",
+        "tags": [
+            "Insidious franchise",
+            "Film: Insidious: Out of the Further",
+            "2026",
+            "Production",
+            "Source: https://insidious.movie/synopsis/"
+        ]
+    }
+];
