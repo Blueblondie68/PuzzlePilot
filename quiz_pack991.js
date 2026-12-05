@@ -529,5 +529,269 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
         ]
+    },
+    {
+        "id": "film_16289",
+        "question": "Who plays the adult Sarah Whittle in Jumanji (1995)?",
+        "answers": [
+            "Patricia Clarkson",
+            "Kirsten Dunst",
+            "Bebe Neuwirth",
+            "Bonnie Hunt"
+        ],
+        "correctAnswer": "Bonnie Hunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+        ]
+    },
+    {
+        "id": "film_16290",
+        "question": "Who plays police officer Carl Bentley in Jumanji (1995)?",
+        "answers": [
+            "David Alan Grier",
+            "Bradley Pierce",
+            "Jonathan Hyde",
+            "Robin Williams"
+        ],
+        "correctAnswer": "David Alan Grier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+        ]
+    },
+    {
+        "id": "film_16291",
+        "question": "Who plays Judy and Peter’s aunt Nora in Jumanji (1995)?",
+        "answers": [
+            "Bonnie Hunt",
+            "Bebe Neuwirth",
+            "Patricia Clarkson",
+            "Kirsten Dunst"
+        ],
+        "correctAnswer": "Bebe Neuwirth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji",
+            "1995",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji_(film)"
+        ]
+    },
+    {
+        "id": "film_16292",
+        "question": "Which New Hampshire town provided filming locations for the fictional town in Jumanji (1995)?",
+        "answers": [
+            "Concord",
+            "Keene",
+            "Portsmouth",
+            "Dover"
+        ],
+        "correctAnswer": "Keene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji",
+            "1995",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0113497/locations/"
+        ]
+    },
+    {
+        "id": "film_16293",
+        "question": "What does Danny discover after starting the game in Zathura: A Space Adventure?",
+        "answers": [
+            "The house has been transported into space",
+            "The game has turned Lisa into an alien",
+            "The basement has filled with water",
+            "The house has shrunk to the size of a toy"
+        ],
+        "correctAnswer": "The house has been transported into space",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Zathura: A Space Adventure",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Zathura: A Space Adventure",
+            "2005",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+        ]
+    },
+    {
+        "id": "film_16294",
+        "question": "Who plays Walter in Zathura: A Space Adventure?",
+        "answers": [
+            "Tim Robbins",
+            "Josh Hutcherson",
+            "Jonah Bobo",
+            "Dax Shepard"
+        ],
+        "correctAnswer": "Josh Hutcherson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Zathura: A Space Adventure",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Zathura: A Space Adventure",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+        ]
+    },
+    {
+        "id": "film_16295",
+        "question": "Who composed the score for Zathura: A Space Adventure?",
+        "answers": [
+            "Henry Jackman",
+            "James Horner",
+            "Alan Silvestri",
+            "John Debney"
+        ],
+        "correctAnswer": "John Debney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Zathura: A Space Adventure",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Zathura: A Space Adventure",
+            "2005",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+        ]
+    },
+    {
+        "id": "film_16296",
+        "question": "What does Bethany give up to save Alex from dying in Jumanji: Welcome to the Jungle?",
+        "answers": [
+            "Her remaining turn",
+            "One of her remaining lives",
+            "The jewel",
+            "Her ability to read maps"
+        ],
+        "correctAnswer": "One of her remaining lives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji: Welcome to the Jungle",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: Welcome to the Jungle",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+        ]
+    },
+    {
+        "id": "film_16297",
+        "question": "Who plays the villain Van Pelt in Jumanji: Welcome to the Jungle?",
+        "answers": [
+            "Rhys Darby",
+            "Rory McCann",
+            "Bobby Cannavale",
+            "Jonathan Hyde"
+        ],
+        "correctAnswer": "Bobby Cannavale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji: Welcome to the Jungle",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: Welcome to the Jungle",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+        ]
+    },
+    {
+        "id": "film_16298",
+        "question": "Who plays the game’s guide Nigel Billingsley in Jumanji: Welcome to the Jungle?",
+        "answers": [
+            "Nick Jonas",
+            "Bobby Cannavale",
+            "Danny DeVito",
+            "Rhys Darby"
+        ],
+        "correctAnswer": "Rhys Darby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji: Welcome to the Jungle",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: Welcome to the Jungle",
+            "2017",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+        ]
+    },
+    {
+        "id": "film_16299",
+        "question": "Who plays Eddie’s former business partner Milo in Jumanji: The Next Level?",
+        "answers": [
+            "Danny Glover",
+            "Danny DeVito",
+            "Rory McCann",
+            "Colin Hanks"
+        ],
+        "correctAnswer": "Danny Glover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji: The Next Level",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: The Next Level",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+        ]
+    },
+    {
+        "id": "film_16300",
+        "question": "Who plays Jurgen the Brutal in Jumanji: The Next Level?",
+        "answers": [
+            "Rory McCann",
+            "Rhys Darby",
+            "Bobby Cannavale",
+            "Jack Black"
+        ],
+        "correctAnswer": "Rory McCann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jumanji: The Next Level",
+        "category": "Film",
+        "tags": [
+            "Jumanji franchise",
+            "Film: Jumanji: The Next Level",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+        ]
     }
 ];

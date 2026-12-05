@@ -536,3 +536,5 @@ Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Add
 ### Pack 991 — Jumanji
 
 24 new questions, IDs `film_16224`–`film_16247`. Covers the three released Jumanji features and the related Zathura adaptation. Open World was still awaiting its announced December 2026 release at verification. The episodic animated series remains outside the film pack.
+
+Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Expanded the four released films with secondary storylines, cast, filming locations and score. Sony’s Open World announcement was checked on 5 December 2026. Its announced December cinema opening was still forthcoming. Animated television episodes remain separate.
