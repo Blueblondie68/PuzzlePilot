@@ -514,3 +514,7 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 ### Pack 983 — Jack Reacher
 
 16 new questions, IDs `film_16146`–`film_16161`. Covers both Tom Cruise features and their separate cases. The later streaming adaptation is a separate continuity.
+
+### Pack 985 — Jack Ryan
+
+24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.
