@@ -257,6 +257,8 @@ Deeper expansion added 27 questions, IDs `film_14613`–`film_14639`, for 74 tot
 
 Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Angeles (2001), The Very Excellent Mr. Dundee (2020), Love of an Icon: The Legend of Crocodile Dundee (2025). 33 questions, IDs `film_13976`–`film_14008`. Covers the three Dundee features, the related Paul Hogan comedy and the 2025 making-of documentary. The 1986 rerelease cut remains an edition of the original. The existing Paul Hogan as Mick identification was excluded, and short tourism advertisements are outside the narrative and documentary film scope.
 
+Deeper expansion added 19 questions, IDs `film_14640`–`film_14658`, for 52 total. Expanded the three Dundee features, the Hogan comedy and the making-of documentary with New York and Northern Territory locations, supporting and cameo casting, the second film’s score, a Golden Globe win and production credits from Screen Australia. The Encore Cut remains an edition of the original.
+
 ### Pack 895 — The Croods
 
 The Croods (2013), The Croods: A New Age (2020), Dear Diary: World’s First Pranks (2021), Family Movie Night: Little Red Bronana Bread (2021). 31 questions, IDs `film_14009`–`film_14039`. Covers both features and the two franchise shorts released with the second film. Includes the cave and tar-flow storylines, the Betterman feud, the water and banana subplots, cast, music and awards. The home-video extra To: Gerard is a separate DreamWorks short. The two television series remain separate. Franchise title and character checks found no matching facts.

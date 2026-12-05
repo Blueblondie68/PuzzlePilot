@@ -727,5 +727,423 @@ module.exports = [
             "Music",
             "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
         ]
+    },
+    {
+        "id": "film_14640",
+        "question": "Which animal attacks Sue when she kneels by a billabong in Crocodile Dundee?",
+        "answers": [
+            "A wild boar",
+            "A crocodile",
+            "A snake",
+            "A water buffalo"
+        ],
+        "correctAnswer": "A crocodile",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
+        ]
+    },
+    {
+        "id": "film_14641",
+        "question": "What does a would-be mugger pull on Mick and Sue before Mick produces his much larger version in Crocodile Dundee?",
+        "answers": [
+            "A knife",
+            "A chain",
+            "A pistol",
+            "A crowbar"
+        ],
+        "correctAnswer": "A knife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
+        ]
+    },
+    {
+        "id": "film_14642",
+        "question": "Who plays Mick’s business partner Wally Reilly in Crocodile Dundee?",
+        "answers": [
+            "Mark Blum",
+            "David Gulpilil",
+            "Steve Rackman",
+            "John Meillon"
+        ],
+        "correctAnswer": "John Meillon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
+        ]
+    },
+    {
+        "id": "film_14643",
+        "question": "Who plays Sue’s suitor Richard Mason in Crocodile Dundee?",
+        "answers": [
+            "John Meillon",
+            "Mark Blum",
+            "Reginald VelJohnson",
+            "Michael Lombard"
+        ],
+        "correctAnswer": "Mark Blum",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee"
+        ]
+    },
+    {
+        "id": "film_14644",
+        "question": "Which Northern Territory national park includes Gunlom Falls, a filming location for Crocodile Dundee?",
+        "answers": [
+            "Nitmiluk National Park",
+            "Watarrka National Park",
+            "Kakadu National Park",
+            "Litchfield National Park"
+        ],
+        "correctAnswer": "Kakadu National Park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Filming locations",
+            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/"
+        ]
+    },
+    {
+        "id": "film_14645",
+        "question": "Which New York hotel features as a filming location for Crocodile Dundee?",
+        "answers": [
+            "The Waldorf Astoria",
+            "The Chelsea",
+            "The Algonquin",
+            "The Plaza"
+        ],
+        "correctAnswer": "The Plaza",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Filming locations",
+            "Source: https://aso.gov.au/titles/features/crocodile-dundee/map/"
+        ]
+    },
+    {
+        "id": "film_14646",
+        "question": "What kind of Golden Globe did Paul Hogan win for his acting in Crocodile Dundee?",
+        "answers": [
+            "Best Actor in a Television Series – Musical or Comedy",
+            "Best Supporting Actor in a Motion Picture",
+            "Best Actor in a Motion Picture – Musical or Comedy",
+            "Best Actor in a Motion Picture – Drama"
+        ],
+        "correctAnswer": "Best Actor in a Motion Picture – Musical or Comedy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee",
+            "1986",
+            "Awards",
+            "Source: https://goldenglobes.com/film/crocodile-dundee/"
+        ]
+    },
+    {
+        "id": "film_14647",
+        "question": "Who plays Leroy Brown, Mick’s New York friend, in Crocodile Dundee II?",
+        "answers": [
+            "Charles S. Dutton",
+            "Juan Fernández",
+            "Reginald VelJohnson",
+            "Kenneth Welsh"
+        ],
+        "correctAnswer": "Charles S. Dutton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee II",
+            "1988",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
+        ]
+    },
+    {
+        "id": "film_14648",
+        "question": "Who plays Rico’s henchman Miguel in Crocodile Dundee II?",
+        "answers": [
+            "Hechter Ubarry",
+            "Dennis Boutsikaris",
+            "Luis Guzmán",
+            "Juan Fernández"
+        ],
+        "correctAnswer": "Juan Fernández",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee II",
+            "1988",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
+        ]
+    },
+    {
+        "id": "film_14649",
+        "question": "Who plays Inspector Brannigan in Crocodile Dundee II?",
+        "answers": [
+            "Kenneth Welsh",
+            "Jonathan Banks",
+            "Michael Lombard",
+            "Mark Blum"
+        ],
+        "correctAnswer": "Kenneth Welsh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee II",
+            "1988",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
+        ]
+    },
+    {
+        "id": "film_14650",
+        "question": "Which area of Australia’s Northern Territory is listed by AFI as a filming location for Crocodile Dundee II?",
+        "answers": [
+            "Arnhem Land",
+            "The Barkly Tableland",
+            "The Tanami Desert",
+            "The MacDonnell Ranges"
+        ],
+        "correctAnswer": "Arnhem Land",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee II",
+            "1988",
+            "Filming locations",
+            "Source: https://catalog.afi.com/Film/58635-CROCODILE-DUNDEEII"
+        ]
+    },
+    {
+        "id": "film_14651",
+        "question": "Who returned to compose the score for Crocodile Dundee II?",
+        "answers": [
+            "David Hirschfelder",
+            "Basil Poledouris",
+            "Peter Best",
+            "Bruce Rowland"
+        ],
+        "correctAnswer": "Peter Best",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee II",
+            "1988",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_II"
+        ]
+    },
+    {
+        "id": "film_14652",
+        "question": "Who plays Mick’s friend Jacko in Crocodile Dundee in Los Angeles?",
+        "answers": [
+            "Gerry Skilton",
+            "Alec Wilson",
+            "John Meillon",
+            "Steve Rackman"
+        ],
+        "correctAnswer": "Alec Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee in Los Angeles",
+            "2001",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14653",
+        "question": "Which actor plays Milos Drubnik in Crocodile Dundee in Los Angeles?",
+        "answers": [
+            "Alec Wilson",
+            "Paul Rodriguez",
+            "Jonathan Banks",
+            "Jere Burns"
+        ],
+        "correctAnswer": "Jonathan Banks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee in Los Angeles",
+            "2001",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/crocodile_dundee_in_los_angeles/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14654",
+        "question": "Which former heavyweight boxing champion appears as himself in Crocodile Dundee in Los Angeles?",
+        "answers": [
+            "Evander Holyfield",
+            "Lennox Lewis",
+            "George Foreman",
+            "Mike Tyson"
+        ],
+        "correctAnswer": "Mike Tyson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Crocodile Dundee in Los Angeles",
+            "2001",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Crocodile_Dundee_in_Los_Angeles"
+        ]
+    },
+    {
+        "id": "film_14655",
+        "question": "In which city is the fictionalised Paul Hogan living when he is offered an honour in The Very Excellent Mr. Dundee?",
+        "answers": [
+            "London",
+            "Los Angeles",
+            "New York",
+            "Melbourne"
+        ],
+        "correctAnswer": "Los Angeles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: The Very Excellent Mr. Dundee",
+            "2020",
+            "Storyline",
+            "Source: https://www.lionsgate.com/movies/the-very-excellent-mr-dundee"
+        ]
+    },
+    {
+        "id": "film_14656",
+        "question": "Which Seinfeld actor appears as himself in The Very Excellent Mr. Dundee?",
+        "answers": [
+            "Michael Richards",
+            "Jason Alexander",
+            "Wayne Knight",
+            "John O’Hurley"
+        ],
+        "correctAnswer": "Wayne Knight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: The Very Excellent Mr. Dundee",
+            "2020",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Very_Excellent_Mr._Dundee"
+        ]
+    },
+    {
+        "id": "film_14657",
+        "question": "Who edited the documentary Love of an Icon: The Legend of Crocodile Dundee?",
+        "answers": [
+            "Paula Grusovin",
+            "Victoria Baldock",
+            "Jill Bilcock",
+            "Delvene Delaney"
+        ],
+        "correctAnswer": "Paula Grusovin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Love of an Icon: The Legend of Crocodile Dundee",
+            "2025",
+            "Production",
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
+        ]
+    },
+    {
+        "id": "film_14658",
+        "question": "Who was the director of photography on Love of an Icon: The Legend of Crocodile Dundee?",
+        "answers": [
+            "Dean Semler",
+            "Hugh Miller",
+            "Geoffrey Simpson",
+            "Russell Boyd"
+        ],
+        "correctAnswer": "Hugh Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Crocodile Dundee",
+        "category": "Film",
+        "tags": [
+            "Crocodile Dundee franchise",
+            "Film: Love of an Icon: The Legend of Crocodile Dundee",
+            "2025",
+            "Production",
+            "Source: https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/"
+        ]
     }
 ];
