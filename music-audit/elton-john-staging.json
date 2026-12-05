@@ -16891,6 +16891,57 @@
         "confirmedConflicts": 0
       },
       "notes": "Archive generated packs loaded using isolated Node VM with no require or network. Current master matches prior checked head. Internal same-answer token overlap >=0.4 with at least two shared non-stopword tokens produced 13 pairs, all distinct chart records. This is a limited similarity screen, not exhaustive semantic clearance; broader archive semantic and remaining branch comparisons remain open. No question changes."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Targeted film-franchise content comparison and picture-branch tree inventory",
+      "comparedStageBlob": "4f6ac0a685e4fe53b248c3db17ed5a97f6212969",
+      "filmBranch": "film-franchise-audits",
+      "packCounts": {
+        "762": 276,
+        "784": 317,
+        "880": 93,
+        "934": 90,
+        "936": 71,
+        "946": 53,
+        "950": 147,
+        "966": 514,
+        "973": 26,
+        "974": 73,
+        "975": 32,
+        "987": 35
+      },
+      "questions": 1727,
+      "exactNormalizedWordingConflicts": 0,
+      "explicitIdConflicts": 0,
+      "relatedFacts": [
+        {
+          "id": "film_2537",
+          "fact": "Elton performs The Measure of a Man for Rocky V",
+          "result": "No corresponding stage prompt found in title/film keyword review."
+        },
+        {
+          "id": "film_6784",
+          "fact": "Elton appears as himself in Kingsman: The Golden Circle",
+          "result": "No corresponding stage prompt found in film keyword review."
+        },
+        {
+          "id": "film_9701",
+          "fact": "Saturday Night's Alright for Fighting in Kingsman",
+          "result": "Distinct from music_21964, which asks for Anastacia's appearance on One Night Only."
+        }
+      ],
+      "pictureInventory": {
+        "branch": "queen-picture-audit",
+        "treeEntries": 1407,
+        "treeTruncated": false,
+        "pictureQuestionFiles": 123,
+        "eltonNamedPaths": [
+          "music-audit/elton-john-picture-source-review.md"
+        ],
+        "status": "No Elton or Bernie Taupin named JPEG or playable question file found in tree. Other file contents not yet exhaustively checked."
+      },
+      "notes": "Selected twelve film packs, not entire film branch. Exact comparison used extracted literal question and ID fields. Other film and soap packs and wider picture file contents still require comparison. No question changes."
     }
   ]
 }
