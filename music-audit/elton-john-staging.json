@@ -35,7 +35,7 @@
   "proposedIds": {
     "first": "music_21592",
     "last": "music_22259",
-    "status": "No collisions in 5 Dec ZIP (1017 packs); newer master and other branches remain to check."
+    "status": "No collisions reported in 5 Dec ZIP or eleven post-ZIP master packs through 56613724. Other staging branches outstanding."
   },
   "questions": [
     {
@@ -15418,7 +15418,7 @@
     }
   ],
   "remaining": [
-    "Compare master changes since 5 Dec 16:59 ZIP and all other staging branches; broader semantic review beyond keyword hits; final factual/source-link review; international chart/catalogue gaps; licensed JPEGs and album-cover clearance."
+    "Other staging branch comparisons; broader semantic review; final factual/source-link review; catalogue gaps; licensed JPEGs and album-cover clearance. Recheck master if advanced before integration."
   ],
   "validationNotes": [
     {
@@ -15564,6 +15564,30 @@
         }
       ],
       "localChecks": "668 distinct IDs, 668 distinct normalized questions, valid four-option answers"
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Post-ZIP master comparison of all eleven added question pack files, literal question strings and explicit IDs.",
+      "base": "239dd023b31a7dbc701391ac38ab3b76ada0ad44",
+      "head": "56613724d81849b69fe44dff523ff757b8f0010f",
+      "stageBlob": "caa7ca58d2de6039a8b92582c13069f9f6afaac8",
+      "packCounts": {
+        "838": 131,
+        "913": 46,
+        "915": 59,
+        "917": 50,
+        "919": 48,
+        "921": 44,
+        "923": 45,
+        "925": 42,
+        "927": 43,
+        "929": 47,
+        "931": 50
+      },
+      "questions": 605,
+      "exactNormalizedWordingConflicts": 0,
+      "idConflicts": 0,
+      "keywordReview": "No Elton-related question matches; Weselton was unrelated. Not exhaustive semantic clearance."
     }
   ]
 }
