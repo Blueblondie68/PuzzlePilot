@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Logged factual review covers all 668 questions. Revised wording, comprehensive cross-bank semantic comparison, source-index and picture clearance remain outstanding. Not connected.",
+  "status": "Logged factual review covers all 668 questions. All 14 revised prompts passed ZIP-wide exact normalized wording comparison; 668 staging questions passed comparison with all eleven post-ZIP master packs. Broader semantic and picture clearance remain outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -15501,7 +15501,7 @@
     }
   ],
   "remaining": [
-    "Remaining factual and source-link review; recheck revised wording across archive and master; remaining picture and source-index files; film/TV branch content where applicable; broader semantic checks; catalogue gaps; licensed JPEGs and album-cover clearance."
+    "Broader semantic comparison across live and staged banks, remaining picture and source-index files, relevant film/TV branch content, catalogue gaps, licensed JPEGs and album-cover clearance."
   ],
   "validationNotes": [
     {
@@ -16838,6 +16838,59 @@
         "https://www.eltonjohn.com/discography/jump-up"
       ],
       "notes": "Official artist retrospective and discography, Apple release metadata, Universal Music publishing award notice, official store release dates, Independent CMAT report, Almeida and Broadway casting, Golden Globes, Royal Academy of Music, Tony awards and Official Charts reviewed. 1977 Ivor category independently confirmed by contemporary Record World and Cash Box indexed excerpts; Ivors filtered archive did not display results. NME article directly inaccessible but indexed report and Apple announcement corroborate Battersea. Ghetto Gospel director corroborated by MUBI; Blue producer by label-supplied YouTube metadata. No changes to questions, IDs or answers. This completes the logged factual pass, not full semantic or picture clearance."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Recheck all 14 logged revised prompts against recovered 5 December ZIP; recheck entire staging against eleven post-ZIP packs; internal similarity screen",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "loadErrors": 0,
+      "comparedStageBlob": "009d758e1526df68d316fe745860fc3843d3cafd",
+      "revisedQuestionIds": [
+        "music_22168",
+        "music_22191",
+        "music_22229",
+        "music_22254",
+        "music_21600",
+        "music_21615",
+        "music_21629",
+        "music_21669",
+        "music_21719",
+        "music_21795",
+        "music_21816",
+        "music_21868",
+        "music_21931",
+        "music_22056"
+      ],
+      "archiveRevisedWordingConflicts": 0,
+      "archiveProposedIdRangeConflicts": 0,
+      "postZipMaster": {
+        "head": "56613724d81849b69fe44dff523ff757b8f0010f",
+        "packs": [
+          838,
+          913,
+          915,
+          917,
+          919,
+          921,
+          923,
+          925,
+          927,
+          929,
+          931
+        ],
+        "questions": 605,
+        "exactNormalizedWordingConflicts": 0,
+        "idConflicts": 0
+      },
+      "internal": {
+        "distinctIds": 668,
+        "distinctNormalizedWording": 668,
+        "sameAnswerTokenJaccardCandidates": 13,
+        "confirmedConflicts": 0
+      },
+      "notes": "Archive generated packs loaded using isolated Node VM with no require or network. Current master matches prior checked head. Internal same-answer token overlap >=0.4 with at least two shared non-stopword tokens produced 13 pairs, all distinct chart records. This is a limited similarity screen, not exhaustive semantic clearance; broader archive semantic and remaining branch comparisons remain open. No question changes."
     }
   ]
 }
