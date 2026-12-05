@@ -529,5 +529,181 @@ module.exports = [
             "Release",
             "Source: https://www.aboutamazon.com/news/entertainment/watch-jack-ryan-prime-video"
         ]
+    },
+    {
+        "id": "film_16329",
+        "question": "Who plays Ramius’s executive officer Vasily Borodin in The Hunt for Red October?",
+        "answers": [
+            "Stellan Skarsgård",
+            "Sam Neill",
+            "Tim Curry",
+            "Joss Ackland"
+        ],
+        "correctAnswer": "Sam Neill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Hunt for Red October",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: The Hunt for Red October",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
+        ]
+    },
+    {
+        "id": "film_16330",
+        "question": "Who plays the captain of the American submarine Dallas in The Hunt for Red October?",
+        "answers": [
+            "Courtney B. Vance",
+            "Scott Glenn",
+            "Fred Thompson",
+            "James Earl Jones"
+        ],
+        "correctAnswer": "Scott Glenn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Hunt for Red October",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: The Hunt for Red October",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)"
+        ]
+    },
+    {
+        "id": "film_16331",
+        "question": "Who plays Cathy Ryan in Patriot Games?",
+        "answers": [
+            "Anne Archer",
+            "Gates McFadden",
+            "Bridget Moynahan",
+            "Keira Knightley"
+        ],
+        "correctAnswer": "Anne Archer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Patriot Games",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Patriot Games",
+            "1992",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Patriot_Games_(film)"
+        ]
+    },
+    {
+        "id": "film_16332",
+        "question": "Who plays cartel leader Ernesto Escobedo in Clear and Present Danger?",
+        "answers": [
+            "Henry Czerny",
+            "Benjamin Bratt",
+            "Joaquim de Almeida",
+            "Miguel Sandoval"
+        ],
+        "correctAnswer": "Miguel Sandoval",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clear and Present Danger",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Clear and Present Danger",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Clear_and_Present_Danger_(film)"
+        ]
+    },
+    {
+        "id": "film_16333",
+        "question": "Who plays the Russian president Alexander Nemerov in The Sum of All Fears?",
+        "answers": [
+            "Liev Schreiber",
+            "James Cromwell",
+            "Alan Bates",
+            "Ciarán Hinds"
+        ],
+        "correctAnswer": "Ciarán Hinds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Sum of All Fears",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: The Sum of All Fears",
+            "2002",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
+        ]
+    },
+    {
+        "id": "film_16334",
+        "question": "Who composed the score for The Sum of All Fears?",
+        "answers": [
+            "James Horner",
+            "Jerry Goldsmith",
+            "Patrick Doyle",
+            "Basil Poledouris"
+        ],
+        "correctAnswer": "Jerry Goldsmith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Sum of All Fears",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: The Sum of All Fears",
+            "2002",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Sum_of_All_Fears_(film)"
+        ]
+    },
+    {
+        "id": "film_16335",
+        "question": "Who composed the score for Jack Ryan: Shadow Recruit?",
+        "answers": [
+            "Jerry Goldsmith",
+            "Patrick Doyle",
+            "John Powell",
+            "James Horner"
+        ],
+        "correctAnswer": "Patrick Doyle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Ryan: Shadow Recruit",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Jack Ryan: Shadow Recruit",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Jack_Ryan:_Shadow_Recruit"
+        ]
+    },
+    {
+        "id": "film_16336",
+        "question": "Which British intelligence agency is represented by Emma Marlow in Jack Ryan: Ghost War?",
+        "answers": [
+            "MI5",
+            "MI6",
+            "GCHQ",
+            "Special Branch"
+        ],
+        "correctAnswer": "MI6",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Ryan: Ghost War",
+        "category": "Film",
+        "tags": [
+            "Jack Ryan franchise",
+            "Film: Jack Ryan: Ghost War",
+            "2026",
+            "Storyline",
+            "Source: https://www.primevideo.com/detail/0SECUE0M0XPUAT47K4JWQT6573?tr=gb"
+        ]
     }
 ];

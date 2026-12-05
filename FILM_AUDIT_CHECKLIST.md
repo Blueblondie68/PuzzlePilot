@@ -531,6 +531,8 @@ Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expa
 
 24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.
 
+Expansion added 8 questions, IDs `film_16329`–`film_16336`, for 32 total. Expanded all six films with supporting cast, separate music credits and Ghost War’s MI6 connection. Ghost War’s availability was confirmed on Prime Video. Full location and awards records remain follow-up research.
+
 ### Pack 987 — Jaws
 
 21 new questions, IDs `film_16186`–`film_16206`. Covers the original and all three official theatrical sequels. Jaws 3’s 2D presentations are treated as editions. Unrelated films marketed under Jaws titles and documentaries remain separate.
