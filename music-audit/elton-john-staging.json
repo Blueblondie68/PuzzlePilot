@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Initial early-career research draft, not connected. Full catalogue and cross-bank validation outstanding.",
+  "status": "Research draft expanded through 1975 studio albums and Friends soundtrack; further early singles, track coverage, and full cross-bank validation outstanding; not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,8 +34,8 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21635",
-    "status": "Provisional after A1; recheck all staging and current master."
+    "last": "music_21700",
+    "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
     {
@@ -1049,9 +1049,1504 @@
         "Source: https://www.eltonjohn.com/discography/madman-across-the-water-2"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21636",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the title of Elton John and Bernie Taupin's first film soundtrack?",
+      "answers": [
+        "Friends",
+        "Seasons",
+        "The Last Song",
+        "A Single Man"
+      ],
+      "correctAnswer": "Friends",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/discography/friends"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21637",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who provided the orchestral arrangements for the 1971 Friends soundtrack?",
+      "answers": [
+        "Del Newman",
+        "Paul Buckmaster",
+        "James Newton Howard",
+        "George Martin"
+      ],
+      "correctAnswer": "Paul Buckmaster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/discography/friends"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21638",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1992 Elton John compilation first made the complete Friends soundtrack available on CD?",
+      "answers": [
+        "The Very Best of Elton John",
+        "Love Songs",
+        "Rare Masters",
+        "To Be Continued"
+      ],
+      "correctAnswer": "Rare Masters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/discography/friends"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21639",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John soundtrack earned a 1972 Grammy nomination for Best Original Score Written for a Motion Picture?",
+      "answers": [
+        "Tommy",
+        "The Lion King",
+        "The Road to El Dorado",
+        "Friends"
+      ],
+      "correctAnswer": "Friends",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/discography/friends"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21640",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these songs appears on the original 1971 Friends soundtrack?",
+      "answers": [
+        "Michelle's Song",
+        "Tiny Dancer",
+        "Harmony",
+        "Pinky"
+      ],
+      "correctAnswer": "Michelle's Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/discography/friends"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21641",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John studio album was the first to be recorded at the Château d’Hérouville?",
+      "answers": [
+        "Caribou",
+        "Honky Château",
+        "Madman Across the Water",
+        "Goodbye Yellow Brick Road"
+      ],
+      "correctAnswer": "Honky Château",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21642",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was Elton John's first album to top the US Billboard 200?",
+      "answers": [
+        "Don't Shoot Me I'm Only the Piano Player",
+        "Tumbleweed Connection",
+        "Honky Château",
+        "Goodbye Yellow Brick Road"
+      ],
+      "correctAnswer": "Honky Château",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21643",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the first recorded during the Honky Château sessions?",
+      "answers": [
+        "Honky Cat",
+        "Rocket Man",
+        "Mellow",
+        "Salvation"
+      ],
+      "correctAnswer": "Salvation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21644",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Honky Château song was originally titled Black-Eyed Suzie?",
+      "answers": [
+        "Susie (Dramas)",
+        "Slave",
+        "Hercules",
+        "Amy"
+      ],
+      "correctAnswer": "Susie (Dramas)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21645",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which French jazz violinist played on Elton John's recording of Mellow?",
+      "answers": [
+        "Stéphane Grappelli",
+        "Jean-Luc Ponty",
+        "Didier Lockwood",
+        "Jean-Pierre Rampal"
+      ],
+      "correctAnswer": "Jean-Luc Ponty",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21646",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which T. Rex singer suggested Jean-Luc Ponty as a musician for Honky Château?",
+      "answers": [
+        "Mickey Finn",
+        "Steve Currie",
+        "Marc Bolan",
+        "Bill Legend"
+      ],
+      "correctAnswer": "Marc Bolan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21647",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrument did Davey Johnstone play on Honky Cat?",
+      "answers": [
+        "Sitar",
+        "Harmonica",
+        "Cello",
+        "Banjo"
+      ],
+      "correctAnswer": "Banjo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21648",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from Honky Château features Davey Johnstone's layered mandolin parts?",
+      "answers": [
+        "Mona Lisas and Mad Hatters",
+        "Rocket Man",
+        "Susie (Dramas)",
+        "Hercules"
+      ],
+      "correctAnswer": "Mona Lisas and Mad Hatters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21649",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song had a faster alternate studio version first released on Rare Masters in 1992?",
+      "answers": [
+        "Amy",
+        "Slave",
+        "Mellow",
+        "Salvation"
+      ],
+      "correctAnswer": "Slave",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21650",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Apollo 15 astronaut showed Elton John and his band around NASA in Houston in 1972?",
+      "answers": [
+        "Jim Lovell",
+        "Buzz Aldrin",
+        "Al Worden",
+        "Michael Collins"
+      ],
+      "correctAnswer": "Al Worden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21651",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the peak UK singles chart position of Honky Cat in 1972?",
+      "answers": [
+        "2",
+        "8",
+        "15",
+        "31"
+      ],
+      "correctAnswer": "31",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21652",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the B-side of the original US Rocket Man single?",
+      "answers": [
+        "Susie (Dramas)",
+        "Mellow",
+        "Hercules",
+        "Amy"
+      ],
+      "correctAnswer": "Susie (Dramas)",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21653",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1973 album was Elton John's first UK number one album?",
+      "answers": [
+        "Honky Château",
+        "Don't Shoot Me I'm Only the Piano Player",
+        "Caribou",
+        "Elton John"
+      ],
+      "correctAnswer": "Don't Shoot Me I'm Only the Piano Player",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21654",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the first written for Don't Shoot Me I'm Only the Piano Player?",
+      "answers": [
+        "Daniel",
+        "Crocodile Rock",
+        "I'm Going to Be a Teenage Idol",
+        "Elderberry Wine"
+      ],
+      "correctAnswer": "I'm Going to Be a Teenage Idol",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21655",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which magazine inspired Bernie Taupin to write Daniel after he read an article about a Vietnam War veteran?",
+      "answers": [
+        "Time",
+        "Life",
+        "Rolling Stone",
+        "Newsweek"
+      ],
+      "correctAnswer": "Newsweek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21656",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John song won his first Ivor Novello Award?",
+      "answers": [
+        "Daniel",
+        "Your Song",
+        "Rocket Man",
+        "Crocodile Rock"
+      ],
+      "correctAnswer": "Daniel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21657",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrument did Davey Johnstone contribute to Blues for Baby and Me in addition to guitars?",
+      "answers": [
+        "Violin",
+        "Sitar",
+        "Trumpet",
+        "Accordion"
+      ],
+      "correctAnswer": "Sitar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21658",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John recording originally featured a banjo part that he asked Gus Dudgeon to remove?",
+      "answers": [
+        "Daniel",
+        "Elderberry Wine",
+        "Midnight Creeper",
+        "Texan Love Song"
+      ],
+      "correctAnswer": "Midnight Creeper",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21659",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which keyboard instrument does Elton John play instead of piano on Texan Love Song?",
+      "answers": [
+        "Harpsichord",
+        "Clavinet",
+        "Celeste",
+        "Harmonium"
+      ],
+      "correctAnswer": "Harmonium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21660",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which early version of a song later re-recorded during the Goodbye Yellow Brick Road sessions appeared on the 50th-anniversary edition of Don't Shoot Me I'm Only the Piano Player?",
+      "answers": [
+        "Jack Rabbit",
+        "Cold Highway",
+        "Sick City",
+        "House of Cards"
+      ],
+      "correctAnswer": "Jack Rabbit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21661",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1964 Tommy Tucker song did Elton John cover during the Don't Shoot Me I'm Only the Piano Player sessions?",
+      "answers": [
+        "Barefootin'",
+        "Hi-Heel Sneakers",
+        "Mustang Sally",
+        "Knock on Wood"
+      ],
+      "correctAnswer": "Hi-Heel Sneakers",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21662",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song opened Elton John's concerts in 1973?",
+      "answers": [
+        "Texan Love Song",
+        "Midnight Creeper",
+        "Elderberry Wine",
+        "Blues for Baby and Me"
+      ],
+      "correctAnswer": "Elderberry Wine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21663",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the original B-side of Crocodile Rock?",
+      "answers": [
+        "Daniel",
+        "High Flying Bird",
+        "Teacher I Need You",
+        "Elderberry Wine"
+      ],
+      "correctAnswer": "Elderberry Wine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21664",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which country did Elton John abandon the first recording sessions for Goodbye Yellow Brick Road?",
+      "answers": [
+        "Jamaica",
+        "France",
+        "Canada",
+        "United States"
+      ],
+      "correctAnswer": "Jamaica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21665",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the working title of the album that became Goodbye Yellow Brick Road?",
+      "answers": [
+        "The Yellow Brick Journey",
+        "Silent Movies and Talking Pictures",
+        "Hollywood Nights",
+        "Scenes from a Theatre"
+      ],
+      "correctAnswer": "Silent Movies and Talking Pictures",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21666",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which engineer replaced Ken Scott for the French sessions of Goodbye Yellow Brick Road?",
+      "answers": [
+        "Phil Ramone",
+        "Geoff Emerick",
+        "David Hentschel",
+        "Alan Parsons"
+      ],
+      "correctAnswer": "David Hentschel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21667",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which London studio was Goodbye Yellow Brick Road mixed?",
+      "answers": [
+        "Olympic Studios",
+        "Abbey Road Studios",
+        "AIR Studios",
+        "Trident Studios"
+      ],
+      "correctAnswer": "Trident Studios",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21668",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who arranged the orchestral parts on six songs on Goodbye Yellow Brick Road?",
+      "answers": [
+        "Del Newman",
+        "Paul Buckmaster",
+        "James Newton Howard",
+        "George Martin"
+      ],
+      "correctAnswer": "Del Newman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21669",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which track on Goodbye Yellow Brick Road includes simulated concert crowd noise added during mixing?",
+      "answers": [
+        "Grey Seal",
+        "Bennie and the Jets",
+        "Harmony",
+        "Sweet Painted Lady"
+      ],
+      "correctAnswer": "Bennie and the Jets",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21670",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which engineer created the synthesiser overture for Funeral for a Friend?",
+      "answers": [
+        "Ken Scott",
+        "Phil Ramone",
+        "David Hentschel",
+        "Eddie Kramer"
+      ],
+      "correctAnswer": "David Hentschel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21671",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Goodbye Yellow Brick Road track features tambourine added by Ray Cooper during the London overdubs?",
+      "answers": [
+        "Sweet Painted Lady",
+        "Roy Rogers",
+        "Social Disease",
+        "All the Girls Love Alice"
+      ],
+      "correctAnswer": "All the Girls Love Alice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21672",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many weeks did Goodbye Yellow Brick Road spend at number one on the Billboard 200?",
+      "answers": [
+        "8",
+        "2",
+        "5",
+        "12"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21673",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song closes the original Goodbye Yellow Brick Road double album?",
+      "answers": [
+        "Roy Rogers",
+        "Harmony",
+        "Social Disease",
+        "Sweet Painted Lady"
+      ],
+      "correctAnswer": "Harmony",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21674",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Complete the Elton John song title: The Ballad of Danny ___.",
+      "answers": [
+        "Baker",
+        "Brown",
+        "Bailey",
+        "Boyle"
+      ],
+      "correctAnswer": "Bailey",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Missing title",
+        "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21675",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which US state was the recording studio that gave Elton John's Caribou its name?",
+      "answers": [
+        "California",
+        "Texas",
+        "Tennessee",
+        "Colorado"
+      ],
+      "correctAnswer": "Colorado",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21676",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which producer and manager of the band Chicago owned Caribou Ranch recording studio?",
+      "answers": [
+        "James Guercio",
+        "Gus Dudgeon",
+        "Phil Spector",
+        "Jerry Wexler"
+      ],
+      "correctAnswer": "James Guercio",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21677",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the original B-side of Don't Let the Sun Go Down on Me?",
+      "answers": [
+        "Pinky",
+        "Sick City",
+        "Grimsby",
+        "Stinker"
+      ],
+      "correctAnswer": "Sick City",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21678",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Beach Boys member arranged the backing vocals on Elton John's original Don't Let the Sun Go Down on Me?",
+      "answers": [
+        "Brian Wilson",
+        "Mike Love",
+        "Bruce Johnston",
+        "Al Jardine"
+      ],
+      "correctAnswer": "Bruce Johnston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21679",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which soul and funk group supplied horns on Caribou tracks including Stinker and You're So Static?",
+      "answers": [
+        "Earth, Wind & Fire",
+        "Kool & the Gang",
+        "The Meters",
+        "Tower of Power"
+      ],
+      "correctAnswer": "Tower of Power",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21680",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Tower of Power musician played organ on Stinker?",
+      "answers": [
+        "Chester Thompson",
+        "Emilio Castillo",
+        "Lenny Pickett",
+        "Rocco Prestia"
+      ],
+      "correctAnswer": "Chester Thompson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21681",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Caribou track was deliberately written with nonsense lyrics by Bernie Taupin?",
+      "answers": [
+        "Grimsby",
+        "Solar Prestige a Gammon",
+        "Pinky",
+        "Stinker"
+      ],
+      "correctAnswer": "Solar Prestige a Gammon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21682",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which fishing town in Lincolnshire is celebrated in a song on Caribou?",
+      "answers": [
+        "Boston",
+        "Skegness",
+        "Grimsby",
+        "Mablethorpe"
+      ],
+      "correctAnswer": "Grimsby",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21683",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Caribou session recording was eventually issued as the B-side of Someone Saved My Life Tonight?",
+      "answers": [
+        "Pinky",
+        "Ticking",
+        "Grimsby",
+        "House of Cards"
+      ],
+      "correctAnswer": "House of Cards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21684",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song was the original B-side of The Bitch Is Back?",
+      "answers": [
+        "Cold Highway",
+        "Grimsby",
+        "Sick City",
+        "Pinky"
+      ],
+      "correctAnswer": "Cold Highway",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21685",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of the original 1974 Don't Let the Sun Go Down on Me?",
+      "answers": [
+        "1",
+        "16",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21686",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "On which ocean liner did Elton John compose the music for (Gotta Get A) Meal Ticket in July 1974?",
+      "answers": [
+        "Queen Elizabeth 2",
+        "SS United States",
+        "SS France",
+        "RMS Queen Mary"
+      ],
+      "correctAnswer": "SS France",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21687",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1975 Elton John album originally came with booklets entitled Lyrics and Scraps?",
+      "answers": [
+        "Rock of the Westies",
+        "Caribou",
+        "Blue Moves",
+        "Captain Fantastic and the Brown Dirt Cowboy"
+      ],
+      "correctAnswer": "Captain Fantastic and the Brown Dirt Cowboy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21688",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did Captain Fantastic and the Brown Dirt Cowboy reach on the original UK albums chart?",
+      "answers": [
+        "2",
+        "1",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21689",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What UK singles chart position did Someone Saved My Life Tonight reach in 1975?",
+      "answers": [
+        "4",
+        "22",
+        "1",
+        "16"
+      ],
+      "correctAnswer": "22",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21690",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London stadium hosted Elton John's full performance of Captain Fantastic and the Brown Dirt Cowboy in June 1975?",
+      "answers": [
+        "White Hart Lane",
+        "Highbury",
+        "Wembley Stadium",
+        "Stamford Bridge"
+      ],
+      "correctAnswer": "Wembley Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21691",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played bass in Elton John's new band on Rock of the Westies?",
+      "answers": [
+        "Dee Murray",
+        "Herbie Flowers",
+        "John Deacon",
+        "Kenny Passarelli"
+      ],
+      "correctAnswer": "Kenny Passarelli",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21692",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who played drums on Rock of the Westies?",
+      "answers": [
+        "Roger Pope",
+        "Nigel Olsson",
+        "Ray Cooper",
+        "Jeff Porcaro"
+      ],
+      "correctAnswer": "Roger Pope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21693",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which future film composer played keyboards on Rock of the Westies?",
+      "answers": [
+        "Hans Zimmer",
+        "James Newton Howard",
+        "Danny Elfman",
+        "Alan Silvestri"
+      ],
+      "correctAnswer": "James Newton Howard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21694",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which vocal group contributed backing vocals to the opening medley on Rock of the Westies?",
+      "answers": [
+        "The Pointer Sisters",
+        "The Three Degrees",
+        "Labelle",
+        "The Supremes"
+      ],
+      "correctAnswer": "Labelle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21695",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which British comic featured the character who inspired Elton John's Dan Dare (Pilot of the Future)?",
+      "answers": [
+        "The Beano",
+        "The Dandy",
+        "Bunty",
+        "Eagle"
+      ],
+      "correctAnswer": "Eagle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21696",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who shares a songwriting credit with Elton John and Bernie Taupin on Grow Some Funk of Your Own?",
+      "answers": [
+        "Davey Johnstone",
+        "Caleb Quaye",
+        "Kenny Passarelli",
+        "Ray Cooper"
+      ],
+      "correctAnswer": "Davey Johnstone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21697",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Neil Sedaka hit, featuring Elton John's uncredited vocals, was replaced at US number one by Island Girl?",
+      "answers": [
+        "Laughter in the Rain",
+        "Bad Blood",
+        "The Immigrant",
+        "Breaking Up Is Hard to Do"
+      ],
+      "correctAnswer": "Bad Blood",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21698",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who wrote Sugar on the Floor, which Elton John recorded for the B-side of Island Girl?",
+      "answers": [
+        "Lesley Duncan",
+        "Carole King",
+        "Kiki Dee",
+        "Linda Ronstadt"
+      ],
+      "correctAnswer": "Kiki Dee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "B-sides and rarities",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21699",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "At which Los Angeles studio were the final lead and backing vocals for Rock of the Westies recorded?",
+      "answers": [
+        "Capitol Studios",
+        "Sound City",
+        "United Western Recorders",
+        "Sunset Sound"
+      ],
+      "correctAnswer": "Sunset Sound",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21700",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original UK albums chart peak of Rock of the Westies?",
+      "answers": [
+        "5",
+        "1",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charts",
+        "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles, pre-fame recordings and 1971 Friends soundtrack; detailed second-album tracks; chronological 1972 onward; international charts; B-sides; collaborations; stage and film; awards; licensed pictures; full duplicate validation."
+    "Early singles and pre-fame recordings; remaining 1970–1975 tracks, B-sides, tours, awards, chart history and collaborations; chronological 1976 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation."
   ]
 }
