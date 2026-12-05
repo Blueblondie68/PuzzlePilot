@@ -17361,6 +17361,46 @@
       "confirmedDuplicates": 0,
       "method": "Normalized token Jaccard >=0.25 with same answer and at least two shared non-stopword tokens, or >=0.65 regardless of answer and at least three shared tokens.",
       "notes": "All returned pairs relate to distinct releases or chart records. Together with prior notes, 34 of 47 other written artist staging files have received targeted similarity screens. Not exhaustive semantic clearance; other artist files, broader archive semantics and pictures remain open. No question changes or live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Finish targeted similarity screens across the remaining thirteen written artist staging files",
+      "comparedStageBlob": "129b91b17e571dc7cac9158afc39132c84ba8211",
+      "fileCounts": {
+        "bangles": 149,
+        "bluebells": 106,
+        "brotherhood-of-man": 21,
+        "bucks-fizz": 21,
+        "liberty-x": 10,
+        "shakespears-sister": 146,
+        "siobhan-fahey": 55,
+        "the-1975": 124,
+        "carpenters": 31,
+        "tourists": 82,
+        "weather-girls": 109,
+        "abba-written-verification": 318,
+        "cilla-black-written": 21
+      },
+      "questionRecords": 1193,
+      "candidateCounts": {
+        "bangles": 16,
+        "bluebells": 5,
+        "brotherhood-of-man": 3,
+        "bucks-fizz": 0,
+        "liberty-x": 0,
+        "shakespears-sister": 15,
+        "siobhan-fahey": 0,
+        "the-1975": 12,
+        "carpenters": 2,
+        "tourists": 4,
+        "weather-girls": 4,
+        "abba-written-verification": 3,
+        "cilla-black-written": 0
+      },
+      "totalCandidates": 64,
+      "confirmedDuplicates": 0,
+      "method": "Normalized token Jaccard >=0.25 with same answer and at least two shared non-stopword tokens, or >=0.65 regardless of answer and at least three shared tokens.",
+      "notes": "All returned pairs concern distinct release/chart facts, or Montserrat recording locations for different albums (Jump Up! versus Luminous Basement). All 47 previously inventoried written artist staging files have now received targeted similarity screens across these notes (the earlier ten used a narrower nonnumeric answer method). Not exhaustive semantic clearance; wider archive semantics and remaining picture staging checks remain open. No question changes or live connection."
     }
   ]
 }
