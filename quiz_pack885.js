@@ -903,5 +903,489 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
         ]
+    },
+    {
+        "id": "film_14547",
+        "question": "Which winged horse does Perseus capture to follow Andromeda’s spirit in Clash of the Titans (1981)?",
+        "answers": [
+            "Arion",
+            "Balios",
+            "Pegasus",
+            "Xanthus"
+        ],
+        "correctAnswer": "Pegasus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14548",
+        "question": "What creature guards the entrance to Medusa’s lair in Clash of the Titans (1981)?",
+        "answers": [
+            "A giant cyclops",
+            "A winged serpent",
+            "A two-headed dog",
+            "A three-headed lion"
+        ],
+        "correctAnswer": "A two-headed dog",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14549",
+        "question": "What creatures spring from the blood leaking from Medusa’s severed head in Clash of the Titans (1981)?",
+        "answers": [
+            "Giant scorpions",
+            "Winged serpents",
+            "Venomous spiders",
+            "Armoured crabs"
+        ],
+        "correctAnswer": "Giant scorpions",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14550",
+        "question": "Who plays Princess Andromeda in Clash of the Titans (1981)?",
+        "answers": [
+            "Sian Phillips",
+            "Judi Bowker",
+            "Rosamund Pike",
+            "Alexa Davalos"
+        ],
+        "correctAnswer": "Judi Bowker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14551",
+        "question": "Who plays Aphrodite in Clash of the Titans (1981)?",
+        "answers": [
+            "Claire Bloom",
+            "Maggie Smith",
+            "Ursula Andress",
+            "Susan Fleetwood"
+        ],
+        "correctAnswer": "Ursula Andress",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14552",
+        "question": "Who plays the vengeful Calibos in Clash of the Titans (1981)?",
+        "answers": [
+            "Tim Pigott-Smith",
+            "Neil McCarthy",
+            "Jack Gwillim",
+            "Donald Houston"
+        ],
+        "correctAnswer": "Neil McCarthy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/66544-CLASH-OF-THE-TITANS"
+        ]
+    },
+    {
+        "id": "film_14553",
+        "question": "Which Maltese island’s Azure Window was used for the climax of Clash of the Titans (1981)?",
+        "answers": [
+            "Gozo",
+            "Malta",
+            "Comino",
+            "Cominotto"
+        ],
+        "correctAnswer": "Gozo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt0082186/locations/"
+        ]
+    },
+    {
+        "id": "film_14554",
+        "question": "Which actor won the Saturn Award for Best Supporting Actor for Clash of the Titans (1981)?",
+        "answers": [
+            "Harry Hamlin",
+            "Laurence Olivier",
+            "Jack Gwillim",
+            "Burgess Meredith"
+        ],
+        "correctAnswer": "Burgess Meredith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0082186/awards"
+        ]
+    },
+    {
+        "id": "film_14555",
+        "question": "In which category did Emma Porteous earn a Saturn Award nomination for Clash of the Titans (1981)?",
+        "answers": [
+            "Music",
+            "Make-up",
+            "Costumes",
+            "Special Effects"
+        ],
+        "correctAnswer": "Costumes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (1981 film)",
+            "1981",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0082186/awards"
+        ]
+    },
+    {
+        "id": "film_14556",
+        "question": "Which veteran soldier in Perseus’s party is captain of the Argive guard in Clash of the Titans (2010)?",
+        "answers": [
+            "Eusebios",
+            "Solen",
+            "Ixas",
+            "Draco"
+        ],
+        "correctAnswer": "Draco",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_14557",
+        "question": "Which member of the party is immune to Medusa’s petrifying stare in Clash of the Titans (2010)?",
+        "answers": [
+            "Draco",
+            "Io",
+            "Eusebios",
+            "Sheikh Suleiman"
+        ],
+        "correctAnswer": "Sheikh Suleiman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_14558",
+        "question": "What does Perseus do with Medusa’s head after using it to petrify the Kraken in Clash of the Titans (2010)?",
+        "answers": [
+            "Places it in the Argive treasury",
+            "Drops it into the sea",
+            "Returns it to the lair",
+            "Gives it to Zeus"
+        ],
+        "correctAnswer": "Drops it into the sea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Clash_of_the_Titans_(2010_film)"
+        ]
+    },
+    {
+        "id": "film_14559",
+        "question": "Who plays Draco, the captain of the guards, in Clash of the Titans (2010)?",
+        "answers": [
+            "Mads Mikkelsen",
+            "Nicholas Hoult",
+            "Luke Evans",
+            "Liam Cunningham"
+        ],
+        "correctAnswer": "Mads Mikkelsen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14560",
+        "question": "Who plays Perseus’s adoptive father Spyros in Clash of the Titans (2010)?",
+        "answers": [
+            "Vincent Regan",
+            "Pete Postlethwaite",
+            "Liam Neeson",
+            "Jason Flemyng"
+        ],
+        "correctAnswer": "Pete Postlethwaite",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14561",
+        "question": "Who plays both Acrisius and his transformed self Calibos in Clash of the Titans (2010)?",
+        "answers": [
+            "Danny Huston",
+            "Ralph Fiennes",
+            "Jason Flemyng",
+            "Liam Cunningham"
+        ],
+        "correctAnswer": "Jason Flemyng",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/clash_of_the_titans_2010/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_14562",
+        "question": "Which Canary Island provided volcanic landscapes for Clash of the Titans (2010)?",
+        "answers": [
+            "Lanzarote",
+            "Tenerife",
+            "La Palma",
+            "Fuerteventura"
+        ],
+        "correctAnswer": "Tenerife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Clash of the Titans (2010 film)",
+            "2010",
+            "Filming locations",
+            "Source: https://www.webtenerife.co.uk/tenerifefilm/how-shoot/productions-on-tenerife/2010/set-de-furia-de-titanes/"
+        ]
+    },
+    {
+        "id": "film_14563",
+        "question": "Who betrays Zeus with Hades and helps imprison him in Tartarus in Wrath of the Titans?",
+        "answers": [
+            "Ares",
+            "Apollo",
+            "Hermes",
+            "Poseidon"
+        ],
+        "correctAnswer": "Ares",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
+    },
+    {
+        "id": "film_14564",
+        "question": "Who is Agenor’s divine father in Wrath of the Titans?",
+        "answers": [
+            "Ares",
+            "Poseidon",
+            "Hephaestus",
+            "Zeus"
+        ],
+        "correctAnswer": "Poseidon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
+    },
+    {
+        "id": "film_14565",
+        "question": "What is the name of the weapon assembled from the three gods’ weapons in Wrath of the Titans?",
+        "answers": [
+            "The Lance of Tartarus",
+            "The Harpoon of Argos",
+            "The Sword of Olympus",
+            "The Spear of Triam"
+        ],
+        "correctAnswer": "The Spear of Triam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
+    },
+    {
+        "id": "film_14566",
+        "question": "What does Perseus fly into to strike Kronos with the combined weapon in Wrath of the Titans?",
+        "answers": [
+            "A crack in Kronos’s armour",
+            "Kronos’s mouth",
+            "A tunnel beneath Kronos’s feet",
+            "A volcanic opening behind Kronos"
+        ],
+        "correctAnswer": "Kronos’s mouth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
+    },
+    {
+        "id": "film_14567",
+        "question": "Who plays Ares, the god of war, in Wrath of the Titans?",
+        "answers": [
+            "Jason Flemyng",
+            "Luke Evans",
+            "Mads Mikkelsen",
+            "Édgar Ramírez"
+        ],
+        "correctAnswer": "Édgar Ramírez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
+    },
+    {
+        "id": "film_14568",
+        "question": "Which future Cinderella star plays Korrina in Wrath of the Titans?",
+        "answers": [
+            "Lily James",
+            "Holliday Grainger",
+            "Jessica Brown Findlay",
+            "Sophie McShera"
+        ],
+        "correctAnswer": "Lily James",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Clash of the Titans",
+        "category": "Film",
+        "tags": [
+            "Clash of the Titans franchise",
+            "Film: Wrath of the Titans",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Wrath_of_the_Titans"
+        ]
     }
 ];
