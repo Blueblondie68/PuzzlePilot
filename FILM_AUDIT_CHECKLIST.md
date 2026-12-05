@@ -453,6 +453,8 @@ Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expa
 
 16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.
 
+Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Added secondary plot points, the first film’s MTV acting win, and further sequel cast. The complete soundtrack placements and locations remain follow-up research.
+
 ### Pack 961 — Hostel
 
 18 new questions, IDs `film_15798`–`film_15815`. Covers all three features, including the separate Las Vegas story, recurring characters, Czech locations and the original composer. Ending variants are specified where relevant.

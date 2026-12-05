@@ -353,5 +353,137 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
         ]
+    },
+    {
+        "id": "film_16024",
+        "question": "Which food allergy causes Harken to collapse when he confronts Dale in Horrible Bosses?",
+        "answers": [
+            "A shellfish allergy",
+            "A milk allergy",
+            "An egg allergy",
+            "A peanut allergy"
+        ],
+        "correctAnswer": "A peanut allergy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+        ]
+    },
+    {
+        "id": "film_16025",
+        "question": "Who plays Kurt’s original boss Jack Pellitt in Horrible Bosses?",
+        "answers": [
+            "Bob Newhart",
+            "Kevin Spacey",
+            "Donald Sutherland",
+            "Colin Farrell"
+        ],
+        "correctAnswer": "Donald Sutherland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+        ]
+    },
+    {
+        "id": "film_16026",
+        "question": "Who plays Harken’s wife Rhonda in Horrible Bosses?",
+        "answers": [
+            "Julie Bowen",
+            "Jennifer Aniston",
+            "Meghan Markle",
+            "Lindsay Sloane"
+        ],
+        "correctAnswer": "Julie Bowen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+        ]
+    },
+    {
+        "id": "film_16027",
+        "question": "Who won Best On-Screen Dirt Bag at the 2012 MTV Movie Awards for Horrible Bosses?",
+        "answers": [
+            "Colin Farrell",
+            "Jennifer Aniston",
+            "Kevin Spacey",
+            "Jamie Foxx"
+        ],
+        "correctAnswer": "Jennifer Aniston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses",
+            "2011",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses"
+        ]
+    },
+    {
+        "id": "film_16028",
+        "question": "Who plays Detective Hatcher in Horrible Bosses 2?",
+        "answers": [
+            "Keegan-Michael Key",
+            "Chris Pine",
+            "Jonathan Banks",
+            "Christoph Waltz"
+        ],
+        "correctAnswer": "Jonathan Banks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses 2",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses 2",
+            "2014",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+        ]
+    },
+    {
+        "id": "film_16029",
+        "question": "Who returned to compose the score for Horrible Bosses 2?",
+        "answers": [
+            "Rolfe Kent",
+            "Theodore Shapiro",
+            "Christopher Lennertz",
+            "John Powell"
+        ],
+        "correctAnswer": "Christopher Lennertz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Horrible Bosses 2",
+        "category": "Film",
+        "tags": [
+            "Horrible Bosses franchise",
+            "Film: Horrible Bosses 2",
+            "2014",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
+        ]
     }
 ];
