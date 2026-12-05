@@ -7888,7 +7888,7 @@
       "id": "music_21931",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which former member of Art of Noise contributed orchestral arrangements to The Big Picture?",
+      "question": "Which founding member of Art of Noise contributed orchestral arrangements to The Big Picture?",
       "answers": [
         "Trevor Horn",
         "Anne Dudley",
@@ -7903,7 +7903,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/the-big-picture"
+        "Source: https://www.eltonjohn.com/discography/the-big-picture",
+        "Source: https://www.annedudley.co.uk/biography"
       ],
       "dailyEligible": true
     },
@@ -8271,7 +8272,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Musical theatre",
-        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
+        "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida",
+        "Source: https://www.grammy.com/awards/categories/best-musical-show-album/2001/"
       ],
       "dailyEligible": true
     },
@@ -8593,7 +8595,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Live albums",
-        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
+        "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues",
+        "Source: https://www.qobuz.com/us-en/album/one-night-only-elton-john/0073145483342"
       ],
       "dailyEligible": true
     },
@@ -8754,7 +8757,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Awards",
-        "Source: https://www.eltonjohn.com/elton-john"
+        "Source: https://www.eltonjohn.com/elton-john",
+        "Source: https://www.grammy.com/artists/elton-john/12074/"
       ],
       "dailyEligible": true
     },
@@ -8846,7 +8850,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
+        "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast",
+        "Source: https://www.grammy.com/songs/i-want-love/"
       ],
       "dailyEligible": true
     },
@@ -9007,7 +9012,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Music videos",
-        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM"
+        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM",
+        "Source: https://www.advocate.com/arts-entertainment/entertainment-news/2002/03/06/stunt-casting-continues-new-elton-john-video-3325"
       ],
       "dailyEligible": true
     },
@@ -9030,7 +9036,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Music videos",
-        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM"
+        "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM",
+        "Source: https://www.advocate.com/arts-entertainment/entertainment-news/2002/03/06/stunt-casting-continues-new-elton-john-video-3325"
       ],
       "dailyEligible": true
     },
@@ -16322,6 +16329,98 @@
         "https://www.oscars.org/oscars/ceremonies/1995"
       ],
       "notes": "Official album and retrospective pages support the answers; the official 1990s timeline contains an apparent tour end-year typo (2003), so the detailed The One anniversary article specifying 20 June 1993 in Istanbul is preferred. The Sacrifice Ivor award is confirmed by the artist retrospective; direct award archive confirmation remains desirable. Replaced malformed charity source with foundation history. Added direct awards and induction records. No question text, answers or IDs changed. Six previously reviewed questions excluded from the new count. Earlier unreviewed questions and cross-bank checks remain outstanding."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source review of The Big Picture, 1997–98 events, Aida concept and cast albums, The Muse, The Road to El Dorado, One Night Only, Songs from the West Coast and selected 2000s events, IDs 21926–21980",
+      "reviewedQuestionIds": [
+        "music_21926",
+        "music_21927",
+        "music_21928",
+        "music_21929",
+        "music_21930",
+        "music_21931",
+        "music_21932",
+        "music_21933",
+        "music_21934",
+        "music_21935",
+        "music_21936",
+        "music_21937",
+        "music_21938",
+        "music_21939",
+        "music_21940",
+        "music_21941",
+        "music_21942",
+        "music_21943",
+        "music_21944",
+        "music_21945",
+        "music_21946",
+        "music_21947",
+        "music_21948",
+        "music_21949",
+        "music_21950",
+        "music_21951",
+        "music_21952",
+        "music_21953",
+        "music_21954",
+        "music_21955",
+        "music_21956",
+        "music_21957",
+        "music_21958",
+        "music_21959",
+        "music_21960",
+        "music_21961",
+        "music_21962",
+        "music_21963",
+        "music_21964",
+        "music_21965",
+        "music_21966",
+        "music_21967",
+        "music_21968",
+        "music_21969",
+        "music_21970",
+        "music_21971",
+        "music_21972",
+        "music_21973",
+        "music_21974",
+        "music_21975",
+        "music_21976",
+        "music_21977",
+        "music_21978",
+        "music_21979",
+        "music_21980"
+      ],
+      "changes": [
+        {
+          "id": "music_21931",
+          "before": "Which former member of Art of Noise contributed orchestral arrangements to The Big Picture?",
+          "after": "Which founding member of Art of Noise contributed orchestral arrangements to The Big Picture?",
+          "answer": "Anne Dudley"
+        }
+      ],
+      "sourceTagsAdded": 7,
+      "sources": [
+        "https://www.eltonjohn.com/discography/the-big-picture",
+        "https://www.annedudley.co.uk/biography",
+        "https://www.eltonjohn.com/timelines/1990s",
+        "https://www.eltonjohn.com/stories/eltons-birthday-celebrations-through-the-years",
+        "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2",
+        "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida",
+        "https://www.grammy.com/awards/categories/best-musical-show-album/2001/",
+        "https://www.tonyawards.com/winners/year/2000/category/any/show/any/",
+        "https://www.eltonjohn.com/discography/the-muse",
+        "https://www.eltonjohn.com/discography/the-road-to-el-dorado",
+        "https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues",
+        "https://www.qobuz.com/us-en/album/one-night-only-elton-john/0073145483342",
+        "https://www.eltonjohn.com/elton-john",
+        "https://www.grammy.com/artists/elton-john/12074/",
+        "https://www.eltonjohn.com/discography/songs-from-the-west-coast",
+        "https://www.grammy.com/songs/i-want-love/",
+        "https://www.eltonjohn.com/timelines/2000s",
+        "https://www.youtube.com/watch?v=8R6Qbq3sQeM",
+        "https://www.advocate.com/arts-entertainment/entertainment-news/2002/03/06/stunt-casting-continues-new-elton-john-video-3325"
+      ],
+      "notes": "Official discography track listings and liner notes, artist timeline, anniversary articles, Tony Awards and Grammy archives, official Original Sin video description and contemporary Advocate report checked. Anne Dudley's own biography confirms founding membership of Art of Noise; wording revised to avoid implying she is no longer associated with the group. Revised wording requires cross-bank comparison. No answers or IDs changed."
     }
   ]
 }
