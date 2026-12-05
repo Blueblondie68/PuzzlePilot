@@ -17637,6 +17637,20 @@
       "confirmedDuplicatesInSelectedPairs": 0,
       "method": "Read nine saved local full-archive screen reports. Compared normalized correct answers; selected differing-answer pairs where archive question/answer names Elton John, Bernie Taupin or Reginald Dwight, or reciprocal normalized answer strings (minimum five characters) occur in both questions. Reviewed these and 39 additional pairs with displayed word or character similarity >=0.75. Some pairs were reviewed in earlier passes.",
       "notes": "Reciprocal examples are different facts: Blue Moves first album on own label versus artist identification, Captain Fantastic sequel relationship versus artist identification, 1985 Live Aid performance versus 1991 George Michael collaboration, and Your Song album versus Aloe Blacc melody inspiration. High-scoring generic templates name different artists, records or chart events. No duplicate identified in selected subset. Other 2600 differing-answer pairs were not individually adjudicated in this pass, and remaining staging/picture checks are open. All questions and IDs unchanged; no live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Additional lower-ranked differing-answer candidate subject-overlap triage",
+      "comparedStageBlob": "dc11339c69968617eec26d92fc1b6a98f717315b",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "remainingDifferingAnswerPairsFromPriorPass": 2600,
+      "stemOverlapCandidates": 337,
+      "reviewedStrongerOverlapCandidates": 146,
+      "confirmedDuplicatesInReviewedSubset": 0,
+      "method": "Read nine saved local screen reports; excluded same normalized answers, Elton/Bernie/Reginald name matches, reciprocal answers and scores >=0.75 covered by prior selection. Snowball-stemmed surviving terms after English stopword and question-template filtering; 337 pairs had >=2 shared stems or overlap with answer terms. Additional template-stem filter selected 146 pairs with >=2 surviving shared stems for individual comparison.",
+      "notes": "No duplicate identified in selected comparisons. Examples: the Beatles' Lucy in the Sky with Diamonds album versus Elton's recording credits; Queen's Live Aid opener versus Elton's; the film Billy Elliot cast versus stage-musical details; different recordings called Victim of Love. Other lower-ranked candidates not individually reviewed by this pass; final staging/picture checks remain outstanding. No written question changes or live connection."
     }
   ]
 }
