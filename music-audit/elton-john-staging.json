@@ -4198,7 +4198,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Recording",
-        "Source: https://storede.eltonjohn.com/en/products/elton-john-victim-of-love"
+        "Source: https://storede.eltonjohn.com/en/products/elton-john-victim-of-love",
+        "Source: https://store.eltonjohn.com/products/victim-of-love-vinyl-lp"
       ],
       "dailyEligible": true
     },
@@ -4221,7 +4222,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025"
+        "Source: https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025",
+        "Source: https://www.eltonjohn.com/the-band/ray-cooper"
       ],
       "dailyEligible": true
     },
@@ -4382,7 +4384,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update",
+        "Source: https://www.eltonjohn.com/stories/live-in-moscow-1979-out-now"
       ],
       "dailyEligible": true
     },
@@ -4405,7 +4408,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Concerts",
-        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update"
+        "Source: https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update",
+        "Source: https://www.eltonjohn.com/stories/live-in-moscow-1979-out-now"
       ],
       "dailyEligible": true
     },
@@ -4735,7 +4739,7 @@
       "id": "music_21795",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which studio in Nice was used for recording Elton John's album The Fox?",
+      "question": "Which recording studio near Nice was used for Elton John's album The Fox?",
       "answers": [
         "AIR Studios",
         "Superbear Studios",
@@ -4750,7 +4754,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/the-fox%60"
+        "Source: https://www.eltonjohn.com/discography/the-fox%60",
+        "Source: https://www.redsharknews.com/audio/item/4178-studio-profile-super-bear-studios"
       ],
       "dailyEligible": true
     },
@@ -4935,7 +4940,8 @@
         "Artist: Elton John",
         "Pop/Rock",
         "Albums",
-        "Source: https://www.eltonjohn.com/discography/jump-up"
+        "Source: https://www.eltonjohn.com/discography/jump-up",
+        "Source: https://www.qobuz.com/gb-en/album/jump-up-elton-john/0004400771122"
       ],
       "dailyEligible": true
     },
@@ -5219,7 +5225,7 @@
       "id": "music_21816",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which Motown song, recorded live at Wembley in 1977, appeared as a B-side during the Breaking Hearts era?",
+      "question": "Which Motown song, recorded live at Wembley's Empire Pool in 1977, appeared as a B-side during the Breaking Hearts era?",
       "answers": [
         "My Girl",
         "Reach Out I'll Be There",
@@ -16037,6 +16043,102 @@
         }
       ],
       "notes": "Curtains references multiple early songs; specified first songwriting collaboration to ensure unambiguous answer. 1977 Ivor award needs direct archive confirmation before signoff; not counted in this reviewed set. Other 1970s questions not listed remain outstanding. Revised prompt requires cross-bank recheck."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Direct-source review of Thom Bell Sessions, Victim of Love, Ray Cooper and USSR concerts, 21 at 33, The Fox, Jump Up!, Too Low for Zero and Breaking Hearts, IDs 21761–21821",
+      "reviewedQuestionIds": [
+        "music_21761",
+        "music_21762",
+        "music_21763",
+        "music_21764",
+        "music_21765",
+        "music_21766",
+        "music_21767",
+        "music_21768",
+        "music_21769",
+        "music_21770",
+        "music_21771",
+        "music_21772",
+        "music_21773",
+        "music_21774",
+        "music_21775",
+        "music_21776",
+        "music_21777",
+        "music_21778",
+        "music_21779",
+        "music_21780",
+        "music_21781",
+        "music_21782",
+        "music_21783",
+        "music_21784",
+        "music_21785",
+        "music_21786",
+        "music_21787",
+        "music_21788",
+        "music_21789",
+        "music_21790",
+        "music_21791",
+        "music_21792",
+        "music_21793",
+        "music_21794",
+        "music_21795",
+        "music_21796",
+        "music_21797",
+        "music_21798",
+        "music_21799",
+        "music_21800",
+        "music_21801",
+        "music_21802",
+        "music_21803",
+        "music_21804",
+        "music_21805",
+        "music_21806",
+        "music_21807",
+        "music_21808",
+        "music_21809",
+        "music_21810",
+        "music_21811",
+        "music_21812",
+        "music_21813",
+        "music_21814",
+        "music_21815",
+        "music_21816",
+        "music_21817",
+        "music_21818",
+        "music_21819",
+        "music_21820",
+        "music_21821"
+      ],
+      "changes": [
+        {
+          "id": "music_21795",
+          "before": "Which studio in Nice was used for recording Elton John's album The Fox?",
+          "after": "Which recording studio near Nice was used for Elton John's album The Fox?",
+          "answer": "Superbear Studios"
+        },
+        {
+          "id": "music_21816",
+          "before": "Which Motown song, recorded live at Wembley in 1977, appeared as a B-side during the Breaking Hearts era?",
+          "after": "Which Motown song, recorded live at Wembley's Empire Pool in 1977, appeared as a B-side during the Breaking Hearts era?",
+          "answer": "I Heard It Through the Grapevine"
+        }
+      ],
+      "sourceTagsAdded": 6,
+      "sources": [
+        "https://www.eltonjohn.com/stories/the-complete-thom-bell-sessions",
+        "https://www.eltonjohn.com/discography/victim-of-love",
+        "https://www.eltonjohn.com/stories/rainbow-rocks-record-store-day-2025",
+        "https://www.eltonjohn.com/stories/eltons-1979-tour-of-the-ussr-a-look-back-update",
+        "https://www.eltonjohn.com/stories/live-in-moscow-1979-out-now",
+        "https://www.eltonjohn.com/discography/21-at-33",
+        "https://www.eltonjohn.com/discography/the-fox%60",
+        "https://www.eltonjohn.com/discography/jump-up",
+        "https://www.eltonjohn.com/discography/too-low-for-zero",
+        "https://www.eltonjohn.com/stories/elton-john-and-stevie-wonder-a-history",
+        "https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
+      ],
+      "notes": "Super Bear is in Berre-les-Alpes near Nice, not within the city. The Wembley recording was made at the Empire Pool (Wembley Arena), not Wembley Stadium. Official The Fox page erroneously mentions Legal Boys in its introduction; the Jump Up! track listing and Qobuz track credits confirm the correct album and Tim Rice credit. Revised prompts need cross-bank recheck. No questions removed."
     }
   ]
 }
