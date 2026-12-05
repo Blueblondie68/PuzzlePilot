@@ -749,5 +749,357 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
         ]
+    },
+    {
+        "id": "film_15194",
+        "question": "Who plays Chris MacNeil’s assistant Sharon Spencer in The Exorcist (1973)?",
+        "answers": [
+            "Ellen Burstyn",
+            "Mercedes McCambridge",
+            "Kitty Winn",
+            "Linda Blair"
+        ],
+        "correctAnswer": "Kitty Winn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist",
+            "1973",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
+        ]
+    },
+    {
+        "id": "film_15195",
+        "question": "Who plays the film director Burke Dennings in The Exorcist (1973)?",
+        "answers": [
+            "Lee J. Cobb",
+            "Jason Miller",
+            "Jack MacGowran",
+            "William O’Malley"
+        ],
+        "correctAnswer": "Jack MacGowran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist",
+            "1973",
+            "Cast",
+            "Source: https://catalog.afi.com/Catalog/moviedetails/54970"
+        ]
+    },
+    {
+        "id": "film_15196",
+        "question": "Which Washington, DC, university lent its campus and surrounding streets to The Exorcist (1973)?",
+        "answers": [
+            "American University",
+            "Georgetown University",
+            "George Washington University",
+            "Howard University"
+        ],
+        "correctAnswer": "Georgetown University",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist",
+            "1973",
+            "Filming locations",
+            "Source: https://library.georgetown.edu/exhibition/filming-exorcist"
+        ]
+    },
+    {
+        "id": "film_15197",
+        "question": "Which Mike Oldfield composition is featured in The Exorcist (1973)?",
+        "answers": [
+            "Incantations",
+            "Tubular Bells",
+            "Hergest Ridge",
+            "Ommadawn"
+        ],
+        "correctAnswer": "Tubular Bells",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist",
+            "1973",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist"
+        ]
+    },
+    {
+        "id": "film_15198",
+        "question": "Who plays Regan’s psychiatrist Dr Gene Tuskin in Exorcist II: The Heretic?",
+        "answers": [
+            "Louise Fletcher",
+            "Linda Blair",
+            "Kitty Winn",
+            "Ellen Burstyn"
+        ],
+        "correctAnswer": "Louise Fletcher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Exorcist II: The Heretic",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Exorcist II: The Heretic",
+            "1977",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
+        ]
+    },
+    {
+        "id": "film_15199",
+        "question": "To which country does Lamont travel in search of Kokumo in Exorcist II: The Heretic?",
+        "answers": [
+            "Egypt",
+            "Kenya",
+            "Ethiopia",
+            "Iraq"
+        ],
+        "correctAnswer": "Ethiopia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Exorcist II: The Heretic",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Exorcist II: The Heretic",
+            "1977",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
+        ]
+    },
+    {
+        "id": "film_15200",
+        "question": "Who plays Father Dyer, Kinderman’s friend, in The Exorcist III?",
+        "answers": [
+            "George C. Scott",
+            "Jason Miller",
+            "Ed Flanders",
+            "Scott Wilson"
+        ],
+        "correctAnswer": "Ed Flanders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist III",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist III",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+        ]
+    },
+    {
+        "id": "film_15201",
+        "question": "Who plays Father Morning, the priest added for the theatrical cut’s climactic exorcism in The Exorcist III?",
+        "answers": [
+            "Ed Flanders",
+            "Brad Dourif",
+            "Nicol Williamson",
+            "Max von Sydow"
+        ],
+        "correctAnswer": "Nicol Williamson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist III",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist III",
+            "1990",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+        ]
+    },
+    {
+        "id": "film_15202",
+        "question": "Who composed the music for The Exorcist III?",
+        "answers": [
+            "Trevor Rabin",
+            "Jack Nitzsche",
+            "Barry De Vorzon",
+            "Ennio Morricone"
+        ],
+        "correctAnswer": "Barry De Vorzon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist III",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist III",
+            "1990",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist_III"
+        ]
+    },
+    {
+        "id": "film_15203",
+        "question": "Who plays Father Francis in Renny Harlin’s Exorcist: The Beginning?",
+        "answers": [
+            "Gabriel Mann",
+            "James D’Arcy",
+            "Ben Cross",
+            "Ralph Brown"
+        ],
+        "correctAnswer": "James D’Arcy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Exorcist: The Beginning",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Exorcist: The Beginning",
+            "2004",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
+        ]
+    },
+    {
+        "id": "film_15204",
+        "question": "In which African country is the buried church investigated in Exorcist: The Beginning?",
+        "answers": [
+            "Kenya",
+            "Uganda",
+            "Ethiopia",
+            "Tanzania"
+        ],
+        "correctAnswer": "Kenya",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Exorcist: The Beginning",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Exorcist: The Beginning",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
+        ]
+    },
+    {
+        "id": "film_15205",
+        "question": "Who plays Father Francis in Dominion: Prequel to the Exorcist?",
+        "answers": [
+            "Gabriel Mann",
+            "Andrew French",
+            "Ralph Brown",
+            "James D’Arcy"
+        ],
+        "correctAnswer": "Gabriel Mann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dominion: Prequel to the Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Dominion: Prequel to the Exorcist",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
+        ]
+    },
+    {
+        "id": "film_15206",
+        "question": "Who plays Cheche in Dominion: Prequel to the Exorcist?",
+        "answers": [
+            "Andrew French",
+            "Gabriel Mann",
+            "Billy Crawford",
+            "Israel Aduramo"
+        ],
+        "correctAnswer": "Billy Crawford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dominion: Prequel to the Exorcist",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: Dominion: Prequel to the Exorcist",
+            "2005",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Dominion:_Prequel_to_the_Exorcist"
+        ]
+    },
+    {
+        "id": "film_15207",
+        "question": "Who plays the nurse and former novice Ann in The Exorcist: Believer?",
+        "answers": [
+            "Linda Blair",
+            "Ellen Burstyn",
+            "Jennifer Nettles",
+            "Ann Dowd"
+        ],
+        "correctAnswer": "Ann Dowd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist: Believer",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist: Believer",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
+        ]
+    },
+    {
+        "id": "film_15208",
+        "question": "Who plays Katherine in The Exorcist: Believer?",
+        "answers": [
+            "Tracey Graves",
+            "Lidya Jewett",
+            "Jennifer Nettles",
+            "Olivia O’Neill"
+        ],
+        "correctAnswer": "Olivia O’Neill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist: Believer",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist: Believer",
+            "2023",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
+        ]
+    },
+    {
+        "id": "film_15209",
+        "question": "Which composer shares score credit with David Wingo on The Exorcist: Believer?",
+        "answers": [
+            "John Carpenter",
+            "Amman Abbasi",
+            "Joseph Bishara",
+            "Trevor Rabin"
+        ],
+        "correctAnswer": "Amman Abbasi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Exorcist: Believer",
+        "category": "Film",
+        "tags": [
+            "The Exorcist franchise",
+            "Film: The Exorcist: Believer",
+            "2023",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/The_Exorcist:_Believer"
+        ]
     }
 ];

@@ -327,6 +327,8 @@ Expansion added 19 questions, IDs `film_15175`–`film_15193`, for 59 total. Add
 
 34 new questions, IDs `film_14912`–`film_14945`. Six released features, including both distinct versions of Merrin’s prequel and the director’s cut of the third film. Documentary features about the original and the unrelated television continuity are outside this narrative film pack.
 
+Expansion added 16 questions, IDs `film_15194`–`film_15209`, for 50 total. Extended all six films with minor cast, Georgetown locations, the first and third films’ music, and distinct supporting characters in the competing prequels and Believer.
+
 ### Pack 919 — Fantastic Four
 
 33 new questions, IDs `film_14946`–`film_14978`. Four released features plus contextual coverage of the completed, officially unreleased 1994 film and its making-of documentary. Ensemble-film cameos are left with their respective titles.
