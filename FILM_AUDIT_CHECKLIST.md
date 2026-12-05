@@ -226,3 +226,7 @@ Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), 
 ### Pack 887 — Cloudy with a Chance of Meatballs
 
 Cloudy with a Chance of Meatballs (2009), Cloudy with a Chance of Meatballs 2 (2013), Super Manny (2013), Earl Scouts (2013), Steve’s First Bath (2014), Attack of the 50-Foot Gummi Bear (2014). 31 questions, IDs `film_13858`–`film_13888`. Covers both features and all four separately titled mini-movies. Includes Flint’s inventions, Swallow Falls and the food storm, Chester V’s scheme, foodimal ecology, supporting voices, production, music and the first feature’s Golden Globe nomination. The television prequel series remains separate. Franchise title and character review found no matching facts.
+
+### Pack 889 — Conan
+
+Conan the Barbarian (1982 film) (1982), Conan the Destroyer (1984), Red Sonja (1985 film) (1985), Conan the Barbarian (2011 film) (2011), She Is Conann (2023). 40 questions, IDs `film_13889`–`film_13928`. Covers all three released Conan features, the Kalidor production tie to the 1985 Red Sonja and the revisionist She Is Conann. Includes the original revenge arc, Taramis and Dagoth, the talisman, the Mask of Acheron, casting, scores and awards. The later Red Sonja reboot and Kull’s separate character film are outside this pack. Title and character review found no matching fact.
