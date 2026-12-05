@@ -525,6 +525,8 @@ Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Adde
 
 16 new questions, IDs `film_16146`–`film_16161`. Covers both Tom Cruise features and their separate cases. The later streaming adaptation is a separate continuity.
 
+Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expanded both adaptations with supporting cast, source novel and production credits. The projects’ specialist stunt awards and full location lists remain follow-up research.
+
 ### Pack 985 — Jack Ryan
 
 24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.

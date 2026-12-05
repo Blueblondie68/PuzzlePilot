@@ -353,5 +353,137 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
         ]
+    },
+    {
+        "id": "film_16323",
+        "question": "Who plays the accused sniper James Barr in Jack Reacher (2012)?",
+        "answers": [
+            "Joseph Sikora",
+            "Richard Jenkins",
+            "David Oyelowo",
+            "Jai Courtney"
+        ],
+        "correctAnswer": "Joseph Sikora",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+        ]
+    },
+    {
+        "id": "film_16324",
+        "question": "Who plays Charlie, the Zec’s gunman, in Jack Reacher (2012)?",
+        "answers": [
+            "Werner Herzog",
+            "Jai Courtney",
+            "Robert Duvall",
+            "Joseph Sikora"
+        ],
+        "correctAnswer": "Jai Courtney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+        ]
+    },
+    {
+        "id": "film_16325",
+        "question": "Who plays the shooting-range owner Cash in Jack Reacher (2012)?",
+        "answers": [
+            "Richard Jenkins",
+            "Robert Duvall",
+            "Tom Cruise",
+            "David Oyelowo"
+        ],
+        "correctAnswer": "Robert Duvall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher",
+            "2012",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+        ]
+    },
+    {
+        "id": "film_16326",
+        "question": "Who directed and adapted the first Jack Reacher feature?",
+        "answers": [
+            "Doug Liman",
+            "Christopher McQuarrie",
+            "Lee Child",
+            "Edward Zwick"
+        ],
+        "correctAnswer": "Christopher McQuarrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher",
+            "2012",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher_(film)"
+        ]
+    },
+    {
+        "id": "film_16327",
+        "question": "Who plays the mercenary known as the Hunter in Jack Reacher: Never Go Back?",
+        "answers": [
+            "Aldis Hodge",
+            "Holt McCallany",
+            "Patrick Heusinger",
+            "Robert Knepper"
+        ],
+        "correctAnswer": "Patrick Heusinger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher: Never Go Back",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher: Never Go Back",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+        ]
+    },
+    {
+        "id": "film_16328",
+        "question": "Who plays Captain Anthony Espin in Jack Reacher: Never Go Back?",
+        "answers": [
+            "Patrick Heusinger",
+            "Holt McCallany",
+            "Robert Knepper",
+            "Aldis Hodge"
+        ],
+        "correctAnswer": "Aldis Hodge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Jack Reacher: Never Go Back",
+        "category": "Film",
+        "tags": [
+            "Jack Reacher franchise",
+            "Film: Jack Reacher: Never Go Back",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
+        ]
     }
 ];
