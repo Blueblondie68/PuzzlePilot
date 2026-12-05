@@ -465,6 +465,8 @@ Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expa
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
 
+Expansion added 6 questions, IDs `film_16037`–`film_16042`, for 21 total. Expanded both films with additional squad members, supporting performers and sequel story details. Outstanding research includes location records and contemporary award nominations.
+
 ### Pack 965 — Hotel Transylvania
 
 22 new questions, IDs `film_15831`–`film_15852`. All four features and the three standalone shorts Goodnight, Mr. Foot, Puppy! and Monster Pets. Episodic television adaptations are separate.

@@ -331,5 +331,137 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Hot_Shots!_Part_Deux"
         ]
+    },
+    {
+        "id": "film_16037",
+        "question": "Who plays pilot Jim ‘Wash Out’ Pfaffenbach in Hot Shots!?",
+        "answers": [
+            "William O’Leary",
+            "Jon Cryer",
+            "Cary Elwes",
+            "Charlie Sheen"
+        ],
+        "correctAnswer": "Jon Cryer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots!",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots!",
+            "1991",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58906-HOT-SHOTS"
+        ]
+    },
+    {
+        "id": "film_16038",
+        "question": "Who plays Commander Block in Hot Shots!?",
+        "answers": [
+            "Ryan Stiles",
+            "Lloyd Bridges",
+            "Richard Crenna",
+            "Kevin Dunn"
+        ],
+        "correctAnswer": "Kevin Dunn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots!",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots!",
+            "1991",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58906-HOT-SHOTS"
+        ]
+    },
+    {
+        "id": "film_16039",
+        "question": "Who plays Pete ‘Dead Meat’ Thompson in Hot Shots!?",
+        "answers": [
+            "Kevin Dunn",
+            "William O’Leary",
+            "Cary Elwes",
+            "Jon Cryer"
+        ],
+        "correctAnswer": "William O’Leary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots!",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots!",
+            "1991",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58906-HOT-SHOTS"
+        ]
+    },
+    {
+        "id": "film_16040",
+        "question": "In which country is Topper living in a monastery when he is approached for the rescue mission in Hot Shots! Part Deux?",
+        "answers": [
+            "Japan",
+            "Thailand",
+            "Nepal",
+            "Vietnam"
+        ],
+        "correctAnswer": "Thailand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots! Part Deux",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots! Part Deux",
+            "1993",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Hot_Shots!_Part_Deux"
+        ]
+    },
+    {
+        "id": "film_16041",
+        "question": "Who plays Ramada’s imprisoned husband Dexter in Hot Shots! Part Deux?",
+        "answers": [
+            "Ryan Stiles",
+            "Rowan Atkinson",
+            "Richard Crenna",
+            "Miguel Ferrer"
+        ],
+        "correctAnswer": "Rowan Atkinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots! Part Deux",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots! Part Deux",
+            "1993",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hot_Shots!_Part_Deux"
+        ]
+    },
+    {
+        "id": "film_16042",
+        "question": "Who plays the operative Harbinger in Hot Shots! Part Deux?",
+        "answers": [
+            "Rowan Atkinson",
+            "Ryan Stiles",
+            "Miguel Ferrer",
+            "Richard Crenna"
+        ],
+        "correctAnswer": "Miguel Ferrer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Hot Shots! Part Deux",
+        "category": "Film",
+        "tags": [
+            "Hot Shots! franchise",
+            "Film: Hot Shots! Part Deux",
+            "1993",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Hot_Shots!_Part_Deux"
+        ]
     }
 ];
