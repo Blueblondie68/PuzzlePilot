@@ -463,6 +463,8 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 
 25 new questions, IDs `film_15853`–`film_15877`. The animated trilogy and 2025 live-action remake, with four narrative shorts and the Homecoming special. The ambient Snoggletog Log and Rescue Riders spin-off specials remain follow-up research. Episodic series remain separate.
 
+Expansion added 13 questions, IDs `film_15960`–`film_15972`, for 38 total. Added the first two Rescue Riders specials and the ambient Snoggletog Log, plus supporting characters, music, locations and Golden Globe recognition across the features. Remaining research includes Huttsgalor Holiday, specialist animation nominations and additional individual short credits.
+
 ### Pack 969 — Hulk
 
 27 new questions, IDs `film_15878`–`film_15904`. Covers the two television pilots, three reunion films, both live-action solo features, the two Hulk Vs stories and three other Hulk-led animated films. Avengers and other ensemble appearances retain their existing coverage. Samuel Sterns’s returning actor is already tested in Captain America.

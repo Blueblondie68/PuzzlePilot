@@ -551,5 +551,291 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_Homecoming"
         ]
+    },
+    {
+        "id": "film_15960",
+        "question": "What type of dragon is Astrid’s eventual mount Stormfly in How to Train Your Dragon (2010)?",
+        "answers": [
+            "A Monstrous Nightmare",
+            "A Deadly Nadder",
+            "A Gronckle",
+            "A Hideous Zippleback"
+        ],
+        "correctAnswer": "A Deadly Nadder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon",
+            "2010",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+        ]
+    },
+    {
+        "id": "film_15961",
+        "question": "Which two filmmakers co-directed How to Train Your Dragon (2010)?",
+        "answers": [
+            "Chris Sanders and Kirk DeMicco",
+            "Chris Sanders and Dean DeBlois",
+            "Dean DeBlois and John Powell",
+            "Dean DeBlois and Chris Williams"
+        ],
+        "correctAnswer": "Chris Sanders and Dean DeBlois",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon",
+            "2010",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)"
+        ]
+    },
+    {
+        "id": "film_15962",
+        "question": "What is the name of Valka’s dragon in How to Train Your Dragon 2?",
+        "answers": [
+            "Hookfang",
+            "Skullcrusher",
+            "Cloudjumper",
+            "Meatlug"
+        ],
+        "correctAnswer": "Cloudjumper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon 2",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon 2",
+            "2014",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+        ]
+    },
+    {
+        "id": "film_15963",
+        "question": "Who voices Eret, the dragon trapper who changes sides, in How to Train Your Dragon 2?",
+        "answers": [
+            "Kit Harington",
+            "Christopher Mintz-Plasse",
+            "Craig Ferguson",
+            "Djimon Hounsou"
+        ],
+        "correctAnswer": "Kit Harington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon 2",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon 2",
+            "2014",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2"
+        ]
+    },
+    {
+        "id": "film_15964",
+        "question": "Which award did How to Train Your Dragon 2 win at the 2015 Golden Globes?",
+        "answers": [
+            "Best Original Song",
+            "Best Original Score",
+            "Best Animated Feature Film",
+            "Best Foreign Language Film"
+        ],
+        "correctAnswer": "Best Animated Feature Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon 2",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon 2",
+            "2014",
+            "Awards",
+            "Source: https://goldenglobes.com/film/how-to-train-your-dragon-2/"
+        ]
+    },
+    {
+        "id": "film_15965",
+        "question": "What is the name of Grimmel’s venomous dragons in How to Train Your Dragon: The Hidden World?",
+        "answers": [
+            "Death Songs",
+            "Screaming Deaths",
+            "Whispering Deaths",
+            "Deathgrippers"
+        ],
+        "correctAnswer": "Deathgrippers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon: The Hidden World",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon: The Hidden World",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+        ]
+    },
+    {
+        "id": "film_15966",
+        "question": "Which pair are shown returning with their children to see Toothless in the epilogue of How to Train Your Dragon: The Hidden World?",
+        "answers": [
+            "Snotlout and Ruffnut",
+            "Stoick and Valka",
+            "Fishlegs and Ruffnut",
+            "Hiccup and Astrid"
+        ],
+        "correctAnswer": "Hiccup and Astrid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon: The Hidden World",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon: The Hidden World",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon:_The_Hidden_World"
+        ]
+    },
+    {
+        "id": "film_15967",
+        "question": "Who plays Gobber in the 2025 live-action How to Train Your Dragon?",
+        "answers": [
+            "Gerard Butler",
+            "Craig Ferguson",
+            "Rafe Spall",
+            "Nick Frost"
+        ],
+        "correctAnswer": "Nick Frost",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon",
+            "2025",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)"
+        ]
+    },
+    {
+        "id": "film_15968",
+        "question": "Which city’s Titanic Studios hosted filming for the 2025 live-action How to Train Your Dragon?",
+        "answers": [
+            "Glasgow",
+            "Belfast",
+            "Cardiff",
+            "Dublin"
+        ],
+        "correctAnswer": "Belfast",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon",
+            "2025",
+            "Filming locations",
+            "Source: https://www.sceen-it.com/sceen/7919/How-to-Train-Your-Dragon/Titanic-Studios"
+        ]
+    },
+    {
+        "id": "film_15969",
+        "question": "What does Toothless retrieve for Hiccup after flying off in Gift of the Night Fury?",
+        "answers": [
+            "His lost helmet",
+            "His shield",
+            "His sword",
+            "His map of Berk"
+        ],
+        "correctAnswer": "His lost helmet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gift of the Night Fury",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Gift of the Night Fury",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Gift_of_the_Night_Fury"
+        ]
+    },
+    {
+        "id": "film_15970",
+        "question": "What kind of ambient scene is the focus of How to Train Your Dragon: Snoggletog Log?",
+        "answers": [
+            "A blacksmith’s forge during daylight",
+            "A lantern glowing on the sea",
+            "A lighthouse during a storm",
+            "A fireplace"
+        ],
+        "correctAnswer": "A fireplace",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "How to Train Your Dragon: Snoggletog Log",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: How to Train Your Dragon: Snoggletog Log",
+            "2019",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon"
+        ]
+    },
+    {
+        "id": "film_15971",
+        "question": "What are the pirates trying to get hold of in Dragons: Rescue Riders: Hunt for the Golden Dragon?",
+        "answers": [
+            "A map to the Hidden World",
+            "A dragon-shaped crown",
+            "The Golden Dragon’s egg",
+            "A golden sword"
+        ],
+        "correctAnswer": "The Golden Dragon’s egg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Dragons: Rescue Riders: Hunt for the Golden Dragon",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders"
+        ]
+    },
+    {
+        "id": "film_15972",
+        "question": "How does the visiting dragon influence Huttsgalor in Dragons: Rescue Riders: Secrets of the Songwing?",
+        "answers": [
+            "She convinces the villagers that all dragons have left",
+            "She hypnotises the town with her voice",
+            "She makes the town invisible",
+            "She freezes the harbour"
+        ],
+        "correctAnswer": "She hypnotises the town with her voice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dragons: Rescue Riders: Secrets of the Songwing",
+        "category": "Film",
+        "tags": [
+            "How to Train Your Dragon franchise",
+            "Film: Dragons: Rescue Riders: Secrets of the Songwing",
+            "2020",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders"
+        ]
     }
 ];
