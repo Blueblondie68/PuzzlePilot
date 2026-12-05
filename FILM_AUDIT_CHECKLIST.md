@@ -345,6 +345,8 @@ Expansion added 13 questions, IDs `film_15225`–`film_15237`, for 44 total. Ext
 
 29 new questions, IDs `film_15010`–`film_15038`. Both features, the companion shorts Exploring the Reef and Marine Life Interviews, and the separately released ambient Dory’s Reef Cam. Pixar’s Piper is a separate story that accompanied Finding Dory theatrically.
 
+Expansion added 16 questions, IDs `film_15238`–`film_15253`, for 45 total. Expanded both features with the Tank Gang, Dory’s marine neighbours, supporting voices, score and an Oscar writing nomination. Added credits and connections for the companion shorts.
+
 ### Pack 925 — The Flintstones
 
 28 new questions, IDs `film_15039`–`film_15066`. The three theatrical features, the WWE home-video feature and the Jetsons, Pebbles and Bamm-Bamm, Christmas Carol and On the Rocks television films. Shorter television specials and the episodic series remain separate.

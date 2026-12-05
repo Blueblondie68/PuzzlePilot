@@ -639,5 +639,357 @@ module.exports = [
             "Production",
             "Source: https://www.pixar.com/dorys-reef-cam"
         ]
+    },
+    {
+        "id": "film_15238",
+        "question": "What is unusual about the way Deb talks about her sister Flo in Finding Nemo?",
+        "answers": [
+            "Flo has never been in the tank",
+            "Flo is a toy fish in the tank",
+            "Flo is Deb’s own reflection",
+            "Flo is the dentist’s nickname for Deb"
+        ],
+        "correctAnswer": "Flo is Deb’s own reflection",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Storyline",
+            "Source: https://www.pixar.com/finding-nemo"
+        ]
+    },
+    {
+        "id": "film_15239",
+        "question": "What is the street number on the Sydney address that Dory reads from the diver’s mask in Finding Nemo?",
+        "answers": [
+            "42",
+            "21",
+            "24",
+            "12"
+        ],
+        "correctAnswer": "42",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+        ]
+    },
+    {
+        "id": "film_15240",
+        "question": "What is the name of the Tank Gang’s cleaner shrimp in Finding Nemo?",
+        "answers": [
+            "Bloat",
+            "Jacques",
+            "Bubbles",
+            "Gurgle"
+        ],
+        "correctAnswer": "Jacques",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Storyline",
+            "Source: https://www.pixar.com/finding-nemo"
+        ]
+    },
+    {
+        "id": "film_15241",
+        "question": "Who voices Nigel the pelican in Finding Nemo?",
+        "answers": [
+            "Geoffrey Rush",
+            "Barry Humphries",
+            "Willem Dafoe",
+            "Eric Bana"
+        ],
+        "correctAnswer": "Geoffrey Rush",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+        ]
+    },
+    {
+        "id": "film_15242",
+        "question": "Who voices the pufferfish Bloat in Finding Nemo?",
+        "answers": [
+            "Bob Peterson",
+            "Brad Garrett",
+            "Stephen Root",
+            "Austin Pendleton"
+        ],
+        "correctAnswer": "Brad Garrett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+        ]
+    },
+    {
+        "id": "film_15243",
+        "question": "Who voices the dentist in Finding Nemo?",
+        "answers": [
+            "Barry Humphries",
+            "Bruce Spence",
+            "Bill Hunter",
+            "Eric Bana"
+        ],
+        "correctAnswer": "Bill Hunter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Nemo"
+        ]
+    },
+    {
+        "id": "film_15244",
+        "question": "Which writing category nominated Finding Nemo at the 2004 Academy Awards?",
+        "answers": [
+            "Original Song",
+            "Adapted Screenplay",
+            "Original Screenplay",
+            "Animated Short Film"
+        ],
+        "correctAnswer": "Original Screenplay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Nemo",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Nemo",
+            "2003",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2004"
+        ]
+    },
+    {
+        "id": "film_15245",
+        "question": "Why does Dory call Hank a ‘septopus’ in Finding Dory?",
+        "answers": [
+            "He can change into seven colours",
+            "He has seven arms",
+            "He has seven spots",
+            "He lives in the seventh tank"
+        ],
+        "correctAnswer": "He has seven arms",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Storyline",
+            "Source: https://www.pixar.com/finding-dory"
+        ]
+    },
+    {
+        "id": "film_15246",
+        "question": "Which sea lion do Fluke and Rudder repeatedly chase off their rock in Finding Dory?",
+        "answers": [
+            "Nigel",
+            "Hank",
+            "Bailey",
+            "Gerald"
+        ],
+        "correctAnswer": "Gerald",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Storyline",
+            "Source: https://www.pixar.com/finding-dory"
+        ]
+    },
+    {
+        "id": "film_15247",
+        "question": "Who voices Dory’s father Charlie in Finding Dory?",
+        "answers": [
+            "Albert Brooks",
+            "Ed O’Neill",
+            "Dominic West",
+            "Eugene Levy"
+        ],
+        "correctAnswer": "Eugene Levy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+        ]
+    },
+    {
+        "id": "film_15248",
+        "question": "Who voices Fluke in Finding Dory?",
+        "answers": [
+            "Idris Elba",
+            "Dominic West",
+            "Ty Burrell",
+            "Ed O’Neill"
+        ],
+        "correctAnswer": "Idris Elba",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+        ]
+    },
+    {
+        "id": "film_15249",
+        "question": "Who voices the beluga Bailey in Finding Dory?",
+        "answers": [
+            "Albert Brooks",
+            "Ed O’Neill",
+            "Eugene Levy",
+            "Ty Burrell"
+        ],
+        "correctAnswer": "Ty Burrell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+        ]
+    },
+    {
+        "id": "film_15250",
+        "question": "Who composed the original score for Finding Dory?",
+        "answers": [
+            "Michael Giacchino",
+            "Christophe Beck",
+            "Randy Newman",
+            "Thomas Newman"
+        ],
+        "correctAnswer": "Thomas Newman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Finding Dory",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Finding Dory",
+            "2016",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Finding_Dory"
+        ]
+    },
+    {
+        "id": "film_15251",
+        "question": "Who directed the live-action and animation short Exploring the Reef with Jean-Michel Cousteau?",
+        "answers": [
+            "Angus MacLane",
+            "Roger Gould",
+            "Andrew Stanton",
+            "Alan Barillaro"
+        ],
+        "correctAnswer": "Roger Gould",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Exploring the Reef with Jean-Michel Cousteau",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Exploring the Reef with Jean-Michel Cousteau",
+            "2003",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Exploring_the_Reef_with_Jean-Michel_Cousteau"
+        ]
+    },
+    {
+        "id": "film_15252",
+        "question": "Who directed Finding Dory: Marine Life Interviews?",
+        "answers": [
+            "Andrew Stanton",
+            "Michal Makarewicz",
+            "Ross Stevenson",
+            "Roger Gould"
+        ],
+        "correctAnswer": "Ross Stevenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Marine Life Interviews",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Marine Life Interviews",
+            "2016",
+            "Production",
+            "Source: https://www.imdb.com/title/tt6233934/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15253",
+        "question": "What is the primary setting shown in Pixar’s ambient Dory’s Reef Cam?",
+        "answers": [
+            "The Marine Life Institute’s touch pool",
+            "A harbour fish market",
+            "The dentist’s aquarium",
+            "The coral reef"
+        ],
+        "correctAnswer": "The coral reef",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Dory’s Reef Cam",
+        "category": "Film",
+        "tags": [
+            "Finding Nemo / Finding Dory franchise",
+            "Film: Dory’s Reef Cam",
+            "2020",
+            "Setting",
+            "Source: https://www.pixar.com/dorys-reef-cam"
+        ]
     }
 ];
