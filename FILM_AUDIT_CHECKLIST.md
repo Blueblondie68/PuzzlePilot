@@ -470,3 +470,5 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 ### Pack 971 — Ice Age
 
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.
+
+Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Added all six Scrat Tales shorts and The End, plus feature, special and short-film Oscar coverage. Boiling Point remains unreleased with Disney listing February 2027. Remaining research includes specialist craft awards and music cues across the television specials.

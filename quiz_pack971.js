@@ -683,5 +683,533 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Ice_Age_(franchise)"
         ]
+    },
+    {
+        "id": "film_15936",
+        "question": "Who voices Diego in Ice Age (2002)?",
+        "answers": [
+            "Denis Leary",
+            "John Leguizamo",
+            "Ray Romano",
+            "Goran Višnjić"
+        ],
+        "correctAnswer": "Denis Leary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age",
+            "2002",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+        ]
+    },
+    {
+        "id": "film_15937",
+        "question": "Who voices pack leader Soto in Ice Age (2002)?",
+        "answers": [
+            "Jack Black",
+            "Denis Leary",
+            "Goran Višnjić",
+            "Diedrich Bader"
+        ],
+        "correctAnswer": "Goran Višnjić",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age",
+            "2002",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+        ]
+    },
+    {
+        "id": "film_15938",
+        "question": "Who directed the original Ice Age feature?",
+        "answers": [
+            "Steve Martino",
+            "Carlos Saldanha",
+            "Mike Thurmeier",
+            "Chris Wedge"
+        ],
+        "correctAnswer": "Chris Wedge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age",
+            "2002",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age_(2002_film)"
+        ]
+    },
+    {
+        "id": "film_15939",
+        "question": "Which character is carried off by a group of miniature sloths in Ice Age: The Meltdown?",
+        "answers": [
+            "Diego",
+            "Manny",
+            "Sid",
+            "Eddie"
+        ],
+        "correctAnswer": "Sid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: The Meltdown",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: The Meltdown",
+            "2006",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+        ]
+    },
+    {
+        "id": "film_15940",
+        "question": "Who voices the fast-talking vulture Fast Tony in Ice Age: The Meltdown?",
+        "answers": [
+            "Seann William Scott",
+            "Josh Peck",
+            "Will Arnett",
+            "Jay Leno"
+        ],
+        "correctAnswer": "Jay Leno",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: The Meltdown",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: The Meltdown",
+            "2006",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+        ]
+    },
+    {
+        "id": "film_15941",
+        "question": "Who took over as composer for Ice Age: The Meltdown?",
+        "answers": [
+            "John Powell",
+            "Mark Mothersbaugh",
+            "John Debney",
+            "David Newman"
+        ],
+        "correctAnswer": "John Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: The Meltdown",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: The Meltdown",
+            "2006",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+        ]
+    },
+    {
+        "id": "film_15942",
+        "question": "What name do Manny and Ellie give their daughter in Ice Age: Dawn of the Dinosaurs?",
+        "answers": [
+            "Zee",
+            "Ellie Jr.",
+            "Peaches",
+            "Shira"
+        ],
+        "correctAnswer": "Peaches",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Dawn of the Dinosaurs",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Dawn of the Dinosaurs",
+            "2009",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
+        ]
+    },
+    {
+        "id": "film_15943",
+        "question": "Who directed Ice Age: Dawn of the Dinosaurs?",
+        "answers": [
+            "Carlos Saldanha",
+            "Steve Martino",
+            "Mike Thurmeier",
+            "Chris Wedge"
+        ],
+        "correctAnswer": "Carlos Saldanha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Dawn of the Dinosaurs",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Dawn of the Dinosaurs",
+            "2009",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Dawn_of_the_Dinosaurs"
+        ]
+    },
+    {
+        "id": "film_15944",
+        "question": "Who voices the pirate Captain Gutt in Ice Age: Continental Drift?",
+        "answers": [
+            "Jeremy Renner",
+            "Drake",
+            "Nick Frost",
+            "Peter Dinklage"
+        ],
+        "correctAnswer": "Peter Dinklage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Continental Drift",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Continental Drift",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
+        ]
+    },
+    {
+        "id": "film_15945",
+        "question": "Who voices the woolly mammoth Ethan in Ice Age: Continental Drift?",
+        "answers": [
+            "Peter Dinklage",
+            "Josh Peck",
+            "Nick Cannon",
+            "Drake"
+        ],
+        "correctAnswer": "Drake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Continental Drift",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Continental Drift",
+            "2012",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Continental_Drift"
+        ]
+    },
+    {
+        "id": "film_15946",
+        "question": "What is the name of the crystal-filled settlement the herd visits in Ice Age: Collision Course?",
+        "answers": [
+            "Scratlantis",
+            "Geotopia",
+            "Atlantis",
+            "The Lost World"
+        ],
+        "correctAnswer": "Geotopia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Collision Course",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Collision Course",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
+        ]
+    },
+    {
+        "id": "film_15947",
+        "question": "Who composed the score for Ice Age: Collision Course?",
+        "answers": [
+            "John Powell",
+            "Batu Sener",
+            "David Newman",
+            "John Debney"
+        ],
+        "correctAnswer": "John Debney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: Collision Course",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: Collision Course",
+            "2016",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_Collision_Course"
+        ]
+    },
+    {
+        "id": "film_15948",
+        "question": "Who directed The Ice Age Adventures of Buck Wild?",
+        "answers": [
+            "John C. Donkin",
+            "Carlos Saldanha",
+            "Mike Thurmeier",
+            "Galen T. Chu"
+        ],
+        "correctAnswer": "John C. Donkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Ice Age Adventures of Buck Wild",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: The Ice Age Adventures of Buck Wild",
+            "2022",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/The_Ice_Age_Adventures_of_Buck_Wild"
+        ]
+    },
+    {
+        "id": "film_15949",
+        "question": "Which of Santa’s reindeer befriends Sid’s party in Ice Age: A Mammoth Christmas?",
+        "answers": [
+            "Comet",
+            "Prancer",
+            "Rudolph",
+            "Dasher"
+        ],
+        "correctAnswer": "Prancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: A Mammoth Christmas",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: A Mammoth Christmas",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_A_Mammoth_Christmas"
+        ]
+    },
+    {
+        "id": "film_15950",
+        "question": "Who helps the herd hunt for Squint’s hidden eggs in Ice Age: The Great Egg-Scapade?",
+        "answers": [
+            "Louis",
+            "Gutt",
+            "Clint",
+            "Buck"
+        ],
+        "correctAnswer": "Clint",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ice Age: The Great Egg-Scapade",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Ice Age: The Great Egg-Scapade",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ice_Age:_The_Great_Egg-Scapade"
+        ]
+    },
+    {
+        "id": "film_15951",
+        "question": "In which Oscar category was Gone Nutty nominated at the 2004 ceremony?",
+        "answers": [
+            "Live Action Short Film",
+            "Animated Short Film",
+            "Animated Feature Film",
+            "Original Song"
+        ],
+        "correctAnswer": "Animated Short Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Gone Nutty",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Gone Nutty",
+            "2002",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2004"
+        ]
+    },
+    {
+        "id": "film_15952",
+        "question": "Which Scrat short was nominated for an Oscar at the same ceremony where Happy Feet won Animated Feature?",
+        "answers": [
+            "Gone Nutty",
+            "Surviving Sid",
+            "No Time for Nuts",
+            "Cosmic Scrat-tastrophe"
+        ],
+        "correctAnswer": "No Time for Nuts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "No Time for Nuts",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: No Time for Nuts",
+            "2006",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2007"
+        ]
+    },
+    {
+        "id": "film_15953",
+        "question": "Whom does Scrat meet for the first time in Nuts About You?",
+        "answers": [
+            "Sid",
+            "Scratte",
+            "Baby Scrat",
+            "Buck"
+        ],
+        "correctAnswer": "Baby Scrat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Nuts About You",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Nuts About You",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15954",
+        "question": "What does Scrat make to soothe the crying baby in LoFi Scrat Beats to Sleep/Chill to?",
+        "answers": [
+            "A floating crib",
+            "A blanket of leaves",
+            "A bottle of milk",
+            "A percussive lullaby"
+        ],
+        "correctAnswer": "A percussive lullaby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "LoFi Scrat Beats to Sleep/Chill to",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: LoFi Scrat Beats to Sleep/Chill to",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15955",
+        "question": "What does Scrat try to teach his son in X’s and Uh-O’s?",
+        "answers": [
+            "How to dig a burrow",
+            "How to crack a walnut",
+            "How to climb a tree",
+            "How to plant an acorn"
+        ],
+        "correctAnswer": "How to plant an acorn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "X’s and Uh-O’s",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: X’s and Uh-O’s",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15956",
+        "question": "Where do Scrat and his son chase the acorn in Nutty Reflections?",
+        "answers": [
+            "A glacier’s summit",
+            "A dark cave",
+            "An abandoned ship",
+            "A volcanic crater"
+        ],
+        "correctAnswer": "A dark cave",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Nutty Reflections",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Nutty Reflections",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15957",
+        "question": "What animal causes Scrat and Baby Scrat to end up stuck on opposite ends of a log in Teeter Toddler?",
+        "answers": [
+            "A sloth",
+            "A dodo",
+            "An eagle",
+            "A mammoth"
+        ],
+        "correctAnswer": "A dodo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Teeter Toddler",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Teeter Toddler",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15958",
+        "question": "What happens to the acorn when Scrat and Baby Scrat lose it in Nut The End?",
+        "answers": [
+            "It rolls into an iceberg",
+            "A bird swallows it",
+            "It goes over a cliff",
+            "It falls into a fire"
+        ],
+        "correctAnswer": "It goes over a cliff",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Nut The End",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: Nut The End",
+            "2022",
+            "Storyline",
+            "Source: https://press.disney.co.uk/news/disney%2B-original-shorts-ice-age%3A-scrat-tales-key-art-available-now"
+        ]
+    },
+    {
+        "id": "film_15959",
+        "question": "What does Scrat finally do with his acorn in the Blue Sky farewell short The End?",
+        "answers": [
+            "Eats it",
+            "Buries it for winter",
+            "Gives it to Baby Scrat",
+            "Throws it over a cliff"
+        ],
+        "correctAnswer": "Eats it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The End",
+        "category": "Film",
+        "tags": [
+            "Ice Age franchise",
+            "Film: The End",
+            "2022",
+            "Storyline",
+            "Source: https://www.gamespot.com/articles/ice-age-scrat-finally-gets-his-acorn-in-blue-skys-final-video/1100-6502480/"
+        ]
     }
 ];
