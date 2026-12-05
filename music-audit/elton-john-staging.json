@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Expanded draft through November 2026 with UK/US chart checks, Cold Heart, album tracks and missing titles. Original UK Your Song B-side corroborated by DJM DJS233 pressing records. Staging-local checks passed; cross-bank and full factual review outstanding. Not connected.",
+  "status": "ZIP-wide exact wording and ID comparison passed; two overlapping facts replaced, original IDs retained. Targeted semantic review completed; comprehensive semantic and factual review and newer repository checks remain outstanding. Not connected.",
   "originalPacks": [
     9,
     22,
@@ -35,7 +35,7 @@
   "proposedIds": {
     "first": "music_21592",
     "last": "music_22259",
-    "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
+    "status": "No collisions in 5 Dec ZIP (1017 packs); newer master and other branches remain to check."
   },
   "questions": [
     {
@@ -14104,22 +14104,23 @@
       "id": "music_22203",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which 2005 UK number one by 2Pac sampled Elton John's Indian Sunset?",
+      "question": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
       "answers": [
-        "Changes",
-        "California Love",
-        "Ghetto Gospel",
-        "Dear Mama"
+        "Hype Williams",
+        "Nzingha Stewart",
+        "Director X",
+        "Paul Hunter"
       ],
-      "correctAnswer": "Ghetto Gospel",
+      "correctAnswer": "Nzingha Stewart",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Elton John",
         "Artist: Elton John",
         "Pop/Rock",
-        "Charts",
-        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+        "Music videos",
+        "Source: https://www.dailymotion.com/video/x5ih55x",
+        "Source: https://www.imdb.com/title/tt11891008/fullcredits/"
       ],
       "dailyEligible": true
     },
@@ -14150,22 +14151,23 @@
       "id": "music_22205",
       "category": "Music",
       "topic": "Elton John",
-      "question": "Which boy band recorded a UK number one version of Sorry Seems to Be the Hardest Word with Elton John in 2002?",
+      "question": "Which production team produced Blue's 2002 recording of Sorry Seems to Be the Hardest Word featuring Elton John?",
       "answers": [
-        "Blue",
-        "Westlife",
-        "Five",
-        "A1"
+        "Stock Aitken Waterman",
+        "The Neptunes",
+        "StarGate",
+        "The Underdogs"
       ],
-      "correctAnswer": "Blue",
+      "correctAnswer": "StarGate",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Elton John",
         "Artist: Elton John",
         "Pop/Rock",
-        "Charts",
-        "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
+        "Production",
+        "Source: https://www.youtube.com/watch?v=hTRXTOmFMtg",
+        "Source: https://www.qobuz.com/fr-fr/album/one-love-blue/0724354394355"
       ],
       "dailyEligible": true
     },
@@ -15416,7 +15418,7 @@
     }
   ],
   "remaining": [
-    "Complete original pack comparisons, including template-generated questions and implicit ID ranges; all other master/staging branches; full semantic and factual review; international chart and catalogue gaps; licensed JPEGs and album covers."
+    "Compare master changes since 5 Dec 16:59 ZIP and all other staging branches; broader semantic review beyond keyword hits; final factual/source-link review; international chart/catalogue gaps; licensed JPEGs and album-cover clearance."
   ],
   "validationNotes": [
     {
@@ -15532,6 +15534,36 @@
         "music_22154"
       ],
       "archiveStatus": "ZIP not mounted in current runtime; full archive comparison outstanding."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "ZIP archive-wide ID and exact normalized wording comparison before two replacements; targeted semantic review of Elton-related archive questions, and replacement-topic searches. Not exhaustive semantic clearance.",
+      "archive": "PuzzlePilot-master (3).zip, uploaded 2026-12-05 16:59 UTC",
+      "packs": 1017,
+      "questions": 101918,
+      "loadErrors": 0,
+      "stageCount": 668,
+      "comparedStageBlob": "11a6a0b9358f8c306493eed958b69fafc057672a",
+      "proposedIdConflicts": 0,
+      "exactNormalizedWordingConflicts": 0,
+      "method": "Executed pack generators in isolated VM without require or network; compared full archive via staged normalized-wording Bloom filter (428 candidates), then 32-bit FNV-1a fingerprints; no candidate matched any staged fingerprint. ID numeric range checked against all loaded questions. Reviewed 51 direct keyword/alias hits, including two unrelated hits; searched archive for replacement recording titles and producer/director.",
+      "replacements": [
+        {
+          "id": "music_22203",
+          "previousQuestion": "Which 2005 UK number one by 2Pac sampled Elton John's Indian Sunset?",
+          "previousAnswer": "Ghetto Gospel",
+          "duplicateOf": "music_19731 and music_19734 (Pack 859)",
+          "replacement": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?"
+        },
+        {
+          "id": "music_22205",
+          "previousQuestion": "Which boy band recorded a UK number one version of Sorry Seems to Be the Hardest Word with Elton John in 2002?",
+          "previousAnswer": "Blue",
+          "duplicateOf": "music_8648 (Pack 105)",
+          "replacement": "Which production team produced Blue's 2002 recording of Sorry Seems to Be the Hardest Word featuring Elton John?"
+        }
+      ],
+      "localChecks": "668 distinct IDs, 668 distinct normalized questions, valid four-option answers"
     }
   ]
 }
