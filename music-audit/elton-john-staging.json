@@ -17414,6 +17414,27 @@
       "reviewedStageMatches": 21,
       "confirmedDuplicates": 0,
       "notes": "Expanded previous 49 keyword candidates with song titles, collaborator names and related film terms. Checked 13 additional archive hits against relevant staging prompts: Pinball Wizard Who original recording/album versus Elton film performance and chart peak; Chris Kamara's Your Song versus Elton recording and performance facts; John Reid jockey versus unrelated namesake; Dionne Warwick and Friends performer versus Elton Grammy-winning single; Kiki Dee backing vocals for Eurythmics versus distinct Elton production and songwriting facts; Ghetto Gospel album, producer, chart peak and weeks versus director; unrelated Lion King plot, Cold Cold Heart and Nightcrawlers hits. No new duplicate identified. This remains targeted keyword review rather than full-bank exhaustive semantic clearance. Pictures and wider comparison remain open. Held pack unchanged; no live connection."
+    },
+    {
+      "date": "2026-12-05",
+      "scope": "Fresh 5 December ZIP load, held draft equality, expanded collaborator and title candidate screen",
+      "comparedStageBlob": "027c2f370728b75f885d85883ac2bc12ccdb340e",
+      "heldBlob": "30188d26c5d5cf7778500dd683f780b834c11fa7",
+      "archive": "PuzzlePilot-master (3).zip",
+      "archiveBytes": 9927388,
+      "archivePacks": 1017,
+      "archiveQuestions": 101918,
+      "loadErrors": 0,
+      "allocatedIdRangeCollisions": 0,
+      "heldQuestions": 668,
+      "heldMatchesStaging": true,
+      "validFourDistinctChoices": 668,
+      "consecutiveIds": true,
+      "expandedKeywordHits": 251,
+      "targetedArchiveRowsCompared": 33,
+      "similarityCandidates": 9,
+      "confirmedDuplicates": 0,
+      "notes": "Loaded all archive packs in isolated Node VM; rechecked allocated range. Verified held JS question array exactly matches staging JSON. Broader name/title search found 251 archive rows; selected 33 collaboration, soundtrack, producer, venue and award-related records for targeted comparison against all 668 staging prompts (same normalized answer with token overlap, cross-answer wording similarity and reciprocal answer mentions). Nine candidates: different recording projects, albums, chart entries or artist-specific award facts; no duplicate identified. Not exhaustive semantic clearance; 251 keyword hits are not claimed individually cleared. No question changes. Alternative photo licence and quality checks recorded separately on queen-picture-audit, commit fdb0169911bce694d725bb9631bd2afb30cde4c7; actual JPEG download failed and no album cover clearance. Remaining broader semantic and picture staging checks stay open. No live connection."
     }
   ]
 }
