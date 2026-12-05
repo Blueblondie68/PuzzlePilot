@@ -398,3 +398,7 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 ### Pack 945 — Happy Feet
 
 21 new questions, IDs `film_15482`–`film_15502`. Both animated features and the first film’s home-video short centred on Mumble and a blue whale. The unrelated Looney Tunes theatrical accompaniment remains separate.
+
+### Pack 947 — Hellboy
+
+28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.
