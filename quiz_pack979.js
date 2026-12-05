@@ -573,5 +573,357 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Ip_Man:_Kung_Fu_Master"
         ]
+    },
+    {
+        "id": "film_16262",
+        "question": "Who plays Ip Man’s wife Cheung Wing-sing in the 2008 Ip Man?",
+        "answers": [
+            "Lynn Hung",
+            "Zhang Ziyi",
+            "Michelle Yeoh",
+            "Song Hye-kyo"
+        ],
+        "correctAnswer": "Lynn Hung",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+        ]
+    },
+    {
+        "id": "film_16263",
+        "question": "Who plays the martial artist Jin Shanzhao in Ip Man (2008)?",
+        "answers": [
+            "Max Zhang",
+            "Louis Fan",
+            "Sammo Hung",
+            "Simon Yam"
+        ],
+        "correctAnswer": "Louis Fan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man",
+            "2008",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+        ]
+    },
+    {
+        "id": "film_16264",
+        "question": "Who composed the original score for Ip Man (2008)?",
+        "answers": [
+            "Tan Dun",
+            "Joe Hisaishi",
+            "Kenji Kawai",
+            "Shigeru Umebayashi"
+        ],
+        "correctAnswer": "Kenji Kawai",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man",
+            "2008",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+        ]
+    },
+    {
+        "id": "film_16265",
+        "question": "Which top prize did Ip Man (2008) win at the 28th Hong Kong Film Awards?",
+        "answers": [
+            "Best Actor",
+            "Best Film",
+            "Best Director",
+            "Best Screenplay"
+        ],
+        "correctAnswer": "Best Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man",
+            "2008",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_(film)"
+        ]
+    },
+    {
+        "id": "film_16266",
+        "question": "Who plays Ip’s first Hong Kong pupil Wong Leung in Ip Man 2?",
+        "answers": [
+            "Louis Fan",
+            "Danny Chan",
+            "Max Zhang",
+            "Huang Xiaoming"
+        ],
+        "correctAnswer": "Huang Xiaoming",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man 2",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man 2",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_2"
+        ]
+    },
+    {
+        "id": "film_16267",
+        "question": "Which illness does Wing-sing have in Ip Man 3?",
+        "answers": [
+            "Cancer",
+            "Malaria",
+            "Tuberculosis",
+            "Polio"
+        ],
+        "correctAnswer": "Cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man 3",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man 3",
+            "2015",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_3"
+        ]
+    },
+    {
+        "id": "film_16268",
+        "question": "What does Ip initially hope to obtain from the Chinese association in Ip Man 4: The Finale?",
+        "answers": [
+            "A letter of recommendation for his son’s schooling",
+            "A visa for his wife",
+            "A loan to buy a house",
+            "A permit to open a school"
+        ],
+        "correctAnswer": "A letter of recommendation for his son’s schooling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man 4: The Finale",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man 4: The Finale",
+            "2019",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
+        ]
+    },
+    {
+        "id": "film_16269",
+        "question": "Who plays Chinese association leader Wan Zong-hua in Ip Man 4: The Finale?",
+        "answers": [
+            "Chris Collins",
+            "Wu Yue",
+            "Danny Chan",
+            "Scott Adkins"
+        ],
+        "correctAnswer": "Wu Yue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man 4: The Finale",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man 4: The Finale",
+            "2019",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man_4:_The_Finale"
+        ]
+    },
+    {
+        "id": "film_16270",
+        "question": "Who plays the restaurant owner Owen Davidson in Master Z: Ip Man Legacy?",
+        "answers": [
+            "Tony Jaa",
+            "Max Zhang",
+            "Kevin Cheng",
+            "Dave Bautista"
+        ],
+        "correctAnswer": "Dave Bautista",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Master Z: Ip Man Legacy",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Master Z: Ip Man Legacy",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Master_Z:_Ip_Man_Legacy"
+        ]
+    },
+    {
+        "id": "film_16271",
+        "question": "Which actor plays White Crane practitioner Ng Chung in Ip Man: The Final Fight?",
+        "answers": [
+            "Sammo Hung",
+            "Anthony Wong",
+            "Jordan Chan",
+            "Eric Tsang"
+        ],
+        "correctAnswer": "Eric Tsang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man: The Final Fight",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man: The Final Fight",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Ip_Man:_The_Final_Fight"
+        ]
+    },
+    {
+        "id": "film_16272",
+        "question": "Who was nominated for the Cinematography Oscar for The Grandmaster?",
+        "answers": [
+            "Emmanuel Lubezki",
+            "Philippe Le Sourd",
+            "Phedon Papamichael",
+            "Roger Deakins"
+        ],
+        "correctAnswer": "Philippe Le Sourd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "The Grandmaster",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: The Grandmaster",
+            "2013",
+            "Awards",
+            "Source: https://www.oscars.org/oscars/ceremonies/2014"
+        ]
+    },
+    {
+        "id": "film_16273",
+        "question": "Which city is young Ip visiting when he intervenes in a kidnapping in Ip Man: The Awakening?",
+        "answers": [
+            "Macau",
+            "Hong Kong",
+            "Beijing",
+            "Shanghai"
+        ],
+        "correctAnswer": "Hong Kong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man: The Awakening",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man: The Awakening",
+            "2021",
+            "Storyline",
+            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening"
+        ]
+    },
+    {
+        "id": "film_16274",
+        "question": "Who plays Ip Man in Ip Man: The Awakening?",
+        "answers": [
+            "Zhao Wen Hao",
+            "Donnie Yen",
+            "Dennis To",
+            "Miu Tse"
+        ],
+        "correctAnswer": "Miu Tse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man: The Awakening",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man: The Awakening",
+            "2021",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/ip_man_the_awakening"
+        ]
+    },
+    {
+        "id": "film_16275",
+        "question": "Who directed the 2019 independent film Ip Man and Four Kings?",
+        "answers": [
+            "Herman Yau",
+            "Li Liming",
+            "Liwei Fu",
+            "Wilson Yip"
+        ],
+        "correctAnswer": "Liwei Fu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man and Four Kings",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man and Four Kings",
+            "2019",
+            "Production",
+            "Source: https://www.bbfc.co.uk/release/ip-man-and-four-kings-q29sbgvjdglvbjpwwc0xmdmyotgx"
+        ]
+    },
+    {
+        "id": "film_16276",
+        "question": "Who plays Ip Man in the 2020 streaming film Ip Man: Crisis Time?",
+        "answers": [
+            "Anthony Wong",
+            "Miu Tse",
+            "Dennis To",
+            "Zhao Wen Hao"
+        ],
+        "correctAnswer": "Zhao Wen Hao",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man: Crisis Time",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man: Crisis Time",
+            "2020",
+            "Cast",
+            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w"
+        ]
+    },
+    {
+        "id": "film_16277",
+        "question": "Who directed the 2020 streaming film Ip Man: Crisis Time?",
+        "answers": [
+            "Liwei Fu",
+            "Li Liming",
+            "Yuen Woo-ping",
+            "Wilson Yip"
+        ],
+        "correctAnswer": "Li Liming",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Ip Man: Crisis Time",
+        "category": "Film",
+        "tags": [
+            "Ip Man franchise",
+            "Film: Ip Man: Crisis Time",
+            "2020",
+            "Production",
+            "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w"
+        ]
     }
 ];
