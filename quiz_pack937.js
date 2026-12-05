@@ -661,5 +661,247 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
         ]
+    },
+    {
+        "id": "film_15688",
+        "question": "What form does Cobra Commander gradually take after being punished by Cobra-La in G.I. Joe: The Movie (1987)?",
+        "answers": [
+            "A lizard",
+            "A snake",
+            "A spider",
+            "A scorpion"
+        ],
+        "correctAnswer": "A snake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Movie",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Movie",
+            "1987",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
+        ]
+    },
+    {
+        "id": "film_15689",
+        "question": "Who voices Cobra Commander in the original English cast of G.I. Joe: The Movie (1987)?",
+        "answers": [
+            "Chris Latta",
+            "Michael Bell",
+            "Charlie Adler",
+            "Frank Welker"
+        ],
+        "correctAnswer": "Chris Latta",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Movie",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Movie",
+            "1987",
+            "Voice cast",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Movie"
+        ]
+    },
+    {
+        "id": "film_15690",
+        "question": "Who directed the computer-animated G.I. Joe: Spy Troops?",
+        "answers": [
+            "Dale Carman",
+            "Kirk Tingblad",
+            "Don Jurwich",
+            "Joaquim Dos Santos"
+        ],
+        "correctAnswer": "Dale Carman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Spy Troops",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Spy Troops",
+            "2003",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Spy_Troops"
+        ]
+    },
+    {
+        "id": "film_15691",
+        "question": "Which Cobra scientist creates the process used to turn humans into animal hybrids in G.I. Joe: Valor vs. Venom?",
+        "answers": [
+            "Zartan",
+            "Dr Mindbender",
+            "Major Bludd",
+            "Destro"
+        ],
+        "correctAnswer": "Dr Mindbender",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Valor vs. Venom",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Valor vs. Venom",
+            "2004",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Valor_vs._Venom"
+        ]
+    },
+    {
+        "id": "film_15692",
+        "question": "Who directed G.I. Joe: Resolute?",
+        "answers": [
+            "Don Jurwich",
+            "Dale Carman",
+            "Joaquim Dos Santos",
+            "Dan Riba"
+        ],
+        "correctAnswer": "Joaquim Dos Santos",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Resolute",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Resolute",
+            "2009",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Resolute"
+        ]
+    },
+    {
+        "id": "film_15693",
+        "question": "Who plays Duke in G.I. Joe: The Rise of Cobra?",
+        "answers": [
+            "Ray Park",
+            "Joseph Gordon-Levitt",
+            "Marlon Wayans",
+            "Channing Tatum"
+        ],
+        "correctAnswer": "Channing Tatum",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Rise of Cobra",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Rise of Cobra",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
+        ]
+    },
+    {
+        "id": "film_15694",
+        "question": "Who plays Ripcord in G.I. Joe: The Rise of Cobra?",
+        "answers": [
+            "Saïd Taghmaoui",
+            "Channing Tatum",
+            "Marlon Wayans",
+            "Adewale Akinnuoye-Agbaje"
+        ],
+        "correctAnswer": "Marlon Wayans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: The Rise of Cobra",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: The Rise of Cobra",
+            "2009",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_The_Rise_of_Cobra"
+        ]
+    },
+    {
+        "id": "film_15695",
+        "question": "Who plays the mercenary Firefly in G.I. Joe: Retaliation?",
+        "answers": [
+            "Luke Bracey",
+            "Ray Stevenson",
+            "Ray Park",
+            "Byung-hun Lee"
+        ],
+        "correctAnswer": "Ray Stevenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Retaliation",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Retaliation",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
+        ]
+    },
+    {
+        "id": "film_15696",
+        "question": "Who plays Lady Jaye in G.I. Joe: Retaliation?",
+        "answers": [
+            "Elodie Yung",
+            "Sienna Miller",
+            "Adrianne Palicki",
+            "Rachel Nichols"
+        ],
+        "correctAnswer": "Adrianne Palicki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "G.I. Joe: Retaliation",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: G.I. Joe: Retaliation",
+            "2013",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/G.I._Joe:_Retaliation"
+        ]
+    },
+    {
+        "id": "film_15697",
+        "question": "Who plays Akiko, the Arashikage head of security, in Snake Eyes: G.I. Joe Origins?",
+        "answers": [
+            "Haruka Abe",
+            "Úrsula Corberó",
+            "Eri Ishida",
+            "Samara Weaving"
+        ],
+        "correctAnswer": "Haruka Abe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Snake Eyes: G.I. Joe Origins",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: Snake Eyes: G.I. Joe Origins",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
+        ]
+    },
+    {
+        "id": "film_15698",
+        "question": "Who plays the Baroness in Snake Eyes: G.I. Joe Origins?",
+        "answers": [
+            "Sienna Miller",
+            "Úrsula Corberó",
+            "Samara Weaving",
+            "Haruka Abe"
+        ],
+        "correctAnswer": "Úrsula Corberó",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Snake Eyes: G.I. Joe Origins",
+        "category": "Film",
+        "tags": [
+            "G.I. Joe franchise",
+            "Film: Snake Eyes: G.I. Joe Origins",
+            "2021",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
+        ]
     }
 ];

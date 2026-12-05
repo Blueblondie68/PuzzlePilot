@@ -387,6 +387,8 @@ Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expa
 
 30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.
 
+Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Added cast and production for the animated releases and the live-action films. Outstanding research includes the Ninja Battles toy-pack credits and more detailed location and award records.
+
 ### Pack 939 — Gremlins
 
 24 new questions, IDs `film_15404`–`film_15427`. Both released theatrical films, including the sequel’s animated framing sequences. The episodic animated prequels, advertisements, unofficial fan films and unreleased sequel are outside this pack.
