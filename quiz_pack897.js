@@ -837,5 +837,467 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
         ]
+    },
+    {
+        "id": "film_14674",
+        "question": "Which X-Men member tries to persuade Wade to join the team before the scrapyard fight in Deadpool (2016)?",
+        "answers": [
+            "Beast",
+            "Colossus",
+            "Wolverine",
+            "Cyclops"
+        ],
+        "correctAnswer": "Colossus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
+        ]
+    },
+    {
+        "id": "film_14675",
+        "question": "Who becomes Wade’s flatmate after he escapes Ajax’s facility in Deadpool (2016)?",
+        "answers": [
+            "Angel Dust",
+            "Blind Al",
+            "Vanessa",
+            "Weasel"
+        ],
+        "correctAnswer": "Blind Al",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
+        ]
+    },
+    {
+        "id": "film_14676",
+        "question": "Who plays Blind Al in Deadpool (2016)?",
+        "answers": [
+            "Alfre Woodard",
+            "Whoopi Goldberg",
+            "Jenifer Lewis",
+            "Leslie Uggams"
+        ],
+        "correctAnswer": "Leslie Uggams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
+        ]
+    },
+    {
+        "id": "film_14677",
+        "question": "Who plays Negasonic Teenage Warhead in Deadpool (2016)?",
+        "answers": [
+            "Shioli Kutsuna",
+            "Gina Carano",
+            "Morena Baccarin",
+            "Brianna Hildebrand"
+        ],
+        "correctAnswer": "Brianna Hildebrand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
+        ]
+    },
+    {
+        "id": "film_14678",
+        "question": "Which Vancouver landmark was used for the opening expressway battle in Deadpool (2016)?",
+        "answers": [
+            "Granville Bridge",
+            "Lions Gate Bridge",
+            "Burrard Bridge",
+            "The Georgia Viaduct"
+        ],
+        "correctAnswer": "The Georgia Viaduct",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Filming locations",
+            "Source: https://www.imdb.com/title/tt1431045/locations/?item=lc1212102"
+        ]
+    },
+    {
+        "id": "film_14679",
+        "question": "Whose recording of ‘Angel of the Morning’ accompanies the opening credits in Deadpool (2016)?",
+        "answers": [
+            "Linda Ronstadt",
+            "Kim Carnes",
+            "Bonnie Tyler",
+            "Juice Newton"
+        ],
+        "correctAnswer": "Juice Newton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_(film)"
+        ]
+    },
+    {
+        "id": "film_14680",
+        "question": "In which Golden Globe genre category was Deadpool (2016) nominated for Best Motion Picture?",
+        "answers": [
+            "Non-English Language",
+            "Animated",
+            "Musical or Comedy",
+            "Drama"
+        ],
+        "correctAnswer": "Musical or Comedy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool",
+            "2016",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt1431045/awards/"
+        ]
+    },
+    {
+        "id": "film_14681",
+        "question": "What has happened to the intended victim by the time Wade finishes changing in Deadpool: No Good Deed?",
+        "answers": [
+            "He has fought off the mugger",
+            "The mugger has shot him",
+            "He has fled into a cinema",
+            "Police have arrested him"
+        ],
+        "correctAnswer": "The mugger has shot him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool: No Good Deed",
+            "2017",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed"
+        ]
+    },
+    {
+        "id": "film_14682",
+        "question": "Which Marvel figure makes a cameo in the online version of Deadpool: No Good Deed?",
+        "answers": [
+            "Rob Liefeld",
+            "Kevin Feige",
+            "Jack Kirby",
+            "Stan Lee"
+        ],
+        "correctAnswer": "Stan Lee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool: No Good Deed",
+            "2017",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Deadpool:_No_Good_Deed"
+        ]
+    },
+    {
+        "id": "film_14683",
+        "question": "From what type of institution does Deadpool initially try to help Russell escape in Deadpool 2?",
+        "answers": [
+            "A mutant orphanage",
+            "A military academy",
+            "A research submarine",
+            "A high-security airport"
+        ],
+        "correctAnswer": "A mutant orphanage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool 2",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+        ]
+    },
+    {
+        "id": "film_14684",
+        "question": "Which X-Force recruit survives his jump after Wade uses the repaired time-travel device in Deadpool 2?",
+        "answers": [
+            "Zeitgeist",
+            "Shatterstar",
+            "Peter",
+            "Bedlam"
+        ],
+        "correctAnswer": "Peter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool 2",
+            "2018",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+        ]
+    },
+    {
+        "id": "film_14685",
+        "question": "Who briefly appears as the Vanisher when the invisible mutant is electrocuted in Deadpool 2?",
+        "answers": [
+            "Brad Pitt",
+            "James McAvoy",
+            "Matt Damon",
+            "Alan Tudyk"
+        ],
+        "correctAnswer": "Brad Pitt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool 2",
+            "2018",
+            "Cameos",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+        ]
+    },
+    {
+        "id": "film_14686",
+        "question": "Who plays Yukio, Negasonic Teenage Warhead’s girlfriend, in Deadpool 2?",
+        "answers": [
+            "Karen Fukuhara",
+            "Shioli Kutsuna",
+            "Brianna Hildebrand",
+            "Sonoya Mizuno"
+        ],
+        "correctAnswer": "Shioli Kutsuna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool 2",
+            "2018",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+        ]
+    },
+    {
+        "id": "film_14687",
+        "question": "Who composed the original score for Deadpool 2?",
+        "answers": [
+            "Junkie XL",
+            "Rob Simonsen",
+            "Tyler Bates",
+            "Henry Jackman"
+        ],
+        "correctAnswer": "Tyler Bates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool 2",
+            "2018",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_2"
+        ]
+    },
+    {
+        "id": "film_14688",
+        "question": "What US rating was Once Upon a Deadpool re-edited to receive?",
+        "answers": [
+            "NC-17",
+            "G",
+            "PG-13",
+            "PG"
+        ],
+        "correctAnswer": "PG-13",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Once Upon a Deadpool",
+            "2018",
+            "Production",
+            "Source: https://www.thewrap.com/once-upon-a-deadpool-film-review-ryan-reynolds-fred-savage/"
+        ]
+    },
+    {
+        "id": "film_14689",
+        "question": "By what codename is Laura, one of the resistance fighters, also known in Deadpool & Wolverine?",
+        "answers": [
+            "Domino",
+            "X-23",
+            "Lady Deathstrike",
+            "Copycat"
+        ],
+        "correctAnswer": "X-23",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool & Wolverine",
+            "2024",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+        ]
+    },
+    {
+        "id": "film_14690",
+        "question": "Which actor appears as the muscular Wolverine variant Deadpool calls the ‘Cavillrine’ in Deadpool & Wolverine?",
+        "answers": [
+            "Chris Evans",
+            "Liev Schreiber",
+            "Henry Cavill",
+            "Channing Tatum"
+        ],
+        "correctAnswer": "Henry Cavill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool & Wolverine",
+            "2024",
+            "Cameos",
+            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/"
+        ]
+    },
+    {
+        "id": "film_14691",
+        "question": "Who reprises her role as Elektra in the Void in Deadpool & Wolverine?",
+        "answers": [
+            "Jennifer Garner",
+            "Morena Baccarin",
+            "Jessica Alba",
+            "Dafne Keen"
+        ],
+        "correctAnswer": "Jennifer Garner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool & Wolverine",
+            "2024",
+            "Cameos",
+            "Source: https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/"
+        ]
+    },
+    {
+        "id": "film_14692",
+        "question": "Which NSYNC song plays while Deadpool fights TVA agents in the opening of Deadpool & Wolverine?",
+        "answers": [
+            "Tearin’ Up My Heart",
+            "Bye Bye Bye",
+            "Pop",
+            "It’s Gonna Be Me"
+        ],
+        "correctAnswer": "Bye Bye Bye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool & Wolverine",
+            "2024",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+        ]
+    },
+    {
+        "id": "film_14693",
+        "question": "Which category did Deadpool & Wolverine win at the 52nd Saturn Awards?",
+        "answers": [
+            "Best Science Fiction Film",
+            "Best Fantasy Film",
+            "Best Action/Adventure Film",
+            "Best Thriller Film"
+        ],
+        "correctAnswer": "Best Action/Adventure Film",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Deadpool & Wolverine",
+            "2024",
+            "Awards",
+            "Source: https://saturnawards.tv/52roster/"
+        ]
+    },
+    {
+        "id": "film_14694",
+        "question": "How much of each ticket sold for Once Upon a Deadpool was pledged to a cancer charity?",
+        "answers": [
+            "Fifty cents",
+            "One dollar",
+            "Two dollars",
+            "Five dollars"
+        ],
+        "correctAnswer": "One dollar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Deadpool",
+        "category": "Film",
+        "tags": [
+            "Deadpool franchise",
+            "Film: Once Upon a Deadpool",
+            "2018",
+            "Release",
+            "Source: https://www.youtube.com/watch?v=PCf03KXyzIg"
+        ]
     }
 ];
