@@ -407,6 +407,8 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 
 32 new questions, IDs `film_15531`–`film_15562`. The original and three theatrical follow-ups, the television film The Source and the animated Search for Vengeance. The Quickening’s Zeist question specifies the theatrical cut. The alternate cuts are editions of the same film. The original film’s director credit remains in the Queen pack. Episodic compilations and the unreleased remake remain separate.
 
+Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Expanded all six films with supporting characters, the sequel cuts, source-quest casting and music. Outstanding research includes regional cuts of The Source, anime production history and independently sourced award records.
+
 ### Pack 951 — Home Alone
 
 32 new questions, IDs `film_15563`–`film_15594`. All six released features, including both television films and the Disney+ entry. Covers the separate families, disguises and misadventures, the original film’s Oscar recognition and the New York locations. Advertisements and the independent web-series appearance remain outside the pack.

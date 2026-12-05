@@ -705,5 +705,401 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
         ]
+    },
+    {
+        "id": "film_15595",
+        "question": "In which twentieth-century conflict does Connor rescue Rachel as a child in Highlander (1986)?",
+        "answers": [
+            "The Spanish Civil War",
+            "The Second World War",
+            "The Korean War",
+            "The First World War"
+        ],
+        "correctAnswer": "The Second World War",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander",
+            "1986",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
+        ]
+    },
+    {
+        "id": "film_15596",
+        "question": "What kind of place does Ramírez tell Connor Immortals must avoid fighting on in Highlander (1986)?",
+        "answers": [
+            "Glass floors",
+            "Holy ground",
+            "Bridges over rivers",
+            "Mountain summits"
+        ],
+        "correctAnswer": "Holy ground",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander",
+            "1986",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
+        ]
+    },
+    {
+        "id": "film_15597",
+        "question": "Who plays Connor’s wife Heather in Highlander (1986)?",
+        "answers": [
+            "Roxanne Hart",
+            "Sheila Gish",
+            "Beatie Edney",
+            "Virginia Madsen"
+        ],
+        "correctAnswer": "Beatie Edney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander",
+            "1986",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
+        ]
+    },
+    {
+        "id": "film_15598",
+        "question": "Who plays the Immortal Sunda Kastagir in Highlander (1986)?",
+        "answers": [
+            "Hugh Quarshie",
+            "Edward Wiley",
+            "James Cosmo",
+            "Christopher Malcolm"
+        ],
+        "correctAnswer": "Hugh Quarshie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander",
+            "1986",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Highlander_(film)"
+        ]
+    },
+    {
+        "id": "film_15599",
+        "question": "What discovery makes the Shield unnecessary in Highlander II: The Quickening?",
+        "answers": [
+            "Solar flares have stopped permanently",
+            "The surface is shielded by a second moon",
+            "The ozone layer has recovered",
+            "Earth’s orbit has moved farther from the Sun"
+        ],
+        "correctAnswer": "The ozone layer has recovered",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander II: The Quickening",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander II: The Quickening",
+            "1991",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+        ]
+    },
+    {
+        "id": "film_15600",
+        "question": "How does the Renegade Version recast Connor and Ramírez’s origin in Highlander II: The Quickening?",
+        "answers": [
+            "They are exiles from Earth’s distant past",
+            "They are reincarnated Egyptian gods",
+            "They were cloned in the near future",
+            "They come from a parallel universe"
+        ],
+        "correctAnswer": "They are exiles from Earth’s distant past",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander II: The Quickening",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander II: The Quickening",
+            "1991",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+        ]
+    },
+    {
+        "id": "film_15601",
+        "question": "Who plays David Blake, the executive who runs the Shield Corporation in Highlander II: The Quickening?",
+        "answers": [
+            "John C. McGinley",
+            "Christopher Lambert",
+            "Allan Rich",
+            "Michael Ironside"
+        ],
+        "correctAnswer": "John C. McGinley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander II: The Quickening",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander II: The Quickening",
+            "1991",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Highlander_II:_The_Quickening"
+        ]
+    },
+    {
+        "id": "film_15602",
+        "question": "Which former Police drummer scored Highlander II: The Quickening?",
+        "answers": [
+            "Chad Smith",
+            "Stewart Copeland",
+            "Roger Taylor",
+            "Phil Collins"
+        ],
+        "correctAnswer": "Stewart Copeland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander II: The Quickening",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander II: The Quickening",
+            "1991",
+            "Music",
+            "Source: https://www.michaelkamen.com/highlander-soundtrack"
+        ]
+    },
+    {
+        "id": "film_15603",
+        "question": "What is the name of Connor’s adopted son in Highlander III: The Sorcerer?",
+        "answers": [
+            "John",
+            "Duncan",
+            "Jacob",
+            "Colin"
+        ],
+        "correctAnswer": "John",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander III: The Sorcerer",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander III: The Sorcerer",
+            "1994",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
+        ]
+    },
+    {
+        "id": "film_15604",
+        "question": "Who plays the Japanese sorcerer Nakano in Highlander III: The Sorcerer?",
+        "answers": [
+            "George Takei",
+            "Mako",
+            "Cary-Hiroyuki Tagawa",
+            "James Hong"
+        ],
+        "correctAnswer": "Mako",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander III: The Sorcerer",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander III: The Sorcerer",
+            "1994",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Highlander_III:_The_Sorcerer"
+        ]
+    },
+    {
+        "id": "film_15605",
+        "question": "What name does Duncan’s wife Kate use in the modern-day scenes of Highlander: Endgame?",
+        "answers": [
+            "Grace",
+            "Hope",
+            "Verity",
+            "Faith"
+        ],
+        "correctAnswer": "Faith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: Endgame",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: Endgame",
+            "2000",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+        ]
+    },
+    {
+        "id": "film_15606",
+        "question": "Who plays Kate MacLeod in Highlander: Endgame?",
+        "answers": [
+            "Deborah Kara Unger",
+            "Lisa Barbuscia",
+            "Roxanne Hart",
+            "Thekla Reuten"
+        ],
+        "correctAnswer": "Lisa Barbuscia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: Endgame",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: Endgame",
+            "2000",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Highlander:_Endgame"
+        ]
+    },
+    {
+        "id": "film_15607",
+        "question": "Who plays Anna Teshemka in Highlander: The Source?",
+        "answers": [
+            "Deborah Kara Unger",
+            "Lisa Barbuscia",
+            "Thekla Reuten",
+            "Virginia Madsen"
+        ],
+        "correctAnswer": "Thekla Reuten",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Source",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Source",
+            "2007",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_15608",
+        "question": "Who plays the Guardian in Highlander: The Source?",
+        "answers": [
+            "Peter Wingfield",
+            "Thom Fell",
+            "Cristian Solimeno",
+            "Stephen Wight"
+        ],
+        "correctAnswer": "Cristian Solimeno",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Source",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Source",
+            "2007",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_15609",
+        "question": "Which actor plays Cardinal Giovanni in Highlander: The Source?",
+        "answers": [
+            "Stephen Rahman-Hughes",
+            "Jim Byrnes",
+            "Stephen Wight",
+            "Thom Fell"
+        ],
+        "correctAnswer": "Thom Fell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Source",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Source",
+            "2007",
+            "Cast",
+            "Source: https://www.rottentomatoes.com/m/highlander_the_source/cast-and-crew"
+        ]
+    },
+    {
+        "id": "film_15610",
+        "question": "Which city does Marcus rule in the dystopian future of Highlander: The Search for Vengeance?",
+        "answers": [
+            "Rome",
+            "London",
+            "Tokyo",
+            "New York"
+        ],
+        "correctAnswer": "New York",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Search for Vengeance",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Search for Vengeance",
+            "2007",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Highlander:_The_Search_for_Vengeance"
+        ]
+    },
+    {
+        "id": "film_15611",
+        "question": "Who voices Colin MacLeod in the English-language version of Highlander: The Search for Vengeance?",
+        "answers": [
+            "Alistair Abell",
+            "Nolan North",
+            "Adrian Paul",
+            "Scott McNeil"
+        ],
+        "correctAnswer": "Alistair Abell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Search for Vengeance",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Search for Vengeance",
+            "2007",
+            "Voice cast",
+            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance"
+        ]
+    },
+    {
+        "id": "film_15612",
+        "question": "Who voices Marcus Octavius in the English-language version of Highlander: The Search for Vengeance?",
+        "answers": [
+            "Alistair Abell",
+            "Scott McNeil",
+            "Clancy Brown",
+            "Nolan North"
+        ],
+        "correctAnswer": "Nolan North",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Highlander: The Search for Vengeance",
+        "category": "Film",
+        "tags": [
+            "Highlander franchise",
+            "Film: Highlander: The Search for Vengeance",
+            "2007",
+            "Voice cast",
+            "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance"
+        ]
     }
 ];
