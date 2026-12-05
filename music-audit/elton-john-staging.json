@@ -1,7 +1,7 @@
 {
   "artist": "Elton John",
   "proposedPack": 840,
-  "status": "Research draft expanded through 1989 studio albums, Australian orchestral tour, Live Aid, collaborations and selected singles. Staging-local ID, normalised wording and answer format checks passed; final factual and cross-bank review outstanding. Not connected.",
+  "status": "Research draft expanded through 1995 including To Be Continued, The One, Duets, Made in England, selected film, awards and charity history. New facts source-checked against official archive; staging-local checks passed. Full bank validation and final factual audit outstanding; not connected.",
   "originalPacks": [
     9,
     22,
@@ -34,7 +34,7 @@
   "originalSearchNote": "Direct question/answer alias matches in Dec 5 ZIP; broader aliases and 605 subsequent live questions to review.",
   "proposedIds": {
     "first": "music_21592",
-    "last": "music_21869",
+    "last": "music_21925",
     "status": "Provisional; staging-local ID and wording checks passed; cross-bank and branch-wide checks outstanding."
   },
   "questions": [
@@ -6431,9 +6431,1297 @@
         "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_21870",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Elton John box set opens with the Bluesology recording Come Back Baby?",
+      "answers": [
+        "To Be Continued…",
+        "Jewel Box",
+        "Rare Masters",
+        "Diamonds"
+      ],
+      "correctAnswer": "To Be Continued…",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/discography/to-be-continued"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21871",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which producer worked on four recordings made exclusively for Elton John's To Be Continued… box set?",
+      "answers": [
+        "Greg Penny",
+        "Don Was",
+        "Chris Thomas",
+        "Phil Ramone"
+      ],
+      "correctAnswer": "Don Was",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/discography/to-be-continued"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21872",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year was the UK edition of To Be Continued… released?",
+      "answers": [
+        "1989",
+        "1993",
+        "1991",
+        "1995"
+      ],
+      "correctAnswer": "1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Compilations",
+        "Source: https://www.eltonjohn.com/discography/to-be-continued"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21873",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which BBC radio presenter helped revive interest in Sacrifice in 1990?",
+      "answers": [
+        "Simon Bates",
+        "John Peel",
+        "Gary Davies",
+        "Steve Wright"
+      ],
+      "correctAnswer": "Steve Wright",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles and awards",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21874",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which charity benefited from the 1990 double A-side release of Sacrifice and Healing Hands?",
+      "answers": [
+        "Terrence Higgins Trust",
+        "Comic Relief",
+        "Band Aid Trust",
+        "Children in Need"
+      ],
+      "correctAnswer": "Terrence Higgins Trust",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles and awards",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21875",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1990 Elton John hit won the Ivor Novello Award for Best Song Musically and Lyrically in 1991?",
+      "answers": [
+        "Club at the End of the Street",
+        "Sacrifice",
+        "You Gotta Love Someone",
+        "Healing Hands"
+      ],
+      "correctAnswer": "Sacrifice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Singles and awards",
+        "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21876",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the working title of Elton John's The Last Song?",
+      "answers": [
+        "A Final Goodbye",
+        "Last Goodbye",
+        "Song for ’92",
+        "Song for Guy"
+      ],
+      "correctAnswer": "Song for ’92",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21877",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Eurythmics-associated percussionist shares a songwriting credit on Runaway Train?",
+      "answers": [
+        "Ray Cooper",
+        "Steve Ferrone",
+        "Nigel Olsson",
+        "Olle Romo"
+      ],
+      "correctAnswer": "Olle Romo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21878",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Paris studio was used for the main recording sessions for The One?",
+      "answers": [
+        "Studio Guillaume Tell",
+        "Studio Davout",
+        "Studio Ferber",
+        "Studio de la Grande Armée"
+      ],
+      "correctAnswer": "Studio Guillaume Tell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21879",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who designed the packaging for Elton John's 1992 album The One?",
+      "answers": [
+        "Giorgio Armani",
+        "Gianni Versace",
+        "Jean Paul Gaultier",
+        "Vivienne Westwood"
+      ],
+      "correctAnswer": "Gianni Versace",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21880",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who photographed Elton for the cover of The One?",
+      "answers": [
+        "David Bailey",
+        "Anton Corbijn",
+        "Patrick Demarchelier",
+        "Annie Leibovitz"
+      ],
+      "correctAnswer": "Patrick Demarchelier",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21881",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "To which friend did Elton dedicate his album The One?",
+      "answers": [
+        "Dee Murray",
+        "Ryan White",
+        "Gianni Versace",
+        "Vance Buck"
+      ],
+      "correctAnswer": "Vance Buck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21882",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song from The One was first performed live at a benefit for Dee Murray's family in Nashville?",
+      "answers": [
+        "The North",
+        "The Last Song",
+        "Simple Life",
+        "Runaway Train"
+      ],
+      "correctAnswer": "The North",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21883",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which of these outtakes from The One sessions appeared on the title track's CD single?",
+      "answers": [
+        "Building a Bird",
+        "Fat Boys and Ugly Girls",
+        "Red",
+        "Dreamboat"
+      ],
+      "correctAnswer": "Fat Boys and Ugly Girls",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21884",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which recording first appeared on the UK edition of To Be Continued… before being included on The One?",
+      "answers": [
+        "Whitewash County",
+        "The North",
+        "Understanding Women",
+        "Sweat It Out"
+      ],
+      "correctAnswer": "Understanding Women",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21885",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which instrument did Elton himself play for the solo on the studio recording of Runaway Train?",
+      "answers": [
+        "Harmonica",
+        "Electric guitar",
+        "Saxophone",
+        "Organ"
+      ],
+      "correctAnswer": "Organ",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21886",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which city did Elton's 1992–93 The One Tour begin?",
+      "answers": [
+        "Oslo",
+        "London",
+        "Paris",
+        "Stockholm"
+      ],
+      "correctAnswer": "Oslo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21887",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which city did The One Tour finish in June 1993?",
+      "answers": [
+        "Athens",
+        "Istanbul",
+        "Rome",
+        "Madrid"
+      ],
+      "correctAnswer": "Istanbul",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21888",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which charity was supported by Elton's final concert of his seven-night Madison Square Garden run in October 1992?",
+      "answers": [
+        "Amnesty International",
+        "Save the Children",
+        "Elizabeth Taylor AIDS Foundation",
+        "Oxfam"
+      ],
+      "correctAnswer": "Elizabeth Taylor AIDS Foundation",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21889",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which John Lennon song did Lionel Richie perform with Elton at the October 1992 Madison Square Garden benefit?",
+      "answers": [
+        "Jealous Guy",
+        "Mind Games",
+        "Woman",
+        "Imagine"
+      ],
+      "correctAnswer": "Imagine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21890",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which single from The One gave Elton a 24th consecutive year with a US Billboard Hot 100 top 40 hit?",
+      "answers": [
+        "Simple Life",
+        "Runaway Train",
+        "The Last Song",
+        "The One"
+      ],
+      "correctAnswer": "Simple Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21891",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Pink Floyd guitarist played on Elton John's Understanding Women?",
+      "answers": [
+        "Roger Waters",
+        "David Gilmour",
+        "Syd Barrett",
+        "Snowy White"
+      ],
+      "correctAnswer": "David Gilmour",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and charts",
+        "Source: https://www.eltonjohn.com/discography/the-one"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21892",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What position did The One reach on the original UK albums chart?",
+      "answers": [
+        "1",
+        "5",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and charts",
+        "Source: https://www.eltonjohn.com/discography/the-one"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21893",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original US Billboard 200 peak of The One?",
+      "answers": [
+        "1",
+        "3",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums and charts",
+        "Source: https://www.eltonjohn.com/discography/the-one"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21894",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who sang Teardrops with Elton on his 1993 album Duets?",
+      "answers": [
+        "k.d. lang",
+        "Bonnie Raitt",
+        "Gladys Knight",
+        "Kiki Dee"
+      ],
+      "correctAnswer": "k.d. lang",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21895",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which hip-hop duo collaborated with Elton on When I Think About Love (I Think About You)?",
+      "answers": [
+        "Kris Kross",
+        "P.M. Dawn",
+        "Outkast",
+        "Eric B. & Rakim"
+      ],
+      "correctAnswer": "P.M. Dawn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21896",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which rock and roll pioneer sang The Power with Elton on Duets?",
+      "answers": [
+        "Chuck Berry",
+        "Jerry Lee Lewis",
+        "Little Richard",
+        "Fats Domino"
+      ],
+      "correctAnswer": "Little Richard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21897",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Eagles member sang Shakey Ground with Elton on Duets?",
+      "answers": [
+        "Glenn Frey",
+        "Joe Walsh",
+        "Timothy B. Schmit",
+        "Don Henley"
+      ],
+      "correctAnswer": "Don Henley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21898",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which singer wrote and performed If You Were Me with Elton on Duets?",
+      "answers": [
+        "Chris Rea",
+        "Nik Kershaw",
+        "Paul Young",
+        "Don Henley"
+      ],
+      "correctAnswer": "Chris Rea",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21899",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which country singer joined Elton on A Woman's Needs?",
+      "answers": [
+        "Dolly Parton",
+        "Tammy Wynette",
+        "Reba McEntire",
+        "Emmylou Harris"
+      ],
+      "correctAnswer": "Tammy Wynette",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21900",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which British singer collaborated with Elton on Old Friend?",
+      "answers": [
+        "Paul Young",
+        "Chris Rea",
+        "Nik Kershaw",
+        "Cliff Richard"
+      ],
+      "correctAnswer": "Nik Kershaw",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21901",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which soul singer joined Elton on Go On and On?",
+      "answers": [
+        "Dionne Warwick",
+        "Patti LaBelle",
+        "Aretha Franklin",
+        "Gladys Knight"
+      ],
+      "correctAnswer": "Gladys Knight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21902",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Canadian singer joined Elton for Born to Lose on Duets?",
+      "answers": [
+        "Leonard Cohen",
+        "Neil Young",
+        "Bryan Adams",
+        "Gordon Lightfoot"
+      ],
+      "correctAnswer": "Leonard Cohen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21903",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which song did Bonnie Raitt record with Elton for Duets?",
+      "answers": [
+        "True Love",
+        "Love Letters",
+        "Teardrops",
+        "Born to Lose"
+      ],
+      "correctAnswer": "Love Letters",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21904",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What is the title of the solo track that closes Duets?",
+      "answers": [
+        "Old Friend",
+        "The Power",
+        "Duets for One",
+        "Love Letters"
+      ],
+      "correctAnswer": "Duets for One",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21905",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Elton and Kiki Dee's True Love?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Collaborations",
+        "Source: https://www.eltonjohn.com/discography/duets"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21906",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the original planned title of Made in England?",
+      "answers": [
+        "Believe",
+        "Belfast",
+        "Latitude",
+        "Blessed"
+      ],
+      "correctAnswer": "Believe",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21907",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which London recording facility was used for the Made in England sessions?",
+      "answers": [
+        "Abbey Road",
+        "AIR Lyndhurst",
+        "Trident",
+        "Olympic"
+      ],
+      "correctAnswer": "AIR Lyndhurst",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21908",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which former Beatles producer arranged the horns and strings for Latitude?",
+      "answers": [
+        "Phil Spector",
+        "Glyn Johns",
+        "George Martin",
+        "Geoff Emerick"
+      ],
+      "correctAnswer": "George Martin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21909",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which outtake from Made in England was later recorded by Nigel Olsson for Move the Universe?",
+      "answers": [
+        "Red",
+        "Live Like Horses",
+        "House",
+        "Building a Bird"
+      ],
+      "correctAnswer": "Building a Bird",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21910",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which French AIDS charity album featured the Made in England outtake Red?",
+      "answers": [
+        "Sol En Si",
+        "Red Hot + Blue",
+        "Red Hot + Rio",
+        "The Glory of Gershwin"
+      ],
+      "correctAnswer": "Sol En Si",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21911",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which 1995 Elton John album was delayed following the success of The Lion King soundtrack?",
+      "answers": [
+        "The Big Picture",
+        "Made in England",
+        "Duets",
+        "The One"
+      ],
+      "correctAnswer": "Made in England",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21912",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who directed Elton John's 1995 Believe music video?",
+      "answers": [
+        "Howard Greenhalgh",
+        "Russell Mulcahy",
+        "Marcus Nispel",
+        "David Mallet"
+      ],
+      "correctAnswer": "Marcus Nispel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21913",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which photographer's montages helped inspire the visual style of Elton's Believe video?",
+      "answers": [
+        "Helmut Newton",
+        "David Bailey",
+        "Richard Avedon",
+        "Scott Mutter"
+      ],
+      "correctAnswer": "Scott Mutter",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21914",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Made in England single was accompanied by a video directed by Howard Greenhalgh?",
+      "answers": [
+        "Please",
+        "Believe",
+        "Blessed",
+        "Made in England"
+      ],
+      "correctAnswer": "Please",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21915",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK singles chart peak of Believe in 1995?",
+      "answers": [
+        "1",
+        "15",
+        "5",
+        "25"
+      ],
+      "correctAnswer": "15",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21916",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Made in England single reached number two on the US Billboard Adult Contemporary chart?",
+      "answers": [
+        "Please",
+        "Made in England",
+        "Blessed",
+        "Believe"
+      ],
+      "correctAnswer": "Blessed",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Recording and history",
+        "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21917",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who co-produced Made in England with Elton John?",
+      "answers": [
+        "Chris Thomas",
+        "Don Was",
+        "Gus Dudgeon",
+        "Greg Penny"
+      ],
+      "correctAnswer": "Greg Penny",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/made-in-england"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21918",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "What was the UK albums chart peak of Made in England?",
+      "answers": [
+        "3",
+        "1",
+        "7",
+        "13"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Albums",
+        "Source: https://www.eltonjohn.com/discography/made-in-england"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21919",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton establish the Elton John AIDS Foundation?",
+      "answers": [
+        "1985",
+        "1992",
+        "1989",
+        "1997"
+      ],
+      "correctAnswer": "1992",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Charity",
+        "Source: https://www.eltonjohn.com/charities."
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21920",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year were Elton John and Bernie Taupin inducted into the Songwriters Hall of Fame?",
+      "answers": [
+        "1988",
+        "1995",
+        "1992",
+        "2000"
+      ],
+      "correctAnswer": "1992",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21921",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Which Swedish music prize did Elton John receive in 1995?",
+      "answers": [
+        "Grammis Award",
+        "Nordic Music Prize",
+        "Swedish Music Hall of Fame Award",
+        "Polar Music Prize"
+      ],
+      "correctAnswer": "Polar Music Prize",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21922",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "In which year did Elton John win the BRIT Award for Best British Male Artist?",
+      "answers": [
+        "1991",
+        "1985",
+        "1998",
+        "2002"
+      ],
+      "correctAnswer": "1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards",
+        "Source: https://www.eltonjohn.com/elton-john"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21923",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "Who inducted Elton John into the Rock and Roll Hall of Fame in 1994?",
+      "answers": [
+        "Eric Clapton",
+        "Axl Rose",
+        "Billy Joel",
+        "Sting"
+      ],
+      "correctAnswer": "Axl Rose",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards and film",
+        "Source: https://www.eltonjohn.com/timelines/1990s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21924",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "To which family member did Elton dedicate his 1995 Academy Award?",
+      "answers": [
+        "His mother Sheila",
+        "His father Stanley",
+        "His grandmother Ivy Sewell",
+        "His stepfather Fred"
+      ],
+      "correctAnswer": "His grandmother Ivy Sewell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards and film",
+        "Source: https://www.eltonjohn.com/timelines/1990s"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_21925",
+      "category": "Music",
+      "topic": "Elton John",
+      "question": "How many songs from The Lion King were nominated for Best Original Song at the 1995 Oscars?",
+      "answers": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Elton John",
+        "Artist: Elton John",
+        "Pop/Rock",
+        "Awards and film",
+        "Source: https://www.eltonjohn.com/timelines/1990s"
+      ],
+      "dailyEligible": true
     }
   ],
   "remaining": [
-    "Early singles and pre-fame recordings; detailed 1970–1989 tracks, B-sides, chart history, concerts, awards and collaborations; chronological 1990 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation, including Queen and other collaborator packs."
+    "Early singles and pre-fame recordings; detailed 1970–1995 tracks, B-sides, charts, concerts, awards and collaborations; more Lion King soundtrack and credits after film-bank comparison; chronological 1996 onward; international charts; stage and film; licensed pictures; full factual and semantic cross-bank duplicate validation including collaborators and film packs."
   ]
 }
