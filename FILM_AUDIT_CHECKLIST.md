@@ -346,3 +346,7 @@ Checked the ten proposed numbers across all seven branch heads before drafting. 
 ### Pack 929 — Friday the 13th
 
 27 new questions, IDs `film_15098`–`film_15124`. Supplement to Pack 918, covering distinct facts across the twelve features, the official Sweet Revenge short and documentary coverage. Pack 918 remains the main franchise pack. Previously audited character identities, plot beats and award facts were excluded from this supplemental set.
+
+### Pack 931 — Frozen
+
+32 new questions, IDs `film_15125`–`film_15156`. Both released Disney animated features, the four narrative shorts, and the separately released LEGO Operation Puffins special. Northern Lights and Olaf Presents are episodic projects. The unrelated 2010 thriller and unreleased Disney sequels are outside this pack.
