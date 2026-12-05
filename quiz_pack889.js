@@ -881,5 +881,511 @@ module.exports = [
             "Production",
             "Source: https://www.quinzaine-cineastes.fr/en/film/conann"
         ]
+    },
+    {
+        "id": "film_14590",
+        "question": "Where does Conan find the Atlantean sword in Conan the Barbarian (1982)?",
+        "answers": [
+            "In Osric’s treasury",
+            "In a chest in Valeria’s camp",
+            "In an ancient tomb",
+            "At the base of the Wheel of Pain"
+        ],
+        "correctAnswer": "In an ancient tomb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14591",
+        "question": "Where does Thulsa Doom leave Conan to die after capturing him in Conan the Barbarian (1982)?",
+        "answers": [
+            "On the Tree of Woe",
+            "At the Wheel of Pain",
+            "In the Temple of Crom",
+            "In the Tower of the Serpent"
+        ],
+        "correctAnswer": "On the Tree of Woe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14592",
+        "question": "How does Thulsa Doom mortally wound Valeria in Conan the Barbarian (1982)?",
+        "answers": [
+            "He throws a sword through a doorway",
+            "He shoots a snake as an arrow",
+            "He pours poison into her drink",
+            "He traps her underneath a stone altar"
+        ],
+        "correctAnswer": "He shoots a snake as an arrow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14593",
+        "question": "Who plays King Osric in Conan the Barbarian (1982)?",
+        "answers": [
+            "James Earl Jones",
+            "Ben Davidson",
+            "Max von Sydow",
+            "William Smith"
+        ],
+        "correctAnswer": "Max von Sydow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14594",
+        "question": "Which professional surfer plays Subotai in Conan the Barbarian (1982)?",
+        "answers": [
+            "Mark Richards",
+            "Tom Curren",
+            "Laird Hamilton",
+            "Gerry Lopez"
+        ],
+        "correctAnswer": "Gerry Lopez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14595",
+        "question": "In which country was most of Conan the Barbarian (1982) filmed?",
+        "answers": [
+            "Italy",
+            "Greece",
+            "Spain",
+            "Mexico"
+        ],
+        "correctAnswer": "Spain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (1982 film)",
+            "1982",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+        ]
+    },
+    {
+        "id": "film_14596",
+        "question": "What does Conan smash to overcome the sorcerer guarding the Heart of Ahriman in Conan the Destroyer?",
+        "answers": [
+            "Mirrors",
+            "Stone masks",
+            "Crystal goblets",
+            "Bronze shields"
+        ],
+        "correctAnswer": "Mirrors",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Destroyer",
+            "1984",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
+        ]
+    },
+    {
+        "id": "film_14597",
+        "question": "Which member of Conan’s party is a thief and his companion from the opening scene of Conan the Destroyer?",
+        "answers": [
+            "Thoth-Amon",
+            "Malak",
+            "Bombaata",
+            "Akiro"
+        ],
+        "correctAnswer": "Malak",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Destroyer",
+            "1984",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
+        ]
+    },
+    {
+        "id": "film_14598",
+        "question": "Who plays Princess Jehnna in Conan the Destroyer?",
+        "answers": [
+            "Sarah Douglas",
+            "Maryam d’Abo",
+            "Olivia d’Abo",
+            "Cassandra Gava"
+        ],
+        "correctAnswer": "Olivia d’Abo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Destroyer",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
+        ]
+    },
+    {
+        "id": "film_14599",
+        "question": "Who plays Queen Taramis in Conan the Destroyer?",
+        "answers": [
+            "Sarah Douglas",
+            "Grace Jones",
+            "Olivia d’Abo",
+            "Sandahl Bergman"
+        ],
+        "correctAnswer": "Sarah Douglas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Destroyer",
+            "1984",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
+        ]
+    },
+    {
+        "id": "film_14600",
+        "question": "In which North American country was Conan the Destroyer filmed?",
+        "answers": [
+            "United States",
+            "Guatemala",
+            "Canada",
+            "Mexico"
+        ],
+        "correctAnswer": "Mexico",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Destroyer",
+            "1984",
+            "Filming locations",
+            "Source: https://catalog.afi.com/Film/57064-CONAN-THEDESTROYER"
+        ]
+    },
+    {
+        "id": "film_14601",
+        "question": "What do the priestesses intend to do with the talisman before Gedren attacks their temple in Red Sonja (1985)?",
+        "answers": [
+            "Hide it in Kalidor’s armour",
+            "Use it to summon a storm",
+            "Give it to Prince Tarn",
+            "Destroy it in darkness"
+        ],
+        "correctAnswer": "Destroy it in darkness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Red Sonja (1985 film)",
+            "1985",
+            "Storyline",
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
+        ]
+    },
+    {
+        "id": "film_14602",
+        "question": "Who plays Prince Tarn in Red Sonja (1985)?",
+        "answers": [
+            "Ernie Reyes Jr.",
+            "Noah Hathaway",
+            "Barret Oliver",
+            "Ke Huy Quan"
+        ],
+        "correctAnswer": "Ernie Reyes Jr.",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Red Sonja (1985 film)",
+            "1985",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
+        ]
+    },
+    {
+        "id": "film_14603",
+        "question": "Who plays Falkon, Prince Tarn’s guardian, in Red Sonja (1985)?",
+        "answers": [
+            "Ronald Lacey",
+            "Terry Richards",
+            "Pat Roach",
+            "Paul L. Smith"
+        ],
+        "correctAnswer": "Paul L. Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Red Sonja (1985 film)",
+            "1985",
+            "Cast",
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
+        ]
+    },
+    {
+        "id": "film_14604",
+        "question": "Which studio in Rome was used in the production of Red Sonja (1985)?",
+        "answers": [
+            "De Laurentiis Studios",
+            "Pisorno",
+            "Cinecittà",
+            "Titanus Farnesina"
+        ],
+        "correctAnswer": "Cinecittà",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Red Sonja (1985 film)",
+            "1985",
+            "Production",
+            "Source: https://catalog.afi.com/Film/58331-RED-SONJA"
+        ]
+    },
+    {
+        "id": "film_14605",
+        "question": "What does the young Conan bring back after being challenged to race with an egg in his mouth in Conan the Barbarian (2011)?",
+        "answers": [
+            "His father’s sword",
+            "A wolf cub",
+            "The heads of enemy warriors",
+            "A stolen mask"
+        ],
+        "correctAnswer": "The heads of enemy warriors",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (2011 film)",
+            "2011",
+            "Storyline",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
+        ]
+    },
+    {
+        "id": "film_14606",
+        "question": "Who plays Khalar Zym in Conan the Barbarian (2011)?",
+        "answers": [
+            "Bob Sapp",
+            "Nonso Anozie",
+            "Stephen Lang",
+            "Ron Perlman"
+        ],
+        "correctAnswer": "Stephen Lang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (2011 film)",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
+        ]
+    },
+    {
+        "id": "film_14607",
+        "question": "Who plays Tamara in Conan the Barbarian (2011)?",
+        "answers": [
+            "Rachel Nichols",
+            "Paz Vega",
+            "Rachael Taylor",
+            "Rose McGowan"
+        ],
+        "correctAnswer": "Rachel Nichols",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (2011 film)",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
+        ]
+    },
+    {
+        "id": "film_14608",
+        "question": "Who plays Conan’s pirate ally Artus in Conan the Barbarian (2011)?",
+        "answers": [
+            "Bob Sapp",
+            "Leo Howard",
+            "Saïd Taghmaoui",
+            "Nonso Anozie"
+        ],
+        "correctAnswer": "Nonso Anozie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (2011 film)",
+            "2011",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
+        ]
+    },
+    {
+        "id": "film_14609",
+        "question": "In which country was Conan the Barbarian (2011) filmed at Nu Boyana and in the Vitosha region?",
+        "answers": [
+            "Bulgaria",
+            "Serbia",
+            "Hungary",
+            "Romania"
+        ],
+        "correctAnswer": "Bulgaria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: Conan the Barbarian (2011 film)",
+            "2011",
+            "Filming locations",
+            "Source: https://en.wikipedia.org/wiki/Conan_the_Barbarian_(2011_film)"
+        ]
+    },
+    {
+        "id": "film_14610",
+        "question": "What sort of creature is Rainer, the figure who recounts Conann’s lives in She Is Conann?",
+        "answers": [
+            "A winged serpent",
+            "A black horse",
+            "An underworld dog",
+            "A talking raven"
+        ],
+        "correctAnswer": "An underworld dog",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: She Is Conann",
+            "2023",
+            "Storyline",
+            "Source: https://sitgesfilmfestival.com/en/film/2023/conann"
+        ]
+    },
+    {
+        "id": "film_14611",
+        "question": "How many lives of Conann does Rainer recount in She Is Conann?",
+        "answers": [
+            "Five",
+            "Nine",
+            "Three",
+            "Six"
+        ],
+        "correctAnswer": "Six",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: She Is Conann",
+            "2023",
+            "Storyline",
+            "Source: https://sitgesfilmfestival.com/en/film/2023/conann"
+        ]
+    },
+    {
+        "id": "film_14612",
+        "question": "Who composed the music for She Is Conann?",
+        "answers": [
+            "Rob",
+            "Éric Neveux",
+            "Pierre Desprats",
+            "Olivier Alary"
+        ],
+        "correctAnswer": "Pierre Desprats",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Conan",
+        "category": "Film",
+        "tags": [
+            "Conan franchise",
+            "Film: She Is Conann",
+            "2023",
+            "Music",
+            "Source: https://en.wikipedia.org/wiki/She_Is_Conann"
+        ]
     }
 ];

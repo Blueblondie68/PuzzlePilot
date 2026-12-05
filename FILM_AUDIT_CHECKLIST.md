@@ -245,6 +245,8 @@ Deeper expansion added 21 questions, IDs `film_14569`–`film_14589`, for 52 tot
 
 Conan the Barbarian (1982 film) (1982), Conan the Destroyer (1984), Red Sonja (1985 film) (1985), Conan the Barbarian (2011 film) (2011), She Is Conann (2023). 40 questions, IDs `film_13889`–`film_13928`. Covers all three released Conan features, the Kalidor production tie to the 1985 Red Sonja and the revisionist She Is Conann. Includes the original revenge arc, Taramis and Dagoth, the talisman, the Mask of Acheron, casting, scores and awards. The later Red Sonja reboot and Kull’s separate character film are outside this pack. Title and character review found no matching fact.
 
+Deeper expansion added 23 questions, IDs `film_14590`–`film_14612`, for 63 total. Expanded the two Schwarzenegger Conan features, Red Sonja, the 2011 reboot and She Is Conann with additional set pieces, supporting performers, studio and location credits, and the Mandico film’s framing and music. AFI and Sitges records supplement the film references.
+
 ### Pack 891 — The Conjuring
 
 The Conjuring (2013), The Conjuring 2 (2016), The Nun (2018), The Conjuring: The Devil Made Me Do It (2021), The Nun II (2023), The Conjuring: Last Rites (2025). 47 questions, IDs `film_13929`–`film_13975`. Covers Warner’s theatrical universe outside the already audited three Annabelle films in Pack 940. Includes the Warrens’ four title films, both Nun spin-offs, the individual hauntings, secondary characters, artefacts, cast and crew and music. The Curse of La Llorona shares Father Perez but is outside Warner’s official nine-film slate. Contest shorts were promotional entries rather than chapters of that slate. Related existing bank matches were reviewed for repeated facts.
