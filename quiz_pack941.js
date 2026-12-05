@@ -375,5 +375,115 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
         ]
+    },
+    {
+        "id": "film_15709",
+        "question": "Who plays Rob Hilliard’s wife Gloria in Grown Ups?",
+        "answers": [
+            "Salma Hayek",
+            "Joyce Van Patten",
+            "Maria Bello",
+            "Maya Rudolph"
+        ],
+        "correctAnswer": "Joyce Van Patten",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15710",
+        "question": "Who plays Eric’s wife Sally Lamonsoff in Grown Ups?",
+        "answers": [
+            "Maya Rudolph",
+            "Joyce Van Patten",
+            "Salma Hayek",
+            "Maria Bello"
+        ],
+        "correctAnswer": "Maria Bello",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15711",
+        "question": "Who plays Kurt’s wife Deanne McKenzie in Grown Ups?",
+        "answers": [
+            "Salma Hayek",
+            "Maya Rudolph",
+            "Cheri Oteri",
+            "Maria Bello"
+        ],
+        "correctAnswer": "Maya Rudolph",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups",
+            "2010",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+        ]
+    },
+    {
+        "id": "film_15712",
+        "question": "Who plays bus driver Nick in Grown Ups 2?",
+        "answers": [
+            "David Spade",
+            "Tim Meadows",
+            "Nick Swardson",
+            "Jon Lovitz"
+        ],
+        "correctAnswer": "Nick Swardson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Cast",
+            "Source: https://www.imdb.com/title/tt2191701/fullcredits/"
+        ]
+    },
+    {
+        "id": "film_15713",
+        "question": "Who appears as a men’s aerobics instructor in Grown Ups 2?",
+        "answers": [
+            "Jon Lovitz",
+            "Steve Buscemi",
+            "Tim Meadows",
+            "Kevin James"
+        ],
+        "correctAnswer": "Jon Lovitz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Grown Ups 2",
+        "category": "Film",
+        "tags": [
+            "Grown Ups franchise",
+            "Film: Grown Ups 2",
+            "2013",
+            "Cameos",
+            "Source: https://www.imdb.com/title/tt2191701/fullcredits/"
+        ]
     }
 ];

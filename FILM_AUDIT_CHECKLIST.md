@@ -399,6 +399,8 @@ Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Add
 
 17 new questions, IDs `film_15428`–`film_15444`. Both released features, including the school-team reunion, the move back home, the family subplots, supporting cast, Massachusetts filming and the scores.
 
+Expansion added 5 questions, IDs `film_15709`–`film_15713`, for 22 total. Added supporting family and neighbourhood roles. Outstanding research includes detailed song placements and awards records.
+
 ### Pack 943 — Guardians of the Galaxy
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.
