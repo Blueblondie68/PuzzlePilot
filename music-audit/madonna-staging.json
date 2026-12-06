@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: W.E., Super Bowl, Madame X, 2022–26 releases and tours. Comprehensive expansion, factual and semantic review and allocation checks outstanding. No live connection.",
+  "status": "Written staging: chronological first pass completed; detailed early singles, chart milestones and rarities expansion underway. Full factual, semantic and allocation review outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22715",
+    "last": "music_22736",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -10060,6 +10060,468 @@
         "Source: https://www.madonna.com/products/confessions-ii"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22716",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which album track accompanied Madonna's original UK Lucky Star 12-inch single?",
+      "answers": [
+        "I Know It",
+        "Think of Me",
+        "Stay",
+        "Pretender"
+      ],
+      "correctAnswer": "I Know It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22717",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which album track appears alongside the extended and dub mixes on the UK Borderline 12-inch single (W 9260 T)?",
+      "answers": [
+        "Burning Up",
+        "Think of Me",
+        "I Know It",
+        "Physical Attraction"
+      ],
+      "correctAnswer": "Physical Attraction",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22718",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song was the B-side of Madonna's UK Like a Virgin 12-inch single?",
+      "answers": [
+        "Dress You Up",
+        "Shoo-Bee-Doo",
+        "Stay",
+        "Angel"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22719",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track backs the Jellybean Dance Mix on the original UK Material Girl 12-inch single?",
+      "answers": [
+        "Angel",
+        "Pretender",
+        "Stay",
+        "Over and Over"
+      ],
+      "correctAnswer": "Pretender",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22720",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which True Blue album track was the B-side of Madonna's original UK Who's That Girl 12-inch single?",
+      "answers": [
+        "White Heat",
+        "Jimmy Jimmy",
+        "Where's the Party",
+        "Love Makes the World Go Round"
+      ],
+      "correctAnswer": "White Heat",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22721",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which 1987 Madonna single was issued in Silver Screen and Movie House mixes on its UK 12-inch release?",
+      "answers": [
+        "Who's That Girl",
+        "The Look of Love",
+        "La Isla Bonita",
+        "Causing a Commotion"
+      ],
+      "correctAnswer": "Causing a Commotion",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22722",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two older Madonna tracks accompanied The Look of Love on its original UK 12-inch single?",
+      "answers": [
+        "Holiday and Lucky Star",
+        "White Heat and Jimmy Jimmy",
+        "Love Don't Live Here Anymore and I Know It",
+        "Stay and Pretender"
+      ],
+      "correctAnswer": "Love Don't Live Here Anymore and I Know It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22723",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which album track accompanied the extended and club mixes on Madonna's 1989 UK Like a Prayer 12-inch single?",
+      "answers": [
+        "Promise to Try",
+        "Act of Contrition",
+        "Spanish Eyes",
+        "Oh Father"
+      ],
+      "correctAnswer": "Act of Contrition",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22724",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which non-album track appeared on the original UK Cherish 12-inch single?",
+      "answers": [
+        "Supernatural",
+        "Your Honesty",
+        "Spotlight",
+        "Has to Be"
+      ],
+      "correctAnswer": "Supernatural",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22725",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two older recordings appeared on Madonna's original UK Dear Jessie 12-inch single?",
+      "answers": [
+        "Cherish and Like a Virgin",
+        "Stay and Angel",
+        "Oh Father and Borderline",
+        "Till Death Do Us Part and Holiday"
+      ],
+      "correctAnswer": "Till Death Do Us Part and Holiday",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22726",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single received remixes called Bare Bottom and Bare Bones?",
+      "answers": [
+        "Justify My Love",
+        "Rescue Me",
+        "Hanky Panky",
+        "Vogue"
+      ],
+      "correctAnswer": "Hanky Panky",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22727",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single had remixes named Titanic, Houseboat and Lifeboat?",
+      "answers": [
+        "Vogue",
+        "Rescue Me",
+        "Justify My Love",
+        "Hanky Panky"
+      ],
+      "correctAnswer": "Rescue Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22728",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Borderline on its original 1984 release, before the 1986 reissue?",
+      "answers": [
+        "52",
+        "14",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "52",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/node/397279/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22729",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single prevented the 1985 reissue of Holiday from reaching number one in the UK?",
+      "answers": [
+        "Crazy for You",
+        "Material Girl",
+        "Like a Virgin",
+        "Into the Groove"
+      ],
+      "correctAnswer": "Into the Groove",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/node/397279/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22730",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many weeks did Into the Groove spend at number one on the UK Singles Chart in 1985?",
+      "answers": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22731",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's 1991 reissue of Holiday?",
+      "answers": [
+        "10",
+        "5",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/node/397279/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22732",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna album was the UK's bestselling album of 1986?",
+      "answers": [
+        "True Blue",
+        "Like a Virgin",
+        "Like a Prayer",
+        "You Can Dance"
+      ],
+      "correctAnswer": "True Blue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/node/397279/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22733",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single ended her run of 36 consecutive UK Top 10 hits in 1994?",
+      "answers": [
+        "Secret",
+        "Human Nature",
+        "Bedtime Story",
+        "Take a Bow"
+      ],
+      "correctAnswer": "Take a Bow",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/node/397279/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22734",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer recorded Each Time You Break My Heart, written and produced by Madonna and Stephen Bray?",
+      "answers": [
+        "Jason Donovan",
+        "Paul Young",
+        "Nick Kamen",
+        "Rick Astley"
+      ],
+      "correctAnswer": "Nick Kamen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22735",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which of Madonna's longtime backing vocalists recorded the Like a Prayer outtake Just a Dream for her own debut solo album?",
+      "answers": [
+        "Edie Lehmann",
+        "Donna De Lory",
+        "Niki Haris",
+        "Siedah Garrett"
+      ],
+      "correctAnswer": "Donna De Lory",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Rarities",
+        "Source: https://drownedmadonna.com/unreleased/just-a-dream"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22736",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which unreleased Madonna song was considered for Vision Quest alongside the released Crazy for You and Gambler?",
+      "answers": [
+        "Warning Signs",
+        "First There's a Kiss",
+        "Love Attack",
+        "Social Butterfly"
+      ],
+      "correctAnswer": "Warning Signs",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Rarities",
+        "Source: https://drownedmadonna.com/unreleased/warning-signs"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -10415,12 +10877,26 @@
         "https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/"
       ],
       "notes": "Official discography and announcements, Golden Globes, NFL and Official Charts source extracts reviewed on 6 December. Local archive bank.json read (103550 records), question and correctAnswer keyword screen for Madonna, Madame X, Medellin, Batuka, Faz Gostoso, Crave, God Control, Dark Ballet, Extreme Occident, Looking for Mercy, I Don't Search I Find, Finally Enough Love, Veronica Electronica, Celebration Tour, Super Bowl XLVI, Wallis Simpson and Masterpiece; existing Madame X artist-identification fact not reused. Other title aliases and full bank semantic and exact checks remain outstanding. Normalised staging wording, IDs and answer structure validated. December 11 Celebration reissue not treated as already released."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "1983–1994 UK 12-inch catalogue, chart milestones, associated recordings and outtakes",
+      "sources": [
+        "https://www.45cat.com/12single/artist/madonna/uk",
+        "https://www.officialcharts.com/node/397279/",
+        "https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/",
+        "https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/",
+        "https://drownedmadonna.com/unreleased/just-a-dream",
+        "https://drownedmadonna.com/unreleased/warning-signs",
+        "https://drownedmadonna.com/unreleased"
+      ],
+      "notes": "Opened 45cat UK 12-inch catalogue and Official Charts retrospectives; consulted Sessiondays credits and DrownedMadonna interviews with Donna De Lory and Stephen Bray. Actual local bank.json contains 103550 records; targeted question/correctAnswer search for Madonna and early titles/associated artists returned 126 matches. Relevant Madonna and collaborator matches inspected; no deliberate repetition of existing artist-identification facts. Full exact and semantic archive comparisons remain outstanding; internal unique ID, normalised wording and answer structure checks passed. Rarities are described as unreleased where appropriate."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Deepen 2009–2026 singles, remixes, W.E., tours, awards and current Confessions II album credits; then revisit earlier chronology, missing-word titles, rarities and collaborations. Final factual and full semantic review remains open.",
+    "Continue detailed 1990s and 2000s release catalogue, missing-word titles, rarities, collaborators and recent album credits; then complete factual and semantic review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
