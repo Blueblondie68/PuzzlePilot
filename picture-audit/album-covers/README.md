@@ -534,3 +534,17 @@ The Gorillaz group-photo lead returned a missing file. The Green Day montage sho
 | Huey Lewis and the News | musicpic_00321 | [Asset and credits](../huey-lewis-and-the-news/attribution.md) |
 
 Heart and Hot Chocolate remain open for UK-cleared alternatives to the US Marine Corps photograph and the Billboard publicity photograph. The Human League montage requires review of its three constituent images and their credits. Hall & Oates, Heaven 17, Hilary Duff, Holly Johnson and Howard Jones remain open for suitable photographs.
+
+## Ian Brown through Isaac Hayes
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Ian Brown | musicpic_00322 | [Asset and credits](../ian-brown/attribution.md) |
+| Ian Dury | musicpic_00323 | [Asset and credits](../ian-dury/attribution.md) |
+| Ice-T | musicpic_00324 | [Asset and credits](../ice-t/attribution.md) |
+| Idles | musicpic_00325 | [Asset and credits](../idles/attribution.md) |
+| Iggy Pop | musicpic_00326 | [Asset and credits](../iggy-pop/attribution.md) |
+| Indigo Girls | musicpic_00327 | [Asset and credits](../indigo-girls/attribution.md) |
+| Isaac Hayes | musicpic_00328 | [Asset and credits](../isaac-hayes/attribution.md) |
+
+The evaluated Imagine Dragons, Incubus and Interpol photographs leave the performers too small or dark for confident identification. INXS, The Isley Brothers and Irene Cara remain open for photographs with verified UK reuse rights. The Ice Cube interview frame needs confirmation of the original video licence. Iron Maiden remains open for a group photograph with clear credits and no readable band name. The next pass starts with J.
