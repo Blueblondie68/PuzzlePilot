@@ -266,3 +266,17 @@ The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-
 - The Buddy Holly, Buffalo Springfield and Cannonball Adderley publicity-image candidates were held because the reviewed records did not provide a clear worldwide reuse basis.
 - The wide Bush and Camera Obscura stage views were unsuitable for identification. The initial Buddy Guy, Candy Dulfer, Camel, Candlebox and Camouflage JPEG leads failed to download. These subjects remain open.
 - Forward resume point is Cardi B, followed by the Carl- entries. Return to the named source holds when a different, suitable source is available.
+
+## Cardi B through Caron Wheeler
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Bruno Mars | musicpic_00180 | [Asset and credits](../bruno-mars/attribution.md) |
+| Cardi B | musicpic_00181 | [Asset and credits](../cardi-b/attribution.md) |
+| Carlos Santana | musicpic_00182 | [Asset and credits](../carlos-santana/attribution.md) |
+| Carly Rae Jepsen | musicpic_00183 | [Asset and credits](../carly-rae-jepsen/attribution.md) |
+| Caron Wheeler | musicpic_00184 | [Asset and credits](../caron-wheeler/attribution.md) |
+
+- The Bruno Mars lead was resolved with the photographer's licensed Romantic Tour image. BTS now uses a 2018 still showing all seven members with the same question ID.
+- The Carl Perkins and Carly Simon publicity photographs remain held. The Carl Barât, Carmine Appice, Carol Douglas and Carole King images returned download errors. Other unstaged Carl- and Carol- entries remain open in the index.
+- Resume from Carrie Underwood following Caron Wheeler. Carpenters already have a staged artist photograph and a separate sleeve review.

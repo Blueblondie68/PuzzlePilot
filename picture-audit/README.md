@@ -16,4 +16,4 @@ Open music work starts with a reusable 112 group photo, the Queen early bassists
 
 ## Music continuation
 
-The 112 group photo and the early Queen bassists remain on the rights checklist. See [112 and the alphabetical music continuation](album-covers/README.md#112-group-photograph-recheck) and [Queen source checks](queen/outstanding-images.md). The alphabetical pass has reached Captain Sensible. The birds, other animals and vegetables expansions follow the remaining music backlog.
+The 112 group photo and the early Queen bassists remain on the rights checklist. See [112 and the alphabetical music continuation](album-covers/README.md#112-group-photograph-recheck) and [Queen source checks](queen/outstanding-images.md). The alphabetical pass has reached Caron Wheeler. The birds, other animals and vegetables expansions follow the remaining music backlog.

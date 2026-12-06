@@ -5,7 +5,7 @@ module.exports = [
     "id": "musicpic_00172",
     "category": "Music",
     "topic": "BTS",
-    "question": "Which South Korean group do the performers pictured at the 2016 Melon Music Awards belong to?",
+    "question": "Which South Korean group is pictured on the red carpet at the 2018 Melon Music Awards?",
     "answers": [
       "EXO",
       "SEVENTEEN",
