@@ -288,5 +288,125 @@ module.exports = [
       "file": "pp_aec1ff712601.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00021",
+    "category": "Science & Nature",
+    "topic": "Great tit",
+    "question": "Which tit is pictured with a black head, white cheeks and a broad black stripe down its yellow breast?",
+    "answers": [
+      "Blue tit",
+      "Coal tit",
+      "Great tit",
+      "Marsh tit"
+    ],
+    "correctAnswer": "Great tit",
+    "difficulty": "Easy",
+    "tags": [
+      "Great tit",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2a58017e2895.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00022",
+    "category": "Science & Nature",
+    "topic": "Magpie",
+    "question": "Which British corvid is pictured with black-and-white plumage and a long tail?",
+    "answers": [
+      "Jay",
+      "Chough",
+      "Magpie",
+      "Jackdaw"
+    ],
+    "correctAnswer": "Magpie",
+    "difficulty": "Easy",
+    "tags": [
+      "Magpie",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6c808044b78d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00023",
+    "category": "Science & Nature",
+    "topic": "Mute swan",
+    "question": "Which swan is pictured with an orange bill and a black knob at its base?",
+    "answers": [
+      "Whooper swan",
+      "Trumpeter swan",
+      "Mute swan",
+      "Bewick's swan"
+    ],
+    "correctAnswer": "Mute swan",
+    "difficulty": "Easy",
+    "tags": [
+      "Mute swan",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e5e1559ca10b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00024",
+    "category": "Science & Nature",
+    "topic": "Lapwing",
+    "question": "Which wader is pictured with a long wispy crest and iridescent green upperparts?",
+    "answers": [
+      "Redshank",
+      "Ruff",
+      "Golden plover",
+      "Lapwing"
+    ],
+    "correctAnswer": "Lapwing",
+    "difficulty": "Medium",
+    "tags": [
+      "Lapwing",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fdd81c4062dc.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00025",
+    "category": "Science & Nature",
+    "topic": "Avocet",
+    "question": "Which wader is pictured with a slender upturned bill and black-and-white plumage?",
+    "answers": [
+      "Oystercatcher",
+      "Avocet",
+      "Black-tailed godwit",
+      "Black-winged stilt"
+    ],
+    "correctAnswer": "Avocet",
+    "difficulty": "Medium",
+    "tags": [
+      "Avocet",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_31a86f0f5b65.jpg"
+    },
+    "dailyEligible": true
   }
 ];

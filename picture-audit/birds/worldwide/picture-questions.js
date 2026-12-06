@@ -96,5 +96,53 @@ module.exports = [
       "file": "pp_174e6744c8df.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00027",
+    "category": "Science & Nature",
+    "topic": "Resplendent quetzal",
+    "question": "Which Central American bird is pictured with metallic green plumage and long trailing tail feathers?",
+    "answers": [
+      "Blue-crowned trogon",
+      "Resplendent quetzal",
+      "Turquoise-browed motmot",
+      "Scarlet macaw"
+    ],
+    "correctAnswer": "Resplendent quetzal",
+    "difficulty": "Hard",
+    "tags": [
+      "Resplendent quetzal",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4eb7d8e52be1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00028",
+    "category": "Science & Nature",
+    "topic": "Emperor penguin",
+    "question": "Which penguin species is pictured with a grey chick on Snow Hill Island in Antarctica?",
+    "answers": [
+      "King penguin",
+      "Gentoo penguin",
+      "Emperor penguin",
+      "Adélie penguin"
+    ],
+    "correctAnswer": "Emperor penguin",
+    "difficulty": "Medium",
+    "tags": [
+      "Emperor penguin",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_285a91d8c516.jpg"
+    },
+    "dailyEligible": true
   }
 ];

@@ -17,3 +17,5 @@ Open music work starts with a reusable 112 group photo, the Queen early bassists
 ## Music continuation
 
 The 112 group photo and the early Queen bassists remain on the rights checklist. See [112 and the alphabetical music continuation](album-covers/README.md#112-group-photograph-recheck) and [Queen source checks](queen/outstanding-images.md). The alphabetical pass has reached Z, with remaining directory coverage and source issues recorded, with unresolved leads recorded. Earlier C entries without verified assets remain open. The birds, other animals and vegetables expansions follow the remaining music backlog.
+
+- 8 added to the birds collection. [Questions and source checklist](birds/README.md)

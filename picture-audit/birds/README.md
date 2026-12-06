@@ -38,3 +38,18 @@
 ## Open source leads
 
 The checked Commons files for the lapwing, treecreeper, European roller, Dalmatian pelican, toco toucan and resplendent quetzal could not be downloaded. Resume with alternate sources or available original files. The European group contains species associated with continental Europe, including the crested tit, which also occurs in Scotland.
+
+## Expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Great tit | birdpic_00021 | [Asset and credits](british/attribution.md) |
+| Magpie | birdpic_00022 | [Asset and credits](british/attribution.md) |
+| Mute swan | birdpic_00023 | [Asset and credits](british/attribution.md) |
+| Lapwing | birdpic_00024 | [Asset and credits](british/attribution.md) |
+| Avocet | birdpic_00025 | [Asset and credits](british/attribution.md) |
+| European roller | birdpic_00026 | [Asset and credits](european/attribution.md) |
+| Resplendent quetzal | birdpic_00027 | [Asset and credits](worldwide/attribution.md) |
+| Emperor penguin | birdpic_00028 | [Asset and credits](worldwide/attribution.md) |
+
+The barn owl, toco toucan and other unavailable downloads remain open. The lapwing and European roller alternatives are now staged.

@@ -96,5 +96,29 @@ module.exports = [
       "file": "pp_1d7d82cd3bac.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00026",
+    "category": "Science & Nature",
+    "topic": "European roller",
+    "question": "Which bird, a summer visitor to southern Europe, is pictured with a turquoise head and vivid blue wings?",
+    "answers": [
+      "European roller",
+      "European bee-eater",
+      "Eurasian hoopoe",
+      "Common kingfisher"
+    ],
+    "correctAnswer": "European roller",
+    "difficulty": "Hard",
+    "tags": [
+      "European roller",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5a4aca192166.jpg"
+    },
+    "dailyEligible": true
   }
 ];
