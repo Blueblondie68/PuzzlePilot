@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 371 supported per cumulative recorded review; 157 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 404 supported per cumulative recorded review, 124 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -8424,7 +8424,8 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor"
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
       ],
       "dailyEligible": true
     },
@@ -8446,7 +8447,8 @@
         "Madonna",
         "Artist: Madonna",
         "Recording",
-        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor"
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
       ],
       "dailyEligible": true
     },
@@ -8578,7 +8580,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-get-together/"
       ],
       "dailyEligible": true
     },
@@ -8600,7 +8603,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-jump/"
       ],
       "dailyEligible": true
     },
@@ -8622,7 +8626,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/"
+        "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/",
+        "Source: https://www.grammy.com/awards/49th-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -8634,17 +8639,18 @@
       "answers": [
         "Hollywood Bowl",
         "Wembley Arena",
-        "The Forum, Los Angeles",
+        "The Forum, Inglewood",
         "Madison Square Garden"
       ],
-      "correctAnswer": "The Forum, Los Angeles",
+      "correctAnswer": "The Forum, Inglewood",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.nme.com/news/music/madonna-484-1357018"
+        "Source: https://www.nme.com/news/music/madonna-484-1357018",
+        "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced"
       ],
       "dailyEligible": true
     },
@@ -8666,7 +8672,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.nme.com/news/music/madonna-449-1363036"
+        "Source: https://www.nme.com/news/music/madonna-449-1363036",
+        "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced"
       ],
       "dailyEligible": true
     },
@@ -8732,7 +8739,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
       ],
       "dailyEligible": true
     },
@@ -8754,7 +8762,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
       ],
       "dailyEligible": true
     },
@@ -8776,7 +8785,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4"
       ],
       "dailyEligible": true
     },
@@ -8784,7 +8794,7 @@
       "id": "music_22649",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who was credited with creating the parkour sequences for the Confessions Tour?",
+      "question": "Who is credited in The Confessions Tour concert release booklet with creating the tour's parkour sequences?",
       "answers": [
         "David Belle",
         "Cyril Raffaelli",
@@ -8798,7 +8808,8 @@
         "Madonna",
         "Artist: Madonna",
         "Choreography",
-        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "Source: https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour"
       ],
       "dailyEligible": true
     },
@@ -8842,7 +8853,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/songs/the-confessions-tour/"
+        "Source: https://www.grammy.com/songs/the-confessions-tour/",
+        "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -8864,7 +8876,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
       ],
       "dailyEligible": true
     },
@@ -8886,7 +8899,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
       ],
       "dailyEligible": true
     },
@@ -8908,7 +8922,8 @@
         "Madonna",
         "Artist: Madonna",
         "Regional releases",
-        "Source: https://wmg.jp/madonna/discography/4634"
+        "Source: https://wmg.jp/madonna/discography/4634",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
       ],
       "dailyEligible": true
     },
@@ -8930,7 +8945,9 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "Source: https://wmg.jp/madonna/discography/4634"
       ],
       "dailyEligible": true
     },
@@ -8952,7 +8969,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
       ],
       "dailyEligible": true
     },
@@ -8974,7 +8992,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12"
       ],
       "dailyEligible": true
     },
@@ -8996,7 +9015,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
       ],
       "dailyEligible": true
     },
@@ -9018,7 +9038,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm"
+        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm",
+        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm"
       ],
       "dailyEligible": true
     },
@@ -9048,9 +9069,9 @@
       "id": "music_22661",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which song from Evita did Madonna perform during the Buenos Aires shows recorded for Sticky & Sweet?",
+      "question": "Which Evita song performed in Buenos Aires was singled out as a show-stopping moment in the official Sticky & Sweet concert DVD announcement?",
       "answers": [
-        "You Must Love Me",
+        "High Flying, Adored",
         "Another Suitcase in Another Hall",
         "Buenos Aires",
         "Don't Cry for Me Argentina"
@@ -9062,7 +9083,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd"
+        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+        "Source: https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html"
       ],
       "dailyEligible": true
     },
@@ -9084,7 +9106,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna"
+        "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna",
+        "Source: https://mlvc.co.uk/performance-live/sticky-sweet-tour/"
       ],
       "dailyEligible": true
     },
@@ -9106,7 +9129,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced"
+        "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced",
+        "Source: https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel"
       ],
       "dailyEligible": true
     },
@@ -12480,12 +12504,37 @@
         "https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
       ],
       "notes": "Checked actual web search results and opened official album/single/EP pages and specialist tour records. Confirmed standard Music track list and chart duration, sample attribution, GHV2 details, Bond single credits, AFI film cast/director, American Life track credits and UK chart peaks, video attribution, remix credits, tour dates, crew and setlist and documentary CD. Anchored Die Another Day and Nothing Fails questions to official release credits because specialist databases can include additional writers; clarified documentary release year. All 35 retained and supported; previous 336 carried forward as recorded, not rechecked here. Internal structure and normalised in-stage prompt uniqueness passed. Full archive semantic and allocation checks pending."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22631–music_22663 (33 records)",
+      "sources": [
+        "https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "https://www.officialcharts.com/songs/madonna-get-together/",
+        "https://www.officialcharts.com/songs/madonna-jump/",
+        "https://www.grammy.com/awards/49th-annual-grammy-awards/",
+        "https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+        "https://www.nme.com/news/music/madonna-449-1363036",
+        "https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+        "https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour",
+        "https://www.grammy.com/awards/50th-annual-grammy-awards/",
+        "https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+        "https://wmg.jp/madonna/discography/4634",
+        "https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm",
+        "https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+        "https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html",
+        "https://mlvc.co.uk/performance-live/sticky-sweet-tour/",
+        "https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel"
+      ],
+      "notes": "Reviewed official artist album and tour announcements, MusicBrainz release credits, Qobuz search results, Official Charts single records, Recording Academy award records, contemporary NME reporting, concert booklet transcription, Warner Japan catalogue, specialist tour records and Buenos Aires setlist. Corrected Forum venue locality to Inglewood; anchored parkour credit to booklet; resolved ambiguous Evita question because both You Must Love Me and Don't Cry for Me Argentina were performed, narrowing to official release announcement and changing competing distractor. All 33 underlying facts supported; earlier 371 carried forward as recorded rather than independently rechecked. Structural checks and exact in-stage ID/prompt uniqueness passed. Full archive and staging semantic and allocation checks remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 371/528 supported per cumulative recorded review. Resume music_22631 (Confessions on a Dance Floor); 157 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 404/528 supported per cumulative recorded review. Resume music_22664; 124 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
