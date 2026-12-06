@@ -13,7 +13,7 @@
   "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
   "proposedIds": {
     "first": "music_22788",
-    "last": "music_22878",
+    "last": "music_22893",
     "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
   },
   "questions": [
@@ -2018,6 +2018,336 @@
         "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22879",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which French singer recorded the 2001 duet Les Mots with Seal?",
+      "answers": [
+        "Mylène Farmer",
+        "Patricia Kaas",
+        "Alizée",
+        "Vanessa Paradis"
+      ],
+      "correctAnswer": "Mylène Farmer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://musicbrainz.org/release/9546e908-438d-475a-a295-1bde3ae9ccfa/disc/1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22880",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Santana album features Seal on You Are My Kind?",
+      "answers": [
+        "Supernatural",
+        "All That I Am",
+        "Corazón",
+        "Shaman"
+      ],
+      "correctAnswer": "Shaman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://santana.com/news/official-album-tracks-for-shaman/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22881",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which John Lennon song earned Seal a shared Grammy in 2011 as part of a Herbie Hancock collaboration?",
+      "answers": [
+        "Jealous Guy",
+        "Instant Karma!",
+        "Imagine",
+        "Woman"
+      ],
+      "correctAnswer": "Imagine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/songs/imagine/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22882",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Grammy category was won by the 2010 Herbie Hancock recording Imagine featuring Seal?",
+      "answers": [
+        "Best Male Pop Vocal Performance",
+        "Best Pop Collaboration With Vocals",
+        "Best Rock Performance by a Duo or Group with Vocal",
+        "Best Traditional Pop Vocal Album"
+      ],
+      "correctAnswer": "Best Pop Collaboration With Vocals",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/awards/categories/best-pop-collaboration-with-vocals/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22883",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song earned Seal a Best Male Pop Vocal Performance Grammy nomination in 2006?",
+      "answers": [
+        "Walk On By",
+        "Love's Divine",
+        "Amazing",
+        "Crazy"
+      ],
+      "correctAnswer": "Walk On By",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/artists/seal/6331/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22884",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which recording earned Seal a Best Male Pop Vocal Performance Grammy nomination in 2010?",
+      "answers": [
+        "I Can't Stand the Rain",
+        "It's a Man's Man's Man's World",
+        "Lean on Me",
+        "If You Don't Know Me By Now"
+      ],
+      "correctAnswer": "If You Don't Know Me By Now",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/artists/seal/6331/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22885",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which Grammy category was the deluxe edition of Standards nominated in 2019?",
+      "answers": [
+        "Best Jazz Vocal Album",
+        "Best R&B Album",
+        "Best Traditional Pop Vocal Album",
+        "Best Pop Vocal Album"
+      ],
+      "correctAnswer": "Best Traditional Pop Vocal Album",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/artists/seal/6331/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22886",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which contestant won the first series of The Voice Australia with Seal as her coach?",
+      "answers": [
+        "Sarah De Bono",
+        "Karise Eden",
+        "Celia Pavey",
+        "Rachael Leahcar"
+      ],
+      "correctAnswer": "Karise Eden",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://www.nine.com.au/entertainment/celebrity/karise-eden-the-voice-australia-return-season-1-winner-performance-20190624-p5p7al.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22887",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which singer won the second series of The Voice Australia under Seal's coaching?",
+      "answers": [
+        "Harrison Craig",
+        "Luke Kennedy",
+        "Darren Percival",
+        "Danny Ross"
+      ],
+      "correctAnswer": "Harrison Craig",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://ew.com/the-voice-singers-who-have-been-international-coaches-8785203"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22888",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who replaced Seal on the coaching panel for the third series of The Voice Australia?",
+      "answers": [
+        "Ricky Martin",
+        "Ronan Keating",
+        "Guy Sebastian",
+        "will.i.am"
+      ],
+      "correctAnswer": "will.i.am",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22889",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "For which numbered series of The Voice Australia did Seal return after his initial two-series stint?",
+      "answers": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22890",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which singer replaced Seal on the seventh series of The Voice Australia?",
+      "answers": [
+        "Ricky Martin",
+        "Joe Jonas",
+        "Boy George",
+        "Keith Urban"
+      ],
+      "correctAnswer": "Joe Jonas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22891",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which costume did Seal wear on the second series of the US edition of The Masked Singer?",
+      "answers": [
+        "Leopard",
+        "Fox",
+        "Rottweiler",
+        "Flamingo"
+      ],
+      "correctAnswer": "Leopard",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Television",
+        "Source: https://www.youtube.com/watch?v=AoBA5yPQfLY"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22892",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Seal's 2015 album 7?",
+      "answers": [
+        "7",
+        "13",
+        "21",
+        "16"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22893",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Seal's 2017 album Standards?",
+      "answers": [
+        "15",
+        "10",
+        "21",
+        "16"
+      ],
+      "correctAnswer": "21",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -2073,6 +2403,22 @@
         "https://www.officialcharts.com/albums/seal-standards/"
       ],
       "notes": "18 new candidate questions corroborated against retrieved Warner Music Japan, Decca, Mercury Studios, Official Charts and digital release credits. Two candidate prompts omitted for overlap or insufficient corroboration. Full cross-bank review and earlier factual recheck outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Additional collaborations, Grammy nominations, television and main UK album chart peaks",
+      "sources": [
+        "https://www.grammy.com/artists/seal/6331/",
+        "https://www.officialcharts.com/artist/26652/seal/",
+        "https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
+        "https://www.nine.com.au/entertainment/celebrity/karise-eden-the-voice-australia-return-season-1-winner-performance-20190624-p5p7al.html",
+        "https://ew.com/the-voice-singers-who-have-been-international-coaches-8785203",
+        "https://www.grammy.com/songs/imagine/",
+        "https://santana.com/news/official-album-tracks-for-shaman/",
+        "https://musicbrainz.org/release/9546e908-438d-475a-a295-1bde3ae9ccfa/disc/1",
+        "https://www.youtube.com/watch?v=AoBA5yPQfLY"
+      ],
+      "notes": "15 candidates supported by retrieved sources. Exact internal prompt check passed. No full cross-bank semantic check or earlier batch re-verification performed in this pass."
     }
   ],
   "outstanding": [
