@@ -1,0 +1,100 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "birdpic_00017",
+    "category": "Science & Nature",
+    "topic": "Shoebill",
+    "question": "Which African wetland bird is pictured with a deep, shoe-shaped bill?",
+    "answers": [
+      "Hamerkop",
+      "Shoebill",
+      "Goliath heron",
+      "Marabou stork"
+    ],
+    "correctAnswer": "Shoebill",
+    "difficulty": "Medium",
+    "tags": [
+      "Shoebill",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c45f9bc7c4d0.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00018",
+    "category": "Science & Nature",
+    "topic": "Kākāpō",
+    "question": "Which flightless New Zealand parrot is shown in this photograph of Sirocco?",
+    "answers": [
+      "Kea",
+      "Kākāpō",
+      "Kākā",
+      "Kākāriki"
+    ],
+    "correctAnswer": "Kākāpō",
+    "difficulty": "Hard",
+    "tags": [
+      "Kākāpō",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5c0f6b515a42.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00019",
+    "category": "Science & Nature",
+    "topic": "Laughing kookaburra",
+    "question": "Which Australian kingfisher is pictured with a dark stripe through the eye and a heavy bill?",
+    "answers": [
+      "Blue-winged kookaburra",
+      "Laughing kookaburra",
+      "Forest kingfisher",
+      "Sacred kingfisher"
+    ],
+    "correctAnswer": "Laughing kookaburra",
+    "difficulty": "Medium",
+    "tags": [
+      "Laughing kookaburra",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b3cc2b4ea456.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00020",
+    "category": "Science & Nature",
+    "topic": "Secretarybird",
+    "question": "Which African bird of prey is pictured walking in the Maasai Mara with long legs and a crest of dark quill-like feathers?",
+    "answers": [
+      "Grey crowned crane",
+      "Seriema",
+      "Secretarybird",
+      "Kori bustard"
+    ],
+    "correctAnswer": "Secretarybird",
+    "difficulty": "Hard",
+    "tags": [
+      "Secretarybird",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_174e6744c8df.jpg"
+    },
+    "dailyEligible": true
+  }
+];

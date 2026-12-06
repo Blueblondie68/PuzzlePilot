@@ -1,0 +1,6 @@
+# Photo credits
+
+- pp_93cd90f7b21c.jpg (birdpic_00013) — [Ciconia_ciconia_-_01.jpg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_-_01.jpg) by Carlos Delgado. Prepared as a JPEG at quiz size. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Identification reference](https://ebird.org/species/whisto1).
+- pp_e639f7ec12bb.jpg (birdpic_00014) — [Israel._Eurasian_Hoopoe_(6497645007).jpg](https://commons.wikimedia.org/wiki/File:Israel._Eurasian_Hoopoe_%286497645007%29.jpg) by Greg Schechter. Prepared as a JPEG at quiz size. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Identification reference](https://ebird.org/species/hoopoe).
+- pp_6d6a5e807eea.jpg (birdpic_00015) — [European_bee-eater_(Merops_apiaster)_2026.jpg](https://commons.wikimedia.org/wiki/File:European_bee-eater_%28Merops_apiaster%29_2026.jpg) by TRinaud. Prepared as a JPEG at quiz size. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Identification reference](https://ebird.org/species/eubeat1).
+- pp_1d7d82cd3bac.jpg (birdpic_00016) — [Lophophanes_cristatus_-_01.jpg](https://commons.wikimedia.org/wiki/File:Lophophanes_cristatus_-_01.jpg) by Carlos Delgado. Prepared as a JPEG at quiz size. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Identification reference](https://www.rspb.org.uk/birds-and-wildlife/crested-tit).

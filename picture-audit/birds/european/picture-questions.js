@@ -1,0 +1,100 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "birdpic_00013",
+    "category": "Science & Nature",
+    "topic": "White stork",
+    "question": "Which stork is pictured flying over Madrid with a white body, black flight feathers and a red bill?",
+    "answers": [
+      "Black stork",
+      "Painted stork",
+      "White stork",
+      "Marabou stork"
+    ],
+    "correctAnswer": "White stork",
+    "difficulty": "Medium",
+    "tags": [
+      "White stork",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_93cd90f7b21c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00014",
+    "category": "Science & Nature",
+    "topic": "Eurasian hoopoe",
+    "question": "Which bird is shown with a cinnamon crest tipped in black and boldly striped wings?",
+    "answers": [
+      "European roller",
+      "Eurasian hoopoe",
+      "European bee-eater",
+      "Eurasian jay"
+    ],
+    "correctAnswer": "Eurasian hoopoe",
+    "difficulty": "Medium",
+    "tags": [
+      "Eurasian hoopoe",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e639f7ec12bb.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00015",
+    "category": "Science & Nature",
+    "topic": "European bee-eater",
+    "question": "Which bird is perched on a wire in this French photograph, showing turquoise underparts and a yellow throat?",
+    "answers": [
+      "European bee-eater",
+      "European roller",
+      "White-throated kingfisher",
+      "Blue-cheeked bee-eater"
+    ],
+    "correctAnswer": "European bee-eater",
+    "difficulty": "Hard",
+    "tags": [
+      "European bee-eater",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6d6a5e807eea.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00016",
+    "category": "Science & Nature",
+    "topic": "Crested tit",
+    "question": "Which tit is pictured in Spain with a pointed black-and-white crest?",
+    "answers": [
+      "Great tit",
+      "Coal tit",
+      "Willow tit",
+      "Crested tit"
+    ],
+    "correctAnswer": "Crested tit",
+    "difficulty": "Hard",
+    "tags": [
+      "Crested tit",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1d7d82cd3bac.jpg"
+    },
+    "dailyEligible": true
+  }
+];
