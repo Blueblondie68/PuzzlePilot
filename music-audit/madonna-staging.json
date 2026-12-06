@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: early UK 12-inch singles and initial True Blue expansion. Provisional pack and IDs; full cross-bank and staging semantic checks outstanding. No live connection.",
+  "status": "Written staging: True Blue credits and Who's That Girl film/soundtrack expanded. Full cross-bank/staging semantic checks and provisional allocation clearance outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22337",
+    "last": "music_22362",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -1744,6 +1744,556 @@
         "Source: https://www.madonna.com/products/true-blue"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22338",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who took the cover photograph for Madonna's True Blue album?",
+      "answers": [
+        "Herb Ritts",
+        "Steven Meisel",
+        "Anton Corbijn",
+        "David Bailey"
+      ],
+      "correctAnswer": "Herb Ritts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22339",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who wrote Papa Don't Preach, with additional lyrics supplied by Madonna?",
+      "answers": [
+        "Patrick Leonard",
+        "Billy Steinberg",
+        "Stephen Bray",
+        "Brian Elliot"
+      ],
+      "correctAnswer": "Brian Elliot",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22340",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two songwriters share writing credits with Madonna on Open Your Heart?",
+      "answers": [
+        "Billy Steinberg and Tom Kelly",
+        "Peter Brown and Robert Rans",
+        "Gardner Cole and Peter Rafelson",
+        "Bruce Gaitsch and Patrick Leonard"
+      ],
+      "correctAnswer": "Gardner Cole and Peter Rafelson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22341",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which True Blue track is dedicated to James Cagney in the album credits?",
+      "answers": [
+        "Live to Tell",
+        "White Heat",
+        "Jimmy Jimmy",
+        "Open Your Heart"
+      ],
+      "correctAnswer": "White Heat",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22342",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Jackson family member contributed backing vocals to Madonna's White Heat?",
+      "answers": [
+        "Jackie Jackson",
+        "Jermaine Jackson",
+        "Marlon Jackson",
+        "Randy Jackson"
+      ],
+      "correctAnswer": "Jackie Jackson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22343",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer who later had a hit with Right Here Waiting sang backing vocals on Madonna's White Heat?",
+      "answers": [
+        "Bryan Adams",
+        "Michael Bolton",
+        "Richard Page",
+        "Richard Marx"
+      ],
+      "correctAnswer": "Richard Marx",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22344",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist shares a writing credit with Madonna and Patrick Leonard on La Isla Bonita?",
+      "answers": [
+        "John Putnam",
+        "David Williams",
+        "Bruce Gaitsch",
+        "Dann Huff"
+      ],
+      "correctAnswer": "Bruce Gaitsch",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22345",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Brazilian percussionist played on La Isla Bonita and Open Your Heart?",
+      "answers": [
+        "Marcos Valle",
+        "Paulinho da Costa",
+        "Airto Moreira",
+        "Naná Vasconcelos"
+      ],
+      "correctAnswer": "Paulinho da Costa",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22346",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who arranged the strings on Madonna's Papa Don't Preach?",
+      "answers": [
+        "Billy Meyers",
+        "David Foster",
+        "Paul Buckmaster",
+        "Anne Dudley"
+      ],
+      "correctAnswer": "Billy Meyers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22347",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which recording studio was Madonna's True Blue album recorded, according to its sleeve credits?",
+      "answers": [
+        "Power Station",
+        "Abbey Road",
+        "Ocean Way",
+        "Channel Recording"
+      ],
+      "correctAnswer": "Channel Recording",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording studios",
+        "Source: https://albumlinernotes.com/True_Blue.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22348",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actor played Madonna's father in the Papa Don't Preach video?",
+      "answers": [
+        "Joe Pesci",
+        "Harvey Keitel",
+        "Danny Aiello",
+        "Robert De Niro"
+      ],
+      "correctAnswer": "Danny Aiello",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22349",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the working title of Madonna's 1987 film Who's That Girl?",
+      "answers": [
+        "Trouble",
+        "Slammer",
+        "Bad Girl",
+        "New York Girl"
+      ],
+      "correctAnswer": "Slammer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22350",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna in the film Who's That Girl?",
+      "answers": [
+        "James Foley",
+        "Susan Seidelman",
+        "Alan Parker",
+        "Penny Marshall"
+      ],
+      "correctAnswer": "James Foley",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22351",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who starred opposite Madonna in Who's That Girl?",
+      "answers": [
+        "Aidan Quinn",
+        "Matthew Modine",
+        "Christopher Walken",
+        "Griffin Dunne"
+      ],
+      "correctAnswer": "Griffin Dunne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22352",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was the cinematographer on Madonna's film Who's That Girl?",
+      "answers": [
+        "Roger Deakins",
+        "Gordon Willis",
+        "Jan de Bont",
+        "Michael Ballhaus"
+      ],
+      "correctAnswer": "Jan de Bont",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film production",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22353",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which character did Madonna portray in Who's That Girl?",
+      "answers": [
+        "Breathless Mahoney",
+        "Nikki Finn",
+        "Roberta Glass",
+        "Gloria Tatlock"
+      ],
+      "correctAnswer": "Nikki Finn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22354",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna song from the Who's That Girl soundtrack was nominated for a Grammy in the film or television songwriting category?",
+      "answers": [
+        "Who's That Girl",
+        "Can't Stop",
+        "Causing a Commotion",
+        "The Look of Love"
+      ],
+      "correctAnswer": "Who's That Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/whos-that-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22355",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track from the Who's That Girl soundtrack reached number nine on the UK Singles Chart?",
+      "answers": [
+        "Can't Stop",
+        "Causing a Commotion",
+        "Who's That Girl",
+        "The Look of Love"
+      ],
+      "correctAnswer": "The Look of Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/whos-that-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22356",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Causing a Commotion?",
+      "answers": [
+        "2",
+        "7",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22357",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote and co-produced both Causing a Commotion and Can't Stop with Madonna?",
+      "answers": [
+        "Reggie Lucas",
+        "Stephen Bray",
+        "Patrick Leonard",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Stephen Bray",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22358",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which group recorded Best Thing Ever for the Who's That Girl soundtrack?",
+      "answers": [
+        "Scritti Politti",
+        "Club Nouveau",
+        "Living in a Box",
+        "Curiosity Killed the Cat"
+      ],
+      "correctAnswer": "Scritti Politti",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22359",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which artist performed 24 Hours on the Who's That Girl soundtrack?",
+      "answers": [
+        "Michael Davidson",
+        "Coati Mundi",
+        "Rick Astley",
+        "Duncan Faure"
+      ],
+      "correctAnswer": "Duncan Faure",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22360",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which production team produced Michael Davidson's Turn It Up for the Who's That Girl soundtrack?",
+      "answers": [
+        "The Neptunes",
+        "The Latin Rascals",
+        "Stock Aitken Waterman",
+        "The Matrix"
+      ],
+      "correctAnswer": "Stock Aitken Waterman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22361",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musician played Raoul in Who's That Girl and contributed El Coco Loco to its soundtrack?",
+      "answers": [
+        "Green Gartside",
+        "Coati Mundi",
+        "Michael Davidson",
+        "Duncan Faure"
+      ],
+      "correctAnswer": "Coati Mundi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film and music",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22362",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which previously unreleased song appeared on Madonna's 1987 remix album You Can Dance?",
+      "answers": [
+        "Spotlight",
+        "Can't Stop",
+        "Jimmy Jimmy",
+        "White Heat"
+      ],
+      "correctAnswer": "Spotlight",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remix albums",
+        "Source: https://www.madonna.com/products/you-can-dance"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -1809,12 +2359,26 @@
         "https://www.youtube.com/watch?v=snsTmi9N9Gs"
       ],
       "notes": "24 questions checked against UK catalogue listings, artist discography, MusicBrainz release credits, official charts and official music video. Loaded 1058 archive arrays containing 103550 records and manually reviewed targeted hits for True Blue and related title terms; broader semantic and exact all-bank comparison still pending. Internal structure and normalised wording checked."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "True Blue credits and Who's That Girl film/soundtrack",
+      "sources": [
+        "https://albumlinernotes.com/True_Blue.html",
+        "https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "https://www.madonna.com/products/whos-that-girl",
+        "https://www.officialcharts.com/songs/madonna-causing-a-commotion/",
+        "https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "https://www.madonna.com/products/you-can-dance"
+      ],
+      "notes": "Consulted original liner note transcription, AFI catalogue, official artist discography, Official Charts, AllMusic and Rolling Stone. Targeted archive question/correct-answer keyword screen against 103550 records reviewed; no matching facts observed in the returned hits. Internal normalized wording, IDs and four distinct answers validated. Broader semantic and full archive exact comparisons remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Complete True Blue album, singles, artwork, awards and 1986–87 period; then Who's That Girl and 1987 tour.",
+    "Complete 1986–87 film and tour research, including Shanghai Surprise, Who's That Girl world tour and You Can Dance remix credits, then Like a Prayer.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
