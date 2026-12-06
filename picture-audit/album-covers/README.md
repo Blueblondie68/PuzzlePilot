@@ -198,3 +198,16 @@ Prepared from the artist index, including artists with written audits still pend
 | Davey Johnstone | musicpic_00145 | [Asset and credits](../elton-john/attribution.md) |
 | Nigel Olsson | musicpic_00146 | [Asset and credits](../elton-john/attribution.md) |
 | Ray Cooper | musicpic_00147 | [Asset and credits](../elton-john/attribution.md) |
+
+## Music picture backlog follow-up
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| 10,000 Maniacs | musicpic_00148 | [Asset and credits](../10-000-maniacs/attribution.md) |
+| Lee Brennan | musicpic_00149 | [Asset and credits](../911/attribution.md) |
+| Matty Healy | musicpic_00150 | [Asset and credits](../the-1975/attribution.md) |
+| Bruce Springsteen | musicpic_00151 | [Asset and credits](../bruce-springsteen/attribution.md) |
+
+- 911: Lee Brennan solo crop staged. A recognisable group frame without the band name remains outstanding.
+- The 1975: Matty Healy staged. A clear, licensed full-band frame remains outstanding.
+- 112: no verified reusable group photograph located in this pass. Earlier album and publicity holds remain in the individual notes.
