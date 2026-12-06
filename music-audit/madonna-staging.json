@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: late Ray of Light singles, soundtrack releases, Music and Drowned World Tour. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: remaining Music material, GHV2, Die Another Day, Swept Away, American Life, Remixed & Revisited and Re-Invention tour. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22595",
+    "last": "music_22630",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -7420,6 +7420,776 @@
         "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22596",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closes the original ten-track US edition of Madonna's Music album?",
+      "answers": [
+        "Gone",
+        "Amazing",
+        "Nobody's Perfect",
+        "I Deserve It"
+      ],
+      "correctAnswer": "Gone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22597",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "For how many weeks did Madonna's Music single lead the US Billboard Hot 100 in 2000?",
+      "answers": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22598",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actress's spoken dialogue is sampled at the beginning of Madonna's What It Feels Like for a Girl?",
+      "answers": [
+        "Sophie Marceau",
+        "Isabelle Huppert",
+        "Charlotte Gainsbourg",
+        "Juliette Binoche"
+      ],
+      "correctAnswer": "Charlotte Gainsbourg",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22599",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "From which 1993 film is the spoken sample in Madonna's What It Feels Like for a Girl taken?",
+      "answers": [
+        "The Secret Garden",
+        "The Cement Garden",
+        "The Piano",
+        "Orlando"
+      ],
+      "correctAnswer": "The Cement Garden",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22600",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist received a songwriting credit on What It Feels Like for a Girl because his music was sampled?",
+      "answers": [
+        "David Torn",
+        "Bruce Gaitsch",
+        "Paul Pesco",
+        "Monte Pittman"
+      ],
+      "correctAnswer": "David Torn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22601",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Albums Chart peak of Madonna's 2001 compilation GHV2?",
+      "answers": [
+        "1",
+        "4",
+        "7",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/ghv2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22602",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song on GHV2 was the only track not to have reached the UK singles Top 10?",
+      "answers": [
+        "Human Nature",
+        "Bedtime Story",
+        "Take a Bow",
+        "Secret"
+      ],
+      "correctAnswer": "Take a Bow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Compilations",
+        "Source: https://www.madonna.com/products/ghv2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22603",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many previously unreleased songs were included on the original standard GHV2 compilation?",
+      "answers": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "0",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Compilations",
+        "Source: https://www.madonna.com/products/ghv2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22604",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which directing collective made Madonna's Die Another Day music video?",
+      "answers": [
+        "Traktor",
+        "Hammer & Tongs",
+        "The Daniels",
+        "Shynola"
+      ],
+      "correctAnswer": "Traktor",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/die-another-day"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22605",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who shares the songwriting credit for Die Another Day with Madonna?",
+      "answers": [
+        "David Arnold",
+        "William Orbit",
+        "Patrick Leonard",
+        "Mirwais Ahmadzaï"
+      ],
+      "correctAnswer": "Mirwais Ahmadzaï",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.mi6-hq.com/sections/movies/dad_music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22606",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who arranged the strings for Madonna's Die Another Day recording?",
+      "answers": [
+        "Craig Armstrong",
+        "David Campbell",
+        "Michel Colombier",
+        "David Arnold"
+      ],
+      "correctAnswer": "Michel Colombier",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.mad-eyes.net/news/2002/02_10.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22607",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Die Another Day?",
+      "answers": [
+        "5",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/madonna-die-another-day/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22608",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna in the 2002 remake of Swept Away?",
+      "answers": [
+        "Guy Ritchie",
+        "John Schlesinger",
+        "Alan Parker",
+        "James Foley"
+      ],
+      "correctAnswer": "Guy Ritchie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://goldenglobes.com/person/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22609",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Italian director made the 1974 film that Madonna's Swept Away remade?",
+      "answers": [
+        "Liliana Cavani",
+        "Federico Fellini",
+        "Bernardo Bertolucci",
+        "Lina Wertmüller"
+      ],
+      "correctAnswer": "Lina Wertmüller",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://goldenglobes.com/person/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22610",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Italian actor starred opposite Madonna in the 2002 film Swept Away?",
+      "answers": [
+        "Alessandro Nivola",
+        "Stefano Accorsi",
+        "Adriano Giannini",
+        "Raoul Bova"
+      ],
+      "correctAnswer": "Adriano Giannini",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.mad-eyes.net/news/2002/02_09.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22611",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two songwriters share the credit for Nothing Fails with Madonna?",
+      "answers": [
+        "Rick Nowels and David Foster",
+        "Guy Sigsworth and Jem Griffiths",
+        "Stuart Price and Monte Pittman",
+        "Patrick Leonard and Stephen Bray"
+      ],
+      "correctAnswer": "Guy Sigsworth and Jem Griffiths",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/american-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22612",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote X-Static Process with Madonna?",
+      "answers": [
+        "Stuart Price",
+        "Guy Sigsworth",
+        "Monte Pittman",
+        "William Orbit"
+      ],
+      "correctAnswer": "Stuart Price",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/american-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22613",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist co-wrote Easy Ride with Madonna?",
+      "answers": [
+        "Bruce Gaitsch",
+        "David Torn",
+        "Paul Pesco",
+        "Monte Pittman"
+      ],
+      "correctAnswer": "Monte Pittman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/american-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22614",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's American Life title track?",
+      "answers": [
+        "4",
+        "8",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/madonna-american-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22615",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Hollywood?",
+      "answers": [
+        "11",
+        "2",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/madonna-hollywood/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22616",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Love Profusion?",
+      "answers": [
+        "11",
+        "2",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/songs/madonna-love-profusion/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22617",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's American Life music video?",
+      "answers": [
+        "Guy Ritchie",
+        "Luc Besson",
+        "Jean-Baptiste Mondino",
+        "Jonas Åkerlund"
+      ],
+      "correctAnswer": "Jonas Åkerlund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=LYduJw5LyFM"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22618",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which photographer's work inspired Madonna's Hollywood music video?",
+      "answers": [
+        "Herb Ritts",
+        "David Bailey",
+        "Guy Bourdin",
+        "Helmut Newton"
+      ],
+      "correctAnswer": "Guy Bourdin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://drownedmadonna.com/videos/hollywood"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22619",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Love Profusion music video?",
+      "answers": [
+        "Jean-Baptiste Mondino",
+        "Luc Besson",
+        "Jonas Åkerlund",
+        "Guy Ritchie"
+      ],
+      "correctAnswer": "Luc Besson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.imdb.com/title/tt6674032/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22620",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier album's recording sessions produced the previously unreleased Your Honesty on Remixed & Revisited?",
+      "answers": [
+        "Bedtime Stories",
+        "Erotica",
+        "Ray of Light",
+        "Music"
+      ],
+      "correctAnswer": "Bedtime Stories",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Rarities",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22621",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who remixed Nothing Fails for Madonna's Remixed & Revisited EP?",
+      "answers": [
+        "Junior Vasquez",
+        "Paul Oakenfold",
+        "Victor Calderone",
+        "Jason Nevins"
+      ],
+      "correctAnswer": "Jason Nevins",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22622",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which remixer under the name Headcleanr supplied rock versions of American Life and Love Profusion?",
+      "answers": [
+        "Jason Nevins",
+        "Tracy Young",
+        "Ray Carroll",
+        "Matthew Sims"
+      ],
+      "correctAnswer": "Ray Carroll",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22623",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper collaborated with Madonna on the Gap advertising track Into the Hollywood Groove?",
+      "answers": [
+        "Queen Latifah",
+        "Missy Elliott",
+        "Eve",
+        "Lil' Kim"
+      ],
+      "correctAnswer": "Missy Elliott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Advertising",
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22624",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which California venue did Madonna open her Re-Invention World Tour in 2004?",
+      "answers": [
+        "The Forum, Inglewood",
+        "Hollywood Bowl",
+        "Staples Center",
+        "Greek Theatre"
+      ],
+      "correctAnswer": "The Forum, Inglewood",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22625",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which European city did Madonna's Re-Invention World Tour end?",
+      "answers": [
+        "Paris",
+        "London",
+        "Dublin",
+        "Lisbon"
+      ],
+      "correctAnswer": "Lisbon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22626",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was the director of Madonna's 2004 Re-Invention World Tour?",
+      "answers": [
+        "Christopher Ciccone",
+        "Kenny Ortega",
+        "Jamie King",
+        "Vincent Paterson"
+      ],
+      "correctAnswer": "Jamie King",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22627",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna track played as the opening video sequence of the Re-Invention World Tour?",
+      "answers": [
+        "Paradise (Not for Me)",
+        "The Beast Within",
+        "Bedtime Story",
+        "Frozen"
+      ],
+      "correctAnswer": "The Beast Within",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22628",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song was performed as the finale of Madonna's Re-Invention World Tour?",
+      "answers": [
+        "Holiday",
+        "Vogue",
+        "Into the Groove",
+        "Music"
+      ],
+      "correctAnswer": "Holiday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22629",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the 2004 tour documentary I'm Going to Tell You a Secret?",
+      "answers": [
+        "Alek Keshishian",
+        "Hamish Hamilton",
+        "Mark Romanek",
+        "Jonas Åkerlund"
+      ],
+      "correctAnswer": "Jonas Åkerlund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Documentaries",
+        "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22630",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which John Lennon song did Madonna cover on the live CD accompanying I'm Going to Tell You a Secret?",
+      "answers": [
+        "Mind Games",
+        "Woman",
+        "Imagine",
+        "Instant Karma!"
+      ],
+      "correctAnswer": "Imagine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live recordings",
+        "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -7684,12 +8454,41 @@
         "https://www.madonna.com/products/ray-of-light"
       ],
       "notes": "Official Madonna single and album pages, official Drowned World video, Qobuz credits and published tour schedules retrieved. Read the local archive bank.json (103550 records); reviewed targeted hits for Madonna, Drowned World, Substitute for Love, Beautiful Stranger, Next Best Thing, Time Stood Still, American Pie, Don't Tell Me, What It Feels Like for a Girl, Has to Be, Mirwais, Ray of Light, Nothing Really Matters, Power of Good-Bye, Joe Henry, Guy Sigsworth and San Sebastian Strings. No equivalent facts identified in those returned matches; not a full semantic or exhaustive alias check. Internal candidate/staging normalised question uniqueness, IDs and four-answer structure validated. All-bank exact comparison, final source verification and cross-staging allocations remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "2000–2004 releases and films; Re-Invention tour and later documentary",
+      "sources": [
+        "https://www.madonna.com/products/music",
+        "https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "https://www.madonna.com/products/ghv2",
+        "https://www.madonna.com/products/die-another-day",
+        "https://www.mi6-hq.com/sections/movies/dad_music",
+        "https://www.mad-eyes.net/news/2002/02_10.htm",
+        "https://www.officialcharts.com/songs/madonna-die-another-day/",
+        "https://goldenglobes.com/person/madonna/",
+        "https://www.mad-eyes.net/news/2002/02_09.htm",
+        "https://www.madonna.com/products/american-life",
+        "https://www.officialcharts.com/songs/madonna-american-life/",
+        "https://www.officialcharts.com/songs/madonna-hollywood/",
+        "https://www.officialcharts.com/songs/madonna-love-profusion/",
+        "https://www.youtube.com/watch?v=LYduJw5LyFM",
+        "https://drownedmadonna.com/videos/hollywood",
+        "https://www.imdb.com/title/tt6674032/",
+        "https://drownedmadonna.com/albums/remixed-and-revisited",
+        "https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+        "https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+        "https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+        "https://www.mad-eyes.net/tours/re-invention-tour/",
+        "https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm"
+      ],
+      "notes": "Consulted official artist discography, Official Charts song pages, Golden Globes biography, Bond soundtrack credits, contemporary tour reports, published tour setlist and documentary credits, and video records. Targeted question/correct-answer review of local archive bank.json (103550 records) for Madonna, GHV2, American Life, Die Another Day, Swept Away, Re-Invention, Nothing Fails, Love Profusion, Mirwais, Your Honesty, X-Static Process, Guy Sigsworth and Hollywood Groove. Deliberately excluded existing Bond film facts film_0890–0892 and music_13879. No matching facts found in reviewed hits for new questions; not an exhaustive all-bank or staging semantic check. Internal normalised prompt and ID uniqueness and four distinct answers validated."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue remaining Music album credits, single remixes and GHV2, then Die Another Day, American Life and Re-Invention tour. Revisit earlier gaps in final review.",
+    "Continue Confessions on a Dance Floor, Confessions Tour, Hard Candy, Sticky & Sweet Tour and associated film and collaborations. Earlier detailed album/single gaps and final verification remain open.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
